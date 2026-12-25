@@ -80,8 +80,43 @@ const UNIQUES = {
   'index-cas-usages': () => import('./gen/index-cas-usages-v6.mjs'),
   'index-outils': () => import('./gen/index-outils-v4.mjs'),
   diagnostic: () => import('./gen/diagnostic-v12.mjs'),
+  // Dessinées et écrites pour leur adresse, elles aussi : la première page de chaque famille, celle dont le modèle général est tiré
+  'cas-client': () => import('./gen/cas-client-v7.mjs'),
+  demonstration: () => import('./gen/demonstration-v8.mjs'),
+  remerciement: () => import('./gen/remerciement-v8.mjs'),
+  'service-pilier': () => import('./gen/service-pilier-v14.mjs'),
+  landing: () => import('./gen/landing-v8.mjs'),
+  'service-autonome': () => import('./gen/service-autonome-v9.mjs'),
+  'sous-service': () => import('./gen/sous-service-v9.mjs'),
+  secteur: () => import('./gen/secteur-v14.mjs'),
+  guide: () => import('./gen/guide-v8.mjs'),
+  'cas-usage': () => import('./gen/cas-usage-v8.mjs'),
+  actualite: () => import('./gen/actualite-v7.mjs'),
+  comparatif: () => import('./gen/comparatif-v8.mjs'),
+  billet: () => import('./gen/billet-v13.mjs'),
+  formation: () => import('./gen/formation-v12.mjs'),
+  implantation: () => import('./gen/implantation-v8.mjs'),
+  'actualite-court': () => import('./gen/actualite-court-v7.mjs'),
+  'actualite-long': () => import('./gen/actualite-long-v7.mjs'),
+  'billet-court': () => import('./gen/billet-court-v13.mjs'),
+  'billet-long': () => import('./gen/billet-long-v13.mjs'),
+  'comparatif-court': () => import('./gen/comparatif-court-v8.mjs'),
+  'comparatif-long': () => import('./gen/comparatif-long-v8.mjs'),
+  'guide-court': () => import('./gen/guide-court-v8.mjs'),
+  'guide-long': () => import('./gen/guide-long-v8.mjs'),
+  'cas-client-sprinkable': () => import('./gen/cas-client-sprinkable-v7.mjs'),
+  'remerciement-ressource': () => import('./gen/remerciement-ressource-v8.mjs'),
+  'remerciement-ressource-seule': () => import('./gen/remerciement-ressource-seule-v8.mjs'),
+  'remerciement-lettre': () => import('./gen/remerciement-lettre-v8.mjs'),
 };
 export const PAGES_UNIQUES = Object.keys(UNIQUES);
+// adresse → page dessinée pour elle : elle remplace le modèle général rempli du contenu
+export const DESSINEES = { '/cas-clients/amploi': 'cas-client', '/demonstrations/site-web-intelligent': 'demonstration', '/bienvenue/contact': 'remerciement', '/services/agents-ia': 'service-pilier', '/lp/implementation-ia': 'landing',
+  '/services/agent-vocal-ia': 'service-autonome', '/services/agent-qualification-leads': 'sous-service', '/secteurs/comptabilite': 'secteur', '/ressources/guides/automatisation-factures-fournisseurs-pme': 'guide', '/cas-usages/support-sav': 'cas-usage',
+  '/blog/cepd-interet-legitime-ia-lignes-directrices': 'actualite', '/ressources/comparatifs/claude-vs-chatgpt-pme': 'comparatif', '/blog/application-metier-exemples-pme': 'billet', '/formations/claude': 'formation', '/implantations/toulouse': 'implantation',
+  '/blog/claude-design-standalone-fermeture-14-decembre-2026': 'actualite-court', '/blog/gemini-agent-minis-workspace-pme': 'actualite-long', '/blog/claude-duet-ou-claude-cowork': 'billet-court', '/blog/ai-act-pme-utilisatrice-ia': 'billet-long',
+  '/ressources/comparatifs/formateur-ia-organisme-freelance-agence': 'comparatif-court', '/ressources/comparatifs/claude-duet-vs-chatgpt-dots': 'comparatif-long', '/ressources/guides/claude-desktop': 'guide-court', '/ressources/guides/claude-pme': 'guide-long',
+  '/cas-clients/sprinkable-airess': 'cas-client-sprinkable', '/bienvenue/livre-blanc': 'remerciement-ressource', '/bienvenue/newsletter': 'remerciement-lettre' };
 
 const ouvertureCommune = Object.assign((m) => ouverturePapier(m), { h: ouverturePapier.h });
 const PHOTO = '/_blob/bc7dd80439284e33239c66b0a9e32f48', AVATAR = '/_blob/783a37e1c787f91a04c42ed89d31bd62';
@@ -139,11 +174,33 @@ const traits = (html) => {
 // L'ouverture d'un cas client montre le site livré : une vue pour l'ordinateur, une pour le téléphone. Ce sont les seules images du premier écran du
 // nouveau design ; le site les précharge, chacune pour son écran (src/integrations/responsive-images.mjs)
 const TETES = [['cc-im cc-bd', '(min-width:901px)'], ['cc-im cc-bm', '(max-width:900px)'], ['cc-im cc-seul', 'all']];
-const enTete = (corps) => TETES.reduce((c, [classe, media]) => c.replace(`<img class="${classe}"`, `<img data-tete="${media}" class="${classe}"`), corps);
+// Une capture de page entière ne montre que son début dans l'ouverture : la première image du téléphone prend sa version courte, la suite de la page garde la longue
+const COURTES = [[/(src="\/images\/papier\/amploi-telephone)(-24-12\.webp" alt="[^"]*" width="390" height=")4846"/, (_, a, b) => `${a}-haut${b}975"`]];
+// Une vue unique (cc-seul) n'est l'ouverture que si la page n'a pas les deux autres : plus bas, elle ne se précharge pas
+const enTete = (corps) => COURTES.reduce((c, [longue, courte]) => c.replace(longue, courte), TETES.filter(([c]) => c !== 'cc-im cc-seul' || !corps.includes('class="cc-im cc-bd"')).reduce((c, [classe, media]) => c.replace(`<img class="${classe}"`, `<img data-tete="${media}" class="${classe}"`), corps));
+// Un dessin posé deux fois porte deux fois les mêmes identifiants : le second prend les siens, et ses propres renvois le suivent
+const idsSeuls = (html) => {
+  const vus = new Set(), pile = []; let fin = 0, sortie = '';
+  const fixe = (dessin) => {
+    const faits = new Set(), svg = dessin.replace(/<(clipPath|linearGradient|radialGradient|pattern|mask|filter) id="[^"]+"[^>]*>[\s\S]*?<\/\1>/g, (x) => (faits.has(x) ? '' : (faits.add(x), x))); // la même découpe, donnée deux fois dans un dessin
+    const ids = [...new Set([...svg.matchAll(/\sid="([^"]+)"/g)].map(([, x]) => x))], doubles = new Map();
+    for (const x of ids) { if (vus.has(x)) { let n = 2; while (vus.has(`${x}-${n}`)) n += 1; doubles.set(x, `${x}-${n}`); vus.add(`${x}-${n}`); } vus.add(x); }
+    if (!doubles.size) return svg;
+    const nom = (x) => doubles.get(x) || x;
+    return svg.replace(/(\sid=")([^"]+)(")/g, (_, a, x, b) => a + nom(x) + b).replace(/(url\(#)([^)]+)(\))/g, (_, a, x, b) => a + nom(x) + b)
+      .replace(/(\s(?:xlink:)?href="#)([^"]+)(")/g, (_, a, x, b) => a + nom(x) + b).replace(/(\saria-(?:labelledby|describedby)=")([^"]+)(")/g, (_, a, x, b) => a + x.split(' ').map(nom).join(' ') + b);
+  };
+  for (const m of html.matchAll(/<(\/?)svg\b[^>]*>/g)) {
+    if (!m[1]) { if (!m[0].endsWith('/>')) pile.push(m.index); continue; }
+    const debut = pile.pop(); if (pile.length) continue;
+    const bout = m.index + m[0].length; sortie += html.slice(fin, debut) + fixe(html.slice(debut, bout)); fin = bout;
+  }
+  return sortie + html.slice(fin);
+};
 // enPage : ce que le site change à une page assemblée. Une page qui a déjà son <main> garde le sien
 export const enPage = ({ titre, css, corps, script }) => {
   const sien = /<main\b/.test(corps);
-  return { titre, css: `${image(sien ? css.join('\n') : cssMain(css.join('\n')))}.uni{white-space:nowrap}`, corps: enTete(traits(lien(image(sien ? corps : corpsMain(corps))))), script };
+  return { titre, css: `${image(sien ? css.join('\n') : cssMain(css.join('\n')))}.uni{white-space:nowrap}`, corps: idsSeuls(enTete(traits(lien(image(sien ? corps : corpsMain(corps)))))), script };
 };
 
 const FIN_D_ARTICLE = (await lire('billet-ressources')).sections.find((s) => s.id === 'cloture');
@@ -195,7 +252,9 @@ function scene(modele, M) {
 }
 
 // slugDe : la ressource que demande un formulaire. Sur la page d'un outil, l'outil ; dans un article, celle du milieu ; sinon celle de sa section
-const slugDe = ({ page, sections }) => (id) => (id === 'f-ressource' && page.ressource)
+// les articles dessinés pour leur adresse nomment leur document dans l'identifiant du formulaire
+const ENVOIS = { 'grille-envoi': 'grille-cadrage-agent-ia', 'charte-envoi': 'charte-ia-entreprise', 'guide-envoi': 'guide-achat-claude-pme' };
+const slugDe = ({ page, sections }) => (id) => (id === 'f-ressource' && page.ressource) || ENVOIS[id]
   || sections.find((s) => s.bloc === 'ressource' && s.slug && `f-${s.id}` === id)?.slug || page.slug;
 
 // une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro.
@@ -216,18 +275,38 @@ export function rend(nom, contenu, donnees, { ressources = {}, relance = false, 
 
 // Le module d'une page unique ne s'exécute qu'une fois : ce qu'il rend est gardé
 const gardees = new Map();
-export function rendUnique(nom, { ressources = {}, relance = false } = {}) {
+// Une page dessinée affiche ses vraies dates, pas celles du jour de sa maquette : dans sa tête, et dans la ligne qui la signe
+const JOUR = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+function dateVraie(texte, dates) {
+  for (const k of ['publie', 'maj']) if (texte.page[k] && dates[k]) texte.page[k] = dates[k];
+  if (!dates.maj) return;
+  const jour = JOUR.format(new Date(`${dates.maj}T00:00:00Z`)).replace(/^1 /, '1er ');
+  const parcourt = (o) => { for (const [k, v] of Object.entries(o)) if (typeof v === 'string') { if (k === 'maj' || k === 'signe') o[k] = v.replace(/(mise? à jour le )\d{1,2}(?:er)? \p{L}+ \d{4}/iu, `$1${jour}`); } else if (v && typeof v === 'object') parcourt(v); };
+  parcourt(texte.sections);
+}
+
+// Les questions d'une page dessinée, sous la forme que lisent les données structurées (src/lib/papier.ts)
+const enQuestions = (sections) => sections.map((s) => (!s.bloc && Array.isArray(s.questions) && s.questions.every((x) => x.q && x.r) ? { ...s, bloc: 'questions', liste: s.questions.map(({ q, r }) => ({ q, r: [r].flat().join(' ') })) } : s));
+
+export function rendUnique(nom, { ressources = {}, relance = false, dates = {} } = {}) {
   if (!UNIQUES[nom]) return Promise.reject(new Error(`page unique inconnue : ${nom}`));
   return aLaSuite(async () => {
     if (!gardees.has(nom)) {
-      poseRelance(relance); const { default: texte } = await import(`./textes/${nom}.mjs`); let recue;
+      // un seul texte pour les quatre remerciements
+      poseRelance(relance); const { default: texte } = await import(`./textes/${nom.startsWith('remerciement') ? 'remerciement' : nom}.mjs`); let recue;
+      dateVraie(texte, dates);
       versLeSite((x) => { recue = x; });
       try { const module = await UNIQUES[nom](); recue ??= await module.auSite?.(); } finally { versLeSite(null); } // l'accueil a sa propre feuille : son module rend la page lui-même
       if (!recue) throw new Error(`${nom} : la maquette n'a rien rendu`);
       if (recue.absents.length) throw new Error(`${nom} : texte perdu au montage : ${recue.absents[0].join(' : ').slice(0, 200)}`);
-      gardees.set(nom, { page: recue.page, contenu: { page: { ...texte.page }, sections: recue.contenu?.sections || texte.sections } });
+      // la page dit-elle déjà, dans une de ses parties, quand elle a été mise à jour ?
+      const lu = recue.page.corps.replace(/<svg[\s\S]*?<\/svg>|<[^>]+>/g, '').replace(/&nbsp;/g, ' '), signee = texte.sections.some((s) => [s.maj, s.signe].some((x) => { const m = /mise? à jour le \S+ \S+ \d{4}/i.exec(x || ''); return m && lu.includes(m[0]); }));
+      gardees.set(nom, { signee, page: recue.page, contenu: { page: { ...texte.page }, sections: enQuestions(recue.contenu?.sections || texte.sections) } });
     }
-    const { page, contenu } = gardees.get(nom);
-    return { contenu, page: { ...enPage(branche(navigation(page, contenu.page.route), { slugDe: slugDe(contenu), ressources, relance })), aVoir: [] } };
+    const { page, contenu, signee } = gardees.get(nom);
+    const assemblee = navigation(page, contenu.page.route);
+    // la ressource au milieu d'un article dessiné se demande sur place, comme dans les autres articles
+    if (contenu.page.ressource) assemblee.corps = demande(assemblee.corps, { slug: contenu.page.ressource, ressources });
+    return { contenu, signee, page: { ...enPage(branche(assemblee, { slugDe: slugDe(contenu), ressources, relance })), aVoir: [] } };
   });
 }

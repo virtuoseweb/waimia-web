@@ -3,11 +3,11 @@
   "title_fr": "Intégration Mistral AI aux outils métier · Waimia",
   "seoTitle_fr": "Agence d'intégration Mistral AI : modèle européen pour PME",
   "title_en": "Mistral AI integration with business tools · Waimia",
-  "description_fr": "Intégration de Mistral AI à vos outils métier : quand un modèle européen ou auto-hébergé est le bon choix, quand Claude convient mieux. Cadrage à {{prix.sprint}} € HT.",
+  "description_fr": "Intégration de Mistral AI à vos outils métier : quand un modèle européen ou auto-hébergé est le bon choix, quand Claude suffit. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Mistral AI integration with your business tools: when a European or self-hosted model is the right choice, when Claude fits better. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "integration-mistral-ai",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "tags": [
     "integration-mistral-ai",
@@ -34,13 +34,23 @@
       "url": "https://help.mistral.ai/en/articles/347617",
       "type": "enterprise",
       "publishedAt": "2026-08-31"
+    },
+    {
+      "name": "Mistral AI, documentation de Vibe en français, lue le 25 décembre 2026",
+      "url": "https://docs.mistral.ai/fr/vibe",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, Learn (vidéos et ateliers, en anglais), lu le 25 décembre 2026",
+      "url": "https://learn.mistral.ai/",
+      "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
     "serviceType": "Intégration de modèles Mistral AI aux outils métier pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -60,12 +70,12 @@
       "a": "Le prix est celui du devis, dès {{prix.pilote}} € HT, et dépend du nombre d'outils à connecter ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. S'ajoute l'usage du modèle, refacturé au coût réel, sans marge, ou le coût de vos machines si le modèle est auto-hébergé : nous l'estimons sur vos volumes avant de choisir."
     },
     {
-      "q": "Faut-il auto-héberger un modèle ?",
-      "a": "Rarement pour une PME. L'auto-hébergement garde les données chez vous mais vous confie l'exploitation : machines, mises à jour, supervision, sécurité. Il se justifie quand une règle interdit que les données partent, ou à très gros volume stable. Sinon, un service hébergé sous un bon contrat coûte moins de temps."
-    },
-    {
       "q": "Peut-on changer de modèle plus tard ?",
       "a": "Oui, si le projet a été construit pour. On garde les consignes et les jeux de test dans vos fichiers, on branche les outils par un standard ouvert quand il existe, et on évite de dépendre d'une fonction propre à un seul éditeur quand une fonction commune suffit. Rejouer le test sur un autre modèle prend alors quelques heures."
+    },
+    {
+      "q": "Où apprendre à utiliser Mistral ?",
+      "a": "Chez Mistral AI d'abord. La documentation de Vibe, l'assistant qui s'appelait Le Chat, existe en français et commence par une première tâche. Son site Learn publie des vidéos et des ateliers en anglais, plutôt pour les développeurs. Pour toute une équipe, partez plutôt de vos propres dossiers : chacun choisit une tâche, et vous comparez les résultats au bout d'une semaine."
     },
     {
       "q": "Avez-vous des réalisations publiées sur Mistral AI ?",
@@ -156,8 +166,8 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, à prix fixe",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "le projet, sur devis ; cadrage facultatif à {{prix.sprint}} € HT",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
@@ -186,7 +196,7 @@
       "background": "paper",
       "kicker_fr": "§ En quoi consiste l'intégration de Mistral AI ?",
       "kicker_en": "§ What does Mistral AI integration involve?",
-      "statement_fr": "L'<i class=\"acc\">intégration de Mistral AI</i> branche un modèle de cet éditeur français à vos outils métier, par son API ou hébergé chez vous, avec les consignes écrites, les droits limités et le journal d'un agent classique. Le modèle se choisit sur des critères écrits : où tournent vos données, ce que dit le contrat, la qualité sur votre tâche, le coût d'usage, la possibilité de changer.",
+      "statement_fr": "Intégrer Mistral AI, c'est brancher un modèle français à vos logiciels, par son service en ligne ou sur votre propre serveur. Ce choix se défend quand un client exige un éditeur européen, ou quand vos données ne doivent pas sortir de chez vous. Waimia le compare d'abord à Claude sur vos documents, puis le branche, dès {{prix.pilote}} € HT, sur devis.",
       "statement_en": "<i class=\"acc\">Mistral AI integration</i> means connecting a model from this French vendor to your business tools, through its API or by hosting it yourself, with the written instructions, limited rights and log of any agent. The model is chosen on written criteria: where your data runs, what the contract says, quality on your task, running cost, the ability to switch.",
       "pills": [
         {
@@ -237,8 +247,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que recouvre « intégrer Mistral AI »</h2>\n<p>Mistral AI est un éditeur français de modèles de langage, constitué à Paris, comme le précise sa <a href=\"https://legal.mistral.ai/terms/privacy-policy\" rel=\"noopener\" target=\"_blank\">politique de confidentialité</a> (en vigueur au 27 juillet 2026). L'intégrer à vos outils, c'est faire ce que nous faisons avec n'importe quel modèle, Claude compris (notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> en détaille la méthode) : le brancher à vos logiciels, avec des consignes écrites, des droits limités et un journal. Deux voies, aux conséquences différentes sur vos données. Le service hébergé par l'éditeur, appelé par son API. Ou un modèle publié en téléchargement, que vous faites tourner sur votre infrastructure ou chez l'hébergeur de votre choix, sous la licence du modèle : elle se lit modèle par modèle avant tout usage en entreprise.</p>\n<h2>Ce qu'« européen » ne garantit pas</h2>\n<p>Un éditeur français n'est pas, par lui-même, une réponse à « où sont mes données et que deviennent-elles ». Selon l'<a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener\" target=\"_blank\">addendum de traitement des données</a> de l'éditeur, en vigueur au 27 juillet 2026, Mistral y agit comme sous-traitant pour vos données personnelles. Il est autorisé à s'en servir pour entraîner ses modèles, sauf si le client a exercé son refus ; les retours par pouce haut ou bas et les échanges associés servent à l'entraînement.</p>\n<p>L'addendum permet aussi les transferts vers des pays hors Espace économique européen, sous garanties ou clauses types. La liste des sous-traitants est publiée sur le Trust Center de Mistral, et le <a href=\"https://help.mistral.ai/en/articles/347617\" rel=\"noopener\" target=\"_blank\">centre d'aide</a> précise que le réglage par défaut dépend de l'offre.</p>\n<p>Rien de cela n'est rédhibitoire : c'est un contrat à lire et des réglages à vérifier, comme chez n'importe quel éditeur. Mais « européen » ne se présume pas en garantie. Avant de choisir, nous écrivons ce que vous exigez (éditeur, lieu de traitement, absence d'entraînement) et nous vérifions chaque point dans le contrat. Le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a> donne la méthode (registre, analyse d'impact, données à ne pas envoyer) ; elle vaut quel que soit le modèle. Le <a href=\"/blog/ai-act-pme-utilisatrice-ia\">calendrier de l'AI Act</a> dit ce qui s'applique à une PME qui utilise l'IA.</p>\n<h2>L'auto-hébergement : le coût caché</h2>\n<p>Un modèle qui tourne chez vous garde les données chez vous, et vous en confie l'exploitation : machines, mises à jour, supervision, sécurité, et quelqu'un qui sait le faire. Pour une PME sans équipe technique, c'est souvent plus de temps que l'API d'un éditeur sous un bon contrat. L'auto-hébergement se justifie quand une règle interdit que les données partent, ou quand un très gros volume stable amortit l'infrastructure.</p>\n<h2>Avec quels outils</h2>\n<p>Le modèle est appelé par l'API de l'éditeur ou par votre propre serveur, depuis un workflow <a href=\"/services/automatisation-n8n\">n8n</a> ou du code. Le standard MCP, qui sert à brancher vos outils, dépend du modèle et du client visés : nous le vérifions avant de promettre un connecteur, et nous prévoyons sinon une intégration par API.</p>\n<h2>Combien de temps</h2>\n<p>Le temps part dans la comparaison sur vos documents, pas dans la connexion. Si le test justifie Mistral AI, un premier cas d'usage peut se brancher pendant le sprint de cadrage, qui est facultatif ; les autres se chiffrent avec vous avant de démarrer.</p>\n<h2>Ce qui casse en premier</h2>\n<ul>\n<li>La qualité sur votre domaine ou votre langue de travail : elle se mesure, elle ne se suppose pas.</li>\n<li>Le changement de version : un modèle qui se comporte autrement se repère en rejouant le jeu de test.</li>\n<li>La dépendance à une fonction propriétaire : nous préférons les fonctions communes.</li>\n<li>Le modèle auto-hébergé que plus personne ne met à jour.</li>\n</ul>\n<p>Nous déployons Claude par défaut (voir l'<a href=\"/services/integration-claude\">intégration de Claude</a>), et l'intégration de Mistral AI suit la même méthode, dans le cadre des <a href=\"/services/agents-ia\">agents IA</a>. Le comparatif <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI ou Claude</a> chiffre les prix et les réglages de données critère par critère. Pour trancher sur votre cas, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>What \"integrating Mistral AI\" covers</h2>\n<p>Mistral AI is a French vendor of language models, incorporated in Paris (its <a href=\"https://legal.mistral.ai/terms/privacy-policy\" rel=\"noopener\" target=\"_blank\">privacy policy</a>, effective 27 July 2026, says so). Integrating it with your tools means doing what we do with any model: connecting it to your software, with written instructions, limited rights and a log. Two routes, with different consequences for your data. The vendor-hosted service, called through its API. Or a model published for download, which you run on your infrastructure or with a provider of your choice, under the model's licence: read it model by model before any business use.</p>\n<h2>What \"European\" does not guarantee</h2>\n<p>A French vendor is not, in itself, an answer to \"where is my data and what becomes of it\". What we read on 12 October 2026 in the vendor's <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener\" target=\"_blank\">data processing addendum</a>, effective 27 July 2026, comes down to this. Mistral acts there as a processor for your personal data. It is authorised to use it to train its models unless the customer has opted out. Thumbs-up or thumbs-down feedback and the associated exchanges are used for training.</p>\n<p>The addendum also allows transfers to countries outside the EEA, under safeguards or standard clauses. The sub-processor list is published on Mistral's Trust Center. Mistral's <a href=\"https://help.mistral.ai/en/articles/347617\" rel=\"noopener\" target=\"_blank\">help centre</a>, dated 31 August 2026, states that the default setting depends on the plan.</p>\n<p>None of this is a deal-breaker: it is a contract to read and settings to check, as with any vendor. But \"European\" must not be presumed to be a guarantee. Before choosing, we write down what you require (vendor, place of processing, no training) and check each point in the contract. The guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> gives the method (register, impact assessment, data not to send); it applies whatever the model. The <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act calendar</a> says what applies to an SMB that uses AI.</p>\n<h2>Self-hosting: the hidden cost</h2>\n<p>A model you run at home keeps data at home. It also hands you its operation: machines, updates, monitoring, security, and someone who knows how. For an SMB with no technical team, that is often more time than a vendor's API under a good contract. It is justified when a rule forbids data from leaving, or when a very high, steady volume pays for the infrastructure.</p>\n<h2>With which tools</h2>\n<p>The model is called through the vendor's API or your own server, from an <a href=\"/services/automatisation-n8n\">n8n</a> workflow or code. Whether the MCP standard can connect your tools depends on the model and client targeted: we check before promising a connector, and plan an API integration otherwise.</p>\n<h2>How long</h2>\n<p>Time goes into the comparison on your documents, not into the connection. If the test justifies Mistral AI, a first use case can be connected during the scoping sprint, which is optional; the others are priced with you before we start.</p>\n<h2>What can go wrong</h2>\n<p>Lower quality in your domain or working language: it is measured, not assumed. A model that changes version and behaves differently: the test set is replayed. A dependency on one proprietary feature: we prefer common ones. And a self-hosted model nobody updates any more.</p>\n<p>This page is a variation of <a href=\"/services/integration-claude\">Claude integration</a>, our default tooling, and of the general framework of <a href=\"/services/agents-ia\">AI agents</a>. If your goal is to fill and qualify a sales pipeline, the model matters less than the <a href=\"/services/systeme-acquisition\">acquisition system</a> around it. The <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI or Claude comparison</a> sets out prices and data settings criterion by criterion. To settle your case, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Ce que recouvre « intégrer Mistral AI »</h2>\n<p>Mistral AI est un éditeur français de modèles de langage, constitué à Paris, comme le précise sa <a href=\"https://legal.mistral.ai/terms/privacy-policy\" rel=\"noopener\" target=\"_blank\">politique de confidentialité</a> (en vigueur au 27 juillet 2026). L'intégrer à vos outils, c'est faire ce que nous faisons avec n'importe quel modèle, Claude compris (notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> en détaille la méthode) : le brancher à vos logiciels, avec des consignes écrites, des droits limités et un journal. Deux voies, aux conséquences différentes sur vos données. Le service hébergé par l'éditeur, appelé par son API. Ou un modèle publié en téléchargement, que vous faites tourner sur votre infrastructure ou chez l'hébergeur de votre choix, sous la licence du modèle : elle se lit modèle par modèle avant tout usage en entreprise.</p>\n<h2>Ce qu'« européen » ne garantit pas</h2>\n<p>Un éditeur français n'est pas, par lui-même, une réponse à « où sont mes données et que deviennent-elles ». Selon l'<a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener\" target=\"_blank\">addendum de traitement des données</a> de l'éditeur, en vigueur au 27 juillet 2026, Mistral y agit comme sous-traitant pour vos données personnelles. Il est autorisé à s'en servir pour entraîner ses modèles, sauf si le client a exercé son refus ; les retours par pouce haut ou bas et les échanges associés servent à l'entraînement.</p>\n<p>L'addendum permet aussi les transferts vers des pays hors Espace économique européen, sous garanties ou clauses types. La liste des sous-traitants est publiée sur le Trust Center de Mistral, et le <a href=\"https://help.mistral.ai/en/articles/347617\" rel=\"noopener\" target=\"_blank\">centre d'aide</a> précise que le réglage par défaut dépend de l'offre.</p>\n<p>Rien de cela n'est rédhibitoire : c'est un contrat à lire et des réglages à vérifier, comme chez n'importe quel éditeur. Mais « européen » ne se présume pas en garantie. Avant de choisir, nous écrivons ce que vous exigez (éditeur, lieu de traitement, absence d'entraînement) et nous vérifions chaque point dans le contrat. Le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a> donne la méthode (registre, analyse d'impact, données à ne pas envoyer) ; elle vaut quel que soit le modèle.</p>\n<h2>L'auto-hébergement : le coût caché</h2>\n<p>Un modèle qui tourne chez vous garde les données chez vous, et vous en confie l'exploitation : machines, mises à jour, supervision, sécurité, et quelqu'un qui sait le faire. Pour une PME sans équipe technique, c'est souvent plus de temps que l'API d'un éditeur sous un bon contrat. L'auto-hébergement se justifie quand une règle interdit que les données partent, ou quand un très gros volume stable amortit l'infrastructure.</p>\n<h2>Avec quels outils</h2>\n<p>Le modèle est appelé par l'API de l'éditeur ou par votre propre serveur, depuis un workflow <a href=\"/services/automatisation-n8n\">n8n</a> ou du code. Le standard MCP, qui sert à brancher vos outils, dépend du modèle et du client visés : nous le vérifions avant de promettre un connecteur, et nous prévoyons sinon une intégration par API.</p>\n<h2>Combien de temps</h2>\n<p>Le temps part dans la comparaison sur vos documents, pas dans la connexion. Si le test justifie Mistral AI, un premier cas d'usage peut se brancher pendant le sprint de cadrage, qui est facultatif ; les autres se chiffrent avec vous avant de démarrer.</p>\n<h2>Ce qui casse en premier</h2>\n<ul>\n<li>La qualité sur votre domaine ou votre langue de travail : elle se mesure, elle ne se suppose pas.</li>\n<li>Le changement de version : un modèle qui se comporte autrement se repère en rejouant le jeu de test.</li>\n<li>La dépendance à une fonction propriétaire : nous préférons les fonctions communes.</li>\n<li>Le modèle auto-hébergé que plus personne ne met à jour.</li>\n</ul>\n<p>Nous déployons Claude par défaut (voir l'<a href=\"/services/integration-claude\">intégration de Claude</a>), et l'intégration de Mistral AI suit la même méthode, dans le cadre des <a href=\"/services/agents-ia\">agents IA</a>. Le comparatif <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI ou Claude</a> chiffre les prix et les réglages de données critère par critère. Pour trancher sur votre cas, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2>What \"integrating Mistral AI\" covers</h2>\n<p>Mistral AI is a French vendor of language models, incorporated in Paris (its <a href=\"https://legal.mistral.ai/terms/privacy-policy\" rel=\"noopener\" target=\"_blank\">privacy policy</a>, effective 27 July 2026, says so). Integrating it with your tools means doing what we do with any model: connecting it to your software, with written instructions, limited rights and a log. Two routes, with different consequences for your data. The vendor-hosted service, called through its API. Or a model published for download, which you run on your infrastructure or with a provider of your choice, under the model's licence: read it model by model before any business use.</p>\n<h2>What \"European\" does not guarantee</h2>\n<p>A French vendor is not, in itself, an answer to \"where is my data and what becomes of it\". What we read on 12 October 2026 in the vendor's <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener\" target=\"_blank\">data processing addendum</a>, effective 27 July 2026, comes down to this. Mistral acts there as a processor for your personal data. It is authorised to use it to train its models unless the customer has opted out. Thumbs-up or thumbs-down feedback and the associated exchanges are used for training.</p>\n<p>The addendum also allows transfers to countries outside the EEA, under safeguards or standard clauses. The sub-processor list is published on Mistral's Trust Center. Mistral's <a href=\"https://help.mistral.ai/en/articles/347617\" rel=\"noopener\" target=\"_blank\">help centre</a>, dated 31 August 2026, states that the default setting depends on the plan.</p>\n<p>None of this is a deal-breaker: it is a contract to read and settings to check, as with any vendor. But \"European\" must not be presumed to be a guarantee. Before choosing, we write down what you require (vendor, place of processing, no training) and check each point in the contract. The guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> gives the method (register, impact assessment, data not to send); it applies whatever the model. The <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act calendar</a> says what applies to an SMB that uses AI.</p>\n<h2>Self-hosting: the hidden cost</h2>\n<p>A model you run at home keeps data at home. It also hands you its operation: machines, updates, monitoring, security, and someone who knows how. For an SMB with no technical team, that is often more time than a vendor's API under a good contract. It is justified when a rule forbids data from leaving, or when a very high, steady volume pays for the infrastructure.</p>\n<h2>With which tools</h2>\n<p>The model is called through the vendor's API or your own server, from an <a href=\"/services/automatisation-n8n\">n8n</a> workflow or code. Whether the MCP standard can connect your tools depends on the model and client targeted: we check before promising a connector, and plan an API integration otherwise.</p>\n<h2>How long</h2>\n<p>Time goes into the comparison on your documents, not into the connection. If the test justifies Mistral AI, a first use case can be connected during the scoping sprint, which is optional; the others are priced with you before we start.</p>\n<h2>What can go wrong</h2>\n<p>Lower quality in your domain or working language: it is measured, not assumed. A model that changes version and behaves differently: the test set is replayed. A dependency on one proprietary feature: we prefer common ones. And a self-hosted model nobody updates any more.</p>\n<p>This page is a variation of <a href=\"/services/integration-claude\">Claude integration</a>, our default tooling, and of the general framework of <a href=\"/services/agents-ia\">AI agents</a>. If your goal is to fill and qualify a sales pipeline, the model matters less than the <a href=\"/services/ia-marketing\">acquisition system</a> around it. The <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI or Claude comparison</a> sets out prices and data settings criterion by criterion. To settle your case, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -524,9 +534,35 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix d'une intégration de Mistral AI",
       "h2_en": "Price of a Mistral AI integration",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit ; le projet se chiffre sur devis. Vous gardez consignes, accès et documentation.",
+      "lede_fr": "Le projet se chiffre sur devis, une fois votre exigence comprise. Si le périmètre reste flou, un cadrage facultatif l'écrit d'abord. Vous gardez consignes, accès et documentation.",
       "lede_en": "If the choice is still open, a fixed-price scoping sprint settles it: your requirement written down, the contract read, a comparative test on your documents and a decision note. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep your instructions, your access and the documentation.",
       "tiers": [
+        {
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
+            "Nouveaux cas d'usage ajoutés sur preuve",
+            "Vous gardez consignes, accès et documentation"
+          ],
+          "features_en": [
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
+            "New use cases added on proof",
+            "You keep instructions, access and documentation"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=integration-mistral-ai&intent=suite",
+            "variant": "primary"
+          },
+          "featured": true
+        },
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
@@ -549,32 +585,6 @@
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Projet sur devis",
-          "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Réalisé par sprints, au prix du devis",
-            "Nouveaux cas d'usage ajoutés sur preuve",
-            "Vous gardez consignes, accès et documentation"
-          ],
-          "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Run in sprints, at the price on the quote",
-            "New use cases added on proof",
-            "You keep instructions, access and documentation"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=integration-mistral-ai&intent=suite",
             "variant": "ghost"
           }
         }
@@ -630,16 +640,16 @@
           "a_en": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT, and depends on the number of tools to connect; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Add model usage, passed on at actual cost with no margin, or the cost of your machines if the model is self-hosted: we estimate it on your volumes before choosing."
         },
         {
-          "q_fr": "Faut-il auto-héberger un modèle ?",
-          "a_fr": "Rarement pour une PME. L'auto-hébergement garde les données chez vous mais vous confie l'exploitation : machines, mises à jour, supervision, sécurité. Il se justifie quand une règle interdit que les données partent, ou à très gros volume stable. Sinon, un service hébergé sous un bon contrat coûte moins de temps.",
-          "q_en": "Should you self-host a model?",
-          "a_en": "Rarely for an SMB. Self-hosting keeps data with you but hands you the operation: machines, updates, monitoring, security. It is justified when a rule forbids data leaving, or at very high, steady volume. Otherwise, a hosted service under a good contract costs less time."
-        },
-        {
           "q_fr": "Peut-on changer de modèle plus tard ?",
           "a_fr": "Oui, si le projet a été construit pour. On garde les consignes et les jeux de test dans vos fichiers, on branche les outils par un standard ouvert quand il existe, et on évite de dépendre d'une fonction propre à un seul éditeur quand une fonction commune suffit. Rejouer le test sur un autre modèle prend alors quelques heures.",
           "q_en": "Can you switch model later?",
           "a_en": "Yes, if the project was built for it. We keep instructions and test sets in your own files, connect tools through an open standard where one exists, and avoid depending on a feature specific to one vendor when a common one is enough. Re-running the test on another model then takes a few hours."
+        },
+        {
+          "q_fr": "Où apprendre à utiliser Mistral ?",
+          "q_en": "Où apprendre à utiliser Mistral ?",
+          "a_fr": "Chez Mistral AI d'abord. La documentation de Vibe, l'assistant qui s'appelait Le Chat, existe en français et commence par une première tâche. Son site Learn publie des vidéos et des ateliers en anglais, plutôt pour les développeurs. Pour toute une équipe, partez plutôt de vos propres dossiers : chacun choisit une tâche, et vous comparez les résultats au bout d'une semaine.",
+          "a_en": "Chez Mistral AI d'abord. La documentation de Vibe, l'assistant qui s'appelait Le Chat, existe en français et commence par une première tâche. Son site Learn publie des vidéos et des ateliers en anglais, plutôt pour les développeurs. Pour toute une équipe, partez plutôt de vos propres dossiers : chacun choisit une tâche, et vous comparez les résultats au bout d'une semaine."
         },
         {
           "q_fr": "Avez-vous des réalisations publiées sur Mistral AI ?",

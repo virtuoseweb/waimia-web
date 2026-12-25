@@ -8,7 +8,7 @@ const urls = [
   '/ressources/comparatifs/claude-vs-chatgpt-pme',
   '/ressources/comparatifs/geo-vs-seo',
   '/ressources/comparatifs/site-web-intelligent-vs-wordpress',
-  '/ressources/comparatifs/claude-code-vs-cursor',
+  '/ressources/comparatifs/claude-code-vs-codex-vs-vibe',
   '/ressources/guides/claude-pme',
   '/demonstrations/site-web-intelligent',
   '/demonstrations/integration-claude',

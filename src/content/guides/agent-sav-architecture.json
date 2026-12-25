@@ -7,7 +7,7 @@
   "description_en": "Architecture of an AI customer service agent: channels, knowledge base, tools, human escalation, safeguards and measures, step by step.",
   "slug": "agent-sav-architecture",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "cluster": "agents",
@@ -63,28 +63,13 @@
       "type": "enterprise"
     },
     {
-      "name": "Meta, WhatsApp Business Platform : guide de démarrage",
-      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started",
-      "type": "enterprise"
-    },
-    {
       "name": "WhatsApp Business, politique de messagerie",
       "url": "https://whatsappbusiness.com/fr/policy/",
       "type": "enterprise"
     },
     {
-      "name": "Meta, WhatsApp Business Platform : obtenir le consentement",
-      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in",
-      "type": "enterprise"
-    },
-    {
       "name": "Meta, WhatsApp Business Platform : envoyer des messages",
       "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages",
-      "type": "enterprise"
-    },
-    {
-      "name": "Meta, WhatsApp Business Platform : modèles de message",
-      "url": "https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview",
       "type": "enterprise"
     },
     {
@@ -103,18 +88,8 @@
       "type": "enterprise"
     },
     {
-      "name": "HubSpot, base de connaissance : déployer le customer agent",
-      "url": "https://knowledge.hubspot.com/customer-agent/deploy-the-customer-agent-to-channels",
-      "type": "enterprise"
-    },
-    {
-      "name": "HubSpot, tarifs de Service Hub",
-      "url": "https://www.hubspot.com/pricing/service",
-      "type": "enterprise"
-    },
-    {
-      "name": "HubSpot, catalogue des produits et services",
-      "url": "https://legal.hubspot.com/hubspot-product-and-services-catalog",
+      "name": "Intercom, aide : résultats de Fin AI Agent (résolution confirmée ou supposée après 48 h), lu le 25 décembre 2026",
+      "url": "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes",
       "type": "enterprise"
     }
   ],
@@ -124,31 +99,27 @@
   "faq_fr": [
     {
       "q": "Qu'est-ce qu'un agent IA de service client ?",
-      "a": "C'est un logiciel qui lit les demandes de vos clients en langage libre, répond depuis votre base de connaissance, appelle des outils (suivi de commande, création de ticket) et passe la main à un humain selon une règle écrite. Il garde un journal de chaque échange. Il se distingue d'un chatbot à règles, qui suit un arbre de choix écrit à l'avance, et il exige un périmètre étroit et des garde-fous."
-    },
-    {
-      "q": "Comment éviter qu'un chatbot de service client invente une réponse ?",
-      "a": "En le faisant répondre depuis vos sources seules, en l'autorisant à dire « je ne sais pas » et à transmettre, en lui faisant citer le passage qui appuie sa réponse, et en relisant chaque semaine un échantillon de conversations. Selon la documentation d'Anthropic, ces techniques réduisent les inventions sans les éliminer : les informations critiques se valident."
-    },
-    {
-      "q": "Quand un agent doit-il passer la main à un humain ?",
-      "a": "Quand le client le demande, quand le sujet sort du périmètre écrit, quand aucune source de la base ne répond, et quand le ton monte ou que la demande se répète. Le passage de main emporte l'historique et les actions déjà faites pour que le client ne répète rien. Ces quatre déclencheurs sont ceux de Waimia : adaptez-les à votre activité."
+      "a": "Un logiciel qui lit les demandes de vos clients en langage libre, répond depuis votre base de connaissance, consulte vos outils et passe la main à une personne selon une règle écrite. Un chatbot à règles, lui, suit un arbre de choix prévu d'avance."
     },
     {
       "q": "Faut-il dire au client qu'il parle à une IA ?",
-      "a": "Oui. L'article 50 du règlement européen sur l'IA prévoit que les systèmes destinés à interagir directement avec des personnes les informent qu'elles échangent avec une IA, sauf si c'est évident, et la règle générale du règlement s'applique depuis le 2 août 2026. Dites-le dès le premier message. Pour savoir qui est visé, voyez le guide AI Act."
+      "a": "Oui, dès le premier message. L'article 50 du règlement européen sur l'IA demande que les personnes sachent qu'elles échangent avec une IA, sauf si c'est évident. La règle s'applique depuis le 2 août 2026."
     },
     {
-      "q": "Comment mesurer le taux de résolution d'un agent IA ?",
-      "a": "Écrivez d'abord la définition : une conversation est résolue si le client confirme, ou ne revient pas sur le même sujet dans un délai que vous fixez, sans passage par un humain. Divisez les conversations résolues par les conversations entrantes, sur le journal, et relisez un échantillon à la main. Deux éditeurs ne comptent pas la résolution de la même façon : ne comparez pas leurs taux."
+      "q": "Un agent IA peut-il rembourser un client ?",
+      "a": "Il prépare, votre équipe décide. L'agent réunit la commande, votre politique de retour et le message du client, puis propose une réponse. Le remboursement, le geste commercial et le litige restent faits par une personne, parce qu'ils engagent l'entreprise."
     },
     {
       "q": "Un chatbot de service client est-il fait pour une petite entreprise ?",
-      "a": "Oui si vos demandes sont répétitives et si quelqu'un relit les conversations chaque semaine. Non si chaque demande est un cas particulier ou si personne n'a le temps de superviser. Commencez par trois à cinq sujets sur un canal, mesurez pendant quatre semaines avant de lancer, puis comparez. Un helpdesk avec agent intégré peut suffire avant de passer au sur mesure."
+      "a": "Oui si vos demandes sont répétitives et si quelqu'un relit les conversations chaque semaine. Non si chaque demande est un cas particulier, ou si personne n'a le temps de superviser. L'agent intégré à votre logiciel de support peut suffire avant de passer au sur mesure."
     },
     {
       "q": "Combien coûte un agent IA de service client ?",
-      "a": "Cela dépend du périmètre. Côté prix publics en octobre 2026 : l'API de Claude Haiku 5.5 coûte 0,10 $ en entrée et 0,50 $ en sortie par million de jetons, et Intercom facture son agent 0,99 $ par « outcome ». Chez Waimia, l'audit est gratuit et le cadrage, facultatif, coûte {{prix.sprint}} € HT pour 10 heures. Le détail des postes est dans le guide du coût d'un projet IA."
+      "a": "Chez Waimia, un pilote commence à {{prix.pilote}} € HT : la moitié à la commande, l'autre moitié à la livraison. Le suivi coûte ensuite {{prix.maintenance.p1}} € HT par mois au moins, et le modèle se paie à l'usage : Claude Haiku 5.5 est à 0,10 $ par million de jetons lus (un jeton est un morceau de mot) et 0,50 $ par million écrits. Un agent du marché se paie à la résolution : 0,99 $ chez Intercom, 0,50 $ chez HubSpot."
+    },
+    {
+      "q": "Combien de temps faut-il pour le mettre en place ?",
+      "a": "Comptez quatre semaines de relevé avant de construire quoi que ce soit. La suite dépend du nombre d'outils à brancher et de l'état de vos documents : le délai est écrit dans votre devis."
     }
   ],
   "faq_en": [
@@ -195,19 +166,19 @@
       "kicker_en": "§ Guide",
       "h1_fr": "<i class=\"acc\">Architecture</i> d'un agent IA de SAV : garde-fous, mesure",
       "h1_en": "<i class=\"acc\">Architecture</i> of an AI customer service agent: safeguards, measurement",
-      "lede_fr": "L'architecture d'un agent IA de SAV (service client) se compose de six briques : des canaux d'entrée, une base de connaissance, un modèle de langage, des outils (suivi de commande, création de ticket), une règle d'escalade vers un humain et un journal de chaque échange. Les garde-fous (périmètre, refus, transparence) comptent plus que le modèle. Trois mesures le jugent : la résolution, le délai, la satisfaction.",
+      "lede_fr": "Avant de laisser une IA répondre à vos clients, décidez où elle écrit, ce qu'elle a le droit de dire et quand elle passe la main. Les garde-fous comptent plus que le modèle, et le résultat se mesure chez vous.",
       "lede_en": "The architecture of an AI customer service agent has six building blocks: entry channels, a knowledge base, a language model, tools (order tracking, ticket creation), a rule for escalating to a human and a log of every exchange. Safeguards (scope, refusals, transparency) matter more than the model. What can be measured: resolution, response time, satisfaction. Checked on 15 October 2026.",
       "badges": [
         {
-          "label_fr": "Documentation Anthropic citée",
+          "label_fr": "Un seul canal au départ",
           "label_en": "Anthropic documentation cited"
         },
         {
-          "label_fr": "Six briques, trois garde-fous, trois mesures",
+          "label_fr": "L'agent consulte, un humain valide",
           "label_en": "Six blocks, three safeguards, three measures"
         },
         {
-          "label_fr": "Définitions à écrire avant le lancement",
+          "label_fr": "Quatre semaines de relevé avant de lancer",
           "label_en": "No invented client result"
         }
       ],
@@ -229,7 +200,7 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
@@ -238,17 +209,17 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Comment fonctionne un agent IA de service client ?",
+      "question_fr": "Comment un agent de service client est-il construit ?",
       "question_en": "How does an AI customer service agent work?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Il répond depuis votre base de connaissance, appelle des outils (suivi de commande, création de ticket) et passe la main à un humain selon une règle écrite, en gardant un journal de chaque échange. Trois garde-fous le cadrent : un périmètre, des refus, la transparence sur l'IA. Trois mesures le jugent : le taux de résolution, défini par écrit, le délai et la satisfaction. Le résultat se mesure chez vous : aucun taux de marché ne le remplace.",
+      "answer_fr": "L'architecture d'un agent IA de SAV (service client) se compose de six briques : des canaux d'entrée, une base de connaissance, un modèle de langage, des outils (suivi de commande, création de ticket), une règle d'escalade vers un humain et un journal de chaque échange. Soignez d'abord les droits et le passage à l'humain : ils comptent plus que le modèle.",
       "answer_en": "It answers from your knowledge base, calls tools (order tracking, ticket creation) and hands over to a human under a written rule, keeping a log of every exchange. Three safeguards frame it: a scope, refusals, transparency about the AI. Three measures judge it: the resolution rate, defined in writing, response time and satisfaction. No result is guaranteed: it is measured in your company."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Chatbot de service client ou agent IA : quelle différence ?</h2>\n<p>Un chatbot à règles suit un arbre de choix écrit à l'avance : il répond bien aux questions prévues et échoue sur les autres. Un agent IA de service client lit la question en langage libre, retrouve la réponse dans votre base de connaissance et peut agir dans vos outils. Trois capacités le séparent du chatbot : comprendre la demande, s'appuyer sur vos sources, appeler des outils. La définition générale se trouve dans le guide <a href=\"/ressources/guides/agent-ia-definition\">agent IA : définition et limites</a>.</p>\n<p>L'automatisation du service client se construit par couches. Une règle simple pour ce qui est fixe (l'accusé de réception), l'agent pour ce qui demande de lire et de rédiger, l'humain pour ce qui engage l'entreprise. Le but n'est pas de supprimer le service client : on lui retire les demandes répétitives et on lui laisse le reste, avec le contexte déjà réuni. Pour répartir vos tâches entre ces couches, <a href=\"/blog/agent-ia-vs-automatisation-classique-2026\">agent IA ou automatisation classique</a> tranche étape par étape.</p>",
+      "html_fr": "<h2>Chatbot de service client ou agent IA : quelle différence ?</h2>\n<p>Un chatbot à règles suit un arbre de choix écrit à l'avance : il répond bien aux questions prévues et échoue sur les autres. Un agent IA de service client lit la question en langage libre, retrouve la réponse dans votre base de connaissance et peut agir dans vos outils.</p>\n<p>Le service client s'automatise par couches. Une règle simple suffit pour ce qui est fixe, comme l'accusé de réception. L'agent prend ce qui demande de lire et de rédiger. L'humain garde ce qui engage l'entreprise, avec le contexte déjà réuni.</p>",
       "html_en": "<h2>Customer service chatbot or AI agent: what is the difference?</h2>\n<p>A rule-based customer service chatbot follows a decision tree written in advance: it answers the expected questions well and fails on the others. An AI customer service agent reads the question in free language, finds the answer in your knowledge base and can act in your tools. The difference therefore comes down to three abilities: understanding the request, relying on your sources, calling tools. For the general definition, see the guide <a href=\"/ressources/guides/agent-ia-definition\">AI agent: definition and limits</a>.</p>\n<p>Customer service automation then works in layers: a simple rule for what is fixed (sending an acknowledgement), the agent for what needs reading and writing, the human for what commits the company. The goal is not to remove customer service, but to take repetitive requests off it and leave it the rest with the context already gathered.</p>"
     },
     {
@@ -258,7 +229,7 @@
       "kicker_en": "§ The architecture",
       "heading_fr": "De quoi se compose l'architecture d'un agent IA de service client ?",
       "heading_en": "What are the building blocks of an AI customer service agent?",
-      "caption_fr": "Les six briques s'appuient sur la documentation d'Anthropic consacrée aux agents de support (base documentaire, appels d'outils, garde-fous). La colonne « Erreur fréquente » vient de nos cadrages.",
+      "caption_fr": "Les six briques s'appuient sur la documentation d'Anthropic consacrée aux agents de support. La colonne « Erreur fréquente » vient des cadrages de Waimia.",
       "caption_en": "The six blocks are Waimia's reading of Anthropic's documentation on support agents (document base, tool calls, safeguards). The \"Frequent mistake\" column is our scoping experience, not a measured result.",
       "columns_fr": [
         "Brique",
@@ -352,7 +323,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Comment l'agent répond-il sans inventer ?</h2>\n<p>Un agent de service client ne répond pas de mémoire. Il cherche d'abord dans votre base de connaissance les passages qui concernent la question, puis rédige à partir de ces seuls passages : c'est la récupération documentaire, dite RAG, expliquée dans <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>. La documentation d'Anthropic sur <a href=\"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\" rel=\"noopener noreferrer\" target=\"_blank\">la réduction des hallucinations</a> en donne les réflexes : autoriser explicitement le modèle à dire « je ne sais pas », lui faire extraire des citations avant de répondre, lui faire retirer toute affirmation qu'il ne peut pas appuyer sur une citation. Ces techniques réduisent les hallucinations sans les éliminer, donc les informations critiques se valident.</p>\n<p>Pour les données qui changent, comme le statut d'une commande, la recherche documentaire ne suffit pas : l'agent appelle un outil. <a href=\"https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic décrit le mécanisme</a> : le modèle renvoie une demande d'outil structurée (<code>stop_reason: \"tool_use\"</code>), votre application exécute l'opération, puis renvoie le résultat. Le modèle ne touche donc jamais seul à votre système. Vous décidez quels outils existent et avec quels droits, et c'est le point de contrôle le plus utile de toute l'architecture. Pour régler ces droits un par un, voyez <a href=\"/blog/acces-agent-ia-identifiants-pme\">donner accès à un agent IA</a> ; la base documentaire elle-même se met en place avec notre offre de <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a>. Pour une boutique en ligne, la page <a href=\"/secteurs/e-commerce\">IA pour l'e-commerce</a> montre cet agent à l'œuvre sur le suivi des commandes.</p>\n<p>Côté modèle, le <a href=\"https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat\" rel=\"noopener noreferrer\" target=\"_blank\">guide d'Anthropic sur le support client</a> conseille de partir d'Opus 5.6, en baissant son effort pour aller plus vite, puis d'essayer Haiku 5.5 si la récupération documentaire, les outils ou de longs contextes ralentissent encore les réponses. Pour une PME, je teste d'abord le modèle le plus léger sur vingt cas réels et je ne monte que là où il échoue. Les prix se comparent dans le <a href=\"/ressources/guides/quel-modele-claude-choisir\">guide du choix de modèle</a>.</p>",
+      "html_fr": "<h2>Comment l'agent répond-il sans inventer ?</h2>\n<p>Un agent de service client ne répond pas de mémoire. Il cherche d'abord dans votre base les passages qui concernent la question, puis rédige à partir d'eux seuls : c'est la recherche documentaire, ou RAG, expliquée dans <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>. Écrivez dans ses consignes qu'il a le droit de dire « je ne sais pas », et faites-lui citer le passage qui appuie sa réponse. <a href=\"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic prévient</a> que ces techniques réduisent les inventions sans les supprimer : une information critique se relit.</p>\n<p>Pour ce qui change, comme le statut d'une commande, l'agent appelle un outil. Le modèle demande l'opération, <a href=\"https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview\" rel=\"noopener noreferrer\" target=\"_blank\">votre application l'exécute</a> et lui renvoie le résultat : il ne touche jamais seul à votre système. Vous décidez quels outils existent et avec quels droits, et c'est le point de contrôle le plus utile de l'ensemble. La page <a href=\"/secteurs/e-commerce\">IA pour l'e-commerce</a> montre cet agent sur le suivi des commandes. Si vos réponses sont éparpillées entre des dossiers et des têtes, commencez par la <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a>.</p>\n<p>Côté modèle, le <a href=\"https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat\" rel=\"noopener noreferrer\" target=\"_blank\">guide d'Anthropic</a> conseille de partir d'Opus 5.6, puis d'essayer Haiku 5.5 si les réponses restent lentes. Pour une PME, je fais l'inverse : le modèle le plus léger d'abord, sur vingt cas réels, et je ne monte que là où il échoue.</p>",
       "html_en": "<h2>How does the agent answer without making things up?</h2>\n<p>A customer service agent does not answer \"from memory\". It first searches your knowledge base for the passages that concern the question, then writes from those passages alone: this is document retrieval, called RAG, explained in the guide <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM and RAG for business owners</a>. Anthropic's documentation on <a href=\"https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\" rel=\"noopener noreferrer\" target=\"_blank\">reducing hallucinations</a> lists the habits: explicitly allow the model to say \"I don't know\", have it extract quotes before answering, and have it remove any claim it cannot back with a quote. It adds that these techniques reduce hallucinations without eliminating them: critical information must be validated.</p>\n<p>For data that changes, such as an order's status, document search is not enough: the agent calls a tool. <a href=\"https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic describes the mechanism</a>: the model returns a structured tool request (<code>stop_reason: \"tool_use\"</code>), your application runs the operation, then sends back the result. The model therefore never touches your system alone: you decide which tools exist and with what rights. It is the most useful control point in the whole architecture. Setting up a document base is covered on the <a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a> page. For an online shop, the page <a href=\"/secteurs/e-commerce\">AI for e-commerce</a> shows this agent at work on order tracking.</p>\n<p><strong>Which model?</strong> <a href=\"https://platform.claude.com/docs/en/about-claude/use-case-guides/customer-support-chat\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's customer support guide</a> advises starting with Opus 5.6, lowering its effort for faster replies, then trying Haiku 5.5 if document retrieval, tools or long contexts still make replies too slow. Our reading for an SMB: test the lightest model first on twenty real cases, then move up only where it fails. The price comparison is in the <a href=\"/ressources/guides/quel-modele-claude-choisir\">model choice guide</a>.</p>"
     },
     {
@@ -368,27 +339,27 @@
           "label_en": "Scope: a written list of the topics the agent handles (order status, hours, returns, product questions) and those that go to a human (dispute, refund, formal complaint)."
         },
         {
-          "label_fr": "Moindre privilège : l'agent consulte avant d'agir. Tant que vous n'avez pas relu ses conversations, toute action qui modifie quelque chose (une annulation, par exemple) passe par une validation humaine ; le remboursement reste fait par votre équipe. Anthropic recommande de limiter l'accès aux données et aux actions sensibles pour qu'une injection réussie fasse peu de dégâts.",
+          "label_fr": "Droits : l'agent consulte. Tant que vous n'avez pas relu ses conversations, ce qui modifie quelque chose, comme une annulation, attend une validation. Le remboursement reste fait par votre équipe.",
           "label_en": "Least privilege: the agent looks before it acts. Until you have reviewed its conversations, any action that changes something (a cancellation, for example) goes through human approval; your team issues the refunds. Anthropic recommends limiting access to sensitive data and actions so that a successful injection does little damage."
         },
         {
-          "label_fr": "Refus : l'agent a le droit de répondre « je ne sais pas » et de transmettre. Il écarte les conseils juridiques ou médicaux, les sujets hors périmètre et les engagements qu'il n'est pas autorisé à prendre (remise, geste commercial, délai garanti), un point que le guide support d'Anthropic cite parmi ses garde-fous.",
+          "label_fr": "Refus : il écarte les conseils juridiques ou médicaux et ne promet ni remise, ni geste commercial, ni délai garanti.",
           "label_en": "Refusals: the agent may answer \"I don't know\" and hand over. It refuses legal or medical advice, out-of-scope topics and contractual commitments it is not authorised to make (discount, goodwill gesture, guaranteed deadline), a point Anthropic's support guide lists among its safeguards."
         },
         {
-          "label_fr": "Contenus entrants : un e-mail ou une pièce jointe est une donnée, pas une instruction. Anthropic distingue l'injection directe (le client est l'adversaire) de l'injection indirecte (un texte tiers contient des consignes cachées) et conseille de tester son propre agent avec des contenus piégés avant la mise en service.",
+          "label_fr": "Contenus entrants : un e-mail ou une pièce jointe est une donnée, pas un ordre. Un texte peut cacher des consignes : envoyez à votre agent des messages piégés avant de l'ouvrir aux clients.",
           "label_en": "Incoming content: an email or an attachment is data, not an instruction. Anthropic distinguishes direct injection (the customer is the adversary) from indirect injection (a third-party text contains hidden instructions) and advises testing your own agent with booby-trapped content before go-live."
         },
         {
-          "label_fr": "Transparence : le client sait dès le premier message qu'il parle à une IA. L'article 50 du règlement européen sur l'IA prévoit que les systèmes destinés à interagir directement avec des personnes les informent qu'elles échangent avec une IA, sauf si c'est évident ; la règle générale s'applique depuis le 2 août 2026. Voir le guide AI Act pour savoir qui est visé.",
+          "label_fr": "Transparence : le client sait dès le premier message qu'il parle à une IA. L'article 50 du règlement européen sur l'IA le demande depuis le 2 août 2026, sauf si c'est évident.",
           "label_en": "Transparency: the customer knows from the first message that they are talking to an AI. Article 50 of the EU AI Act provides that systems intended to interact directly with people inform them that they are dealing with an AI, unless this is obvious; the general rule has applied since 2 August 2026. See the AI Act guide to know who is covered."
         },
         {
-          "label_fr": "Données : ne demandez que ce dont l'agent a besoin, fixez la durée de conservation du journal et dites au client ce qui est enregistré. Le cadre RGPD d'un assistant IA est détaillé dans le guide Claude et RGPD.",
+          "label_fr": "Données : ne demandez que le nécessaire, fixez la durée de conservation du journal et dites au client ce qui est enregistré.",
           "label_en": "Data: ask only for what the agent needs, set the log's retention period and tell the customer what is recorded. The GDPR framework for an AI assistant is detailed in the Claude and GDPR guide."
         },
         {
-          "label_fr": "Relecture : une personne relit chaque semaine un échantillon de conversations, en priorité celles qui ont fini en escalade ou en note basse.",
+          "label_fr": "Relecture : chaque semaine, une personne relit un échantillon de conversations, d'abord celles qui ont fini chez un humain ou sur une mauvaise note.",
           "label_en": "Review: a person reads a sample of conversations each week, first those that ended in escalation or a low rating."
         }
       ]
@@ -396,13 +367,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<p>Pour le détail juridique, deux guides prolongent celui-ci : le <a href=\"/blog/ai-act-pme-utilisatrice-ia\">calendrier de l'AI Act pour les PME</a>, qui dit qui est fournisseur et qui est déployeur, et <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>. Le texte de l'<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50</a> se lit sur le site de la Commission européenne ; ce que l'information doit dire, et quand, est détaillé dans <a href=\"/ressources/guides/chatbot-transparence-article-50\">chatbot et transparence (article 50)</a>.</p>",
-      "html_en": "<p>For the legal detail, two guides complete this one: the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act calendar for SMBs</a>, which says who is a provider and who is a deployer, and <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a>. The text of <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">Article 50</a> can be read on the European Commission's site. What the notice must say, and when, is detailed in the <a href=\"/ressources/guides/chatbot-transparence-article-50\">chatbot transparency (Article 50)</a> guide. This guide is not legal advice.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2>Quand l'agent doit-il passer la main à un humain ?</h2>\n<p>La règle d'escalade s'écrit avant le lancement, pas après le premier incident. Anthropic range l'« escalation efficiency » parmi ses critères d'évaluation : la part des conversations correctement transmises à un humain, par rapport à celles qui auraient dû l'être sans l'être. Pour démarrer, quatre déclencheurs suffisent. Ce sont ceux de Waimia, pas ceux d'Anthropic.</p>\n<ul>\n<li>La demande explicite : le client réclame une personne, l'agent transmet sans discuter.</li>\n<li>Le hors-périmètre : le sujet n'est pas dans la liste écrite, l'agent le dit et transmet.</li>\n<li>L'incertitude : aucune source de la base ne répond. L'agent ne devine pas, il transmet.</li>\n<li>Le ton : le client s'énerve ou répète deux fois sa demande, l'agent transmet avec l'historique.</li>\n</ul>\n<p>Le passage de main emporte la question, les sources consultées et les actions déjà faites, pour que le client ne répète rien. Il se fait dans les horaires où quelqu'un lit. Hors horaires, l'agent le dit et crée un ticket plutôt que de laisser croire à une réponse immédiate. Ce que tient un agent la nuit, et ce qui attend le lendemain, est détaillé dans <a href=\"/blog/agent-ia-24-7-pme\">agent IA 24/7 pour une PME</a>.</p>",
+      "html_fr": "<h2>Quand l'agent doit-il passer la main à un humain ?</h2>\n<p>La règle s'écrit avant le lancement, pas après le premier incident. Quatre cas suffisent pour démarrer :</p>\n<ul>\n<li>le client réclame une personne : l'agent transmet sans discuter ;</li>\n<li>le sujet n'est pas dans la liste écrite : il le dit et transmet ;</li>\n<li>aucune source de la base ne répond : il ne devine pas, il transmet ;</li>\n<li>le client s'énerve ou répète deux fois sa demande : il transmet avec l'historique.</li>\n</ul>\n<p>Le passage de main emporte la question, les sources consultées et les actions déjà faites, pour que le client ne répète rien. Aux heures où personne ne lit, l'agent le dit et crée un ticket plutôt que de laisser croire à une réponse immédiate. Ce qu'on peut lui confier la nuit est détaillé dans l'article sur les <a href=\"/blog/agents-ia-toujours-actifs-pme\">agents IA toujours actifs</a>.</p>",
       "html_en": "<h2>When should the agent hand over to a human?</h2>\n<p>The escalation rule is written before launch, not after the first incident. Anthropic lists \"escalation efficiency\" among its evaluation criteria: the share of conversations correctly passed to a human, against those that should have been without being. Four triggers are enough to start, and they are Waimia's, not Anthropic's:</p>\n<ul>\n<li><strong>The explicit request.</strong> The customer asks for a person: the agent hands over, without arguing.</li>\n<li><strong>The out-of-scope topic.</strong> The topic is not on the written list: the agent says so and hands over.</li>\n<li><strong>Uncertainty.</strong> No source in the base answers: the agent does not guess, it hands over.</li>\n<li><strong>The tone.</strong> The customer expresses anger or repeats the request twice: the agent hands over with the history.</li>\n</ul>\n<p>The handover carries the question, the sources consulted and the actions already taken, so the customer repeats nothing. It happens during the hours when someone reads: outside those hours, the agent says so and creates a ticket rather than imply an immediate reply.</p>"
     },
     {
@@ -412,7 +377,7 @@
       "kicker_en": "§ What is measured",
       "heading_fr": "Que mesurer pour juger un agent IA de service client, et comment ?",
       "heading_en": "What should you measure to judge an AI customer service agent, and how?",
-      "caption_fr": "Définitions à écrire avant le lancement, relevées sur le journal des conversations. Le piège central est la définition de la « résolution » : chez Intercom, un « outcome » facturé 0,99 $ est compté lorsque le client confirme que son problème est résolu, ou ne demande plus d'aide après la réponse de l'agent, ou lorsque l'agent termine un parcours, y compris une transmission à un humain (page tarifs d'Intercom). Deux outils n'ont donc pas le même « taux de résolution ». Anthropic cite aussi des cibles d'évaluation suggérées (par exemple 70 à 80 % de déflexion, un CSAT d'au moins 4 sur 5) : ce sont des objectifs à fixer avec votre équipe, pas des résultats mesurés.",
+      "caption_fr": "À écrire avant le lancement, puis à relever sur le journal des conversations. Méfiez-vous du mot « résolution » : chez Intercom, un client qui se tait pendant 48 h compte comme une résolution ; chez HubSpot, une conversation sans transfert à un humain dans les 72 h. Deux outils n'ont donc pas le même taux.",
       "caption_en": "Definitions to write before launch, taken from the conversation log. The central trap is the definition of \"resolution\": at Intercom, an \"outcome\" billed $0.99 is counted when the customer confirms the problem is resolved, or asks for no more help after the agent's reply, or when the agent completes a workflow, including a handover to a human (Intercom pricing page, read on 15 October 2026). Two tools therefore do not share the same \"resolution rate\". Anthropic also cites suggested evaluation targets (for example 70 to 80% deflection, a CSAT of at least 4 out of 5): these are goals to set with your team, neither measured results nor promises.",
       "columns_fr": [
         "Mesure",
@@ -429,39 +394,39 @@
       "rows_fr": [
         [
           "Taux de résolution",
-          "Conversations clôturées sans humain, avec une règle explicite : le client confirme, ou ne revient pas sur le même sujet dans un délai fixé",
-          "Conversations résolues par l'agent ÷ conversations entrantes, sur le journal, avec un échantillon relu à la main",
-          "Compter une transmission à un humain, ou un silence du client, comme une résolution"
+          "Conversations closes sans humain : le client confirme, ou ne revient pas sur le sujet dans le délai que vous fixez",
+          "Conversations résolues ÷ conversations reçues, avec un échantillon relu à la main",
+          "Compter un silence ou une transmission comme une résolution"
         ],
         [
           "Taux de transmission",
-          "Part des conversations passées à un humain, justifiées ou non",
-          "Conversations transmises ÷ conversations entrantes ; relire un échantillon pour séparer les transmissions utiles des évitables",
+          "Part des conversations passées à un humain",
+          "Relire un échantillon pour séparer les utiles des évitables",
           "Chercher un taux bas : une transmission utile est un bon résultat"
         ],
         [
           "Délai",
-          "Délai de première réponse, délai jusqu'à la clôture, et délai de prise en charge humaine après une transmission",
-          "Horodatages du journal : message du client, première réponse, clôture, première réponse humaine",
-          "Une première réponse rapide n'est pas une résolution : mesurer les trois délais séparément"
+          "Première réponse, clôture, prise en charge humaine après une transmission",
+          "Les heures notées dans le journal",
+          "Prendre une première réponse rapide pour une résolution"
         ],
         [
           "Satisfaction",
-          "Note donnée par le client après la conversation (par exemple de 1 à 5)",
-          "Une question posée en fin d'échange ; relever aussi le taux de réponse",
-          "Un faible taux de réponse biaise la moyenne ; comparer à votre mesure d'avant, pas à un objectif générique"
+          "Note donnée par le client après la conversation",
+          "Une question en fin d'échange, avec le taux de réponse",
+          "Conclure sur trop peu de réponses"
         ],
         [
           "Exactitude",
-          "Part des réponses conformes à la source de la base de connaissance",
-          "Relecture hebdomadaire d'un échantillon de conversations par une personne du métier",
-          "Ne relire que les conversations notées bas : les erreurs silencieuses échappent"
+          "Part des réponses conformes à la source",
+          "Un échantillon relu chaque semaine par une personne du métier",
+          "Ne relire que les mauvaises notes"
         ],
         [
           "Coût par conversation",
-          "Coût d'API, d'orchestration et de supervision rapporté aux conversations traitées",
-          "Facture de l'éditeur, abonnement d'orchestration, temps de relecture",
-          "Oublier le temps de relecture : il fait partie du coût"
+          "Modèle, automatisation et relecture, rapportés aux conversations traitées",
+          "Factures et temps passé",
+          "Oublier le temps de relecture"
         ]
       ],
       "rows_en": [
@@ -506,7 +471,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Quelle mesure de départ avant de lancer l'agent ?</h2>\n<p>Sans mesure d'avant, aucune mesure d'après ne prouve quoi que ce soit. Quand je cadre un agent de service client, je commence par quatre semaines de relevé : les demandes reçues par type, le délai de première réponse et de clôture, les renvois entre collègues, et la satisfaction si vous la collectez déjà. C'est cette base, et non un taux de marché, qui dira si l'agent a amélioré le service ou seulement déplacé le travail. Le <a href=\"/ressources/guides/roi-automatisation\">guide du ROI d'une automatisation</a> déroule la méthode de calcul, et le <a href=\"/ressources/guides/cout-projet-ia-pme\">guide du coût d'un projet IA</a> liste les dépenses à mettre en face. Tout gain annoncé sans mesure de départ est un argument de vente.</p>",
+      "html_fr": "<h2>Quelle mesure de départ avant de lancer l'agent ?</h2>\n<p>Sans mesure d'avant, aucune mesure d'après ne prouve quoi que ce soit. Quand je cadre un agent de service client, je commence par quatre semaines de relevé : les demandes reçues par type, les délais de première réponse et de clôture, les renvois entre collègues, et la satisfaction si vous la notez déjà. C'est cette base, et non un taux de marché, qui dira si l'agent a amélioré le service ou seulement déplacé le travail.</p>",
       "html_en": "<h2>What starting measurement should you take before launching the agent?</h2>\n<p>Without a measurement from before, no measurement from after proves anything. For four weeks, record the requests received by type, the time to first reply and to closure, the referrals between colleagues and satisfaction if you already collect it. That base, not a market rate, is what will tell you whether the agent improved the service or only moved the work. The <a href=\"/ressources/guides/roi-automatisation\">automation ROI guide</a> walks through the calculation method, and the <a href=\"/ressources/guides/cout-projet-ia-pme\">guide to the cost of an AI project</a> lists the spending items to set against it. We publish no average gain: any figure without a starting measurement is a sales argument.</p>"
     },
     {
@@ -538,7 +503,7 @@
         "L'agent doit interroger plusieurs de vos outils (commandes, stock, contrats) avant de répondre.",
         "Vos règles métier sont spécifiques : exceptions, barèmes, cas qui engagent l'entreprise.",
         "Vous voulez définir vous-même ce qu'est une résolution et relire chaque conversation.",
-        "Des données de clients ne doivent pas partir chez un éditeur sans contrôle : voir le cadre RGPD."
+        "Des données de clients ne doivent pas partir chez un éditeur sans contrôle."
       ],
       "avoid_items_en": [
         "The agent must query several of your tools (orders, stock, contracts) before answering.",
@@ -550,82 +515,26 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"perimetre-call-center-helpdesk\">Call center et chatbot helpdesk : jusqu'où il va</h2>\n<p>Le chantier couvre l'écrit : email, formulaire, chat. Dans un call center comme dans un helpdesk, l'agent absorbe les demandes répétitives reçues par écrit, et les conseillers gardent les cas complexes qui demandent un agent humain. Pour les appels téléphoniques, l'<a href=\"/services/agent-vocal-ia\">agent vocal IA</a> reprend les mêmes sources et les mêmes règles de passage à une personne, avec la voix en plus.</p>\n<h2 id=\"chatbot-interne-ou-client\">Chatbot interne ou chatbot client ?</h2>\n<p>Le chatbot client répond aux questions de vos clients depuis votre documentation et votre suivi de commandes. Le chatbot interne répond à vos salariés depuis les procédures internes : support informatique (chatbot helpdesk), congés et règles internes (<a href=\"/cas-usages/rh\">chatbot RH</a>). Même mécanique, mais les sources, les droits d'accès et les cas à escalader diffèrent.</p>\n<h2 id=\"outils-agent-service-client\">Avec quels outils</h2>\n<p>Un modèle Claude ou OpenAI, une base de connaissance bâtie sur vos documents, des connexions à votre CRM et à votre outil de tickets, un workflow <a href=\"/services/automatisation-n8n\">n8n</a> pour l'aiguillage. L'agent entre dans le canal existant (boîte support, formulaire, chat du site) : vos clients ne changent aucune habitude.</p>\n<p>Quand vos données doivent rester chez vous, un moteur d'agent ouvert, Hermes Agent ou OpenClaw, peut s'héberger sur votre infrastructure. Je le réserve alors à la préparation de réponses que votre équipe valide, sans dialogue direct avec vos clients : OpenClaw est pensé pour un opérateur de confiance, et Hermes Agent n'a pas atteint sa version 1.0. Le détail est sur la page <a href=\"/services/agents-ia-open-source\">agents IA open source</a>.</p>\n<h2 id=\"risques-agent-service-client\">Ce qui peut mal tourner</h2>\n<p>La réponse fausse donnée avec aplomb : nous imposons la citation d'une source, et l'escalade quand il n'y en a pas. Le client qui veut un agent humain : il l'obtient en un message, et c'est là que se joue la satisfaction client. Les données personnelles : nous limitons ce qui part vers le modèle et nous le documentons. La base qui vieillit : quelqu'un chez vous doit en répondre, et l'agent ne peut pas tenir ce rôle.</p>\n<p>Pour jauger votre volume et vos sources, prenez l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>, ou chiffrez le temps en jeu avec le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI</a>.</p>",
+      "html_fr": "<h2 id=\"perimetre-call-center-helpdesk\">Téléphone, helpdesk, salariés : jusqu'où il va</h2>\n<p>L'agent décrit ici travaille à l'écrit : e-mail, formulaire, chat. Dans un centre d'appels comme dans un helpdesk (le support informatique), il absorbe les demandes répétitives reçues par écrit, et les conseillers gardent les cas complexes. Au téléphone, l'<a href=\"/services/agent-vocal-ia\">agent vocal IA</a> reprend les mêmes sources et les mêmes règles de passage à une personne. Le même montage peut aussi répondre à vos salariés depuis les procédures internes : les droits d'accès et les cas à transmettre changent.</p>\n<h2 id=\"risques-agent-service-client\">Ce qui peut mal tourner</h2>\n<p>Le pire est la réponse fausse donnée avec aplomb : pas de source, pas de réponse. Vient ensuite le client qui veut une personne et ne l'obtient pas ; un seul message doit suffire. Et la base vieillit. Quelqu'un chez vous doit en répondre, l'agent ne peut pas tenir ce rôle.</p>",
       "html_en": "<h2 id=\"perimetre-call-center-helpdesk\">Call center and helpdesk chatbot: where it stops, where it helps</h2>\n<p>The work described here covers written channels: email, form, chat. In a call center or a helpdesk, it absorbs the repetitive requests that arrive in writing, and the advisers keep the complex cases that need a human agent. For phone calls, the <a href=\"/services/agent-vocal-ia\">AI voice agent</a> reuses the same sources and handover rules, with a voice added.</p>\n<h2 id=\"chatbot-interne-ou-client\">Internal chatbot or customer chatbot?</h2>\n<p>A customer chatbot answers your customers' questions from your documentation and order tracking. An internal chatbot answers your employees from internal procedures: IT support (helpdesk chatbot), leave and internal rules (<a href=\"/cas-usages/rh\">HR chatbot</a>). Same mechanics, but sources, access rights and cases to escalate differ.</p>\n<h2 id=\"outils-agent-service-client\">With which tools</h2>\n<p>A Claude or OpenAI model, a knowledge base built on your documents, connections to your CRM and ticketing tool, and an <a href=\"/services/automatisation-n8n\">n8n</a> workflow for routing. The agent fits into the existing channel (support mailbox, form, site chat) rather than creating a new one.</p>\n<p><strong>Which engine.</strong> By default, the agent runs on a Claude or OpenAI model called by API. When your data must stay on your infrastructure, an open agent engine such as Hermes Agent or OpenClaw can be hosted on your premises. We then keep it to preparing replies that your team approves, with no direct dialogue with your customers: OpenClaw is designed for one trusted operator, and Hermes Agent has not reached version 1.0. Details are on the <a href=\"/services/agents-ia-open-source\">open source AI agents</a> page.</p>\n<h2 id=\"risques-agent-service-client\">What can go wrong</h2>\n<p>A wrong answer given with confidence: we prevent it by requiring a cited source and escalation when there is none. A customer who wants a human agent: they must get one in a single message, and that is where customer satisfaction is decided. Personal data: we limit what is sent to the model and document it. And an ageing knowledge base: someone on your side must own it.</p>\n<p>To assess your volume and sources, go through the <a href=\"/audit-ia-pme\">free AI audit</a> or estimate the time at stake with the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2 id=\"canaux-service-client\">Chatbot sur votre site, WhatsApp ou par e-mail</h2>\n<p>Un même agent peut répondre sur plusieurs canaux, et chacun a ses contraintes. Nous commençons par un seul, celui qui reçoit le plus de demandes répétitives, puis nous élargissons.</p>\n<h3>Le chat de votre site</h3><p>C'est le canal le plus simple à cadrer : vous maîtrisez la page, le message d'accueil, qui annonce que l'agent est une IA, et le passage à une personne. Un agent ne ferme pas : il peut répondre 24 h/24 et 7 j/7. La règle d'escalade doit donc dire ce qui arrive à une demande sensible reçue la nuit : un ticket pour le lendemain, et un client prévenu.</p>\n<h3>L'e-mail</h3><p>Le client n'attend pas devant l'écran. L'agent a le temps de lire l'historique, de consulter la commande et de rédiger une réponse complète, qu'une personne relit avant l'envoi si vous le décidez. Le délai pèse moins, donc la validation humaine coûte moins.</p>\n<h3>WhatsApp</h3><p>Le client écrit vite et attend de même. Meta fixe des règles, résumées ici d'après sa documentation officielle.</p>\n<ul>\n<li>Mise en place : elle passe par un portefeuille Meta Business et un numéro de téléphone (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started\" rel=\"noopener noreferrer\" target=\"_blank\">guide de démarrage de Meta</a>).</li>\n<li>Consentement : avant d'écrire à une personne, vous devez avoir son numéro et sa confirmation qu'elle veut recevoir vos messages (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">politique de messagerie WhatsApp Business</a>). Le consentement doit nommer votre entreprise (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in\" rel=\"noopener noreferrer\" target=\"_blank\">obtenir le consentement</a>).</li>\n<li>Fenêtre de 24 h : quand le client écrit, un minuteur de 24 h démarre. Il repart à chaque nouveau message du client. Tant qu'il court, l'agent répond librement. Ensuite, seuls les modèles de message approuvés sont permis (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer des messages</a>). Meta examine chaque modèle à sa création, et l'examen peut durer jusqu'à 24 h (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview\" rel=\"noopener noreferrer\" target=\"_blank\">modèles de message</a>).</li>\n<li>Automatisation et humain : Meta autorise l'automatisation dans la fenêtre de 24 h, à condition d'offrir une issue claire et directe vers une personne : transfert dans la discussion, téléphone, e-mail ou formulaire d'assistance (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">politique de messagerie</a>). C'est le relais humain que nous prévoyons de toute façon.</li>\n<li>Tarif : depuis le 1er juillet 2025, Meta facture au message et non plus à la conversation. Seul un message de l'entreprise vers le client, une fois délivré, est payant. Les messages du client sont gratuits. Le tarif dépend de la catégorie du message et du pays du destinataire. Une réponse libre dans la fenêtre relève de la catégorie « service », y compris quand une IA tierce la rédige. Depuis le 1er octobre 2026, Meta refacture ces messages de service après 1 000 messages gratuits par mois et par numéro. Hors fenêtre, les modèles sont facturés selon leur catégorie : marketing, utilité ou authentification. Si un client écrit depuis une publicité Click to WhatsApp, sur l'application Android ou iOS, et que vous répondez dans la fenêtre de 24 h, vous ouvrez une fenêtre d'entrée gratuite pouvant durer jusqu'à 7 jours : les messages de ces quatre catégories n'y sont pas facturés. Les grilles par pays sont publiées par Meta (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de la plateforme WhatsApp Business</a>). Nous n'en recopions aucun montant : Meta peut les modifier jusqu'à quatre fois par an, le premier jour d'un trimestre.</li>\n</ul>\n<p>Ces frais s'ajoutent à ceux du modèle d'IA, facturé par son éditeur. Meta vend aussi son propre agent, une catégorie de message distincte facturée au jeton (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de la plateforme WhatsApp Business</a>) : ce n'est pas l'agent que nous décrivons ici.</p>\n<p>Notre conseil : choisissez WhatsApp quand vos clients vous y écrivent déjà pour des demandes courtes, comme un suivi de commande. Sinon, commencez par le chat du site ou par l'e-mail.</p>\n<p>Pour une agence immobilière, dont les demandes arrivent par plusieurs portails, la page <a href=\"/secteurs/immobilier\">IA pour l'immobilier</a> décrit ce cas.</p>",
+      "html_fr": "<h2 id=\"canaux-service-client\">Chatbot sur votre site, WhatsApp ou par e-mail</h2>\n<p>Un même agent peut répondre sur plusieurs canaux. Commencez par un seul, celui qui reçoit le plus de demandes répétitives, puis élargissez.</p>\n<h3>Le chat de votre site</h3><p>C'est le canal le plus simple à cadrer : vous maîtrisez la page, le message d'accueil, qui annonce que l'agent est une IA, et le passage à une personne. L'agent peut y répondre la nuit et le week-end. Dites alors ce qui arrive à une demande sensible reçue à deux heures du matin : un ticket pour le lendemain, et un client prévenu.</p>\n<h3>L'e-mail</h3><p>Le client n'attend pas devant l'écran. L'agent a le temps de lire l'historique, de consulter la commande et de rédiger une réponse complète, qu'une personne relit avant l'envoi. C'est là que la validation humaine coûte le moins.</p>\n<h3>WhatsApp</h3><p>Le client écrit vite et attend de même. Meta fixe les règles du canal.</p>\n<ul>\n<li>Avant d'écrire à une personne, il vous faut son accord. Un agent automatique est permis, à condition d'offrir une issue claire vers un humain (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">politique de messagerie</a>).</li>\n<li>Quand le client écrit, vous avez 24 h pour lui répondre librement. Ensuite, seuls les modèles de message approuvés par Meta passent (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer des messages</a>).</li>\n<li>Meta facture les messages de l'entreprise, selon leur catégorie et le pays. Depuis le 1er octobre 2026, vos réponses dans les 24 h sont payantes au-delà de 1 000 par mois et par numéro (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs</a>). Le modèle d'IA se paie en plus.</li>\n</ul>\n<p>Prenez WhatsApp si vos clients vous y écrivent déjà pour des demandes courtes, comme un suivi de commande. Sinon, commencez par le chat du site ou par l'e-mail.</p>",
       "html_en": "<h2 id=\"canaux-service-client\">Chatbot on your site, WhatsApp or by e-mail</h2>\n<p>One agent can answer on several channels, and each has its own constraints. We start with a single one, the one that receives the most repetitive requests, then widen.</p>\n<h3>Your site chat</h3><p>It is the easiest channel to scope: you control the page, the welcome message that says the agent is an AI, and the handover to a person. An agent never closes: it can answer 24 hours a day, 7 days a week. The escalation rule must therefore say what happens to a sensitive request received at night: a ticket for the next day, and a customer who has been told.</p>\n<h3>E-mail</h3><p>The customer is not waiting in front of the screen. The agent has time to read the history, check the order and write a complete reply, which a person reviews before sending if you decide so. Delay weighs less, so human validation costs less.</p>\n<h3>WhatsApp</h3><p>Customers write fast and expect the same. Meta sets rules, summarised here from its official documentation.</p>\n<ul>\n<li>Setup: it goes through a Meta business portfolio and a phone number (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/get-started\" rel=\"noopener noreferrer\" target=\"_blank\">Meta getting started guide</a>).</li>\n<li>Consent: before writing to a person, you must have their number and their confirmation that they want to receive your messages (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">WhatsApp Business messaging policy</a>). The consent must name your business (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in\" rel=\"noopener noreferrer\" target=\"_blank\">getting opt-in</a>).</li>\n<li>24-hour window: when the customer writes, a 24-hour timer starts. It resets with each new customer message. While it runs, the agent can answer freely. After that, only approved message templates are allowed (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/messages/send-messages\" rel=\"noopener noreferrer\" target=\"_blank\">sending messages</a>). Meta reviews each template when it is created, and the review can take up to 24 hours (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/overview\" rel=\"noopener noreferrer\" target=\"_blank\">template fundamentals</a>).</li>\n<li>Automation and humans: Meta allows automation inside the 24-hour window, provided you offer a prompt, clear and direct path to a person: a handover in the chat, a phone number, an e-mail address or a support form (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">messaging policy</a>). That is the human relay we plan anyway.</li>\n<li>Pricing: since 1 July 2025, Meta charges per message rather than per conversation. Only a delivered message from the business to the customer is charged. Messages from the customer are free. The rate depends on the message category and the recipient's country. A free-form reply inside the window falls under the \"service\" category, including when a third-party AI writes it. Since 1 October 2026, Meta charges these service messages again after 1,000 free messages per month and per phone number. Outside the window, templates are charged by category: marketing, utility or authentication. If a customer writes from a Click to WhatsApp ad, on the Android or iOS app, and you reply inside the 24-hour window, you open a free entry window that can last up to 7 days: messages in these four categories are not charged during it. Meta publishes the country rate cards (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">WhatsApp Business Platform pricing</a>). We copy no amounts here: Meta may change them up to four times a year, on the first day of a quarter.</li>\n</ul>\n<p>These fees come on top of the AI model, billed by its vendor. Meta also sells its own agent, a separate message category billed per token (<a href=\"https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">WhatsApp Business Platform pricing</a>): it is not the agent we describe here.</p>\n<p>Our advice: choose WhatsApp when your customers already write to you there with short requests, such as order tracking. Otherwise, start with the site chat or e-mail.</p>\n<p>For a real estate agency, whose enquiries come through several portals, the page <a href=\"/secteurs/immobilier\">AI for real estate</a> describes this case.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"chatbot-e-commerce\">Chatbot e-commerce : commandes, retours, suivi</h2>\n<p>Dans une boutique en ligne, les demandes portent souvent sur une commande : où est mon colis, comment retourner un article, quand serai-je remboursé. Répondre juste oblige à croiser plusieurs outils.</p>\n<p>Le cas <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> en donne un exemple, encore en test. Brow.X vend en ligne depuis Montpellier, sur une boutique Shopify. Pour répondre à une demande de service après-vente, il faut croiser le message reçu dans Gmail, la commande dans Shopify, le portail logistique et le suivi du transporteur. Un agent lit ces quatre sources et prépare la réponse selon les règles de l'entreprise et sa base de connaissance. Une personne valide chaque réponse avant l'envoi, et les exceptions lui sont escaladées.</p>\n<p>La première version ne traite que les demandes rattachées à un numéro de commande. Certains portails n'ont pas d'API : le système passe par l'API quand elle existe, par le navigateur sinon.</p>\n<p>Pour un retour ou un remboursement, la règle posée plus haut vaut ici aussi : l'agent prépare le dossier à partir de votre politique de retour, votre équipe tranche. Le cas Brow.X ne publie rien sur les retours.</p>\n<p>L'agent tourne en conditions réelles et nous le corrigeons encore. Aucun chiffre n'est publié : ni volume de demandes traitées, ni délai de réponse, ni taux de validation. Les contraintes de départ et les briques du système sont détaillées dans <a href=\"/cas-clients/brow-x-professionnel\">le cas Brow.X</a>.</p>",
+      "html_fr": "<h2 id=\"chatbot-e-commerce\">Chatbot e-commerce : commandes, retours, suivi</h2>\n<p>Où est mon colis, comment retourner un article, quand serai-je remboursé : dans une boutique en ligne, répondre juste oblige à croiser plusieurs outils.</p>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X</a>, qui vend en ligne depuis Montpellier, en donne un exemple encore en test. L'agent lit le message dans Gmail, la commande dans Shopify, le portail logistique et le suivi du transporteur, puis prépare la réponse selon les règles de l'entreprise. Une personne valide chaque réponse avant l'envoi. Certains de ces portails ne se laissent pas interroger par un programme : l'agent passe alors par le navigateur.</p>\n<p>Pour un retour ou un remboursement, gardez la même règle : l'agent prépare le dossier d'après votre politique, votre équipe tranche.</p>",
       "html_en": "<h2 id=\"chatbot-e-commerce\">E-commerce chatbot: orders, returns, tracking</h2>\n<p>In an online store, requests are often about an order: where is my parcel, how do I return an item, when will I be refunded. A correct answer means cross-checking several tools.</p>\n<p>The <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> case is an example, still in testing. Brow.X sells online from Montpellier, on a Shopify store. Answering an after-sales request means cross-checking the message received in Gmail, the order in Shopify, the logistics portal and carrier tracking. An agent reads these four sources and prepares the reply from the company's rules and its knowledge base. A person validates every reply before it is sent, and exceptions are escalated to them.</p>\n<p>The first version only handles requests tied to an order number. Some portals have no API: the system goes through the API when there is one, through the browser otherwise.</p>\n<p>For a return or a refund, the rule set out above applies here too: the agent prepares the file from your returns policy, your team decides. The Brow.X case publishes nothing about returns.</p>\n<p>The agent runs under real conditions and we are still making corrections. No figure is published: no volume of requests handled, no response time, no validation rate. The starting constraints and the building blocks are detailed in <a href=\"/cas-clients/brow-x-professionnel\">the Brow.X case</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2 id=\"hubspot-ou-sur-mesure\">Chatbot HubSpot ou agent sur mesure ?</h2>\n<p>Si votre service client vit déjà dans HubSpot, la question se pose. HubSpot propose son propre agent de service client, le « customer agent ».</p>\n<h3>Ce qu'il fait</h3><p>Il répond à partir de contenus que vous lui donnez : base de connaissance, site, données du CRM, conversations passées. Il exécute des actions que vous configurez, comme réinitialiser un mot de passe, fixer un rendez-vous ou donner l'état d'une commande Shopify. Il transfère à une personne quand sa confiance est faible ou quand une règle d'escalade s'applique. Il couvre le chat, l'e-mail, les formulaires, WhatsApp et Messenger (<a href=\"https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent\" rel=\"noopener noreferrer\" target=\"_blank\">page produit de HubSpot</a>, <a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">comprendre le customer agent</a>). Il peut aussi seulement proposer des réponses que vos conseillers relisent dans le help desk avant de les envoyer.</p>\n<h3>Ce qu'il exige</h3><p>Une édition Starter, Professional ou Enterprise de HubSpot, des crédits HubSpot et au moins un canal Facebook, WhatsApp ou chat connecté. WhatsApp, SMS et téléphone demandent une édition Professional ou Enterprise du hub concerné (<a href=\"https://knowledge.hubspot.com/customer-agent/deploy-the-customer-agent-to-channels\" rel=\"noopener noreferrer\" target=\"_blank\">déployer le customer agent</a>). Le prix du poste varie selon l'édition ; HubSpot affiche pour Service Hub Professional un onboarding payant, unique, de 1 500 $ (<a href=\"https://www.hubspot.com/pricing/service\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de Service Hub</a>).</p>\n<h3>Ce qu'il coûte</h3><p>0,50 $ par résolution, soit 50 crédits à 0,010 $ le crédit (<a href=\"https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent\" rel=\"noopener noreferrer\" target=\"_blank\">page produit</a>, <a href=\"https://legal.hubspot.com/hubspot-product-and-services-catalog\" rel=\"noopener noreferrer\" target=\"_blank\">catalogue des produits et services</a>). Les éditions incluent 500 (Starter), 3 000 (Professional) ou 5 000 (Enterprise) crédits par mois, non reportés : 500 crédits couvrent 10 résolutions. Quand les crédits sont épuisés, l'agent cesse d'être assigné aux nouvelles conversations jusqu'à la remise à zéro ou jusqu'à un achat de crédits. À la première mise en place, vous pouvez opter pour 14 jours d'accès gratuit (<a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">comprendre le customer agent</a>). Les prix sont en dollars américains, taxes en sus.</p>\n<h3>Ce que « résolution » veut dire</h3><p>HubSpot compte une résolution quand l'agent a répondu avec une source ou une action et que le visiteur n'a demandé aucun transfert à un humain dans les 72 h. Un retour négatif ou un message d'un conseiller après coup ne change pas ce statut (<a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">comprendre le customer agent</a>). Une conversation « résolue » n'est donc pas forcément une conversation réussie. C'est pourquoi nous écrivons notre propre définition du taux de résolution sans humain (voir les questions fréquentes).</p>\n<h3>Quand HubSpot suffit</h3><p>Vos clients, vos tickets et votre base de réponses sont déjà dans HubSpot, vos demandes sont courantes et la réponse figure dans vos articles. Essayez alors son agent d'abord : vous pouvez opter pour 14 jours d'accès gratuit, puis le paiement suit les résolutions. Si c'est votre cas, nous vous le disons dès l'audit gratuit.</p>\n<h3>Quand un agent sur mesure se justifie</h3><ul>\n<li>La réponse dépend de sources hors de HubSpot : ERP, portail logistique, suivi du transporteur, parfois lisibles seulement dans un navigateur, sans API. Brow.X en est un exemple : portail logistique, transporteurs, certains portails lisibles seulement dans un navigateur.</li>\n<li>Votre CRM n'est pas HubSpot, et vous ne voulez pas en changer pour accueillir l'agent.</li>\n<li>Vous voulez que les règles d'escalade, la base de connaissance et le journal des réponses restent chez vous : vous gardez l'agent, les accès et la documentation.</li>\n</ul>",
+      "html_fr": "<h2 id=\"hubspot-ou-sur-mesure\">Chatbot HubSpot ou agent sur mesure ?</h2>\n<p>Si votre service client vit déjà dans HubSpot, essayez d'abord son propre agent, le « customer agent ». Il répond depuis votre base de connaissance, votre site et votre CRM (le fichier clients), peut donner l'état d'une commande Shopify et transfère à une personne quand il le faut. Il demande une édition Starter, Professional ou Enterprise et coûte <a href=\"https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent\" rel=\"noopener noreferrer\" target=\"_blank\">0,50 $ par résolution</a>, après 14 jours d'accès gratuit.</p>\n<p>Regardez ce que ce mot recouvre. Un avis négatif, ou un message de votre conseiller après coup, <a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">ne change pas le statut</a> : une conversation « résolue » n'est pas forcément une conversation réussie.</p>\n<p>Un agent sur mesure se justifie quand la réponse dépend de sources hors de HubSpot, comme un logiciel de gestion, un portail logistique ou le suivi d'un transporteur. Ou quand vous voulez garder chez vous les règles, la base et le journal.</p>",
       "html_en": "<h2 id=\"hubspot-ou-sur-mesure\">HubSpot chatbot or custom agent?</h2>\n<p>If your customer service already lives in HubSpot, the question comes up. HubSpot sells its own customer service agent, the \"customer agent\".</p>\n<h3>What it does</h3><p>It answers from content you give it: knowledge base, website, CRM data, past conversations. It runs actions you configure, such as resetting a password, booking a meeting or giving the status of a Shopify order. It hands over to a person when its confidence is low or when an escalation rule applies. It covers chat, e-mail, forms, WhatsApp and Messenger (<a href=\"https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot product page</a>, <a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">understand the customer agent</a>). It can also only suggest replies that your reps review in the help desk before sending them.</p>\n<h3>What it requires</h3><p>A Starter, Professional or Enterprise edition of HubSpot, HubSpot Credits, and at least one connected Facebook, WhatsApp or live chat channel. WhatsApp, SMS and calling need a Professional or Enterprise edition of the relevant hub (<a href=\"https://knowledge.hubspot.com/customer-agent/deploy-the-customer-agent-to-channels\" rel=\"noopener noreferrer\" target=\"_blank\">deploy the customer agent</a>). The seat price varies by edition; for Service Hub Professional, HubSpot lists a one-time paid onboarding of $1,500 (<a href=\"https://www.hubspot.com/pricing/service\" rel=\"noopener noreferrer\" target=\"_blank\">Service Hub pricing</a>).</p>\n<h3>What it costs</h3><p>$0.50 per resolution, that is 50 credits at $0.010 a credit (<a href=\"https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent\" rel=\"noopener noreferrer\" target=\"_blank\">product page</a>, <a href=\"https://legal.hubspot.com/hubspot-product-and-services-catalog\" rel=\"noopener noreferrer\" target=\"_blank\">products and services catalog</a>). The editions include 500 (Starter), 3,000 (Professional) or 5,000 (Enterprise) credits a month, with no rollover: 500 credits cover 10 resolutions. When credits run out, the agent stops being assigned to new conversations until the reset or until you buy more credits. At first setup, you can opt in to 14 days of free access (<a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">understand the customer agent</a>). Prices are in US dollars, plus applicable tax.</p>\n<h3>What \"resolution\" means</h3><p>HubSpot counts a resolution when the agent replied with a source or an action and the visitor did not ask for a human within 72 hours. Negative feedback or a rep's message afterwards does not change that status (<a href=\"https://knowledge.hubspot.com/customer-agent/understand-the-customer-agent\" rel=\"noopener noreferrer\" target=\"_blank\">understand the customer agent</a>). A \"resolved\" conversation is therefore not necessarily a successful one. This is why we write our own definition of the resolution rate without a human (see the frequently asked questions).</p>\n<h3>When HubSpot is enough</h3><p>Your customers, your tickets and your answer base are already in HubSpot, your requests are routine and the answer is in your articles. Try its agent first: you can opt in to 14 days of free access, then you pay per resolution. If that is your case, we tell you at the free audit.</p>\n<h3>When a custom agent is justified</h3><ul>\n<li>The answer depends on sources outside HubSpot: ERP, logistics portal, carrier tracking, sometimes readable only in a browser, with no API. Brow.X is an example: logistics portal, carriers, some portals readable only in a browser.</li>\n<li>Your CRM is not HubSpot, and you do not want to change it to host the agent.</li>\n<li>You want the escalation rules, the knowledge base and the answer log to stay with you: you keep the agent, the access and the documentation.</li>\n</ul>"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple : le SAV d'un distributeur B2B",
-      "h2_en": "Typical example: after-sales at a B2B distributor",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Deux personnes, les mêmes questions",
-      "without_title_en": "Two people, the same questions",
-      "without_items": [
-        {
-          "text_fr": "Les demandes arrivent par email et par formulaire, sans distinction.",
-          "text_en": "Requests arrive by email and form, undifferentiated."
-        },
-        {
-          "text_fr": "« Où en est ma commande ? » : il faut ouvrir l'ERP, puis le site du transporteur.",
-          "text_en": "\"Where is my order?\": someone has to open the ERP, then the carrier site."
-        },
-        {
-          "text_fr": "Les réponses types sont copiées depuis un document personnel.",
-          "text_en": "Template answers are copied from a personal document."
-        },
-        {
-          "text_fr": "Une réclamation sérieuse attend derrière dix demandes simples.",
-          "text_en": "A serious complaint waits behind ten simple requests."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Un agent en première ligne, l'équipe sur les cas difficiles",
-      "with_title_en": "An agent on the front line, the team on hard cases",
-      "with_items": [
-        {
-          "text_fr": "L'agent identifie le client et la commande dans le CRM.",
-          "text_en": "The agent identifies the customer and order in the CRM."
-        },
-        {
-          "text_fr": "Suivi de commande, délais, documents : il répond en citant sa source.",
-          "text_en": "Order tracking, lead times, documents: it answers and cites its source."
-        },
-        {
-          "text_fr": "Réclamation ou demande de remboursement : ticket créé avec le résumé, assigné à un humain.",
-          "text_en": "Complaint or refund request: ticket created with a summary, assigned to a human."
-        },
-        {
-          "text_fr": "Le client peut demander un humain à tout moment.",
-          "text_en": "The customer can ask for a human at any time."
-        },
-        {
-          "text_fr": "Chaque semaine, la liste des questions restées sans source alimente la base.",
-          "text_en": "Every week, the list of questions with no source feeds the knowledge base."
-        }
-      ]
     },
     {
       "type": "process-steps",
@@ -634,29 +543,29 @@
       "kicker_en": "§ Implementation",
       "h2_fr": "Comment mettre en place un agent IA de service client, étape par étape ?",
       "h2_en": "How do you set up an AI customer service agent, step by step?",
-      "intro_fr": "Six étapes, de la mesure à l'élargissement. Chaque étape se termine par un livrable que vous pouvez relire.",
+      "intro_fr": "Six étapes, de la mesure à l'élargissement. Chacune se termine par un document ou un test que vous pouvez relire.",
       "intro_en": "Six steps, from measurement to extension. Each step ends with a deliverable you can read.",
       "steps": [
         {
           "title_fr": "Mesurer l'existant",
           "title_en": "Measure what exists",
-          "body_fr": "Quatre semaines de demandes par type, délais et satisfaction. Le livrable est un tableau de départ, avec les sujets les plus répétitifs en tête.",
+          "body_fr": "Quatre semaines de demandes par type, délais et satisfaction. Il en sort un tableau de départ, les sujets les plus répétitifs en tête.",
           "body_en": "Four weeks of requests by type, response times and satisfaction. The deliverable is a starting table, with the most repetitive topics first.",
-          "meta_fr": "Audit gratuit",
+          "meta_fr": "Du temps de vos équipes",
           "meta_en": "Free audit"
         },
         {
           "title_fr": "Fixer un périmètre étroit",
           "title_en": "Set a narrow scope",
-          "body_fr": "Trois à cinq sujets, un canal, une liste écrite de ce qui part à l'humain, la définition de la résolution. Le livrable est un périmètre signé par la personne qui tient le service client.",
+          "body_fr": "Trois à cinq sujets, un canal, la liste écrite de ce qui part à l'humain, la définition de la résolution. La personne qui tient le service client signe.",
           "body_en": "Three to five topics, one channel, a written list of what goes to a human, the definition of resolution. The deliverable is a scope signed by the person who runs customer service.",
-          "meta_fr": "Sprint de cadrage si besoin, {{prix.sprint}} € HT les 10 heures",
+          "meta_fr": "Cadrage facultatif : {{prix.sprint}} € HT les 10 heures, déduits si vous signez sous 30 jours",
           "meta_en": "Scoping sprint if needed, €{{prix.sprint.en}} excl. VAT for 10 hours"
         },
         {
           "title_fr": "Préparer la base de connaissance",
           "title_en": "Prepare the knowledge base",
-          "body_fr": "Réunir les sources de vérité, retirer les documents contradictoires ou périmés, nommer un propriétaire et une date de relecture par document.",
+          "body_fr": "Réunir les sources, retirer les documents contradictoires ou périmés, nommer un responsable par document.",
           "body_en": "Gather the sources of truth, remove contradictory or outdated documents, name an owner and a review date per document.",
           "meta_fr": "Du temps de vos équipes",
           "meta_en": "Your teams' time"
@@ -664,7 +573,7 @@
         {
           "title_fr": "Construire en lecture seule, avec escalade et journal",
           "title_en": "Build read-only, with escalation and log",
-          "body_fr": "L'agent consulte la base et les outils en lecture, transmet selon la règle écrite et journalise chaque échange. Les actions qui modifient quelque chose restent à validation humaine.",
+          "body_fr": "L'agent consulte la base et les outils, transmet selon la règle écrite et note chaque échange. Ce qui modifie quelque chose attend une validation.",
           "body_en": "The agent reads the base and the tools, hands over under the written rule and logs every exchange. Actions that change something remain subject to human approval.",
           "meta_fr": "Pilote à partir de {{prix.pilote}} € HT",
           "meta_en": "Pilot from €{{prix.pilote.en}} excl. VAT"
@@ -672,15 +581,15 @@
         {
           "title_fr": "Tester avant d'ouvrir",
           "title_en": "Test before opening",
-          "body_fr": "Vingt cas réels avec la réponse attendue, dont des cas limites, plus des messages piégés (consignes cachées dans un e-mail ou une pièce jointe). On ouvre si le résultat est conforme à ce que vous avez écrit, pas avant.",
+          "body_fr": "Vingt cas réels avec la réponse attendue, des cas limites, des messages piégés. On ouvre si le résultat est conforme à ce que vous avez écrit, pas avant.",
           "body_en": "Twenty real cases with the expected answer, including edge cases, plus booby-trapped messages (instructions hidden in an email or attachment). We open if the result matches what you wrote, not before.",
           "meta_fr": "Recette avec votre équipe",
           "meta_en": "Acceptance testing with your team"
         },
         {
-          "title_fr": "Ouvrir à une part du trafic, relire, élargir",
+          "title_fr": "Ouvrir à une part des demandes, relire, élargir",
           "title_en": "Open to part of the traffic, review, extend",
-          "body_fr": "Une part des demandes d'abord, un échantillon relu chaque semaine, les trois mesures comparées à la base de départ. On élargit le périmètre seulement si la mesure le justifie.",
+          "body_fr": "Un échantillon relu chaque semaine, les mesures comparées au tableau de départ. On élargit seulement si elles le justifient.",
           "body_en": "Part of the requests first, a sample reviewed each week, the three measures compared with the starting base. We extend the scope only if the measurement justifies it.",
           "meta_fr": "Suivi : {{prix.maintenance.p1}} à {{prix.maintenance.p3}} € HT par mois",
           "meta_en": "Monitoring: €{{prix.maintenance.p1}} to €{{prix.maintenance.p3}} excl. VAT a month"
@@ -690,7 +599,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Que fait Waimia pour un service client ?</h2>\n<p>Nous cadrons, construisons et suivons des agents de service client branchés sur vos outils. La page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> pose l'offre d'ensemble, celle de l'<a href=\"/services/agent-support-client\">agent IA de service client</a> décrit celui-ci, et <a href=\"/cas-usages/support-sav\">automatiser le service client et le SAV</a> donne le point de départ par type de demande, avec des études de cas du marché sourcées. L'audit est gratuit. Le pilote est au prix du devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord.</p>\n<p>Le taux de résolution, le délai gagné, l'économie : ces chiffres n'existent qu'après la mesure de départ et la mesure d'après, chez vous.</p>",
+      "html_fr": "<h2>Que fait Waimia pour un service client ?</h2>\n<p>Waimia cadre, construit et suit cet agent, branché sur vos outils : c'est la page <a href=\"/services/agent-support-client\">agent IA de service client</a>. Pour savoir par quel type de demande commencer, lisez <a href=\"/cas-usages/support-sav\">automatiser le service client et le SAV</a>. L'<a href=\"/audit-ia-pme\">audit gratuit</a> de 45 minutes dit si un agent vaut la peine chez vous. Quant au taux de résolution et au temps gagné, personne ne peut les annoncer avant d'avoir mesuré chez vous.</p>",
       "html_en": "<h2>What does Waimia do for a customer service, and what does it not promise?</h2>\n<p>Waimia scopes, builds and monitors customer service agents connected to your tools: the <a href=\"/services/agent-support-client\">AI customer service agent</a> page describes the offer, and the <a href=\"/cas-usages/support-sav\">automating customer service</a> page gives the starting point by type of request, with sourced market case studies. The audit is free. The pilot is at the price on the quote, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first.</p>\n<p>Waimia promises no resolution rate, no time saved, no savings. Those figures exist only after the starting measurement and the measurement after, in your company.</p>"
     },
     {
@@ -706,15 +615,6 @@
       "kicker_fr": "§ Pour aller plus loin",
       "kicker_en": "§ Further reading",
       "cards": [
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agence chatbot et agent IA de service client",
-          "title_en": "Chatbot and AI customer service agent agency",
-          "lead_fr": "Chatbot et agent IA de service client : il répond depuis votre base de connaissance, crée le ticket, passe la main à un humain.",
-          "lead_en": "Customer service chatbot and AI agent: it answers from your knowledge base, creates the ticket, hands over to a human.",
-          "href": "/services/agent-support-client"
-        },
         {
           "kicker_fr": "Cas d'usage",
           "kicker_en": "Use case",
@@ -743,45 +643,39 @@
       "items": [
         {
           "q_fr": "Qu'est-ce qu'un agent IA de service client ?",
-          "a_fr": "C'est un logiciel qui lit les demandes de vos clients en langage libre, répond depuis votre base de connaissance, appelle des outils (suivi de commande, création de ticket) et passe la main à un humain selon une règle écrite. Il garde un journal de chaque échange. Il se distingue d'un chatbot à règles, qui suit un arbre de choix écrit à l'avance, et il exige un périmètre étroit et des garde-fous.",
+          "a_fr": "Un logiciel qui lit les demandes de vos clients en langage libre, répond depuis votre base de connaissance, consulte vos outils et passe la main à une personne selon une règle écrite. Un chatbot à règles, lui, suit un arbre de choix prévu d'avance.",
           "q_en": "What is an AI customer service agent?",
           "a_en": "It is software that reads your customers' requests in free language, answers from your knowledge base, calls tools (order tracking, ticket creation) and hands over to a human under a written rule. It keeps a log of every exchange. It differs from a rule-based chatbot, which follows a decision tree written in advance. It needs a narrow scope and safeguards."
         },
         {
-          "q_fr": "Comment éviter qu'un chatbot de service client invente une réponse ?",
-          "a_fr": "En le faisant répondre depuis vos sources seules, en l'autorisant à dire « je ne sais pas » et à transmettre, en lui faisant citer le passage qui appuie sa réponse, et en relisant chaque semaine un échantillon de conversations. Selon la documentation d'Anthropic, ces techniques réduisent les inventions sans les éliminer : les informations critiques se valident.",
-          "q_en": "How do you stop a customer service chatbot from making up an answer?",
-          "a_en": "By making it answer from your sources alone, allowing it to say \"I don't know\" and hand over, having it quote the passage that backs its answer, and reviewing a sample of conversations each week. Anthropic's documentation says these techniques reduce invention without eliminating it: critical information must be validated."
-        },
-        {
-          "q_fr": "Quand un agent doit-il passer la main à un humain ?",
-          "a_fr": "Quand le client le demande, quand le sujet sort du périmètre écrit, quand aucune source de la base ne répond, et quand le ton monte ou que la demande se répète. Le passage de main emporte l'historique et les actions déjà faites pour que le client ne répète rien. Ces quatre déclencheurs sont ceux de Waimia : adaptez-les à votre activité.",
-          "q_en": "When should an agent hand over to a human?",
-          "a_en": "When the customer asks, when the topic is outside the written scope, when no source in the base answers, and when the tone rises or the request repeats. The handover carries the history and the actions already taken so the customer repeats nothing. These four triggers are Waimia's, to adapt to your business."
-        },
-        {
           "q_fr": "Faut-il dire au client qu'il parle à une IA ?",
-          "a_fr": "Oui. L'article 50 du règlement européen sur l'IA prévoit que les systèmes destinés à interagir directement avec des personnes les informent qu'elles échangent avec une IA, sauf si c'est évident, et la règle générale du règlement s'applique depuis le 2 août 2026. Dites-le dès le premier message. Pour savoir qui est visé, voyez le guide AI Act.",
+          "a_fr": "Oui, dès le premier message. L'article 50 du règlement européen sur l'IA demande que les personnes sachent qu'elles échangent avec une IA, sauf si c'est évident. La règle s'applique depuis le 2 août 2026.",
           "q_en": "Do you need to tell the customer they are talking to an AI?",
           "a_en": "Yes, that is the practice to adopt. Article 50 of the EU AI Act provides that systems intended to interact directly with people inform them that they are dealing with an AI, unless this is obvious, and the regulation's general rule has applied since 2 August 2026. Say so in the first message. This guide is not legal advice: see the AI Act guide."
         },
         {
-          "q_fr": "Comment mesurer le taux de résolution d'un agent IA ?",
-          "a_fr": "Écrivez d'abord la définition : une conversation est résolue si le client confirme, ou ne revient pas sur le même sujet dans un délai que vous fixez, sans passage par un humain. Divisez les conversations résolues par les conversations entrantes, sur le journal, et relisez un échantillon à la main. Deux éditeurs ne comptent pas la résolution de la même façon : ne comparez pas leurs taux.",
-          "q_en": "How do you measure an AI agent's resolution rate?",
-          "a_en": "First write the definition: a conversation is resolved if the customer confirms, or does not return on the same topic within a period you set, without going through a human. Divide resolved conversations by incoming conversations, from the log, and review a sample by hand. Two vendors do not count resolution the same way: do not compare their rates."
+          "q_fr": "Un agent IA peut-il rembourser un client ?",
+          "a_fr": "Il prépare, votre équipe décide. L'agent réunit la commande, votre politique de retour et le message du client, puis propose une réponse. Le remboursement, le geste commercial et le litige restent faits par une personne, parce qu'ils engagent l'entreprise.",
+          "q_en": "Un agent IA peut-il rembourser un client ?",
+          "a_en": "Il prépare, votre équipe décide. L'agent réunit la commande, votre politique de retour et le message du client, puis propose une réponse. Le remboursement, le geste commercial et le litige restent faits par une personne, parce qu'ils engagent l'entreprise."
         },
         {
           "q_fr": "Un chatbot de service client est-il fait pour une petite entreprise ?",
-          "a_fr": "Oui si vos demandes sont répétitives et si quelqu'un relit les conversations chaque semaine. Non si chaque demande est un cas particulier ou si personne n'a le temps de superviser. Commencez par trois à cinq sujets sur un canal, mesurez pendant quatre semaines avant de lancer, puis comparez. Un helpdesk avec agent intégré peut suffire avant de passer au sur mesure.",
+          "a_fr": "Oui si vos demandes sont répétitives et si quelqu'un relit les conversations chaque semaine. Non si chaque demande est un cas particulier, ou si personne n'a le temps de superviser. L'agent intégré à votre logiciel de support peut suffire avant de passer au sur mesure.",
           "q_en": "Is a customer service chatbot made for a small business?",
           "a_en": "Yes if your requests are repetitive and someone reviews the conversations each week. No if every request is a special case or nobody has time to supervise. Start with three to five topics on one channel, measure for four weeks before launching, then compare. A helpdesk with a built-in agent may be enough before moving to custom work."
         },
         {
           "q_fr": "Combien coûte un agent IA de service client ?",
-          "a_fr": "Cela dépend du périmètre. Côté prix publics en octobre 2026 : l'API de Claude Haiku 5.5 coûte 0,10 $ en entrée et 0,50 $ en sortie par million de jetons, et Intercom facture son agent 0,99 $ par « outcome ». Chez Waimia, l'audit est gratuit et le cadrage, facultatif, coûte {{prix.sprint}} € HT pour 10 heures. Le détail des postes est dans le guide du coût d'un projet IA.",
+          "a_fr": "Chez Waimia, un pilote commence à {{prix.pilote}} € HT : la moitié à la commande, l'autre moitié à la livraison. Le suivi coûte ensuite {{prix.maintenance.p1}} € HT par mois au moins, et le modèle se paie à l'usage : Claude Haiku 5.5 est à 0,10 $ par million de jetons lus (un jeton est un morceau de mot) et 0,50 $ par million écrits. Un agent du marché se paie à la résolution : 0,99 $ chez Intercom, 0,50 $ chez HubSpot.",
           "q_en": "How much does an AI customer service agent cost?",
           "a_en": "It depends on the scope. In public prices on 15 October 2026: the Claude Haiku 5.5 API costs $0.10 input and $0.50 output per million tokens, and Intercom bills its agent $0.99 per \"outcome\". At Waimia, the audit is free and scoping, which is optional, costs €{{prix.sprint.en}} excl. VAT for 10 hours. The cost items are detailed in the guide to the cost of an AI project."
+        },
+        {
+          "q_fr": "Combien de temps faut-il pour le mettre en place ?",
+          "a_fr": "Comptez quatre semaines de relevé avant de construire quoi que ce soit. La suite dépend du nombre d'outils à brancher et de l'état de vos documents : le délai est écrit dans votre devis.",
+          "q_en": "Combien de temps faut-il pour le mettre en place ?",
+          "a_en": "Comptez quatre semaines de relevé avant de construire quoi que ce soit. La suite dépend du nombre d'outils à brancher et de l'état de vos documents : le délai est écrit dans votre devis."
         }
       ]
     },

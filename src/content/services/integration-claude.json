@@ -7,7 +7,7 @@
   "description_en": "Claude for business: plan choice (Team, Enterprise), integration connected to your tools, usage rules, trained lead. Scoping €{{prix.sprint.en}} excl. VAT, free audit.",
   "slug": "integration-claude",
   "publishedAt": "2026-06-18T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "tags": [
     "integration-claude",
@@ -59,8 +59,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Intégration Claude en entreprise / Agents IA / MCP",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -160,7 +160,7 @@
       "kicker_en": "§ Claude in business",
       "h1_fr": "Agence d'intégration de <i class=\"acc\">Claude</i> dans votre entreprise",
       "h1_en": "Integrating <i class=\"acc\">Claude</i> into your business",
-      "lede_fr": "L'intégration de Claude en entreprise commence par sortir des comptes personnels. Nous déployons l'assistant d'Anthropic dans votre équipe : bonne offre, outils connectés, consignes partagées, charte, référent formé. Cadrage facultatif à {{prix.sprint}} € HT, puis une équipe pilote.",
+      "lede_fr": "L'intégration de Claude en entreprise commence par sortir des comptes personnels. Nous déployons l'assistant d'Anthropic dans votre équipe : bonne offre, outils connectés, consignes partagées, charte, référent formé. Une équipe pilote d'abord, les autres ensuite.",
       "lede_en": "Integrating Claude at work means rolling out Anthropic's assistant to a team: plan choice (Team or Enterprise), connection to your tools, shared instructions, usage policy, a trained lead. Waimia sets it up for small and mid-size businesses.",
       "badges": [
         {
@@ -176,7 +176,7 @@
           "label_en": "Policy and lead"
         },
         {
-          "label_fr": "Cadrage facultatif : {{prix.sprint}} € HT",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Optional scoping: €{{prix.sprint.en}} excl. VAT"
         }
       ],
@@ -200,8 +200,8 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "le projet, sur devis ; le cadrage à {{prix.sprint}} € HT est facultatif",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
@@ -230,7 +230,7 @@
       "background": "paper",
       "kicker_fr": "§ En quoi consiste l'intégration de Claude en entreprise ?",
       "kicker_en": "§ What does integrating Claude in a business involve?",
-      "statement_fr": "L'<i class=\"acc\">intégration de Claude en entreprise</i> est le déploiement encadré de l'assistant d'Anthropic auprès d'une équipe : l'offre choisie, les outils internes branchés par des connecteurs MCP, des consignes partagées par métier, des règles sur les données autorisées et des utilisateurs formés.",
+      "statement_fr": "Intégrer Claude en entreprise, c'est choisir l'offre (Team ou Enterprise), brancher l'assistant à vos dossiers et à vos outils, écrire les règles d'usage et former une personne qui prendra la suite. Waimia le fait pour des TPE et des PME, dès {{prix.pilote}} € HT, sur devis. À deux, commencez seuls : un abonnement Team suffit.",
       "statement_en": "<i class=\"acc\">Integrating Claude in a business</i> is the supervised rollout of Anthropic's assistant to a team: plan choice, connection to internal tools through MCP connectors, shared instructions per function, rules on permitted data and user training.",
       "pills": [
         {
@@ -273,7 +273,7 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que le déploiement change</h2>\n<p>L'IA est peut-être déjà chez vous. Quelques personnes s'en servent tous les jours, chacune sur son compte, chacune à sa façon. Personne ne sait quels documents clients ont été collés dedans, personne ne réutilise le travail du voisin. Le risque est pris, le gain reste individuel.</p>\n<p>Nous remplaçons cet usage diffus par un cadre, de l'audit à la formation. Qui a un compte, sur quelle offre. Quels outils sont branchés, avec quels droits. Quelles données restent interdites. Quels usages sont attendus par métier, avec des consignes testées plutôt qu'une page blanche.</p>\n<p>Pour mesurer d'abord ce que Claude sait faire aujourd'hui, lisez le guide <a href=\"/ressources/guides/claude-fonctionnalites-pme\">fonctionnalités, offres et prix de Claude</a>. Notre <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours. Pour une équipe de 3 à 10 personnes, la section « Max, Ultra ou Team » de ce guide compare le coût siège par siège. Pour la licence elle-même (sièges, authentification unique, plafonds de dépense), notre page sur la <a href=\"/services/licences-claude-team-enterprise\">configuration des licences Claude Team et Enterprise</a> détaille ce que nous réglons dans l'organisation.</p>\n<h2>Ce qui a changé en septembre 2026</h2>\n<p>Le 16 septembre 2026, Anthropic a annoncé la fusion du chat et de Cowork : Claude décide seul si une demande appelle une réponse ou une tâche complète. Pour une entreprise, la question devient celle-ci : que peut-il faire seul, dans quels dossiers, avec quels connecteurs ? Le détail est dans <a href=\"/ressources/guides/claude-cowork\">Claude Cowork est désormais Claude</a>.</p>\n<h2>Pourquoi acheter des licences ne suffit pas</h2>\n<p>Un déploiement qui s'arrête là laisse des comptes dormir, et les autres font la même chose qu'avant, en plus cher.</p>\n<p>Le gain vient de trois couches au-dessus de la licence : les connexions à vos outils, les consignes et <a href=\"/ressources/guides/claude-skills\">skills Claude</a> qui encodent votre façon de travailler, les <a href=\"/ressources/guides/claude-plugins-entreprise\">plugins</a> qui les diffusent à toute une équipe. Sans elles, Claude reste un chat de plus. Je déconseille d'acheter le moindre siège avant d'avoir nommé deux usages concrets par équipe.</p>\n<p>Quand un usage doit tourner seul, chaque jour, il devient un agent, avec tests et supervision. Anthropic héberge ce type d'agent dans un service en bêta : <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a>.</p>",
+      "html_fr": "<h2>Ce que le déploiement change</h2>\n<p>L'IA est peut-être déjà chez vous. Quelques personnes s'en servent tous les jours, chacune sur son compte, chacune à sa façon. Personne ne sait quels documents clients ont été collés dedans, personne ne réutilise le travail du voisin. Le risque est pris, le gain reste individuel.</p>\n<p>Nous remplaçons cet usage diffus par un cadre, de l'audit à la formation. Qui a un compte, sur quelle offre. Quels outils sont branchés, avec quels droits. Quelles données restent interdites. Quels usages sont attendus par métier, avec des consignes testées plutôt qu'une page blanche.</p>\n<p>Pour mesurer d'abord ce que Claude sait faire aujourd'hui, lisez le guide <a href=\"/ressources/guides/claude-fonctionnalites-pme\">fonctionnalités, offres et prix de Claude</a>. Notre guide de déploiement, en lien au bas de la page, donne la trame des 90 premiers jours. Pour la licence elle-même (sièges, authentification unique, plafonds de dépense), notre page sur la <a href=\"/services/licences-claude-team-enterprise\">configuration des licences Claude Team et Enterprise</a> détaille ce que nous réglons dans l'organisation.</p>\n<h2>Ce qui a changé en septembre 2026</h2>\n<p>Le 16 septembre 2026, Anthropic a annoncé la fusion du chat et de Cowork : Claude décide seul si une demande appelle une réponse ou une tâche complète. Pour une entreprise, la question devient celle-ci : que peut-il faire seul, dans quels dossiers, avec quels connecteurs ?</p>\n<h2>Pourquoi acheter des licences ne suffit pas</h2>\n<p>Un déploiement qui s'arrête là laisse des comptes dormir, et les autres font la même chose qu'avant, en plus cher.</p>\n<p>Le gain vient de trois couches au-dessus de la licence : les connexions à vos outils, les consignes et <a href=\"/ressources/guides/claude-skills\">skills Claude</a> qui encodent votre façon de travailler, les plugins qui les diffusent à toute une équipe. Sans elles, Claude reste un chat de plus. Je déconseille d'acheter le moindre siège avant d'avoir nommé deux usages concrets par équipe.</p>\n<p>Quand un usage doit tourner seul, chaque jour, il devient un agent, avec tests et supervision. Anthropic héberge ce type d'agent dans un service en bêta : Claude Managed Agents.</p>",
       "html_en": "<h2>What the rollout changes</h2>\n<p>AI may already be in your company. A few people use it daily, each on their own account, each their own way. Nobody knows which client documents were pasted in. Nobody reuses a colleague's work. The risk is taken, and the gain stays individual.</p>\n<p>The rollout replaces this scattered use with a framework. Who has an account, on which plan. Which tools are connected, with which rights. Which data is forbidden. Which uses are expected per function, with tested instructions rather than a blank page. To first understand what Claude can do today, the guide <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude features, plans and prices</a> takes stock, and the <a href=\"/ressources/guides/claude-pme\">guide to deploying Claude in an SMB</a> sets out the first 90 days. For a team of 3 to 10 people, the \"Max, Ultra or Team\" section of that guide compares the cost seat by seat. For the licence itself (seats, single sign-on, spending limits), our page on <a href=\"/services/licences-claude-team-enterprise\">configuring Claude Team and Enterprise licences</a> details what we set up in the organisation.</p>\n<h2>What changed in September 2026</h2>\n<p>On 16 September 2026, Anthropic announced the merger of chat and Cowork. In practice, Claude decides by itself whether a request calls for an answer or a full task. For a business, the question becomes: what may it do alone, in which folders, with which connectors. Details in the page <a href=\"/ressources/guides/claude-cowork\">Claude Cowork is now Claude</a>.</p>\n<h2>Why buying licences is not enough</h2>\n<p>A rollout that stops there leaves some accounts idle, and the rest do what they did before, at a higher cost.</p>\n<p>The gain comes from the three layers above the licence: connections to your tools, the instructions and <a href=\"/ressources/guides/claude-skills\">Claude skills</a> that encode how you work, and the <a href=\"/ressources/guides/claude-plugins-entreprise\">plugins</a> that roll them out to a whole team. Without them, Claude is one more chat.</p>\n<p>Waimia works as a Claude agency and integrator: audit, scoping, rollout, training. When a use has to run on its own, every day, it becomes an agent, with tests and supervision. Anthropic offers a service to host it, in beta: <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a>.</p>"
     },
     {
@@ -464,7 +464,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que ça coûte vraiment</h2>\n<p>Trois postes, à chiffrer séparément : les confondre fausse le budget.</p>\n<p>Les licences d'abord. Exemple : 15 personnes en Team Standard facturé à l'année font 15 × 20 × 12 = 3 600 dollars par an ; en mensuel, 15 × 25 × 12 = 4 500 dollars. Passer deux utilisateurs intensifs en Premium ajoute 2 × (100 − 20) × 12 = 1 920 dollars par an en annuel. Ce sont les prix publics d'Anthropic, hors TVA et hors change.</p>\n<p>Sur Team et Enterprise, le quota de chaque siège se mesure sur une fenêtre glissante de cinq heures et sur la semaine, et il est partagé entre le chat, Cowork et Claude Code. Au-delà, des crédits d'usage s'achètent, avec des plafonds par organisation, groupe ou membre. Fixez ces plafonds le premier jour.</p>\n<p>L'usage technique vient ensuite. Si vos développeurs utilisent Claude Code à l'API, Anthropic observe en entreprise environ 13 dollars par développeur et par jour actif, soit 150 à 250 dollars par mois, et moins de 30 dollars par jour pour 90 % des utilisateurs. Enterprise ajoute l'usage au tarif de l'API au prix du siège : sans estimation de volume, ce poste n'a pas de plafond naturel.</p>\n<p>Reste la mise en place, là où le budget se perd en silence : le temps interne passé à tâtonner. Le prix est celui d'un devis que vous validez ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord.</p>\n<p>Les grilles complètes sont sur la page <a href=\"/tarifs\">tarifs</a>, et le <a href=\"/ressources/outils/guide-achat-claude-pme\">guide d'achat Claude pour PME</a> détaille trois budgets complets, pour 5, 15 et 40 personnes.</p>\n<h2>Ce que Claude fait de vos données</h2>\n<p>Sur Team, Enterprise et l'API, Anthropic n'entraîne pas ses modèles sur vos données par défaut. Sur Free, Pro et Max, ce sont les conditions grand public : chaque utilisateur choisit dans ses réglages si ses conversations servent à l'entraînement, et l'entreprise n'a aucune prise sur ce choix. C'est la première raison de fermer les comptes personnels.</p>\n<p>Les applications Claude stockent les données aux États-Unis par défaut ; une résidence européenne passe aujourd'hui par l'API sur Amazon Bedrock ou Google Vertex. Anthropic publie un DPA et des certifications SOC 2 Type 2 et ISO 27001 ; sa page conformité cite HIPAA, mais pas la certification HDS française.</p>\n<p>Le point que presque personne ne voit : l'historique local des sessions Cowork échappe à la politique de rétention de l'organisation et ne se supprime pas depuis la console.</p>\n<p>Le <a href=\"/ressources/outils/kit-conformite-claude-entreprise\">kit conformité et administration</a> liste chaque réglage avec sa valeur par défaut, et la page <a href=\"/conformite-ia\">IA conforme en PME</a> couvre le RGPD et l'AI Act.</p>\n<h2>Autres modèles</h2>\n<p>Claude n'est pas toujours le seul choix à étudier. Quand une exigence sur les données impose un éditeur européen ou un modèle hébergé chez vous, regardez l'<a href=\"/services/integration-mistral-ai\">intégration de Mistral AI</a>. Quand vos équipes travaillent déjà sur ChatGPT, regardez l'<a href=\"/services/integration-chatgpt-openai\">intégration de ChatGPT et d'OpenAI</a>. Dans les deux cas, nous vous disons si Claude convient mieux : le choix se fait sur vos contraintes, pas sur un classement.</p>\n<h2>Claude Duet et les agents proactifs</h2>\n<p>Anthropic a lancé <a href=\"/ressources/guides/claude-duet\">Claude Duet</a> le 21 octobre 2026 : un agent proactif qui surveille vos applications connectées et exécute des tâches, en demandant votre accord avant les actions importantes. Il reprend la mémoire, les skills et les applications connectées de votre compte Claude, mais il n'est pas encore ouvert en France : vous pouvez seulement rejoindre la liste d'attente (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic</a>). Il ne remplace pas le déploiement de Claude dans l'équipe : les règles d'usage, les droits des connecteurs et la validation humaine restent à poser. Pour une mission d'équipe dans vos propres outils, avec journal des actions, un <a href=\"/services/agents-ia\">agent IA sur mesure</a> reste la voie encadrée.</p>",
+      "html_fr": "<h2>Ce que ça coûte vraiment</h2>\n<p>Trois postes, à chiffrer séparément : les confondre fausse le budget.</p>\n<p>Les licences d'abord. Exemple : 15 personnes en Team Standard facturé à l'année font 15 × 20 × 12 = 3 600 dollars par an ; en mensuel, 15 × 25 × 12 = 4 500 dollars. Passer deux utilisateurs intensifs en Premium ajoute 2 × (100 − 20) × 12 = 1 920 dollars par an en annuel. Ce sont les prix publics d'Anthropic, hors TVA et hors change.</p>\n<p>Sur Team et Enterprise, le quota de chaque siège se mesure sur une fenêtre glissante de cinq heures et sur la semaine, et il est partagé entre le chat, Cowork et Claude Code. Au-delà, des crédits d'usage s'achètent, avec des plafonds par organisation, groupe ou membre. Fixez ces plafonds le premier jour.</p>\n<p>L'usage technique vient ensuite. Si vos développeurs utilisent Claude Code à l'API, Anthropic observe en entreprise environ 13 dollars par développeur et par jour actif, soit 150 à 250 dollars par mois, et moins de 30 dollars par jour pour 90 % des utilisateurs. Enterprise ajoute l'usage au tarif de l'API au prix du siège : sans estimation de volume, ce poste n'a pas de plafond naturel.</p>\n<p>Reste la mise en place, là où le budget se perd en silence : le temps interne passé à tâtonner. Le prix est celui d'un devis que vous validez ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord.</p>\n<p>Le <a href=\"#guide-achat\">guide d'achat Claude pour PME</a> détaille trois budgets complets, pour 5, 15 et 40 personnes.</p>\n<h2>Ce que Claude fait de vos données</h2>\n<p>Sur Team, Enterprise et l'API, Anthropic n'entraîne pas ses modèles sur vos données par défaut. Sur Free, Pro et Max, ce sont les conditions grand public : chaque utilisateur choisit dans ses réglages si ses conversations servent à l'entraînement, et l'entreprise n'a aucune prise sur ce choix. C'est la première raison de fermer les comptes personnels.</p>\n<p>Les applications Claude stockent les données aux États-Unis par défaut ; une résidence européenne passe aujourd'hui par l'API sur Amazon Bedrock ou Google Vertex. Anthropic publie un DPA et des certifications SOC 2 Type 2 et ISO 27001 ; sa page conformité cite HIPAA, mais pas la certification HDS française.</p>\n<p>Le point que presque personne ne voit : l'historique local des sessions Cowork échappe à la politique de rétention de l'organisation et ne se supprime pas depuis la console.</p>\n<p>Le <a href=\"/ressources/outils/kit-conformite-claude-entreprise\">kit conformité et administration</a> liste chaque réglage avec sa valeur par défaut.</p>\n<h2>Autres modèles</h2>\n<p>Claude n'est pas toujours le seul choix à étudier. Quand une exigence sur les données impose un éditeur européen ou un modèle hébergé chez vous, regardez l'<a href=\"/services/integration-mistral-ai\">intégration de Mistral AI</a>. Quand vos équipes travaillent déjà sur ChatGPT, regardez l'<a href=\"/services/integration-chatgpt-openai\">intégration de ChatGPT et d'OpenAI</a>. Dans les deux cas, nous vous disons si Claude convient mieux : le choix se fait sur vos contraintes, pas sur un classement.</p>\n<h2>Claude Duet et les agents proactifs</h2>\n<p>Anthropic a lancé Claude Duet le 21 octobre 2026 : un agent proactif qui surveille vos applications connectées et exécute des tâches, en demandant votre accord avant les actions importantes. Il reprend la mémoire, les skills et les applications connectées de votre compte Claude, mais il n'est pas encore ouvert en France : vous pouvez seulement rejoindre la liste d'attente (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic</a>). Il ne remplace pas le déploiement de Claude dans l'équipe : les règles d'usage, les droits des connecteurs et la validation humaine restent à poser. Pour une mission d'équipe dans vos propres outils, avec journal des actions, un <a href=\"/services/agents-ia\">agent IA sur mesure</a> reste la voie encadrée.</p>",
       "html_en": "<h2>What it really costs</h2>\n<p>Three items, to cost separately: mixing them up distorts the budget.</p>\n<p><strong>Licences.</strong> Illustrative example, fictitious headcount: 15 people on Team Standard billed annually make 15 × 20 × 12 = $3,600 a year; monthly, 15 × 25 × 12 = $4,500. Moving two heavy users to Premium adds 2 × (100 − 20) × 12 = $1,920 a year on annual billing.</p>\n<p>Public prices in dollars on 6 October 2026, excluding VAT and exchange rate.</p>\n<p>On Team and Enterprise, each seat's quota is measured over a rolling five-hour window and over the week, and it is shared between chat, Cowork and Claude Code; beyond it, usage credits can be bought, with caps per organisation, group or member. Set those caps on day one.</p>\n<p><strong>Technical usage.</strong> If developers use Claude Code through the API, Anthropic observes around $13 per developer per active day in companies, i.e. $150 to $250 a month, and under $30 a day for 90% of users. Enterprise adds usage at API rates on top of the seat: without a volume estimate, this line has no natural ceiling.</p>\n<p><strong>Setup.</strong> This is where budgets leak quietly: internal time spent fumbling. At Waimia, the price is the one on a quote you approve; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first.</p>\n<p>Full price lists are on the <a href=\"/tarifs\">pricing</a> page, and the <a href=\"/ressources/outils/guide-achat-claude-pme\">Claude buyer's guide for SMBs</a> details three full budgets, for 5, 15 and 40 people.</p>\n<h2>What we checked about your data</h2>\n<p>On Team, Enterprise and the API, Anthropic does not train its models on your data by default. On Free, Pro and Max, consumer terms apply: each user picks in their settings whether their chats are used for training, and the company has no say in it. Claude apps store data in the United States by default; European residency currently goes through the API on Amazon Bedrock or Google Vertex. Anthropic publishes a DPA and SOC 2 Type 2 and ISO 27001 certifications; its compliance page lists HIPAA but not the French HDS health-data certification. The point almost nobody sees: the local history of Cowork sessions is not subject to the organisation's retention policy and cannot be deleted from the console.</p>\n<p>The <a href=\"/ressources/outils/kit-conformite-claude-entreprise\">compliance and administration kit</a> lists every setting with its default value, and the page <a href=\"/conformite-ia\">compliant AI for SMBs</a> covers GDPR and the AI Act.</p>\n<p>Sources: <a href=\"https://claude.com/pricing\" rel=\"noopener\" target=\"_blank\">Claude pricing page</a>, <a href=\"https://claude.com/regional-compliance\" rel=\"noopener\" target=\"_blank\">regional compliance</a>, <a href=\"https://support.claude.com/en/articles/13455879\" rel=\"noopener\" target=\"_blank\">admin help</a>, read on 5 and 6 October 2026.</p>\n<h2>Other models</h2>\n<p>Claude is not always the only choice to study. When a data requirement imposes a European vendor or a model hosted at your site, see <a href=\"/services/integration-mistral-ai\">Mistral AI integration</a>. When your teams already work on ChatGPT, see <a href=\"/services/integration-chatgpt-openai\">ChatGPT and OpenAI integration</a>. In both cases we say whether Claude fits better: the choice is made on your constraints, not on a ranking.</p>\n<h2>Claude Duet and proactive agents</h2>\n<p>Anthropic launched <a href=\"/ressources/guides/claude-duet\">Claude Duet</a> on 21 October 2026: a proactive agent that watches your connected applications and carries out tasks, asking for your approval before important actions. It reuses the memory, skills and connected applications of your Claude account, but it is not open in France yet: all you can do is join the waitlist (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's help centre</a>). It does not replace rolling Claude out to the team: usage rules, connector rights and human approval still have to be set. For a team mission inside your own tools, with an action log, a <a href=\"/services/agents-ia\">custom AI agent</a> remains the controlled route.</p>"
     },
     {
@@ -693,9 +693,35 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Combien coûte une intégration de Claude",
       "h2_en": "How much a Claude integration costs",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : cartographie des usages, budget licences, choix de l'offre et un premier usage branché et mesuré. Le projet se cale sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints.",
+      "lede_fr": "Le projet se cale sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Si le périmètre reste flou, un cadrage facultatif l'écrit d'abord : cartographie des usages, budget licences, choix de l'offre et un premier usage branché et mesuré.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: use-case map, licence budget, plan choice and a first use connected and measured. The project is quoted: we work out the price with you, you approve it, then we work in sprints.",
       "tiers": [
+        {
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
+            "Nouveaux agents et connecteurs MCP supervisés",
+            "Architecture documentée, équipes formées"
+          ],
+          "features_en": [
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
+            "New agents and MCP connectors supervised",
+            "Architecture documented, teams trained"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=integrateur-claude&intent=suite",
+            "variant": "primary"
+          },
+          "featured": true
+        },
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
@@ -718,32 +744,6 @@
             "label_fr": "Réserver mon audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Projet sur devis",
-          "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Réalisé par sprints, au prix du devis",
-            "Nouveaux agents et connecteurs MCP supervisés",
-            "Architecture documentée, équipes formées"
-          ],
-          "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Run in sprints, at the price on the quote",
-            "New agents and MCP connectors supervised",
-            "Architecture documented, teams trained"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=integrateur-claude&intent=suite",
             "variant": "ghost"
           }
         }

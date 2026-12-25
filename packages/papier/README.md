@@ -85,6 +85,8 @@ Un outil calcule son résultat sur la page et n'a pas toujours de fichier à joi
 ## Où corriger
 
 - Tout se modifie ici : ce paquet est la seule source du design. Une nouvelle maquette part de ces fichiers.
-- Le texte d'une page unique est dans `textes/`, celui des autres dans `src/content/`. Le mot qu'un modèle écrit autour d'un contenu est dans `donnees/mots-du-site.json`.
+- Le texte d'une page unique est dans `textes/`, celui des autres dans `src/content/`.
+- Vingt-six adresses ont été dessinées et écrites une par une : la première page de chaque famille, et quelques articles (`DESSINEES`, dans `rend.mjs`). Elles servent leur propre page, texte compris, à la place du modèle général. Leur texte se corrige dans `textes/<nom>.mjs` ; `src/content/` ne leur donne plus que leur titre, leur description, leurs dates et leur catégorie. `essai.mjs` le rappelle quand on les monte.
+- Le mot qu'un modèle écrit autour d'un contenu est dans `donnees/mots-du-site.json`.
 - Un défaut vu sur une page se corrige dans sa pièce : scène dans `gen/scenes/`, pièce commune dans `kit-v15/`. Une pièce commune changée se vérifie avec `node essai.mjs` sur tout le site.
 - Sans modèle général, une page unique garde son propre module dans `gen/` : audit, conformité IA, page auteur, formations, campagnes.

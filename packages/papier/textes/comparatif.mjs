@@ -9,7 +9,7 @@ export default {
       lede: "J'installe Claude par défaut, alors méfiez-vous un peu de moi. Le 23 décembre 2026, j'ai relu les pages officielles des deux éditeurs : même prix, même engagement sur vos données. **Voici quatre cas où je vous dirais de prendre ChatGPT**, et ceux où Claude gagne.",
       boutons: [['15 min avec Simon', 'APPEL']],
       mention: "Appel gratuit de 15 minutes : un choix et sa raison, même si c'est « ChatGPT ». L'audit, 45 minutes, couvre toute l'entreprise, compte rendu écrit compris.",
-      signature: { nom: 'Simon Beros', maj: 'Mis à jour le 24 décembre 2026', lecture: '11 min de lecture' } },
+      signature: { nom: 'Simon Beros', maj: 'Mis à jour le 25 décembre 2026', lecture: '11 min de lecture' } },
 
     { id: 'reponse', fond: 'papier', 
       h2: 'Claude vs ChatGPT : lequel gagne dans votre cas ?',
@@ -68,24 +68,24 @@ export default {
         ["À l'année", '10 personnes × 20 $ × 12', '2 400 $'],
         ['Au mois', '10 personnes × 25 $ × 12', '3 000 $'],
       ] },
-      apres: ["Pendant l'essai, payez au mois. Chez OpenAI, un siège ajouté à l'année vous engage jusqu'au terme.", "Le détail est dans [les offres et prix de Claude](/ressources/guides/claude-fonctionnalites-pme), et dans [Claude Team ou ChatGPT Business, offre par offre](/blog/claude-chatgpt-mistral-offres-equipe).", "Reste la mise en place : écrire les règles, relier vos logiciels, former l'équipe. Je la chiffre sur devis, dès 2 000 € HT, selon le nombre de logiciels à relier ([mes tarifs](/tarifs))."] },
+      apres: ["Pendant l'essai, payez au mois. Chez OpenAI, un siège ajouté à l'année vous engage jusqu'au terme.", "Le détail est dans [les offres et prix de Claude](/ressources/guides/claude-fonctionnalites-pme), et dans [ce que contient l'offre d'équipe de chaque éditeur](/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme#offres-equipe).", "Reste la mise en place : écrire les règles, relier vos logiciels, former l'équipe. Avec Claude, elle commence par la [configuration de Claude Team](/services/licences-claude-team-enterprise). Je la chiffre sur devis, dès 2 000 € HT, selon le nombre de logiciels à relier ([mes tarifs](/tarifs))."] },
 
     { id: 'donnees', fond: 'papier', 
       h2: "Vos données entraînent-elles l'IA, et où sont-elles stockées ?",
       p: ["Avec une offre d'équipe, ni Anthropic ni OpenAI n'entraînent leurs modèles sur vos données par défaut. Le risque le plus proche est dans vos bureaux : quelqu'un qui colle un devis dans son compte personnel."],
       gestes: [
         { h3: 'Fermez les comptes personnels', p: "Le contrat de l'entreprise ne les couvre pas. Invitez chacun dans l'offre d'équipe. Si l'adresse e-mail est la même, ChatGPT peut [copier l'historique](/blog/fusionner-chatgpt-personnel-business) et laisse le compte personnel ouvert ; Claude [en transfère l'essentiel](https://support.claude.com/fr/articles/9267400-deplacer-votre-compte-claude-personnel-vers-une-organisation-team-ou-enterprise), puis ferme ce compte, sans retour. Écrivez ensuite la règle avec mon [modèle de charte IA](/ressources/outils/charte-ia-entreprise)." },
-        { h3: 'Coupez le bouton « pouce »', p: "Un pouce levé ou baissé envoie la conversation à l'éditeur, qui peut alors entraîner ses modèles avec. Anthropic la garde jusqu'à [cinq ans](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training). Dans Claude Team, le réglage « Rate chats » le retire à toute l'équipe." },
+        { h3: 'Coupez le bouton « pouce »', p: "Chez Claude, un pouce levé ou baissé envoie la conversation à Anthropic, qui la garde jusqu'à [cinq ans](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training) et peut entraîner ses modèles avec. Dans Claude Team, le réglage « Rate chats » le retire à toute l'équipe. Chez ChatGPT Business, un pouce [n'autorise pas l'entraînement](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance), sauf accord de votre organisation." },
         { h3: "Pour l'Europe, lisez l'écran de commande", p: "ChatGPT Business y stocke-t-il vos échanges ? La page tarifs d'OpenAI répond non, [son aide répond oui](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored), si la région vous est proposée. Elle ne se change plus ensuite, et une copie reste un temps aux États-Unis. Côté Claude, l'Europe passe par l'API, l'accès des développeurs, chez Amazon ou Google." }],
       marge: [['Un message supprimé', 'Il quitte les serveurs sous 30 jours chez les deux, sauf obligation légale ou de sécurité. Aides des éditeurs, lues le 23 décembre 2026.']] },
 
     { id: 'guide', fond: 'nuit', 
-      h2: "Avant d'acheter Claude, lisez les douze pièges à éviter",
-      p: ["Le guide d'achat met les offres sur une page et dit laquelle convient à huit profils d'entreprise. Il calcule trois budgets, pour 5, 15 et 40 personnes, et finit par les questions à poser avant de signer."],
+      h2: "Avant d'acheter Claude, lisez les six erreurs qui coûtent cher",
+      p: ["Le guide d'achat donne les prix en euros et dit quelle formule prendre, dans cinq cas. Il calcule trois budgets, pour 5, 15 et 40 personnes, avec une fiche pour faire le vôtre, puis montre ce qu'Anthropic répond aux acheteurs."],
       couverture: "Guide d'achat Claude pour PME",
       champs: ['E-mail professionnel', 'Entreprise (facultatif)'],
       bouton: 'Recevoir le guide Claude',
-      mention: 'PDF de 14 pages, envoyé par e-mail.',
+      mention: 'PDF de 15 pages, envoyé par e-mail.',
       relance: "Simon vous écrit une fois, trois jours plus tard, sauf refus ici ou dans l'e-mail. Aucune liste sans votre accord.",
       refus: "Je préfère que Simon ne m'écrive pas trois jours plus tard." },
 
@@ -111,23 +111,23 @@ export default {
       affiches: [
         { href: '/services/integration-claude', slug: 'integration-claude-v2-guichets', metier: 'agents', arret: 'Claude', court: 'Claude en entreprise', titre: "Agence d'intégration de Claude dans votre entreprise", raison: 'Vous choisissez Claude et voulez le relier à vos logiciels.' },
         { href: '/services/integration-chatgpt-openai', slug: 'integration-chatgpt-openai-prise', metier: 'agents', arret: 'ChatGPT', court: 'ChatGPT en entreprise', titre: 'Intégrer ChatGPT et OpenAI en entreprise, dans vos outils métier', raison: 'Vous gardez ChatGPT, avec des règles et des accès bien réglés.' },
-        { href: '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme', slug: 'chatgpt-claude-gemini-perplexity-pme-chaussures', metier: 'bleu', arret: 'Comparatif', court: 'Quatre assistants', titre: 'ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 pour une PME ?', raison: "Vous travaillez sur Google, ou aucun des deux ne vous convient." }] },
+        { href: '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme', slug: 'chatgpt-claude-gemini-perplexity-pme-chaussures', metier: 'bleu', arret: 'Comparatif', titre: 'ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 pour une PME ?', raison: "Vous travaillez sur Google, ou aucun des deux ne vous convient." }] },
 
     { id: 'questions', fond: 'papier', 
       h2: 'Claude ou ChatGPT : sept autres questions de dirigeants',
       questions: [
-        { q: 'Est-ce que Claude est mieux que ChatGPT ?', r: ["Pour rédiger, résumer ou analyser, aucun ne gagne à tous les coups : l'écart dépend de vos documents et change à chaque nouveau modèle. Pour créer une image, prenez ChatGPT. Pour le code, faites essayer Claude Code et Codex à vos développeurs, sur votre propre projet."] },
+        { q: 'Est-ce que Claude est mieux que ChatGPT ?', r: ["Pour rédiger, résumer ou analyser, aucun ne gagne à tous les coups : l'écart dépend de vos documents et change à chaque nouveau modèle. Pour créer une image, prenez ChatGPT. Pour le code, faites essayer [Claude Code](/ressources/guides/claude-code-entreprise) et Codex à vos développeurs, sur votre propre projet."] },
         { q: 'Combien coûte Claude pour une équipe de 40 personnes ?', r: ["9 600 dollars par an en siège Standard, hors taxes (40 × 20 × 12). La même équipe en Premium coûterait 48 000 dollars. D'où mon conseil : du Standard pour tous, puis quelques Premium."] },
         { q: 'Claude et ChatGPT respectent-ils le RGPD ?', r: ["Cela dépend de ce que vous y mettez : aucun outil n'est conforme à lui seul. Les deux éditeurs proposent un contrat de sous-traitance, à faire relire par votre juriste ou votre délégué à la protection des données. Mes repères sont dans [conformité AI Act et RGPD](/conformite-ia)."] },
         { q: 'Comment passer de ChatGPT à Claude ?', r: ["Pour la mémoire, Claude fournit une consigne à coller dans ChatGPT. Vous recopiez ensuite la réponse dans Claude ([mode d'emploi](https://support.claude.com/en/articles/12123587), fonction encore expérimentale). Vos conversations, elles, ne suivent pas. Gardez l'ancien accès le temps de récupérer ce qui compte."] },
         { q: 'Faut-il utiliser les deux ?', r: ["Je ne le conseille pas à une PME. Un seul assistant bien encadré et relié à vos logiciels rend plus de services que deux abonnements sans règle."] },
         { q: 'Et les agents permanents, Claude Duet et ChatGPT dots ?', r: ["C'est un second choix, à faire après celui de l'assistant. Au 23 décembre 2026, seul ChatGPT dots est ouvert aux entreprises françaises. Je les oppose point par point dans [Claude Duet vs ChatGPT dots](/ressources/comparatifs/claude-duet-vs-chatgpt-dots)."] },
-        { q: 'Et Copilot ou Gemini ?', r: ["Ils se posent si toute l'entreprise vit déjà dans Microsoft 365 ou dans Google Workspace. J'ai écrit [ce que paie une PME pour Microsoft 365 Copilot](/blog/microsoft-365-copilot-avis-prix)."] }] },
+        { q: 'Et Copilot ou Gemini ?', r: ["Ils se posent si toute l'entreprise vit déjà dans Microsoft 365 ou dans Google Workspace. J'ai écrit [ce que paie une PME pour Microsoft 365 Copilot](/blog/microsoft-365-copilot-avis-prix), et [ce que fait Gemini en entreprise](/ressources/guides/gemini)."] }] },
 
     { id: 'cloture', fond: 'nuit', 
       h2: 'Choisissez celui que vous saurez encadrer',
       p: ["La différence se fera chez vous, avec une offre d'équipe, une charte, et quelqu'un à qui poser ses questions."],
       boutons: [['Recevoir le guide Claude', '#guide'], ['15 min avec Simon', 'APPEL']],
-      mention: "PDF de 14 pages, par e-mail. Vous penchez pour ChatGPT, ou pour aucun des deux ? Prenez plutôt l'appel, gratuit, de 15 minutes." },
+      mention: "PDF de 15 pages, par e-mail. Vous penchez pour ChatGPT, ou pour aucun des deux ? Prenez plutôt l'appel, gratuit, de 15 minutes." },
   ],
 };

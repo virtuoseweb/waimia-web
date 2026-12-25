@@ -1,10 +1,10 @@
 export default {
-  page: { modele: 'secteur', route: '/secteurs/comptabilite', requete: 'automatisation comptable', title: "Automatisation comptable et IA pour cabinets d'expertise" },
+  page: { modele: 'secteur', route: '/secteurs/comptabilite', requete: 'ia expert comptable', title: "IA pour expert-comptable : pièces, saisie, relances" },
 
 
   sections: [
     { id: 'heros', fond: 'conseil, jour', 
-      h1: "Automatisation comptable et IA pour cabinets d'expertise comptable",
+      h1: "IA pour expert‑comptable : ce que le cabinet délègue, ce qu'il signe",
       lede: "Mi-avril, le bilan est presque prêt. Il manque des justificatifs, et quelqu'un rappelle le client, encore. **Nous construisons l'outil qui réclame, range et contrôle avant l'écriture. Un collaborateur valide ; l'expert-comptable signe.**",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ["Comment se passe l'audit", '/audit-ia-pme']],
       qui: '**Appel direct avec Simon, sans commercial.** 45 minutes en visio, puis le trajet de vos pièces, par écrit, et le premier chantier à ouvrir.',
@@ -15,7 +15,23 @@ export default {
       h2: 'Automatisation comptable : commencez par la pièce qui manque',
       reponse: "L'automatisation comptable prend en charge ce qui précède l'écriture : réclamer la pièce qui manque, la ranger, lire la facture, proposer un compte. Un collaborateur relit et valide. Commencez par les relances : aucune écriture n'en dépend, et l'essai se fait sur un exercice déjà clos.",
       attente: { h3: 'Ce qui dort au compte 471', p: "Un paiement sans justificatif y patiente. Le plan comptable ne l'admet qu'« à titre exceptionnel » et demande de le solder « dans les moindres délais possibles » ([ANC, article 1214-47](https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf), version du 1er janvier 2026). Vos collaborateurs le savent. Il leur manque une réponse du client." },
-      suite: "Aller la chercher, sans oublier personne, est un travail pour l'[automatisation de vos processus](/services/automatisations)." },
+      suite: "Aller la chercher, sans oublier personne, est un travail pour [une automatisation](/services/systemes-operationnels-ia)." },
+
+    { id: 'ia-cabinet', fond: 'papier', 
+      h2: "Que peut faire l'IA dans un cabinet comptable ?",
+      reponse: "L'IA prépare, elle ne valide rien. Elle lit une facture et propose l'écriture, elle compare deux balances ou rédige un courrier ; un collaborateur relit, l'expert-comptable signe. Réclamer une pièce, en revanche, ne demande aucune IA : des règles suffisent.",
+      texte: "Un assistant comme Claude, ChatGPT ou Vibe, celui de Mistral, suffit pour les quatre brouillons que voici. Comptez un abonnement d'équipe, pas un projet. Personne pour relire ? Attendez : l'erreur partirait chez votre client.",
+      entreprise: "Vous êtes l'entreprise, pas le cabinet ? Lisez l'[automatisation comptable en PME](/ressources/guides/automatisation-comptable).",
+      brouillons: { h3: 'Quatre brouillons à demander, puis à relire', l: [
+        "**L'écart entre deux balances.** Les dix comptes qui bougent le plus, et la pièce à demander pour chacun. Dans Excel, [Claude cite les cellules](https://claude.com/docs/office-agents/excel) qu'il a lues.",
+        "**La note sur un texte officiel.** Collez la page du BOFiP ou de Légifrance : vos clients reçoivent l'essentiel, phrase citée à l'appui. Sans elle, l'assistant peut réciter une règle périmée.",
+        "**Le rendez-vous de bilan.** Trois évolutions à commenter, avec la question à poser au dirigeant.",
+        "**Le courrier de la liasse fiscale.** Votre modèle, adapté à un client, avec la liste des phrases modifiées."] },
+      retirer: { h3: 'Que retirer avant de coller un dossier ?', p: [
+        "**Le nom du client, son SIREN, son adresse.** Écrivez « Client A », son secteur et son effectif.",
+        "**Le fichier des écritures (FEC).** Donnez une balance par compte, sans le nom des tiers.",
+        "**La paie, la déclaration sociale (DSN), un IBAN.** Ils restent au cabinet.",
+        "La règle tient aussi avec une offre d'équipe. Claude et ChatGPT n'y entraînent pas leurs modèles sur vos échanges, et chez Mistral votre administrateur peut le couper ; mais le dossier, lui, est sorti de chez vous."] } },
 
     { id: 'logiciel', fond: 'clair', 
       h2: "Sur Pennylane ou ACD, activez d'abord la relance du logiciel",
@@ -24,8 +40,8 @@ export default {
       editeurs: [
         { nom: 'Pennylane', ecrit: "« Envoi automatique de demande comptable » : un message part quand un paiement reste 15 jours sans facture ([aide de Pennylane](https://help.pennylane.com/fr/articles/18635-echanger-avec-un-client-sur-pennylane), décembre 2026).", question: 'Sur lesquels de nos dossiers est-il activé ?' },
         { nom: 'ACD', ecrit: "i-Banque envoie son relevé au client, qui y joint la pièce. L'envoi peut être automatisé ([fiche d'ACD](https://www.acd-groupe.fr/wp-content/uploads/2026/04/FP-i-Banque_Avril2026-1.pdf), 2026).", question: "L'envoi automatique est-il en marche chez nous ?" },
-        { nom: 'Cegid', ecrit: "Une plateforme commune au cabinet et à ses clients, ouverte par API à d'autres logiciels ([Cegid](https://www.cegid.com/fr/solutions/expertise-comptable/), décembre 2026).", question: 'Relance-t-elle seule un client quand une pièce manque ?' },
-        { nom: 'Sage', ecrit: "Dans Sage for Accountants, l'IA extrait et préremplit les informations de la facture.", question: 'Peut-on exporter la liste des paiements sans pièce ?' }],
+        { nom: 'Cegid', ecrit: "Une plateforme commune au cabinet et à ses clients, qui reprend aussi les flux de paie, de caisse et de facturation d'autres logiciels ([Cegid](https://www.cegid.com/fr/solutions/expertise-comptable/), décembre 2026).", question: 'Relance-t-elle seule un client quand une pièce manque ?' },
+        { nom: 'Sage', ecrit: "Dans Sage for Accountants, l'IA extrait et préremplit les informations de la facture ([Sage](https://www.sage.com/fr-fr/experts-comptables/saisie-comptable-automatique/), décembre 2026).", question: 'Peut-on exporter la liste des paiements sans pièce ?' }],
       chute: "Si cela suffit, gardez votre budget. Pas de réponse ? L'audit dit si l'outil que vous payez s'en charge.",
       reste: { h3: 'Ce qui reste à la main, et où nous travaillons', l: [
         'Les dossiers en comptabilité de trésorerie : le réglage de Pennylane ne les couvre pas.',
@@ -75,10 +91,10 @@ export default {
       table: { legende: "Automatisation de la saisie comptable et de ce qui l'entoure", tetes: ['Tâche', 'Ce que vous recevez', 'Avec quoi', 'Risque'], lignes: [
         ['Réclamer les pièces', 'La liste par client, prête à partir', 'n8n', 'Faible'],
         ['Recevoir et ranger', 'La pièce au bon dossier, un accusé pour le client', 'n8n', 'Faible'],
-        ['Lire une facture, proposer un compte', "L'écriture préparée, à valider", 'Votre logiciel, puis Claude', 'Moyen : un mauvais compte passe vite'],
+        ['[Lire une facture](/services/agent-traitement-documents), proposer un compte', "L'écriture préparée, à valider", 'Votre logiciel, puis Claude', 'Moyen : un mauvais compte passe vite'],
         ['Contrôler avant relecture', 'Les doublons, les montants inhabituels, la TVA absente', 'n8n et Claude', 'Moyen'],
-        ['Suivre les [factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)', "L'écart entre la facture et le paiement prévu", 'n8n ou Make', 'Moyen'],
-        ['Répondre aux questions courantes', 'Un brouillon, sans conseil individuel', '[Agent IA](/services/agents-ia)', 'Moyen'],
+        ['Suivre les [factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)', "L'écart entre la facture et le paiement prévu", 'n8n ou [Make](/services/automatisation-make)', 'Moyen'],
+        ['Répondre aux questions courantes', 'Un brouillon, sans conseil individuel', '[Agent IA](/services/agents-ia) et [base de connaissance](/services/base-de-connaissance-ia)', 'Moyen'],
         ['Préparer la révision', "Les écarts d'un exercice à l'autre, avec leur pièce", 'Claude', 'Élevé : une erreur plausible se voit mal'],
       ],
         note: "n8n et Make enchaînent des actions entre vos logiciels ; Claude est un modèle d'IA. Le risque est notre appréciation : refaites-la avec [la grille des tâches à automatiser](/ressources/outils/grille-taches-a-automatiser)." },
@@ -96,7 +112,7 @@ export default {
       engagement: { h3: "Ce que nous signons", p: "« Garder confidentielles les informations reçues pendant la durée du contrat et pendant 2 ans après son terme » ([conditions de vente](/cgv), article 10). Ce n'est pas le secret professionnel, et l'audit vient avant le contrat : n'y nommez aucun client." },
       texte: ["La relance suit des règles : à chaque paiement sans pièce, elle prépare un message d'après un texte que vous avez approuvé. Aucun modèle d'IA ne lit le dossier, [n8n](/services/automatisation-n8n) suffit.",
         "Lire une facture demande ensuite un modèle comme Claude : la pièce part chez son éditeur. La CNIL conseille d'y éviter autant que possible les données personnelles ([questions-réponses de la CNIL](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative))."],
-      ordre: { h3: "Ce que rappelle l'Ordre", p: "« Pas de mails clients, de FEC, de DSN… non anonymisés dans des sites non maîtrisés », écrit son Conseil national dans [sa notice sur ChatGPT](https://www.experts-comptables.fr/sites/default/files/assets/files/COMMENT%20UTILISER%20CHATGPT%20-%20A4_p%C3%A0p.pdf). Voyez aussi [le secret professionnel en détail](/cas-usages/finance-comptabilite)." },
+      ordre: { h3: "Ce que rappelle l'Ordre", p: "« Pas de mails clients, de FEC, de DSN… non anonymisés dans des sites non maîtrisés », écrit son Conseil national dans [sa notice sur ChatGPT](https://www.experts-comptables.fr/sites/default/files/assets/files/COMMENT%20UTILISER%20CHATGPT%20-%20A4_p%C3%A0p.pdf). Elle donne aussi une charte d'usage en cinq points, et présente ExpertCHAT, l'assistant de l'Ordre : il répond sur l'exercice professionnel, pas sur la fiscalité.\n\nLe secret professionnel, lui, tient à [l'article 21 de l'ordonnance de 1945](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033678954), sous les peines de l'article 226-13 du code pénal. Aucun contrat avec un éditeur d'IA ne vous en libère." },
       ecrit: { h3: 'Écrit avant de brancher', l: ["Ce que l'outil lit, dossier par dossier.", 'Où il tourne, et où part le résultat.', 'Ce que le fournisseur du modèle conserve.'] } },
 
     { id: 'essai', fond: 'papier', 
@@ -113,7 +129,7 @@ export default {
         ['Premier système', 'Dès 2 000 € HT', "Sur devis, pour cette seule tâche : la relance en service, chaque liste relue avant l'envoi."],
         ['Ensuite, chaque mois', 'Dès 99 € HT', "L'hébergement et le suivi, 30 € de frais compris ; n8n s'y ajoute, au coût réel, sans marge. Vous arrêtez quand vous voulez."]],
       mesure: 'Après la première clôture, vous comptez les pièces obtenues sans appel. Nous ne promettons aucun chiffre avant.',
-      note: "Le délai est écrit dans votre devis. Plusieurs tâches ? Voyez [tous les tarifs](/tarifs)." },
+      note: "Le délai est écrit dans votre devis. Plusieurs tâches ? Voyez [tous les tarifs](/tarifs). Il vous faut aussi un site ? Le [site d'expert-comptable](/services/site-internet-expert-comptable) a un prix fixe." },
 
     { id: 'questions', fond: 'clair', 
       h2: 'Saisie, logiciel, équipe : ce que demandent les cabinets',
@@ -131,6 +147,6 @@ export default {
       mention: '45 minutes en visio, gratuites. Vous recevez ensuite, par écrit, le trajet de cette pièce et un ou deux chantiers classés.',
       tirer: 'Poussez la pièce dans son trou.',
       qui: 'Appel direct avec Simon, sans commercial.',
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
+      maj: 'Page mise à jour le 25 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
   ],
 };

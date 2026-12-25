@@ -67,7 +67,7 @@ export default {
       {
         si: "Si tout est « En ordre »",
         alors: "Rien à faire pour l'instant. Gardez cette fiche datée comme point de comparaison.",
-        lien: ['Relire la méthode plus tard', '/blog/audit-site-internet-pme'],
+        lien: ['Relire la méthode plus tard', '/ressources/outils/grille-audit-site-internet'],
         rien: true,
       },
     ],

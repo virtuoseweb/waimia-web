@@ -20,7 +20,8 @@ const entreprise = (dedans) => dedans.replace('name="entreprise"', 'name="compan
 
 const REGLES = [
   [/\bclass="pied-lettre"/, (a, d) => envoie(a, d, '/api/newsletter')],
-  [/\bclass="formulaire"/, (a, d, { slugDe, ressources, relance, joint }) => {
+  [/\bclass="formulaire"/, (a, brut, { slugDe, ressources, relance, joint }) => {
+    const d = brut.replace(RELANCE.replace('e-mail', 'e\u2011mail'), RELANCE); // un article dessiné garde le trait insécable
     const id = /\sid="([^"]+)"/.exec(a)?.[1] || '', slug = slugDe(id), fichier = ressources[slug]?.fichier;
     // le résultat d'un outil se calcule sur sa page, dont le script le joint à l'envoi. Sans fichier ni résultat, la page promettrait ce qui ne part pas
     if (!fichier && !(ressources[slug] && joint)) throw new Error(`formulaire « ${id} » : aucun fichier à envoyer pour « ${slug || 'aucune ressource'} »`);
@@ -32,7 +33,7 @@ const REGLES = [
   // la page Contact : ses champs portent déjà les noms de la route, son script (gen/scenes/contact7-js.mjs) y met l'offre cliquée et appelle wmEnvoi
   [/\bclass="ct-lettre"/, (a, d) => envoie(a, d, '/api/contact')],
   // une recherche ou un filtre dans la page : rien ne part
-  [/\brole="search"|\bclass="fi-f"|\sdata-l15="/, (a, d) => `<form${a} data-form-local>${d}</form>`],
+  [/\brole="search"|\bclass="fi-f"|\sdata-l15="|\sid="bi-form"/, (a, d) => `<form${a} data-form-local>${d}</form>`],
   // la lettre proposée sous une liste (blog, actualités) : son script (jsLettre, gen/scenes/bibliotheque.mjs) appelle wmEnvoi
   [/\sid="f-lettre"/, (a, d) => envoie(a, `${d}<p class="fo-dit" role="status" tabindex="-1"></p>`, '/api/newsletter')],
 ];

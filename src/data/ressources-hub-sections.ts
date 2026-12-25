@@ -261,7 +261,7 @@ const G9: Record<G9View, {
       { href: '/ressources/guides/agent-ia-definition', phrase_fr: 'Ce qui distingue un agent IA d\'un chatbot, son coût d\'usage et les questions à poser à un vendeur.', phrase_en: 'What sets an AI agent apart from a chatbot, its running cost and the questions to ask a vendor.' },
       { href: '/ressources/guides/cout-projet-ia-pme', phrase_fr: 'Huit postes de coût, avec des prix publics d\'API, de licences et de serveur.', phrase_en: 'Eight cost items, with public API, licence and server prices.' },
       { href: '/ressources/guides/rgpd-agents-ia-checklist', phrase_fr: 'Douze points à vérifier avant de déployer un agent IA qui traite des données personnelles.', phrase_en: 'Twelve points to check before deploying an AI agent that handles personal data.' },
-      { href: '/ressources/guides/roi-automatisation', phrase_fr: 'Mesure de départ, coût complet et seuil de rentabilité, avec un tableau de calcul à refaire.', phrase_en: 'Starting measure, full cost and break-even point, with a calculation table to redo.' },
+      { href: '/ressources/guides/choisir-agence-ia-pme', phrase_fr: 'Dix critères pour choisir une agence IA, appliqués à huit agences et à la nôtre.', phrase_en: 'Ten criteria to choose an AI agency, applied to eight agencies and to ours.' },
     ],
     groups_h2_fr: 'Les guides par thème',
     groups: [
@@ -275,7 +275,7 @@ const G9: Record<G9View, {
   articles: {
     intro_h2_fr: 'Un blog IA PME écrit depuis le terrain',
     intro_html_fr: `<p>Ce blog IA PME réunit les notes de terrain de Simon Beros sur l'intelligence artificielle et l'automatisation : agents IA, n8n, Claude, CRM, conformité. Chaque article est daté, signé et sourcé, avec les coûts et les limites quand ils comptent.</p>
-<p>On y trouve des tutoriels pas à pas, comme la <a href="/blog/automatiser-relance-devis-n8n">relance de devis avec n8n</a> ; des comparatifs d'offres, comme <a href="/blog/claude-chatgpt-mistral-offres-equipe">Claude Team, ChatGPT Business et Mistral Vibe Team</a> ; des grilles de lecture de textes, comme l'<a href="/blog/ai-act-pme-utilisatrice-ia">AI Act pour une PME qui utilise ChatGPT ou Claude</a> ; et des essais, comme le calcul entre développer un outil sur mesure et acheter un SaaS.</p>
+<p>On y trouve des tutoriels pas à pas, comme la <a href="/blog/automatiser-relance-devis-n8n">relance de devis avec n8n</a> ; des comparatifs d'offres, comme <a href="/blog/chatgpt-pro-ou-business-petite-equipe">ChatGPT Pro ou Business en petite équipe</a> ; des grilles de lecture de textes, comme l'<a href="/blog/ai-act-pme-utilisatrice-ia">AI Act pour une PME qui utilise ChatGPT ou Claude</a> ; et des essais, comme le calcul entre développer un outil sur mesure et acheter un SaaS.</p>
 <p>Les articles se regroupent par thème, avec un guide pilier pour chacun. Les actualités de l'IA ont leur propre page, avec l'heure et les sources de chaque billet. Une <a href="#newsletter">newsletter</a>, une fois par mois au plus, reprend l'essentiel, sans promotion. Pour savoir ce qui s'applique à votre entreprise, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> part de vos tâches réelles.</p>`,
     selection_kicker_fr: '§ La sélection',
     selection_kicker_en: '§ Editor’s picks',
@@ -284,10 +284,10 @@ const G9: Record<G9View, {
     picks: [
       { href: '/blog/agent-ia-entreprise-exemples', phrase_fr: 'Des exemples d\'agents IA par fonction, avec leurs garde-fous et des prix publics datés.', phrase_en: 'Examples of AI agents by function, with their guardrails and dated public prices.' },
       { href: '/blog/automatiser-relance-devis-n8n', phrase_fr: 'Un tutoriel n8n pour relancer un devis à J+3 et J+7, arrêté dès que le client répond.', phrase_en: 'An n8n tutorial to follow up a quote at D+3 and D+7, stopped as soon as the client replies.' },
-      { href: '/blog/claude-chatgpt-mistral-offres-equipe', phrase_fr: 'Prix, sièges, crédits API, entraînement et hébergement des offres d\'équipe, comparés.', phrase_en: 'Prices, seats, API credits, training and hosting of team plans, compared.' },
+      { href: '/blog/chatgpt-pro-ou-business-petite-equipe', phrase_fr: 'Le calcul entre ChatGPT Pro et Business pour 3, 5 et 10 personnes.', phrase_en: 'ChatGPT Pro or Business: the maths for 3, 5 and 10 people.' },
       { href: '/blog/ai-act-pme-utilisatrice-ia', phrase_fr: 'Les obligations d\'une PME qui utilise ChatGPT ou Claude, avec une grille par usage.', phrase_en: 'The obligations of an SME that uses ChatGPT or Claude, with a grid by use.' },
       { href: '/blog/apparaitre-dans-chatgpt-pme', phrase_fr: 'Le robot à autoriser, deux erreurs courantes et six contrôles à faire vous-même.', phrase_en: 'The robot to allow, two common mistakes and six checks to run yourself.' },
-      { href: '/blog/audit-site-internet-pme', phrase_fr: 'La grille d\'audit avant une refonte : ce qui se corrige seul, ce qui justifie de refaire.', phrase_en: 'The audit grid before a redesign: what fixes itself, what justifies a rebuild.' },
+      { href: '/blog/refonte-site-seo-sans-perdre-trafic', phrase_fr: 'Refaire son site sans perdre son trafic Google : avant, le jour J, quatre semaines après.', phrase_en: 'Redesigning a site without losing Google traffic: before, on the day, four weeks after.' },
     ],
     groups_h2_fr: 'Les articles par thème',
     groups: [

@@ -25,7 +25,7 @@ export default {
       reponse: `Un audit IA (intelligence artificielle) passe les tâches d'une entreprise en revue, avec leur fréquence et leur durée. Il dit lesquelles s'automatisent, lesquelles seulement en partie, et lesquelles restent à un humain. **Chez Waimia, il est gratuit, dure ${MIN} minutes en visio, et vous gardez la cartographie : ce tri, écrit, tâche par tâche.**`,
       simon: { h3: 'En face de vous, celui qui fera le travail', p: "Je mène l'audit et, si vous lancez un chantier, je le construis. Un projet livré : Createca, centre d'art-thérapie à Bordeaux, où [un agent met le site à jour](/cas-clients/createca) quand l'équipe le demande.", signe: 'Simon Beros, ingénieur en systèmes IA' },
       label: ['Activateur France Num', 'https://www.francenum.gouv.fr/activateurs/beros-simon'],
-      vente: { h3: 'Rien à acheter ce jour-là', p: "Pas de présentation commerciale ni de questionnaire à remplir avant. [Nos services IA](/services) se lisent en ligne." },
+      vente: { h3: 'Rien à acheter ce jour-là', p: "Pas de présentation commerciale ni de questionnaire à remplir avant. Lisez en ligne [nos services IA](/services), et [qui vous répond](/agence)." },
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
       mention: `${MIN} minutes en visio, puis vos tâches classées, par écrit.` },
 
@@ -54,7 +54,7 @@ export default {
 
     { id: 'deroule', fond: 'conseil, nuit', 
       h2: 'Dix minutes sur vos outils, vingt sur vos tâches, quinze pour trancher',
-      intro: 'Sur Google Meet ou Zoom. Vous racontez, nous notons.',
+      intro: 'Sur Google Meet ou Zoom, même à [Bordeaux](/implantations/bordeaux). Vous racontez, nous notons.',
       etapes: [
         { quand: '0 à 10 min', t: 'Vos outils', d: "Messagerie, tableurs, ERP (le logiciel des ventes, du stock, de la compta), et vos premiers essais d'IA." },
         { quand: '10 à 30 min', t: 'Deux ou trois process, tâche par tâche', d: "Qui s'en charge, combien de fois, combien de minutes, avec quelles exceptions ?" },
@@ -69,10 +69,10 @@ export default {
       libelles: ['Nous demanderons', 'Vous aurez en tête'],
       choix: [
         { service: 'Je ne sais pas encore', demande: "Ce que quelqu'un ressaisit, relance, vérifie ou recopie chaque semaine.", apporte: 'Votre semaine. Une grille classe cinq tâches en dix minutes, sans e-mail.', lien: ['Grille des tâches à automatiser', '/ressources/outils/grille-taches-a-automatiser'] },
-        { service: 'Comptabilité', demande: 'Qui saisit les factures, et votre logiciel accepte-t-il un import ou une API (la prise qui le relie aux autres) ?', apporte: "Le nom du logiciel et le nombre de pièces par mois. Un logiciel fermé peut arrêter un projet.", lien: ["Cas d'usage : la comptabilité", '/cas-usages/finance-comptabilite'] },
-        { service: 'Commercial', demande: 'Où arrivent les demandes, et qui sait quels devis dorment ?', apporte: "Une réponse franche sur votre CRM, le suivi des clients. S'il n'est pas rempli, l'automatisation ne le sauvera pas.", lien: ['Automatiser le suivi des leads', '/cas-usages/generer-plus-de-leads'] },
+        { service: 'Comptabilité', demande: 'Qui saisit les factures, et votre logiciel accepte-t-il un import ou une API (la prise qui le relie aux autres) ?', apporte: "Le nom du logiciel et le nombre de pièces par mois. Un logiciel fermé peut arrêter un projet.", lien: ["L'IA en comptabilité", '/secteurs/comptabilite'] },
+        { service: 'Commercial', demande: 'Où arrivent les demandes, et qui sait quels devis dorment ?', apporte: "Une réponse franche sur votre CRM, le suivi des clients. S'il n'est pas rempli, l'automatisation ne le sauvera pas.", lien: ["Un CRM que l'équipe remplit", '/services/crm-scoring-routing'] },
         { service: 'Service client', demande: 'Quelle question revient le plus, et où se trouve la réponse ?', apporte: 'Le nombre de demandes par semaine. Sous une dizaine, une FAQ et des réponses types suffisent.', lien: ['Automatiser le service client', '/cas-usages/support-sav'] },
-        { service: 'Direction', demande: 'Qui recalcule le chiffre du mois, et combien de versions circulent ?', apporte: 'Le temps que votre équipe passe à le sortir.', lien: ['Centraliser ses données', '/cas-usages/centraliser-donnees'] },
+        { service: 'Direction', demande: 'Qui recalcule le chiffre du mois, et combien de versions circulent ?', apporte: 'Le temps que votre équipe passe à le sortir.', lien: ['Un reporting sans tableur refait', '/services/donnees-reporting'] },
       ] },
 
     { id: 'apres', fond: 'nuit', 
@@ -93,7 +93,7 @@ export default {
       dire: "S'il ne vous sert à rien, je préfère le dire ici que dans un devis.",
       signe: 'Simon Beros',
       table: { legende: `Moins de cinq personnes et rien de répétitif : gardez vos ${MIN} minutes`, tetes: ['Votre situation', 'Où aller à la place'], lignes: [
-        ['Une petite équipe, peu de volume', 'Pour écrire et chercher, un abonnement suffit souvent, [Claude ou ChatGPT](/ressources/comparatifs/claude-vs-chatgpt-pme)'],
+        ['Une petite équipe, peu de volume', "Pour écrire et chercher, un abonnement suffit souvent, [Claude ou ChatGPT](/ressources/comparatifs/claude-vs-chatgpt-pme) ; voyez [par où commencer avec l'IA](/blog/ia-pme-guide-complet-2026)"],
         ['Un cahier des charges déjà écrit', '[Envoyez-le par message](/contact?intent=message), réponse sous 24 heures ouvrées'],
         ['Une équipe à former', `[Formations IA](/formations), ${TRAINING_FORMATS.map((f) => f.hours).join(' ou ')} heures par session`],
         ["Un doute RGPD ou AI Act, la loi européenne sur l'IA", '[Conformité IA](/conformite-ia), calendrier et questions à régler'],

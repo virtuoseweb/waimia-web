@@ -9,9 +9,9 @@ export default {
     { id: 'questions', h2: 'Questions fréquentes' },
     { id: 'cloture', h2: 'Une question sur votre cas ?', p: ["Décrivez-moi votre situation. En 15 min, vous repartez avec la prochaine étape, même si c'est d'attendre."], boutons: [['15 min avec Simon', 'APPEL']] },
     { id: 'silos', h3: 'Se faire aider', liens: {
-      applications: ['Application métier sur mesure', '/services/applications-internes'], automatisation: ['Automatisation des processus', '/services/automatisations'], agents: ['Agents IA pour entreprise', '/services/agents-ia'],
-      claude: ['Claude en entreprise', '/services/integration-claude'], web: ['Agence site web', '/services/site-web-ia'], commercial: ['Système commercial B2B', '/services/systeme-commercial'], acquisition: ["Système d'acquisition", '/services/systeme-acquisition'],
-      donnees: ['Tableau de bord automatisé', '/services/donnees-reporting'], conseil: ['Consultant IA', '/services/consultant-ia-claude'], conformite: ['Conformité IA : RGPD et AI Act', '/conformite-ia'], formation: ['Formations IA', '/formations'] } },
+      applications: ['Logiciel métier sur mesure', '/services/applications-internes'], automatisation: ["Agence d'automatisation IA", '/services/systemes-operationnels-ia'], agents: ['Agents IA pour entreprise', '/services/agents-ia'],
+      claude: ['Claude en entreprise', '/services/integration-claude'], web: ['Création de site internet', '/services/site-web-ia'], commercial: ['Agence de prospection B2B', '/services/prospection-automatisee'], acquisition: ['Agence IA marketing', '/services/ia-marketing'],
+      donnees: ['Reporting pour PME', '/services/donnees-reporting'], conseil: ['Consultant IA', '/services/consultant-ia-claude'], conformite: ['Conformité IA : RGPD et AI Act', '/conformite-ia'], formation: ['Formations IA', '/formations'] } },
     { id: 'diagnostic-maturite-ia', boutons: [['Faire le diagnostic', '/ressources/diagnostics/maturite-ia']] },
     { id: 'grille-taches-a-automatiser', boutons: [['Classer mes tâches', '/ressources/outils/grille-taches-a-automatiser']] },
     { id: 'calculateur-roi-ia', forme: 'distributeur', h2: 'Chiffrez le gain avant de vous engager',

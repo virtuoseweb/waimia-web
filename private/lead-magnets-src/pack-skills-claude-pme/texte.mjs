@@ -58,7 +58,7 @@ export default {
       {
         si: "Si chacun s'y prend à sa façon",
         alors: "N'installez rien pour l'instant. Écrivez d'abord la procédure.",
-        lien: ['Écrire une procédure', '/cas-usages/standardiser-processus'],
+        lien: ['Choisir et décrire une tâche', '/ressources/guides/taches-a-automatiser-pme'],
         rien: true,
       },
       {

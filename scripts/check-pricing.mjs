@@ -166,7 +166,10 @@ if (DIST) {
     }
     const page = rel.replaceAll('\\', '/');
     if (/\/formations\/[^/]+\/index\.html$/.test(page)) {
-      const shown = [...html.matchAll(TRAINING)].map((m) => `${Number(m[1])}:${digits(m[2])}`);
+      // une étiquette dessinée dit « 10 heures », puis « 2 000 € HT » : on lit le texte de la page, balises retirées
+      const texte = html.replace(/<svg[\s\S]*?<\/svg>|<[^>]+>/g, ' ').replace(/&nbsp;|&#160;/g, ' ').replace(/\s+/g, ' ');
+      const etiquettes = [...texte.matchAll(/(\d+) heures (\d[\d ]*) ?€ HT/g)];
+      const shown = [...html.matchAll(TRAINING), ...etiquettes].map((m) => `${Number(m[1])}:${digits(m[2])}`);
       for (const f of formats) {
         if (!shown.includes(`${f.hours}:${f.price}`)) errors.push(`${rel} format ${f.hours} h / ${f.price} € non affiché`);
       }

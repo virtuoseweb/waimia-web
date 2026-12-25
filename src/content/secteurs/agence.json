@@ -1,8 +1,8 @@
 {
-  "title_fr": "Partenariat agences : Waimia en marque blanche",
-  "seoTitle_fr": "Partenariat agences : Waimia en marque blanche",
+  "title_fr": "Création de site internet et d'IA en marque blanche, pour les agences",
+  "seoTitle_fr": "Création de site internet et IA en marque blanche",
   "title_en": "Agency partnership: Waimia in white label",
-  "description_fr": "Agences, cabinets de conseil, ESN : Waimia fabrique en marque blanche les agents IA, automatisations et logiciels que vous vendez. Conditions sur devis.",
+  "description_fr": "Création de site internet, d'automatisations et de logiciels en marque blanche pour agences : votre client ne voit que vous, le code vous est remis.",
   "description_en": "Agencies, consulting firms, IT services: Waimia builds in white label the AI agents, automations and software you sell. Terms by quote.",
   "slug": "agence",
   "publishedAt": "2026-06-29",
@@ -15,19 +15,15 @@
   "pains_fr": [
     {
       "title": "Vos clients demandent de l'IA, vous n'avez pas l'équipe",
-      "body": "Un client veut un agent de support ou l'automatisation de ses relances. Recruter un profil rare pour un premier projet n'a pas de sens, et refuser la mission fait partir le client chez un concurrent."
+      "body": "Votre client demande « un truc avec de l'intelligence artificielle ». Vous dites oui. Personne chez vous ne sait encore le construire."
     },
     {
-      "title": "Un seul interlocuteur pour le client",
-      "body": "Le contrat, la facture et le suivi doivent rester à votre nom. Un sous-traitant qui démarche votre client ou le rappelle directement vous coûte la relation."
+      "title": "Un devis à rendre sans connaître le coût",
+      "body": "Idée, textes, charte, prix : les trois premiers sont prêts. Il manque ce que coûte la partie qui tourne derrière, et la réponse est attendue lundi."
     },
     {
       "title": "Un livrable que personne ne sait reprendre",
-      "body": "Un workflow monté en un week-end, sans documentation ni accès au nom du client : quand la personne part, le projet reste en panne et c'est vous qu'on appelle."
-    },
-    {
-      "title": "Un prototype qui ne passe jamais en production",
-      "body": "La démo plaît, puis arrivent les droits d'accès, le coût d'usage du modèle et la relecture humaine. Sans cadrage, le projet s'arrête là."
+      "body": "Le formulaire ne part plus. L'indépendant qui l'avait monté ne répond pas, et c'est votre numéro que le client connaît."
     }
   ],
   "pains_en": [
@@ -68,24 +64,28 @@
   "ctaPrimary_fr": "Parler d'un projet en marque blanche →",
   "ctaPrimary_en": "Talk about a white-label project →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Contactez-vous nos clients sans nous ?",
-      "a": "La règle se fixe par écrit avant le premier projet, comme une clause du devis : qui parle au client final, et à quelle étape. Elle se décide avec vous, pas après coup."
+      "q": "Faut-il dire à mon client que vous existez ?",
+      "a": "Dans le contrat, oui. La loi sur la sous-traitance demande à l'entreprise qui signe de faire accepter chaque sous-traitant par son client (loi du 31 décembre 1975, article 3). Et si nous touchons à des données personnelles, il doit l'autoriser par écrit (RGPD, article 28). Une clause suffit ; faites-la relire par votre avocat. Au quotidien, il ne parle qu'à vous."
     },
     {
-      "q": "Combien coûte une collaboration en marque blanche ?",
-      "a": "La réalisation est au prix du devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage à {{prix.sprint}} € HT l'écrit ; il se déduit du projet s'il est signé sous 30 jours. Il n'y a pas de grille de partenariat publique : les conditions se fixent sur devis."
+      "q": "Contactez-vous mes clients sans moi ?",
+      "a": "Non. Vous restez leur seul interlocuteur, et notre devis l'écrit. Vous voulez Simon à une réunion ? Il vient à votre demande, et c'est vous qui le présentez."
     },
     {
-      "q": "À qui appartiennent le code et les accès ?",
-      "a": "Le code est remis à votre client avec sa documentation : il peut le modifier ou le confier à quelqu'un d'autre. Par défaut, le système tourne sur nos comptes, en Europe si votre client le demande ; il peut aussi demander des comptes à son nom, au même prix de maintenance. Ses données lui appartiennent."
+      "q": "Marque blanche ou sous-traitance : quelle différence ?",
+      "a": "La sous-traitance est le contrat : vous nous confiez une partie de ce que vous avez vendu. La marque blanche, ou white label, est la façon de livrer : sous votre nom. Ici, les deux vont ensemble."
     },
     {
-      "q": "Quels projets pouvez-vous prendre ?",
-      "a": "Des agents IA, des automatisations et du logiciel sur mesure. Votre métier (stratégie, création, conseil) reste le vôtre : nous fabriquons le système technique qui tourne derrière."
+      "q": "Que se passe-t-il si Simon est absent ?",
+      "a": "Un partenaire prend le relais. Vous avez aussi le code et la notice : un autre développeur peut reprendre la suite."
+    },
+    {
+      "q": "Travaillez-vous aussi pour des cabinets de conseil et des ESN ?",
+      "a": "Oui, aux mêmes conditions. Une ESN, société de services informatiques, nous confie du développement ; un cabinet, l'outil qui prolonge sa recommandation. Les deux gardent leur client."
     }
   ],
   "faq_en": [
@@ -106,14 +106,356 @@
       "a": "AI agents, automations and custom software. Your craft (strategy, creative, consulting) stays yours: we build the technical system that runs behind it."
     }
   ],
-  "body_sections": [
+  "updatedAt": "2026-12-25",
+  "sections": [
+    {
+      "type": "hero-sector",
+      "background": "paper",
+      "hero_variant": "editorial",
+      "dept_fr": "Métier",
+      "dept_en": "Métier",
+      "h1_fr": "Création de site internet et d'IA en marque blanche, pour les agences",
+      "h1_en": "Création de site internet et d'IA en marque blanche, pour les agences",
+      "lead_fr": "Votre client veut un site, un chatbot ou une automatisation, et l'attend de vous. Vous gardez la relation, le contrat et la facture. Simon Beros construit ce qui tourne derrière, à un prix connu avant le vôtre.",
+      "lead_en": "Votre client veut un site, un chatbot ou une automatisation, et l'attend de vous. Vous gardez la relation, le contrat et la facture. Simon Beros construit ce qui tourne derrière, à un prix connu avant le vôtre.",
+      "cta": {
+        "label_fr": "Demander un devis",
+        "label_en": "Demander un devis",
+        "href": "/contact?offer=marque-blanche&intent=devis",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Écrire à Simon",
+        "label_en": "Écrire à Simon",
+        "href": "/contact?intent=message",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "pain-severity-list",
+      "background": "ink",
+      "h2_fr": "Du « oui, bien sûr » au dimanche où tout s'arrête",
+      "h2_en": "Du « oui, bien sûr » au dimanche où tout s'arrête",
+      "items": [
+        {
+          "severity": "critical",
+          "title_fr": "Marque blanche : vous signez le devis, nous fabriquons",
+          "title_en": "Marque blanche : vous signez le devis, nous fabriquons",
+          "desc_fr": "Waimia fabrique en marque blanche les sites internet, les automatisations, les agents IA et les logiciels que votre agence vend. Votre client ne voit que vous ; le code et la documentation vous sont remis. Chaque projet a son prix, écrit avant de commencer. Envoyez le besoin : nous disons ce qui est faisable et ce qui ne l'est pas.",
+          "desc_en": "Waimia fabrique en marque blanche les sites internet, les automatisations, les agents IA et les logiciels que votre agence vend. Votre client ne voit que vous ; le code et la documentation vous sont remis. Chaque projet a son prix, écrit avant de commencer. Envoyez le besoin : nous disons ce qui est faisable et ce qui ne l'est pas."
+        },
+        {
+          "severity": "low",
+          "title_fr": "Mardi, 18 h, au téléphone",
+          "title_en": "Mardi, 18 h, au téléphone",
+          "desc_fr": "Votre client demande « un truc avec de l'intelligence artificielle ». Vous dites oui. Personne chez vous ne sait encore le construire.",
+          "desc_en": "Votre client demande « un truc avec de l'intelligence artificielle ». Vous dites oui. Personne chez vous ne sait encore le construire."
+        },
+        {
+          "severity": "low",
+          "title_fr": "Jeudi, le prix à donner",
+          "title_en": "Jeudi, le prix à donner",
+          "desc_fr": "Idée, textes, charte, prix : les trois premiers sont prêts. Il manque ce que coûte la partie qui tourne derrière, et la réponse est attendue lundi.",
+          "desc_en": "Idée, textes, charte, prix : les trois premiers sont prêts. Il manque ce que coûte la partie qui tourne derrière, et la réponse est attendue lundi."
+        },
+        {
+          "severity": "low",
+          "title_fr": "Six mois plus tard, un dimanche",
+          "title_en": "Six mois plus tard, un dimanche",
+          "desc_fr": "Le formulaire ne part plus. L'indépendant qui l'avait monté ne répond pas, et c'est votre numéro que le client connaît.",
+          "desc_en": "Le formulaire ne part plus. L'indépendant qui l'avait monté ne répond pas, et c'est votre numéro que le client connaît."
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Ce que vous pouvez nous sous-traiter, et votre prix d'achat",
+      "heading_en": "Ce que vous pouvez nous sous-traiter, et votre prix d'achat",
+      "caption_fr": "Ce sont nos prix publics, sans grille réservée aux agences. Les conditions d'un partenariat, remise comprise, s'écrivent au devis, projet par projet. La moitié à la commande, l'autre moitié à la livraison.",
+      "caption_en": "Ce sont nos prix publics, sans grille réservée aux agences. Les conditions d'un partenariat, remise comprise, s'écrivent au devis, projet par projet. La moitié à la commande, l'autre moitié à la livraison.",
+      "columns_fr": [
+        "Votre client demande",
+        "Nous fabriquons",
+        "Votre prix d'achat, HT"
+      ],
+      "columns_en": [
+        "Votre client demande",
+        "Nous fabriquons",
+        "Votre prix d'achat, HT"
+      ],
+      "rows_fr": [
+        [
+          "Un <a href=\"/services/site-web-ia\">site internet</a>",
+          "Cinq pages, une maquette, deux tours de retouches, un formulaire",
+          "{{prix.web.site.vitrine}} €"
+        ],
+        [
+          "Une boutique en ligne",
+          "Jusqu'à 200 produits, sur Shopify ou WooCommerce, un outil relié",
+          "{{prix.web.site.boutique}} €"
+        ],
+        [
+          "Du <a href=\"/services/seo-geo-contenu\">référencement</a>",
+          "L'étude et dix pages, pour Google et pour les réponses des IA",
+          "{{prix.web.extra.seo}} €, avec un site"
+        ],
+        [
+          "Un chatbot, un <a href=\"/services/agents-ia\">agent IA</a>",
+          "Il lit la demande, prépare la réponse et passe la main",
+          "Dès {{prix.pilote}} €, sur devis"
+        ],
+        [
+          "Ne plus recopier entre deux logiciels",
+          "Un scénario n8n ou Make documenté, avec une alerte à chaque arrêt",
+          "Dès {{prix.pilote}} €, sur devis"
+        ],
+        [
+          "Une application mobile",
+          "iPhone et Android, reliée à ses outils",
+          "Dès {{prix.web.app.mobile}} €"
+        ],
+        [
+          "Un <a href=\"/services/applications-internes\">logiciel sur mesure</a>",
+          "Un espace client, un suivi, un outil interne, module par module",
+          "Sur devis"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Un <a href=\"/services/site-web-ia\">site internet</a>",
+          "Cinq pages, une maquette, deux tours de retouches, un formulaire",
+          "{{prix.web.site.vitrine}} €"
+        ],
+        [
+          "Une boutique en ligne",
+          "Jusqu'à 200 produits, sur Shopify ou WooCommerce, un outil relié",
+          "{{prix.web.site.boutique}} €"
+        ],
+        [
+          "Du <a href=\"/services/seo-geo-contenu\">référencement</a>",
+          "L'étude et dix pages, pour Google et pour les réponses des IA",
+          "{{prix.web.extra.seo}} €, avec un site"
+        ],
+        [
+          "Un chatbot, un <a href=\"/services/agents-ia\">agent IA</a>",
+          "Il lit la demande, prépare la réponse et passe la main",
+          "Dès {{prix.pilote}} €, sur devis"
+        ],
+        [
+          "Ne plus recopier entre deux logiciels",
+          "Un scénario n8n ou Make documenté, avec une alerte à chaque arrêt",
+          "Dès {{prix.pilote}} €, sur devis"
+        ],
+        [
+          "Une application mobile",
+          "iPhone et Android, reliée à ses outils",
+          "Dès {{prix.web.app.mobile}} €"
+        ],
+        [
+          "Un <a href=\"/services/applications-internes\">logiciel sur mesure</a>",
+          "Un espace client, un suivi, un outil interne, module par module",
+          "Sur devis"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Qui parle au client ? Vous, de la vente à la panne",
+      "heading_en": "Qui parle au client ? Vous, de la vente à la panne",
+      "columns_fr": [
+        "L'étape",
+        "Votre agence",
+        "Waimia"
+      ],
+      "columns_en": [
+        "L'étape",
+        "Votre agence",
+        "Waimia"
+      ],
+      "rows_fr": [
+        [
+          "La vente",
+          "Rencontre le client, fixe son prix",
+          "Dit ce qui est faisable, avant votre réponse"
+        ],
+        [
+          "Le contrat",
+          "Signe avec le client",
+          "Signe avec vous, jamais avec lui"
+        ],
+        [
+          "La maquette, les textes",
+          "Les fournit, si c'est votre métier",
+          "Les prépare dans votre charte, sinon"
+        ],
+        [
+          "La construction",
+          "Suit l'avancement à l'écran",
+          "Code avec l'IA ; une personne relit et teste"
+        ],
+        [
+          "La livraison",
+          "Présente le travail",
+          "Remet le code et la notice"
+        ],
+        [
+          "L'entretien",
+          "Le facture à son client",
+          "Dès {{prix.web.maintenance.essentielle}} € HT par mois pour un site, {{prix.maintenance.p1}} € pour un agent"
+        ],
+        [
+          "La panne",
+          "Reçoit l'appel",
+          "Reçoit le vôtre, et répare"
+        ]
+      ],
+      "rows_en": [
+        [
+          "La vente",
+          "Rencontre le client, fixe son prix",
+          "Dit ce qui est faisable, avant votre réponse"
+        ],
+        [
+          "Le contrat",
+          "Signe avec le client",
+          "Signe avec vous, jamais avec lui"
+        ],
+        [
+          "La maquette, les textes",
+          "Les fournit, si c'est votre métier",
+          "Les prépare dans votre charte, sinon"
+        ],
+        [
+          "La construction",
+          "Suit l'avancement à l'écran",
+          "Code avec l'IA ; une personne relit et teste"
+        ],
+        [
+          "La livraison",
+          "Présente le travail",
+          "Remet le code et la notice"
+        ],
+        [
+          "L'entretien",
+          "Le facture à son client",
+          "Dès {{prix.web.maintenance.essentielle}} € HT par mois pour un site, {{prix.maintenance.p1}} € pour un agent"
+        ],
+        [
+          "La panne",
+          "Reçoit l'appel",
+          "Reçoit le vôtre, et répare"
+        ]
+      ],
+      "variant": "editorial"
+    },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que nous fabriquons pour vous, sous votre marque</h2>\n<p>Partenariat agences : un client de votre agence, de votre cabinet de conseil ou de votre ESN demande de l'IA, et vous n'avez pas l'équipe pour la livrer. Nous la fabriquons en marque blanche. Vous gardez la relation, le contrat et la facture ; nous construisons ce qui tourne derrière.</p>\n<ul>\n<li>Des <a href=\"/services/agents-ia\">agents IA</a> : support client, qualification de demandes, traitement de documents, avec une validation humaine là où une erreur coûte cher.</li>\n<li>Des <a href=\"/services/automatisations\">automatisations</a> sur n8n ou Make : relances, saisie, passage d'un outil à l'autre.</li>\n<li>Du <a href=\"/services/applications-internes\">logiciel sur mesure</a> : back-office, portail client, MVP. Le développement se fait avec l'IA ; une personne relit et teste. Le prix est celui du devis.</li>\n</ul>\n<h2>Comment ça se passe, concrètement</h2>\n<p>La réalisation est au prix du devis, sans abonnement imposé. Si le périmètre reste flou, un sprint de cadrage à {{prix.sprint}} € HT passe avant : nous cadrons le projet de votre client avec vous, et le prototype est testé sur ses données. Si le projet est signé dans les 30 jours, le sprint est déduit de son prix.</p>\n<p>Il n'y a pas de grille de partenariat publique : les conditions (remise, répartition des rôles, confidentialité) se fixent sur devis, projet par projet. Avant le premier jour, quatre points s'écrivent noir sur blanc : qui parle au client final, à qui appartient le code, à quel nom sont ouverts les accès, qui répond en cas d'incident.</p>\n<h2>Ce que votre client reçoit</h2>\n<p>Un livrable qu'il peut faire reprendre par quelqu'un d'autre : le code est remis, le fonctionnement est documenté, et les comptes sont ouverts à son nom s'il le demande. Je déconseille les workflows montés en un week-end, sans code remis ni documentation : quand le prestataire disparaît, le projet disparaît avec lui. Le <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">guide RGPD des agents IA</a> sert de base pour les données personnelles.</p>\n<h2>Un exemple de collaboration</h2>\n<p>Pour <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, agence partenaire de Waimia, nous avons réalisé un serveur MCP qui génère des sites « hub » de preuve sociale à partir des preuves enregistrées par l'entreprise. Aucune mesure d'impact n'est publiée à ce stade : le cas décrit ce qui a été construit, pas un résultat chiffré.</p>\n<h2>Par où commencer</h2>\n<p>Par un échange de 45 minutes, sans engagement : vous nous décrivez un projet que vous avez en tête ou que vous refusez faute de moyens, et nous vous disons ce qu'un agent ou une automatisation peut en faire, et ce qu'il vaut mieux ne pas promettre. L'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert de cadre ; les prix sont sur la page des <a href=\"/tarifs\">tarifs</a>. Selon votre métier, voyez aussi nos pages <a href=\"/secteurs/conseil\">cabinets de conseil</a>, <a href=\"/secteurs/esn\">ESN</a> et <a href=\"/secteurs/services-b2b\">sociétés de services B2B</a>.</p>",
-      "html_en": "<h2>What we build for you, under your brand</h2>\n<p>Agency partnership: a client of your agency, consulting firm or IT services company asks for AI and you do not have the team to deliver it. We build it in white label. You keep the relationship, the contract and the invoice; we build what runs behind.</p>\n<ul>\n<li><a href=\"/services/agents-ia\">AI agents</a>: customer support, request qualification, document processing, with human validation where a mistake is costly.</li>\n<li><a href=\"/services/automatisations\">Automations</a> on n8n or Make: follow-ups, data entry, passing data from one tool to another.</li>\n<li><a href=\"/services/applications-internes\">Custom software</a>: back office, client portal, MVP. The development is done with AI; a person reviews and tests. The price is the one on the quote.</li>\n</ul>\n<h2>How it works, in practice</h2>\n<p>The build is at the price on the quote, with no forced subscription. If the scope is still unclear, a scoping sprint at {{prix.sprint.en}} € ex VAT comes first: we scope your client's project with you and the prototype is tested on their data. If the project is signed within 30 days, the sprint is deducted from its price.</p>\n<p>There is no public partnership grid: terms (discount, split of roles, confidentiality) are set by quote, project by project. Before day one, four points are written down: who talks to the end client, who owns the code, in whose name the accounts are opened, who answers in case of an incident.</p>\n<h2>What your client receives</h2>\n<p>A deliverable someone else can take over: the code is handed over, the way it works is documented, and the accounts are opened in their name if they ask. I advise against workflows built over a weekend, with no code handed over and no documentation: when the provider disappears, the project goes with them. The <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR guide for AI agents</a> is the baseline for personal data.</p>\n<h2>An example of collaboration</h2>\n<p>For <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, a Waimia partner agency, we built an MCP server that generates “hub” sites of social proof from the proof the company has recorded. No impact figure is published at this stage: the case describes what was built, not a measured result.</p>\n<h2>Where to start</h2>\n<p>With a 45-minute call, no commitment: you describe a project you have in mind or turn down for lack of means, and we tell you what an agent or an automation can do with it, and what is better not to promise. The <a href=\"/audit-ia-pme\">free AI audit</a> is the frame; prices are on the <a href=\"/tarifs\">pricing page</a>. Depending on your trade, see also our pages for <a href=\"/secteurs/conseil\">consulting firms</a>, <a href=\"/secteurs/esn\">IT services firms</a> and <a href=\"/secteurs/services-b2b\">B2B services companies</a>.</p>"
+      "html_fr": "<h2 id=\"ce-que-gagne-l-agence\">Ce que l'agence y gagne : dire oui sans embaucher</h2>\n<p>Un client à qui vous répondez « pas chez nous » va voir ailleurs, puis compare le reste. Vous dites oui, sans recruter pour un premier projet. Une agence web y trouve du renfort pour un mois chargé ; une agence de communication, le métier qui lui manque. Votre marge est l'écart entre deux prix connus d'avance : le nôtre et le vôtre.</p>\n<p>Ce que nous pouvons montrer d'abord : <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, agence cliente et partenaire. Nous lui avons construit un serveur relié à une IA, qui transforme des preuves enregistrées en pages de cas clients. Rien n'y est encore mesuré. Côté sites, Balzeo s'ouvre en 2,4 s sur téléphone, au lieu de 5,2 (Google PageSpeed, 10 avril 2026).</p>",
+      "html_en": "<h2 id=\"ce-que-gagne-l-agence\">Ce que l'agence y gagne : dire oui sans embaucher</h2>\n<p>Un client à qui vous répondez « pas chez nous » va voir ailleurs, puis compare le reste. Vous dites oui, sans recruter pour un premier projet. Une agence web y trouve du renfort pour un mois chargé ; une agence de communication, le métier qui lui manque. Votre marge est l'écart entre deux prix connus d'avance : le nôtre et le vôtre.</p>\n<p>Ce que nous pouvons montrer d'abord : <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, agence cliente et partenaire. Nous lui avons construit un serveur relié à une IA, qui transforme des preuves enregistrées en pages de cas clients. Rien n'y est encore mesuré. Côté sites, Balzeo s'ouvre en 2,4 s sur téléphone, au lieu de 5,2 (Google PageSpeed, 10 avril 2026).</p>"
+    },
+    {
+      "type": "cta-final",
+      "h2_fr": "Qu'avez-vous promis sans savoir qui le fera ?",
+      "h2_en": "Qu'avez-vous promis sans savoir qui le fera ?",
+      "body_fr": "Trois phrases suffisent : la demande du client, ses outils, la date qu'il espère. Vous recevez un prix, des questions ou un non.",
+      "body_en": "Trois phrases suffisent : la demande du client, ses outils, la date qu'il espère. Vous recevez un prix, des questions ou un non.",
+      "cta_primary": {
+        "label_fr": "Demander un devis",
+        "label_en": "Demander un devis",
+        "href": "/contact?offer=marque-blanche&intent=devis",
+        "variant": "primary"
+      },
+      "background": "ink"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"code\">Le code et la notice vous sont remis, pour que personne ne reste bloqué</h2>\n<p>À la livraison, vous recevez le code source et une notice qu'un autre développeur comprendra. Votre client peut modifier l'outil ou le confier à quelqu'un d'autre. C'est votre assurance, et la sienne, le jour où nous ne travaillons plus ensemble.</p>\n<p>Par défaut, le site ou l'agent tourne sur nos comptes, avec des serveurs en Europe si votre client le demande. Vous préférez les vôtres, ou les siens ? Nous les gérons au même prix.</p>\n<h3 id=\"attestation\">Le papier à nous réclamer</h3>\n<p>À partir de 5 000 € HT, la loi vous demande de vérifier votre sous-traitant à la signature, puis tous les six mois. Réclamez-nous l'attestation de vigilance de l'<a href=\"https://www.urssaf.fr/accueil/attestation-vigilance.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a> : sans elle, vous pourriez répondre de cotisations impayées.</p>",
+      "html_en": "<h2 id=\"code\">Le code et la notice vous sont remis, pour que personne ne reste bloqué</h2>\n<p>À la livraison, vous recevez le code source et une notice qu'un autre développeur comprendra. Votre client peut modifier l'outil ou le confier à quelqu'un d'autre. C'est votre assurance, et la sienne, le jour où nous ne travaillons plus ensemble.</p>\n<p>Par défaut, le site ou l'agent tourne sur nos comptes, avec des serveurs en Europe si votre client le demande. Vous préférez les vôtres, ou les siens ? Nous les gérons au même prix.</p>\n<h3 id=\"attestation\">Le papier à nous réclamer</h3>\n<p>À partir de 5 000 € HT, la loi vous demande de vérifier votre sous-traitant à la signature, puis tous les six mois. Réclamez-nous l'attestation de vigilance de l'<a href=\"https://www.urssaf.fr/accueil/attestation-vigilance.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a> : sans elle, vous pourriez répondre de cotisations impayées.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"agences-de-communication\">Agences de communication : l'IA entre par un brief, ou par un chatbot</h2>\n<p>Chez vos clients, la demande porte souvent le même nom : un chatbot. Un meilleur formulaire, ou une réponse préparée que quelqu'un relit, rend parfois le même service. Nous le disons avant que vous n'envoyiez votre devis.</p>\n<p>Dans votre agence, commencez par le brief : le reformuler, lister ce qui manque, poser les questions avant d'ouvrir un fichier de création. Les visuels viennent après, avec une règle. Une image truquée ou fabriquée par une IA, qui passe pour vraie, doit être signalée (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50 de l'AI Act</a>, le règlement européen). Cinq consignes à copier vous attendent dans <a href=\"/blog/ia-agence-communication\">IA pour agences de communication</a>.</p>",
+      "html_en": "<h2 id=\"agences-de-communication\">Agences de communication : l'IA entre par un brief, ou par un chatbot</h2>\n<p>Chez vos clients, la demande porte souvent le même nom : un chatbot. Un meilleur formulaire, ou une réponse préparée que quelqu'un relit, rend parfois le même service. Nous le disons avant que vous n'envoyiez votre devis.</p>\n<p>Dans votre agence, commencez par le brief : le reformuler, lister ce qui manque, poser les questions avant d'ouvrir un fichier de création. Les visuels viennent après, avec une règle. Une image truquée ou fabriquée par une IA, qui passe pour vraie, doit être signalée (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50 de l'AI Act</a>, le règlement européen). Cinq consignes à copier vous attendent dans <a href=\"/blog/ia-agence-communication\">IA pour agences de communication</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"prevenir\">Prévenez-nous avant de promettre une date : trois cas où nous disons non</h2>\n<p>Simon mène lui-même chaque projet : la date dépend de ceux qui sont en cours. Écrivez-lui avant de vous engager. Il répond sous 24 heures ouvrées, et le devis porte la date de départ et le délai.</p>\n<ul>\n<li><strong>L'outil existe déjà.</strong> S'il s'achète au mois, nous vous donnons son nom, et vous gardez le conseil.</li>\n<li><strong>Personne ne le portera chez le client.</strong> Un agent IA sans personne pour relire ses réponses ne tient pas longtemps, à notre avis.</li>\n<li><strong>La date ne laisse pas le temps d'essayer.</strong> Une mise en ligne sans essai se paie le lendemain, et c'est vous que l'on appelle.</li>\n</ul>",
+      "html_en": "<h2 id=\"prevenir\">Prévenez-nous avant de promettre une date : trois cas où nous disons non</h2>\n<p>Simon mène lui-même chaque projet : la date dépend de ceux qui sont en cours. Écrivez-lui avant de vous engager. Il répond sous 24 heures ouvrées, et le devis porte la date de départ et le délai.</p>\n<ul>\n<li><strong>L'outil existe déjà.</strong> S'il s'achète au mois, nous vous donnons son nom, et vous gardez le conseil.</li>\n<li><strong>Personne ne le portera chez le client.</strong> Un agent IA sans personne pour relire ses réponses ne tient pas longtemps, à notre avis.</li>\n<li><strong>La date ne laisse pas le temps d'essayer.</strong> Une mise en ligne sans essai se paie le lendemain, et c'est vous que l'on appelle.</li>\n</ul>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Contrat, clients, absence : vos questions",
+      "h2_en": "Contrat, clients, absence : vos questions",
+      "items": [
+        {
+          "q_fr": "Faut-il dire à mon client que vous existez ?",
+          "q_en": "Faut-il dire à mon client que vous existez ?",
+          "a_fr": "Dans le contrat, oui. La loi sur la sous-traitance demande à l'entreprise qui signe de faire accepter chaque sous-traitant par son client (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006467140\" rel=\"noopener noreferrer\" target=\"_blank\">loi du 31 décembre 1975, article 3</a>). Et si nous touchons à des données personnelles, il doit l'autoriser par écrit (<a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4\" rel=\"noopener noreferrer\" target=\"_blank\">RGPD, article 28</a>). Une clause suffit ; faites-la relire par votre avocat. Au quotidien, il ne parle qu'à vous.",
+          "a_en": "Dans le contrat, oui. La loi sur la sous-traitance demande à l'entreprise qui signe de faire accepter chaque sous-traitant par son client (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006467140\" rel=\"noopener noreferrer\" target=\"_blank\">loi du 31 décembre 1975, article 3</a>). Et si nous touchons à des données personnelles, il doit l'autoriser par écrit (<a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4\" rel=\"noopener noreferrer\" target=\"_blank\">RGPD, article 28</a>). Une clause suffit ; faites-la relire par votre avocat. Au quotidien, il ne parle qu'à vous."
+        },
+        {
+          "q_fr": "Contactez-vous mes clients sans moi ?",
+          "q_en": "Contactez-vous mes clients sans moi ?",
+          "a_fr": "Non. Vous restez leur seul interlocuteur, et notre devis l'écrit. Vous voulez Simon à une réunion ? Il vient à votre demande, et c'est vous qui le présentez.",
+          "a_en": "Non. Vous restez leur seul interlocuteur, et notre devis l'écrit. Vous voulez Simon à une réunion ? Il vient à votre demande, et c'est vous qui le présentez."
+        },
+        {
+          "q_fr": "Marque blanche ou sous-traitance : quelle différence ?",
+          "q_en": "Marque blanche ou sous-traitance : quelle différence ?",
+          "a_fr": "La sous-traitance est le contrat : vous nous confiez une partie de ce que vous avez vendu. La marque blanche, ou white label, est la façon de livrer : sous votre nom. Ici, les deux vont ensemble.",
+          "a_en": "La sous-traitance est le contrat : vous nous confiez une partie de ce que vous avez vendu. La marque blanche, ou white label, est la façon de livrer : sous votre nom. Ici, les deux vont ensemble."
+        },
+        {
+          "q_fr": "Que se passe-t-il si Simon est absent ?",
+          "q_en": "Que se passe-t-il si Simon est absent ?",
+          "a_fr": "Un partenaire prend le relais. Vous avez aussi le code et la notice : un autre développeur peut reprendre la suite.",
+          "a_en": "Un partenaire prend le relais. Vous avez aussi le code et la notice : un autre développeur peut reprendre la suite."
+        },
+        {
+          "q_fr": "Travaillez-vous aussi pour des cabinets de conseil et des ESN ?",
+          "q_en": "Travaillez-vous aussi pour des cabinets de conseil et des ESN ?",
+          "a_fr": "Oui, aux mêmes conditions. Une ESN, société de services informatiques, nous confie du développement ; un cabinet, l'outil qui prolonge sa recommandation. Les deux gardent leur client.",
+          "a_en": "Oui, aux mêmes conditions. Une ESN, société de services informatiques, nous confie du développement ; un cabinet, l'outil qui prolonge sa recommandation. Les deux gardent leur client."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "h2_fr": "Envoyez-nous ce que vous venez de promettre",
+      "h2_en": "Envoyez-nous ce que vous venez de promettre",
+      "subtitle_fr": "Le besoin du client, ses outils, la date espérée. Simon répond sous 24 heures ouvrées, avec un prix, des questions ou un non.",
+      "subtitle_en": "Le besoin du client, ses outils, la date espérée. Simon répond sous 24 heures ouvrées, avec un prix, des questions ou un non.",
+      "buttons": [
+        {
+          "label_fr": "Demander un devis",
+          "label_en": "Demander un devis",
+          "href": "/contact?offer=marque-blanche&intent=devis",
+          "variant": "accent"
+        },
+        {
+          "label_fr": "Écrire à Simon",
+          "label_en": "Écrire à Simon",
+          "href": "/contact?intent=message",
+          "variant": "ghost"
+        }
+      ]
     }
-  ],
-  "updatedAt": "2026-12-07"
+  ]
 }

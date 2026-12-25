@@ -152,7 +152,7 @@ const ASSERTIONS = [
   {
     key: 'secteurs/e-commerce',
     label: 'secteurs/e-commerce',
-    required: ['Article', 'BreadcrumbList', 'FAQPage'],
+    required: ['Service', 'BreadcrumbList', 'FAQPage'],
   },
   {
     key: 'cgv',
@@ -266,7 +266,7 @@ for (const assertion of ASSERTIONS) {
   }
 }
 
-// --- Passe 3 : pattern universel secteurs (Article + BreadcrumbList requis sur toutes les pages secteurs/*) ---
+// --- Passe 3 : une page métier vend (Service + BreadcrumbList requis sur toutes les pages secteurs/*, aucun Article) ---
 
 let secteur_pages_checked = 0
 
@@ -276,13 +276,13 @@ for (const [key, types] of pageTypesMap) {
 
   secteur_pages_checked++
   const typeSet = new Set(types)
-  const missing = ['Article', 'BreadcrumbList'].filter(t => !typeSet.has(t))
+  const missing = ['Service', 'BreadcrumbList'].filter(t => !typeSet.has(t))
 
-  if (missing.length > 0) {
-    console.error(`✗ PATTERN SECTEUR  ${key}  manque: ${missing.join(', ')}`)
+  if (missing.length > 0 || typeSet.has('Article')) {
+    console.error(`✗ PATTERN SECTEUR  ${key}  ${[missing.length > 0 && `manque: ${missing.join(', ')}`, typeSet.has('Article') && 'Article sur une page qui vend'].filter(Boolean).join(' ; ')}`)
     assertion_violations++
   } else {
-    console.log(`✓ pattern secteur  ${key}  [Article, BreadcrumbList]`)
+    console.log(`✓ pattern secteur  ${key}  [Service, BreadcrumbList]`)
   }
 }
 

@@ -3,11 +3,11 @@
   "seoTitle_fr": "Formation IA en entreprise : direction, équipes, référents",
   "title_en": "AI training for companies · Waimia",
   "seoTitle_en": "In-company AI training: leadership, teams, AI leads",
-  "description_fr": "Formation IA en entreprise, en intra : un parcours pour la direction, un pour les équipes, un pour le référent. Sur vos tâches, via Akigora (Qualiopi).",
+  "description_fr": "Formation IA en entreprise, sur vos dossiers : direction, finance, RH, marketing. {{prix.formation.f1}} € HT les dix heures, {{prix.formation.f2}} € HT les vingt, par session. Via Akigora.",
   "description_en": "In-company AI training: one path for leadership, one for teams, one for the AI lead. On your own tasks, via Akigora (Qualiopi).",
   "slug": "ia-entreprise",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "tags": [
     "formation-ia-entreprise",
     "formation-ia-pme",
@@ -20,36 +20,32 @@
   },
   "faq_fr": [
     {
-      "q": "La formation IA est-elle obligatoire pour une entreprise ?",
-      "a": "Pas sous une forme imposée. L'article 4 du règlement européen sur l'IA demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA de leur personnel. La Commission précise qu'aucun niveau n'est à garantir pour chaque personne, que mesurer les connaissances n'est pas obligatoire et qu'aucune formation n'est imposée. Une formation est une façon de répondre, pas la seule."
+      "q": "Qu'est-ce qu'une formation IA générative ?",
+      "a": "Une formation aux assistants qui produisent un texte, une image ou du code à partir d'une consigne, comme Claude, ChatGPT ou Vibe, l'ancien Le Chat de Mistral. La nôtre en est une : l'équipe s'en sert sur ses tâches et apprend à vérifier. Relier des logiciels entre eux est un autre sujet, celui de nos formations n8n et Make."
     },
     {
-      "q": "Quel parcours choisir : direction, équipes ou référents ?",
-      "a": "La direction, si les règles et les priorités ne sont pas posées. Les équipes métier, si l'outil est déjà accessible et que personne ne sait quoi lui confier. Le référent, si une ou deux personnes doivent faire vivre l'usage après la session. On enchaîne deux parcours quand c'est utile : le cadrage le décide avec vous."
+      "q": "Sur quel outil formez-vous l'équipe ?",
+      "a": "Sur celui que vous avez choisi, comptes professionnels ouverts. Pour aller au fond d'un assistant, la formation Claude et la formation ChatGPT ont chacune trois niveaux. Nous n'avons pas de formation Copilot. Rien n'est encore choisi ? L'audit gratuit sert à cela."
     },
     {
-      "q": "Faut-il choisir Claude ou ChatGPT avant de commencer ?",
-      "a": "Non. On forme sur l'assistant que votre entreprise utilise ou va utiliser, et le cadrage tranche si le choix n'est pas fait. Pour aller au fond d'un outil, la formation Claude et la formation ChatGPT suivent chacune trois niveaux."
+      "q": "Peut-on réunir deux services dans la même session ?",
+      "a": "Oui, jusqu'à huit personnes. Les modules sont communs et chacun s'exerce sur ses propres tâches. Au-delà de huit, prenez une session par service."
     },
     {
-      "q": "Durée et prix de la formation IA en entreprise ?",
-      "a": "Au choix, {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT ; le format se décide au cadrage selon le parcours et le groupe. {{prix.formation.note}}. Pas de session catalogue : un programme par entreprise."
+      "q": "Faut-il former tous les salariés ?",
+      "a": "Non. Commencez par ceux qui feront la tâche et par la personne qui tiendra les règles. Les autres ont surtout besoin de savoir ce qui ne se colle pas dans un assistant : une fiche d'une page le leur dit."
     },
     {
-      "q": "La formation IA est-elle finançable ?",
-      "a": "Oui, selon votre OPCO : la formation est portée par Akigora, certifié Qualiopi. Nous regardons la prise en charge avec vous et Akigora au cadrage, avant tout engagement de votre part."
+      "q": "Quelles données utiliser pendant la session ?",
+      "a": "Des documents réels, dont vous avez retiré ce qui est sensible. Par défaut, nous écartons la santé, la paie et les noms de clients. La liste se fixe avec vous avant de commencer."
     },
     {
-      "q": "La formation est-elle éligible au CPF ?",
-      "a": "Nous ne la présentons pas comme telle. Ce sont des sessions intra-entreprise dispensées via Akigora, organisme certifié Qualiopi, dont la voie de financement documentée est l'OPCO. Ce que le CPF finance vraiment est détaillé dans notre note sur la formation IA et le CPF."
+      "q": "La formation est-elle certifiante, ou éligible au CPF ?",
+      "a": "Non, ni l'un ni l'autre. Qualiopi certifie l'organisme, pas la session. Le CPF paie une formation qui mène à une certification enregistrée : si c'est ce que cherche un salarié, une autre formation lui conviendra mieux."
     },
     {
-      "q": "Proposez-vous des sessions inter-entreprises ?",
-      "a": "Non. Toutes nos formations sont en intra-entreprise : un groupe, une entreprise, ses propres tâches. C'est ce qui permet de travailler sur vos documents plutôt que sur des exemples de catalogue."
-    },
-    {
-      "q": "Quelles données peut-on utiliser pendant la session ?",
-      "a": "On le décide au cadrage. Par défaut, nous travaillons sur des documents réels non sensibles ou anonymisés : ni données de santé, ni paie, ni clients nominatifs."
+      "q": "Comment savoir si la formation a servi ?",
+      "a": "Chronométrez deux ou trois tâches avant la session, puis un mois après. C'est à l'équipe de le faire. Nous ne promettons aucun chiffre."
     }
   ],
   "faq_en": [
@@ -100,7 +96,7 @@
       "kicker_en": "§ Training",
       "h1_fr": "Formation IA en entreprise",
       "h1_en": "In-company AI training",
-      "lede_fr": "Donner accès à l'IA ne forme personne. Cette formation IA en entreprise apprend à la direction, aux équipes métier et à un référent à confier de vraies tâches à l'IA, à relire ce qu'elle produit et à savoir où elle n'a pas sa place. Elle se donne chez vous, sur vos documents, via Akigora, organisme certifié Qualiopi.",
+      "lede_fr": "Le marketing demande un post à l'IA, les RH un tri de CV, la comptabilité un total. Le post se relit, le tri de CV est encadré par la loi, et le total se calcule au tableur. Une formation IA en entreprise commence par là, puis passe à vos documents.",
       "lede_en": "Giving people access to AI trains nobody. This in-company AI training teaches leadership, business teams and an AI lead to hand real tasks to AI, review what it produces and know where it does not belong. It runs at your company, on your own documents, via Akigora, a Qualiopi-certified training organisation.",
       "badges": [
         {
@@ -112,7 +108,7 @@
           "label_en": "Remote or on site"
         },
         {
-          "label_fr": "Sur vos cas réels",
+          "label_fr": "Huit personnes au plus",
           "label_en": "On your real cases"
         }
       ],
@@ -132,27 +128,27 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "À qui s'adresse la formation IA en entreprise ?",
+      "question_fr": "Formation IA en entreprise : vos dossiers, service par service",
       "question_en": "Who is the in-company AI training for?",
-      "term_fr": "Public",
+      "term_fr": "Réponse courte",
       "term_en": "Audience",
-      "answer_fr": "À trois publics qui n'ont pas besoin de la même chose. La direction doit savoir ce que l'IA change dans l'entreprise, ce qu'elle expose et quelles règles poser. Les équipes métier doivent confier de vraies tâches à l'IA et relire le résultat. Un référent doit faire vivre les consignes et les règles d'usage quand nous sommes partis. Le cadrage choisit un parcours, ou en enchaîne deux.",
+      "answer_fr": "Une formation IA en entreprise apprend à une équipe à se servir de l'intelligence artificielle sur son vrai travail : écrire une consigne, vérifier une réponse, protéger un document. Chez Waimia, le programme se monte par service : finance, RH, marketing. Comptez {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT, jusqu'à huit personnes.",
       "answer_en": "Three audiences that do not need the same thing. Leadership must know what AI changes in the company, what it exposes and which rules to set. Business teams must hand real tasks to AI and review the result. An AI lead must keep prompts and usage rules alive once we are gone. Scoping picks one path, or chains two."
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
       "anchor": "parcours",
-      "kicker_fr": "§ Trois parcours",
+      "kicker_fr": "Trois parcours",
       "kicker_en": "§ Three paths",
-      "heading_fr": "Direction, équipes, référents : le parcours de chacun",
+      "heading_fr": "Direction, équipe, référent : chacun son parcours",
       "heading_en": "Leadership, teams, AI leads: one path each",
-      "caption_fr": "Durées recommandées par Waimia, ajustées au cadrage selon vos tâches et le niveau du groupe.",
+      "caption_fr": "Durées conseillées. Le parcours, les tâches et les dates sont écrits avec le devis, avant toute signature.",
       "caption_en": "Durations recommended by Waimia, adjusted at scoping to your tasks and the group's level.",
       "columns_fr": [
         "Parcours",
-        "Public",
-        "Vous repartez avec",
+        "Pour qui",
+        "Ce que vous gardez",
         "Durée"
       ],
       "columns_en": [
@@ -164,21 +160,21 @@
       "rows_fr": [
         [
           "Direction",
-          "Dirigeants, comité de direction, responsables de service",
-          "Une liste des usages de l'IA dans l'entreprise, les règles posées (données, validation, responsabilité) et une décision : la tâche par laquelle commencer",
+          "Dirigeants et responsables de service",
+          "La liste des cas d'usage déjà en place chez vous, des règles écrites et la première tâche à confier",
           "{{prix.formation.f1.heures}} heures"
         ],
         [
           "Équipes métier",
-          "Commerce, administratif, support, finance, RH : ceux qui feront la tâche",
-          "Une bibliothèque de consignes sur vos tâches, un projet configuré par participant, une fiche de règles d'usage",
+          "<a href=\"#finance\">Finance</a>, <a href=\"#rh\">RH</a>, <a href=\"#marketing\">marketing</a>, commerce, administratif : ceux qui feront la tâche",
+          "Des consignes prêtes à resservir, un projet par participant avec ses documents, une fiche de règles",
           "{{prix.formation.f1.heures}} heures"
         ],
         [
-          "Référents IA",
-          "Une ou deux personnes qui feront vivre l'usage après la session",
-          "La bibliothèque de consignes maintenue, un circuit de mise à jour, les règles d'usage et la trace des mesures prises",
-          "{{prix.formation.f2.heures}} heures, avec le parcours équipes"
+          "Référent IA",
+          "Une ou deux personnes, qui prendront la suite",
+          "Les consignes de l'équipe, un rythme pour les tenir à jour, la trace datée de ce qui a été fait",
+          "{{prix.formation.f2.heures}} heures, avec l'équipe"
         ]
       ],
       "rows_en": [
@@ -204,203 +200,189 @@
       "variant": "editorial"
     },
     {
-      "type": "decision-list",
-      "background": "paper-2",
-      "kicker_fr": "§ Objectifs",
-      "kicker_en": "§ Objectives",
-      "heading_fr": "À l'issue, vos équipes savent",
-      "heading_en": "By the end, your teams can",
-      "items": [
-        {
-          "label_fr": "Dire ce qu'un modèle de langage fait bien et ce qu'il invente.",
-          "label_en": "Say what a language model does well and what it makes up."
-        },
-        {
-          "label_fr": "Rédiger une consigne qui donne un résultat utilisable, avec le contexte et le format voulus.",
-          "label_en": "Write a prompt that gives a usable result, with the context and format needed."
-        },
-        {
-          "label_fr": "Reconnaître une réponse fausse et la vérifier avant de s'en servir.",
-          "label_en": "Spot a wrong answer and check it before using it."
-        },
-        {
-          "label_fr": "Dire quelles données ne pas confier à un outil, et à quel outil confier les autres.",
-          "label_en": "Say which data not to hand to a tool, and which tool can take the rest."
-        },
-        {
-          "label_fr": "Choisir les trois premières tâches à confier à l'IA, avec la personne qui relit chacune.",
-          "label_en": "Choose the first three tasks to hand to AI, with the person who reviews each one."
-        },
-        {
-          "label_fr": "Appliquer des règles d'usage écrites et savoir qui les met à jour.",
-          "label_en": "Apply written usage rules and know who updates them."
-        }
-      ]
-    },
-    {
       "type": "editorial-timeline",
       "background": "paper-3",
       "orientation": "vertical",
       "numbered": true,
-      "eyebrow_fr": "§ Programme",
+      "eyebrow_fr": "Programme",
       "eyebrow_en": "§ Programme",
-      "title_fr": "Le programme, module par module",
+      "title_fr": "Le programme : six modules, sur des tâches que vous faites déjà",
       "title_en": "The programme, module by module",
       "events": [
         {
           "num": "01",
-          "title_fr": "Ce que fait un modèle, et ce qu'il invente",
+          "title_fr": "Voir l'outil se tromper",
           "title_en": "What a model does, and what it makes up",
-          "body_fr": "Forces, limites, réponses inventées. On pose une question dont vous connaissez la réponse, pour voir l'erreur arriver avant qu'elle ne coûte quelque chose.",
+          "body_fr": "Vous posez à l'assistant des questions dont vous connaissez la réponse. Quand il se trompe, c'est avec le même aplomb que lorsqu'il a raison. Mieux vaut le découvrir en séance que dans un e-mail à un client.",
           "body_en": "Strengths, limits, invented answers. We ask a question whose answer you know, to watch the error arrive before it costs anything."
         },
         {
           "num": "02",
           "title_fr": "Écrire une consigne",
           "title_en": "Write a prompt",
-          "body_fr": "Contexte, exemple, format attendu. Chacun reprend une tâche de sa semaine et la refait trois fois en corrigeant sa consigne.",
+          "body_fr": "Dire qui vous êtes, montrer un travail réussi, préciser la forme voulue. Chacun reprend une tâche de sa semaine et corrige sa consigne jusqu'à obtenir un résultat qu'il signerait.",
           "body_en": "Context, example, expected format. Everyone takes a task from their week and redoes it three times, fixing the prompt each time."
         },
         {
           "num": "03",
-          "title_fr": "Vos documents et vos données",
+          "title_fr": "Vérifier une réponse",
           "title_en": "Your documents and your data",
-          "body_fr": "Quels fichiers peuvent entrer dans l'outil, lesquels restent dehors. On lit ensemble les conditions de l'offre que vous avez souscrite, puis l'on classe vos documents en trois catégories.",
+          "body_fr": "Demander d'où vient une affirmation, la comparer au document, refaire un calcul hors de l'outil. De toute la session, c'est le geste qui servira le plus longtemps.",
           "body_en": "Which files can go into the tool, which stay out. We read the terms of the plan you subscribed to together, then sort your documents into three categories."
         },
         {
           "num": "04",
-          "title_fr": "Vos tâches",
+          "title_fr": "Trier vos documents",
           "title_en": "Your tasks",
-          "body_fr": "On liste les tâches de l'équipe, on en retient trois, on teste chacune sur un cas réel. Chaque test donne une décision : on confie, on confie avec relecture, ou on garde à la main.",
+          "body_fr": "Ce qui peut entrer dans l'outil, ce qui y entre une fois anonymisé, ce qui reste dehors. Nous lisons avec vous les conditions de l'abonnement que vous payez.",
           "body_en": "We list the team's tasks, keep three, and test each on a real case. Each test ends in a decision: hand it over, hand it over with review, or keep it manual."
         },
         {
           "num": "05",
-          "title_fr": "Règles d'usage et cadre légal",
+          "title_fr": "Choisir les tâches",
           "title_en": "Usage rules and legal frame",
-          "body_fr": "Qui valide quoi, ce qui ne se délègue pas, RGPD, AI Act. On écrit les règles de l'équipe sur une page, et la liste datée des mesures prises pour l'article 4 du règlement européen.",
+          "body_fr": "Deux ou trois par service, chacune essayée sur un cas réel. Ensuite, vous tranchez : confiée, confiée avec relecture, ou gardée à la main.",
           "body_en": "Who approves what, what cannot be delegated, GDPR, AI Act. We write the team's rules on one page, plus the dated list of measures taken for Article 4 of the EU regulation."
         },
         {
           "num": "06",
-          "title_fr": "Faire vivre l'usage",
+          "title_fr": "Écrire les règles, garder une trace",
           "title_en": "Keep the practice alive",
-          "body_fr": "Le référent repart avec la bibliothèque de consignes, la fiche de règles et un rythme de mise à jour. Sans lui, les consignes vieillissent et chacun refait la sienne dans son coin.",
+          "body_fr": "Une page suffit pour dire qui relit, qui valide et ce qui ne se délègue pas. C'est la base de votre charte IA. Une personne est nommée pour la tenir à jour, sinon chacun refait ses consignes dans son coin.",
           "body_en": "The AI lead leaves with the prompt library, the rules sheet and an update rhythm. Without one, prompts age and everyone rewrites their own in a corner."
         }
       ]
     },
     {
       "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"finance\">Formation IA pour la finance : l'IA lit, le tableur calcule</h2>\n<p>Les six modules sont communs, les exercices changent avec le service. En comptabilité, l'IA sert à lire et à rédiger. Un total, un taux ou un solde sort du tableur ou du logiciel, car un assistant peut rater une addition sans prévenir.</p>\n<table><thead><tr><th>Vous apportez</th><th>L'équipe s'exerce à</th><th>Ce qui reste à une personne</th></tr></thead><tbody><tr><td>Des factures et un contrat fournisseur</td><td>Relever les champs, repérer une échéance ou une pénalité inhabituelle</td><td>L'écriture comptable et le bon à payer</td></tr><tr><td>Les écarts du mois</td><td>Rédiger un premier commentaire pour la direction</td><td>Les montants, repris du logiciel</td></tr><tr><td>Vos modèles de relance</td><td>Écrire un rappel poli mais ferme</td><td>L'envoi, et tout dossier contentieux</td></tr><tr><td>Un calcul refait chaque mois</td><td>Faire proposer la formule, puis l'essayer sur un mois déjà clos</td><td>Le calcul, laissé au tableur</td></tr><tr><td>Un poste du bilan, avec sa source</td><td>L'expliquer à quelqu'un qui n'est pas du métier</td><td>La règle fiscale, relue dans le texte</td></tr></tbody>\n</table>\n<p>Un exemple imaginé : deux comptables et un responsable administratif travaillent sur les relances, le commentaire des écarts et le rapprochement des factures avec les commandes. Ils repartent avec un projet commun, une consigne par tâche et une règle : aucun montant ne quitte l'assistant sans avoir été retrouvé dans le logiciel.</p>\n<p>La paie, les coordonnées bancaires et les dossiers de salariés restent hors des exercices. Votre logiciel s'ouvre à un assistant ? Vérifiez ce que cet accès autorise. Celui de Pennylane, par exemple, est <a href=\"https://www.pennylane.com/fr/mcp\" rel=\"noopener noreferrer\" target=\"_blank\">en lecture seule</a> : l'IA consulte vos données, elle ne peut ni les modifier ni les supprimer.</p>",
+      "html_en": "<h2 id=\"finance\">Formation IA pour la finance : l'IA lit, le tableur calcule</h2>\n<p>Les six modules sont communs, les exercices changent avec le service. En comptabilité, l'IA sert à lire et à rédiger. Un total, un taux ou un solde sort du tableur ou du logiciel, car un assistant peut rater une addition sans prévenir.</p>\n<table><thead><tr><th>Vous apportez</th><th>L'équipe s'exerce à</th><th>Ce qui reste à une personne</th></tr></thead><tbody><tr><td>Des factures et un contrat fournisseur</td><td>Relever les champs, repérer une échéance ou une pénalité inhabituelle</td><td>L'écriture comptable et le bon à payer</td></tr><tr><td>Les écarts du mois</td><td>Rédiger un premier commentaire pour la direction</td><td>Les montants, repris du logiciel</td></tr><tr><td>Vos modèles de relance</td><td>Écrire un rappel poli mais ferme</td><td>L'envoi, et tout dossier contentieux</td></tr><tr><td>Un calcul refait chaque mois</td><td>Faire proposer la formule, puis l'essayer sur un mois déjà clos</td><td>Le calcul, laissé au tableur</td></tr><tr><td>Un poste du bilan, avec sa source</td><td>L'expliquer à quelqu'un qui n'est pas du métier</td><td>La règle fiscale, relue dans le texte</td></tr></tbody>\n</table>\n<p>Un exemple imaginé : deux comptables et un responsable administratif travaillent sur les relances, le commentaire des écarts et le rapprochement des factures avec les commandes. Ils repartent avec un projet commun, une consigne par tâche et une règle : aucun montant ne quitte l'assistant sans avoir été retrouvé dans le logiciel.</p>\n<p>La paie, les coordonnées bancaires et les dossiers de salariés restent hors des exercices. Votre logiciel s'ouvre à un assistant ? Vérifiez ce que cet accès autorise. Celui de Pennylane, par exemple, est <a href=\"https://www.pennylane.com/fr/mcp\" rel=\"noopener noreferrer\" target=\"_blank\">en lecture seule</a> : l'IA consulte vos données, elle ne peut ni les modifier ni les supprimer.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>La formation IA est-elle obligatoire pour une entreprise ?</h2>\n<p>Pas sous cette forme. L'article 4 du règlement européen sur l'IA demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA de leur personnel, en tenant compte de son niveau et du contexte d'usage. Selon la FAQ de la Commission, aucun niveau n'est à garantir pour chaque personne, mesurer les connaissances n'est pas obligatoire et aucune formation n'est imposée.</p>\n<p>Une formation reste la réponse la plus simple à défendre, parce qu'elle laisse une trace datée : qui a été formé, sur quoi, avec quelles règles. Notre note sur le <a href=\"/blog/registre-maitrise-ia-article-4\">registre de maîtrise de l'IA</a> montre quoi y consigner, et l'article sur les <a href=\"/blog/ai-act-pme-utilisatrice-ia\">obligations d'une PME qui utilise ChatGPT ou Claude</a> donne la grille complète.</p>",
-      "html_en": "<h2>Is AI training mandatory for a company?</h2>\n<p>Not in this form. Article 4 of the EU AI Act asks companies that use AI to take measures to develop their staff's AI literacy, taking into account their level and the context of use. According to the Commission's FAQ, no level has to be guaranteed for each person, measuring knowledge is not required and no training is mandated.</p>\n<p>A course is still the easiest answer to defend, because it leaves a dated record: who was trained, on what, under which rules. Our note on the <a href=\"/blog/registre-maitrise-ia-article-4\">AI literacy register</a> shows what to record, and the article on the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">obligations of an SMB that uses ChatGPT or Claude</a> gives the full grid.</p>"
+      "html_fr": "<h2 id=\"rh\">Formation IA pour les RH : l'IA écrit l'offre, vous choisissez la personne</h2>\n<p>L'IA aide une équipe RH sur les textes : une offre d'emploi à rédiger, une question sur les congés à laquelle répondre. Dès qu'il s'agit de noter ou d'écarter quelqu'un, la règle change.</p>\n<table><thead><tr><th>La tâche</th><th>Ce que l'équipe apprend</th><th>Où l'IA s'arrête</th></tr></thead><tbody><tr><td>Une offre d'emploi</td><td>Un premier jet, d'après le poste, les missions et les conditions</td><td>Une personne relit et signe</td></tr><tr><td>Les questions des salariés</td><td>Une réponse tirée de vos documents validés, source citée</td><td>Une situation individuelle passe à une personne</td></tr><tr><td>Un accord d'entreprise</td><td>Un résumé, comparé au texte</td><td>C'est l'accord qui fait foi</td></tr><tr><td>Trier ou noter des CV</td><td>Pourquoi ce n'est pas un résumé comme un autre</td><td>Usage à haut risque : obligations au 2 décembre 2027</td></tr><tr><td>Lire les émotions d'un salarié</td><td>À reconnaître dans la brochure d'un éditeur</td><td>Interdit depuis le 2 février 2025, sauf raison médicale ou de sécurité</td></tr></tbody>\n</table>\n<p>Les deux dernières lignes viennent du règlement européen sur l'IA : <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">l'annexe III</a> pour le recrutement, <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5\" rel=\"noopener noreferrer\" target=\"_blank\">l'article 5</a> pour les émotions, <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113\" rel=\"noopener noreferrer\" target=\"_blank\">l'article 113</a> pour les dates. Le RGPD donne aussi à chacun, en principe, le droit de ne pas subir une décision importante <a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">prise par une machine seule</a> (article 22).</p>\n<p>Imaginons une PME de quarante personnes. Une responsable RH et son adjoint travaillent sur les offres, les questions de mutuelle et la synthèse des accords. Leur règle écrite tient en deux lignes. L'outil ne classe aucun candidat, et toute question personnelle va à une personne.</p>\n<p>Un organisme vous propose un module de présélection de CV ? Demandez-lui ce qu'il dit du haut risque. À partir du 2 décembre 2027, l'employeur devra aussi <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26\" rel=\"noopener noreferrer\" target=\"_blank\">informer les salariés et leurs représentants</a> avant de s'en servir.</p>",
+      "html_en": "<h2 id=\"rh\">Formation IA pour les RH : l'IA écrit l'offre, vous choisissez la personne</h2>\n<p>L'IA aide une équipe RH sur les textes : une offre d'emploi à rédiger, une question sur les congés à laquelle répondre. Dès qu'il s'agit de noter ou d'écarter quelqu'un, la règle change.</p>\n<table><thead><tr><th>La tâche</th><th>Ce que l'équipe apprend</th><th>Où l'IA s'arrête</th></tr></thead><tbody><tr><td>Une offre d'emploi</td><td>Un premier jet, d'après le poste, les missions et les conditions</td><td>Une personne relit et signe</td></tr><tr><td>Les questions des salariés</td><td>Une réponse tirée de vos documents validés, source citée</td><td>Une situation individuelle passe à une personne</td></tr><tr><td>Un accord d'entreprise</td><td>Un résumé, comparé au texte</td><td>C'est l'accord qui fait foi</td></tr><tr><td>Trier ou noter des CV</td><td>Pourquoi ce n'est pas un résumé comme un autre</td><td>Usage à haut risque : obligations au 2 décembre 2027</td></tr><tr><td>Lire les émotions d'un salarié</td><td>À reconnaître dans la brochure d'un éditeur</td><td>Interdit depuis le 2 février 2025, sauf raison médicale ou de sécurité</td></tr></tbody>\n</table>\n<p>Les deux dernières lignes viennent du règlement européen sur l'IA : <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">l'annexe III</a> pour le recrutement, <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5\" rel=\"noopener noreferrer\" target=\"_blank\">l'article 5</a> pour les émotions, <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113\" rel=\"noopener noreferrer\" target=\"_blank\">l'article 113</a> pour les dates. Le RGPD donne aussi à chacun, en principe, le droit de ne pas subir une décision importante <a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">prise par une machine seule</a> (article 22).</p>\n<p>Imaginons une PME de quarante personnes. Une responsable RH et son adjoint travaillent sur les offres, les questions de mutuelle et la synthèse des accords. Leur règle écrite tient en deux lignes. L'outil ne classe aucun candidat, et toute question personnelle va à une personne.</p>\n<p>Un organisme vous propose un module de présélection de CV ? Demandez-lui ce qu'il dit du haut risque. À partir du 2 décembre 2027, l'employeur devra aussi <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26\" rel=\"noopener noreferrer\" target=\"_blank\">informer les salariés et leurs représentants</a> avant de s'en servir.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Une session de formation IA, du cadrage à l'atelier</h2>\n<p>Le cadrage fixe trois choses : l'assistant utilisé (Claude, ChatGPT ou celui que vous avez déjà), les tâches de départ et les participants de chaque parcours. Pour financer la formation, le circuit OPCO est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>. Les comptes et les droits d'accès se règlent avant la séance : un accès qui manque coûte plus de temps que n'importe quel exercice.</p>\n<p>En séance, on alterne une démonstration sur l'une de vos tâches et un exercice individuel. À la fin de chaque module, chaque participant a refait quelque chose qui existe vraiment chez vous.</p>\n<p>Pour aller au fond d'un assistant, voyez la <a href=\"/formations/claude\">formation Claude</a> ou la <a href=\"/formations/chatgpt\">formation ChatGPT</a>. Pour confier des tâches entières à des agents, la <a href=\"/formations/agents-ia\">formation agents IA</a>. Pour relier vos outils entre eux, la <a href=\"/formations/automatisation\">formation automatisation</a>.</p>",
-      "html_en": "<h2>An AI training session, from scoping to workshop</h2>\n<p>Scoping sets three things: the assistant used (Claude, ChatGPT or the one you already have), the starting tasks and the participants of each path. To fund the training, the OPCO route is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>. Accounts and access rights are sorted out before the session: a missing access costs more time than any exercise.</p>\n<p>In session, we alternate a demonstration on one of your tasks with an individual exercise. At the end of each module, every participant has redone something that really exists in your company.</p>\n<p>To go deeper on one assistant, see the <a href=\"/formations/claude\">Claude training</a> or the <a href=\"/formations/chatgpt\">ChatGPT training</a>. To hand whole tasks to agents, the <a href=\"/formations/agents-ia\">AI agents training</a>. To connect your tools to each other, the <a href=\"/formations/automatisation\">automation training</a>.</p>"
+      "html_fr": "<h2 id=\"marketing\">Formation IA pour le marketing : un premier jet, des chiffres vérifiés</h2>\n<p>Décliner un message par canal est la part la plus répétitive du métier, donc la plus facile à confier. L'IA écrit le premier jet. Quelqu'un le réécrit et le signe.</p>\n<table><thead><tr><th>Vous apportez</th><th>L'équipe s'exerce à</th><th>Avant de publier</th></tr></thead><tbody><tr><td>La newsletter du mois</td><td>En tirer un plan, puis un brouillon dans votre ton</td><td>Chaque chiffre est retrouvé à sa source</td></tr><tr><td>Une offre à annoncer</td><td>La décliner en e-mail, en post, en <a href=\"/services/prospection-linkedin\">message LinkedIn</a></td><td>La promesse est validée par celui qui devra la tenir</td></tr><tr><td>L'export d'une campagne</td><td>Repérer les écarts et les résumer</td><td>Les taux viennent de l'outil de mesure</td></tr><tr><td>Des avis clients</td><td>Les résumer, préparer les réponses</td><td>Aucun avis n'est écrit par l'IA</td></tr></tbody>\n</table>\n<p>Google n'interdit pas l'IA. Il prévient que publier beaucoup de pages générées sans rien apporter au lecteur peut enfreindre ses règles. Il demande aussi de relire chaque texte avant sa mise en ligne (<a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content\" rel=\"noopener noreferrer\" target=\"_blank\">consignes de Google</a>, 1er décembre 2026). Une image ou une vidéo truquée qui passerait pour vraie doit, elle, être signalée (<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50</a> du règlement européen).</p>\n<p>Un cas en service, aux Carnets de Montpellier, un média local. L'agent que nous avons construit cherche dans les documents de l'historien, puis prépare les textes dans son ton. L'historien y gagne plus de six heures par semaine (notre estimation, décembre 2026).</p>",
+      "html_en": "<h2 id=\"marketing\">Formation IA pour le marketing : un premier jet, des chiffres vérifiés</h2>\n<p>Décliner un message par canal est la part la plus répétitive du métier, donc la plus facile à confier. L'IA écrit le premier jet. Quelqu'un le réécrit et le signe.</p>\n<table><thead><tr><th>Vous apportez</th><th>L'équipe s'exerce à</th><th>Avant de publier</th></tr></thead><tbody><tr><td>La newsletter du mois</td><td>En tirer un plan, puis un brouillon dans votre ton</td><td>Chaque chiffre est retrouvé à sa source</td></tr><tr><td>Une offre à annoncer</td><td>La décliner en e-mail, en post, en <a href=\"/services/prospection-linkedin\">message LinkedIn</a></td><td>La promesse est validée par celui qui devra la tenir</td></tr><tr><td>L'export d'une campagne</td><td>Repérer les écarts et les résumer</td><td>Les taux viennent de l'outil de mesure</td></tr><tr><td>Des avis clients</td><td>Les résumer, préparer les réponses</td><td>Aucun avis n'est écrit par l'IA</td></tr></tbody>\n</table>\n<p>Google n'interdit pas l'IA. Il prévient que publier beaucoup de pages générées sans rien apporter au lecteur peut enfreindre ses règles. Il demande aussi de relire chaque texte avant sa mise en ligne (<a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content\" rel=\"noopener noreferrer\" target=\"_blank\">consignes de Google</a>, 1er décembre 2026). Une image ou une vidéo truquée qui passerait pour vraie doit, elle, être signalée (<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50</a> du règlement européen).</p>\n<p>Un cas en service, aux Carnets de Montpellier, un média local. L'agent que nous avons construit cherche dans les documents de l'historien, puis prépare les textes dans son ton. L'historien y gagne plus de six heures par semaine (notre estimation, décembre 2026).</p>"
+    },
+    {
+      "type": "cta-final",
+      "background": "ink",
+      "h2_fr": "Votre service n'est pas cité ? Donnez-nous une tâche",
+      "h2_en": "Start with the task list",
+      "body_fr": "Commerce, support, administratif : le programme se monte de la même façon. Citez une tâche que l'équipe refait chaque semaine, et le nombre de personnes qui la font.",
+      "body_en": "The task automation grid ranks them by hours saved per month, in ten minutes and without signing up. It also helps pick the first three tasks of the training.",
+      "cta_primary": {
+        "label_fr": "Demander le programme et un devis",
+        "label_en": "Request the programme and a quote",
+        "href": "/contact?offer=formation-ia-entreprise&intent=formation",
+        "variant": "primary"
+      },
+      "reassurance_fr": "Simon répond sous 24 heures ouvrées et vous propose un premier échange de 45 minutes en visio, sans frais. Le programme et son prix suivent par écrit.",
+      "reassurance_en": "Simon répond sous 24 heures ouvrées et vous propose un premier échange de 45 minutes en visio, sans frais. Le programme et son prix suivent par écrit."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"dirigeant\">Dirigeant seul ? Venez plutôt avec vos responsables</h2>\n<p>Une formation IA pour un dirigeant sert à décider : quels usages existent déjà chez vous, ce qu'ils exposent, quelle tâche confier en premier. Elle se donne à une personne comme à huit, au même prix. Faites donc venir ceux qui appliqueront la règle.</p>\n<p>Vous voulez seulement apprendre l'outil, sans votre équipe ? Comparez avec une session inter-entreprises, à date fixe, chez un autre organisme. Nous n'en proposons pas.</p>",
+      "html_en": "<h2 id=\"dirigeant\">Dirigeant seul ? Venez plutôt avec vos responsables</h2>\n<p>Une formation IA pour un dirigeant sert à décider : quels usages existent déjà chez vous, ce qu'ils exposent, quelle tâche confier en premier. Elle se donne à une personne comme à huit, au même prix. Faites donc venir ceux qui appliqueront la règle.</p>\n<p>Vous voulez seulement apprendre l'outil, sans votre équipe ? Comparez avec une session inter-entreprises, à date fixe, chez un autre organisme. Nous n'en proposons pas.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"tarif\">Prix : {{prix.formation.f1}} € HT les dix heures, {{prix.formation.f2}} € HT les vingt</h2>\n<table><thead><tr><th>Durée</th><th>Prix de la session</th><th>Ce qu'elle couvre</th></tr></thead><tbody><tr><td>{{prix.formation.f1.heures}} heures</td><td>{{prix.formation.f1}} € HT</td><td>Un parcours, direction ou équipe, sur un jour et demi environ</td></tr><tr><td>{{prix.formation.f2.heures}} heures</td><td>{{prix.formation.f2}} € HT</td><td>Deux parcours à la suite, ou l'équipe avec son référent, sur trois jours environ</td></tr></tbody>\n</table>\n<p>Le prix est le même pour trois personnes ou pour huit, le maximum. Au-delà, comptez deux sessions.</p>\n<ul>\n<li><strong>Le lieu.</strong> À distance ou sur site. Chez vous <a href=\"/implantations/bordeaux\">à Bordeaux</a>, le déplacement est compris. Ailleurs, la journée sur place est facturée en plus, au prix écrit sur le devis.</li>\n<li><strong>À préparer.</strong> Un outil choisi, et un compte professionnel par participant. Rien de technique.</li>\n<li><strong>Qui paie.</strong> Akigora, organisme certifié Qualiopi, porte la session : sans cette certification, aucune prise en charge n'est possible. Votre opérateur de compétences (OPCO) peut en payer une partie. Lui seul décide, sur une demande déposée avant le début. Nous regardons cela avec vous et Akigora, et vous attendez sa réponse pour vous engager.</li>\n</ul>",
+      "html_en": "<h2 id=\"tarif\">Prix : {{prix.formation.f1}} € HT les dix heures, {{prix.formation.f2}} € HT les vingt</h2>\n<table><thead><tr><th>Durée</th><th>Prix de la session</th><th>Ce qu'elle couvre</th></tr></thead><tbody><tr><td>{{prix.formation.f1.heures}} heures</td><td>{{prix.formation.f1}} € HT</td><td>Un parcours, direction ou équipe, sur un jour et demi environ</td></tr><tr><td>{{prix.formation.f2.heures}} heures</td><td>{{prix.formation.f2}} € HT</td><td>Deux parcours à la suite, ou l'équipe avec son référent, sur trois jours environ</td></tr></tbody>\n</table>\n<p>Le prix est le même pour trois personnes ou pour huit, le maximum. Au-delà, comptez deux sessions.</p>\n<ul>\n<li><strong>Le lieu.</strong> À distance ou sur site. Chez vous <a href=\"/implantations/bordeaux\">à Bordeaux</a>, le déplacement est compris. Ailleurs, la journée sur place est facturée en plus, au prix écrit sur le devis.</li>\n<li><strong>À préparer.</strong> Un outil choisi, et un compte professionnel par participant. Rien de technique.</li>\n<li><strong>Qui paie.</strong> Akigora, organisme certifié Qualiopi, porte la session : sans cette certification, aucune prise en charge n'est possible. Votre opérateur de compétences (OPCO) peut en payer une partie. Lui seul décide, sur une demande déposée avant le début. Nous regardons cela avec vous et Akigora, et vous attendez sa réponse pour vous engager.</li>\n</ul>"
     },
     {
       "type": "editorial-table-block",
-      "background": "paper-2",
-      "anchor": "tarif",
-      "kicker_fr": "§ Fiche pratique",
-      "kicker_en": "§ Practical sheet",
-      "heading_fr": "Prérequis, format, durée et tarif",
-      "heading_en": "Prerequisites, format, duration and price",
+      "background": "paper",
+      "anchor": "questions-a-poser",
+      "kicker_fr": "À exiger",
+      "kicker_en": "À exiger",
+      "heading_fr": "Six questions à poser à tout organisme, et nos réponses",
+      "heading_en": "Six questions à poser à tout organisme, et nos réponses",
       "columns_fr": [
-        "Rubrique",
-        "Détail"
+        "La question",
+        "Notre réponse"
       ],
       "columns_en": [
-        "Item",
-        "Detail"
+        "La question",
+        "Notre réponse"
       ],
       "rows_fr": [
         [
-          "Prérequis",
-          "Un accès à l'assistant d'IA par participant, ou la décision d'en choisir un au cadrage. Aucun prérequis technique."
+          "Sur quels documents travaillerons-nous ?",
+          "Les vôtres, rendus anonymes quand il le faut. Avec des exemples de catalogue, vous payez un cours général."
         ],
         [
-          "Format",
-          "Séances en intra-entreprise, à distance ou dans vos locaux. Les exercices reprennent vos tâches, vos documents et les consignes que l'équipe écrit déjà."
+          "Qui anime la séance ?",
+          "Simon Beros, ingénieur en systèmes IA. Il construit des agents pour des PME et forme sur ce qu'il utilise en mission. Nos stagiaires n'ont pas encore laissé d'avis public sur l'IA. Apportez une tâche à l'audit gratuit : vous verrez comment il s'y prend."
         ],
         [
-          "Durée",
-          "{{prix.formation.f1.heures}} heures pour un parcours (direction ou équipes) ; {{prix.formation.f2.heures}} heures pour le parcours référents avec les équipes. Le cadrage tranche."
+          "Quelles erreurs de l'outil montrerez-vous ?",
+          "Une réponse inventée et un calcul faux, sur vos propres tâches."
         ],
         [
-          "Tarif",
-          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}."
+          "Qui fixe les données autorisées, et quand ?",
+          "Vous, avec nous, avant la première séance."
         ],
         [
-          "Formateur",
-          "Simon Beros, fondateur de Waimia. Il déploie des assistants et des agents IA chez des PME, et forme sur ce qu'il utilise en mission."
+          "Que dites-vous de l'article 4 de l'AI Act ?",
+          "Qu'il demande des mesures. Un programme qui parle encore d'un « niveau suffisant » à garantir date d'avant juillet 2026."
         ],
         [
-          "Organisme",
-          "Akigora, organisme certifié Qualiopi"
-        ],
-        [
-          "Financement",
-          "Selon votre OPCO. On vérifie la prise en charge avec vous au cadrage."
+          "Que nous restera-t-il ensuite ?",
+          "Vos consignes, une fiche de règles, le programme et la feuille de présence. Aucun suivi n'est compris : demandez-le avant le devis."
         ]
       ],
       "rows_en": [
         [
-          "Prerequisites",
-          "Access to the AI assistant for each participant, or the decision to choose one during scoping. No technical prerequisite."
+          "Sur quels documents travaillerons-nous ?",
+          "Les vôtres, rendus anonymes quand il le faut. Avec des exemples de catalogue, vous payez un cours général."
         ],
         [
-          "Format",
-          "In-company sessions, remote or at your premises. Exercises reuse your tasks, your documents and the prompts the team already writes."
+          "Qui anime la séance ?",
+          "Simon Beros, ingénieur en systèmes IA. Il construit des agents pour des PME et forme sur ce qu'il utilise en mission. Nos stagiaires n'ont pas encore laissé d'avis public sur l'IA. Apportez une tâche à l'audit gratuit : vous verrez comment il s'y prend."
         ],
         [
-          "Duration",
-          "{{prix.formation.f1.heures}} hours for one path (leadership or teams); {{prix.formation.f2.heures}} hours for the AI lead path together with the teams. Scoping settles it."
+          "Quelles erreurs de l'outil montrerez-vous ?",
+          "Une réponse inventée et un calcul faux, sur vos propres tâches."
         ],
         [
-          "Price",
-          "{{prix.formation.f1.heures}}-hour session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}}-hour session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}."
+          "Qui fixe les données autorisées, et quand ?",
+          "Vous, avec nous, avant la première séance."
         ],
         [
-          "Trainer",
-          "Simon Beros, founder of Waimia. He deploys AI assistants and agents at SMBs, and trains on what he uses on assignments."
+          "Que dites-vous de l'article 4 de l'AI Act ?",
+          "Qu'il demande des mesures. Un programme qui parle encore d'un « niveau suffisant » à garantir date d'avant juillet 2026."
         ],
         [
-          "Provider",
-          "Akigora, Qualiopi-certified training organisation"
-        ],
-        [
-          "Funding",
-          "Depending on your OPCO. We check the funding with you during scoping."
+          "Que nous restera-t-il ensuite ?",
+          "Vos consignes, une fiche de règles, le programme et la feuille de présence. Aucun suivi n'est compris : demandez-le avant le devis."
         ]
       ],
+      "caption_fr": "Avant de signer, comparez aussi <a href=\"/ressources/comparatifs/formateur-ia-organisme-freelance-agence\">organisme, indépendant ou agence</a> : les pièces à demander ne sont pas les mêmes.",
+      "caption_en": "Avant de signer, comparez aussi <a href=\"/ressources/comparatifs/formateur-ia-organisme-freelance-agence\">organisme, indépendant ou agence</a> : les pièces à demander ne sont pas les mêmes.",
       "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"obligation\">Former n'est pas obligatoire, prendre des mesures l'est</h2>\n<p>L'article 4 de l'AI Act, le règlement européen sur l'IA, s'applique depuis le 2 février 2025. Il demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA chez leurs salariés. Des annonces rédigées avec ChatGPT suffisent pour être concerné. Depuis juillet 2026, le texte précise qu'aucun niveau n'est à garantir.</p>\n<p>La <a href=\"https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne</a> ajoute qu'un certificat n'est pas nécessaire et qu'un registre interne peut servir de trace. Elle prévient aussi que faire lire le mode d'emploi peut ne pas suffire. Méfiez-vous donc d'une « formation obligatoire » ou d'un « certificat opposable ». Notez plutôt la date, les participants et le programme dans votre <a href=\"/blog/registre-maitrise-ia-article-4\">registre de maîtrise de l'IA</a>.</p>",
+      "html_en": "<h2 id=\"obligation\">Former n'est pas obligatoire, prendre des mesures l'est</h2>\n<p>L'article 4 de l'AI Act, le règlement européen sur l'IA, s'applique depuis le 2 février 2025. Il demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA chez leurs salariés. Des annonces rédigées avec ChatGPT suffisent pour être concerné. Depuis juillet 2026, le texte précise qu'aucun niveau n'est à garantir.</p>\n<p>La <a href=\"https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne</a> ajoute qu'un certificat n'est pas nécessaire et qu'un registre interne peut servir de trace. Elle prévient aussi que faire lire le mode d'emploi peut ne pas suffire. Méfiez-vous donc d'une « formation obligatoire » ou d'un « certificat opposable ». Notez plutôt la date, les participants et le programme dans votre <a href=\"/blog/registre-maitrise-ia-article-4\">registre de maîtrise de l'IA</a>.</p>"
     },
     {
       "type": "editorial-callout",
       "background": "paper",
       "variant": "note",
-      "body_fr": "Je déconseille une formation générale à une équipe qui n'a ni outil ni tâche en tête : commencez par l'audit gratuit de 45 minutes, nous vous dirons si former est la bonne réponse, ou si une automatisation règle le problème sans formation.",
+      "body_fr": "<strong>Quand ne pas former tout de suite</strong> Je déconseille de former une équipe qui n'a pas choisi son outil : elle apprendrait celui qu'elle n'utilisera pas. Même réserve si le besoin est une tâche qui se répète à l'identique, une relance ou une saisie. Une automatisation rendra alors plus de services. L'audit gratuit de 45 minutes sert à trancher.",
       "body_en": "I advise against a general training for a team that has neither a tool nor a task in mind: start with the free 45-minute audit, and we will tell you whether training is the right answer, or whether an automation solves it with no training at all."
-    },
-    {
-      "type": "cta-final",
-      "background": "ink",
-      "h2_fr": "Commencez par la liste des tâches",
-      "h2_en": "Start with the task list",
-      "body_fr": "La grille des tâches à automatiser les classe par heures gagnées par mois, en dix minutes et sans inscription. Elle sert aussi à choisir les trois premières tâches de la formation.",
-      "body_en": "The task automation grid ranks them by hours saved per month, in ten minutes and without signing up. It also helps pick the first three tasks of the training.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Rank my tasks",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
     },
     {
       "type": "related-cards-band",
@@ -409,105 +391,99 @@
       "kicker_en": "§ Go further",
       "cards": [
         {
-          "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation Claude",
-          "title_en": "Claude training",
-          "lead_fr": "Trois niveaux, du premier usage au développement.",
-          "lead_en": "Three levels, from first use to development.",
-          "href": "/formations/claude"
-        },
-        {
-          "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation ChatGPT",
-          "title_en": "ChatGPT training",
-          "lead_fr": "Les trois mêmes niveaux, sur ChatGPT et OpenAI Platform.",
-          "lead_en": "The same three levels, on ChatGPT and OpenAI Platform.",
-          "href": "/formations/chatgpt"
-        },
-        {
           "kicker_fr": "Guide",
-          "kicker_en": "Guide",
+          "kicker_en": "Training",
           "title_fr": "Financer une formation IA",
-          "title_en": "Funding AI training",
+          "title_en": "Claude training",
           "lead_fr": "Le circuit OPCO, étape par étape, avec ses sources officielles.",
-          "lead_en": "The OPCO route, step by step, with its official sources.",
+          "lead_en": "Three levels, from first use to development.",
           "href": "/ressources/guides/financement-formation-ia-opco"
+        },
+        {
+          "kicker_fr": "Cas client",
+          "kicker_en": "Training",
+          "title_fr": "Les Carnets de Montpellier",
+          "title_en": "ChatGPT training",
+          "lead_fr": "Un agent qui cherche dans les documents d'un historien et prépare ses textes.",
+          "lead_en": "The same three levels, on ChatGPT and OpenAI Platform.",
+          "href": "/cas-clients/les-carnets-de-montpellier"
+        },
+        {
+          "kicker_fr": "Modèle",
+          "kicker_en": "Guide",
+          "title_fr": "Plan de montée en compétence",
+          "title_en": "Funding AI training",
+          "lead_fr": "Qui former, à quoi, et comment le mesurer.",
+          "lead_en": "The OPCO route, step by step, with its official sources.",
+          "href": "/ressources/outils/plan-montee-en-competence-ia-equipe"
         }
       ]
     },
     {
       "type": "faq-accordion",
       "background": "paper",
-      "h2_fr": "Questions fréquentes",
+      "h2_fr": "Outil, groupe, données : vos questions avant de réserver",
       "h2_en": "Frequently asked questions",
       "items": [
         {
-          "q_fr": "La formation IA est-elle obligatoire pour une entreprise ?",
+          "q_fr": "Qu'est-ce qu'une formation IA générative ?",
           "q_en": "Is AI training mandatory for a company?",
-          "a_fr": "Pas sous une forme imposée. L'article 4 du règlement européen sur l'IA demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA de leur personnel. La Commission précise qu'aucun niveau n'est à garantir pour chaque personne, que mesurer les connaissances n'est pas obligatoire et qu'aucune formation n'est imposée. Une formation est une façon de répondre, pas la seule.",
+          "a_fr": "Une formation aux assistants qui produisent un texte, une image ou du code à partir d'une consigne, comme Claude, ChatGPT ou Vibe, l'ancien Le Chat de Mistral. La nôtre en est une : l'équipe s'en sert sur ses tâches et apprend à vérifier. Relier des logiciels entre eux est un autre sujet, celui de nos formations n8n et Make.",
           "a_en": "Not in a prescribed form. Article 4 of the EU AI Act asks companies that use AI to take measures to develop their staff's AI literacy. The Commission states that no level has to be guaranteed for each person, that measuring knowledge is not required and that no training is mandated. A course is one way to answer, not the only one."
         },
         {
-          "q_fr": "Quel parcours choisir : direction, équipes ou référents ?",
+          "q_fr": "Sur quel outil formez-vous l'équipe ?",
           "q_en": "Which path should we pick: leadership, teams or AI leads?",
-          "a_fr": "La direction, si les règles et les priorités ne sont pas posées. Les équipes métier, si l'outil est déjà accessible et que personne ne sait quoi lui confier. Le référent, si une ou deux personnes doivent faire vivre l'usage après la session. On enchaîne deux parcours quand c'est utile : le cadrage le décide avec vous.",
+          "a_fr": "Sur celui que vous avez choisi, comptes professionnels ouverts. Pour aller au fond d'un assistant, la <a href=\"/formations/claude\">formation Claude</a> et la <a href=\"/formations/chatgpt\">formation ChatGPT</a> ont chacune trois niveaux. Nous n'avons pas de formation Copilot. Rien n'est encore choisi ? L'audit gratuit sert à cela.",
           "a_en": "Leadership if rules and priorities are not set. Business teams if the tool is already available and nobody knows what to hand it. The AI lead if one or two people must keep the practice alive after the session. We chain two paths when it helps: scoping settles it with you."
         },
         {
-          "q_fr": "Faut-il choisir Claude ou ChatGPT avant de commencer ?",
+          "q_fr": "Peut-on réunir deux services dans la même session ?",
           "q_en": "Do we have to choose Claude or ChatGPT first?",
-          "a_fr": "Non. On forme sur l'assistant que votre entreprise utilise ou va utiliser, et le cadrage tranche si le choix n'est pas fait. Pour aller au fond d'un outil, la formation Claude et la formation ChatGPT suivent chacune trois niveaux.",
+          "a_fr": "Oui, jusqu'à huit personnes. Les modules sont communs et chacun s'exerce sur ses propres tâches. Au-delà de huit, prenez une session par service.",
           "a_en": "No. We train on the assistant your company uses or is about to use, and scoping settles it if the choice is not made. To go deeper on one tool, the Claude training and the ChatGPT training each follow three levels."
         },
         {
-          "q_fr": "Durée et prix de la formation IA en entreprise ?",
+          "q_fr": "Faut-il former tous les salariés ?",
           "q_en": "Duration and price of the in-company AI training?",
-          "a_fr": "Au choix, {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT ; le format se décide au cadrage selon le parcours et le groupe. {{prix.formation.note}}. Pas de session catalogue : un programme par entreprise.",
+          "a_fr": "Non. Commencez par ceux qui feront la tâche et par la personne qui tiendra les règles. Les autres ont surtout besoin de savoir ce qui ne se colle pas dans un assistant : une fiche d'une page le leur dit.",
           "a_en": "Either {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT; the format is decided during scoping based on the path and the group. {{prix.formation.note.en}}. No catalogue session: one programme per company."
         },
         {
-          "q_fr": "La formation IA est-elle finançable ?",
+          "q_fr": "Quelles données utiliser pendant la session ?",
           "q_en": "Can the AI training be funded?",
-          "a_fr": "Oui, selon votre OPCO : la formation est portée par Akigora, certifié Qualiopi. Nous regardons la prise en charge avec vous et Akigora au cadrage, avant tout engagement de votre part.",
+          "a_fr": "Des documents réels, dont vous avez retiré ce qui est sensible. Par défaut, nous écartons la santé, la paie et les noms de clients. La liste se fixe avec vous avant de commencer.",
           "a_en": "Yes, depending on your OPCO: the training is delivered via Akigora, Qualiopi-certified. We look at the funding with you and Akigora during scoping, before any commitment on your side."
         },
         {
-          "q_fr": "La formation est-elle éligible au CPF ?",
+          "q_fr": "La formation est-elle certifiante, ou éligible au CPF ?",
           "q_en": "Is the training eligible for CPF?",
-          "a_fr": "Nous ne la présentons pas comme telle. Ce sont des sessions intra-entreprise dispensées via Akigora, organisme certifié Qualiopi, dont la voie de financement documentée est l'OPCO. Ce que le CPF finance vraiment est détaillé dans notre note sur la formation IA et le CPF.",
+          "a_fr": "Non, ni l'un ni l'autre. Qualiopi certifie l'organisme, pas la session. Le CPF paie une formation qui mène à une certification enregistrée : si c'est ce que cherche un salarié, une autre formation lui conviendra mieux.",
           "a_en": "We do not present it as such. These are in-company sessions delivered via Akigora, a Qualiopi-certified training organisation, whose documented funding route is the OPCO. What CPF really funds is detailed in our note on AI training and CPF."
         },
         {
-          "q_fr": "Proposez-vous des sessions inter-entreprises ?",
+          "q_fr": "Comment savoir si la formation a servi ?",
           "q_en": "Do you run sessions shared between companies?",
-          "a_fr": "Non. Toutes nos formations sont en intra-entreprise : un groupe, une entreprise, ses propres tâches. C'est ce qui permet de travailler sur vos documents plutôt que sur des exemples de catalogue.",
+          "a_fr": "Chronométrez deux ou trois tâches avant la session, puis un mois après. C'est à l'équipe de le faire. Nous ne promettons aucun chiffre.",
           "a_en": "No. All our training is in-company: one group, one company, its own tasks. That is what lets us work on your documents rather than catalogue examples."
-        },
-        {
-          "q_fr": "Quelles données peut-on utiliser pendant la session ?",
-          "q_en": "What data can we use during the session?",
-          "a_fr": "On le décide au cadrage. Par défaut, nous travaillons sur des documents réels non sensibles ou anonymisés : ni données de santé, ni paie, ni clients nominatifs.",
-          "a_en": "We settle it during scoping. By default we work on real documents that are non-sensitive or anonymised: no health data, no payroll, no named customers."
         }
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Sources</h2><ul><li><a href=\"https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne, alphabétisation à l'IA : questions et réponses (article 4 du règlement sur l'IA)</a></li></ul>",
-      "html_en": "<h2>Sources</h2><ul><li><a href=\"https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">European Commission, AI literacy: questions and answers (Article 4 of the AI Act)</a></li></ul>"
+      "html_fr": "<h2>Sources</h2><ul><li><a href=\"https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne, maîtrise de l'IA : questions et réponses sur l'article 4</a></li><li><a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4\" rel=\"noopener noreferrer\" target=\"_blank\">Règlement européen sur l'IA, article 4, texte consolidé au 27 juillet 2026</a></li><li><a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">Règlement européen sur l'IA, annexe III, point 4 : emploi</a></li><li><a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL, RGPD, chapitre III, article 22</a></li><li><a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content\" rel=\"noopener noreferrer\" target=\"_blank\">Google Search Central, contenu généré par l'IA, mise à jour du 1er décembre 2026</a></li><li><a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener noreferrer\" target=\"_blank\">France compétences, Qualiopi : l'obligation qualité en vigueur depuis le 1er janvier 2022</a></li></ul>",
+      "html_en": "<h2>Sources</h2><ul><li><a href=\"https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne, maîtrise de l'IA : questions et réponses sur l'article 4</a></li><li><a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4\" rel=\"noopener noreferrer\" target=\"_blank\">Règlement européen sur l'IA, article 4, texte consolidé au 27 juillet 2026</a></li><li><a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">Règlement européen sur l'IA, annexe III, point 4 : emploi</a></li><li><a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL, RGPD, chapitre III, article 22</a></li><li><a href=\"https://developers.google.com/search/docs/fundamentals/using-gen-ai-content\" rel=\"noopener noreferrer\" target=\"_blank\">Google Search Central, contenu généré par l'IA, mise à jour du 1er décembre 2026</a></li><li><a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener noreferrer\" target=\"_blank\">France compétences, Qualiopi : l'obligation qualité en vigueur depuis le 1er janvier 2022</a></li></ul>"
     },
     {
       "type": "footer-cta-band",
       "background": "ink",
       "rounded": true,
-      "kicker_fr": "§ Formation",
+      "kicker_fr": "Formation",
       "kicker_en": "§ Training",
-      "h2_fr": "Le parcours se choisit sur vos tâches.",
+      "h2_fr": "Dites-nous le service et la tâche, le programme part de là",
       "h2_en": "The path is chosen on your tasks.",
-      "subtitle_fr": "Un audit gratuit de 45 minutes cadre l'assistant, les tâches de départ et le parcours de chaque public ; nous vous disons ensuite si former est la bonne réponse. Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi.",
+      "subtitle_fr": "Vous hésitez entre former et automatiser ? L'audit gratuit dure 45 minutes en visio, et vous recevez notre avis par écrit.",
       "subtitle_en": "A free 45-minute audit frames the assistant, the starting tasks and each audience's path; we then tell you whether training is the right answer. Fundable depending on your OPCO: the training goes through Akigora, Qualiopi-certified.",
       "buttons": [
         {

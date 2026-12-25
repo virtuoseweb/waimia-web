@@ -59,7 +59,7 @@ export function llmsDetails(): string[] {
     `Le parcours et les prix d'entrée (hors taxes, détail sur ${SITE.url}/tarifs) :\n${path}`,
     `Formations : deux formats, ${training}. ${TRAINING_PRICE_NOTE.fr}. Formations dispensées via Akigora, organisme certifié Qualiopi. Prise en charge possible selon votre situation.`,
     'Garde-fous : RGPD et AI Act pris en compte dès la conception, validation humaine sur les actions sensibles, journal des actions, code et workflows transférés au client en fin de mission.',
-    `Qui : Simon Beros, fondateur, travaille avec les équipes métier du client et fait appel à un partenaire quand il faut un autre savoir-faire (${SITE.url}/equipe/simon-beros).`,
+    `Qui : Simon Beros, ingénieur en systèmes IA, travaille avec les équipes métier du client et fait appel à un partenaire quand il faut un autre savoir-faire (${SITE.url}/equipe/simon-beros).`,
     `Contact : ${SITE.email}. Prise de rendez-vous pour l'audit gratuit : ${SITE.url}${AUDIT_BOOKING_HREF}`,
     `Chaque lien ci-dessous pointe la version markdown d'une page publique. L'URL canonique est la même sans l'extension .md. Contenu complet en un seul fichier : ${SITE.url}/llms-full.txt`,
   ];

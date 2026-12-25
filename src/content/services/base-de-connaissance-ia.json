@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Base de connaissance IA pour entreprise · Waimia",
-  "seoTitle_fr": "Base de connaissance IA pour entreprise : réponses sourcées",
+  "title_fr": "Chatbot interne d'entreprise et base de connaissance IA · Waimia",
+  "seoTitle_fr": "Chatbot interne d'entreprise : vos documents, vos sources",
   "title_en": "AI knowledge base for business · Waimia",
-  "description_fr": "Assistant IA pour la base de connaissance de votre entreprise : projet Claude, module de votre wiki ou sur mesure. Réponses sourcées, droits respectés.",
+  "description_fr": "Chatbot interne pour PME : l'équipe interroge procédures, offres et comptes rendus, et chaque réponse cite sa source. Claude, Copilot ou sur mesure ?",
   "description_en": "An AI knowledge base answers from your documents, cites its sources and respects access rights. The free 45-minute audit tells whether it is worth the cost.",
   "slug": "base-de-connaissance-ia",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "agents",
   "tags": [
     "base-de-connaissance-ia",
@@ -17,36 +17,38 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Base de connaissance IA (RAG) pour entreprise"
+    "serviceType": "Base de connaissance IA et chatbot interne (RAG) pour entreprise",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Quelle différence entre une base de connaissance IA et un chatbot ?",
-      "a": "Le chatbot est l'interface ; la base de connaissance est ce qu'il y a derrière : vos documents indexés, avec leurs droits d'accès. Sans elle, il répond avec ce que le modèle sait en général. Avec elle, il répond à partir de vos documents et cite ses sources."
+      "q": "Qu'est-ce que le RAG, et en avons-nous besoin ?",
+      "a": "Le RAG (« génération augmentée par la recherche ») retrouve les bons passages dans vos documents et les donne à l'IA avec la question. En dessous de 500 pages environ, vous pouvez vous en passer : tout tient dans la question, écrit <a href=\"https://www.anthropic.com/research/contextual-retrieval\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> (septembre 2024). Les mots du métier sont expliqués dans <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>."
     },
     {
-      "q": "Faut-il forcément du RAG ?",
-      "a": "Non. Anthropic indique qu'une base de moins de 200 000 tokens, soit environ 500 pages, peut tenir entière dans le contexte du modèle, sans RAG. Pour quelques procédures et un catalogue, un projet Claude avec les bons documents suffit souvent. Le RAG se justifie au-delà de ce volume, quand les documents changent souvent ou quand les droits d'accès diffèrent selon les personnes."
+      "q": "Nos documents sont mal rangés : est-ce bloquant ?",
+      "a": "Non, c'est le cas normal. Nous prenons un seul service et une famille de documents, nous choisissons ce qui fait foi, puis nous ouvrons à l'équipe. Le reste attend que ce premier morceau réponde juste."
     },
     {
-      "q": "Nos documents sont mal rangés. Est-ce bloquant ?",
-      "a": "C'est le cas normal, et c'est le vrai chantier. Une base de connaissance ne répare pas des documents contradictoires : elle les expose. Nous partons donc d'un périmètre réduit, nous choisissons pour chaque sujet le document qui fait foi et nous écartons les versions périmées. La qualité des réponses suit celle de ces documents."
+      "q": "Faut-il remplacer notre intranet ?",
+      "a": "Non. Il garde ses fichiers et ses annonces ; le chatbot y cherche, comme dans vos autres dossiers. S'il est vide ou à l'abandon, le chatbot ne le sauvera pas."
     },
     {
-      "q": "Un salarié peut-il voir des documents auxquels il n'a pas droit ?",
-      "a": "Non, parce que nous appliquons les droits au moment de la recherche : la base ne remonte à une personne que les passages de documents qu'elle peut déjà ouvrir. Les données RH, les contrats et les données clients sensibles sont exclus par défaut, et ajoutés seulement sur décision explicite."
+      "q": "Notion, Obsidian ou Claude : lequel choisir ?",
+      "a": "Ils ne font pas le même métier. Notion et Obsidian rangent ce que vous écrivez ; Claude répond à partir de ce que vous lui donnez. Votre Notion est bien tenu ? Essayez d'abord l'IA qu'il propose."
     },
     {
-      "q": "L'IA peut-elle encore se tromper ?",
-      "a": "Oui. Une base de connaissance réduit les réponses inventées, elle ne les supprime pas. D'où les sources citées à chaque réponse, et un assistant qui doit dire qu'il ne sait pas quand rien ne correspond. Nous mesurons la qualité sur une liste de questions réelles avant d'ouvrir l'outil à l'équipe."
+      "q": "Nos documents servent-ils à entraîner l'IA ?",
+      "a": "Pas si l'offre est bien choisie. Sur Claude Team, Anthropic n'entraîne pas ses modèles avec vos contenus par défaut (page des tarifs, décembre 2026). Les offres personnelles ont d'autres règles. Nous vérifions cette clause avant d'y verser un seul document."
     },
     {
-      "q": "Comment l'assistant suit-il les mises à jour des documents ?",
-      "a": "Quand un document change dans votre outil, l'index se met à jour et l'assistant répond ensuite avec la nouvelle version. Le point faible n'est pas technique : un document périmé reste une source tant que personne ne le retire. Nous désignons donc un responsable par famille de documents, qui remplace ou retire les versions dépassées, et le journal des questions montre ce qui manque ou ce qui se contredit. Ces règles de mise à jour vous sont remises à la passation."
+      "q": "Un agent IA peut-il s'en servir ?",
+      "a": "Oui. Avant de répondre à un client ou de remplir une fiche, il y prend la règle de la maison au lieu de deviner. Raison de plus pour la tenir à jour : une consigne périmée ne donne plus seulement une réponse fausse, elle donne une action fausse."
     },
     {
-      "q": "Combien ça coûte ?",
-      "a": "Après l'audit gratuit, le projet se chiffre sur devis : le prix dépend du volume de documents, du nombre de sources à brancher et de la finesse des droits d'accès. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit avant le devis. L'audit vérifie d'abord qu'une solution simple, sans développement, ne répond pas déjà au besoin."
+      "q": "Et quand un document change ?",
+      "a": "La base relit le dossier et répond avec la nouvelle version. Le vrai risque est la vieille version que personne ne retire : d'où un responsable par famille de documents, nommé avant l'ouverture."
     }
   ],
   "faq_en": [
@@ -89,24 +91,28 @@
         "alt_en": "Illustration: on a ladder, a person pulls a drawer from a huge card cabinet and takes out a single card",
         "side": "right"
       },
-      "kicker_fr": "§ Base de connaissance IA",
+      "kicker_fr": "Base de connaissance IA",
       "kicker_en": "§ AI knowledge base",
-      "h1_fr": "Base de connaissance IA pour entreprise : vos documents, chaque réponse avec sa source",
+      "h1_fr": "Chatbot interne d'entreprise, base de connaissance IA : chaque réponse a sa source",
       "h1_en": "AI knowledge base: your documents, every answer with its source",
-      "lede_fr": "Vos procédures, offres et comptes rendus existent déjà, mais restent introuvables quand on en a besoin. Nous en faisons une base de connaissance IA d’entreprise qui répond en français aux questions de votre équipe, avec la source. Audit gratuit de 45 minutes, cadrage facultatif de 10 heures à {{prix.sprint}} € HT, puis un pilote sur un seul service ; le reste se chiffre selon le volume de documents.",
+      "lede_fr": "« La procédure de retour, elle est où ? » La question part chez la même personne que la semaine dernière, et elle est en rendez-vous. Vos réponses sont déjà écrites. Nous les rendons faciles à trouver, avec le document d'où elles viennent.",
       "lede_en": "Your procedures, offers, meeting notes and standard replies already exist, but cannot be found when needed. An AI knowledge base answers your team's questions in plain language, drawn from your documents, with the source.",
       "badges": [
         {
-          "label_fr": "Réponses avec sources",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Answers with sources"
         },
         {
-          "label_fr": "Droits d'accès respectés",
+          "label_fr": "Source citée à chaque réponse",
           "label_en": "Access rights enforced"
         },
         {
-          "label_fr": "Hébergement choisi avec vous",
+          "label_fr": "Vos droits d'accès repris",
           "label_en": "Hosting chosen with you"
+        },
+        {
+          "label_fr": "« Je ne sais pas », quand il ne sait pas",
+          "label_en": "« Je ne sais pas », quand il ne sait pas"
         }
       ],
       "cta_primary": {
@@ -116,308 +122,339 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Un abonnement suffit-il ?",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme",
+        "href": "#choisir",
         "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo de Simon Beros",
+        "name": "Simon",
+        "line_fr": "Si un abonnement à Claude ou à Copilot règle la question, je vous le dis et nous en restons là.",
+        "line_en": "Si un abonnement à Claude ou à Copilot règle la question, je vous le dis et nous en restons là."
       }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "anchor": "reponse-courte",
+      "question_fr": "Qu'est-ce qu'un chatbot interne d'entreprise, et combien coûte-t-il ?",
+      "question_en": "Qu'est-ce qu'un chatbot interne d'entreprise, et combien coûte-t-il ?",
+      "answer_fr": "Un chatbot interne répond aux questions de l'équipe à partir des documents de l'entreprise, et cite celui d'où vient la réponse. Pour une petite équipe, un projet Claude ou Microsoft Copilot suffit souvent. Au-delà, Waimia construit une base de connaissance reliée à vos dossiers, qui respecte les droits de chacun, dès {{prix.pilote}} € HT, sur devis.",
+      "answer_en": "Un chatbot interne répond aux questions de l'équipe à partir des documents de l'entreprise, et cite celui d'où vient la réponse. Pour une petite équipe, un projet Claude ou Microsoft Copilot suffit souvent. Au-delà, Waimia construit une base de connaissance reliée à vos dossiers, qui respecte les droits de chacun, dès {{prix.pilote}} € HT, sur devis."
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "0 €",
-          "label_fr": "audit de 45 minutes, qui vérifie d'abord si une solution simple suffit",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "une base reliée à vos dossiers, sur devis",
           "label_en": "45-minute audit: we first check whether a simple solution is enough",
-          "emphasis": false
-        },
-        {
-          "value": "Sur devis",
-          "label_fr": "le volume de documents, les sources à brancher et les droits d'accès font le prix",
-          "label_en": "depending on document volume, sources to connect and access rights",
           "emphasis": true
         },
         {
-          "value": "Sources citées",
-          "label_fr": "chaque réponse renvoie au document d'origine",
+          "value": "20 $",
+          "label_fr": "par personne et par mois : Claude Team, quand il suffit (à l'année, hors taxes, décembre 2026)",
+          "label_en": "depending on document volume, sources to connect and access rights",
+          "emphasis": false
+        },
+        {
+          "value": "La source",
+          "label_fr": "sous chaque réponse, à ouvrir en un clic",
           "label_en": "every answer points to the source document",
           "emphasis": false
         },
         {
-          "value": "Droits d'accès",
-          "label_fr": "chacun ne voit que ce qu'il peut déjà ouvrir",
+          "value": "Vos droits",
+          "label_fr": "repris : chacun reçoit ce qu'il peut déjà ouvrir",
           "label_en": "each person only sees what they are allowed to see",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "direct-answer",
-      "background": "paper-2",
-      "question_fr": "Qu'est-ce qu'une base de connaissance IA ?",
-      "question_en": "What is an AI knowledge base?",
-      "term_fr": "Base de connaissance IA",
-      "term_en": "AI knowledge base",
-      "answer_fr": "Une base de connaissance IA, ou base de connaissances d'entreprise, est un assistant interne branché sur vos documents : procédures, contrats types, fiches produit, tickets. Il répond avec ce que votre entreprise a écrit, pas avec ce qu'un modèle sait en général, renvoie au document d'origine et ne montre à chacun que ce qu'il peut déjà ouvrir.",
-      "answer_en": "An AI knowledge base (or company knowledge base) is an internal assistant connected to your documents. It answers with what your company has written, not with what a model knows in general: procedures, contract templates, product sheets, tickets. Every answer points to the original document, and each person only sees what they can already open."
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"exemple\">Une question, une réponse, et le document d'où elle vient</h2>\n<p>Exemple inventé : une PME qui vend et entretient des pompes, un mardi matin.</p>\n<table><caption>Quatre questions posées par l'équipe</caption><thead><tr><th>La question</th><th>La réponse</th><th>D'où elle vient</th></tr></thead><tbody>\n<tr><td>« Un client veut rendre sa pompe après trois semaines. J'accepte ? »</td><td>« Non, sauf défaut : le retour se fait sous 14 jours. Au-delà, le responsable des ventes décide. »</td><td>Procédure de retour, page 2</td></tr>\n<tr><td>« Où est le dernier contrat d'entretien ? »</td><td>« Voici la version de septembre. Les deux précédentes sont archivées. »</td><td>Dossier Modèles, contrat type</td></tr>\n<tr><td>« Combien gagne le chef d'atelier ? »</td><td>« Je ne trouve rien que vous puissiez ouvrir. »</td><td>Le dossier de paie est fermé à cette personne</td></tr>\n<tr><td>« Quelle remise puis-je faire sur les vannes ? »</td><td>« Je ne sais pas : aucun document n'en parle. »</td><td>La question entre dans le journal</td></tr>\n</tbody></table>\n<p>Lisez ce journal chaque mois : les questions restées sans réponse sont la liste de ce qu'il vous reste à écrire.</p>\n<p>L'IA peut se tromper, même avec vos documents sous les yeux. Pour ce qui engage, en droit, en sécurité ou en paie, la personne ouvre la source avant d'agir.</p>",
+      "html_en": "<h2 id=\"exemple\">Une question, une réponse, et le document d'où elle vient</h2>\n<p>Exemple inventé : une PME qui vend et entretient des pompes, un mardi matin.</p>\n<table><caption>Quatre questions posées par l'équipe</caption><thead><tr><th>La question</th><th>La réponse</th><th>D'où elle vient</th></tr></thead><tbody>\n<tr><td>« Un client veut rendre sa pompe après trois semaines. J'accepte ? »</td><td>« Non, sauf défaut : le retour se fait sous 14 jours. Au-delà, le responsable des ventes décide. »</td><td>Procédure de retour, page 2</td></tr>\n<tr><td>« Où est le dernier contrat d'entretien ? »</td><td>« Voici la version de septembre. Les deux précédentes sont archivées. »</td><td>Dossier Modèles, contrat type</td></tr>\n<tr><td>« Combien gagne le chef d'atelier ? »</td><td>« Je ne trouve rien que vous puissiez ouvrir. »</td><td>Le dossier de paie est fermé à cette personne</td></tr>\n<tr><td>« Quelle remise puis-je faire sur les vannes ? »</td><td>« Je ne sais pas : aucun document n'en parle. »</td><td>La question entre dans le journal</td></tr>\n</tbody></table>\n<p>Lisez ce journal chaque mois : les questions restées sans réponse sont la liste de ce qu'il vous reste à écrire.</p>\n<p>L'IA peut se tromper, même avec vos documents sous les yeux. Pour ce qui engage, en droit, en sécurité ou en paie, la personne ouvre la source avant d'agir.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "figures": [],
-      "html_fr": "<h2>Chatbot interne d'entreprise : ce que c'est</h2>\n<p>Un chatbot interne est un assistant que vos salariés interrogent en langage courant sur les documents de l'entreprise : une procédure, une clause type, un tarif, la marche à suivre pour un dossier. Chaque réponse indique le document d'où elle vient, pour que la personne puisse le vérifier.</p>\n<p>Il se distingue d'un chatbot client par son public et ses droits. Le chatbot client répond à vos clients, depuis votre documentation et vos outils, et passe la main à une personne quand il le faut ; il a sa propre page, <a href=\"/services/agent-support-client\">chatbot et agent de service client</a>. Le chatbot interne répond à vos salariés, identifiés, sur des documents qui ne doivent pas sortir de l'entreprise : chacun n'y reçoit que ce qu'il a déjà le droit d'ouvrir.</p>\n<p>La base de connaissance est ce qui le rend utile : sans elle, il répond avec ce que le modèle sait en général ; avec elle, il répond avec ce que votre entreprise a écrit. Les sections suivantes décrivent cette base et les façons de la mettre en place.</p>",
-      "html_en": "<h2>Internal company chatbot: what it is</h2>\n<p>An internal chatbot is an assistant your employees ask, in plain language, about company documents: a procedure, a contract template, a price, the steps for a case. Every answer names the document it comes from, so the person can check it.</p>\n<p>It differs from a customer chatbot in audience and rights. A customer chatbot answers your customers, from your documentation and your tools, and hands over to a person when needed; it has its own page, <a href=\"/services/agent-support-client\">customer service chatbot and agent</a>. An internal chatbot answers your employees, who are identified, on documents that must not leave the company: each person only gets what they are already allowed to open.</p>\n<p>The knowledge base is what makes it useful: without it, the chatbot answers from what the model knows in general; with it, it answers from what your company has written. The next sections describe that base and the ways to set it up.</p>"
-    },
-    {
-      "type": "tech-when-dual",
-      "background": "paper",
-      "kicker_fr": "§ Décision",
-      "kicker_en": "§ Decision",
-      "title_fr": "Quand ça vaut le coût, et quand non",
-      "title_en": "When it is worth the cost, and when not",
-      "use_title_fr": "Ça vaut le coût quand",
-      "use_title_en": "Worth it when",
-      "use_items_fr": [
-        "Les mêmes questions remontent chaque semaine vers les deux ou trois mêmes personnes",
-        "L'arrivée d'un nouveau repose sur la mémoire des anciens",
-        "Le support ou les commerciaux fouillent plusieurs outils avant de répondre",
-        "Le savoir est écrit, mais éparpillé entre un drive, une messagerie et un outil métier"
-      ],
-      "use_items_en": [
-        "The same questions come back every week to the same two or three people",
-        "Onboarding a new hire relies on the memory of senior staff",
-        "Support or sales search several tools for the right answer before replying",
-        "The knowledge is written, but spread across a drive, a messaging tool and a business app"
-      ],
-      "avoid_title_fr": "Ce n'est pas le bon projet quand",
-      "avoid_title_en": "Not the right project when",
-      "avoid_items_fr": [
-        "Le savoir n'est écrit nulle part : il faut d'abord le documenter",
-        "Quelques dizaines de pages suffisent : un projet Claude avec ces documents fait le travail, sans développement",
-        "Personne ne sera chargé de tenir les documents à jour",
-        "Le vrai problème est un outil mal utilisé, pas un savoir introuvable"
-      ],
-      "avoid_items_en": [
-        "The knowledge is written nowhere: document it first",
-        "A few dozen pages are enough: a Claude project with those documents does the job, with no development",
-        "Nobody will own keeping the documents up to date",
-        "The real problem is a poorly used tool, not unfindable knowledge"
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"chatbot-interne\">Le chatbot interne parle à l'équipe, le chatbot client à vos clients</h2>\n<p>L'intranet range des fichiers ; un chatbot interne lit dedans et répond en trois lignes. Il puise dans vos documents existants, au lieu de réciter ce que l'intelligence artificielle a appris ailleurs. Les grandes entreprises appellent cela la gestion des connaissances.</p>\n<p>Ceux qui l'interrogent sont connus et ont leurs droits. En face d'un client, les règles changent : c'est le travail d'un <a href=\"/services/agent-support-client\">chatbot de service client</a>.</p>\n<h3>Un cabinet de conseil</h3>\n<p>« Avons-nous déjà mené une mission de ce genre ? » Un <a href=\"/secteurs/conseil\">cabinet de conseil</a> y met ses anciennes propositions, et ne repart plus d'une page blanche.</p>\n<h3>Une ESN</h3>\n<p>« Quelle référence citer dans cet appel d'offres ? » Une <a href=\"/secteurs/esn\">ESN</a>, une entreprise de services du numérique, y range ses projets passés et ses réponses types.</p>\n<h3>Un cabinet d'avocats</h3>\n<p>« Quelle clause avions-nous retenue ? » Un <a href=\"/secteurs/juridique\">cabinet d'avocats</a> cherche dans ses propres modèles d'actes. Un dossier fermé à un collaborateur le reste.</p>",
+      "html_en": "<h2 id=\"chatbot-interne\">Le chatbot interne parle à l'équipe, le chatbot client à vos clients</h2>\n<p>L'intranet range des fichiers ; un chatbot interne lit dedans et répond en trois lignes. Il puise dans vos documents existants, au lieu de réciter ce que l'intelligence artificielle a appris ailleurs. Les grandes entreprises appellent cela la gestion des connaissances.</p>\n<p>Ceux qui l'interrogent sont connus et ont leurs droits. En face d'un client, les règles changent : c'est le travail d'un <a href=\"/services/agent-support-client\">chatbot de service client</a>.</p>\n<h3>Un cabinet de conseil</h3>\n<p>« Avons-nous déjà mené une mission de ce genre ? » Un <a href=\"/secteurs/conseil\">cabinet de conseil</a> y met ses anciennes propositions, et ne repart plus d'une page blanche.</p>\n<h3>Une ESN</h3>\n<p>« Quelle référence citer dans cet appel d'offres ? » Une <a href=\"/secteurs/esn\">ESN</a>, une entreprise de services du numérique, y range ses projets passés et ses réponses types.</p>\n<h3>Un cabinet d'avocats</h3>\n<p>« Quelle clause avions-nous retenue ? » Un <a href=\"/secteurs/juridique\">cabinet d'avocats</a> cherche dans ses propres modèles d'actes. Un dossier fermé à un collaborateur le reste.</p>"
     },
     {
       "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Choisir",
-      "kicker_en": "§ Choosing",
-      "heading_fr": "Assistant IA sur vos documents : Claude Projects, Copilot ou solution sur mesure",
-      "heading_en": "AI assistant on your documents: Claude Projects, Copilot or a custom solution",
-      "caption_fr": "Projets Claude et Copilot décrits d'après les pages d'aide et de prix de leurs éditeurs, relevées le 6 décembre 2026 (liens sous le tableau). Prix Waimia hors taxes, publics sur la page tarifs ; licences Claude et Microsoft en sus.",
-      "caption_en": "Claude projects and Copilot as described on the vendors' help and pricing pages, read on 6 December 2026 (links below the table). Waimia prices excl. VAT, on the pricing page; Claude and Microsoft licences extra.",
+      "background": "paper",
+      "anchor": "choisir",
+      "kicker_fr": "Choisir",
+      "kicker_en": "Choisir",
+      "heading_fr": "Projet Claude, Copilot ou sur mesure : prenez le plus simple qui suffit",
+      "heading_en": "Projet Claude, Copilot ou sur mesure : prenez le plus simple qui suffit",
       "columns_fr": [
-        "Option",
-        "Le bon choix si",
-        "Ce qu'elle ne fait pas",
-        "Ce que ça coûte"
+        "Votre situation",
+        "Ce qui suffit",
+        "Le prix",
+        "La limite"
       ],
       "columns_en": [
-        "Option",
-        "Right choice if",
-        "What it does not do",
-        "What it costs"
+        "Votre situation",
+        "Ce qui suffit",
+        "Le prix",
+        "La limite"
       ],
       "rows_fr": [
         [
+          "Quelques centaines de pages, que toute l'équipe peut lire",
           "Un projet Claude partagé",
-          "Quelques dizaines de documents stables, une équipe sur Claude Team ou Enterprise : documents et instructions du projet servent à chaque conversation, partage en lecture ou en écriture",
-          "Ne lit pas vos outils en continu : un document modifié se recharge à la main ; pas de droits d'accès document par document",
-          "Les licences Claude ; aucun développement"
+          "20 $ par personne et par mois, à l'année, hors taxes (<a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Team</a>, décembre 2026)",
+          "Un document modifié se recharge à la main"
         ],
         [
-          "Microsoft 365 Copilot",
-          "Vos documents vivent déjà dans SharePoint et OneDrive, avec des partages bien tenus : Copilot s'appuie sur les droits existants de chaque utilisateur",
-          "Ne corrige pas des partages trop larges : il remonte tout ce que l'utilisateur peut déjà ouvrir. Ne trie pas les documents",
-          "26,00 € HT par utilisateur et par mois en paiement annuel (Copilot Business : 18,20 € HT au tarif normal, 15,60 € HT en offre le 6 décembre 2026, jusqu'à 300 utilisateurs) ; applications Microsoft 365 non incluses"
+          "Vos dossiers sont dans SharePoint et OneDrive, bien partagés",
+          "Microsoft 365 Copilot Business",
+          "18,20 € HT par personne et par mois, à l'année, en plus de Microsoft 365 (<a href=\"https://www.microsoft.com/fr-fr/copilot/pricing/business\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft</a>, décembre 2026)",
+          "Un dossier trop partagé remonte chez tout le monde"
         ],
         [
-          "Le module IA de votre outil de documentation",
-          "Tout votre savoir vit déjà dans un seul wiki ou un seul drive, bien tenu",
-          "Ignore ce qui vit ailleurs (messagerie, outil métier, tickets) ; vous dépendez des réglages de l'éditeur",
-          "L'option de l'éditeur, par utilisateur le plus souvent"
+          "Tout est dans un seul wiki, bien tenu",
+          "L'IA de ce wiki, comme celle de Notion",
+          "Selon l'éditeur",
+          "Il ignore la messagerie, les tickets, le logiciel métier"
         ],
         [
-          "Un assistant sur mesure",
-          "Le savoir est éparpillé entre plusieurs outils, les droits d'accès doivent être repris tels quels, ou un agent doit s'en servir pour agir",
-          "Ne remplace pas le tri des documents ni la personne qui les tient à jour",
-          "Audit gratuit, puis projet sur devis ; sprint de cadrage facultatif à {{prix.sprint}} € HT pour 10 heures"
+          "Plusieurs logiciels, et des droits différents selon les personnes",
+          "<strong>Une base de connaissance sur mesure</strong>",
+          "Dès {{prix.pilote}} € HT, sur devis",
+          "Elle ne trie pas vos documents à votre place"
         ]
       ],
       "rows_en": [
         [
-          "A shared Claude project",
-          "A few dozen stable documents, a team on Claude Team or Enterprise: project files and instructions apply to every chat, shareable with view or edit rights",
-          "Does not read your tools continuously; no per-document access rights",
-          "Claude licences; no development"
+          "Quelques centaines de pages, que toute l'équipe peut lire",
+          "Un projet Claude partagé",
+          "20 $ par personne et par mois, à l'année, hors taxes (<a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Team</a>, décembre 2026)",
+          "Un document modifié se recharge à la main"
         ],
         [
-          "Microsoft 365 Copilot",
-          "Your documents already live in SharePoint and OneDrive, with well-kept sharing: Copilot relies on each user's existing rights",
-          "Does not fix over-broad sharing: it surfaces whatever the user can already open. Does not sort documents",
-          "26.00 € excl. VAT per user per month, billed annually (Copilot Business: 18.20 € excl. VAT list price, 15.60 € excl. VAT on offer on 6 December 2026, up to 300 users); Microsoft 365 apps not included"
+          "Vos dossiers sont dans SharePoint et OneDrive, bien partagés",
+          "Microsoft 365 Copilot Business",
+          "18,20 € HT par personne et par mois, à l'année, en plus de Microsoft 365 (<a href=\"https://www.microsoft.com/fr-fr/copilot/pricing/business\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft</a>, décembre 2026)",
+          "Un dossier trop partagé remonte chez tout le monde"
         ],
         [
-          "Your documentation tool's AI add-on",
-          "All your knowledge already lives in one well-kept wiki or drive",
-          "Ignores what lives elsewhere; you depend on the vendor's settings",
-          "The vendor's add-on, usually per user"
+          "Tout est dans un seul wiki, bien tenu",
+          "L'IA de ce wiki, comme celle de Notion",
+          "Selon l'éditeur",
+          "Il ignore la messagerie, les tickets, le logiciel métier"
         ],
         [
-          "A custom assistant",
-          "Knowledge spread across several tools, access rights must be mirrored, or an agent must act on it",
-          "Does not replace sorting documents or the person who keeps them current",
-          "Free audit, then the project on quote; optional 10-hour scoping sprint at {{prix.sprint}} € excl. VAT"
+          "Plusieurs logiciels, et des droits différents selon les personnes",
+          "<strong>Une base de connaissance sur mesure</strong>",
+          "Dès {{prix.pilote}} € HT, sur devis",
+          "Elle ne trie pas vos documents à votre place"
         ]
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "figures": [],
-      "html_fr": "<h3>Claude Projects</h3>\n<p>Un projet réunit des documents, du texte ou du code, et des instructions propres au projet : Claude s'en sert dans chaque conversation du projet (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude, « What are projects? »</a>). Les projets existent sur toutes les offres, gratuite comprise, qui est limitée à cinq projets. Sur les offres payantes (Pro, Max, Ultra, Team, Enterprise), Claude passe seul en mode RAG quand les documents approchent la limite du contexte, et la capacité peut être multipliée jusqu'à 10 (<a href=\"https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude, « Retrieval augmented generation (RAG) for projects »</a>). Sur Team et Enterprise, un projet classique se partage avec les membres de l'organisation, mais pas la nouvelle version en bêta ; un membre en lecture seule y voit tout le contenu, documents et instructions compris (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">même article</a>).</p>\n<h3>Microsoft 365 Copilot</h3>\n<p>Copilot respecte les droits SharePoint et OneDrive existants : il ne résume et ne cite que ce que l'utilisateur est déjà autorisé à consulter. Un contenu déjà trop partagé remonte donc à toute personne qui y a accès (<a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft Learn, « Data protection and auditing for Microsoft Copilot »</a>). Vérifiez vos partages avant de l'activer.</p>\n<p>Copilot Chat est inclus sans frais supplémentaires avec un abonnement Microsoft 365 éligible, mais il s'appuie sur le web ; la conversation ancrée dans vos données professionnelles relève de la licence Microsoft 365 Copilot, à 26,00 € HT par utilisateur et par mois en paiement annuel (<a href=\"https://www.microsoft.com/fr-fr/copilot/pricing/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, offres et prix de Copilot pour les grandes entreprises</a>). Pour une structure de 300 utilisateurs au plus, Microsoft 365 Copilot Business coûte 18,20 € HT par utilisateur et par mois au tarif normal, affiché à 15,60 € HT en offre le 6 décembre 2026 (<a href=\"https://www.microsoft.com/fr-fr/microsoft-365/business/microsoft-365-plans-and-pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, tarifs Microsoft 365 pour les PME</a>). Les applications Microsoft 365 ne sont pas incluses dans ces prix, relevés le 6 décembre 2026.</p>\n<h3>Quand le sur-mesure se justifie</h3>\n<p>Il se justifie quand l'un de ces quatre points est bloquant.</p>\n<ul>\n<li><strong>Le volume.</strong> Vos documents dépassent ce qu'un projet absorbe, même en mode RAG.</li>\n<li><strong>Les sources multiples.</strong> Le savoir est réparti entre un drive, une messagerie, un outil métier et des tickets, et non dans un seul espace.</li>\n<li><strong>Les droits fins.</strong> Les droits doivent suivre chaque document : dans un projet partagé, un membre voit tout le projet, et Copilot vaut ce que valent vos partages SharePoint.</li>\n<li><strong>La traçabilité.</strong> Il vous faut la source de chaque réponse et un journal des questions posées, pour voir ce qui manque dans la documentation.</li>\n</ul>\n<p>Si aucun ne vous concerne, un projet Claude ou Copilot suffit, et c'est ce que vérifie d'abord l'<a href=\"/audit-ia-pme\">audit gratuit</a>.</p>",
-      "html_en": "<h3>Claude Projects</h3>\n<p>A project gathers documents, text or code, and project-specific instructions: Claude uses them in every chat of the project (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">Claude help, \"What are projects?\"</a>). Projects exist on every plan, the free one included, which is limited to five projects. On paid plans (Pro, Max, Ultra, Team, Enterprise), Claude switches to RAG mode on its own when documents approach the context limit, and capacity can grow up to 10 times (<a href=\"https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects\" rel=\"noopener noreferrer\" target=\"_blank\">Claude help, \"Retrieval augmented generation (RAG) for projects\"</a>). On Team and Enterprise, a classic project can be shared with the members of the organisation, but the new beta version cannot; a view-only member sees everything in it, documents and instructions included (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">same article</a>).</p>\n<h3>Microsoft 365 Copilot</h3>\n<p>Copilot respects existing SharePoint and OneDrive permissions: it only summarises and references content the user is already authorised to access. Content that is already over-shared therefore surfaces to anyone who has access to it (<a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft Learn, \"Data protection and auditing for Microsoft Copilot\"</a>). Check your sharing before turning it on.</p>\n<p>Copilot Chat is included at no extra cost with an eligible Microsoft 365 subscription, but it is grounded in the web; the chat grounded in your work data comes with the Microsoft 365 Copilot licence, at 26.00 € excl. VAT per user per month, billed annually (<a href=\"https://www.microsoft.com/fr-fr/copilot/pricing/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, Copilot plans and pricing for large organisations</a>). For organisations of up to 300 users, Microsoft 365 Copilot Business has a list price of 18.20 € excl. VAT per user per month, shown at 15.60 € excl. VAT on offer on 6 December 2026 (<a href=\"https://www.microsoft.com/fr-fr/microsoft-365/business/microsoft-365-plans-and-pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, Microsoft 365 pricing for small and medium businesses</a>). Microsoft 365 apps are not included in these prices, read on 6 December 2026.</p>\n<h3>When a custom build is justified</h3>\n<p>It is justified when one of these four points is a blocker.</p>\n<ul>\n<li><strong>Volume.</strong> Your documents exceed what a project can absorb, even in RAG mode.</li>\n<li><strong>Multiple sources.</strong> Knowledge is spread across a drive, a mailbox, a business tool and tickets, not held in one place.</li>\n<li><strong>Fine-grained rights.</strong> Rights must follow each document: in a shared project, a member sees the whole project, and Copilot is only as good as your SharePoint sharing.</li>\n<li><strong>Traceability.</strong> You need the source of every answer and a log of the questions asked, to see what is missing in the documentation.</li>\n</ul>\n<p>If none applies, a Claude project or Copilot is enough, and that is what the <a href=\"/audit-ia-pme\">free audit</a> checks first.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/base-de-connaissance-ia-v3-puits-paper.webp",
-          "alt_fr": "Illustration : une personne tourne la manivelle d'un puits ; le seau remonte une seule feuille qu'une autre attend",
-          "alt_en": "Illustration: a person cranks a well; the bucket brings up a single sheet that another person is waiting for",
-          "side": "right"
-        }
       ],
-      "html_fr": "<h2>RAG : ce que c'est, en mots simples</h2>\n<p>RAG veut dire « génération augmentée par la recherche ». <a href=\"https://www.anthropic.com/news/contextual-retrieval\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> le décrit comme une méthode qui retrouve les informations utiles dans une base de connaissance et les ajoute à la question posée au modèle. Le modèle ne répond plus de mémoire : il a les bons passages sous les yeux.</p>\n<p>Cela se passe en quatre temps. Vos documents sont d'abord découpés en passages, puis chaque passage est rangé dans un index qui le retrouve par le sens, pas seulement par mot-clé. À chaque question, le système cherche les passages les plus proches parmi ceux que la personne a le droit de lire. Le modèle rédige alors sa réponse à partir d'eux et cite les documents d'origine.</p>\n<p>Avant de monter tout cela, je vérifie si le RAG est nécessaire, et c'est souvent non. Anthropic écrivait en septembre 2024 qu'une base de moins de 200 000 tokens, environ 500 pages, peut être donnée en entier au modèle, et ses modèles actuels acceptent jusqu'à 1 million de tokens. Si vos procédures tiennent dans la requête, la solution est plus simple et moins chère. Les définitions de LLM, de contexte et de RAG sont dans le guide <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a> ; pour décider si le projet vaut son coût, lisez <a href=\"/ressources/guides/second-cerveau-entreprise\">second cerveau en entreprise : quand il vaut le coût</a>.</p>\n<p>La base de connaissance est aussi la première brique d'un agent qui doit répondre juste : notre guide <a href=\"/ressources/guides/agent-ia-definition\">Agent IA : c'est quoi ? Définition, coût et limites</a> explique pourquoi.</p>",
-      "html_en": "<h2>RAG: what it is, in plain words</h2>\n<p>RAG stands for retrieval-augmented generation. Anthropic defines it as a method that retrieves relevant information from a knowledge base and appends it to the user's prompt. The model no longer answers from memory. It answers with the right passages in front of it.</p>\n<p>In practice, four steps:</p>\n<ol>\n<li><strong>Split.</strong> Your documents are split into passages.</li>\n<li><strong>Index.</strong> Each passage is stored in an index that finds it by meaning, not only by keyword.</li>\n<li><strong>Retrieve.</strong> For each question, the system looks for the closest passages, among those the person is allowed to read.</li>\n<li><strong>Answer.</strong> The model writes the answer from those passages and cites the original documents.</li>\n</ol>\n<p>RAG is not always needed. Also according to Anthropic, a knowledge base under 200,000 tokens (about 500 pages) can be given to the model in full. That is the first thing we check: if your procedures fit in that volume, the solution is simpler and cheaper. The definitions of LLM, context and RAG are in the <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM and RAG guide for business owners</a>. To decide whether the project is worth its cost, see the guide <a href=\"/ressources/guides/second-cerveau-entreprise\">company second brain: when it is worth the cost</a>.</p>"
+      "caption_fr": "Copilot ne cite que ce que la personne a déjà le droit d'ouvrir (<a href=\"https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft Learn</a>). Dans un projet Claude partagé, laissez dehors les contrats de travail et la paie : chaque membre en lit tous les documents (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude</a>).",
+      "caption_en": "Copilot ne cite que ce que la personne a déjà le droit d'ouvrir (<a href=\"https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft Learn</a>). Dans un projet Claude partagé, laissez dehors les contrats de travail et la paie : chaque membre en lit tous les documents (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude</a>)."
     },
     {
-      "type": "deliverables-grid",
-      "background": "paper-2",
-      "layout": "rows-divided",
-      "kicker_fr": "§ Architecture",
-      "kicker_en": "§ Architecture",
-      "title_fr": "L'architecture en mots simples",
-      "title_en": "The architecture in plain words",
-      "lead_fr": "Quatre couches, de vos documents à la réponse affichée.",
-      "lead_en": "Four layers, from your documents to the answer on screen.",
-      "items": [
-        {
-          "title_fr": "Les sources",
-          "title_en": "The sources",
-          "body_fr": "Ce que l'assistant a le droit de lire : un périmètre choisi, quelques dossiers d'abord et pas tout le drive, et pour chaque sujet un document qui fait foi. Données RH, contrats et données clients sensibles sont exclus par défaut.",
-          "body_en": "What the assistant is allowed to read. A chosen scope, a few folders first and not the whole drive. For each topic, one authoritative document. HR data, contracts and sensitive customer data excluded by default."
-        },
-        {
-          "title_fr": "L'index",
-          "title_en": "The index",
-          "body_fr": "De quoi retrouver le bon passage. Les documents sont découpés et indexés par le sens, et l'index se met à jour quand un document change. Nous décidons avec vous de l'hébergement, selon la sensibilité des données.",
-          "body_en": "What makes the right passage findable. Documents are split and indexed by meaning, and the index updates when a document changes. Hosting is decided with you, according to data sensitivity."
-        },
-        {
-          "title_fr": "Les droits",
-          "title_en": "The rights",
-          "body_fr": "Qui voit quoi. Nous reprenons les droits d'accès de vos outils au lieu d'en inventer d'autres, et le filtre s'applique à la recherche, avant que le modèle ne lise quoi que ce soit.",
-          "body_en": "Who can see what. Access rights from your tools are reused, not reinvented. The filter applies at search time, before the model reads anything."
-        },
-        {
-          "title_fr": "La réponse",
-          "title_en": "The answer",
-          "body_fr": "Ce que voit la personne : une réponse rédigée, les documents sources en lien, un « je ne sais pas » quand rien ne correspond, et un journal des questions posées qui montre ce qui manque dans la documentation.",
-          "body_en": "What the person sees: a written answer with links to source documents, \"I do not know\" when nothing matches, and a log of questions asked to spot what is missing in the documentation."
-        }
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/base-de-connaissance-ia-v3-elagage-paper.webp",
-          "alt_fr": "Illustration : sur une échelle, une personne coupe une branche sèche d'un grand arbre rond",
-          "alt_en": "Illustration: on a ladder, a person cuts a dry branch from a large round tree",
-          "side": "left"
-        }
-      ],
-      "html_fr": "<h2>Une base de connaissances interne sur mesure : ce qui se décide avec vous</h2>\n<p>« Sur mesure » recouvre quatre décisions qui vous appartiennent : le périmètre des documents, le document qui fait foi pour chaque sujet, les droits d'accès repris de vos outils et l'hébergement des données. Si quelques dizaines de pages suffisent, un <a href=\"/services/integration-claude\">projet Claude</a> alimenté par ces documents fait le travail sans développement, et c'est la première chose que vérifie l'<a href=\"/audit-ia-pme\">audit gratuit</a>. Je préfère vous le dire avant de vous facturer quoi que ce soit.</p>\n<h2>Base de connaissances pour agents IA</h2>\n<p>Un agent qui agit dans vos outils, en répondant à un client ou en mettant à jour une fiche, a besoin d'une source fiable sur ce que l'entreprise a décidé. La base de connaissance la lui donne : il retrouve la procédure ou la réponse type avec son document d'origine, au lieu de deviner. Une base mal tenue produit des actions mal fondées, donc la règle de mise à jour pèse plus que pour un assistant qui se contente de répondre. La suite est sur la page <a href=\"/services/agents-ia\">agents IA</a>.</p>\n<h2>Ce qui fait échouer une base de connaissance</h2>\n<p>Les réponses valent ce que valent les documents : deux procédures contradictoires donnent une réponse hésitante, c'est pourquoi le tri documentaire fait partie de la mission. Un document périmé reste une source, et sans règle de mise à jour la base vieillit ; nous désignons donc un responsable par famille de documents. Les tableaux, plans et scans se lisent mal, certains formats demandent une préparation, parfois une ressaisie.</p>\n<p>Enfin, une réponse citée n'est pas une réponse vérifiée. Pour une décision qui engage, en droit, en sécurité ou en paie, la personne ouvre le document source.</p>",
-      "html_en": "<h2>A custom internal knowledge base: what is decided with you</h2>\n<p>\"Custom\" means four choices that belong to you: the document scope (a few folders first, not the whole drive), the document that is authoritative for each topic, the access rights taken over from your tools, and where the data is hosted. They are detailed in the architecture above. If a few dozen pages are enough, a <a href=\"/services/integration-claude\">Claude project</a> with those documents does the job without development: it is the first thing the <a href=\"/audit-ia-pme\">free audit</a> checks.</p>\n<h2>A knowledge base for AI agents</h2>\n<p>An AI agent that acts in your tools (answering a customer, updating a record) needs a reliable source for what the company has decided. The knowledge base plays that role: the agent finds the procedure or standard reply there, with its original document, instead of guessing. A poorly maintained base leads to poorly grounded actions, so the update rule matters as much as for an assistant that only answers. Next, see <a href=\"/services/agents-ia\">AI agents</a> and the guide <a href=\"/ressources/guides/agent-ia-definition\">What is an AI agent? Definition, cost and limits</a>.</p>\n<h2>Limits to know before starting</h2>\n<ul>\n<li><strong>Answer quality follows document quality.</strong> Two contradictory procedures give a hesitant answer. Sorting documents is part of the engagement.</li>\n<li><strong>An outdated document is still a source.</strong> Without an update rule, the base ages. We name an owner per document family.</li>\n<li><strong>Tables, drawings and scans read poorly.</strong> Some formats need specific preparation, sometimes re-keying.</li>\n<li><strong>A cited answer is not a verified answer.</strong> For a binding decision (legal, safety, payroll), the person opens the source document.</li>\n</ul>\n<h2>Sources, checked on 4 October 2026</h2><ul><li><a href=\"https://www.anthropic.com/news/contextual-retrieval\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, \"Introducing Contextual Retrieval\" (RAG definition, 200,000-token threshold), 19 September 2024</a></li></ul>"
-    },
-    {
-      "type": "editorial-timeline",
+      "type": "process-steps",
       "background": "paper-3",
-      "orientation": "vertical",
-      "numbered": true,
-      "eyebrow_fr": "§ Déroulé",
-      "eyebrow_en": "§ How it runs",
-      "title_fr": "De la première question au déploiement",
-      "title_en": "From the first question to rollout",
-      "events": [
+      "anchor": "essai",
+      "kicker_fr": "L'essai",
+      "kicker_en": "L'essai",
+      "h2_fr": "Faites l'essai avant de nous payer : vingt questions, deux semaines",
+      "h2_en": "Faites l'essai avant de nous payer : vingt questions, deux semaines",
+      "intro_fr": "Sans développement, avec un abonnement que vous pouvez arrêter.",
+      "intro_en": "Sans développement, avec un abonnement que vous pouvez arrêter.",
+      "steps": [
         {
-          "num": "01",
-          "title_fr": "Audit gratuit",
-          "title_en": "Free audit",
-          "meta_fr": "45 minutes",
-          "meta_en": "45 minutes",
-          "body_fr": "Nous vérifions que votre besoin est bien un savoir introuvable, et qu'aucune solution sans développement ne suffit.",
-          "body_en": "We check the need really is unfindable knowledge, and whether a no-development solution is enough."
+          "title_fr": "Relevez vingt vraies questions",
+          "title_en": "Relevez vingt vraies questions",
+          "meta_fr": "Dans la messagerie du mois",
+          "meta_en": "Dans la messagerie du mois",
+          "body_fr": "Celles que l'équipe a posées, avec ses mots. Ce sont elles qui jugeront l'outil, mieux qu'une démonstration.",
+          "body_en": "Celles que l'équipe a posées, avec ses mots. Ce sont elles qui jugeront l'outil, mieux qu'une démonstration."
         },
         {
-          "num": "02",
-          "title_fr": "Périmètre et tri",
-          "title_en": "Scope and sorting",
-          "body_fr": "Un service, une famille de documents et une liste de vraies questions posées par l'équipe.",
-          "body_en": "One department, one document family, a list of real questions asked by the team."
+          "title_fr": "Mesurez le temps perdu",
+          "title_en": "Mesurez le temps perdu",
+          "meta_fr": "Dix jours ouvrés",
+          "meta_en": "Dix jours ouvrés",
+          "body_fr": "Chacun note les minutes passées à chercher une réponse. Vous saurez ce que le problème vous coûte.",
+          "body_en": "Chacun note les minutes passées à chercher une réponse. Vous saurez ce que le problème vous coûte."
         },
         {
-          "num": "03",
-          "title_fr": "Pilote",
-          "title_en": "Pilot",
-          "body_fr": "L'assistant répond sur ce périmètre. Chaque réponse fausse ou incomplète est notée, puis nous corrigeons la source ou le réglage.",
-          "body_en": "The assistant answers on that scope. We log each wrong or incomplete answer and fix the source or the setting."
+          "title_fr": "Essayez dans un projet Claude",
+          "title_en": "Essayez dans un projet Claude",
+          "meta_fr": "Sans développement",
+          "meta_en": "Sans développement",
+          "body_fr": "Versez-y les documents les plus consultés, sans paie ni données de clients. Posez les vingt questions, et notez chaque erreur avec le document en cause.",
+          "body_en": "Versez-y les documents les plus consultés, sans paie ni données de clients. Posez les vingt questions, et notez chaque erreur avec le document en cause."
         },
         {
-          "num": "04",
-          "title_fr": "Mesure",
-          "title_en": "Measurement",
-          "body_fr": "Part des questions bien traitées sur la liste de test, et retours des utilisateurs.",
-          "body_en": "Share of test questions answered correctly, and user feedback."
-        },
-        {
-          "num": "05",
-          "title_fr": "Extension et passation",
-          "title_en": "Extension and handover",
-          "body_fr": "De nouveaux périmètres, des règles de mise à jour, le code et la documentation transmis.",
-          "body_en": "New scopes, update rules, code and documentation handed over."
+          "title_fr": "Décidez",
+          "title_en": "Décidez",
+          "meta_fr": "Le plus simple d'abord",
+          "meta_en": "Le plus simple d'abord",
+          "body_fr": "Il répond juste ? Gardez l'abonnement, vous avez fini. Sinon, apportez la liste des erreurs à l'audit : elle montre s'il manque un tri, un droit ou un branchement.",
+          "body_en": "Il répond juste ? Gardez l'abonnement, vous avez fini. Sinon, apportez la liste des erreurs à l'audit : elle montre s'il manque un tri, un droit ou un branchement."
         }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"documents\">Donnez-lui d'abord les dix documents que tout le monde réclame</h2>\n<p>Dix documents justes valent mieux que dix ans de dossiers. Nous partons de ceux que l'équipe cherche déjà : la grille tarifaire, la procédure de retour, le contrat type.</p>\n<p>Pour chaque sujet, une version fait foi et les autres sortent. C'est la partie la plus longue, et vous seul pouvez trancher : deux procédures qui se contredisent donnent une réponse qui hésite.</p>\n<p>Un plan, un tableau ou un vieux scan se lit mal. Nous le regardons à l'audit, sur vos fichiers, pour que le devis en tienne compte.</p>\n<h2 id=\"droits\">Chacun ne reçoit que ce qu'il a déjà le droit d'ouvrir</h2>\n<p>Nous reprenons les droits de vos logiciels, sans en inventer d'autres. Le tri se fait avant que l'IA lise : un document fermé à une personne n'entre jamais dans sa réponse.</p>\n<p>La paie, les contrats de travail et les dossiers clients sensibles restent dehors, sauf décision écrite de votre part. La base est hébergée chez nous, en Europe sur demande. Vous préférez des comptes à votre nom ? Le prix ne change pas, et nous en restons responsables.</p>",
+      "html_en": "<h2 id=\"documents\">Donnez-lui d'abord les dix documents que tout le monde réclame</h2>\n<p>Dix documents justes valent mieux que dix ans de dossiers. Nous partons de ceux que l'équipe cherche déjà : la grille tarifaire, la procédure de retour, le contrat type.</p>\n<p>Pour chaque sujet, une version fait foi et les autres sortent. C'est la partie la plus longue, et vous seul pouvez trancher : deux procédures qui se contredisent donnent une réponse qui hésite.</p>\n<p>Un plan, un tableau ou un vieux scan se lit mal. Nous le regardons à l'audit, sur vos fichiers, pour que le devis en tienne compte.</p>\n<h2 id=\"droits\">Chacun ne reçoit que ce qu'il a déjà le droit d'ouvrir</h2>\n<p>Nous reprenons les droits de vos logiciels, sans en inventer d'autres. Le tri se fait avant que l'IA lise : un document fermé à une personne n'entre jamais dans sa réponse.</p>\n<p>La paie, les contrats de travail et les dossiers clients sensibles restent dehors, sauf décision écrite de votre part. La base est hébergée chez nous, en Europe sur demande. Vous préférez des comptes à votre nom ? Le prix ne change pas, et nous en restons responsables.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"second-cerveau\">Second cerveau d'entreprise : une mémoire écrite, et qui la tient à jour</h2>\n<p>L'expression vient de Tiago Forte, qui enseigne à prendre des notes : un seul endroit pour ce que l'on apprend, afin de ne plus compter sur sa mémoire (<a href=\"https://fortelabs.com/blog/basboverview/\" rel=\"noopener noreferrer\" target=\"_blank\">Building a Second Brain</a>, 2023). Pour une personne seule, un peu de discipline suffit.</p>\n<p>À plusieurs, il faut une règle de plus : une personne nommée par famille de documents, qui remplace ou retire ce qui a vieilli. Sans elle, l'assistant répète pendant des mois une consigne abandonnée.</p>\n<p>Second cerveau, base de connaissance, chatbot interne : c'est le même outil, vu par celui qui écrit, celui qui range et celui qui demande.</p>",
+      "html_en": "<h2 id=\"second-cerveau\">Second cerveau d'entreprise : une mémoire écrite, et qui la tient à jour</h2>\n<p>L'expression vient de Tiago Forte, qui enseigne à prendre des notes : un seul endroit pour ce que l'on apprend, afin de ne plus compter sur sa mémoire (<a href=\"https://fortelabs.com/blog/basboverview/\" rel=\"noopener noreferrer\" target=\"_blank\">Building a Second Brain</a>, 2023). Pour une personne seule, un peu de discipline suffit.</p>\n<p>À plusieurs, il faut une règle de plus : une personne nommée par famille de documents, qui remplace ou retire ce qui a vieilli. Sans elle, l'assistant répète pendant des mois une consigne abandonnée.</p>\n<p>Second cerveau, base de connaissance, chatbot interne : c'est le même outil, vu par celui qui écrit, celui qui range et celui qui demande.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-3",
+      "anchor": "prix",
+      "kicker_fr": "Prix",
+      "kicker_en": "Prix",
+      "heading_fr": "Une base de connaissance IA coûte dès {{prix.pilote}} € HT, et des heures de tri",
+      "heading_en": "Une base de connaissance IA coûte dès {{prix.pilote}} € HT, et des heures de tri",
+      "columns_fr": [
+        "Le poste",
+        "Combien",
+        "Qui s'en charge"
+      ],
+      "columns_en": [
+        "Le poste",
+        "Combien",
+        "Qui s'en charge"
+      ],
+      "rows_fr": [
+        [
+          "Trier les documents",
+          "Des heures de votre équipe, le poste que les devis oublient",
+          "Vous, avec nous"
+        ],
+        [
+          "Construire et brancher",
+          "Dès {{prix.pilote}} € HT, sur devis, formation d'une personne comprise",
+          "Nous"
+        ],
+        [
+          "Héberger et entretenir",
+          "Dès {{prix.maintenance.p1}} € HT par mois, {{prix.hebergement}} € d'hébergement compris",
+          "Nous"
+        ],
+        [
+          "L'usage de l'IA",
+          "Au coût réel, sans marge : <a href=\"/services/agents-ia\">moins de 10 dollars par mois</a> pour 300 messages",
+          "Nous vous le refacturons"
+        ],
+        [
+          "Tenir à jour",
+          "Une personne par famille de documents",
+          "Vous"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Trier les documents",
+          "Des heures de votre équipe, le poste que les devis oublient",
+          "Vous, avec nous"
+        ],
+        [
+          "Construire et brancher",
+          "Dès {{prix.pilote}} € HT, sur devis, formation d'une personne comprise",
+          "Nous"
+        ],
+        [
+          "Héberger et entretenir",
+          "Dès {{prix.maintenance.p1}} € HT par mois, {{prix.hebergement}} € d'hébergement compris",
+          "Nous"
+        ],
+        [
+          "L'usage de l'IA",
+          "Au coût réel, sans marge : <a href=\"/services/agents-ia\">moins de 10 dollars par mois</a> pour 300 messages",
+          "Nous vous le refacturons"
+        ],
+        [
+          "Tenir à jour",
+          "Une personne par famille de documents",
+          "Vous"
+        ]
+      ],
+      "caption_fr": "Le devis suit le nombre de documents, de logiciels à brancher et de droits différents ; le délai y est écrit. La moitié à la commande, l'autre moitié à la livraison. Le reste de nos prix est sur la page <a href=\"/tarifs\">Tarifs</a>.",
+      "caption_en": "Le devis suit le nombre de documents, de logiciels à brancher et de droits différents ; le délai y est écrit. La moitié à la commande, l'autre moitié à la livraison. Le reste de nos prix est sur la page <a href=\"/tarifs\">Tarifs</a>."
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper",
+      "anchor": "echecs",
+      "kicker_fr": "Quand le faire",
+      "kicker_en": "Quand le faire",
+      "title_fr": "Ces projets échouent quand personne ne tient les documents à jour",
+      "title_en": "Ces projets échouent quand personne ne tient les documents à jour",
+      "use_title_fr": "Il vous faut une base si",
+      "use_title_en": "Il vous faut une base si",
+      "use_items_fr": [
+        "Les mêmes questions arrivent chaque semaine chez les deux mêmes personnes.",
+        "Un nouveau met des mois à savoir où tout se trouve.",
+        "Vos commerciaux ouvrent trois logiciels avant de répondre à un client.",
+        "La réponse est écrite quelque part, et tout le monde le sait."
+      ],
+      "use_items_en": [
+        "Les mêmes questions arrivent chaque semaine chez les deux mêmes personnes.",
+        "Un nouveau met des mois à savoir où tout se trouve.",
+        "Vos commerciaux ouvrent trois logiciels avant de répondre à un client.",
+        "La réponse est écrite quelque part, et tout le monde le sait."
+      ],
+      "avoid_title_fr": "Attendez si",
+      "avoid_title_en": "Attendez si",
+      "avoid_items_fr": [
+        "Rien n'est écrit : commencez par là, aucun outil ne le fera pour vous.",
+        "Personne n'aura le temps de retirer ce qui est périmé.",
+        "Les questions sont rares : un dossier bien rangé suffit.",
+        "Deux services se contredisent, et aucun ne veut trancher."
+      ],
+      "avoid_items_en": [
+        "Rien n'est écrit : commencez par là, aucun outil ne le fera pour vous.",
+        "Personne n'aura le temps de retirer ce qui est périmé.",
+        "Les questions sont rares : un dossier bien rangé suffit.",
+        "Deux services se contredisent, et aucun ne veut trancher."
       ]
     },
     {
       "type": "case-card-grid",
       "background": "ink",
       "fig_num": "Fig. 05",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Réalisations · données reprises des fiches publiées",
-      "spec_en": "Work · data taken from the published pages",
-      "h2_fr": "Deux projets avec une base de connaissance",
-      "h2_en": "Two projects with a knowledge base",
       "case_label_fr": "CAS",
-      "case_label_en": "CASE",
+      "case_label_en": "CAS",
       "sector_label_fr": "Secteur · État",
-      "sector_label_en": "Sector · Status",
+      "sector_label_en": "Secteur · État",
       "impact_label_fr": "Ce que dit la fiche",
-      "impact_label_en": "What the page says",
+      "impact_label_en": "Ce que dit la fiche",
+      "all_href": "/cas-clients",
+      "anchor": "realisations",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Réalisations",
+      "h2_fr": "Un historien retrouve ses archives en posant une question",
+      "h2_en": "Un historien retrouve ses archives en posant une question",
+      "spec_fr": "Chez Les Carnets de Montpellier, un agent fouille les documents de l'historien et prépare ses textes dans son ton : plus de six heures gagnées par semaine (notre estimation, décembre 2026). Chez Brow.X, en test, la base donne à l'agent les règles de la maison.",
+      "spec_en": "Chez Les Carnets de Montpellier, un agent fouille les documents de l'historien et prépare ses textes dans son ton : plus de six heures gagnées par semaine (notre estimation, décembre 2026). Chez Brow.X, en test, la base donne à l'agent les règles de la maison.",
       "cases": [
         {
           "ref": "cases/les-carnets-de-montpellier"
@@ -426,106 +463,59 @@
           "ref": "cases/brow-x-professionnel"
         }
       ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
-    },
-    {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Où en est votre entreprise avec l'IA ?",
-      "h2_en": "Où en est votre entreprise avec l'IA ?",
-      "body_fr": "Le diagnostic de maturité prend quelques minutes. Il donne un niveau et une première piste, affichés tout de suite ; vous pouvez aussi les recevoir par e-mail.",
-      "body_en": "Le diagnostic de maturité prend quelques minutes et donne un niveau et une première piste. Le résultat s'affiche tout de suite ; vous pouvez le recevoir par e-mail.",
-      "cta_primary": {
-        "label_fr": "Faire le diagnostic",
-        "label_en": "Faire le diagnostic",
-        "href": "/ressources/diagnostics/maturite-ia",
-        "variant": "primary"
-      }
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper-2",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Go further",
-      "cards": [
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agents IA",
-          "title_en": "AI agents",
-          "lead_fr": "Quand l'assistant ne doit plus seulement répondre, mais agir dans vos outils.",
-          "lead_en": "When the assistant must not only answer, but act in your tools.",
-          "href": "/services/agents-ia"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Claude en entreprise",
-          "title_en": "Claude in the enterprise",
-          "lead_fr": "Projets, connecteurs et règles d'usage pour toute l'équipe.",
-          "lead_en": "Projects, connectors and usage rules for the whole team.",
-          "href": "/services/integration-claude"
-        },
-        {
-          "kicker_fr": "Conformité",
-          "kicker_en": "Compliance",
-          "title_fr": "AI Act et RGPD",
-          "title_en": "AI Act and GDPR",
-          "lead_fr": "Registre, hébergement, validation humaine, traçabilité.",
-          "lead_en": "Register, hosting, human validation, traceability.",
-          "href": "/conformite-ia"
-        }
-      ]
+      "all_label_fr": "Voir toutes les réalisations",
+      "all_label_en": "Voir toutes les réalisations"
     },
     {
       "type": "faq-accordion",
       "background": "paper",
-      "h2_fr": "Questions fréquentes",
-      "h2_en": "Frequently asked questions",
+      "anchor": "questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "RAG, Notion, intranet : vos autres questions",
+      "h2_en": "RAG, Notion, intranet : vos autres questions",
       "items": [
         {
-          "q_fr": "Quelle différence entre une base de connaissance IA et un chatbot ?",
-          "q_en": "What is the difference between an AI knowledge base and a chatbot?",
-          "a_fr": "Le chatbot est l'interface ; la base de connaissance est ce qu'il y a derrière : vos documents indexés, avec leurs droits d'accès. Sans elle, il répond avec ce que le modèle sait en général. Avec elle, il répond à partir de vos documents et cite ses sources.",
-          "a_en": "The chatbot is the interface; the knowledge base is what sits behind it: your indexed documents, with their access rights. Without it, the chatbot answers from what the model knows in general; with it, the chatbot answers from your documents and cites its sources."
+          "q_fr": "Qu'est-ce que le RAG, et en avons-nous besoin ?",
+          "q_en": "Qu'est-ce que le RAG, et en avons-nous besoin ?",
+          "a_fr": "Le RAG (« génération augmentée par la recherche ») retrouve les bons passages dans vos documents et les donne à l'IA avec la question. En dessous de 500 pages environ, vous pouvez vous en passer : tout tient dans la question, écrit <a href=\"https://www.anthropic.com/research/contextual-retrieval\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> (septembre 2024). Les mots du métier sont expliqués dans <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>.",
+          "a_en": "Le RAG (« génération augmentée par la recherche ») retrouve les bons passages dans vos documents et les donne à l'IA avec la question. En dessous de 500 pages environ, vous pouvez vous en passer : tout tient dans la question, écrit <a href=\"https://www.anthropic.com/research/contextual-retrieval\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> (septembre 2024). Les mots du métier sont expliqués dans <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>."
         },
         {
-          "q_fr": "Faut-il forcément du RAG ?",
-          "q_en": "Is RAG always required?",
-          "a_fr": "Non. Anthropic indique qu'une base de moins de 200 000 tokens, soit environ 500 pages, peut tenir entière dans le contexte du modèle, sans RAG. Pour quelques procédures et un catalogue, un projet Claude avec les bons documents suffit souvent. Le RAG se justifie au-delà de ce volume, quand les documents changent souvent ou quand les droits d'accès diffèrent selon les personnes.",
-          "a_en": "No. Anthropic states that if your knowledge base is under 200,000 tokens, about 500 pages, you can put it entirely in the model's context, with no RAG. For a few procedures and a catalogue, a Claude project with the right documents is often enough. RAG is justified when volume exceeds that threshold, when documents change often or when access rights differ between people."
+          "q_fr": "Nos documents sont mal rangés : est-ce bloquant ?",
+          "q_en": "Nos documents sont mal rangés : est-ce bloquant ?",
+          "a_fr": "Non, c'est le cas normal. Nous prenons un seul service et une famille de documents, nous choisissons ce qui fait foi, puis nous ouvrons à l'équipe. Le reste attend que ce premier morceau réponde juste.",
+          "a_en": "Non, c'est le cas normal. Nous prenons un seul service et une famille de documents, nous choisissons ce qui fait foi, puis nous ouvrons à l'équipe. Le reste attend que ce premier morceau réponde juste."
         },
         {
-          "q_fr": "Nos documents sont mal rangés. Est-ce bloquant ?",
-          "q_en": "Our documents are a mess. Is that a blocker?",
-          "a_fr": "C'est le cas normal, et c'est le vrai chantier. Une base de connaissance ne répare pas des documents contradictoires : elle les expose. Nous partons donc d'un périmètre réduit, nous choisissons pour chaque sujet le document qui fait foi et nous écartons les versions périmées. La qualité des réponses suit celle de ces documents.",
-          "a_en": "That is the normal case, and it is the real work. A knowledge base does not fix contradictory documents: it exposes them. So we start with a narrow scope, pick the authoritative document for each topic, and set aside outdated versions. The quality of answers follows the quality of these documents."
+          "q_fr": "Faut-il remplacer notre intranet ?",
+          "q_en": "Faut-il remplacer notre intranet ?",
+          "a_fr": "Non. Il garde ses fichiers et ses annonces ; le chatbot y cherche, comme dans vos autres dossiers. S'il est vide ou à l'abandon, le chatbot ne le sauvera pas.",
+          "a_en": "Non. Il garde ses fichiers et ses annonces ; le chatbot y cherche, comme dans vos autres dossiers. S'il est vide ou à l'abandon, le chatbot ne le sauvera pas."
         },
         {
-          "q_fr": "Un salarié peut-il voir des documents auxquels il n'a pas droit ?",
-          "q_en": "Can an employee see documents they are not allowed to?",
-          "a_fr": "Non, parce que nous appliquons les droits au moment de la recherche : la base ne remonte à une personne que les passages de documents qu'elle peut déjà ouvrir. Les données RH, les contrats et les données clients sensibles sont exclus par défaut, et ajoutés seulement sur décision explicite.",
-          "a_en": "Not if rights are enforced at search time, which is our rule: the base only returns to a person passages from documents they can already open. HR data, contracts and sensitive customer data are excluded by default and only added after an explicit decision."
+          "q_fr": "Notion, Obsidian ou Claude : lequel choisir ?",
+          "q_en": "Notion, Obsidian ou Claude : lequel choisir ?",
+          "a_fr": "Ils ne font pas le même métier. Notion et Obsidian rangent ce que vous écrivez ; Claude répond à partir de ce que vous lui donnez. Votre Notion est bien tenu ? Essayez d'abord l'IA qu'il propose.",
+          "a_en": "Ils ne font pas le même métier. Notion et Obsidian rangent ce que vous écrivez ; Claude répond à partir de ce que vous lui donnez. Votre Notion est bien tenu ? Essayez d'abord l'IA qu'il propose."
         },
         {
-          "q_fr": "L'IA peut-elle encore se tromper ?",
-          "q_en": "Can the AI still get it wrong?",
-          "a_fr": "Oui. Une base de connaissance réduit les réponses inventées, elle ne les supprime pas. D'où les sources citées à chaque réponse, et un assistant qui doit dire qu'il ne sait pas quand rien ne correspond. Nous mesurons la qualité sur une liste de questions réelles avant d'ouvrir l'outil à l'équipe.",
-          "a_en": "Yes. A knowledge base reduces made-up answers, it does not remove them. That is why each answer cites its sources and the assistant must say it does not know when nothing matches. We measure quality on a list of real questions before opening it to the team."
+          "q_fr": "Nos documents servent-ils à entraîner l'IA ?",
+          "q_en": "Nos documents servent-ils à entraîner l'IA ?",
+          "a_fr": "Pas si l'offre est bien choisie. Sur Claude Team, Anthropic n'entraîne pas ses modèles avec vos contenus par défaut (page des tarifs, décembre 2026). Les offres personnelles ont d'autres règles. Nous vérifions cette clause avant d'y verser un seul document.",
+          "a_en": "Pas si l'offre est bien choisie. Sur Claude Team, Anthropic n'entraîne pas ses modèles avec vos contenus par défaut (page des tarifs, décembre 2026). Les offres personnelles ont d'autres règles. Nous vérifions cette clause avant d'y verser un seul document."
         },
         {
-          "q_fr": "Comment l'assistant suit-il les mises à jour des documents ?",
-          "q_en": "How does the assistant keep up with document updates?",
-          "a_fr": "Quand un document change dans votre outil, l'index se met à jour et l'assistant répond ensuite avec la nouvelle version. Le point faible n'est pas technique : un document périmé reste une source tant que personne ne le retire. Nous désignons donc un responsable par famille de documents, qui remplace ou retire les versions dépassées, et le journal des questions montre ce qui manque ou ce qui se contredit. Ces règles de mise à jour vous sont remises à la passation.",
-          "a_en": "When a document changes in your tool, the index updates and the assistant then answers with the new version. The weak point is not technical: an outdated document stays a source as long as nobody removes it. So we name an owner per document family, who replaces or removes superseded versions, and the question log shows what is missing or contradictory. These update rules are handed over to you at the end of the engagement."
+          "q_fr": "Un agent IA peut-il s'en servir ?",
+          "q_en": "Un agent IA peut-il s'en servir ?",
+          "a_fr": "Oui. Avant de répondre à un client ou de remplir une fiche, il y prend la règle de la maison au lieu de deviner. Raison de plus pour la tenir à jour : une consigne périmée ne donne plus seulement une réponse fausse, elle donne une action fausse.",
+          "a_en": "Oui. Avant de répondre à un client ou de remplir une fiche, il y prend la règle de la maison au lieu de deviner. Raison de plus pour la tenir à jour : une consigne périmée ne donne plus seulement une réponse fausse, elle donne une action fausse."
         },
         {
-          "q_fr": "Combien ça coûte ?",
-          "q_en": "How much does it cost?",
-          "a_fr": "Après l'audit gratuit, le projet se chiffre sur devis : le prix dépend du volume de documents, du nombre de sources à brancher et de la finesse des droits d'accès. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit avant le devis. L'audit vérifie d'abord qu'une solution simple, sans développement, ne répond pas déjà au besoin.",
-          "a_en": "After the free audit, the project is quoted: the price depends on document volume, the number of sources to connect and how fine-grained access rights are. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint}} € excl. VAT writes it down before the quote. The audit first checks whether a simple, no-development solution already meets the need."
+          "q_fr": "Et quand un document change ?",
+          "q_en": "Et quand un document change ?",
+          "a_fr": "La base relit le dossier et répond avec la nouvelle version. Le vrai risque est la vieille version que personne ne retire : d'où un responsable par famille de documents, nommé avant l'ouverture.",
+          "a_en": "La base relit le dossier et répond avec la nouvelle version. Le vrai risque est la vieille version que personne ne retire : d'où un responsable par famille de documents, nommé avant l'ouverture."
         }
       ]
     },
@@ -533,11 +523,11 @@
       "type": "footer-cta-band",
       "background": "ink",
       "rounded": true,
-      "kicker_fr": "§ Base de connaissance IA",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ AI knowledge base",
-      "h2_fr": "Vérifions d'abord si vous en avez besoin.",
+      "h2_fr": "Apportez les trois questions que l'équipe vous pose chaque semaine",
       "h2_en": "Let us first check whether you need one.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. Nous regardons où votre équipe perd du temps à chercher, et quelle solution, la plus simple possible, règle le problème.",
+      "subtitle_fr": "Nous cherchons ensemble où la réponse est écrite : 45 minutes en visio. Notre avis arrive par écrit sous trois jours ouvrés. Un abonnement suffit, ou il vous faut une base.",
       "subtitle_en": "The 45-minute audit is free. We look at where your team loses time searching, and what the simplest solution is that fixes the problem.",
       "buttons": [
         {
@@ -557,33 +547,33 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, Claude Help Center, « What are projects? », lu le 30 novembre 2026",
+      "name": "Anthropic, tarifs de Claude (décembre 2026)",
+      "url": "https://claude.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Help Center, « What are projects? » (décembre 2026)",
       "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude Help Center, « How can I create and manage projects? », lu le 30 novembre 2026",
-      "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+      "name": "Anthropic, « Introducing Contextual Retrieval », 19 septembre 2024",
+      "url": "https://www.anthropic.com/research/contextual-retrieval",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude Help Center, « Retrieval augmented generation (RAG) for projects », lu le 6 décembre 2026",
-      "url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects",
+      "name": "Microsoft, « Offres et prix pour Microsoft Copilot : une IA pour les PME » (décembre 2026)",
+      "url": "https://www.microsoft.com/fr-fr/copilot/pricing/business",
       "type": "enterprise"
     },
     {
-      "name": "Microsoft, Microsoft Learn, « Data protection and auditing for Microsoft Copilot », lu le 6 décembre 2026",
-      "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing",
+      "name": "Microsoft Learn, « Data protection and auditing for Microsoft Copilot » (décembre 2026)",
+      "url": "https://learn.microsoft.com/en-us/copilot/plan/architecture-data-protection-auditing",
       "type": "enterprise"
     },
     {
-      "name": "Microsoft, « Offres et prix de Microsoft Copilot pour les entreprises », lu le 6 décembre 2026",
-      "url": "https://www.microsoft.com/fr-fr/copilot/pricing/enterprise",
-      "type": "enterprise"
-    },
-    {
-      "name": "Microsoft, « Tarifs Microsoft 365 pour les PME : offres et fonctionnalités », lu le 6 décembre 2026",
-      "url": "https://www.microsoft.com/fr-fr/microsoft-365/business/microsoft-365-plans-and-pricing",
+      "name": "Forte Labs, « Building a Second Brain: The Definitive Introductory Guide », 23 novembre 2023",
+      "url": "https://fortelabs.com/blog/basboverview/",
       "type": "enterprise"
     }
   ]

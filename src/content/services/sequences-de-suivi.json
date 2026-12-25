@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Relance automatique des devis et des factures · Waimia",
-  "seoTitle_fr": "Relance automatique de devis et factures : étapes et pièges",
+  "seoTitle_fr": "Relance automatique : devis, factures, clients",
   "title_en": "Automated follow-ups for quotes and invoices · Waimia",
-  "description_fr": "Relance automatique des devis et des factures : l'ordre des vérifications avant chaque envoi, ce qui casse, un scénario illustratif. Cadrage à {{prix.sprint}} € HT.",
+  "description_fr": "Relance automatique des devis et des factures pour PME : réponse et paiement vérifiés avant chaque envoi, que vous validez. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Automated follow-ups for quotes and invoices: the order of checks before each send, what breaks, an illustrative scenario. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "sequences-de-suivi",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "sequences-de-suivi",
@@ -18,42 +18,30 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Relance automatisée de devis et de factures impayées",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "serviceType": "Relance automatique des devis et des factures",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Combien coûte l'automatisation des devis et des relances ?",
-      "a": "Une première séquence en production relève du pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : vous repartez avec une séquence de relance prototypée et testée sur vos devis en attente. Le reste (génération automatique des devis, séquences supplémentaires) fait l'objet d'un devis que vous validez."
+      "q": "Un devis peut-il partir sans être relu ?",
+      "a": "Non. Le système peut le préparer, une personne le relit et l'envoie, parce qu'il engage votre prix. Les relances simples, elles, peuvent partir seules une fois que vous avez vu l'outil à l'œuvre."
     },
     {
-      "q": "Comment relancer un devis sans réponse ?",
-      "a": "Trois messages, pas plus. Un rappel court au bout de quelques jours. Un deuxième qui apporte du neuf : un délai, une référence, la réponse à l'objection qu'on entend le plus. Un dernier avant la fin de validité. Passé ce cap, une relance de plus n'aide pas : appelez, ou classez le devis."
+      "q": "En combien de temps la relance est-elle en service ?",
+      "a": "Le délai est écrit dans votre devis. Il dépend de l'état de vos dossiers : si chaque devis a un statut juste, nous passons aux messages. Sinon, nous commençons par les statuts."
     },
     {
-      "q": "Un devis automatisé part-il sans relecture ?",
-      "a": "Non. Le système prépare le devis et la relance, le commercial valide chaque envoi. Sur des devis très standards, vous pouvez laisser les relances partir seules. Le devis lui-même, jamais : c'est lui qui engage votre prix."
+      "q": "Peut-on relancer les devis et les factures avec le même outil ?",
+      "a": "Oui, le mécanisme est le même. Le déclencheur change : la date d'envoi pour un devis, l'échéance pour une facture. Les arrêts aussi, puisqu'une facture en litige ne se relance jamais."
     },
     {
-      "q": "Combien de temps pour mettre en place des relances automatiques ?",
-      "a": "Le délai est écrit dans votre devis. Une première séquence, prototypée et testée, demande les 10 heures du sprint de cadrage, qui est facultatif ; la mise en production relève du pilote. La génération automatique du devis demande plus de temps quand votre grille tarifaire cumule les cas particuliers : nous partons alors de vos devis les plus standards."
+      "q": "Quels chiffres regarder ensuite ?",
+      "a": "Trois : la part des relances qui reçoivent une réponse, le nombre de devis signés après relance, et le temps que vous mettez à rappeler. Notez les vôtres avant de commencer. Les moyennes que l'on trouve en ligne ne parlent pas de vos clients."
     },
     {
-      "q": "Relances automatiques et RGPD : est-ce autorisé ?",
-      "a": "Relancer un client sur un devis qu'il a lui-même demandé relève de la relation commerciale en cours. Gardez un historique des envois, laissez le client demander l'arrêt des messages et ne réutilisez pas ses coordonnées pour un autre objet sans base légale. Dès que vous lui proposez autre chose, ce sont les règles de prospection de la CNIL qui s'appliquent."
-    },
-    {
-      "q": "Peut-on aussi relancer les factures impayées ?",
-      "a": "Oui, avec le même mécanisme : une séquence déclenchée par la date d'échéance et arrêtée dès l'encaissement. Le ton se durcit par paliers, et la comptabilité reçoit une alerte au dernier. Entre professionnels, chaque facture payée en retard ouvre droit à une indemnité forfaitaire de 40 € pour frais de recouvrement (article D441-5 du Code de commerce) : la dernière relance peut la rappeler."
-    },
-    {
-      "q": "Dans quel ordre mettre en place une relance automatisée ?",
-      "a": "Dans cet ordre : un statut fiable par devis, les conditions d'arrêt et les exclusions, les messages, un test à blanc, puis l'ouverture sur quelques devis avec validation avant chaque envoi. L'erreur courante est de commencer par les messages. Ce que le système vérifie avant d'envoyer compte plus que le texte."
-    },
-    {
-      "q": "Que se passe-t-il si le client répond par téléphone ?",
-      "a": "La séquence l'ignore, sauf si quelqu'un le lui dit. Le commercial passe le devis à « en négociation » dans le CRM, ou coupe la séquence d'un clic ; la vérification suivante le voit et n'envoie rien. D'où une règle : le statut se met à jour là où le commercial travaille déjà, pas dans un outil de plus."
+      "q": "Qui change un message après votre départ ?",
+      "a": "Vous. Les textes sont dans un endroit que vous pouvez ouvrir, avec un mode d'emploi d'une page. Votre référent apprend à les modifier pendant la formation."
     }
   ],
   "faq_en": [
@@ -100,27 +88,27 @@
         "alt_en": "Illustration: next to a large clock, a person slips a letter into a tall mailbox",
         "side": "right"
       },
-      "kicker_fr": "§ Relance automatisée",
+      "kicker_fr": "§ Relance automatique",
       "kicker_en": "§ Automated follow-ups",
-      "h1_fr": "<i class=\"acc\">Relance automatique</i> des devis et des factures",
+      "h1_fr": "Relance automatique des devis et des factures",
       "h1_en": "<i class=\"acc\">Automated follow-ups</i> for quotes and invoices",
-      "lede_fr": "Un devis est parti, le client ne dit rien. Une relance automatique de devis envoie un message à date fixe tant qu'il n'a ni répondu, ni signé, ni payé, et s'arrête dès que l'un des trois arrive. Ce qui la rend fiable, ce n'est pas le texte : c'est l'ordre des vérifications avant chaque envoi. Nous la branchons sur votre CRM et votre facturation, et votre commercial valide chaque envoi.",
+      "lede_fr": "Dix-neuf heures. Vous rouvrez votre boîte mail pour savoir à qui vous avez envoyé un devis, qui a répondu, et qui attend que vous le rappeliez. La relance peut faire ce tri à votre place. Elle vérifie, prépare le message, et vous le validez d'un clic.",
       "lede_en": "An automated follow-up sends a message on a set date as long as the client has not replied, signed or paid, and stops as soon as one of the three happens. What makes it reliable is not the text, it is the order of checks before each send. Waimia wires it to your CRM and invoicing, and the salesperson approves the send.",
       "badges": [
         {
-          "label_fr": "Vérifiée avant chaque envoi",
+          "label_fr": "Arrêt dès que le client répond",
           "label_en": "Checked before each send"
         },
         {
-          "label_fr": "Arrêt à la réponse",
+          "label_fr": "Paiement vérifié avant chaque envoi",
           "label_en": "Stops on reply"
         },
         {
-          "label_fr": "Validation avant envoi",
+          "label_fr": "Vous validez les messages",
           "label_en": "Approval before sending"
         },
         {
-          "label_fr": "Branchée au CRM",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Wired to the CRM"
         }
       ],
@@ -144,459 +132,226 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "Une première relance en service, sur devis",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "Écrit au devis",
-          "label_fr": "le délai, qui dépend surtout de votre grille tarifaire",
+          "value": "3, 7 et 14 jours",
+          "label_fr": "Le rythme de départ, pour un devis",
           "label_en": "the timeline, which depends mostly on your price grid",
           "emphasis": false
         },
         {
-          "value": "Email, SMS",
-          "label_fr": "canaux choisis selon votre clientèle",
+          "value": "Avant chaque envoi",
+          "label_fr": "Réponse, signature et paiement vérifiés",
           "label_en": "channels chosen for your customers",
           "emphasis": false
         },
         {
-          "value": "À vous",
-          "label_fr": "modèles, séquences et règles de déclenchement",
+          "value": "Écrit au devis",
+          "label_fr": "Le délai de mise en service",
           "label_en": "templates, sequences and trigger rules",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
-      "background": "paper",
-      "kicker_fr": "§ Qu'est-ce qu'une séquence de relance ?",
-      "kicker_en": "§ What is a follow-up sequence?",
-      "statement_fr": "Une <i class=\"acc\">séquence de relance</i> est une suite de messages programmés, lancés par un évènement (devis envoyé, devis ouvert, aucune réponse à J+5) et coupés dès que le client répond. Elle sert pour les devis en attente, les factures impayées et les contacts restés sans suite.",
-      "statement_en": "A <i class=\"acc\">follow-up sequence</i> is a series of scheduled messages, triggered by an event (quote sent, quote opened, no reply at day 5) and stopped as soon as the client replies. It applies to pending quotes, unpaid invoices and contacts left without follow-up.",
-      "pills": [
-        {
-          "label_fr": "Déclenchée par un évènement",
-          "label_en": "Event-triggered"
-        },
-        {
-          "label_fr": "Arrêt à la réponse",
-          "label_en": "Stops on reply"
-        },
-        {
-          "label_fr": "Ton de la maison",
-          "label_en": "House tone"
-        },
-        {
-          "label_fr": "Historique dans le CRM",
-          "label_en": "History in the CRM"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "Modèles de devis",
-          "label_en": "Quote templates"
-        },
-        {
-          "label_fr": "Signature électronique",
-          "label_en": "E-signature"
-        },
-        {
-          "label_fr": "n8n ou Make",
-          "label_en": "n8n or Make"
-        },
-        {
-          "label_fr": "Tableau des devis en cours",
-          "label_en": "Open quotes dashboard"
-        }
-      ]
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Comment relancer devis et factures automatiquement sans vexer un client ?",
+      "question_en": "Comment relancer devis et factures automatiquement sans vexer un client ?",
+      "answer_fr": "En vérifiant avant d'écrire. Une relance automatique regarde si le devis est signé ou la facture payée, puis prépare le bon message au bon délai. Elle s'arrête dès que le client répond. Waimia la branche à votre CRM, le logiciel qui suit vos clients, ou à votre facturation, dès {{prix.pilote}} € HT, sur devis. Vous validez chaque envoi.",
+      "answer_en": "En vérifiant avant d'écrire. Une relance automatique regarde si le devis est signé ou la facture payée, puis prépare le bon message au bon délai. Elle s'arrête dès que le client répond. Waimia la branche à votre CRM, le logiciel qui suit vos clients, ou à votre facturation, dès {{prix.pilote}} € HT, sur devis. Vous validez chaque envoi."
     },
     {
-      "type": "process-steps",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Ordre de mise en service",
-      "kicker_en": "§ Order of rollout",
-      "h2_fr": "Dans quel ordre mettre une relance en service",
-      "h2_en": "In what order to roll out a follow-up",
-      "intro_fr": "L'erreur courante est de commencer par rédiger les messages. Le texte compte moins que ce que le système contrôle avant d'envoyer : nous le posons en dernier.",
-      "intro_en": "The common mistake is to start by writing the messages. The text matters less than what the system checks before sending it: it comes last.",
-      "steps": [
-        {
-          "title_fr": "Un statut fiable par devis ou facture",
-          "title_en": "A reliable status on each quote or invoice",
-          "body_fr": "Envoyé, en négociation, signé, refusé, payé. Un seul endroit où il se met à jour : celui où votre commercial travaille déjà.",
-          "body_en": "Sent, in negotiation, signed, declined, paid. One place where it is updated, the one where the salesperson works.",
-          "meta_fr": "Avant tout message",
-          "meta_en": "Before any message"
-        },
-        {
-          "title_fr": "Les conditions d'arrêt, écrites en premier",
-          "title_en": "The stop conditions, written first",
-          "body_fr": "Réponse, signature, paiement, refus, litige, demande d'arrêt du client. Chacune coupe la séquence, quels que soient l'adresse et le canal.",
-          "body_en": "Reply, signature, payment, refusal, dispute, client request to stop. Each one cuts the sequence, from any address and through any channel.",
-          "meta_fr": "Ce qui arrête",
-          "meta_en": "What stops it"
-        },
-        {
-          "title_fr": "Les exclusions",
-          "title_en": "The exclusions",
-          "body_fr": "Dossier repris par une personne, promesse de paiement, client avec plusieurs devis ouverts, contact en congés : dans ces cas, rien ne part.",
-          "body_en": "File taken over by a person, payment promise, client with several open quotes, contact on leave. In those cases the follow-up does not go out.",
-          "meta_fr": "Ce qui empêche",
-          "meta_en": "What prevents it"
-        },
-        {
-          "title_fr": "Les messages et leurs délais",
-          "title_en": "The messages and their timing",
-          "body_fr": "Trois messages au plus, chacun avec un contenu nouveau, dans votre ton. Le rythme de départ se trouve dans le guide du devis automatisé.",
-          "body_en": "Three messages at most, each with new content, written in your tone. The starting rhythm is proposed in the automated quote guide.",
-          "meta_fr": "Le texte vient ici",
-          "meta_en": "The text comes here"
-        },
-        {
-          "title_fr": "Un test à blanc",
-          "title_en": "A dry run",
-          "body_fr": "D'abord sur des contacts internes, puis sur quelques devis réels, avec la validation du commercial avant chaque envoi.",
-          "body_en": "First on internal contacts, then on a few real quotes with the salesperson's approval before each send.",
-          "meta_fr": "Rien ne part seul",
-          "meta_en": "Nothing goes out alone"
-        },
-        {
-          "title_fr": "L'ouverture et le journal",
-          "title_en": "Opening and the log",
-          "body_fr": "Chaque envoi, chaque arrêt et chaque exception est journalisé. Vous pouvez lever la validation pour les relances ; jamais pour le devis lui-même.",
-          "body_en": "Every send, stop and exception is logged. Approval before sending can be lifted for follow-ups; it is never lifted for the quote itself.",
-          "meta_fr": "Puis on desserre",
-          "meta_en": "Then we loosen"
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"quand-relancer\">Quand relancer un devis : trois messages, puis un appel</h2>\n<p>Avant chaque message, le système vérifie toujours les mêmes choses : le client a-t-il répondu, signé, demandé l'arrêt ? Puis il regarde un point de plus.</p>\n<table><thead><tr><th>Après l'envoi</th><th>Ce que dit le message</th><th>Le point vérifié en plus</th></tr></thead><tbody>\n<tr><td>3 jours</td><td>Un rappel court : le devis est-il bien arrivé, reste-t-il une question ?</td><td>Aucun autre devis n'est ouvert chez ce client</td></tr>\n<tr><td>7 jours</td><td>Du neuf : un délai, une référence, la réponse à l'objection que vous entendez le plus</td><td>Personne chez vous n'a repris le dossier</td></tr>\n<tr><td>14 jours</td><td>La date de fin de validité, et une question : oui, non, ou plus tard ?</td><td>Le devis n'a pas changé entre-temps</td></tr>\n<tr><td>Ensuite</td><td>Rien. Vous appelez, ou vous classez</td><td>Le devis sort de la liste</td></tr>\n</tbody></table>\n<p>Ces délais sont un point de départ. Un dépannage se décide dans la journée, une toiture en plusieurs semaines : nous les réglons avec vous.</p>\n<p>La relance manuelle est la meilleure, quand elle est faite. Elle tombe à la première urgence, et le client refroidit sans que personne l'ait décidé.</p>\n<h2 id=\"factures\">Retards de paiement : ce que la loi vous donne</h2>\n<p>Pour une facture, tout part de la date d'échéance. Entre entreprises, le délai de paiement est de <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">30 jours en principe</a>, et peut monter à 60 jours après la facture si c'est écrit. Passé la date, les pénalités courent sans que vous ayez à faire un rappel, et chaque facture en retard vous donne droit à 40 € de frais de recouvrement.</p>\n<p>Gardez cela pour le dernier message. Les premiers restent aimables : une facture oubliée n'est pas un litige. Le ton, palier par palier, est dans notre article sur les <a href=\"/blog/relance-factures-impayees-automatique-pme\">factures impayées</a>.</p>",
+      "html_en": "<h2 id=\"quand-relancer\">Quand relancer un devis : trois messages, puis un appel</h2>\n<p>Avant chaque message, le système vérifie toujours les mêmes choses : le client a-t-il répondu, signé, demandé l'arrêt ? Puis il regarde un point de plus.</p>\n<table><thead><tr><th>Après l'envoi</th><th>Ce que dit le message</th><th>Le point vérifié en plus</th></tr></thead><tbody>\n<tr><td>3 jours</td><td>Un rappel court : le devis est-il bien arrivé, reste-t-il une question ?</td><td>Aucun autre devis n'est ouvert chez ce client</td></tr>\n<tr><td>7 jours</td><td>Du neuf : un délai, une référence, la réponse à l'objection que vous entendez le plus</td><td>Personne chez vous n'a repris le dossier</td></tr>\n<tr><td>14 jours</td><td>La date de fin de validité, et une question : oui, non, ou plus tard ?</td><td>Le devis n'a pas changé entre-temps</td></tr>\n<tr><td>Ensuite</td><td>Rien. Vous appelez, ou vous classez</td><td>Le devis sort de la liste</td></tr>\n</tbody></table>\n<p>Ces délais sont un point de départ. Un dépannage se décide dans la journée, une toiture en plusieurs semaines : nous les réglons avec vous.</p>\n<p>La relance manuelle est la meilleure, quand elle est faite. Elle tombe à la première urgence, et le client refroidit sans que personne l'ait décidé.</p>\n<h2 id=\"factures\">Retards de paiement : ce que la loi vous donne</h2>\n<p>Pour une facture, tout part de la date d'échéance. Entre entreprises, le délai de paiement est de <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">30 jours en principe</a>, et peut monter à 60 jours après la facture si c'est écrit. Passé la date, les pénalités courent sans que vous ayez à faire un rappel, et chaque facture en retard vous donne droit à 40 € de frais de recouvrement.</p>\n<p>Gardez cela pour le dernier message. Les premiers restent aimables : une facture oubliée n'est pas un litige. Le ton, palier par palier, est dans notre article sur les <a href=\"/blog/relance-factures-impayees-automatique-pme\">factures impayées</a>.</p>"
     },
     {
       "type": "editorial-table-block",
       "background": "paper-2",
       "kicker_fr": "§ Ce qui casse",
-      "kicker_en": "§ What breaks",
-      "heading_fr": "Huit pannes d'une relance automatisée, et la parade",
-      "heading_en": "Eight likely failures of an automated follow-up, and the safeguard",
-      "caption_fr": "Les huit pannes que nous prévoyons avant la mise en service d'une relance branchée sur un CRM et une facturation.",
-      "caption_en": "Failures inferred from how a follow-up wired to a CRM and invoicing works, not incidents recorded at clients.",
+      "kicker_en": "§ Ce qui casse",
+      "heading_fr": "Relancer un client qui a déjà payé, et sept autres pannes à éviter",
+      "heading_en": "Relancer un client qui a déjà payé, et sept autres pannes à éviter",
+      "caption_fr": "Nous les prévoyons avant la mise en service. Demandez à tout prestataire ce qu'il en fait.",
+      "caption_en": "Nous les prévoyons avant la mise en service. Demandez à tout prestataire ce qu'il en fait.",
       "columns_fr": [
-        "Ce qui casse",
-        "Ce que le client reçoit",
-        "La parade"
+        "Ce qui se passe",
+        "Ce que votre client reçoit",
+        "Ce que nous mettons en place"
       ],
       "columns_en": [
-        "What breaks",
-        "What the client gets",
-        "The safeguard"
+        "Ce qui se passe",
+        "Ce que votre client reçoit",
+        "Ce que nous mettons en place"
       ],
       "rows_fr": [
         [
-          "Le client répond par téléphone ou en main propre",
+          "Il a payé, mais la banque ne l'a pas encore signalé",
+          "Une relance après paiement",
+          "Le règlement est vérifié juste avant chaque envoi"
+        ],
+        [
+          "Il a dit oui au téléphone",
           "Une relance après son accord",
-          "Le commercial change le statut ou coupe la séquence d'un clic. À la vérification suivante, le système le voit et n'envoie rien."
+          "Vous changez le statut, ou vous coupez d'un clic"
         ],
         [
-          "Il répond d'une autre adresse, ou transfère le message",
-          "La séquence continue : elle ne reconnaît pas la réponse",
-          "Rapprocher par fil de discussion et par société, pas seulement par adresse. Dans le doute, une tâche pour une personne."
+          "Il répond depuis une autre adresse",
+          "Le message suivant, comme s'il n'avait rien dit",
+          "Les réponses sont rapprochées par échange et par société. Dans le doute, une personne regarde"
         ],
         [
-          "Un message d'absence arrive en réponse",
-          "Rien, et personne ne reprend : la séquence s'est arrêtée",
-          "Distinguer réponse automatique et réponse humaine, puis décaler la relance à la date de retour."
+          "Il est en congés, un message automatique répond",
+          "Plus rien, et personne ne reprend",
+          "La relance est décalée à son retour"
         ],
         [
-          "Le paiement est reçu mais pas encore rapproché",
-          "Une relance de facture après paiement",
-          "Vérifier le règlement juste avant chaque envoi, pas à la création de la séquence."
+          "Il a trois devis en cours",
+          "Trois relances le même jour",
+          "Un seul message, qui regroupe les trois devis"
         ],
         [
-          "Deux séquences tournent sur un même contact",
-          "Trois relances le même jour pour trois devis",
-          "Un plafond par client, et une relance regroupée par semaine."
+          "Le devis a été modifié",
+          "Une relance sur l'ancienne version",
+          "La nouvelle version remplace l'ancienne, et le compte repart de zéro"
         ],
         [
-          "Le devis est modifié après l'envoi",
-          "Des relances sur l'ancienne version",
-          "La nouvelle version remplace l'ancienne dans la séquence, qui repart de zéro."
+          "Un mot de passe a expiré",
+          "Plus rien, et personne ne le voit",
+          "Une alerte si rien ne part pendant sept jours"
         ],
         [
-          "Un accès expire (messagerie, clé d'API)",
-          "Rien : le flux s'arrête sans bruit",
-          "Une alerte sur échec, et un contrôle chaque semaine : aucune relance partie en sept jours déclenche une alerte."
-        ],
-        [
-          "Une reprise après erreur renvoie le message",
-          "Le même message deux fois",
-          "Marquer chaque envoi dans le CRM avant de l'envoyer, et vérifier la marque au redémarrage."
+          "Le système redémarre après une erreur",
+          "Deux fois le même message",
+          "Chaque envoi est marqué dans le CRM avant de partir"
         ]
       ],
       "rows_en": [
         [
-          "The client replies by phone or in person",
-          "A follow-up after their agreement",
-          "The salesperson changes the status or cuts the sequence in one click; the next check sees it and sends nothing."
+          "Il a payé, mais la banque ne l'a pas encore signalé",
+          "Une relance après paiement",
+          "Le règlement est vérifié juste avant chaque envoi"
         ],
         [
-          "They reply from another address or forward the message",
-          "The sequence carries on: it does not recognise the reply",
-          "Match by thread and by company, not only by address; when in doubt, a task for a person."
+          "Il a dit oui au téléphone",
+          "Une relance après son accord",
+          "Vous changez le statut, ou vous coupez d'un clic"
         ],
         [
-          "An out-of-office message comes back as a reply",
-          "Nothing, and nobody picks up: the sequence has stopped",
-          "Tell automatic replies from human ones; push the follow-up to the return date."
+          "Il répond depuis une autre adresse",
+          "Le message suivant, comme s'il n'avait rien dit",
+          "Les réponses sont rapprochées par échange et par société. Dans le doute, une personne regarde"
         ],
         [
-          "Payment is received but not yet reconciled",
-          "An invoice reminder after payment",
-          "Check the payment just before each send, not when the sequence is created."
+          "Il est en congés, un message automatique répond",
+          "Plus rien, et personne ne reprend",
+          "La relance est décalée à son retour"
         ],
         [
-          "Two sequences run on the same contact",
-          "Three follow-ups on the same day for three quotes",
-          "A per-client cap, one grouped follow-up a week."
+          "Il a trois devis en cours",
+          "Trois relances le même jour",
+          "Un seul message, qui regroupe les trois devis"
         ],
         [
-          "The quote is changed after sending",
-          "Follow-ups on the old version",
-          "The new version replaces the old one in the sequence, which restarts from zero."
+          "Le devis a été modifié",
+          "Une relance sur l'ancienne version",
+          "La nouvelle version remplace l'ancienne, et le compte repart de zéro"
         ],
         [
-          "An access expires (mailbox, API key)",
-          "Nothing: the flow stops silently",
-          "Alert on failure, and a weekly check: zero follow-ups sent in the week triggers an alert."
+          "Un mot de passe a expiré",
+          "Plus rien, et personne ne le voit",
+          "Une alerte si rien ne part pendant sept jours"
         ],
         [
-          "A retry after an error resends the message",
-          "The same message twice",
-          "Mark each send in the CRM before sending and check the mark on restart."
+          "Le système redémarre après une erreur",
+          "Deux fois le même message",
+          "Chaque envoi est marqué dans le CRM avant de partir"
         ]
-      ],
-      "variant": "editorial"
+      ]
     },
     {
-      "type": "editorial-table-block",
+      "type": "process-steps",
       "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Illustrative scenario · not a client case",
-      "heading_fr": "Exemple : un devis suivi sur un mois",
-      "heading_en": "Illustrative scenario: one quote followed over a month",
-      "caption_fr": "Exemple d'une entreprise de services. Les délais se fixent avec vous.",
-      "caption_en": "Illustrative scenario for a services company, not a client case. The timings are examples, to be set with you.",
-      "columns_fr": [
-        "Jour",
-        "Ce que fait le système",
-        "Ce que fait la personne"
-      ],
-      "columns_en": [
-        "Day",
-        "What the system does",
-        "What the person does"
-      ],
-      "rows_fr": [
-        [
-          "J0",
-          "Le CRM passe le devis à « envoyé » et planifie trois vérifications.",
-          "Le commercial relit le devis et l'envoie."
-        ],
-        [
-          "J+3",
-          "Le système vérifie : devis encore ouvert, aucune réponse sur aucun fil, pas d'autre devis ouvert chez ce client. Il prépare un rappel court.",
-          "Le commercial valide l'envoi, ou le modifie."
-        ],
-        [
-          "J+4",
-          "Le statut passe à « en négociation » : la séquence se met en pause.",
-          "Le client appelle pour demander une variante ; le commercial le note dans le CRM."
-        ],
-        [
-          "J+7",
-          "La vérification voit la pause et n'envoie rien. Elle crée une tâche : mettre le devis à jour.",
-          "Le commercial prépare la nouvelle version."
-        ],
-        [
-          "J+10",
-          "L'ancienne version passe à « remplacé », la nouvelle séquence repart de zéro.",
-          "Le commercial envoie la nouvelle version."
-        ],
-        [
-          "J+13",
-          "Aucune réponse : le système prépare un rappel court sur la nouvelle version.",
-          "Le commercial valide."
-        ],
-        [
-          "J+17",
-          "Toujours rien : il prépare un message qui apporte une information utile, un délai ou une référence.",
-          "Le commercial valide."
-        ],
-        [
-          "J+24",
-          "Dernier message avant la fin de validité. Sans réponse, le devis passe à « sans suite » et sort du tableau des devis en cours.",
-          "Le commercial décide d'appeler ou de classer."
-        ]
-      ],
-      "rows_en": [
-        [
-          "Day 0",
-          "The CRM sets the quote to “sent” and schedules three checks.",
-          "The salesperson reviews the quote and sends it."
-        ],
-        [
-          "Day 3",
-          "It checks: quote still open, no reply on any thread, no other open quote for this client. It prepares a short reminder.",
-          "The salesperson approves the send, or edits it."
-        ],
-        [
-          "Day 4",
-          "The status moves to “in negotiation”: the sequence pauses.",
-          "The client calls to ask for a variant; the salesperson notes it in the CRM."
-        ],
-        [
-          "Day 7",
-          "The check sees the pause and sends nothing. It creates a task: update the quote.",
-          "The salesperson prepares the new version."
-        ],
-        [
-          "Day 10",
-          "The old version is set to “replaced”, the new sequence restarts from zero.",
-          "The salesperson sends the new version."
-        ],
-        [
-          "Day 13",
-          "No reply: it prepares a short reminder on the new version.",
-          "The salesperson approves."
-        ],
-        [
-          "Day 17",
-          "Still no reply: it prepares a message that brings useful information, a lead time or a reference.",
-          "The salesperson approves."
-        ],
-        [
-          "Day 24",
-          "Last message before the validity date. With no reply, the quote moves to “no follow-up” and leaves the open quotes dashboard.",
-          "The salesperson decides to call or to close."
-        ]
-      ],
-      "variant": "editorial"
+      "kicker_fr": "§ Mise en service",
+      "kicker_en": "§ Mise en service",
+      "h2_fr": "Dans quel ordre nous installons une relance : les arrêts d'abord",
+      "h2_en": "Dans quel ordre nous installons une relance : les arrêts d'abord",
+      "intro_fr": "La tentation est de commencer par les messages. Nous finissons par eux. Une phrase bien tournée, envoyée à quelqu'un qui a payé hier, reste une erreur.",
+      "intro_en": "La tentation est de commencer par les messages. Nous finissons par eux. Une phrase bien tournée, envoyée à quelqu'un qui a payé hier, reste une erreur.",
+      "steps": [
+        {
+          "title_fr": "Un statut juste",
+          "title_en": "Un statut juste",
+          "body_fr": "Envoyé, en discussion, signé, refusé, payé. Il change à un seul endroit : l'écran où vous travaillez déjà.",
+          "body_en": "Envoyé, en discussion, signé, refusé, payé. Il change à un seul endroit : l'écran où vous travaillez déjà."
+        },
+        {
+          "title_fr": "Ce qui arrête",
+          "title_en": "Ce qui arrête",
+          "body_fr": "Une réponse, une signature, un paiement, un refus, un litige. Chacun coupe tout, quel que soit le canal.",
+          "body_en": "Une réponse, une signature, un paiement, un refus, un litige. Chacun coupe tout, quel que soit le canal."
+        },
+        {
+          "title_fr": "Ce qui empêche",
+          "title_en": "Ce qui empêche",
+          "body_fr": "Un dossier repris par une personne, une promesse de paiement, un client que vous préférez appeler.",
+          "body_en": "Un dossier repris par une personne, une promesse de paiement, un client que vous préférez appeler."
+        },
+        {
+          "title_fr": "Les messages",
+          "title_en": "Les messages",
+          "body_fr": "Trois au plus, dans votre ton. L'intelligence artificielle les adapte au dossier, vous les relisez.",
+          "body_en": "Trois au plus, dans votre ton. L'intelligence artificielle les adapte au dossier, vous les relisez."
+        },
+        {
+          "title_fr": "L'essai",
+          "title_en": "L'essai",
+          "body_fr": "Sur vous, puis sur quelques vrais devis. Chaque envoi attend votre accord. Vous pourrez lever cette étape pour les relances simples.",
+          "body_en": "Sur vous, puis sur quelques vrais devis. Chaque envoi attend votre accord. Vous pourrez lever cette étape pour les relances simples."
+        }
+      ]
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/sequences-de-suivi-v3-pont-levant-paper.webp",
-          "alt_fr": "Illustration : les deux moitiés d'un pont levant se rejoignent ; une personne sur chaque moitié se passent une enveloppe",
-          "alt_en": "Illustration: the two halves of a drawbridge meet; a person on each half hands over an envelope",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Deux moitiés : produire le devis, puis le suivre</h2>\n<p>Un devis a deux vies. La première est sa fabrication : le système reprend ce qui est déjà saisi dans le CRM, remplit le modèle et le soumet au commercial, qui relit et envoie. Elle a son mode d'emploi dans le <a href=\"/ressources/guides/devis-automatise\">guide du devis automatisé</a>. La seconde commence à l'envoi, et c'est elle qui repose sur la mémoire de quelqu'un : le suivi.</p>\n<p>Le suivi vaut pour tout ce qui attend une réponse : un devis envoyé, une facture échue, un contact resté sans suite. Chaque message est écrit dans votre ton, et la séquence s'arrête dès que le client répond, signe ou paie. Pour une société de services B2B, la page <a href=\"/secteurs/services-b2b\">IA pour sociétés de services B2B</a> place ce suivi dans le trajet complet, de la demande au devis.</p>\n<h2>Avec quels outils</h2>\n<p>Votre CRM tient l'état de chaque devis. Votre outil de devis ou de facturation entre dans la boucle s'il a une API. n8n ou Make enchaînent les étapes, et un modèle d'IA adapte le texte de chaque relance au contexte. Tout repose sur un <a href=\"/services/crm-scoring-routing\">CRM automatisé</a> : sans statut fiable sur chaque devis, aucune relance ne part au bon moment. L'ensemble forme le <a href=\"/services/systeme-commercial\">système commercial</a>, alimenté en amont par la <a href=\"/services/prospection-automatisee\">prospection automatisée</a>, sur le principe de <a href=\"/services/automatisations\">l'automatisation des processus</a>.</p>\n<p>Je commence toujours par le statut, jamais par le texte : une relance bien écrite sur un statut faux reste une relance qui part au mauvais moment.</p>\n<h2>Combien de temps pour mettre en place des relances automatiques</h2>\n<p>Le délai est écrit dans votre devis. Une première séquence prototypée et testée, c'est le contenu du sprint de cadrage, qui est facultatif. Sa mise en production relève du pilote, dès {{prix.pilote}} € HT. La génération du devis demande plus de travail quand votre grille tarifaire compte beaucoup d'exceptions ; nous partons alors des devis les plus standards.</p>\n<p>Pour aller plus loin avant de nous appeler : les trois séquences d'un cabinet et la règle de passage de main sont dans <a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">automatiser les relances B2B</a>, la construction nœud par nœud dans <a href=\"/blog/automatiser-relance-devis-n8n\">relance de devis avec n8n</a>. Pour regarder votre cas, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes.</p>",
-      "html_en": "<h2>Two halves: produce the quote, then follow it</h2>\n<p>First half, production: the system takes the information already entered in the CRM, fills in the quote template and submits it to the salesperson, who reviews and sends. That half has its own manual in the <a href=\"/ressources/guides/devis-automatise\">automated quote guide</a>. This page covers the second: follow-up, once the quote or invoice is out.</p>\n<p>Follow-up applies to whatever is waiting for an answer: a quote sent, an invoice past due, a contact left without a next step. Each message is written in your tone and the sequence stops as soon as the client replies, signs or pays. For a B2B services company, the page <a href=\"/secteurs/services-b2b\">AI for B2B services companies</a> places this follow-up in the full path, from the request to the quote.</p>\n<h2>With which tools</h2>\n<p>Your CRM for each quote's status, your quoting or invoicing tool if it has an API, n8n or Make for the chain, and an AI model to adapt follow-up text to context. The foundation is an <a href=\"/services/crm-scoring-routing\">automated CRM</a>: without a reliable status on each quote, no follow-up can fire at the right time. Together they form the <a href=\"/services/systeme-commercial\">sales system</a>, fed upstream by <a href=\"/services/prospection-automatisee\">automated prospecting</a>. The principle is that of <a href=\"/services/automatisations\">process automation</a>, applied to sales follow-up.</p>\n<h2>How long it takes to set up automatic follow-ups</h2>\n<p>The timeline is written in your quote. A first sequence, prototyped and tested, is the content of the scoping sprint, which is optional. Putting it into production is the pilot, from €{{prix.pilote.en}} excl. VAT. Quote generation takes more work when your price grid has many exceptions: we start with the most standard quotes.</p>\n<p>What the other pages say, so it is not repeated here: a consulting firm's three sequences and the hand-over rule are in <a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">automating B2B follow-ups</a>, the starting rhythm in the <a href=\"/ressources/guides/devis-automatise\">automated quote guide</a>, the node-by-node build in the <a href=\"/blog/automatiser-relance-devis-n8n\">n8n quote follow-up tutorial</a>. To look at your case, book the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Les modèles et les séquences vivent dans vos outils, et votre équipe les modifie seule.",
-      "lead_en": "Templates and sequences sit in your tools, editable by your team.",
-      "items": [
-        {
-          "title_fr": "Les modèles de devis",
-          "title_en": "Quote templates",
-          "body_fr": "Vos devis standards en modèles, avec les règles de calcul écrites.",
-          "body_en": "Your standard quotes as templates, with written calculation rules.",
-          "format_fr": "MODÈLES",
-          "format_en": "MODÈLES"
-        },
-        {
-          "title_fr": "Les séquences de relance",
-          "title_en": "Follow-up sequences",
-          "body_fr": "Les messages, leur calendrier et leurs conditions d'arrêt.",
-          "body_en": "The messages, their schedule and stop conditions.",
-          "format_fr": "SÉQUENCES",
-          "format_en": "SÉQUENCES"
-        },
-        {
-          "title_fr": "Le tableau des devis",
-          "title_en": "The quotes dashboard",
-          "body_fr": "Tous les devis en cours, leur statut et la prochaine action.",
-          "body_en": "All open quotes, their status and next action.",
-          "format_fr": "SUIVI",
-          "format_en": "SUIVI"
-        },
-        {
-          "title_fr": "La documentation",
-          "title_en": "The documentation",
-          "body_fr": "Comment changer un message, un délai ou un modèle.",
-          "body_en": "How to change a message, a delay or a template.",
-          "format_fr": "DOC",
-          "format_en": "DOC"
-        }
-      ]
-    },
-    {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "N'automatisez pas vos devis si",
-      "heading_en": "Do not automate your quotes if",
-      "items": [
-        {
-          "label_fr": "Vous envoyez moins de cinq devis par mois : un rappel dans l'agenda suffit.",
-          "label_en": "You send fewer than five quotes a month: a calendar reminder is enough."
-        },
-        {
-          "label_fr": "Chaque devis est une étude unique de plusieurs jours.",
-          "label_en": "Every quote is a unique multi-day study."
-        },
-        {
-          "label_fr": "Vos tarifs ne sont écrits nulle part : on ne câble pas ce qui n'existe pas.",
-          "label_en": "Your prices are written nowhere."
-        },
-        {
-          "label_fr": "Vos clients attendent un appel, pas un e-mail.",
-          "label_en": "Your clients expect a call, not an email."
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"sans-commercial\">Relancer sans commercial : l'exemple d'un cabinet de conseil</h2>\n<p>Dans un cabinet, l'associé vend entre deux missions, et la mission passe devant : c'est elle qui paie. Automatiser les relances B2B sans commercial, c'est tenir trois listes à sa place.</p>\n<table><thead><tr><th>À qui</th><th>Ce qui déclenche</th><th>Ce qu'on lui écrit</th></tr></thead><tbody>\n<tr><td>Un contact récent, avec qui personne n'a encore parlé</td><td>Il a rempli un formulaire ou téléchargé un document</td><td>La réponse à sa question, et un créneau</td></tr>\n<tr><td>Un prospect qui a reçu une proposition</td><td>Le silence, à 3, 7 et 14 jours</td><td>Un exemple proche de son cas, une date</td></tr>\n<tr><td>Un ancien client, ou un prospect resté sans suite</td><td>Une date que vous choisissez</td><td>Un fait nouveau qui le concerne. Sinon, rien</td></tr>\n</tbody></table>\n<p>Reste une règle que l'on oublie : quand le prospect répond, qui le rappelle, et sous quel délai ? Écrivez-la avant tout le reste. Une réponse qui attend trois jours vaut une relance oubliée. Le trajet complet, de la demande au devis, est sur la page <a href=\"/secteurs/services-b2b\">IA pour sociétés de services B2B</a>.</p>\n<p>Ces listes ne cherchent personne : elles suivent des gens qui vous connaissent. Pour en trouver de nouveaux, voyez la <a href=\"/services/prospection-automatisee\">prospection B2B</a>. Et vos trois plus gros clients, gardez-les à la main.</p>\n<h2 id=\"quel-message\">Quel message écrire : du neuf à chaque fois</h2>\n<p>« Je prends des nouvelles » fatigue tout le monde. Exemple inventé, sept jours après un devis de couvreur :</p>\n<blockquote><p>Bonjour Monsieur Morel, vous me demandiez si l'échafaudage était compris : oui, il est dans le prix. Le devis tient jusqu'au 30 janvier. Voulez-vous que je vous garde la semaine du 9 février ?</p></blockquote>\n<p>Une réponse, une date, une question. Il peut dire oui en trois secondes.</p>\n<h2 id=\"sms\">E-mail ou SMS automatique : ce que la CNIL demande</h2>\n<table><thead><tr><th>Votre message</th><th>L'accord du client avant l'envoi ?</th></tr></thead><tbody>\n<tr><td>Une facture à régler, un rendez-vous à confirmer</td><td>Pas nécessaire en général. Il doit savoir que vous utilisez son numéro</td></tr>\n<tr><td>Une question sur le devis qu'il vous a demandé</td><td>Restez sur ce devis. Dès que vous proposez autre chose, c'est de la publicité</td></tr>\n<tr><td>Une offre, à un particulier</td><td>Oui, sauf s'il est déjà client et que l'offre ressemble à ce qu'il a acheté. Il peut toujours refuser</td></tr>\n<tr><td>Une offre, à un professionnel</td><td>Non, si elle touche son métier. Il doit pouvoir refuser à chaque message</td></tr>\n</tbody></table>\n<p>La CNIL détaille <a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">ces trois familles de messages</a>. En pratique, le SMS convient à une date ou à un rendez-vous. Dès qu'il faut expliquer, l'e-mail est plus poli.</p>\n<h2 id=\"outils\">Avec quels outils : commencez par ceux que vous payez déjà</h2>\n<ul><li>Votre logiciel de facturation sait déjà relancer ? Utilisez-le, et gardez votre argent.</li><li>Vous avez HubSpot, en offre Professional ou Enterprise ? Ses <a href=\"https://knowledge.hubspot.com/sequences/create-and-edit-sequences\" rel=\"noopener noreferrer\" target=\"_blank\">séquences</a> gèrent les rappels, et la suite quand un contact répond.</li><li>Vous aimez bricoler ? n8n est un logiciel qui relie les autres, et notre <a href=\"/ressources/templates-n8n\">modèle n8n gratuit</a> prépare vos relances en brouillon, à trois jours puis à sept. Il a tourné sur un vrai compte, et l'article <a href=\"/blog/automatiser-relance-devis-n8n\">relancer ses devis avec n8n</a> l'explique pas à pas.</li><li>Rien de tout cela ne va ? Nous relions vos outils nous-mêmes, avec n8n ou son équivalent, Make.</li></ul>\n<p>Une relance a besoin d'une liste à jour. Si la vôtre vit dans un tableur que trois personnes modifient, commencez par <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">choisir un CRM</a>.</p>",
+      "html_en": "<h2 id=\"sans-commercial\">Relancer sans commercial : l'exemple d'un cabinet de conseil</h2>\n<p>Dans un cabinet, l'associé vend entre deux missions, et la mission passe devant : c'est elle qui paie. Automatiser les relances B2B sans commercial, c'est tenir trois listes à sa place.</p>\n<table><thead><tr><th>À qui</th><th>Ce qui déclenche</th><th>Ce qu'on lui écrit</th></tr></thead><tbody>\n<tr><td>Un contact récent, avec qui personne n'a encore parlé</td><td>Il a rempli un formulaire ou téléchargé un document</td><td>La réponse à sa question, et un créneau</td></tr>\n<tr><td>Un prospect qui a reçu une proposition</td><td>Le silence, à 3, 7 et 14 jours</td><td>Un exemple proche de son cas, une date</td></tr>\n<tr><td>Un ancien client, ou un prospect resté sans suite</td><td>Une date que vous choisissez</td><td>Un fait nouveau qui le concerne. Sinon, rien</td></tr>\n</tbody></table>\n<p>Reste une règle que l'on oublie : quand le prospect répond, qui le rappelle, et sous quel délai ? Écrivez-la avant tout le reste. Une réponse qui attend trois jours vaut une relance oubliée. Le trajet complet, de la demande au devis, est sur la page <a href=\"/secteurs/services-b2b\">IA pour sociétés de services B2B</a>.</p>\n<p>Ces listes ne cherchent personne : elles suivent des gens qui vous connaissent. Pour en trouver de nouveaux, voyez la <a href=\"/services/prospection-automatisee\">prospection B2B</a>. Et vos trois plus gros clients, gardez-les à la main.</p>\n<h2 id=\"quel-message\">Quel message écrire : du neuf à chaque fois</h2>\n<p>« Je prends des nouvelles » fatigue tout le monde. Exemple inventé, sept jours après un devis de couvreur :</p>\n<blockquote><p>Bonjour Monsieur Morel, vous me demandiez si l'échafaudage était compris : oui, il est dans le prix. Le devis tient jusqu'au 30 janvier. Voulez-vous que je vous garde la semaine du 9 février ?</p></blockquote>\n<p>Une réponse, une date, une question. Il peut dire oui en trois secondes.</p>\n<h2 id=\"sms\">E-mail ou SMS automatique : ce que la CNIL demande</h2>\n<table><thead><tr><th>Votre message</th><th>L'accord du client avant l'envoi ?</th></tr></thead><tbody>\n<tr><td>Une facture à régler, un rendez-vous à confirmer</td><td>Pas nécessaire en général. Il doit savoir que vous utilisez son numéro</td></tr>\n<tr><td>Une question sur le devis qu'il vous a demandé</td><td>Restez sur ce devis. Dès que vous proposez autre chose, c'est de la publicité</td></tr>\n<tr><td>Une offre, à un particulier</td><td>Oui, sauf s'il est déjà client et que l'offre ressemble à ce qu'il a acheté. Il peut toujours refuser</td></tr>\n<tr><td>Une offre, à un professionnel</td><td>Non, si elle touche son métier. Il doit pouvoir refuser à chaque message</td></tr>\n</tbody></table>\n<p>La CNIL détaille <a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">ces trois familles de messages</a>. En pratique, le SMS convient à une date ou à un rendez-vous. Dès qu'il faut expliquer, l'e-mail est plus poli.</p>\n<h2 id=\"outils\">Avec quels outils : commencez par ceux que vous payez déjà</h2>\n<ul><li>Votre logiciel de facturation sait déjà relancer ? Utilisez-le, et gardez votre argent.</li><li>Vous avez HubSpot, en offre Professional ou Enterprise ? Ses <a href=\"https://knowledge.hubspot.com/sequences/create-and-edit-sequences\" rel=\"noopener noreferrer\" target=\"_blank\">séquences</a> gèrent les rappels, et la suite quand un contact répond.</li><li>Vous aimez bricoler ? n8n est un logiciel qui relie les autres, et notre <a href=\"/ressources/templates-n8n\">modèle n8n gratuit</a> prépare vos relances en brouillon, à trois jours puis à sept. Il a tourné sur un vrai compte, et l'article <a href=\"/blog/automatiser-relance-devis-n8n\">relancer ses devis avec n8n</a> l'explique pas à pas.</li><li>Rien de tout cela ne va ? Nous relions vos outils nous-mêmes, avec n8n ou son équivalent, Make.</li></ul>\n<p>Une relance a besoin d'une liste à jour. Si la vôtre vit dans un tableur que trois personnes modifient, commencez par <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">choisir un CRM</a>.</p>"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
-      "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix d'un dispositif de devis et de relances",
-      "h2_en": "Price of a quote and follow-up setup",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit, avec l'inventaire de vos devis en attente et une première séquence de relance prototypée et testée. La mise en production relève du pilote, dès {{prix.pilote}} € HT. Le projet se chiffre sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Les modèles, les séquences et les règles restent à vous.",
-      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down, with an inventory of your pending quotes and a first follow-up sequence prototyped and tested. Production is the pilot, from €{{prix.pilote.en}} excl. VAT. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep the templates, the sequences and the rules.",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Prix",
+      "h2_fr": "Combien coûte une relance automatique : dès {{prix.pilote}} € HT",
+      "h2_en": "Combien coûte une relance automatique : dès {{prix.pilote}} € HT",
+      "lede_fr": "Le prix suit le nombre de logiciels à relier et de cas à prévoir. Les relances de devis et celles de factures peuvent se faire l'une après l'autre.",
+      "lede_en": "Le prix suit le nombre de logiciels à relier et de cas à prévoir. Les relances de devis et celles de factures peuvent se faire l'une après l'autre.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
+          "name_fr": "Une première relance",
+          "name_en": "Une première relance",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de · HT, sur devis",
+          "period_en": "à partir de · HT, sur devis",
           "features_fr": [
-            "Inventaire des devis en attente et de leurs statuts",
-            "Une première séquence de relance prototypée et testée sur ces devis",
-            "Conditions d'arrêt et exclusions écrites (réponse, signature, paiement)",
-            "Les messages, leur calendrier et leurs conditions d'arrêt, remis"
+            "Vos devis en attente, ou vos factures échues",
+            "Les vérifications et les arrêts, essayés sur vos vrais dossiers",
+            "Trois messages dans votre ton",
+            "La liste des relances à valider, et un référent formé"
           ],
           "features_en": [
-            "Inventory of pending quotes and their statuses",
-            "A first follow-up sequence prototyped and tested on those quotes",
-            "Stop conditions and exclusions written (reply, signature, payment)",
-            "The messages, their schedule and stop conditions handed over"
+            "Vos devis en attente, ou vos factures échues",
+            "Les vérifications et les arrêts, essayés sur vos vrais dossiers",
+            "Trois messages dans votre ton",
+            "La liste des relances à valider, et un référent formé"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -607,108 +362,156 @@
           "featured": true
         },
         {
-          "name_fr": "Projet sur devis",
-          "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
+          "name_fr": "Le cadrage, facultatif",
+          "name_en": "Le cadrage, facultatif",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "HT · 10 heures",
+          "period_en": "HT · 10 heures",
           "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Mise en production par le pilote, dès {{prix.pilote}} € HT",
-            "Devis générés depuis le CRM, séquences supplémentaires",
-            "Vous gardez les modèles, les séquences et les règles"
+            "Le compte de vos devis en attente, et de leurs statuts",
+            "Un premier scénario, essayé sans rien envoyer",
+            "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Production through the pilot, from €{{prix.pilote.en}} excl. VAT",
-            "Quotes generated from the CRM, more sequences",
-            "You keep the templates, the sequences and the rules"
+            "Le compte de vos devis en attente, et de leurs statuts",
+            "Un premier scénario, essayé sans rien envoyer",
+            "Déduit du projet signé sous 30 jours"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=sequences-de-suivi&intent=suite",
+            "label_fr": "Comment se passe l'audit",
+            "label_en": "Comment se passe l'audit",
+            "href": "/audit-ia-pme",
             "variant": "ghost"
-          }
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Puis chaque mois",
+          "name_en": "Puis chaque mois",
+          "price": "{{prix.maintenance.p1}} €",
+          "period_fr": "à partir de · HT",
+          "period_en": "à partir de · HT",
+          "features_fr": [
+            "Le contrôle que tout part, et que tout s'arrête",
+            "Un compte rendu",
+            "{{prix.hebergement}} € de frais d'hébergement compris",
+            "Sans engagement de durée"
+          ],
+          "features_en": [
+            "Le contrôle que tout part, et que tout s'arrête",
+            "Un compte rendu",
+            "{{prix.hebergement}} € de frais d'hébergement compris",
+            "Sans engagement de durée"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "Voir tous les tarifs",
+            "href": "/tarifs",
+            "variant": "ghost"
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "Le projet (séquences, génération des devis, relances de factures) est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Ni abonnement ni engagement de durée : à la fin, les modèles, les séquences et les règles sont à vous.",
-      "footnote_en": "The project (sequences, quote generation, invoice reminders) is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € excl. VAT an hour. No duration commitment, no subscription: at the end, the templates, the sequences and the rules are yours."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. L'abonnement à n8n ou à Make et l'usage du modèle d'IA se paient au coût réel, sans marge. Les messages, les règles et leur mode d'emploi sont à vous.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. L'abonnement à n8n ou à Make et l'usage du modèle d'IA se paient au coût réel, sans marge. Les messages, les règles et leur mode d'emploi sont à vous."
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "commercial"
-    },
-    {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Classez vos tâches avant de choisir le premier cas",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Dix minutes pour obtenir un classement de vos tâches par priorité, en heures par mois, sans inscription. Vous pouvez ensuite recevoir la grille par e-mail pour la garder.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Classer mes tâches",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
+      "type": "decision-list",
+      "background": "paper-2",
+      "kicker_fr": "§ Quand ne pas le faire",
+      "kicker_en": "§ Quand ne pas le faire",
+      "heading_fr": "N'automatisez pas vos relances si",
+      "heading_en": "N'automatisez pas vos relances si",
+      "items": [
+        {
+          "label_fr": "Vous envoyez moins de cinq devis par mois. Un rappel dans l'agenda suffit.",
+          "label_en": "Vous envoyez moins de cinq devis par mois. Un rappel dans l'agenda suffit."
+        },
+        {
+          "label_fr": "Vos clients attendent un appel.",
+          "label_en": "Vos clients attendent un appel."
+        },
+        {
+          "label_fr": "Personne ne sait dire où en est chaque devis. Commencez par l'écrire.",
+          "label_en": "Personne ne sait dire où en est chaque devis. Commencez par l'écrire."
+        },
+        {
+          "label_fr": "Un gros client se fait attendre. Celui-là, vous l'appelez vous-même.",
+          "label_en": "Un gros client se fait attendre. Celui-là, vous l'appelez vous-même."
+        }
+      ]
     },
     {
       "type": "faq-accordion",
-      "background": "paper-2",
+      "background": "paper",
       "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Relance automatisée : vos questions",
-      "h2_en": "Automated follow-ups: your questions",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "Relecture, délai, chiffres : vos autres questions",
+      "h2_en": "Relecture, délai, chiffres : vos autres questions",
       "items": [
         {
-          "q_fr": "Combien coûte l'automatisation des devis et des relances ?",
-          "a_fr": "Une première séquence en production relève du pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : vous repartez avec une séquence de relance prototypée et testée sur vos devis en attente. Le reste (génération automatique des devis, séquences supplémentaires) fait l'objet d'un devis que vous validez.",
-          "q_en": "How much does it cost to automate quotes and follow-ups?",
-          "a_en": "A first sequence in production is the pilot, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: you leave with a follow-up sequence prototyped and tested on your pending quotes. The rest (automatic quote generation, further sequences) gets a quote you approve."
+          "q_fr": "Un devis peut-il partir sans être relu ?",
+          "a_fr": "Non. Le système peut le préparer, une personne le relit et l'envoie, parce qu'il engage votre prix. Les relances simples, elles, peuvent partir seules une fois que vous avez vu l'outil à l'œuvre.",
+          "q_en": "Un devis peut-il partir sans être relu ?",
+          "a_en": "Non. Le système peut le préparer, une personne le relit et l'envoie, parce qu'il engage votre prix. Les relances simples, elles, peuvent partir seules une fois que vous avez vu l'outil à l'œuvre."
         },
         {
-          "q_fr": "Comment relancer un devis sans réponse ?",
-          "a_fr": "Trois messages, pas plus. Un rappel court au bout de quelques jours. Un deuxième qui apporte du neuf : un délai, une référence, la réponse à l'objection qu'on entend le plus. Un dernier avant la fin de validité. Passé ce cap, une relance de plus n'aide pas : appelez, ou classez le devis.",
-          "q_en": "How do you follow up on an unanswered quote?",
-          "a_en": "Three messages are enough: a short reminder after a few days, a second bringing useful information (a lead time, a reference, an answer to a common objection), a last one before the validity date. Beyond that, call or close the quote."
+          "q_fr": "En combien de temps la relance est-elle en service ?",
+          "a_fr": "Le délai est écrit dans votre devis. Il dépend de l'état de vos dossiers : si chaque devis a un statut juste, nous passons aux messages. Sinon, nous commençons par les statuts.",
+          "q_en": "En combien de temps la relance est-elle en service ?",
+          "a_en": "Le délai est écrit dans votre devis. Il dépend de l'état de vos dossiers : si chaque devis a un statut juste, nous passons aux messages. Sinon, nous commençons par les statuts."
         },
         {
-          "q_fr": "Un devis automatisé part-il sans relecture ?",
-          "a_fr": "Non. Le système prépare le devis et la relance, le commercial valide chaque envoi. Sur des devis très standards, vous pouvez laisser les relances partir seules. Le devis lui-même, jamais : c'est lui qui engage votre prix.",
-          "q_en": "Does an automated quote go out unreviewed?",
-          "a_en": "No. The system prepares the quote and the follow-up; the salesperson approves every send. On very standard quotes, you may choose to fully automate follow-ups, never the quote itself."
+          "q_fr": "Peut-on relancer les devis et les factures avec le même outil ?",
+          "a_fr": "Oui, le mécanisme est le même. Le déclencheur change : la date d'envoi pour un devis, l'échéance pour une facture. Les arrêts aussi, puisqu'une facture en litige ne se relance jamais.",
+          "q_en": "Peut-on relancer les devis et les factures avec le même outil ?",
+          "a_en": "Oui, le mécanisme est le même. Le déclencheur change : la date d'envoi pour un devis, l'échéance pour une facture. Les arrêts aussi, puisqu'une facture en litige ne se relance jamais."
         },
         {
-          "q_fr": "Combien de temps pour mettre en place des relances automatiques ?",
-          "a_fr": "Le délai est écrit dans votre devis. Une première séquence, prototypée et testée, demande les 10 heures du sprint de cadrage, qui est facultatif ; la mise en production relève du pilote. La génération automatique du devis demande plus de temps quand votre grille tarifaire cumule les cas particuliers : nous partons alors de vos devis les plus standards.",
-          "q_en": "How long does it take to set up automatic follow-ups?",
-          "a_en": "The timeline is written in your quote. A first sequence, prototyped and tested, takes the 10 hours of the scoping sprint, which is optional; going into production is the pilot. Automatic quote generation takes longer if your price grid has many special cases."
+          "q_fr": "Quels chiffres regarder ensuite ?",
+          "a_fr": "Trois : la part des relances qui reçoivent une réponse, le nombre de devis signés après relance, et le temps que vous mettez à rappeler. Notez les vôtres avant de commencer. Les moyennes que l'on trouve en ligne ne parlent pas de vos clients.",
+          "q_en": "Quels chiffres regarder ensuite ?",
+          "a_en": "Trois : la part des relances qui reçoivent une réponse, le nombre de devis signés après relance, et le temps que vous mettez à rappeler. Notez les vôtres avant de commencer. Les moyennes que l'on trouve en ligne ne parlent pas de vos clients."
         },
         {
-          "q_fr": "Relances automatiques et RGPD : est-ce autorisé ?",
-          "a_fr": "Relancer un client sur un devis qu'il a lui-même demandé relève de la relation commerciale en cours. Gardez un historique des envois, laissez le client demander l'arrêt des messages et ne réutilisez pas ses coordonnées pour un autre objet sans base légale. Dès que vous lui proposez autre chose, ce sont les règles de prospection de la CNIL qui s'appliquent.",
-          "q_en": "Automatic follow-ups and GDPR: is it allowed?",
-          "a_en": "Following up with a client about a quote they requested is part of the ongoing business relationship. Keep a history, let the client ask for messages to stop, and do not reuse their details for another purpose without a legal basis. To offer them something else later, the CNIL prospecting rules apply."
+          "q_fr": "Qui change un message après votre départ ?",
+          "a_fr": "Vous. Les textes sont dans un endroit que vous pouvez ouvrir, avec un mode d'emploi d'une page. Votre référent apprend à les modifier pendant la formation.",
+          "q_en": "Qui change un message après votre départ ?",
+          "a_en": "Vous. Les textes sont dans un endroit que vous pouvez ouvrir, avec un mode d'emploi d'une page. Votre référent apprend à les modifier pendant la formation."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "kicker_fr": "§ Juste à côté",
+      "kicker_en": "§ Juste à côté",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Automatiser ses devis, pas à pas",
+          "title_en": "Automatiser ses devis, pas à pas",
+          "lead_fr": "Avant de relancer un devis, il faut l'envoyer plus vite.",
+          "lead_en": "Avant de relancer un devis, il faut l'envoyer plus vite.",
+          "href": "/ressources/guides/devis-automatise"
         },
         {
-          "q_fr": "Peut-on aussi relancer les factures impayées ?",
-          "a_fr": "Oui, avec le même mécanisme : une séquence déclenchée par la date d'échéance et arrêtée dès l'encaissement. Le ton se durcit par paliers, et la comptabilité reçoit une alerte au dernier. Entre professionnels, chaque facture payée en retard ouvre droit à une indemnité forfaitaire de 40 € pour frais de recouvrement (article D441-5 du Code de commerce) : la dernière relance peut la rappeler.",
-          "q_en": "Can unpaid invoices be chased too?",
-          "a_en": "Yes, it is the same mechanism: a sequence triggered by the due date, stopped on payment, with a tone that firms up in stages and an alert to accounting at the last step. Between businesses in France, each invoice paid late entitles you to a flat €40 recovery fee (Commercial Code, article D441-5): the last reminder can mention it."
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Intégrateur CRM pour PME",
+          "title_en": "Intégrateur CRM pour PME",
+          "lead_fr": "Quand personne ne sait où en est chaque dossier.",
+          "lead_en": "Quand personne ne sait où en est chaque dossier.",
+          "href": "/services/crm-scoring-routing"
         },
         {
-          "q_fr": "Dans quel ordre mettre en place une relance automatisée ?",
-          "a_fr": "Dans cet ordre : un statut fiable par devis, les conditions d'arrêt et les exclusions, les messages, un test à blanc, puis l'ouverture sur quelques devis avec validation avant chaque envoi. L'erreur courante est de commencer par les messages. Ce que le système vérifie avant d'envoyer compte plus que le texte.",
-          "q_en": "In what order should an automated follow-up be set up?",
-          "a_en": "A reliable status on each quote first, then the stop conditions and exclusions, then the messages, a dry run and finally opening on a few quotes with approval before each send. Starting with the messages is the common mistake: what the system checks before sending matters more than the text."
-        },
-        {
-          "q_fr": "Que se passe-t-il si le client répond par téléphone ?",
-          "a_fr": "La séquence l'ignore, sauf si quelqu'un le lui dit. Le commercial passe le devis à « en négociation » dans le CRM, ou coupe la séquence d'un clic ; la vérification suivante le voit et n'envoie rien. D'où une règle : le statut se met à jour là où le commercial travaille déjà, pas dans un outil de plus.",
-          "q_en": "What happens if the client replies by phone?",
-          "a_en": "The sequence does not know, unless someone tells it. The salesperson changes the quote status in the CRM or cuts the sequence in one click; the next check sees it and sends nothing. That is why the status must be updated where the salesperson already works."
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "Relancer les factures impayées",
+          "title_en": "Relancer les factures impayées",
+          "lead_fr": "La séquence, palier par palier, et ce qui reste à la main.",
+          "lead_en": "La séquence, palier par palier, et ce qui reste à la main.",
+          "href": "/blog/relance-factures-impayees-automatique-pme"
         }
       ]
     },
@@ -723,7 +526,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Combien de devis attendent une relance chez vous ?",
       "h2_en": "How many quotes are waiting for a follow-up in your company?",
-      "subtitle_fr": "En 45 minutes, nous regardons comment vos devis sont produits et suivis, et nous vous disons ce qui s'automatise sans abîmer la relation client.",
+      "subtitle_fr": "Comptez-les avant de nous appeler : les devis envoyés depuis plus de sept jours, sans réponse. Pendant 45 minutes, nous regardons ce qui les bloque. Vous recevez par écrit ce qui peut partir seul, et ce qui mérite un appel.",
       "subtitle_en": "In 45 minutes, we look at how your quotes are produced and followed, and tell you what can be automated without harming the customer relationship.",
       "buttons": [
         {
@@ -733,9 +536,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Automatisation CRM",
-          "label_en": "CRM automation",
-          "href": "/services/crm-scoring-routing",
+          "label_fr": "Voir tous les tarifs",
+          "label_en": "Voir tous les tarifs",
+          "href": "/tarifs",
           "variant": "ghost"
         }
       ]
@@ -743,16 +546,22 @@
   ],
   "sources": [
     {
-      "name": "Service-public.gouv.fr (Entreprendre), Délais de paiement entre professionnels et pénalités de retard (vérifiée le 7 août 2026, lue le 16 octobre 2026)",
+      "name": "Service Public Entreprendre, Délais de paiement entre professionnels et pénalités de retard (vérifié le 7 août 2026), lu le 25 décembre 2026",
       "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
       "type": "state",
       "publishedAt": "2026-08-07"
     },
     {
-      "name": "CNIL, La prospection commerciale par courrier électronique (page datée du 10 juin 2026, lue le 16 octobre 2026)",
-      "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
+      "name": "CNIL, Communications par voie électronique aux prospects et clients : quelles règles respecter ? (10 juin 2026), lu le 25 décembre 2026",
+      "url": "https://www.cnil.fr/fr/communication-electronique-quelles-regles",
       "type": "state",
       "publishedAt": "2026-06-10"
+    },
+    {
+      "name": "HubSpot, base de connaissances : créer une séquence, licence requise (mise à jour du 2 décembre 2026), lue le 25 décembre 2026",
+      "url": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences",
+      "type": "enterprise",
+      "publishedAt": "2026-12-02"
     }
   ]
 }

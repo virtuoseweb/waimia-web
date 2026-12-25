@@ -8,7 +8,7 @@ const FORMATIONS = [
   { slug: 'claude', nom: '[Claude](/formations/claude)', tache: "Se servir d'un assistant sans se faire piéger", qui: 'Équipes métier, référents, développeurs',
     dix: "Un niveau sur trois. Au premier, chacun écrit ses consignes et repère une réponse inventée.", vingt: "Deux niveaux à la suite : en plus, un mode d'emploi partagé (skill) pour une tâche qui revient." },
   { slug: 'chatgpt', nom: '[ChatGPT](/formations/chatgpt)', tache: "Donner une méthode à ceux qui s'en servent déjà", qui: 'Équipes métier, référents, développeurs',
-    dix: "Le premier niveau : des consignes que toute l'équipe réutilise, et une fiche de règles.", vingt: "Le deuxième en plus : un assistant réglé pour vous (GPT), et une tâche menée de bout en bout." },
+    dix: "Le premier niveau : des consignes que toute l'équipe réutilise, et une fiche de règles.", vingt: "Le deuxième en plus : un plugin à vous, qui réunit vos consignes et vos outils, et une tâche menée de bout en bout." },
   { slug: 'ia-entreprise', nom: '[IA en entreprise](/formations/ia-entreprise)', tache: "Décider ce que l'IA a le droit de faire chez vous", qui: 'Direction, équipes, référent',
     dix: "Un parcours. La direction ressort avec des règles écrites et la première tâche à confier à l'IA.", vingt: "Les équipes avec leur référent : des consignes communes, et quelqu'un pour les tenir à jour.", aussi: "Commerce, administratif, support, finance ou RH, sur l'assistant que vous avez choisi.", copilot: "Nous n'avons pas de formation Copilot. Celle-ci en est la plus proche : vos règles, puis la première tâche." },
   { slug: 'ia-hotellerie-restauration', nom: '[Hôtellerie et restauration](/formations/ia-hotellerie-restauration)', tache: 'Répondre aux clients entre deux services', qui: 'Direction, salle, réception',
@@ -36,12 +36,12 @@ const LISTE_DU_JOUR = [...FORMATIONS.filter(({ slug }) => servies.has(slug)), ..
 const nombre = LISTE_DU_JOUR.length, NOMBRE = ['zéro', 'une', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize'][nombre] ?? String(nombre);
 
 export default {
-  page: { modele: 'index-formations', route: '/formations', requete: 'formation ia', title: `Formation IA en entreprise : dès ${ht(COURT.price)} par session`,
+  page: { modele: 'index-formations', route: '/formations', requete: 'formation ia', title: `Formation IA : ${nombre} programmes pour TPE et PME, avec prix`,
     description: `Formation IA en entreprise : Claude, ChatGPT, n8n, Make, sur vos cas réels. Formats de ${COURT.hours} ou ${LONG.hours} h, prix par session. Via Akigora, organisme certifié Qualiopi.` },
 
   sections: [
     { id: 'heros', fond: 'conseil, jour', 
-      h1: 'Formation IA en entreprise et automatisation pour vos équipes',
+      h1: 'Formation IA : choisissez le programme, il se monte sur vos tâches',
       lede: "La dernière formation a plu à tout le monde. Qui s'en sert encore ?",
       boutons: [['Demander le programme et un devis', '/contact?offer=formation-formations&intent=formation']],
       mention: `Dès ${ht(COURT.price)} la session de ${heures(COURT)}, pour huit personnes au plus.`,
@@ -84,7 +84,7 @@ export default {
         { h3: 'Pendant la session', p: "Cette personne construit l'automatisation elle-même, sur d'anciens messages. Elle voit l'IA confondre deux immeubles, et décide de ce qu'il faudra relire." },
         { h3: 'Le lundi suivant', p: "Les pannes du week-end l'attendent, rangées par immeuble. Elle relit, corrige, puis appelle le réparateur." },
       ],
-      suite: ["Une session réunit des gens de la même entreprise, sur leurs propres documents, rendus anonymes s'il le faut.", "À la fin, chacun garde ce qu'il a construit."] },
+      suite: ["Une session réunit des gens de la même entreprise, sur leurs propres documents, rendus anonymes s'il le faut.", "À la fin, chacun garde ce qu'il a construit : en [restauration](/formations/ia-hotellerie-restauration), des réponses types essayées sur de vrais messages."] },
 
     { id: 'preuve', fond: 'conseil, nuit', 
       h2: "Chez Balzeo, l'équipe formée tient sa boutique seule",
@@ -106,7 +106,7 @@ export default {
       h2: 'Former, faire construire ou attendre : nous vous dirons lequel',
       options: [
         { h3: 'Formez', p: "La compétence doit rester chez vous, et l'équipe s'en servira dans les trois mois." },
-        { h3: 'Faites construire', p: "Il vous faut plusieurs automatisations avant d'avoir eu le temps d'apprendre. Confiez-nous [l'automatisation des processus](/services/automatisations), puis formez ceux qui la maintiendront." },
+        { h3: 'Faites construire', p: "Il vous faut plusieurs automatisations avant d'avoir eu le temps d'apprendre. Confiez-les à [notre agence d'automatisation IA](/services/systemes-operationnels-ia), puis formez ceux qui les maintiendront." },
         { h3: 'Attendez', p: "Aucune tâche à confier à l'IA pour l'instant. Ce qui ne se pratique pas s'oublie." },
       ],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
@@ -117,8 +117,8 @@ export default {
       questions: [
         { q: 'Faut-il avoir choisi un outil avant de se former ?', r: ["Oui, et ouvert des comptes professionnels. Sinon, l'équipe apprend un outil qu'elle n'utilisera pas, ou s'exerce sur des comptes personnels. L'audit gratuit sert à choisir."] },
         { q: 'Formez-vous à Microsoft Copilot ?', r: ["Non. Si vos licences sont déjà payées, la formation IA en entreprise sert à écrire vos règles et à choisir la première tâche. Sinon, lisez d'abord [Claude ou Microsoft Copilot](/blog/claude-microsoft-copilot-pme)."] },
-        { q: 'Vos formations IA sont-elles certifiées Qualiopi ?', r: ["Akigora, l'organisme, est certifié et porte l'administratif ; Waimia apporte le formateur et le contenu. Qualiopi ne dit pas si un programme vous convient : lisez-le avant de signer."] },
-        { q: 'Nos salariés peuvent-ils utiliser leur CPF ?', r: ["Non, nous ne présentons pas ces sessions comme éligibles. Le CPF peut payer une formation « qui permet d'obtenir une certification professionnelle reconnue » ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F10705), fiche du 27 juin 2026). Lisez d'abord nos vérifications sur [la formation IA et le CPF](/blog/formation-ia-cpf-qualiopi)."] },
+        { q: 'Vos formations IA sont-elles certifiées Qualiopi ?', r: ["Akigora, l'organisme, est certifié et porte l'administratif ; Waimia apporte le formateur et le contenu. Qualiopi ne dit pas si un programme vous convient : lisez-le avant de signer.", "Vous êtes vous-même un [organisme de formation](/secteurs/formation) ? L'IA y prépare conventions, convocations et devis."] },
+        { q: 'Nos salariés peuvent-ils utiliser leur CPF ?', r: ["Non, nous ne présentons pas ces sessions comme éligibles. Le CPF peut payer une formation « qui permet d'obtenir une certification professionnelle reconnue » ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F10705), fiche du 27 juin 2026). Lisez d'abord nos vérifications sur [la formation IA et le CPF](/ressources/guides/financement-formation-ia-opco#cpf)."] },
         { q: 'Et pour former une seule personne ?', r: ["Oui, au prix de la session. Comparez d'abord avec une session inter-entreprises, à date fixe, chez un autre organisme."] },
         { q: "La loi oblige-t-elle à former son équipe à l'IA ?", r: ["Elle demande des mesures pour développer la maîtrise de l'IA chez ceux qui s'en servent : c'est l'article 4 du règlement européen. Ni formation précise ni certificat ne sont imposés ([Commission européenne](https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers), page lue le 23 décembre 2026). Gardez une trace datée de vos mesures."] },
       ] },
@@ -128,6 +128,6 @@ export default {
       texte: "Choisissez une tâche que votre équipe ne veut plus faire comme aujourd'hui. Le programme commencera par elle.",
       boutons: [['Demander le programme et un devis', '/contact?offer=formation-formations&intent=formation'], ["Réserver l'audit gratuit", 'AUDIT']],
       mention: `Le programme arrive avec le prix de la session. L'audit : ${MIN} minutes, puis un compte rendu écrit.`,
-      maj: 'Mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
+      maj: 'Mise à jour le 25 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
   ],
 };

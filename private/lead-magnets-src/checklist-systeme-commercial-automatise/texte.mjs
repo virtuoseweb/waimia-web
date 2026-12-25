@@ -64,7 +64,7 @@ export default {
       {
         si: "Si « Suivi » n'a pas de « Oui »",
         alors: "Mettez un nom et une date sur chaque demande.",
-        lien: ["Configurer son CRM en 10 jours", "/blog/cabler-son-crm-en-10-jours"],
+        lien: ["Mettre son CRM en route", "/services/crm-scoring-routing"],
       },
       {
         si: "Si « Relances » n'a pas de « Oui »",
@@ -80,7 +80,7 @@ export default {
         si: "Si ces quatre étapes ont un « Oui »",
         alors: "Rien à automatiser pour l'instant. Relevez d'abord vos trois chiffres.",
         rien: true,
-        lien: ["Calculer le retour d'une automatisation", "/ressources/guides/roi-automatisation"],
+        lien: ["Calculer le retour d'une automatisation", "/ressources/outils/calculateur-roi-ia"],
       },
     ],
   },
@@ -132,7 +132,7 @@ export default {
     texte: "L'audit est gratuit : {{audit.duree}} en visio avec Simon, à partir de vos cinq tests. Vous recevez ensuite par écrit, sous {{audit.delai}}, un ou deux chantiers classés. Si rien ne vaut le coup, il vous le dit.",
     joindre: "Joignez votre fiche en répondant à notre e-mail : Simon la lit.",
     pages: [
-      ["Système commercial B2B", "/services/systeme-commercial", "les cinq étapes, si vous préférez les faire installer"],
+      ["Prospection automatisée", "/services/prospection-automatisee", "les messages et les relances, si vous préférez les faire installer"],
       ["Grille des tâches à automatiser", "/ressources/outils/grille-taches-a-automatiser", "pour comparer vos autres tâches avant de choisir"],
     ],
   },

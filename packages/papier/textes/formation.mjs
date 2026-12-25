@@ -79,7 +79,7 @@ export default {
         { t: 'Le programme et le devis', p: "Le niveau, vos tâches, les séances et leurs dates, choisies avec vous : tout est écrit avant de signer." },
         { t: 'La réponse sur le financement', p: "Nous regardons la prise en charge avec vous et Akigora. Attendez la réponse de votre opérateur de compétences (OPCO) pour signer." },
         { t: 'Les séances', p: "Huit personnes au plus, entre collègues, sur vos documents. Dix heures font un jour et demi environ ; vingt heures, trois jours." },
-        { t: 'La suite, sans nous', p: "Consignes, skills et règles restent écrits. Un référent de chez vous les fait vivre." },
+        { t: 'La suite, sans nous', p: "Consignes, skills et règles restent écrits. Un référent de chez vous les fait vivre, et relève les progrès à 30 et 90 jours avec [le plan de montée en compétence](/ressources/outils/plan-montee-en-competence-ia-equipe)." },
       ],
       suivi: { h3: "Aucun suivi n'est compris après la session", p: "C'est pour cela que tout s'écrit, et qu'un référent est formé. S'il vous faut un suivi, demandez-le avant le devis." } },
 
@@ -102,7 +102,7 @@ export default {
     { id: 'questions', fond: 'papier', 
       h2: 'Abonnement, données, code : six réponses avant de vous lancer',
       questions: [
-        { q: 'Faut-il un abonnement payant à Claude ?', r: ["Oui. En Europe, les conditions de Free, Pro et Max [excluent l'usage professionnel](/ressources/guides/claude-gratuit) : une entreprise prend Team ou Enterprise. Claude Code, au niveau 3, n'est pas compris dans l'offre gratuite."] },
+        { q: 'Faut-il un abonnement payant à Claude ?', r: ["Oui. En Europe, les conditions de Free, Pro et Max [excluent l'usage professionnel](/ressources/guides/claude-gratuit) : une entreprise prend Team ou Enterprise. Vos [licences](/services/licences-claude-team-enterprise) ne sont pas réglées ? Commençons par là. Claude Code, au niveau 3, n'est pas compris dans l'offre gratuite."] },
         { q: 'Quelles données utiliser pendant la formation ?', r: ["De vrais documents, sans rien de sensible ou rendus anonymes. Par défaut, ni santé, ni paie, ni clients nommés. Le reste se décide avec vous avant la première séance."] },
         { q: 'La formation couvre-t-elle Claude Cowork ?', r: ["Oui, au niveau 2. Cowork, réuni à Claude en septembre 2026, lui confie une tâche entière dans les dossiers que vous autorisez. Nous travaillons sur l'écran que vos équipes ont le jour de la séance."] },
         { q: 'Aurons-nous un agent IA en service à la fin ?', r: ["Non, et c'est voulu. Au niveau 3, vous gardez un prototype. Le mettre en service demande des tests et un suivi : c'est un projet, celui de [l'intégration de Claude en entreprise](/services/integration-claude)."] },

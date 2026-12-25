@@ -23,9 +23,10 @@ export function intentionDe(CODE, id, d) {
 export function suitesDe({ CODE, contenus, collection, slug, donnees, intention, corps }) {
   if (intention?.formations.length) return [{ label_fr: 'Formations', links: intention.formations }];
   if (collection === 'cases') {
-    const rang = (c) => c.data.card?.order ?? 99, tous = [...contenus('cases')].sort((a, b) => rang(a) - rang(b)), nature = (c) => c.data.kind === 'interne';
-    const moi = tous.find((c) => c.id === slug), siens = tous.filter((c) => nature(c) === nature(moi)), i = siens.indexOf(moi);
-    // les suivants dans l'ordre de la liste, puis le début : chaque cas mène à d'autres, aucun ne reste à l'écart
+    const rang = (c) => c.data.card?.order ?? 99, tous = contenus('cases').filter((c) => c.id === slug || !c.data.seo?.noindex).sort((a, b) => rang(a) - rang(b)), nature = (c) => c.data.kind === 'interne';
+    // un projet seul de sa sorte (un seul projet interne) tourne avec les autres : à part, aucun cas n'y mènerait
+    const moi = tous.find((c) => c.id === slug), memes = tous.filter((c) => nature(c) === nature(moi)), siens = Math.min(memes.length, tous.length - memes.length) === 1 ? tous : memes, i = siens.indexOf(moi);
+    // les suivants dans l'ordre de la liste, puis le début : chaque cas mène à d'autres, aucun ne reste à l'écart. Un cas retiré du site n'y est pas
     const autres = [...siens.slice(i + 1), ...siens.slice(0, i), ...tous.filter((c) => nature(c) !== nature(moi))].slice(0, 3);
     return [{ label_fr: 'Autres réalisations', links: autres.map((c) => ({ href: `/cas-clients/${c.id}`, label_fr: espaces(c.data.title_fr) })) }];
   }
@@ -34,6 +35,21 @@ export function suitesDe({ CODE, contenus, collection, slug, donnees, intention,
     if (r) return [{ label_fr: 'Ressource gratuite', links: [{ href: r.path, label_fr: espaces(r.title) }] }];
   }
   return [];
+}
+
+/** Un article dessiné pour son adresse finit sur un seul bouton : on lui donne le second, celui de son intention. */
+export function poseFin(corps, [mots, adresse]) {
+  const i = corps.search(/<section\b[^>]*\sclass="[^"]*\bcloture\b/), j = corps.indexOf('<div class="ctas">', i), k = corps.indexOf('</div>', j);
+  if (i < 0 || j < 0 || (corps.slice(j, k).match(/<a /g) || []).length !== 1) return corps;
+  return `${corps.slice(0, k)}<a class="btn btn-2" href="${adresse}">${mots.replace(/'/g, '\u2019')}</a>${corps.slice(k)}`;
+}
+
+/** Un article, un guide ou un comparatif dessiné propose l'audit gratuit dans sa conclusion, comme les autres, s'il n'en parle nulle part. */
+export function poseAudit(corps) {
+  if (/offer=audit-ia-pme/.test(corps.slice(corps.indexOf('<main'), corps.lastIndexOf('</main>')))) return corps; // le menu y mène partout : il ne compte pas
+  const i = corps.search(/<section\b[^>]*\sclass="[^"]*\bcloture\b/), j = corps.indexOf('<div class="ctas">', i);
+  if (i < 0 || j < 0) return corps;
+  return `${corps.slice(0, j)}<p>Votre projet est déjà clair\u00a0? <a href="/contact?offer=audit-ia-pme&intent=audit">L\u2019audit gratuit de 45\u00a0minutes</a> part de vos tâches réelles.</p>${corps.slice(j)}`;
 }
 
 /** Un clic dans ces trois blocs dit l'intention de l'article (src/components/seo/Provenance.astro, docs/mesure-des-leads.md). */

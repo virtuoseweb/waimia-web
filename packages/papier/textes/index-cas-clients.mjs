@@ -1,4 +1,5 @@
 import cat from '../donnees/catalogue.mjs';
+import comptable from './secteur.mjs';
 
 const ETIQUETTE = { realise: 'Projet réalisé', cours: 'Projet en cours', interne: 'Projet interne', ailleurs: 'Cas documenté, non réalisé par Waimia' };
 const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf', 'vingt'][n] || String(n); const M = (n) => L(n)[0].toUpperCase() + L(n).slice(1);
@@ -17,10 +18,11 @@ const ATELIER = [
   { slug: 'brow-x-professionnel', etat: 'En test en conditions réelles', mot: 'En test.', dit: 'Brow.X : un agent IA, en test en conditions réelles.', nom: 'Brow.X, produits pour cils et sourcils', quoi: 'Agent IA', raison: "Un agent IA prépare les réponses aux clients ; l'équipe relit et envoie." },
   { slug: 'izakaya-marrakech', etat: 'En cours, version de présentation', mot: 'En cours.', dit: 'Izakaya : un site, en version de présentation.', nom: 'Izakaya, restaurant à Marrakech', quoi: 'Site', raison: 'Un site en français, en anglais et en arabe.' },
   { slug: 'waimia-os', etat: 'Projet interne, en construction', nom: 'Waimia OS', quoi: 'Logiciel et agents IA', raison: "Un agent n'y sort pas des limites écrites pour lui et, par défaut, ce qui part vers l'extérieur attend une signature." },
-  { slug: 'virtuoseos', etat: 'Projet interne, arrêté', nom: 'VirtuoseOS', quoi: 'Logiciel', raison: "Beaucoup d'écrans, peu de tâches qui allaient au bout. Depuis, nous en terminons une avant d'ouvrir la suivante." },
-  { slug: 'prototypes-internes', etat: "Projet interne, resté à l'atelier", nom: 'LegiCheck et deux autres prototypes', quoi: 'Trois prototypes', raison: "Des règles fixes y vérifient un contrat, l'IA n'écrit que le résumé. Un montant légal ne se devine pas." },
 ];
-// Les cas des autres sont détaillés, avec leur source, sur la page du cas d'usage qui les cite
+// Les cas des autres sont détaillés, avec leur source, sur la page du cas d'usage qui les cite. Celle de la comptabilité a rejoint la page du métier :
+// ses cas n'entrent ici que si cette page les raconte, dans une partie qui porte l'ancre « etudes-de-cas-du-marche »
+const RACONTE = comptable.sections.some((s) => [s.id, ...(s.ancres || [])].includes('etudes-de-cas-du-marche'));
+const pageDe = (slug) => cat.find((x) => x.genre === 'cas-usages' && x.slug === slug && !x.noindex) || (slug === 'finance-comptabilite' && RACONTE ? cat.find((x) => x.url === comptable.page.route && !x.noindex) : undefined);
 const AILLEURS = {
   'support-sav': [
     { slug: 'uklash-gorgias', nom: 'UKLASH, cosmétiques en ligne', quoi: 'Agent IA (Gorgias)', sert: "Suspendre un abonnement, corriger une adresse." },
@@ -53,8 +55,7 @@ const PROCHE = {
   'sprinkable-airess': 'industrie usine industriel sécurité fabricant wordpress technique bureau d’études btp installateur pompier',
   'brow-x-professionnel': 'boutique e-commerce cosmétique beauté esthétique esthéticienne institut support sav service client e-mail mail commande livraison',
   'izakaya-marrakech': 'café bar hôtel traiteur boulanger traduction langues tourisme réservation carte menu cuisine',
-  'waimia-os': 'agents sécurité droits sur mesure outil interne', virtuoseos: 'tableau de bord agence web outil interne sur mesure',
-  'prototypes-internes': 'juridique avocat notaire juriste droit entretien recrutement quiz jeu sur mesure',
+  'waimia-os': 'agents sécurité droits tableau de bord agence web outil interne sur mesure',
   'uklash-gorgias': 'boutique e-commerce beauté sav support service client e-mail', 'cabau-gorgias': 'boutique e-commerce sav support service client horaires',
   'bella-sante-tidio': 'institut esthétique beauté coiffeur bien-être chatbot service client rendez-vous', 'klarna-openai': 'banque finance service client chatbot',
   'asartis-dext': 'comptable expert-comptable cabinet facture comptabilité saisie', 'eurex-dext': 'comptable expert-comptable cabinet facture comptabilité saisie',
@@ -82,11 +83,12 @@ const atelier = [...ATELIER.filter((l) => servi(l) && !interne(l)), ...nouveaux(
 // Une page de cas d'usage dit les entreprises qu'elle cite : une ligne sans entreprise tombe, une entreprise sans ligne prend les mots de la page
 const cite = (m, l) => m.nom.toLowerCase().includes(l.nom.split(',')[0].toLowerCase());
 const reserve = Object.entries(AILLEURS).flatMap(([page, lignes]) => {
-  const c = cat.find((x) => x.genre === 'cas-usages' && x.slug === page); if (!c || c.noindex) return [];
+  const c = pageDe(page); if (!c) return [];
   const la = c.marche || [], gardees = c.marche ? lignes.filter((l) => la.some((m) => cite(m, l))) : lignes;
   return [...gardees, ...la.filter((m) => !lignes.some((l) => cite(m, l))).map((m) => ({ slug: `${page}-${m.nom.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, nom: m.nom, quoi: m.outil ? `Outil : ${m.outil}` : 'Cas documenté', sert: point((m.profil.match(/^[^.]+\./) || [m.profil])[0]) }))].map((l) => ({ ...l, route: c.url }));
 });
 
+const SOURCES = [['le service client', 'support-sav'], ['la comptabilité', 'finance-comptabilite'], ['les ressources humaines', 'rh']].flatMap(([nom, slug]) => { const c = pageDe(slug); return c ? [`[${nom}](${c.url}#etudes-de-cas-du-marche)`] : []; });
 const ETAT = new Map([...livres.map((l) => [l.slug, 'realise']), ...atelier.map((l) => [l.slug, interne(l) ? 'interne' : 'cours']), ...reserve.map((l) => [l.slug, 'ailleurs'])]);
 const compte = (slugs) => Object.fromEntries(['realise', 'cours', 'interne', 'ailleurs'].map((e) => [e, slugs.filter((s) => ETAT.get(s) === e).length]));
 const N = { total: ETAT.size, ...compte([...ETAT.keys()]) }, internes = atelier.filter(interne).length;
@@ -123,7 +125,7 @@ const FACETTES = [
     f('Site', 'Oui.', (n) => `${dit(n.realise, 'projet livré', 'projets livrés')}, et un restaurant en version de présentation.`, ['amploi', 'les-carnets-de-montpellier', 'desangles-peinture', 'createca', 'sprinkable-airess', 'izakaya-marrakech'], 'Site'),
     f('Boutique en ligne', 'Oui.', 'Une marque de gourdes change sa boutique elle-même, sans technicien.', ['balzeo']),
     f('Agent IA', 'Oui.', "Chez Createca, il prépare, attend l'accord de l'équipe, puis publie.", ['amploi', 'les-carnets-de-montpellier', 'createca', 'brow-x-professionnel', 'waimia-os', 'uklash-gorgias', 'cabau-gorgias', 'bella-sante-tidio', 'klarna-openai', 'ibm-askhr'], 'Agent IA'),
-    f('Outil sur mesure', 'Oui.', (n) => `Un outil relié à une IA, chez Inbound Value. ${dit(n.interne, 'autre est à nous.', 'autres sont à nous.')}`, ['inbound-value', 'waimia-os', 'virtuoseos', 'prototypes-internes'], 'Outil sur mesure'),
+    f('Outil sur mesure', 'Oui.', (n) => `Un outil relié à une IA, chez Inbound Value. ${dit(n.interne, 'autre est à nous.', 'autres sont à nous.')}`, ['inbound-value', 'waimia-os'], 'Outil sur mesure'),
     f('Logiciel du commerce', 'Pas nous.', 'Quand un logiciel existant suffit, nous vous le disons.', ['asartis-dext', 'eurex-dext', 'envie-autonomie-lucca', 'murfy-spendesk', 'le-roy-logistique-lucca', 'sipa-automobiles-lucca', 'claranet-heyteam']),
   ].flat() },
 ].filter((x) => x.choix.length);
@@ -170,7 +172,7 @@ export default {
       reserve: {
         mot: 'Pas nous.', dit: 'Nous les avons lus, pas réalisés.',
         h3: `${M(N.ailleurs)} cas faits par d'autres`,
-        p: 'Résultats annoncés, sources et limites tiennent sur trois pages : [le service client](/cas-usages/support-sav#etudes-de-cas-du-marche), [la comptabilité](/cas-usages/finance-comptabilite#etudes-de-cas-du-marche) et [les ressources humaines](/cas-usages/rh#etudes-de-cas-du-marche).',
+        p: `Résultats annoncés, sources et limites tiennent sur ${SOURCES.length > 1 ? `${L(SOURCES.length)} pages` : 'une page'} : ${SOURCES.join(', ').replace(/, ([^,]+)$/, ' et $1')}.`,
         lignes: reserve,
       } },
 

@@ -62,7 +62,7 @@ export default {
       {
         si: "S'il faut relier l'IA à vos logiciels",
         alors: "Former ne suffira pas. Faites d'abord relier les outils, sur un devis à part.",
-        lien: ["Implémentation IA en PME", "/services/implementation-ia-pme"],
+        lien: ["Agence d'automatisation IA", "/services/systemes-operationnels-ia"],
       },
       {
         si: "Si une des quatre cases reste vide",
@@ -72,7 +72,7 @@ export default {
       {
         si: "Si cette personne écrit déjà des consignes",
         alors: "Faites-en votre référent, puis formez un collègue.",
-        lien: ["Formation IA générative : le programme à exiger", "/blog/formation-ia-generative-pme"],
+        lien: ["Formation IA en entreprise", "/formations/ia-entreprise"],
       },
       {
         si: "Si la tâche est choisie et tout est coché",

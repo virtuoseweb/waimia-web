@@ -39,6 +39,10 @@ jobs:
       - name: Gate silos (taxonomie = maillage)
         run: node scripts/check-silos.mjs
 
+      # Une adresse retirée par 301 ne se cite plus : ni page, ni menu, ni registre, ni donnée structurée.
+      - name: Gate adresses redirigées
+        run: node --test scripts/tests/check-adresses-redirigees.test.mjs
+
       - name: Gate voix humaine (aucune nouvelle trace de texte IA)
         run: node scripts/check-ai-tells.mjs
 

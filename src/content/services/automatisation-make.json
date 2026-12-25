@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Agence automatisation Make : scénarios pour PME",
-  "seoTitle_fr": "Agence Make : automatisation de vos processus, audit gratuit",
+  "seoTitle_fr": "Agence Make : vos scénarios conçus, repris et suivis",
   "title_en": "Make automation agency: scenarios for SMEs",
   "description_fr": "Agence d'automatisation Make pour PME : on conçoit, met en production et documente vos scénarios, et on vous dit si n8n convient mieux. Audit gratuit.",
   "description_en": "Make agency for SMBs: we design, ship and document your scenarios, and tell you if n8n suits better. Free 45-minute video audit.",
   "slug": "automatisation-make",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "agence-make",
@@ -17,75 +17,90 @@
   ],
   "sources": [
     {
-      "name": "Make, page tarifs (crédits, offre gratuite, offre Core, agents IA), lue le 6 octobre 2026",
+      "name": "Make, grille des abonnements (lue le 25 décembre 2026)",
       "url": "https://www.make.com/en/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Make, documentation API : structure et zones, lue le 6 octobre 2026",
-      "url": "https://developers.make.com/api-documentation/getting-started/api-structure",
+      "name": "Make, centre d'aide : ce qui consomme un crédit (lu le 25 décembre 2026)",
+      "url": "https://help.make.com/how-features-use-credits",
       "type": "enterprise"
     },
     {
-      "name": "n8n, page tarifs (définition d'une exécution), lue le 6 octobre 2026",
-      "url": "https://n8n.io/pricing/",
+      "name": "Make, centre d'aide : crédits achetés en plus (lu le 25 décembre 2026)",
+      "url": "https://help.make.com/extra-credits",
       "type": "enterprise"
     },
     {
-      "name": "n8n, documentation du nœud Code, lue le 6 octobre 2026",
-      "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.code/",
+      "name": "Make, centre d'aide : réglages d'un scénario et désactivation après erreur (lu le 25 décembre 2026)",
+      "url": "https://help.make.com/scenario-settings",
       "type": "enterprise"
     },
     {
-      "name": "Make, catalogue des applications",
+      "name": "Make, centre d'aide : passages interrompus (lu le 25 décembre 2026)",
+      "url": "https://help.make.com/incomplete-executions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, centre d'aide : gestionnaires d'erreur (lu le 25 décembre 2026)",
+      "url": "https://help.make.com/error-handlers",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, centre d'aide : zone des données, Europe ou États-Unis (lu le 25 décembre 2026)",
+      "url": "https://help.make.com/organizations",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, catalogue des applications (lu le 25 décembre 2026)",
       "url": "https://www.make.com/en/integrations",
       "type": "enterprise"
     },
     {
-      "name": "Make, centre d'aide : routeurs et filtres",
-      "url": "https://help.make.com/router",
+      "name": "n8n, page des tarifs (lue le 25 décembre 2026)",
+      "url": "https://n8n.io/pricing/",
       "type": "enterprise"
     },
     {
-      "name": "Make, centre d'aide : gestionnaires d'erreur",
-      "url": "https://help.make.com/error-handlers",
+      "name": "Zapier, page des tarifs (lue le 25 décembre 2026)",
+      "url": "https://zapier.com/pricing",
       "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
     "serviceType": "Automatisation Make pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Combien coûte une automatisation Make réalisée par Waimia ?",
-      "a": "Nous commençons par un audit gratuit de 45 minutes, puis le projet fait l'objet d'un devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : la tâche prioritaire est cadrée et un premier scénario est prototypé et testé. L'abonnement Make est à votre charge, au coût réel, sans marge ; si vous avez déjà un compte, nous travaillons dessus. Les scénarios vous appartiennent."
+      "q": "Que se passe-t-il quand un scénario Make s'arrête ?",
+      "a": "Avec les réglages d'origine, le passage en cours est perdu, et un scénario lancé par un formulaire se désactive à la première erreur. Nous changeons cela dès la reprise : le passage est mis de côté, une alerte part, et il repart de l'étape en cause. Un module fragile reçoit une sortie de secours : un second essai, ou une valeur par défaut."
     },
     {
-      "q": "Make ou n8n : lequel recommandez-vous ?",
-      "a": "Aucun par principe. Je recommande Make quand votre équipe métier doit lire et modifier les scénarios elle-même et que les volumes restent modérés, n8n quand les workflows sont longs, volumineux ou que les données doivent rester sur votre infrastructure. Les critères détaillés sont dans notre comparatif n8n vs Make."
+      "q": "Make ou n8n : à partir de quand changer ?",
+      "a": "Restez sur Make si vos scénarios sont courts et que votre équipe les ouvre elle-même. Changez pour n8n si les répétitions font grimper les crédits, ou si les données doivent rester sur votre serveur : notre agence n8n prend alors la suite. Rien ne se transfère d'un outil à l'autre : chaque scénario se reconstruit. Notre comparatif Make ou n8n aide à faire le calcul avant."
     },
     {
-      "q": "Nous avons déjà des scénarios Make qui tournent mal. Vous reprenez l'existant ?",
-      "a": "Oui. L'inventaire vient en premier : quels scénarios tournent, lesquels échouent, combien de crédits ils consomment, lesquels n'ont aucune gestion d'erreur. Nous corrigeons d'abord ce qui coûte le plus, nous documentons, et nous vous disons franchement si un scénario gagnerait à être réécrit ailleurs."
+      "q": "Combien de crédits consomme un scénario Make ?",
+      "a": "Un par action, et un par ligne quand une action se répète. Les filtres, les aiguillages et la gestion des erreurs ne comptent pas. Quand l'enveloppe du mois est vide, tout s'arrête, sauf si vous autorisez l'achat automatique, plus cher d'un quart. Le prix de Make se surveille donc scénario par scénario."
     },
     {
-      "q": "Qui est propriétaire des scénarios à la fin de la mission ?",
-      "a": "Vous. Les scénarios sont construits dans votre compte Make si vous en avez un, avec vos connexions ; sinon, vous reprenez le compte et les accès quand vous le demandez. En fin de mission, vous avez la documentation de chaque scénario et une personne formée chez vous, capable de lire l'historique d'exécution et de faire les modifications simples."
+      "q": "Pouvons-nous modifier nos scénarios nous-mêmes ?",
+      "a": "Oui, et c'est une bonne raison de choisir Make, un outil no-code : les modules se relient à la souris. Le compte est au nom de votre entreprise. Après une formation Make, quelqu'un de chez vous change un texte, un horaire ou un filtre sans nous appeler. Une habitude à prendre : l'essai se fait sur une copie."
     },
     {
-      "q": "Où sont hébergées les données qui passent par Make ?",
-      "a": "Make est un service cloud. Sa documentation API liste des zones en Europe (eu1, eu2) et aux États-Unis (us1, us2), et chaque organisation est rattachée à une zone. Nous vérifions la vôtre avant tout branchement et nous réduisons au strict nécessaire les données personnelles qui traversent les scénarios."
+      "q": "Peut-on mettre une IA dans un scénario Make ?",
+      "a": "Oui. Un module appelle une intelligence artificielle, Claude ou ChatGPT par exemple, pour lire un message, le classer ou écrire un brouillon. Le reste du scénario suit des règles fixes. Nous gardons une validation humaine sur tout ce qui part chez un client."
     },
     {
-      "q": "Peut-on mettre de l'IA dans un scénario Make ?",
-      "a": "Oui. Un scénario peut appeler un modèle (Claude ou OpenAI) pour classer, résumer ou rédiger, puis continuer avec le résultat. Make propose aussi des agents IA, avec son propre fournisseur de modèles ou votre clé. Je garde une validation humaine sur tout ce qui part vers un client ou modifie une donnée sensible."
+      "q": "Nos données restent-elles en Europe avec Make ?",
+      "a": "Si vous l'avez choisi au départ. Un compte Make se crée en Europe ou aux États-Unis, et ne change plus de zone ensuite. Nous vérifions la vôtre avant de brancher quoi que ce soit. Make garde aussi une trace des données de chaque passage ; pour des informations sensibles, un réglage l'en empêche."
     },
     {
-      "q": "Agence Make, expert Make ou freelance : que choisir ?",
-      "a": "Un freelance Make convient pour un scénario isolé. Une agence d'automatisation Make cadre aussi le choix de l'outil, documente et forme un référent chez vous. Chez Waimia, la personne qui vous dit si Make convient construit ensuite les scénarios et vous les remet documentés : un seul interlocuteur, du cadrage à la remise."
+      "q": "Freelance ou agence Make : que choisir ?",
+      "a": "Un freelance Make convient pour un scénario isolé, livré une fois. Une agence regarde le compte entier : les crédits, les erreurs, les scénarios qui font deux fois la même chose. Chez Waimia, celui qui vous dit si Make convient construit ensuite vos scénarios : Simon Beros, ingénieur en systèmes IA."
     }
   ],
   "faq_en": [
@@ -128,24 +143,28 @@
         "alt_en": "Illustration: three gears of different sizes turn together; a person oils one with an oil can",
         "side": "right"
       },
-      "kicker_fr": "§ Automatisation Make",
+      "kicker_fr": "Agence Make",
       "kicker_en": "§ Make automation",
       "h1_fr": "Agence d'automatisation Make pour PME",
       "h1_en": "Make automation agency for SMEs",
-      "lede_fr": "Waimia est une agence d'automatisation Make : nous concevons vos scénarios, les mettons en production et les documentons. Si Make ne convient pas, nous vous le disons avant de commencer.",
+      "lede_fr": "Le 22 du mois, vos scénarios Make s'arrêtent : plus de crédits. Lequel a tout consommé ? Nous reprenons votre compte, construisons la suite, et disons quand changer d'outil.",
       "lede_en": "Waimia is a Make automation agency: we design your scenarios, put them into production and document them. If Make is the wrong tool, we say so before we start.",
       "badges": [
         {
-          "label_fr": "Scénarios en production",
-          "label_en": "Scenarios in production"
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
+          "label_en": "Dès {{prix.pilote}} € HT, sur devis"
         },
         {
-          "label_fr": "Gestion des erreurs",
-          "label_en": "Error handling"
+          "label_fr": "Votre compte Make actuel repris",
+          "label_en": "Votre compte Make actuel repris"
         },
         {
-          "label_fr": "Documentation et passation",
-          "label_en": "Documentation and handover"
+          "label_fr": "Crédits suivis chaque mois",
+          "label_en": "Crédits suivis chaque mois"
+        },
+        {
+          "label_fr": "Make ou n8n : nous disons lequel",
+          "label_en": "Make ou n8n : nous disons lequel"
         }
       ],
       "cta_primary": {
@@ -155,9 +174,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Voir les prix",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme",
+        "href": "#prix",
         "variant": "ghost"
       },
       "founder": {
@@ -165,98 +184,100 @@
         "alt_fr": "Photo de Simon Beros",
         "alt_en": "Photo of Simon Beros",
         "name": "Simon",
-        "line_fr": "Je découpe un processus entier en plusieurs scénarios courts : on les lit, on les teste et on les corrige plus facilement.",
+        "line_fr": "Je préfère trois scénarios courts à un seul de quarante modules : ils se lisent, se testent et se réparent.",
         "line_en": "I split a whole process into several short scenarios: they are easier to read, test and fix."
       }
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "0 €",
-          "label_fr": "audit de 45 minutes en visio, avant tout devis",
-          "label_en": "45-minute audit on a call, before any quote",
-          "emphasis": false
+          "value": "Dès {{prix.pilote}} € HT",
+          "emphasis": true,
+          "label_fr": "Un premier scénario en service",
+          "label_en": "Un premier scénario en service"
         },
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif : un premier scénario prototypé et testé",
-          "label_en": "optional 10-hour scoping sprint: a first scenario prototyped and tested",
-          "emphasis": true
+          "value": "Dès 9 $ par mois",
+          "emphasis": false,
+          "label_fr": "Votre abonnement Make, payé en direct",
+          "label_en": "Votre abonnement Make, payé en direct"
         },
         {
-          "value": "Sur devis",
-          "label_fr": "le projet, chiffré après l'audit",
-          "label_en": "the project, priced after the audit",
-          "emphasis": false
+          "value": "25 % plus cher",
+          "emphasis": false,
+          "label_fr": "Un crédit acheté hors abonnement",
+          "label_en": "Un crédit acheté hors abonnement"
         },
         {
-          "value": "À vous",
-          "label_fr": "scénarios, accès et documentation",
-          "label_en": "scenarios, access and documentation",
-          "emphasis": false
+          "value": "Dès {{prix.maintenance.p1}} € HT par mois",
+          "emphasis": false,
+          "label_fr": "Le suivi, sans engagement",
+          "label_en": "Le suivi, sans engagement"
         }
       ]
     },
     {
       "type": "direct-answer",
-      "background": "paper-2",
-      "question_fr": "Agence automatisation Make : que fait-elle, concrètement ?",
-      "question_en": "Make automation agency: what does it actually do?",
-      "term_fr": "Agence Make",
-      "term_en": "Make agency",
-      "answer_fr": "Elle transforme une tâche répétitive en scénario Make fiable : un déclencheur, des modules reliés à vos outils, des filtres, une gestion des erreurs et une alerte quand quelque chose casse. Chez nous, on mesure ce qu'il fait gagner, on le documente et on le confie à une personne de votre équipe.",
-      "answer_en": "It turns a repetitive task into a reliable Make scenario: a trigger, modules connected to your tools, filters, error handling and an alert when something breaks. At Waimia, we measure what it saves, document it and hand it to someone on your team."
+      "background": "paper",
+      "question_fr": "Que fait une agence Make ?",
+      "question_en": "Que fait une agence Make ?",
+      "answer_fr": "Une agence Make conçoit des scénarios : des suites d'étapes qui font passer une information d'un logiciel à l'autre, sans ressaisie. Waimia construit, documente et suit les vôtres, ou reprend un compte existant. Le premier coûte dès {{prix.pilote}} € HT, sur devis. Si vos volumes rendent Make trop cher, nous vous le disons et nous proposons n8n.",
+      "answer_en": "Une agence Make conçoit des scénarios : des suites d'étapes qui font passer une information d'un logiciel à l'autre, sans ressaisie. Waimia construit, documente et suit les vôtres, ou reprend un compte existant. Le premier coûte dès {{prix.pilote}} € HT, sur devis. Si vos volumes rendent Make trop cher, nous vous le disons et nous proposons n8n."
     },
     {
       "type": "deliverables-grid",
       "background": "paper",
       "layout": "rows-divided",
-      "kicker_fr": "§ Livrables",
+      "kicker_fr": "Reprise",
       "kicker_en": "§ Deliverables",
-      "title_fr": "Développement Make : ce que nous livrons",
+      "title_fr": "Reprendre un compte Make qui déborde : d'abord l'inventaire",
       "title_en": "Make development: what is delivered",
-      "lead_fr": "Un scénario qui marche en démonstration ne suffit pas : chacun est testé, documenté, puis remis avec ses accès.",
+      "lead_fr": "Des scénarios se sont empilés, certains échouent, la facture monte. Nous commençons par regarder, pas par ajouter.",
       "lead_en": "A scenario that works in a demo is not enough: each one is tested, documented, then handed over with its access.",
       "items": [
         {
-          "title_fr": "Scénarios en production",
-          "title_en": "Scenarios in production",
-          "body_fr": "Construits avec vos connexions, testés sur des cas réels, puis activés.",
-          "body_en": "Built with your connections, tested on real cases, then switched on."
+          "title_fr": "L'inventaire",
+          "title_en": "L'inventaire",
+          "format_fr": "Liste",
+          "format_en": "Liste",
+          "body_fr": "Chaque scénario, son responsable, sa dernière erreur et ce qu'il consomme. Ceux que plus personne ne réclame s'éteignent d'abord.",
+          "body_en": "Chaque scénario, son responsable, sa dernière erreur et ce qu'il consomme. Ceux que plus personne ne réclame s'éteignent d'abord."
         },
         {
-          "title_fr": "Gestion des erreurs",
-          "title_en": "Error handling",
-          "body_fr": "Un gestionnaire d'erreur sur chaque module susceptible d'échouer, et une alerte vers la personne responsable : un scénario qui casse vous prévient.",
-          "body_en": "An error handler on modules that can fail and an alert to the person in charge. A scenario that breaks tells you."
+          "title_fr": "Les crédits, scénario par scénario",
+          "title_en": "Les crédits, scénario par scénario",
+          "format_fr": "Crédits",
+          "format_en": "Crédits",
+          "body_fr": "Une action répétée sur cent lignes prend cent crédits. Nous regroupons ces lignes en un seul envoi quand votre logiciel l'accepte.",
+          "body_en": "Une action répétée sur cent lignes prend cent crédits. Nous regroupons ces lignes en un seul envoi quand votre logiciel l'accepte."
         },
         {
-          "title_fr": "Suivi de la consommation",
-          "title_en": "Usage tracking",
-          "body_fr": "Les crédits consommés scénario par scénario : vous voyez venir un dépassement et vous savez lequel optimiser.",
-          "body_en": "Credits used per scenario, to see an overrun coming and know which one to optimise."
+          "title_fr": "Les passages interrompus, récupérés",
+          "title_en": "Les passages interrompus, récupérés",
+          "format_fr": "Réglages",
+          "format_en": "Réglages",
+          "body_fr": "D'origine, Make ne garde pas un passage coupé par une erreur : la commande n'arrive jamais. Nous activons la mise de côté, et elle repart.",
+          "body_en": "D'origine, Make ne garde pas un passage coupé par une erreur : la commande n'arrive jamais. Nous activons la mise de côté, et elle repart."
         },
         {
-          "title_fr": "Documentation",
-          "title_en": "Documentation",
-          "body_fr": "Pour chaque scénario : à quoi il sert, ce qui le déclenche, quoi faire s'il échoue.",
-          "body_en": "For each scenario: what it is for, what triggers it, what to do if it fails."
+          "title_fr": "Une alerte à la bonne personne",
+          "title_en": "Une alerte à la bonne personne",
+          "format_fr": "Alerte",
+          "format_en": "Alerte",
+          "body_fr": "Un scénario lancé par un formulaire peut se couper dès sa première erreur. Quelqu'un doit l'apprendre avant vos clients.",
+          "body_en": "Un scénario lancé par un formulaire peut se couper dès sa première erreur. Quelqu'un doit l'apprendre avant vos clients."
         },
         {
-          "title_fr": "Passation",
-          "title_en": "Handover",
-          "body_fr": "Une personne de votre équipe sait lire l'historique d'exécution et faire les modifications simples.",
-          "body_en": "Someone on your team can read the execution history and make simple changes."
-        },
-        {
-          "title_fr": "Mesure avant et après",
-          "title_en": "Before and after measurement",
-          "body_fr": "Le temps passé sur la tâche avant, puis après, d'après vos chiffres et non des moyennes de marché.",
-          "body_en": "Time spent on the task before, and after. On your numbers, not market averages."
+          "title_fr": "Une fiche par scénario",
+          "title_en": "Une fiche par scénario",
+          "format_fr": "Fiche",
+          "format_en": "Fiche",
+          "body_fr": "Ce qui le lance, ce qu'il écrit et où, quoi faire s'il échoue. Une page suffit, à condition qu'elle existe.",
+          "body_en": "Ce qui le lance, ce qu'il écrit et où, quoi faire s'il échoue. Une page suffit, à condition qu'elle existe."
         }
       ]
     },
@@ -265,11 +286,11 @@
       "background": "ink",
       "reveal_mode": "cursor",
       "fig_num": "Fig. 02",
-      "fig_title_fr": "Réalisation",
+      "fig_title_fr": "Cas client",
       "fig_title_en": "Work",
-      "spec_fr": "Cas client publié · la fiche ne nomme pas Make",
+      "spec_fr": "Ce cas montre le résultat ; sa fiche ne cite pas Make",
       "spec_en": "Published client case · the case page does not name Make",
-      "h2_fr": "Le cas publié le plus proche : un abonnement qui tourne sans intervention",
+      "h2_fr": "2 000 membres inscrits, sans une fiche saisie à la main",
       "h2_en": "The closest published case: a subscription that runs without intervention",
       "case_label_fr": "CAS",
       "case_label_en": "CASE",
@@ -279,7 +300,17 @@
       "impact_label_en": "What the case page says",
       "cases": [
         {
-          "ref": "cases/les-carnets-de-montpellier"
+          "client": "Les Carnets de Montpellier",
+          "duration": "6 semaines",
+          "stack": "WordPress, espace membre",
+          "href": "/cas-clients/les-carnets-de-montpellier",
+          "media_src": "/images/cases/les-carnets-de-montpellier/home.webp",
+          "sector_fr": "Patrimoine et média local",
+          "sector_en": "Patrimoine et média local",
+          "media_alt_fr": "Page d'accueil des Carnets de Montpellier",
+          "media_alt_en": "Page d'accueil des Carnets de Montpellier",
+          "impact_fr": "Un lecteur s'inscrit, son accès s'ouvre, personne n'intervient. Les 2 000 membres de ce site d'historien sont entrés ainsi (décembre 2026). Un abonnement payant, livré au départ, fonctionnait de la même façon ; l'auteur l'a fait couper pour tout ouvrir gratuitement.",
+          "impact_en": "Un lecteur s'inscrit, son accès s'ouvre, personne n'intervient. Les 2 000 membres de ce site d'historien sont entrés ainsi (décembre 2026). Un abonnement payant, livré au départ, fonctionnait de la même façon ; l'auteur l'a fait couper pour tout ouvrir gratuitement."
         }
       ],
       "all_label_fr": "Voir toutes les réalisations →",
@@ -287,157 +318,230 @@
       "all_href": "/cas-clients"
     },
     {
-      "type": "editorial-timeline",
-      "background": "paper-3",
-      "orientation": "vertical",
-      "numbered": true,
-      "eyebrow_fr": "§ Méthode et délais",
-      "eyebrow_en": "§ Method and lead times",
-      "title_fr": "Comment se passe une mission Make",
-      "title_en": "How a Make engagement runs",
-      "events": [
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "Exemple",
+      "kicker_en": "Exemple",
+      "h2_fr": "Une commande, six modules, six crédits : comment Make compte",
+      "h2_en": "Une commande, six modules, six crédits : comment Make compte",
+      "intro_fr": "Une relance de devis ou un tableau de bord suivent le même chemin : un départ, des modules, une fin. Voici celui d'une commande de boutique.",
+      "intro_en": "Une relance de devis ou un tableau de bord suivent le même chemin : un départ, des modules, une fin. Voici celui d'une commande de boutique.",
+      "steps": [
         {
-          "num": "01",
-          "title_fr": "Audit gratuit",
-          "title_en": "Free audit",
-          "meta_fr": "45 minutes",
-          "meta_en": "45 minutes",
-          "body_fr": "On liste vos tâches répétitives, on choisit la première à automatiser et on dit si Make convient.",
-          "body_en": "We list your repetitive tasks, pick the first to automate, and tell you whether Make fits."
+          "title_fr": "La commande est payée",
+          "title_en": "La commande est payée",
+          "meta_fr": "1 crédit",
+          "meta_en": "1 crédit",
+          "body_fr": "Votre boutique prévient Make, et le scénario part aussitôt.",
+          "body_en": "Votre boutique prévient Make, et le scénario part aussitôt."
         },
         {
-          "num": "02",
-          "title_fr": "Cadrage",
-          "title_en": "Scoping",
-          "body_fr": "La tâche est décrite pas à pas : déclencheur, règles, exceptions, données qui circulent, personne qui valide.",
-          "body_en": "The task is described step by step: trigger, rules, exceptions, data in transit, who approves.",
-          "meta_fr": "Facultatif · sprint de 10 h",
-          "meta_en": "Optional · 10-hour sprint"
+          "title_fr": "Le client est cherché",
+          "title_en": "Le client est cherché",
+          "meta_fr": "1 crédit",
+          "meta_en": "1 crédit",
+          "body_fr": "Make interroge votre CRM, le fichier de vos clients. Un filtre évite de créer la fiche deux fois : lui ne coûte rien.",
+          "body_en": "Make interroge votre CRM, le fichier de vos clients. Un filtre évite de créer la fiche deux fois : lui ne coûte rien."
         },
         {
-          "num": "03",
-          "title_fr": "Pilote en production",
-          "title_en": "Pilot in production",
-          "body_fr": "Un premier scénario tourne sur de vrais cas, avec sa gestion d'erreur.",
-          "body_en": "A first scenario runs on real cases, with its error handling.",
-          "meta_fr": "Sur de vrais cas",
-          "meta_en": "On real cases"
+          "title_fr": "La facture se crée",
+          "title_en": "La facture se crée",
+          "meta_fr": "1 crédit",
+          "meta_en": "1 crédit",
+          "body_fr": "Elle entre dans votre logiciel de facturation, au bon taux de TVA.",
+          "body_en": "Elle entre dans votre logiciel de facturation, au bon taux de TVA."
         },
         {
-          "num": "04",
-          "title_fr": "Mesure",
-          "title_en": "Measurement",
-          "body_fr": "Le temps passé avant et après est comparé, avec les crédits consommés.",
-          "body_en": "We compare time spent before and after, and the credits used.",
-          "meta_fr": "Avant et après",
-          "meta_en": "Before and after"
+          "title_fr": "L'atelier est prévenu",
+          "title_en": "L'atelier est prévenu",
+          "meta_fr": "1 crédit",
+          "meta_en": "1 crédit",
+          "body_fr": "Un message donne la commande, l'adresse et la date promise.",
+          "body_en": "Un message donne la commande, l'adresse et la date promise."
         },
         {
-          "num": "05",
-          "title_fr": "Passation",
-          "title_en": "Handover",
-          "body_fr": "Documentation, démonstration à votre équipe, puis les tâches suivantes si le pilote a tenu.",
-          "body_en": "Documentation, a walkthrough for your team, then on to the next tasks if the pilot held up.",
-          "meta_fr": "Documentation incluse",
-          "meta_en": "Documentation included"
+          "title_fr": "Le tableau se remplit",
+          "title_en": "Le tableau se remplit",
+          "meta_fr": "1 crédit",
+          "meta_en": "1 crédit",
+          "body_fr": "Une ligne de plus dans la feuille que vous ouvrez le lundi.",
+          "body_en": "Une ligne de plus dans la feuille que vous ouvrez le lundi."
+        },
+        {
+          "title_fr": "Le stock baisse",
+          "title_en": "Le stock baisse",
+          "meta_fr": "1 crédit par article",
+          "meta_en": "1 crédit par article",
+          "body_fr": "Huit articles, huit crédits, plus un pour les séparer. C'est là que la facture grimpe.",
+          "body_en": "Huit articles, huit crédits, plus un pour les séparer. C'est là que la facture grimpe."
         }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "variant": "editorial",
+      "kicker_fr": "Coût de l'outil",
+      "kicker_en": "Coût de l'outil",
+      "heading_fr": "Make est le moins cher, jusqu'à ce que les répétitions s'accumulent",
+      "heading_en": "Make est le moins cher, jusqu'à ce que les répétitions s'accumulent",
+      "caption_fr": "Le scénario ci-dessus, dans les trois outils. À huit articles par commande, Make et n8n se valent autour de 2 000 commandes par mois ; à 10 000, n8n revient nettement moins cher. Prix de décembre 2026, par mois, facturés à l'année, hors taxes.",
+      "caption_en": "Le scénario ci-dessus, dans les trois outils. À huit articles par commande, Make et n8n se valent autour de 2 000 commandes par mois ; à 10 000, n8n revient nettement moins cher. Prix de décembre 2026, par mois, facturés à l'année, hors taxes.",
+      "columns_fr": [
+        "Commandes par mois",
+        "Make",
+        "n8n en ligne",
+        "Zapier"
+      ],
+      "columns_en": [
+        "Commandes par mois",
+        "Make",
+        "n8n en ligne",
+        "Zapier"
+      ],
+      "rows_fr": [
+        [
+          "300, d'un seul article",
+          "9 $ (1 800 crédits)",
+          "20 € (300 exécutions)",
+          "39 $ (1 500 tâches)"
+        ],
+        [
+          "1 500, d'un seul article",
+          "9 $ (9 000 crédits)",
+          "20 € (1 500 exécutions)",
+          "129 $ (7 500 tâches)"
+        ],
+        [
+          "2 400, de huit articles",
+          "29 $ (33 600 crédits)",
+          "20 € (2 400 exécutions)",
+          "289 $ (28 800 tâches)"
+        ],
+        [
+          "10 000, de huit articles",
+          "99 $ (140 000 crédits)",
+          "50 € (10 000 exécutions)",
+          "Plus de 489 $ (120 000 tâches)"
+        ]
+      ],
+      "rows_en": [
+        [
+          "300, d'un seul article",
+          "9 $ (1 800 crédits)",
+          "20 € (300 exécutions)",
+          "39 $ (1 500 tâches)"
+        ],
+        [
+          "1 500, d'un seul article",
+          "9 $ (9 000 crédits)",
+          "20 € (1 500 exécutions)",
+          "129 $ (7 500 tâches)"
+        ],
+        [
+          "2 400, de huit articles",
+          "29 $ (33 600 crédits)",
+          "20 € (2 400 exécutions)",
+          "289 $ (28 800 tâches)"
+        ],
+        [
+          "10 000, de huit articles",
+          "99 $ (140 000 crédits)",
+          "50 € (10 000 exécutions)",
+          "Plus de 489 $ (120 000 tâches)"
+        ]
       ]
     },
     {
       "type": "pricing-cards",
       "background": "paper-2",
-      "kicker_fr": "§ Prix et abonnement Make",
+      "kicker_fr": "Prix",
       "kicker_en": "§ Price and Make subscription",
-      "h2_fr": "Prix d'une prestation Make",
+      "h2_fr": "Un scénario Make coûte dès {{prix.pilote}} € HT, sur devis",
       "h2_en": "Price of a Make engagement",
-      "lede_fr": "L'audit est gratuit. Le projet se chiffre sur devis, validé avant exécution ; si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit d'abord.",
+      "lede_fr": "Le prix suit le nombre de logiciels à relier et d'exceptions à prévoir. Le délai est écrit dans votre devis.",
       "lede_en": "The audit is free. The project is quoted and validated before we run it; if the scope is still unclear, a fixed-price scoping sprint writes it down first.",
       "tiers": [
         {
-          "name_fr": "Audit gratuit",
-          "name_en": "Free audit",
-          "price": "0 €",
-          "period_fr": "45 min · visio",
-          "period_en": "45 min · video call",
+          "name_fr": "Un premier scénario",
+          "name_en": "Un premier scénario",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
           "features_fr": [
-            "Vos tâches répétitives listées, la première à automatiser choisie",
-            "Un avis sur Make : convient-il à votre cas ?",
-            "Vos chantiers cartographiés par écrit et classés",
-            "L'outil que nous recommandons, Make ou n8n"
+            "Construit dans le compte Make de votre entreprise",
+            "Essayé sur vos vraies commandes ou demandes",
+            "Les erreurs rattrapées, une alerte si besoin",
+            "Une personne de chez vous formée à le lire"
           ],
           "features_en": [
-            "Your repetitive tasks listed, the first one to automate picked",
-            "An opinion on Make: does it fit your case?",
-            "Your projects mapped in writing and ranked",
-            "The tool we recommend, Make or n8n"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit",
-            "label_en": "Book the free audit",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
-          "features_fr": [
-            "Cadrage de la tâche prioritaire à automatiser",
-            "Un premier scénario Make conçu, branché à vos outils, prototypé et testé",
-            "Gestion des erreurs et alertes posées sur ce premier scénario",
-            "Un scénario qui fonctionne sur vos cas réels, pas une maquette"
-          ],
-          "features_en": [
-            "Scoping of the priority task to automate",
-            "A first Make scenario designed, wired and in production",
-            "Error handling, alerts and hours saved measured",
-            "A first deliverable that runs, not a mockup"
-          ],
-          "cta": {
-            "label_fr": "Lancer le sprint →",
-            "label_en": "Start the sprint →",
-            "href": "/contact?offer=sprint-cadrage",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Projet sur devis",
-          "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Réalisé par sprints, au prix du devis",
-            "Nouveaux scénarios Make ajoutés et supervisés",
-            "Vous gardez scénarios, accès et documentation"
-          ],
-          "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Run in sprints, at the price on the quote",
-            "New Make scenarios added and supervised",
-            "You keep the scenarios, access and documentation"
+            "Construit dans le compte Make de votre entreprise",
+            "Essayé sur vos vraies commandes ou demandes",
+            "Les erreurs rattrapées, une alerte si besoin",
+            "Une personne de chez vous formée à le lire"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=automatisation-make&intent=suite",
             "variant": "ghost"
-          },
-          "featured": false
+          }
+        },
+        {
+          "name_fr": "Votre abonnement Make",
+          "name_en": "Votre abonnement Make",
+          "price": "Dès 9 $",
+          "period_fr": "par mois, facturé à l'année par Make",
+          "period_en": "par mois, facturé à l'année par Make",
+          "features_fr": [
+            "10 000 crédits par mois",
+            "1 000 crédits par mois dans l'offre gratuite",
+            "Payé par vous, sans marge pour nous"
+          ],
+          "features_en": [
+            "10 000 crédits par mois",
+            "1 000 crédits par mois dans l'offre gratuite",
+            "Payé par vous, sans marge pour nous"
+          ],
+          "cta": {
+            "label_fr": "Lire notre avis sur Make →",
+            "label_en": "Book the free audit",
+            "href": "/blog/make-avis-prix",
+            "variant": "ghost"
+          }
+        },
+        {
+          "name_fr": "Le suivi",
+          "name_en": "Le suivi",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
+          "features_fr": [
+            "Crédits et erreurs contrôlés chaque mois",
+            "Une évolution : {{prix.horaire}} € HT de l'heure",
+            "Sans engagement de durée"
+          ],
+          "features_en": [
+            "Crédits et erreurs contrôlés chaque mois",
+            "Une évolution : {{prix.horaire}} € HT de l'heure",
+            "Sans engagement de durée"
+          ],
+          "cta": {
+            "label_fr": "Voir les forfaits d'entretien →",
+            "label_en": "Start the sprint →",
+            "href": "/services/maintenance-growth",
+            "variant": "primary"
+          }
         }
       ],
-      "footnote_fr": "L'abonnement Make est à votre charge, au coût réel, sans marge : selon sa page tarifs, l'offre gratuite donne 1 000 crédits par mois, l'offre Core est affichée à 9 $ par mois pour 10 000 crédits. Le projet est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Vous repartez avec scénarios, accès et documentation : le prestataire ne garde rien.",
-      "footnote_en": "The Make subscription is at your expense, at actual cost, with no margin: according to its pricing page, the free plan gives 1,000 credits a month, and the Core plan is listed at $9 a month for 10,000 credits. The project is at the price on the quote; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. You leave with the scenarios, access and documentation: the provider keeps nothing."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Personne ne sait encore décrire la tâche ? Un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un premier scénario testé. Il se déduit du projet signé sous 30 jours.",
+      "footnote_en": "The Make subscription is at your expense, at actual cost, with no margin: according to its pricing page, the free plan gives 1,000 credits a month, and the Core plan is listed at $9 a month for 10,000 credits. The project is at the price on the quote; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. You leave with the scenarios, access and documentation: the provider keeps nothing.",
+      "anchor": "prix"
     },
     {
       "type": "logo-marquee",
       "background": "paper",
-      "kicker_fr": "Plus de 3 000 applications annoncées par Make, dont ces outils que vos scénarios peuvent relier",
+      "kicker_fr": "Make relie plus de 3 500 applications, dont celles-ci",
       "kicker_en": "Over 3,000 apps listed by Make, including these tools your scenarios can connect",
       "logos": [
         {
@@ -465,98 +569,63 @@
     {
       "type": "faq-accordion",
       "background": "paper",
-      "h2_fr": "Agence Make : vos questions",
+      "h2_fr": "Arrêts, crédits, IA, données : vos questions sur Make",
       "h2_en": "Make agency: your questions",
       "items": [
         {
-          "q_fr": "Combien coûte une automatisation Make réalisée par Waimia ?",
-          "q_en": "How much does a Make automation built by Waimia cost?",
-          "a_fr": "Nous commençons par un audit gratuit de 45 minutes, puis le projet fait l'objet d'un devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : la tâche prioritaire est cadrée et un premier scénario est prototypé et testé. L'abonnement Make est à votre charge, au coût réel, sans marge ; si vous avez déjà un compte, nous travaillons dessus. Les scénarios vous appartiennent.",
-          "a_en": "We start with a free 45-minute audit, then the project is quoted, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: the priority task is scoped and a first scenario prototyped and tested. The Make subscription is at your expense, at actual cost, with no margin; if you already have an account, we work on it. The scenarios belong to you."
+          "q_fr": "Que se passe-t-il quand un scénario Make s'arrête ?",
+          "q_en": "Que se passe-t-il quand un scénario Make s'arrête ?",
+          "a_fr": "Avec les réglages d'origine, le passage en cours est perdu, et un scénario lancé par un formulaire se désactive à la première erreur. Nous changeons cela dès la reprise : le passage est mis de côté, une alerte part, et il repart de l'étape en cause. Un module fragile reçoit une sortie de secours : un second essai, ou une valeur par défaut.",
+          "a_en": "Avec les réglages d'origine, le passage en cours est perdu, et un scénario lancé par un formulaire se désactive à la première erreur. Nous changeons cela dès la reprise : le passage est mis de côté, une alerte part, et il repart de l'étape en cause. Un module fragile reçoit une sortie de secours : un second essai, ou une valeur par défaut."
         },
         {
-          "q_fr": "Make ou n8n : lequel recommandez-vous ?",
-          "q_en": "Make or n8n: which one do you recommend?",
-          "a_fr": "Aucun par principe. Je recommande Make quand votre équipe métier doit lire et modifier les scénarios elle-même et que les volumes restent modérés, n8n quand les workflows sont longs, volumineux ou que les données doivent rester sur votre infrastructure. Les critères détaillés sont dans notre comparatif n8n vs Make.",
-          "a_en": "Neither by default. Make when your business team must read and edit scenarios itself and volumes stay moderate. n8n when workflows are long, high-volume, or data must stay on your infrastructure. The detailed criteria are in our n8n vs Make comparison."
+          "q_fr": "Make ou n8n : à partir de quand changer ?",
+          "q_en": "Make ou n8n : à partir de quand changer ?",
+          "a_fr": "Restez sur Make si vos scénarios sont courts et que votre équipe les ouvre elle-même. Changez pour n8n si les répétitions font grimper les crédits, ou si les données doivent rester sur votre serveur : notre <a href=\"/services/automatisation-n8n\">agence n8n</a> prend alors la suite. Rien ne se transfère d'un outil à l'autre : chaque scénario se reconstruit. Notre comparatif <a href=\"/ressources/comparatifs/n8n-vs-make\">Make ou n8n</a> aide à faire le calcul avant.",
+          "a_en": "Restez sur Make si vos scénarios sont courts et que votre équipe les ouvre elle-même. Changez pour n8n si les répétitions font grimper les crédits, ou si les données doivent rester sur votre serveur : notre <a href=\"/services/automatisation-n8n\">agence n8n</a> prend alors la suite. Rien ne se transfère d'un outil à l'autre : chaque scénario se reconstruit. Notre comparatif <a href=\"/ressources/comparatifs/n8n-vs-make\">Make ou n8n</a> aide à faire le calcul avant."
         },
         {
-          "q_fr": "Nous avons déjà des scénarios Make qui tournent mal. Vous reprenez l'existant ?",
-          "q_en": "We already have Make scenarios that run badly. Do you take over existing work?",
-          "a_fr": "Oui. L'inventaire vient en premier : quels scénarios tournent, lesquels échouent, combien de crédits ils consomment, lesquels n'ont aucune gestion d'erreur. Nous corrigeons d'abord ce qui coûte le plus, nous documentons, et nous vous disons franchement si un scénario gagnerait à être réécrit ailleurs.",
-          "a_en": "Yes. We start with an inventory: which scenarios run, which fail, how many credits they burn, which have no error handling. We fix what costs the most first, document it, and tell you plainly if a scenario would be better rewritten elsewhere."
+          "q_fr": "Combien de crédits consomme un scénario Make ?",
+          "q_en": "Combien de crédits consomme un scénario Make ?",
+          "a_fr": "Un par action, et un par ligne quand une action se répète. Les filtres, les aiguillages et la gestion des erreurs ne comptent pas. Quand l'enveloppe du mois est vide, tout s'arrête, sauf si vous autorisez l'achat automatique, plus cher d'un quart. Le <a href=\"/blog/make-avis-prix\">prix de Make</a> se surveille donc scénario par scénario.",
+          "a_en": "Un par action, et un par ligne quand une action se répète. Les filtres, les aiguillages et la gestion des erreurs ne comptent pas. Quand l'enveloppe du mois est vide, tout s'arrête, sauf si vous autorisez l'achat automatique, plus cher d'un quart. Le <a href=\"/blog/make-avis-prix\">prix de Make</a> se surveille donc scénario par scénario."
         },
         {
-          "q_fr": "Qui est propriétaire des scénarios à la fin de la mission ?",
-          "q_en": "Who owns the scenarios at the end of the engagement?",
-          "a_fr": "Vous. Les scénarios sont construits dans votre compte Make si vous en avez un, avec vos connexions ; sinon, vous reprenez le compte et les accès quand vous le demandez. En fin de mission, vous avez la documentation de chaque scénario et une personne formée chez vous, capable de lire l'historique d'exécution et de faire les modifications simples.",
-          "a_en": "You do. Scenarios are built in your Make account if you have one, with your connections; otherwise, you take over the account and the access whenever you ask. At the end you have documentation for each scenario and a person trained on your side to read the execution history and make simple changes."
+          "q_fr": "Pouvons-nous modifier nos scénarios nous-mêmes ?",
+          "q_en": "Pouvons-nous modifier nos scénarios nous-mêmes ?",
+          "a_fr": "Oui, et c'est une bonne raison de choisir Make, un outil no-code : les modules se relient à la souris. Le compte est au nom de votre entreprise. Après une <a href=\"/formations/make\">formation Make</a>, quelqu'un de chez vous change un texte, un horaire ou un filtre sans nous appeler. Une habitude à prendre : l'essai se fait sur une copie.",
+          "a_en": "Oui, et c'est une bonne raison de choisir Make, un outil no-code : les modules se relient à la souris. Le compte est au nom de votre entreprise. Après une <a href=\"/formations/make\">formation Make</a>, quelqu'un de chez vous change un texte, un horaire ou un filtre sans nous appeler. Une habitude à prendre : l'essai se fait sur une copie."
         },
         {
-          "q_fr": "Où sont hébergées les données qui passent par Make ?",
-          "q_en": "Where is the data that goes through Make hosted?",
-          "a_fr": "Make est un service cloud. Sa documentation API liste des zones en Europe (eu1, eu2) et aux États-Unis (us1, us2), et chaque organisation est rattachée à une zone. Nous vérifions la vôtre avant tout branchement et nous réduisons au strict nécessaire les données personnelles qui traversent les scénarios.",
-          "a_en": "Make is a cloud service. Its API documentation lists zones in Europe (eu1, eu2) and the United States (us1, us2), and each organization belongs to one zone. We check yours before connecting anything and keep the personal data flowing through scenarios to the strict minimum."
+          "q_fr": "Peut-on mettre une IA dans un scénario Make ?",
+          "q_en": "Peut-on mettre une IA dans un scénario Make ?",
+          "a_fr": "Oui. Un module appelle une intelligence artificielle, Claude ou ChatGPT par exemple, pour lire un message, le classer ou écrire un brouillon. Le reste du scénario suit des règles fixes. Nous gardons une validation humaine sur tout ce qui part chez un client.",
+          "a_en": "Oui. Un module appelle une intelligence artificielle, Claude ou ChatGPT par exemple, pour lire un message, le classer ou écrire un brouillon. Le reste du scénario suit des règles fixes. Nous gardons une validation humaine sur tout ce qui part chez un client."
         },
         {
-          "q_fr": "Peut-on mettre de l'IA dans un scénario Make ?",
-          "q_en": "Can you put AI inside a Make scenario?",
-          "a_fr": "Oui. Un scénario peut appeler un modèle (Claude ou OpenAI) pour classer, résumer ou rédiger, puis continuer avec le résultat. Make propose aussi des agents IA, avec son propre fournisseur de modèles ou votre clé. Je garde une validation humaine sur tout ce qui part vers un client ou modifie une donnée sensible.",
-          "a_en": "Yes. A scenario can call a model (Claude or OpenAI) to classify, summarise or draft, then carry on with the result. Make also offers AI agents, using its own model provider or your key. We keep human approval on anything sent to a customer or changing sensitive data."
+          "q_fr": "Nos données restent-elles en Europe avec Make ?",
+          "q_en": "Nos données restent-elles en Europe avec Make ?",
+          "a_fr": "Si vous l'avez choisi au départ. Un compte Make se crée en Europe ou aux États-Unis, et ne change plus de zone ensuite. Nous vérifions la vôtre avant de brancher quoi que ce soit. Make garde aussi une trace des données de chaque passage ; pour des informations sensibles, un réglage l'en empêche.",
+          "a_en": "Si vous l'avez choisi au départ. Un compte Make se crée en Europe ou aux États-Unis, et ne change plus de zone ensuite. Nous vérifions la vôtre avant de brancher quoi que ce soit. Make garde aussi une trace des données de chaque passage ; pour des informations sensibles, un réglage l'en empêche."
         },
         {
-          "q_fr": "Agence Make, expert Make ou freelance : que choisir ?",
-          "q_en": "Make agency, Make expert or freelancer: which one?",
-          "a_fr": "Un freelance Make convient pour un scénario isolé. Une agence d'automatisation Make cadre aussi le choix de l'outil, documente et forme un référent chez vous. Chez Waimia, la personne qui vous dit si Make convient construit ensuite les scénarios et vous les remet documentés : un seul interlocuteur, du cadrage à la remise.",
-          "a_en": "A Make freelancer suits one isolated scenario. A Make automation agency also scopes the choice of tool, documents the work and trains an owner on your side. At Waimia, the person who tells you whether Make fits then builds the scenarios and hands them over with their documentation: one contact, from scoping to handover."
+          "q_fr": "Freelance ou agence Make : que choisir ?",
+          "q_en": "Freelance ou agence Make : que choisir ?",
+          "a_fr": "Un freelance Make convient pour un scénario isolé, livré une fois. Une agence regarde le compte entier : les crédits, les erreurs, les scénarios qui font deux fois la même chose. Chez Waimia, celui qui vous dit si Make convient construit ensuite vos scénarios : Simon Beros, ingénieur en systèmes IA.",
+          "a_en": "Un freelance Make convient pour un scénario isolé, livré une fois. Une agence regarde le compte entier : les crédits, les erreurs, les scénarios qui font deux fois la même chose. Chez Waimia, celui qui vous dit si Make convient construit ensuite vos scénarios : Simon Beros, ingénieur en systèmes IA."
         }
       ],
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions"
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper-2",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Go further",
-      "cards": [
-        {
-          "kicker_fr": "Comparatif",
-          "kicker_en": "Comparison",
-          "title_fr": "n8n vs Make : lequel choisir",
-          "title_en": "n8n vs Make: which to choose",
-          "lead_fr": "Un tableau de critères et un verdict par situation.",
-          "lead_en": "Criteria table and a verdict per situation.",
-          "href": "/ressources/comparatifs/n8n-vs-make"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agence n8n",
-          "title_en": "n8n agency",
-          "lead_fr": "Quand le workflow devient long, volumineux ou doit rester chez vous.",
-          "lead_en": "When the workflow gets long, high-volume or must stay on your side.",
-          "href": "/services/automatisation-n8n"
-        },
-        {
-          "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation Make",
-          "title_en": "Make training",
-          "lead_fr": "Rendre votre équipe autonome sur ses propres scénarios.",
-          "lead_en": "Make your team autonomous on its own scenarios.",
-          "href": "/formations/make"
-        }
-      ]
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes"
     },
     {
       "type": "cta-final",
       "background": "ink",
-      "h2_fr": "Commencez par la tâche qui vous coûte le plus d'heures.",
+      "h2_fr": "Combien de vos scénarios servent encore ?",
       "h2_en": "Start with the task that costs you the most hours.",
-      "body_fr": "L'audit dure 45 minutes et ne coûte rien. Vous recevez sous trois jours ouvrés vos tâches cartographiées par écrit, un ou deux chantiers classés et l'outil recommandé, Make ou n8n.",
+      "body_fr": "Gardez Make ouvert pendant l'appel. Les crédits et les erreurs diront s'il faut réparer, regrouper ou changer d'outil.",
       "body_en": "The audit takes 45 minutes and costs nothing. Within three business days, you receive your tasks mapped in writing, one or two ranked projects and the recommended tool, Make or n8n.",
-      "reassurance_fr": "45 minutes en visio, sans engagement, cartographie écrite, que nous travaillions ensemble ou non.",
+      "reassurance_fr": "45 minutes en visio, gratuites, avec Simon. Vous recevez sous trois jours ouvrés une cartographie écrite.",
       "reassurance_en": "45 minutes by video call, no commitment, a written map, whether we work together or not.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit",
@@ -565,9 +634,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Guide Make : crédits, erreurs et cas où Make ne convient pas",
+        "label_fr": "Notre agence d'automatisation IA",
         "label_en": "Make guide: credits, errors and when Make is not the right fit",
-        "href": "/ressources/guides/tutoriel-make-tri-emails-claude#avant-de-choisir-make",
+        "href": "/services/systemes-operationnels-ia",
         "variant": "ghost"
       }
     }

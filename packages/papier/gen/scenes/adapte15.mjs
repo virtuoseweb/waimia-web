@@ -56,7 +56,7 @@ export function perdus(M, sections, sauf = [], ids = {}) {
 }
 
 export async function page(modele, version, o = {}) {
-  const M = (await import(`../../textes/${modele}.mjs`)).default, F = PAGES[modele], { ancres, chez, ...mod } = adapte(M, modele);
+  const M = (await import(`../../textes/${o.texte || modele}.mjs`)).default, F = PAGES[modele], { ancres, chez, ...mod } = adapte(M, modele);
   const R = monte(mod, { ouvre: o.ouvre || Object.assign((m) => ouverturePapier(F.papier ? { ...m, papier: F.papier } : m), { h: ouverturePapier.h }), ...(o.propres ? { propres: o.propres } : {}), ...(o.place ? { place: o.place } : {}), photo: PHOTO, avatar: AVATAR, filArbre: M.sections[0].fil || null });
   if (o.finir) o.finir(R.sections, { M, mod });
   for (const [id, a] of ancres) { const k = Object.keys(R.sections).find((x) => new RegExp(`<section[^>]*\\bid="${id}"`).test(R.sections[x])); if (!k) throw new Error(`ancre ${a} : section ${id} introuvable`); R.sections[k] = R.sections[k].replace(new RegExp(`(<section[^>]*\\bid="${id}"[^>]*>)`), `$1<span id="${a}" class="mo-anc"></span>`); }

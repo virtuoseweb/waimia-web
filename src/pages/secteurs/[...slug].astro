@@ -8,7 +8,8 @@ import { type CollectionEntry } from 'astro:content';
 import { getLiveCollection } from '../../lib/live-collection';
 import Papier from '../../layouts/Papier.astro';
 import { pagePapier } from '../../lib/papier';
-import { buildArticle } from '../../lib/seo/schema-builder';
+import { prixDentree } from '../../lib/papier-montre';
+import { buildService } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -25,26 +26,21 @@ type Props = { entry: CollectionEntry<'secteurs'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
 const slug = d.slug ?? entry.id;
-
-const siteUrl = SITE.url;
-const sectorLd = buildArticle({
-  headline: d.title_fr,
-  description: d.description_fr,
-  datePublished: new Date(d.publishedAt).toISOString().slice(0, 10),
-  dateModified: d.updatedAt ? new Date(d.updatedAt).toISOString().slice(0, 10) : undefined,
-  publisher: {
-    '@type': 'Organization',
-    '@id': `${siteUrl}/#organization`,
-    name: SITE.name,
-    logo: { '@type': 'ImageObject', url: `${siteUrl}/favicon-256.png` },
-  },
-  mainEntityOfPage: `${siteUrl}/secteurs/${slug}`,
-});
+const nom = d.title_fr.split(/\s*:\s*/)[0].trim();
 
 const { page, jsonLd } = await pagePapier('secteurs', slug);
+// La page vend une prestation à un métier : un `Service`, au prix d'entrée qu'elle affiche. Son fil d'Ariane et ses questions sont dans `jsonLd`.
+const sectorLd = buildService({
+  name: nom,
+  description: d.description_fr,
+  url: `${SITE.url}/secteurs/${slug}`,
+  serviceType: d.seo?.serviceType,
+  audience: d.icp_fr,
+  priceMin: prixDentree(page),
+});
 ---
 <Papier
-  title={d.seoTitle_fr ?? `${d.title_fr.split(/\s*:\s*/)[0].trim()} · Waimia`}
+  title={d.seoTitle_fr ?? `${nom} · Waimia`}
   description={d.description_fr}
   jsonLd={[sectorLd, ...jsonLd]}
   noindex={d.seo?.noindex}

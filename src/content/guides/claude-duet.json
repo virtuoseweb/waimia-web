@@ -8,7 +8,7 @@
   "description_en": "Claude Duet, Anthropic's proactive agent launched on 21 October 2026: features, price, access from France, security and SMB uses.",
   "slug": "claude-duet",
   "publishedAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -25,7 +25,7 @@
   },
   "sources": [
     {
-      "name": "Anthropic, « Work has a new rhythm with Claude Duet » (10 décembre 2026), lu le 11 décembre 2026",
+      "name": "Anthropic, « Work has a new rhythm with Claude Duet » (10 décembre 2026), lu le 25 décembre 2026",
       "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "type": "enterprise"
     },
@@ -35,13 +35,33 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, « Claude Duet safety, privacy, and security » (23 octobre 2026, mis à jour le 10 décembre 2026), lu le 23 décembre 2026",
+      "name": "Anthropic, « Claude Duet safety, privacy, and security » (23 octobre 2026, mis à jour le 10 décembre 2026), lu le 25 décembre 2026",
       "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre d'aide, « Get started with Claude Duet » (accès, pays, limites d'usage), lu le 23 décembre 2026",
+      "name": "Anthropic, centre d'aide, « Get started with Claude Duet » (accès, pays, limites, quota), lu le 25 décembre 2026",
       "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, journal de Claude, choix du modèle et de l'effort dans Claude Duet (21 décembre 2026), lu le 25 décembre 2026",
+      "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre de confidentialité : contenu d'un export de données, lu le 25 décembre 2026",
+      "url": "https://privacy.claude.com/en/articles/9450526-export-your-claude-data",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre de confidentialité : lieu de stockage des données, offres professionnelles, lu le 25 décembre 2026",
+      "url": "https://privacy.claude.com/en/articles/7996890",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, conditions grand public pour l'Europe, clause « Non-commercial use only », lues le 25 décembre 2026",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
       "type": "enterprise"
     },
     {
@@ -56,17 +76,6 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, nouveautés de Claude Managed Agents : déploiements planifiés et coffres (9 juin 2026), lues le 15 octobre 2026",
-      "url": "https://claude.com/blog/whats-new-in-claude-managed-agents",
-      "type": "enterprise",
-      "publishedAt": "2026-06-09"
-    },
-    {
-      "name": "Anthropic, centre de confidentialité : localisation des données des applications Claude, lu le 5 octobre 2026",
-      "url": "https://privacy.claude.com/en/articles/7996890",
-      "type": "enterprise"
-    },
-    {
       "name": "CNIL, questions-réponses sur l'utilisation d'un système d'IA générative (18 juillet 2024), relevé le 15 octobre 2026",
       "url": "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
       "type": "state",
@@ -76,45 +85,36 @@
       "name": "CNIL, analyse d'impact relative à la protection des données (AIPD), lue le 6 octobre 2026",
       "url": "https://www.cnil.fr/fr/RGPD-analyse-impact-protection-des-donnees-aipd",
       "type": "state"
-    },
-    {
-      "name": "Commission européenne, cadre réglementaire de l'IA (AI Act)",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "type": "state"
     }
   ],
   "faq_fr": [
     {
-      "q": "Qu'est-ce que Claude Duet ?",
-      "a": "Claude Duet est l'application d'Anthropic dans laquelle Claude fait office d'agent proactif : il repère ce qui demande votre attention, exécute les tâches confiées, poursuit son travail quand vous êtes parti et vous demande votre accord avant d'agir en votre nom. Sorti le 21 octobre 2026 sous forme d'aperçu de recherche, et de cet aperçu le 10 décembre 2026, il vise ceux qui jonglent avec trop de sujets : professionnels et petits entrepreneurs."
+      "q": "Quand Claude Duet est-il sorti ?",
+      "a": "Anthropic l'a lancé le 21 octobre 2026 en aperçu de recherche, sur liste d'attente. Il en est sorti le 10 décembre, ouvert sans attente dans plus de 150 pays, avec l'offre Team et la vue sur son navigateur. Depuis le 21 décembre, on choisit aussi son modèle."
     },
     {
       "q": "Combien coûte Claude Duet ?",
-      "a": "Il n'y a pas de supplément : Duet est inclus dans Pro, Max, Ultra et Team, sur le même quota que le reste de Claude. Ce quota se vide plus vite avec la surveillance de fond et les grosses tâches, au point qu'une journée chargée peut manquer à vos autres usages. Les prix des offres sont dans notre guide des fonctionnalités, offres et prix de Claude."
-    },
-    {
-      "q": "Claude Duet est-il disponible en France ?",
-      "a": "Non, pas encore. Depuis le 10 décembre 2026, Duet est ouvert sans liste d'attente dans plus de 150 pays, sauf l'Espace économique européen, le Royaume-Uni et la Suisse. Anthropic dit travailler à l'y ouvrir, sans donner de date. Depuis la France, vous pouvez rejoindre la liste d'attente ; rédigez dès maintenant la règle d'usage d'un agent qui agit à votre place."
+      "a": "Rien de plus que l'abonnement : il est compris dans Pro, Max, Ultra et Team. Il partage en revanche le quota du reste de Claude, et son travail de fond le vide plus vite. Une journée chargée peut donc manquer à vos autres usages."
     },
     {
       "q": "Claude Duet est-il disponible sur Team ou Enterprise ?",
-      "a": "Sur Team, oui depuis le 10 décembre 2026, hors Espace économique européen, Royaume-Uni et Suisse. Sur Enterprise, seulement en bêta privée, sur demande à l'équipe de compte d'Anthropic ou par son formulaire commercial. En France, pour un agent partagé, administré et journalisé, une équipe utilise aujourd'hui Claude et ses tâches planifiées, Claude Managed Agents ou un agent construit sur mesure."
+      "a": "Sur Team, oui, dans les pays ouverts : il est allumé par défaut dans la plupart des organisations, et le propriétaire peut le couper. Sur Enterprise, il faut demander une bêta privée. En France, aucune des deux offres n'y donne accès."
     },
     {
       "q": "Quelle différence entre Claude Duet et Claude Cowork ?",
-      "a": "Cowork, aujourd'hui fondu dans Claude, exécute une tâche que vous lui donnez, dans vos fichiers et vos outils. Duet prend l'initiative : il surveille vos applications dans la journée, ne vous écrit que si c'est utile et travaille sur sa propre machine virtuelle, ordinateur et téléphone éteints. C'est aussi une application séparée de celle de Claude, ouverte à Pro, Max, Ultra et Team, hors Espace économique européen, Royaume-Uni et Suisse."
+      "a": "Cowork, aujourd'hui fondu dans Claude, exécute une tâche que vous lui donnez. Duet prend l'initiative : il surveille vos applications, vous écrit quand un sujet compte et avance pendant votre absence. C'est aussi une application à part, qui n'est pas ouverte en France, alors que les tâches de Claude le sont."
     },
     {
       "q": "Claude Duet peut-il envoyer un e-mail ou payer sans mon accord ?",
-      "a": "Pour un paiement, non : il est conçu pour vous consulter à chaque fois. Avant un envoi sensible ou une suppression aussi, il affiche l'action, sa destination et son contenu, puis attend votre accord ; mais vous pouvez autoriser certaines étapes d'avance, et une tâche planifiée ne demande pas toujours. Négocier des titres ou déplacer de l'argent entre vos comptes lui reste interdit, même approuvé. Il ne transmet ni numéro de carte ni pièce d'identité, et chaque application connectée se débranche à tout moment."
+      "a": "Payer, non : il est conçu pour demander à chaque fois. Avant un envoi sensible ou une suppression, il montre l'action et attend votre accord, sauf étape autorisée d'avance ; une tâche planifiée ne demande pas toujours. Virer de l'argent entre vos comptes lui reste interdit, même avec votre accord."
     },
     {
       "q": "Claude Duet est-il compatible avec le RGPD ?",
-      "a": "On ne peut pas l'affirmer. Les pages d'Anthropic détaillent la sécurité de Duet, mais pas le pays de stockage, ni un accord de traitement propre à Duet, ni l'Europe. Un agent branché sur votre messagerie et votre CRM manipule des données de clients et de salariés : registre, base légale, durée de conservation et analyse d'impact éventuelle passent avant le branchement. Les huit questions à poser à Anthropic sont dans notre article sur Duet en France."
+      "a": "On ne peut pas l'affirmer aujourd'hui. Les pages d'Anthropic décrivent sa sécurité. Elles ne disent ni où ses données sont stockées, ni quel contrat les couvre. Sans ces deux réponses, la ligne de votre registre reste vide. Les huit questions plus haut servent à les obtenir."
     },
     {
-      "q": "Claude Duet : que valent les premiers avis ?",
-      "a": "Les retours disponibles viennent de l'annonce d'Anthropic : des salariés de l'éditeur et trois petits entrepreneurs, dont l'une dit avoir été alertée d'un conflit entre un appel et un vol. C'est un récit d'éditeur, pas une mesure. Faites votre propre essai : 30 jours, un périmètre étroit, un journal des actions."
+      "q": "Peut-on l'utiliser depuis la France avec un abonnement payé ailleurs ?",
+      "a": "Techniquement, c'est le pays de facturation qui décide. Je déconseille le détour. Un compte personnel ouvert à l'étranger n'a pas été signé par l'entreprise, et il ferait passer les données de vos clients par un service que son éditeur n'ouvre pas en Europe."
     }
   ],
   "faq_en": [
@@ -159,16 +159,24 @@
       "kicker_en": "§ Guide · Claude Duet",
       "h1_fr": "Claude Duet : <i class=\"acc\">l'agent proactif</i> d'Anthropic",
       "h1_en": "Claude Duet: <i class=\"acc\">Anthropic's proactive agent</i>",
-      "lede_fr": "Claude Duet est l'application d'Anthropic où Claude prend l'initiative : il surveille vos outils, vous écrit quand un sujet compte, avance seul sur les tâches confiées et demande votre accord avant d'agir en votre nom. Lancé le 21 octobre 2026, il est sorti de l'aperçu le 10 décembre 2026 et s'ouvre sans liste d'attente à Pro, Max, Ultra et Team dans plus de 150 pays, mais pas en France ni ailleurs dans l'Espace économique européen. Pour une PME française, c'est un signal à suivre, pas un outil à déployer.",
+      "lede_fr": "Claude Duet est l'agent d'Anthropic qui prend l'initiative : il surveille vos applications, avance seul sur ce que vous lui confiez et demande votre accord avant les gestes importants. Il n'est pas encore ouvert en France. D'ici là, d'autres outils font déjà une partie de ce travail.",
       "lede_en": "Claude Duet is Anthropic's new app in which Claude no longer just answers: it watches your tools, tells you when something matters, moves forward on its own with the tasks you hand over and asks for your approval before acting on your behalf. Launched on 21 October 2026, it has been out of preview since 10 December 2026, open with no waitlist to Pro, Max, Ultra and Team in more than 150 countries, but not in France or elsewhere in the European Economic Area. This guide covers what it does, what it costs, what is still unknown and what to do in the meantime.",
       "badges": [
         {
-          "label_fr": "Faits tirés des pages d'Anthropic",
-          "label_en": "Anthropic source read first-hand"
+          "label_fr": "En France : pas encore, et sans date",
+          "label_en": "En France : pas encore, et sans date"
         },
         {
-          "label_fr": "Avis pour une PME",
-          "label_en": "SMB recommendations"
+          "label_fr": "Le prix : compris dans l'abonnement",
+          "label_en": "Le prix : compris dans l'abonnement"
+        },
+        {
+          "label_fr": "RGPD : huit questions à poser",
+          "label_en": "RGPD : huit questions à poser"
+        },
+        {
+          "label_fr": "Quatre voies déjà ouvertes",
+          "label_en": "Quatre voies déjà ouvertes"
         }
       ],
       "cta_primary": {
@@ -195,11 +203,11 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "24 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -208,7 +216,7 @@
       "question_en": "What is Claude Duet?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Claude Duet est une application d'Anthropic, lancée le 21 octobre 2026 en aperçu de recherche, où Claude joue un agent proactif : récapitulatif chaque matin, surveillance de vos applications, tâches menées sur sa propre machine virtuelle. Il est conçu pour demander votre accord avant une action importante, comme envoyer un message sensible, payer ou supprimer. Sorti de l'aperçu le 10 décembre 2026, il est ouvert sans liste d'attente aux abonnés Pro, Max, Ultra et Team dans plus de 150 pays, mais pas dans l'Espace économique européen, au Royaume-Uni ni en Suisse ; Enterprise passe par une bêta privée.",
+      "answer_fr": "Claude Duet est l'agent d'Anthropic qui travaille en continu : il suit vos messages et vos applications, et prépare la suite sans attendre de demande. Il n'est pas ouvert en France au 25 décembre 2026. Pour une tâche décrite d'avance, Claude suffit ; pour un suivi permanent, un agent sur mesure ou ChatGPT dots existent déjà.",
       "answer_en": "Claude Duet is an Anthropic app, launched on 21 October 2026 as a research preview, in which Claude acts as a proactive agent: daily recap, monitoring of your apps, tasks run on its own virtual machine. It is designed to ask for your approval before an important action, such as sending a sensitive message, paying or deleting. Out of preview since 10 December 2026, it is open with no waitlist to Pro, Max, Ultra and Team in more than 150 countries, but not in the EEA, the UK or Switzerland; Enterprise goes through a private beta."
     },
     {
@@ -222,36 +230,43 @@
       "title_en": "Six markers before you sign up",
       "metrics": [
         {
-          "value": "21/10/2026",
-          "label_fr": "Lancement de Duet, en aperçu de recherche",
-          "label_en": "Duet launch, as a research preview"
+          "value": "153 pays",
+          "label_fr": "Où Duet est ouvert, sans liste d'attente ; la France n'en fait pas partie",
+          "label_en": "Où Duet est ouvert, sans liste d'attente ; la France n'en fait pas partie"
         },
         {
-          "value": "Pro, Max, Ultra, Team",
-          "label_fr": "Abonnements qui incluent Duet, sans supplément",
-          "label_en": "Plans that include Duet, with no announced extra charge"
+          "value": "0 $ de plus",
+          "label_fr": "Compris dans Pro, Max, Ultra et Team, sur le même quota que le reste de Claude",
+          "label_en": "Compris dans Pro, Max, Ultra et Team, sur le même quota que le reste de Claude"
         },
         {
-          "value": "150+",
-          "label_fr": "Pays ouverts sans liste d'attente depuis le 10 décembre 2026, hors Espace économique européen, Royaume-Uni et Suisse",
-          "label_en": "Countries open with no waitlist since 10 December 2026, except the EEA, the UK and Switzerland"
-        },
-        {
-          "value": "Opus",
-          "label_fr": "Modèle par défaut ; vous pouvez en choisir un autre depuis le 21 décembre 2026",
-          "label_en": "Default model; you can pick another one since 21 December 2026"
+          "value": "10/12/2026",
+          "label_fr": "Sortie de l'aperçu de recherche, sept semaines après le lancement du 21 octobre",
+          "label_en": "Sortie de l'aperçu de recherche, sept semaines après le lancement du 21 octobre"
         },
         {
           "value": "15 000+",
           "label_fr": "Connecteurs et plug-ins utilisables, selon Anthropic",
-          "label_en": "Connectors and plug-ins available, per Anthropic"
+          "label_en": "Connecteurs et plug-ins utilisables, selon Anthropic"
+        },
+        {
+          "value": "Opus",
+          "label_fr": "Modèle par défaut ; vous pouvez en choisir un autre depuis le 21 décembre 2026",
+          "label_en": "Modèle par défaut ; vous pouvez en choisir un autre depuis le 21 décembre 2026"
         },
         {
           "value": "Bêta privée",
-          "label_fr": "Duet sur Enterprise, sur demande ; Team inclus depuis le 10 décembre 2026",
-          "label_en": "Duet on Enterprise, on request; Team included since 10 December 2026"
+          "label_fr": "Sur Enterprise, à demander à Anthropic",
+          "label_en": "Sur Enterprise, à demander à Anthropic"
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"duet-france\">Claude Duet en France : pas encore ouvert, sans date annoncée</h2>\n<p>Duet est ouvert dans 153 pays, mais ni dans l'Espace économique européen, ni au Royaume-Uni, ni en Suisse. Anthropic dit y travailler, sans donner de date (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" target=\"_blank\" rel=\"noopener noreferrer\">aide d'Anthropic</a>). C'est le pays de facturation de l'abonnement qui compte : avec un compte payé en France, il vous reste la liste d'attente.</p>\n<p>Inscrivez-vous si le sujet vous intéresse, et ne bloquez aucun projet dessus. Là où Duet est ouvert, il ne coûte rien de plus que l'abonnement ; <a href=\"/ressources/guides/claude-fonctionnalites-pme\">les offres et les prix de Claude</a> donnent donc déjà votre budget pour le jour où il arrivera.</p>\n<p>Son concurrent, lui, est arrivé. ChatGPT dots est ouvert en France depuis le 2 décembre 2026, et le comparatif <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet ou ChatGPT dots</a> dit à quelles conditions.</p>\n<h3>Que préparer d'ici là ?</h3>\n<ul>\n<li>Sortez les documents de clients des comptes Pro et Max : en Europe, leurs conditions interdisent l'usage professionnel.</li>\n<li>Écrivez la règle d'un agent qui agit : ce qu'il ne lit jamais (santé, banque, dossiers du personnel), ce qu'il ne fait jamais (payer, signer), qui valide un envoi.</li>\n<li>Notez les deux ou trois sujets que personne ne suit aujourd'hui, un devis sans réponse ou une facture en retard. Ce sont eux que vous confierez en premier.</li>\n</ul>",
+      "html_en": "<h2 id=\"duet-france\">Claude Duet en France : pas encore ouvert, sans date annoncée</h2>\n<p>Duet est ouvert dans 153 pays, mais ni dans l'Espace économique européen, ni au Royaume-Uni, ni en Suisse. Anthropic dit y travailler, sans donner de date (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" target=\"_blank\" rel=\"noopener noreferrer\">aide d'Anthropic</a>). C'est le pays de facturation de l'abonnement qui compte : avec un compte payé en France, il vous reste la liste d'attente.</p>\n<p>Inscrivez-vous si le sujet vous intéresse, et ne bloquez aucun projet dessus. Là où Duet est ouvert, il ne coûte rien de plus que l'abonnement ; <a href=\"/ressources/guides/claude-fonctionnalites-pme\">les offres et les prix de Claude</a> donnent donc déjà votre budget pour le jour où il arrivera.</p>\n<p>Son concurrent, lui, est arrivé. ChatGPT dots est ouvert en France depuis le 2 décembre 2026, et le comparatif <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet ou ChatGPT dots</a> dit à quelles conditions.</p>\n<h3>Que préparer d'ici là ?</h3>\n<ul>\n<li>Sortez les documents de clients des comptes Pro et Max : en Europe, leurs conditions interdisent l'usage professionnel.</li>\n<li>Écrivez la règle d'un agent qui agit : ce qu'il ne lit jamais (santé, banque, dossiers du personnel), ce qu'il ne fait jamais (payer, signer), qui valide un envoi.</li>\n<li>Notez les deux ou trois sujets que personne ne suit aujourd'hui, un devis sans réponse ou une facture en retard. Ce sont eux que vous confierez en premier.</li>\n</ul>"
     },
     {
       "type": "editorial-prose",
@@ -264,7 +279,7 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que Claude Duet fait au quotidien</h2><p>Un agent IA est un programme qui enchaîne lui-même des étapes et utilise des outils pour atteindre un but, au lieu de répondre à une seule question. Duet ajoute l'initiative : il regarde ce qui se passe sans attendre votre demande. C'est ce qui le sépare de tout ce que Claude proposait jusqu'ici, et ce qui réclame un cadre. Si vous partez de zéro, le <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> pose les comptes, la règle d'usage et la mesure pour les offres déjà ouvertes aux PME françaises.</p><p>D'après l'<a href=\"https://claude.com/fr/resources/articles/claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">annonce d'Anthropic</a>, Duet fait six choses.</p><ul><li>Chaque matin, il envoie un bref point tiré de vos applications connectées : ce qui est arrivé, ce qui attend une réponse, ce qui approche.</li><li>Dans la journée, il garde un œil sur ces applications et ne vous écrit que si c'est nécessaire. Vous choisissez les sujets et la fréquence des notifications, envoyées à la fin d'une tâche ou quand une revue est nécessaire.</li><li>Il mène des tâches jusqu'au bout. Anthropic cite la planification de réunions, des tableaux de bord, des prévisions financières ou de ventes, et le prototypage puis la création d'applications web.</li><li>Il travaille sur un ordinateur distant à lui, avec son propre navigateur, qui continue de tourner quand votre ordinateur et votre téléphone sont éteints. Il avance donc pendant que vous êtes en rendez-vous ou en déplacement.</li><li>Vous lui parlez ou lui écrivez depuis l'application iOS, Android ou Mac, ou sur claude.ai : un fil principal, et des canaux par sujet si vous en voulez. Pour situer Duet, partez de <a href=\"/ressources/guides/claude-ia\">ce qu'est Claude</a>.</li><li>Il reprend la mémoire, les skills (des consignes métier réutilisables, voir le guide <a href=\"/ressources/guides/claude-skills\">skills Claude</a>) et les applications connectées de votre compte Claude.</li></ul><h3>Les applications qu'il peut toucher</h3><p>Un connecteur est le pont qui donne à Claude un accès à un outil tiers, en lecture ou en écriture. Anthropic annonce plus de 15 000 connecteurs et plug-ins, et cite Gmail, Slack, QuickBooks, Stripe, Gusto, LinkedIn, Docusign, HubSpot, Canva et Shopify. Pour payer, Duet passe par Link, le portefeuille de Stripe, ou par Shop Pay, avec une carte à usage unique, dans quelques pays dont la France ne fait pas partie. Quand un site demande un mot de passe, vous le saisissez dans un formulaire à part ou, dans certains pays, vous approuvez la demande dans 1Password. Les précautions que demandent les connecteurs sont dans le guide <a href=\"/ressources/guides/mcp-claude\">MCP pour un dirigeant</a>.</p><p>Pour une PME, cela donne un point du matin qui croise la boîte de réception, l'agenda et les relances clients, une alerte quand un paiement Stripe échoue ou qu'un prospect HubSpot répond, un tableau des ventes prêt avant le comité du lundi. Le besoin d'un agent qui tient la permanence est traité côté organisation dans l'article <a href=\"/blog/agent-ia-24-7-pme\">agent IA 24/7 pour une PME</a>.</p>",
+      "html_fr": "<h2>Ce que Claude Duet fait au quotidien</h2>\n<p>Un agent d'intelligence artificielle enchaîne lui-même des étapes et se sert d'outils pour atteindre un but. Duet ajoute l'initiative : il regarde ce qui se passe sans attendre votre demande. D'après l'<a href=\"https://claude.com/resources/articles/claude-duet-waitlist-lifted\" target=\"_blank\" rel=\"noopener noreferrer\">annonce d'Anthropic</a> et son aide :</p>\n<ul>\n<li>Chaque matin, il envoie un point sur la journée : ce qui est arrivé, ce qui attend une réponse, ce qui approche.</li>\n<li>Dans la journée, il consulte vos applications toutes les quelques heures et relance les échanges restés sans suite.</li>\n<li>Il mène des tâches entières, des rappels d'impayés à un tableau des ventes, sur son propre ordinateur dans le cloud. Le vôtre peut être éteint.</li>\n<li>Vous lui écrivez ou lui parlez sur iPhone, Android, Mac ou le web, dans un fil principal et des canaux par sujet.</li>\n<li>Il reprend la mémoire, les skills (vos consignes réutilisables) et les applications déjà connectées de votre compte Claude.</li>\n</ul>\n<h3>Les applications qu'il peut toucher</h3>\n<p>Anthropic annonce plus de 15 000 connecteurs et plug-ins, dont Gmail, Google Agenda, Slack, QuickBooks, HubSpot, Stripe et Shopify. Pour un site sans connecteur, il ouvre son propre navigateur, que vous pouvez regarder et reprendre en main. Cherchez d'abord vos logiciels français dans le catalogue : un agent qui ne voit pas votre facturation ne relancera personne.</p>",
       "html_en": "<h2>What Claude Duet does day to day</h2><p>An AI agent is a program that chains its own steps and uses tools to reach a goal, instead of answering a single question. Duet takes the idea one step further: it does not wait for your request to look at what is happening. According to <a href=\"https://claude.com/fr/resources/articles/claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's article</a> read on 24 October 2026, its features are as follows.</p><ul><li><strong>A daily recap.</strong> Every day, a short update drawn from your connected apps: what came in, what is waiting for a reply, what is coming up.</li><li><strong>Monitoring through the day.</strong> Duet keeps an eye on your apps and only messages you when needed. You choose the topics and frequency of notifications, sent when a task ends or when a review is needed.</li><li><strong>Tasks carried through.</strong> Anthropic mentions scheduling meetings, dashboards, financial or sales forecasts, and prototyping then building web apps.</li><li><strong>A virtual machine of its own.</strong> Duet works on a remote computer, with its own browser, which keeps running when your computer and phone are off. That is what lets it move forward while you are in a meeting or travelling.</li><li><strong>One main thread, written or spoken.</strong> You talk or write from the iOS, Android or Mac app, or on claude.ai, and can add channels by topic.</li><li><strong>Your Claude context carried over.</strong> The memory, skills (reusable business instructions, see our <a href=\"/ressources/guides/claude-skills\">Claude skills</a> guide) and connected apps of your Claude account are carried over into Duet.</li></ul><h3>The apps it can reach</h3><p>A connector is the bridge that gives Claude access to a third-party tool, to read or to write. Anthropic announces more than 15,000 connectors and plug-ins, and names Gmail, Slack, QuickBooks, Stripe, Gusto, LinkedIn, Docusign, HubSpot, Canva and Shopify. For purchases, Duet goes through Link, Stripe's wallet, or through Shop Pay, with a one-time card, in a few countries that do not include France. When a site asks for a password, you type it into a separate form or, in some countries, approve the request in 1Password. How connectors work, and the precautions they call for, are covered in our guide <a href=\"/ressources/guides/mcp-claude\">MCP for a business owner</a>.</p><p>In practice, for an SMB: a morning update that cross-checks the inbox, the calendar and customer follow-ups; an alert when a Stripe invoice fails or a HubSpot prospect replies; a weekly sales table prepared before the Monday meeting. The same need, \"an agent that stays on duty\", is covered from an organisational angle in the article <a href=\"/blog/agent-ia-24-7-pme\">24/7 AI agent for an SMB</a>.</p>"
     },
     {
@@ -274,7 +289,7 @@
       "kicker_en": "§ The Claude range",
       "heading_fr": "Duet, Claude, Cowork, Managed Agents : qui fait quoi",
       "heading_en": "Duet, Claude, Cowork, Managed Agents: who does what",
-      "caption_fr": "Duet est sorti le 21 octobre 2026 et Cowork a fusionné dans Claude en septembre : la gamme d'Anthropic bouge vite, relisez la page produit avant de choisir. Les lignes Cowork et Managed Agents reprennent nos guides dédiés.",
+      "caption_fr": "Cowork, l'ancien mode « tâches » de Claude, s'est fondu dans Claude à l'automne 2026. Sources : aide et documentation d'Anthropic, décembre 2026.",
       "caption_en": "Waimia's reading as of 24 October 2026, updated for Duet's availability on 10 December 2026, based on Anthropic's article on Duet (read on 24 October), our Claude Cowork guide (sources reread on 5 October) and our Claude Managed Agents guide (sources read on 15 October). Anthropic's range moves fast: Cowork merged into Claude in September 2026, Duet left research preview on 10 December 2026. Check again before choosing.",
       "columns_fr": [
         "Produit",
@@ -293,31 +308,24 @@
       "rows_fr": [
         [
           "Claude Duet",
-          "Application séparée où Claude agit comme agent proactif",
-          "Duet lui-même, en surveillant vos applications, et vous",
-          "Sa propre machine virtuelle avec navigateur, appareils éteints possible",
-          "Pro, Max, Ultra et Team, sans liste d'attente, hors Espace économique européen, Royaume-Uni et Suisse"
+          "Une application à part, où Claude prend l'initiative",
+          "Duet, en surveillant vos applications, et vous",
+          "Son ordinateur dans le cloud, le vôtre éteint",
+          "Pro, Max, Ultra et Team dans 153 pays ; pas en France"
         ],
         [
-          "Claude (conversation et tâches)",
-          "L'assistant, qui répond ou prend une tâche selon la demande",
-          "Vous, par une demande ou une tâche planifiée",
-          "Vos fichiers, vos outils connectés, le cloud pour les tâches planifiées",
-          "Toutes les offres, avec des fonctions qui varient selon l'offre"
-        ],
-        [
-          "Cowork",
-          "L'ancien mode « tâches » de Claude, fusionné dans Claude depuis le 16 septembre 2026 sur Pro et Max",
-          "Vous",
-          "Dossiers de confiance de Claude Desktop, outils connectés",
-          "Encore séparé sur Team et Enterprise, avec des réglages d'administration"
+          "Claude, avec ses tâches (ex-Cowork)",
+          "L'assistant, qui répond ou mène une tâche entière",
+          "Vous, sur demande ou selon un horaire",
+          "Vos fichiers, vos outils connectés, le cloud",
+          "Toutes les offres, France comprise ; les tâches demandent une offre payante"
         ],
         [
           "Claude Managed Agents",
-          "Service d'API en bêta qui héberge la boucle d'agent et un bac à sable",
-          "Votre application, par API, ou un calendrier",
-          "Bac à sable hébergé par Anthropic ou chez vous",
-          "Entreprises avec un développeur ; facturé aux jetons et à l'heure de session"
+          "Un service en bêta qui héberge un agent appelé par votre logiciel",
+          "Votre application, ou un calendrier",
+          "Un espace isolé chez Anthropic, ou chez vous",
+          "Une entreprise qui a un développeur ; paiement à l'usage"
         ]
       ],
       "rows_en": [
@@ -355,16 +363,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Duet change une chose : qui déclenche le travail</h2><p>Avec Claude et ses tâches, c'est vous qui demandez, même quand la tâche est planifiée. Le détail est dans le guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork, désormais intégré à Claude</a>. Avec Duet, l'agent décide lui-même qu'un sujet mérite votre attention. C'est sa force et son risque : s'il juge mal l'urgence, il vous noie sous les alertes ou garde le silence au mauvais moment. Il emprunte aussi une brique à <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a>, la gestion des identifiants, conçue pour que l'agent utilise un accès sans voir le mot de passe ni le jeton.</p><p>Deux conséquences. Duet est un outil individuel : même sur Team, il travaille dans le compte de chaque personne, et le propriétaire de l'espace décide seulement s'il est ouvert et ce qu'il peut lire. Et un produit sorti de l'aperçu de recherche le 10 décembre 2026 peut encore changer de périmètre, de nom ou de prix sans préavis. Je ne bâtirais aucun processus d'entreprise dessus tant qu'Anthropic ne l'ouvre pas en France.</p><p>Son concurrent direct chez OpenAI est traité dans le <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">comparatif Claude Duet et ChatGPT dots</a>.</p>",
+      "html_fr": "<p>Tout tient à celui qui déclenche le travail. Avec Claude, c'est vous qui demandez, même quand la tâche est planifiée. Duet, lui, décide qu'un sujet mérite votre attention. S'il juge mal l'urgence, il vous noie sous les alertes, ou il se tait quand il fallait parler.</p>\n<p>Il reste aussi l'assistant d'une seule personne. Sur Team, il travaille dans le compte de chacun, et le propriétaire décide s'il est ouvert et ce qu'il peut lire. Je ne bâtirais aucun processus d'entreprise dessus tant qu'il n'est pas ouvert ici.</p>",
       "html_en": "<h2>How to read this table</h2><p>Duet's real novelty is initiative. With Claude and its tasks, you ask, even when the task is scheduled; details are in our guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork, now part of Claude</a>. With Duet, the agent decides on its own that something deserves your attention. It also borrows a building block from <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a>: credential management, designed so that the agent uses an access without seeing the password or token.</p><p>Two practical consequences. First, Duet is an individual tool: even on Team, it works in each person's own account, and the workspace owner only decides whether it is on and what it can read. Second, a product that only left research preview on 10 December 2026 can still change scope, name or price without notice. Do not build a company process on Duet until Anthropic opens it in France.</p><p>To see Duet against its direct competitor at OpenAI, read the <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet vs ChatGPT dots comparison</a>.</p>"
-    },
-    {
-      "type": "editorial-callout",
-      "background": "paper",
-      "variant": "info",
-      "size": "md",
-      "body_fr": "<strong>Accès, prix et limites d'usage en bref.</strong> Depuis le 10 décembre 2026, Duet est sorti de l'aperçu de recherche et s'ouvre sans liste d'attente aux abonnés Pro, Max, Ultra et Team dans plus de 150 pays, sur iOS, Android, Mac et le web. Il est inclus dans ces abonnements, sans supplément : les prix des offres sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des fonctionnalités, offres et prix de Claude</a>. Ses limites d'usage sont celles du reste de Claude, et la surveillance de fond comme les grosses tâches (un modèle financier, une présentation) en consomment davantage. Enterprise n'y accède qu'en bêta privée, sur demande. L'Espace économique européen, dont la France, le Royaume-Uni et la Suisse restent exclus : Anthropic dit y travailler, sans date.",
-      "body_en": "<strong>Availability, price, usage limits.</strong> Access: out of research preview since 10 December 2026, no waitlist, for Pro, Max, Ultra and Team subscribers in more than 150 countries, on iOS, Android, Mac and the web. Price: included in Pro, Max, Ultra and Team, with no announced extra charge; on Anthropic's pricing page checked on 5 October 2026, Pro cost $20 a month ($17 billed annually) and Max from $100 a month, excluding VAT. Usage limits: the same as the rest of Claude, shared with your conversations; background checks and large tasks (financial model, presentation) use more. Enterprise: private beta on request. France and Europe: the EEA, the UK and Switzerland are still excluded; Anthropic says it is working on it, with no date. All of this should be checked again with Anthropic before buying."
     },
     {
       "type": "editorial-prose",
@@ -377,13 +377,13 @@
           "side": "left"
         }
       ],
-      "html_fr": "<h2>Sécurité et approbations : ce qu'Anthropic a prévu</h2><p>Un agent qui lit vos e-mails et peut payer en votre nom concentre les risques. Anthropic décrit ses protections dans l'<a href=\"https://claude.com/fr/resources/articles/claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">annonce</a> et dans une <a href=\"https://claude.com/resources/articles/claude-duet-safety-privacy-and-security\" rel=\"noopener noreferrer\" target=\"_blank\">page sécurité et confidentialité</a>, mise à jour le 10 décembre.</p><ul><li>Avant un message sensible, un paiement ou une suppression, Duet est conçu pour afficher l'action, sa destination et son contenu, avec chaque destinataire, puis attendre votre feu vert. Vous pouvez autoriser certaines étapes d'avance, mais jamais un paiement. Une tâche planifiée, elle, ne demande pas toujours avant d'agir.</li><li>Un contrôle automatique distinct vérifie que l'action correspond à votre demande. Un texte caché dans une page peut tenter de l'influencer, prévient Anthropic : c'est un garde-fou parmi d'autres.</li><li>Certaines choses lui restent interdites même avec votre accord, par exemple négocier des titres, déplacer de l'argent entre comptes ou entrer dans le compte d'un tiers.</li><li>Un classifieur examine chaque message rédigé avant son départ. Duet a pour consigne de ne jamais transmettre identifiants, numéros de carte ou pièces d'identité, même si vous le demandez, et de ne partager votre santé ou vos finances personnelles que sur instruction explicite.</li><li>Duet est conçu pour ne pas voir les mots de passe saisis dans son formulaire, vos cookies ni vos jetons de connexion, qui transitent par des machines séparées. Si vous prenez la main sur son navigateur, il peut en revanche lire ce qui reste à l'écran quand vous la lui rendez.</li><li>Duet entre dans le programme public de récompense des failles d'Anthropic, et chaque nouvelle fonction d'identifiants passe par une équipe rouge avant sa sortie.</li></ul><p>Anthropic le dit elle-même : ces garde-fous peuvent laisser passer un cas ou bloquer un message anodin, et ils ne remplacent pas votre accord. J'en tire un conseil simple : ne donnez jamais d'approbation globale.</p><h3>Les données : ce que la page précise, ce qu'elle tait</h3><p>Duet garde l'historique des conversations et sa mémoire jusqu'à ce que vous supprimiez vos données Duet, dans les réglages. Débrancher une application coupe l'accès à venir, mais n'efface pas ce que Duet en a déjà retenu : seule cette suppression le fait. Duet reprend aussi la mémoire de votre compte Claude, que vous pouvez relire avant de connecter quoi que ce soit.</p><p>En revanche, ni l'annonce ni la page sécurité n'indiquent le pays où vivent l'historique, la mémoire et ce que la machine virtuelle télécharge, ni une durée de conservation chiffrée, ni un accord de traitement propre à Duet, ni un journal des actions exportable, ni une date d'ouverture en Europe. Pour les applications Claude en général, le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a> relève un stockage aux États-Unis par défaut, et rien n'indique que Duet fasse exception. Tant que ces réponses manquent, je n'écrirais aucune ligne de registre sur Duet. L'article <a href=\"/blog/claude-duet-france-acces-rgpd\">Claude Duet en France : accès, RGPD et huit questions à poser</a> donne les questions à envoyer à Anthropic.</p>",
+      "html_fr": "<h2>Sécurité et approbations : ce qu'Anthropic a prévu</h2>\n<p>Un agent qui lit vos e-mails et peut envoyer en votre nom concentre les risques. Les protections de Duet sont décrites dans une <a href=\"https://claude.com/resources/articles/claude-duet-safety-privacy-and-security\" target=\"_blank\" rel=\"noopener noreferrer\">page sur sa sécurité</a>, mise à jour le 10 décembre 2026.</p>\n<ul>\n<li>Avant un message sensible, un paiement ou une suppression, il est conçu pour montrer l'action, ses destinataires et son contenu, puis attendre votre accord. Vous pouvez autoriser certaines étapes d'avance, jamais un paiement.</li>\n<li>Une tâche planifiée, elle, ne demande pas toujours avant d'agir.</li>\n<li>Certains gestes lui sont interdits même avec votre accord : négocier des titres, déplacer de l'argent entre comptes, entrer dans le compte d'un tiers.</li>\n<li>Il est conçu pour ne voir ni les mots de passe saisis dans son formulaire, ni les cookies, ni les jetons de connexion.</li>\n<li>Un filtre examine chaque message avant son départ. Duet a pour consigne de ne jamais transmettre un numéro de carte, un identifiant ou une pièce d'identité, même si vous le demandez.</li>\n</ul>\n<p>Anthropic prévient que ces garde-fous peuvent laisser passer un cas. Un texte caché dans un e-mail peut aussi tenter de tromper l'agent. J'en tire un conseil simple : n'accordez jamais d'autorisation générale.</p>",
       "html_en": "<h2>Security and approvals: what Anthropic says</h2><p>An agent that reads your emails and can pay on your behalf concentrates the risks. <a href=\"https://claude.com/fr/resources/articles/claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's article</a> describes several safeguards:</p><ul><li><strong>Your approval before important actions.</strong> Before sending a sensitive message, paying or deleting, Duet is designed to show the action and wait for your approval. You can allow some steps in advance, but never a payment, and a scheduled task does not always ask first.</li><li><strong>Absolute no-gos.</strong> Some actions stay refused even with your approval: trading securities and moving money between accounts.</li><li><strong>Credentials the agent does not see.</strong> Duet follows the Claude Managed Agents design: it is built not to see the passwords you type in its form, your cookies or your access tokens.</li><li><strong>Automatic checks on actions.</strong> A separate check verifies that the action matches your request; hidden text in a page can try to sway it, Anthropic warns, so it is one safeguard among several. Another classifier checks messages before they go out.</li><li><strong>Defences against prompt injection</strong>, meaning instructions hidden in an email or a web page to divert the agent.</li><li><strong>Refused data.</strong> Card numbers and identity documents are refused; your personal health or financial data is only shared on explicit instruction.</li><li><strong>Testing.</strong> Adversarial testing, red team, external penetration testing and a public bug bounty programme.</li><li><strong>An exit at any time.</strong> You can disconnect an app whenever you want.</li></ul><h3>What the article does not say</h3><ul><li><strong>Data location.</strong> Nothing on where the history, memory and whatever the virtual machine downloads are stored. For Claude apps in general, our guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> noted US storage by default on 5 October 2026. Nothing suggests Duet is an exception, nothing confirms it either.</li><li><strong>Retention.</strong> No retention period for recaps, browser captures or action logs.</li><li><strong>A searchable log.</strong> The article does not describe an exportable action log, useful to check afterwards what the agent did.</li><li><strong>Europe and business plans.</strong> Not a word on a Duet-specific data processing agreement, and no date for the European Union.</li></ul><p>These gaps do not mean the safeguards are missing. They mean you cannot yet write them into your record of processing activities.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Les limites qu'Anthropic reconnaît</h2><p>L'annonce liste elle-même ce que Duet fait mal. C'est la partie à lire avant de lui confier quoi que ce soit.</p><ul><li>Duet peut mal lire une conversation ou mal juger l'urgence d'un sujet. Fausse alerte ou alerte manquée restent possibles : il ne remplace pas votre propre tri des sujets critiques.</li><li>Les démarches personnelles, comme réserver des billets, sont son point faible.</li><li>Jusqu'au 10 décembre 2026, il ne montrait pas son navigateur. Depuis, vous pouvez regarder l'écran sur lequel il travaille et reprendre la main.</li><li>C'est une application séparée de Claude, donc un outil de plus à installer et à suivre.</li><li>Il puise dans votre quota. La surveillance de fond et les grosses tâches en consomment davantage, et une journée chargée peut épuiser ce dont vous aviez besoin pour autre chose.</li></ul><h2>Claude Duet avis : que valent les premiers retours</h2><p>Les retours disponibles viennent de l'annonce d'Anthropic : des salariés de l'éditeur et trois petits entrepreneurs, dont l'une dit avoir été alertée d'un conflit entre un appel et un vol. C'est un récit d'éditeur, pas une mesure. Mon avis est celui que je donne sur n'importe quel agent : jugez sur un essai de 30 jours, un périmètre étroit, et un journal de ce que l'agent a proposé, fait et raté. La méthode est plus bas.</p>",
+      "html_fr": "<h2>Les limites qu'Anthropic reconnaît</h2>\n<ul>\n<li>Il peut mal lire une conversation ou mal juger une urgence.</li>\n<li>Il consulte vos comptes à intervalles réguliers : un sujet pressant peut attendre quelques heures.</li>\n<li>Il ne voit pas les fichiers de votre ordinateur, sauf ceux que vous lui donnez ou que l'application Mac a le droit de lire.</li>\n<li>Il ne téléphone pas et n'envoie pas de SMS.</li>\n<li>Il puise dans votre quota : son travail de fond compte dans la limite de la semaine, et une grosse tâche en consomme davantage.</li>\n</ul>\n<h2 id=\"avis\">Avis sur Claude Duet : que valent les premiers retours ?</h2>\n<p>Les retours publiés viennent d'Anthropic : ses salariés, et des clients qui disent ne plus laisser filer une relance. C'est un récit d'éditeur. Mon avis est celui que je donne sur n'importe quel agent : jugez-le sur un essai de 30 jours, un périmètre étroit, et un journal de ce qu'il a proposé, fait et raté.</p>",
       "html_en": "<h2>The limits Anthropic announces</h2><p>The article has the merit of listing what Duet does badly. This is the part to read before handing it anything.</p><ul><li><strong>It can misjudge what matters.</strong> Duet may misread a conversation or misjudge how urgent something is. A missed alert or a false alarm remains possible: it does not replace your own triage of critical matters.</li><li><strong>It is weaker at personal tasks</strong>, such as booking tickets.</li><li><strong>Until 10 December 2026, it did not show its browser.</strong> Since then, you can watch the screen it works on and take over.</li><li><strong>It is a separate app</strong> from the main Claude app: one more tool to install and follow.</li><li><strong>It draws on your quota.</strong> Duet shares your plan's usage limits; background monitoring and large tasks (a financial model, a presentation) use more. A busy day can use up the quota you needed for something else.</li></ul><h2>Claude Duet reviews: what can be said today</h2><p>The only feedback published as of 24 October 2026 comes from Anthropic's article: team members (Boris Cherny, Chelsea Larsson, Karan Ahuja) and three small business owners (Jess Provencher, Amin Ebrahimi, Mya Dalton), one of whom was alerted to a clash between a call and a flight. These are testimonials chosen by the publisher, not measurements. Waimia has not had access to Duet and therefore publishes no hands-on review. A useful review, for you, will come from a framed trial: a few weeks, a narrow scope, and a log of what the agent suggested, did and missed (method below).</p>"
     },
     {
@@ -421,7 +421,7 @@
         "Les données de santé, de paie ou disciplinaires des salariés",
         "Un client mécontent ou un litige : l'agent prépare, une personne répond",
         "Une décision qui engage l'entreprise, un devis, un contrat",
-        "Un processus d'équipe qui doit tourner à l'identique chaque jour : c'est un workflow, pas un agent"
+        "Un processus d'équipe qui tourne à l'identique chaque jour : une automatisation classique suffit"
       ],
       "avoid_items_en": [
         "Any payment or signature: you do it yourself. A deletion: your approval every time, never blanket consent",
@@ -434,9 +434,18 @@
     },
     {
       "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2>Claude Duet en France : pas de date, et des silences qui comptent</h2><p>Depuis le 10 décembre 2026, Duet est ouvert sans liste d'attente dans plus de 150 pays, mais Anthropic exclut nommément l'Espace économique européen, le Royaume-Uni et la Suisse, où elle dit travailler à l'ajouter. Duet n'est donc pas disponible en France, et aucune date n'est annoncée. Restent sans réponse la date d'ouverture en Europe, la localisation des données, l'existence d'un accord de traitement propre à Duet et les réglages d'administration dont une entreprise a besoin ; Enterprise n'y accède qu'en bêta privée.</p><h3>RGPD : les questions à régler avant de brancher un agent proactif</h3><p>Un agent qui lit votre messagerie, votre agenda et votre CRM traite les données de vos clients, prospects, salariés et fournisseurs. Toutes les questions du RGPD reviennent : qui est responsable du traitement, sur quelle base légale, pour quelle durée, vers quel pays partent les données, et faut-il une analyse d'impact (AIPD). La CNIL publie des questions-réponses sur l'IA générative et une page sur l'AIPD (liens en bas de page). Le verdict juridique revient à votre DPO ou à votre conseil ; je constate seulement qu'on ne remplit pas une ligne de registre sans connaître le pays d'hébergement ni le contrat qui couvre le traitement. Pour la mise en pratique, voyez <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a> et la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>.</p><h3>AI Act : où se situe un usage comme Duet</h3><p>Le règlement européen sur l'IA fixe des obligations par niveau de risque et par rôle (fournisseur, déployeur). Ce qui concerne une PME qui utilise un assistant est détaillé dans le guide <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act pour les PME : le calendrier</a>. Duet n'étant pas proposé en Europe, je n'en tire aucune conclusion propre au produit.</p>",
-      "html_en": "<h2>Claude Duet in France: what we know, what we do not</h2><p><strong>What we know.</strong> Since 10 December 2026, Duet has been open with no waitlist in more than 150 countries, but Anthropic explicitly excludes the European Economic Area, the UK and Switzerland, where it says it is working to add support. Duet is therefore not available in France, and no date has been announced.</p><p><strong>What we do not know.</strong> The opening date in Europe, the data location, whether a Duet-specific data processing agreement exists, and the admin settings a company needs; Enterprise only gets a private beta.</p><h3>GDPR: the questions to ask before connecting a proactive agent</h3><p>This is not a legal analysis, and Waimia is not a law firm. But an agent that reads your mailbox, calendar and CRM processes personal data about third parties: customers, prospects, staff, suppliers. The usual questions apply: who is the controller, on what legal basis, how long data is kept, where it goes, and whether a data protection impact assessment (DPIA) is needed. The CNIL publishes Q&As on using a generative AI system and a page on DPIAs (see the sources at the bottom of the page). For the practical side, see <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> and the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a>.</p><h3>AI Act: where a use like Duet fits</h3><p>The EU AI Act sets obligations by risk level and by role (provider, deployer). For an SMB using an assistant like Duet, the timeline and the obligations that really apply are covered in our guide <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act for SMBs: the timeline</a>. We draw no Duet-specific conclusion here: the product is not yet offered in Europe.</p>"
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"duet-rgpd\">RGPD : huit questions à poser à Anthropic avant de brancher Duet</h2>\n<p>Un agent branché sur votre messagerie lit les données de vos clients, de vos salariés et de vos fournisseurs. Il lui faut une ligne dans votre registre, et cette ligne demande des réponses.</p>\n<p>Ce qu'on sait déjà : Duet garde l'historique et la mémoire jusqu'à ce que vous les supprimiez. Débrancher une application coupe l'accès, sans effacer ce qu'il en a appris. L'export de vos données contient ses conversations, ses notes et ses tâches planifiées. Vos fichiers n'y sont pas. Et les données des offres professionnelles de Claude sont stockées aux États-Unis. Pour le reste, écrivez à Anthropic et classez la réponse, datée, avec votre registre.</p>\n<ol>\n<li>Dans quel pays vivent l'historique, la mémoire et les fichiers téléchargés par l'agent ? Une option européenne est-elle prévue ?</li>\n<li>Quel contrat couvre Duet, et votre accord de traitement des données s'y applique-t-il ?</li>\n<li>À quelle date ouvre-t-il en Europe, et quand quitte-t-il la bêta privée sur Enterprise ?</li>\n<li>Combien de temps gardez-vous les points du matin, l'historique du navigateur et la trace des actions ?</li>\n<li>Ce qu'il lit dans mes applications sert-il à entraîner vos modèles ?</li>\n<li>Peut-on exporter un journal des actions et des accords donnés ?</li>\n<li>Quels sous-traitants interviennent, pour l'hébergement, les paiements et les connecteurs ?</li>\n<li>Après une fuite ou une action erronée, qui nous prévient, et sous quel délai ? Nous avons en principe 72 heures pour prévenir la CNIL.</li>\n</ol>\n<p>Le verdict juridique revient à votre conseil ou à votre délégué à la protection des données. Pour Claude lui-même, les réponses connues sont dans le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</p>",
+      "html_en": "<h2 id=\"duet-rgpd\">RGPD : huit questions à poser à Anthropic avant de brancher Duet</h2>\n<p>Un agent branché sur votre messagerie lit les données de vos clients, de vos salariés et de vos fournisseurs. Il lui faut une ligne dans votre registre, et cette ligne demande des réponses.</p>\n<p>Ce qu'on sait déjà : Duet garde l'historique et la mémoire jusqu'à ce que vous les supprimiez. Débrancher une application coupe l'accès, sans effacer ce qu'il en a appris. L'export de vos données contient ses conversations, ses notes et ses tâches planifiées. Vos fichiers n'y sont pas. Et les données des offres professionnelles de Claude sont stockées aux États-Unis. Pour le reste, écrivez à Anthropic et classez la réponse, datée, avec votre registre.</p>\n<ol>\n<li>Dans quel pays vivent l'historique, la mémoire et les fichiers téléchargés par l'agent ? Une option européenne est-elle prévue ?</li>\n<li>Quel contrat couvre Duet, et votre accord de traitement des données s'y applique-t-il ?</li>\n<li>À quelle date ouvre-t-il en Europe, et quand quitte-t-il la bêta privée sur Enterprise ?</li>\n<li>Combien de temps gardez-vous les points du matin, l'historique du navigateur et la trace des actions ?</li>\n<li>Ce qu'il lit dans mes applications sert-il à entraîner vos modèles ?</li>\n<li>Peut-on exporter un journal des actions et des accords donnés ?</li>\n<li>Quels sous-traitants interviennent, pour l'hébergement, les paiements et les connecteurs ?</li>\n<li>Après une fuite ou une action erronée, qui nous prévient, et sous quel délai ? Nous avons en principe 72 heures pour prévenir la CNIL.</li>\n</ol>\n<p>Le verdict juridique revient à votre conseil ou à votre délégué à la protection des données. Pour Claude lui-même, les réponses connues sont dans le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-cadrage-agent-ia",
+      "background": "ink",
+      "anchor_id": "grille-claude-duet",
+      "h2_fr": "Écrivez ce qu'un agent doit vous soumettre : recevez la grille de cadrage",
+      "h2_en": "Before letting an agent act on your behalf, write what it must submit to you: get the scoping grid"
     },
     {
       "type": "editorial-table-block",
@@ -445,7 +454,7 @@
       "kicker_en": "§ While waiting for access",
       "heading_fr": "Que faire en attendant l'accès : quatre voies",
       "heading_en": "What to do while waiting for access: four routes",
-      "caption_fr": "Les trois premières voies reprennent les faits de nos guides Claude Cowork et Claude Managed Agents et de leurs sources Anthropic ; la quatrième décrit l'offre de Waimia.",
+      "caption_fr": "Sources : aides et documentation d'Anthropic et d'OpenAI, décembre 2026. La quatrième ligne décrit l'offre de Waimia.",
       "caption_en": "Waimia's reading as of 24 October 2026. Facts on Claude, Cowork and Managed Agents come from our dedicated guides and their Anthropic sources; the \"custom agent\" row describes Waimia's offer, not a client result.",
       "columns_fr": [
         "Voie",
@@ -461,28 +470,28 @@
       ],
       "rows_fr": [
         [
-          "1. Duet, dès son ouverture en France",
-          "Duet lui-même, le jour où votre compte est ouvert",
-          "Un abonnement Pro, Max, Ultra ou Team",
-          "Ouvert dans plus de 150 pays, pas dans l'Espace économique européen ; aucune date pour la France"
+          "1. Claude, avec ses connecteurs et ses tâches",
+          "Des tâches menées dans vos fichiers et vos outils, à la demande ou selon un horaire",
+          "Une offre payante de Claude, des connecteurs choisis un par un",
+          "C'est vous qui déclenchez : rien n'est surveillé"
         ],
         [
-          "2. Claude avec connecteurs et tâches (ex-Cowork)",
-          "Des tâches dans vos fichiers et vos outils, planifiables dans le cloud",
-          "Une offre payante de Claude, des connecteurs choisis un par un",
-          "C'est vous qui déclenchez : pas de surveillance proactive"
+          "2. ChatGPT dots",
+          "Un agent qui suit vos applications, ouvert en France",
+          "Un abonnement ChatGPT Plus, Pro ou Business",
+          "Ses règles d'approbation s'écrivent et se tiennent à jour"
         ],
         [
           "3. Claude Managed Agents",
-          "Un agent hébergé par Anthropic, appelé par API ou selon un calendrier",
+          "Un agent hébergé par Anthropic, appelé par votre logiciel ou un calendrier",
           "Un développeur, une intégration en bêta",
-          "Stockage documenté aux États-Unis seulement, pas de rétention zéro"
+          "Données stockées aux États-Unis, pas de rétention zéro"
         ],
         [
           "4. Un agent sur mesure",
-          "Un agent par mission, branché à vos outils, avec validation humaine et journal",
-          "Une construction au prix du devis",
-          "Un projet à piloter, pas un abonnement à activer"
+          "Un agent par mission, branché à vos outils, avec une personne qui valide et un journal",
+          "Un projet, dès {{prix.pilote}} € HT, sur devis",
+          "Un projet à suivre, avec un essai avant la mise en service"
         ]
       ],
       "rows_en": [
@@ -516,17 +525,17 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Choisir entre les quatre voies</h2><p>Si vous avez déjà Pro, Max, Ultra ou Team, rejoignez la liste d'attente : Duet n'est pas encore ouvert en France, et Anthropic ne donne pas de date. Ne bloquez aucun projet en l'attendant.</p><p>Pour une personne ou une petite équipe, la voie la plus simple reste Claude avec ses connecteurs et ses tâches : un rapport du lundi planifié, une première lecture d'un lot de documents, une synthèse de réunion. Vous gardez la main sur le déclenchement, ce qui est aussi une protection. Le détail est dans le guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a> ; pour un déploiement réglé côté administration, avec le choix de l'offre et les règles d'usage, c'est le service <a href=\"/services/integration-claude\">Claude en entreprise</a>.</p><p>Claude Managed Agents convient à une tâche longue ou récurrente intégrée à un processus métier, quand un développeur peut maintenir une intégration en bêta. Le guide <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a> détaille prix, limites et données.</p><p>La quatrième voie est celle que nous construisons : un agent par mission (tri des demandes, relances, reporting), branché à vos outils par API, par MCP ou par un workflow n8n, avec une validation humaine sur tout ce qui engage l'entreprise et un journal de chaque action. Le modèle suit la tâche : Claude par défaut, OpenAI ou Mistral quand ils conviennent mieux. Vos agents, vos accès et la documentation restent à vous, et le détail est sur la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a>.</p><p>Elle peut aussi reposer sur un moteur ouvert, installé chez vous ou sur un serveur que vous contrôlez : <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a> ou <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Aucun des deux n'est clé en main pour une PME, car bac à sable, secrets, droits, journal et mises à jour sont un vrai travail d'exploitation. C'est l'objet de notre offre <a href=\"/services/agents-ia#agents-open-source\">agents IA sur des outils ouverts</a> : choix du moteur, déploiement durci, connexion à vos outils, suivi. Le billet <a href=\"/blog/agents-ia-toujours-actifs-pme\">agents IA toujours actifs : propriétaire ou open source</a> pose le choix en une page.</p><p>Si vous hésitez entre ces voies, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert à trancher : 45 minutes en visio, sans engagement, et une cartographie écrite de vos tâches sous trois jours ouvrés.</p>",
-      "html_en": "<h2>Choosing between the four routes</h2><p><strong>Route 1, Duet once it opens in France.</strong> If you already have Pro, Max, Ultra or Team, join the waitlist: Duet is not open in France yet, and Anthropic gives no date. Do not hold up a project waiting for it.</p><p><strong>Route 2, Claude with its connectors and tasks.</strong> This is the simplest route for one person or a small team: a scheduled Monday report, a first read of a batch of documents, a meeting summary. You stay in control of triggering, which is also a safeguard. Details are in our <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a> guide; for a deployment set up on the admin side, see the <a href=\"/services/integration-claude\">Claude for business</a> service.</p><p><strong>Route 3, Claude Managed Agents.</strong> For a long or recurring task built into a business process, when a developer can maintain a beta integration. Our <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a> guide covers pricing, limits and data.</p><p><strong>Route 4, a custom agent.</strong> This is what Waimia builds: one agent per mission (request triage, follow-ups, reporting), wired to your tools through APIs, MCP or an n8n workflow, with human approval on anything that binds the company and a log of every action. The model is chosen per task: Claude by default, OpenAI or Mistral when they fit better. Your agents, your access and the documentation stay yours. Details are on the <a href=\"/services/agents-ia\">AI agents for business</a> page.</p><p>This route can also run on an open engine, installed on your side or on a server you control: <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a> or <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Neither is turnkey for an SMB: sandbox, secrets, permissions, logging and updates are real operations work. That is the purpose of our <a href=\"/services/agents-ia#agents-open-source\">AI agents on open tools</a> offer: engine choice, hardened deployment, connection to your tools, follow-up. The post <a href=\"/blog/agents-ia-toujours-actifs-pme\">always-on AI agents: proprietary or open source</a> sets out the choice in one page.</p><p>If you do not know which route fits, the <a href=\"/audit-ia-pme\">free AI audit</a> is there for that: 45 minutes by video, no commitment. Within three business days, you receive a written map and one or two ranked projects.</p>"
+      "html_fr": "<p>Pour une personne ou une petite équipe, je commence par Claude et ses tâches : un rapport du lundi planifié, la première lecture d'un lot de documents, une synthèse de réunion. Vous déclenchez, donc vous gardez la main. Le guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a> montre comment confier une tâche ; une <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> règle les droits, les connecteurs et les consignes partagées.</p>\n<p>Vous avez un développeur sous la main ? <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a> fait tourner un agent que votre propre logiciel appelle.</p>\n<p>Et s'il vous faut un agent pour l'équipe, qui trie les demandes ou relance les devis pendant qu'une personne valide ? C'est ce que nous construisons, avec <a href=\"/services/agents-ia\">nos agents IA pour entreprise</a>. Quand rien ne doit partir chez un éditeur, le même travail peut tourner sur votre serveur, avec <a href=\"/services/agents-ia-open-source\">des agents IA open source</a>. L'article <a href=\"/blog/agents-ia-toujours-actifs-pme\">agents IA toujours actifs</a> compare les deux familles.</p>",
+      "html_en": "<h2>Choosing between the four routes</h2><p><strong>Route 1, Duet once it opens in France.</strong> If you already have Pro, Max, Ultra or Team, join the waitlist: Duet is not open in France yet, and Anthropic gives no date. Do not hold up a project waiting for it.</p><p><strong>Route 2, Claude with its connectors and tasks.</strong> This is the simplest route for one person or a small team: a scheduled Monday report, a first read of a batch of documents, a meeting summary. You stay in control of triggering, which is also a safeguard. Details are in our <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a> guide; for a deployment set up on the admin side, see the <a href=\"/services/integration-claude\">Claude for business</a> service.</p><p><strong>Route 3, Claude Managed Agents.</strong> For a long or recurring task built into a business process, when a developer can maintain a beta integration. Our <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents</a> guide covers pricing, limits and data.</p><p><strong>Route 4, a custom agent.</strong> This is what Waimia builds: one agent per mission (request triage, follow-ups, reporting), wired to your tools through APIs, MCP or an n8n workflow, with human approval on anything that binds the company and a log of every action. The model is chosen per task: Claude by default, OpenAI or Mistral when they fit better. Your agents, your access and the documentation stay yours. Details are on the <a href=\"/services/agents-ia\">AI agents for business</a> page.</p><p>This route can also run on an open engine, installed on your side or on a server you control: <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a> or <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Neither is turnkey for an SMB: sandbox, secrets, permissions, logging and updates are real operations work. That is the purpose of our <a href=\"/services/agents-ia-open-source\">AI agents on open tools</a> offer: engine choice, hardened deployment, connection to your tools, follow-up. The post <a href=\"/blog/agents-ia-toujours-actifs-pme\">always-on AI agents: proprietary or open source</a> sets out the choice in one page.</p><p>If you do not know which route fits, the <a href=\"/audit-ia-pme\">free AI audit</a> is there for that: 45 minutes by video, no commitment. Within three business days, you receive a written map and one or two ranked projects.</p>"
     },
     {
       "type": "process-steps",
       "background": "paper-3",
       "kicker_fr": "§ Méthode Waimia",
       "kicker_en": "§ Waimia method",
-      "h2_fr": "Tester un agent proactif sans risque, en quatre étapes",
+      "h2_fr": "Tester un agent proactif : quatre étapes sur 30 jours",
       "h2_en": "Testing a proactive agent safely, in four steps",
-      "intro_fr": "Ces quatre étapes valent pour Duet le jour où vous y aurez accès, comme pour tout agent qui agit seul. Si vous voulez être accompagné, l'audit dure 45 minutes et ne coûte rien ; la réalisation est ensuite au prix du devis, dès {{prix.pilote}} € HT. Un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, sert quand le périmètre reste flou.",
+      "intro_fr": "Elles valent pour Duet le jour où il ouvrira, et pour tout agent qui agit seul.",
       "intro_en": "Waimia's recommendations, valid for Duet the day you get access as for any agent that acts on its own. For support: a free 45-minute audit, then the build at the price on the quote, from €{{prix.pilote.en}} excl. VAT; a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT helps when the scope is still unclear.",
       "steps": [
         {
@@ -552,57 +561,6 @@
           "title_en": "A log and a 30-day review",
           "body_fr": "Notez ce que l'agent a proposé, fait et raté, et le quota qu'il a consommé. À 30 jours, gardez, élargissez ou arrêtez, sur la foi de ce journal.",
           "body_en": "Note what the agent suggested, did and missed, and the quota used. After 30 days, keep, widen or stop, based on that log."
-        }
-      ]
-    },
-    {
-      "type": "lead-capture-band",
-      "lead_magnet": "grille-cadrage-agent-ia",
-      "background": "ink",
-      "anchor_id": "grille-claude-duet",
-      "h2_fr": "Avant de laisser un agent agir en votre nom, écrivez ce qu'il doit vous soumettre : recevez la grille de cadrage",
-      "h2_en": "Before letting an agent act on your behalf, write what it must submit to you: get the scoping grid"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [],
-      "html_fr": "<h2 id=\"articles-lies\">Articles pour aller plus loin</h2>\n<ul><li><a href=\"/blog/claude-duet-lancement-21-octobre-2026\">Le lancement du 21 octobre 2026 : ce qu'Anthropic a annoncé</a></li><li><a href=\"/blog/claude-duet-ou-claude-cowork\">Claude Duet ou Claude Cowork : la différence</a></li><li><a href=\"/blog/claude-duet-france-acces-rgpd\">Claude Duet en France : accès, RGPD et huit questions à poser</a></li><li><a href=\"/blog/agent-ia-toujours-actif-missions-pme\">Sept missions pour un agent toujours actif</a></li><li><a href=\"/blog/cout-agent-ia-toujours-actif\">Combien coûte un agent toujours actif</a></li></ul>",
-      "html_en": "<h2 id=\"articles-lies\">Articles to go further</h2>\n<ul><li><a href=\"/blog/claude-duet-lancement-21-octobre-2026\">The 21 October 2026 launch: what Anthropic announced</a></li><li><a href=\"/blog/claude-duet-ou-claude-cowork\">Claude Duet or Claude Cowork: the difference</a></li><li><a href=\"/blog/claude-duet-france-acces-rgpd\">Claude Duet in France: access, GDPR and eight questions to ask</a></li><li><a href=\"/blog/agent-ia-toujours-actif-missions-pme\">Seven missions for an always-on agent</a></li><li><a href=\"/blog/cout-agent-ia-toujours-actif\">What an always-on agent really costs</a></li></ul>"
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper",
-      "kicker_fr": "§ Les services",
-      "kicker_en": "§ Services",
-      "cards": [
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agents IA pour entreprise",
-          "title_en": "AI agents for business",
-          "lead_fr": "Un agent par mission, branché à vos outils, validation humaine et journal.",
-          "lead_en": "One agent per mission, wired to your tools, human approval and a log.",
-          "href": "/services/agents-ia"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agents IA sur des outils ouverts",
-          "title_en": "AI agents on open tools",
-          "lead_fr": "Hermes Agent ou OpenClaw, déployés avec bac à sable, droits minimaux et suivi.",
-          "lead_en": "Hermes Agent or OpenClaw, deployed with a sandbox, minimal permissions and follow-up.",
-          "href": "/services/agents-ia#agents-open-source"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Claude en entreprise",
-          "title_en": "Claude for business",
-          "lead_fr": "Choix de l'offre, réglages d'administration, connecteurs, règles d'usage.",
-          "lead_en": "Plan choice, admin settings, connectors, usage rules.",
-          "href": "/services/integration-claude"
         }
       ]
     },
@@ -648,52 +606,46 @@
       "h2_en": "Claude Duet FAQ",
       "items": [
         {
-          "q_fr": "Qu'est-ce que Claude Duet ?",
-          "q_en": "What is Claude Duet?",
-          "a_fr": "Claude Duet est l'application d'Anthropic dans laquelle Claude fait office d'agent proactif : il repère ce qui demande votre attention, exécute les tâches confiées, poursuit son travail quand vous êtes parti et vous demande votre accord avant d'agir en votre nom. Sorti le 21 octobre 2026 sous forme d'aperçu de recherche, et de cet aperçu le 10 décembre 2026, il vise ceux qui jonglent avec trop de sujets : professionnels et petits entrepreneurs.",
-          "a_en": "Claude Duet is an Anthropic app in which Claude acts as a proactive agent: it flags what needs your attention, carries out the tasks you hand over, keeps going when you step away and asks for your approval before acting on your behalf. Launched on 21 October 2026 as a research preview, and out of it since 10 December 2026, it targets professionals and small business owners with too many things to follow."
+          "q_fr": "Quand Claude Duet est-il sorti ?",
+          "q_en": "Quand Claude Duet est-il sorti ?",
+          "a_fr": "Anthropic l'a lancé le 21 octobre 2026 en aperçu de recherche, sur liste d'attente. Il en est sorti le 10 décembre, ouvert sans attente dans plus de 150 pays, avec l'offre Team et la vue sur son navigateur. Depuis le 21 décembre, on choisit aussi son modèle.",
+          "a_en": "Anthropic l'a lancé le 21 octobre 2026 en aperçu de recherche, sur liste d'attente. Il en est sorti le 10 décembre, ouvert sans attente dans plus de 150 pays, avec l'offre Team et la vue sur son navigateur. Depuis le 21 décembre, on choisit aussi son modèle."
         },
         {
           "q_fr": "Combien coûte Claude Duet ?",
           "q_en": "How much does Claude Duet cost?",
-          "a_fr": "Il n'y a pas de supplément : Duet est inclus dans Pro, Max, Ultra et Team, sur le même quota que le reste de Claude. Ce quota se vide plus vite avec la surveillance de fond et les grosses tâches, au point qu'une journée chargée peut manquer à vos autres usages. Les prix des offres sont dans notre guide des fonctionnalités, offres et prix de Claude.",
+          "a_fr": "Rien de plus que l'abonnement : il est compris dans Pro, Max, Ultra et Team. Il partage en revanche le quota du reste de Claude, et son travail de fond le vide plus vite. Une journée chargée peut donc manquer à vos autres usages.",
           "a_en": "Duet is not sold separately: Anthropic says it is included in the Pro, Max, Ultra and Team plans, with the same usage limits as the rest of Claude. On Anthropic's pricing page checked on 5 October 2026, Pro cost $20 a month ($17 billed annually) and Max from $100 a month, excluding VAT. Background checks and large tasks use more quota. Check prices again before buying."
-        },
-        {
-          "q_fr": "Claude Duet est-il disponible en France ?",
-          "q_en": "Is Claude Duet available in France?",
-          "a_fr": "Non, pas encore. Depuis le 10 décembre 2026, Duet est ouvert sans liste d'attente dans plus de 150 pays, sauf l'Espace économique européen, le Royaume-Uni et la Suisse. Anthropic dit travailler à l'y ouvrir, sans donner de date. Depuis la France, vous pouvez rejoindre la liste d'attente ; rédigez dès maintenant la règle d'usage d'un agent qui agit à votre place.",
-          "a_en": "Not yet. Since 10 December 2026, Duet has been open with no waitlist in more than 150 countries, except the European Economic Area, the UK and Switzerland. Anthropic says it is working to add them, with no date. From France you can join the waitlist; prepare your usage rules now for an agent that acts on your behalf."
         },
         {
           "q_fr": "Claude Duet est-il disponible sur Team ou Enterprise ?",
           "q_en": "Is Claude Duet available on Team or Enterprise?",
-          "a_fr": "Sur Team, oui depuis le 10 décembre 2026, hors Espace économique européen, Royaume-Uni et Suisse. Sur Enterprise, seulement en bêta privée, sur demande à l'équipe de compte d'Anthropic ou par son formulaire commercial. En France, pour un agent partagé, administré et journalisé, une équipe utilise aujourd'hui Claude et ses tâches planifiées, Claude Managed Agents ou un agent construit sur mesure.",
+          "a_fr": "Sur Team, oui, dans les pays ouverts : il est allumé par défaut dans la plupart des organisations, et le propriétaire peut le couper. Sur Enterprise, il faut demander une bêta privée. En France, aucune des deux offres n'y donne accès.",
           "a_en": "On Team, yes since 10 December 2026, outside the EEA, the UK and Switzerland. On Enterprise, only through a private beta, on request to Anthropic's account team or through its sales form. In France, a team that wants a shared, administered and logged agent goes today through Claude and its scheduled tasks, through Claude Managed Agents or through a custom-built agent."
         },
         {
           "q_fr": "Quelle différence entre Claude Duet et Claude Cowork ?",
           "q_en": "What is the difference between Claude Duet and Claude Cowork?",
-          "a_fr": "Cowork, aujourd'hui fondu dans Claude, exécute une tâche que vous lui donnez, dans vos fichiers et vos outils. Duet prend l'initiative : il surveille vos applications dans la journée, ne vous écrit que si c'est utile et travaille sur sa propre machine virtuelle, ordinateur et téléphone éteints. C'est aussi une application séparée de celle de Claude, ouverte à Pro, Max, Ultra et Team, hors Espace économique européen, Royaume-Uni et Suisse.",
+          "a_fr": "Cowork, aujourd'hui fondu dans Claude, exécute une tâche que vous lui donnez. Duet prend l'initiative : il surveille vos applications, vous écrit quand un sujet compte et avance pendant votre absence. C'est aussi une application à part, qui n'est pas ouverte en France, alors que les tâches de Claude le sont.",
           "a_en": "Cowork, now folded into Claude, carries out a task you give it, in your files and tools. Duet takes the initiative: it watches your apps through the day, messages you only when useful and works on its own virtual machine, even with your computer and phone off. It is also a separate app from the main Claude app, open to Pro, Max, Ultra and Team, outside the EEA, the UK and Switzerland."
         },
         {
           "q_fr": "Claude Duet peut-il envoyer un e-mail ou payer sans mon accord ?",
           "q_en": "Can Claude Duet send an email or pay without my approval?",
-          "a_fr": "Pour un paiement, non : il est conçu pour vous consulter à chaque fois. Avant un envoi sensible ou une suppression aussi, il affiche l'action, sa destination et son contenu, puis attend votre accord ; mais vous pouvez autoriser certaines étapes d'avance, et une tâche planifiée ne demande pas toujours. Négocier des titres ou déplacer de l'argent entre vos comptes lui reste interdit, même approuvé. Il ne transmet ni numéro de carte ni pièce d'identité, et chaque application connectée se débranche à tout moment.",
+          "a_fr": "Payer, non : il est conçu pour demander à chaque fois. Avant un envoi sensible ou une suppression, il montre l'action et attend votre accord, sauf étape autorisée d'avance ; une tâche planifiée ne demande pas toujours. Virer de l'argent entre vos comptes lui reste interdit, même avec votre accord.",
           "a_en": "For a payment, no: it is designed to ask you every time. Before a sensitive message or a deletion too, it shows the action and waits for your approval; but you can allow some steps in advance, and a scheduled task does not always ask first. Some actions stay forbidden even with your approval, such as trading securities or moving money between accounts. Card numbers and identity documents are refused, and you can disconnect an app at any time."
         },
         {
           "q_fr": "Claude Duet est-il compatible avec le RGPD ?",
           "q_en": "Is Claude Duet GDPR-compliant?",
-          "a_fr": "On ne peut pas l'affirmer. Les pages d'Anthropic détaillent la sécurité de Duet, mais pas le pays de stockage, ni un accord de traitement propre à Duet, ni l'Europe. Un agent branché sur votre messagerie et votre CRM manipule des données de clients et de salariés : registre, base légale, durée de conservation et analyse d'impact éventuelle passent avant le branchement. Les huit questions à poser à Anthropic sont dans notre article sur Duet en France.",
+          "a_fr": "On ne peut pas l'affirmer aujourd'hui. Les pages d'Anthropic décrivent sa sécurité. Elles ne disent ni où ses données sont stockées, ni quel contrat les couvre. Sans ces deux réponses, la ligne de votre registre reste vide. Les huit questions plus haut servent à les obtenir.",
           "a_en": "It cannot be said today. Anthropic's article describes Duet's security, but says nothing about data location, a Duet-specific data processing agreement or Europe. An agent that reads your mailbox and CRM processes personal data about customers and staff: record of processing, legal basis, retention period and any impact assessment need to be settled before connecting it."
         },
         {
-          "q_fr": "Claude Duet : que valent les premiers avis ?",
-          "q_en": "Claude Duet: what are the first reviews worth?",
-          "a_fr": "Les retours disponibles viennent de l'annonce d'Anthropic : des salariés de l'éditeur et trois petits entrepreneurs, dont l'une dit avoir été alertée d'un conflit entre un appel et un vol. C'est un récit d'éditeur, pas une mesure. Faites votre propre essai : 30 jours, un périmètre étroit, un journal des actions.",
-          "a_en": "As of 24 October 2026, the published feedback comes mostly from Anthropic's article: team members and three small business owners, one of whom says she was alerted to a clash between a call and a flight. These are the publisher's testimonials, not measurements. Waimia has not had access to Duet: judge it on a framed 30-day trial, with a log of actions."
+          "q_fr": "Peut-on l'utiliser depuis la France avec un abonnement payé ailleurs ?",
+          "q_en": "Peut-on l'utiliser depuis la France avec un abonnement payé ailleurs ?",
+          "a_fr": "Techniquement, c'est le pays de facturation qui décide. Je déconseille le détour. Un compte personnel ouvert à l'étranger n'a pas été signé par l'entreprise, et il ferait passer les données de vos clients par un service que son éditeur n'ouvre pas en Europe.",
+          "a_en": "Techniquement, c'est le pays de facturation qui décide. Je déconseille le détour. Un compte personnel ouvert à l'étranger n'a pas été signé par l'entreprise, et il ferait passer les données de vos clients par un service que son éditeur n'ouvre pas en Europe."
         }
       ]
     },

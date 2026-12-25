@@ -8,7 +8,7 @@ ${petiteRoue(866, 148, 22, 0)}${petiteRoue(908, 150, 20, 0)}
 ${F('g1', 'M-2000 170H4000V196H-2000Z')}${F('g2', 'M-2000 196H4000V300H-2000Z')}<g class="ve-ti">${T('g1', 'M250 218H590V282H250ZM640 218H980V282H640ZM1030 218H1370V282H1030Z', 4)}${F('b76', 'M398 240H442V250H398ZM788 240H832V250H788ZM1178 240H1222V250H1178Z')}</g></svg>`;
 export const atelier = ({ s, suite = '' }) => `<section class="s s-teinte claire ve-w" id="${s.id}" aria-labelledby="t-${s.id}" style="${teinte('conseil', 'jour')}"><div class="ve-wg"><div class="ve-wt"><h2 class="titre" id="t-${s.id}">${riche(s.h2)}</h2>${s.conseil ? `<blockquote><p>${riche(s.conseil.texte)}</p></blockquote><p class="ve-wn">${riche(s.conseil.nom || '')}${s.conseil.lien ? `<br>${lien(s.conseil.lien)}` : ''}</p>` : ''}</div>
 <ul class="ve-ca" data-visuel>${s.liste.map((x, i) => `<li><span class="ve-cl" style="--i:${i}"><img src="${x.img}" alt="${x.alt || ''}" width="1440" height="900" loading="lazy"></span><div><h3>${riche(x.t)}</h3><p>${riche(x.d)}</p>${x.lien ? `<p>${lien(x.lien)}</p>` : ''}</div></li>`).join('')}</ul></div>
-<div class="ve-wb"${s.conseil?.photo ? '' : ' data-seul'}>${s.photo ? `<img class="ve-bu" src="${s.photo}" alt="Simon Beros, fondateur de Waimia" width="500" height="500" loading="lazy">` : ''}${etabli}</div>
+<div class="ve-wb"${s.conseil?.photo ? '' : ' data-seul'}>${s.photo ? `<img class="ve-bu" src="${s.photo}" alt="Simon Beros, ingénieur en systèmes IA" width="500" height="500" loading="lazy">` : ''}${etabli}</div>
 ${suite ? `<div class="ve-wp">${paras(suite)}</div>` : ''}</section>`;
 export const cssAtelier = `
 .page .ve-w{overflow:clip;background:var(--h1);padding-bottom:0;--y:max(.8px,min(1px,.0695vw))}

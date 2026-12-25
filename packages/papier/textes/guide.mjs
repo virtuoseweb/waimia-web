@@ -9,7 +9,7 @@ export default {
       lede: "Chaque mois, quelqu'un recopie les factures reçues par e-mail. Une IA peut les lire et préparer la saisie. Elle lira aussi bien celle dont l'IBAN vient de changer : **elle n'approuve donc rien et ne paie rien.** Voici ce qui reste à votre comptable, et quand un abonnement suffit.",
       boutons: [['15 min avec Simon', 'APPEL']],
       mention: "Appel gratuit de 15 minutes, pour une question sur vos factures. L'audit, 45 minutes, regarde toute l'entreprise et finit par un compte rendu écrit.",
-      signature: { nom: 'Simon Beros', maj: 'Mis à jour le 24 décembre 2026', lecture: '11 min de lecture' },
+      signature: { nom: 'Simon Beros', maj: 'Mis à jour le 25 décembre 2026', lecture: '11 min de lecture' },
       fronton: { titre: 'Factures fournisseurs', seance: 'Séance de 11 min' } },
 
     { id: 'reponse', fond: 'papier', 
@@ -49,7 +49,7 @@ export default {
         { t: 'Rapprochement', outil: 'Compare au bon de commande et au bon de réception.', personne: "Tranche l'écart, appelle le fournisseur." },
         { t: 'Imputation', outil: "Propose le compte de charge, d'après les écritures passées.", personne: 'Valide la règle, traite le cas nouveau.' },
         { t: 'Validation et paiement', outil: 'Prépare la liste à payer, relance ceux qui doivent approuver.', personne: 'Donne son accord, déclenche le paiement.' }],
-      apres: ["**Vos factures arrivent par e-mail ?** [Pennylane](https://help.pennylane.com/fr/articles/185021-importer-des-factures-par-transfert-d-e-mail), [Qonto](https://support-fr.qonto.com/hc/fr/articles/23947591709457-Comment-fonctionne-le-transfert-de-justificatif), [Dext](https://help.dext.com/fr/articles/106201-comment-configurer-un-transfert-automatique-d-e-mails-vers-dext) et [Libeo](https://help.libeo.io/fr/articles/5881180-comment-envoyer-les-documents-recus-par-mail-vers-mon-compte-libeo) vous donnent chacun une adresse de collecte. Dans Gmail ou Outlook, une règle y transfère les messages de vos fournisseurs qui portent une pièce jointe.", "Aucun de ces logiciels ? n8n, qui relie vos outils entre eux, lit les PDF reçus dans Gmail et remplit un tableau, avec ce [modèle n8n](/ressources/templates-n8n).", "Une facture électronique arrive déjà rangée en champs. Demandez à l'éditeur s'il les importe : relire le PDF ramène [ce que la reconnaissance de caractères (OCR) lit de travers](/blog/saisie-automatique-factures-pme)."],
+      apres: ["**Vos factures arrivent par e-mail ?** [Pennylane](https://help.pennylane.com/fr/articles/185021-importer-des-factures-par-transfert-d-e-mail), [Qonto](https://support-fr.qonto.com/hc/fr/articles/23947591709457-Comment-fonctionne-le-transfert-de-justificatif), [Dext](https://help.dext.com/fr/articles/106201-comment-configurer-un-transfert-automatique-d-e-mails-vers-dext) et [Libeo](https://help.libeo.io/fr/articles/5881180-comment-envoyer-les-documents-recus-par-mail-vers-mon-compte-libeo) vous donnent chacun une adresse de collecte. Dans Gmail ou Outlook, une règle y transfère les messages de vos fournisseurs qui portent une pièce jointe.", "Aucun de ces logiciels ? n8n, qui relie vos outils entre eux, lit les PDF reçus dans Gmail et remplit un tableau, avec ce [modèle n8n](/ressources/templates-n8n).", "Une facture électronique arrive déjà rangée en champs. Demandez à l'éditeur s'il les importe : relire le PDF ramène [ce que la reconnaissance de caractères (OCR) lit de travers](/ressources/guides/automatisation-comptable#saisie)."],
       marge: [['Archivage', "Dix ans, d'après le Code de commerce (article L123-22). Gardez le fichier reçu, tel quel."]] },
 
     { id: 'seuils', fond: 'papier', 
@@ -89,11 +89,11 @@ export default {
 
     { id: 'grille', fond: 'nuit', 
       h2: 'La grille qui peut vous répondre « pas un agent »',
-      p: ["Une même erreur revient dans votre test ? Avant de signer pour un agent, remplissez cette grille avec la personne qui saisit vos factures : le cas, les données, les droits, les garde-fous, la mesure. Elle conclut : prêt, à retravailler, ou pas d'agent."],
+      p: ["Une même erreur revient dans votre test ? Avant de signer pour un agent, remplissez cette grille avec la personne qui saisit vos factures : le cas, les données, les droits, les garde-fous, la mesure. Elle conclut : un agent, une simple automatisation, ou attendre."],
       couverture: "Grille de cadrage d'un premier agent IA",
       champs: ['E-mail professionnel', 'Entreprise (facultatif)'],
       bouton: 'Recevoir la grille',
-      mention: 'PDF de 9 pages, envoyé par e-mail.',
+      mention: 'PDF de 13 pages, envoyé par e-mail.',
       relance: "Simon vous écrit une fois, trois jours plus tard, sauf refus ici ou dans l'e-mail. Aucune liste sans votre accord.",
       refus: "Je préfère que Simon ne m'écrive pas trois jours plus tard." },
 
@@ -115,11 +115,11 @@ export default {
         { h3: 'Un logiciel suffit si', l: ['les exceptions du test sont rares (une sur dix), ou toutes différentes ;', "l'imputation suit des règles simples ;", 'et il se branche à votre comptabilité.'] },
         { h3: 'Un agent se discute si', l: ['le temps perdu tient à une règle propre à votre métier ;', 'ou le logiciel ne lit pas vos commandes ;', 'ou vos pièces ne sont pas toutes des factures.'] },
         { h3: 'Aucun des deux si', l: ['vous recevez quelques dizaines de factures par mois ;', 'ou elles ont toutes la même forme.'] }],
-      apres: ["Dans ce dernier cas, saisir à la main ou [automatiser le processus](/services/automatisations) avec une règle fixe coûte moins cher. Des robots cliquent aussi à l'écran (RPA) : voyez [RPA ou agent IA : comment choisir](/ressources/guides/rpa-ou-agent-ia)."] },
+      apres: ["Vous hésitez entre les deux premiers ? Voyez [quand acheter et quand faire développer](/blog/application-metier-exemples-pme#choisir). Dans le dernier cas, saisir à la main ou passer par [une automatisation](/services/systemes-operationnels-ia) à règle fixe coûte moins cher. Des robots cliquent aussi à l'écran (RPA) : voyez [RPA ou agent IA : comment choisir](/ressources/guides/rpa-ou-agent-ia)."] },
 
     { id: 'prix', fond: 'papier', 
       h2: "Dès 0 € en logiciel, dès 2 000 € HT sur mesure : quel budget ?",
-      p: ["Qonto, Pennylane et Dext démarrent entre 0 et 25 € HT par mois (prix lus le 22 décembre 2026).", "Un agent sur mesure commence à 2 000 € HT, sur devis, puis 99 € HT par mois d'hébergement et de maintenance. Le prix monte avec le nombre de logiciels à brancher et de formes de documents. L'usage du modèle d'IA s'ajoute, sans marge. Le délai est écrit dans votre devis, le reste dans [mes tarifs](/tarifs)."],
+      p: ["Qonto, Pennylane et Dext démarrent entre 0 et 25 € HT par mois (prix lus le 22 décembre 2026).", "Un agent sur mesure commence à 2 000 € HT, sur devis, puis 99 € HT par mois d'hébergement et de maintenance. Le prix monte avec le nombre de logiciels à brancher et de formes de documents. L'usage du modèle d'IA s'ajoute, sans marge. Le délai est écrit dans votre devis, le reste dans [mes tarifs](/tarifs). Pour tous les postes d'un budget : [combien coûte un projet IA](/ressources/guides/cout-projet-ia-pme)."],
       h3: 'Le temps gagné, je le compte après les exceptions',
       table: { legende: "Exemple pour 150 factures par mois. Ce n'est pas une mesure.", tetes: ['Poste', 'Hypothèse', 'Par mois'], lignes: [
         ['Saisie manuelle', '150 factures à 6 min', '15 h'],
@@ -127,7 +127,7 @@ export default {
         ['Avoirs, scans, nouveaux fournisseurs', '30 factures à 10 min au lieu de 2', '4 h de plus'],
         ['Temps libéré', '15 h, moins 5 h, moins 4 h', '6 h, pas 10'],
       ] },
-      apres: ["Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. À une sur dix, vous gagnez 8 heures ; à une sur deux, plus rien.", "Calculez votre retour sur investissement dans le [calculateur de ROI de l'IA](/ressources/outils/calculateur-roi-ia). Si l'économie ne couvre pas l'outil, gardez la saisie."] },
+      apres: ["Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. À une sur dix, vous gagnez 8 heures ; à une sur deux, plus rien.", "Calculez votre retour sur investissement dans le [calculateur de ROI de l'IA](/ressources/outils/calculateur-roi-ia). Si l'économie ne couvre pas l'outil, gardez la saisie. La méthode : [ROI d'une automatisation](/ressources/guides/roi-automatisation)."] },
 
     { id: 'suites', fond: 'rue, nuit', 
       h2: "Ensuite : vous raccorder, me confier votre règle, ou faire le calcul",
@@ -137,18 +137,19 @@ export default {
         { href: '/ressources/outils/calculateur-roi-ia', slug: 'calculateur-roi-pompe', metier: 'bleu', arret: 'Calculateur', court: 'Calculer le gain', titre: 'Calcul du ROI IA : temps récupérable et budget maximal', raison: 'Vous voulez votre propre chiffre avant de décider.' }] },
 
     { id: 'questions', fond: 'papier', 
-      h2: 'Automatisation des factures fournisseurs : cinq questions fréquentes',
+      h2: 'Automatisation des factures fournisseurs : six questions fréquentes',
       questions: [
         { q: 'À quoi faire attention en choisissant un outil ?', r: ['À trois réponses, à obtenir par écrit. Que fait-il quand un IBAN change ? Où partent les données de vos factures ? Comment reprenez-vous vos pièces en partant ? Pour les données, suivez ma [liste de contrôle RGPD pour agents IA](/ressources/guides/rgpd-agents-ia-checklist).'] },
         { q: 'Existe-t-il une plateforme agréée gratuite ?', r: ["Oui. Dext a un compte gratuit qui reçoit les factures électroniques, sans lire vos PDF ([aide de Dext](https://help.dext.com/fr/articles/340843-qu-est-ce-que-dext-facturation), octobre 2026). Qonto affiche son outil de facturation à 0 € par mois ; demandez si la lecture des PDF est comprise."] },
         { q: "J'ai reçu deux fois la même facture : laquelle payer ?", r: ["Une seule. Comparez numéro, fournisseur, montants et coordonnées bancaires, puis marquez l'autre comme doublon : c'est le conseil de la DGFiP (décembre 2026). Si seul l'IBAN diffère, suspendez le paiement et appelez."] },
-        { q: "L'outil remplace-t-il mon expert-comptable ?", r: ["Non. Il prépare la saisie, il ne la certifie pas. Parlez-en à votre cabinet avant de choisir, c'est lui qui reprendra les écritures. J'ai séparé [ce qui s'automatise en comptabilité fournisseurs, et ce qui reste humain](/cas-usages/finance-comptabilite)."] },
-        { q: 'Quelle solution pour une ETI de 500 personnes ?', r: ["Je travaille avec des entreprises de 250 personnes au plus. Dans une ETI de 500 personnes, gardez les cinq étapes, avec un approbateur par service et un rapprochement fait dans l'ERP, qui réunit achats, stocks et comptabilité."] }] },
+        { q: "L'outil remplace-t-il mon expert-comptable ?", r: ["Non. Il prépare la saisie, il ne la certifie pas. Parlez-en à votre cabinet avant de choisir, c'est lui qui reprendra les écritures. De son côté, voici [ce qu'un cabinet délègue à l'IA et ce qu'il signe](/secteurs/comptabilite)."] },
+        { q: "Quelle solution pour les factures fournisseurs d'une ETI de 500 personnes ?", r: ["Je travaille avec des TPE et des PME. Dans une ETI de 500 personnes, gardez les cinq étapes, avec un approbateur par service et un rapprochement fait dans l'ERP, qui réunit achats, stocks et comptabilité."] },
+        { q: 'Combien de temps garder une facture fournisseur ?', r: ["Dix ans pour un commerçant (article L123-22 du Code de commerce). La règle fiscale passe de six à dix ans au 1er janvier 2027, pour les pièces dont le délai expire après cette date ([loi du 25 juin 2026, article 36](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054312311)). Une facture électronique se garde dans son format d'origine."] }] },
 
     { id: 'cloture', fond: 'nuit', 
       h2: 'Sortez trente factures, remplissez la grille',
       p: ["La facture à l'IBAN changé demande un coup de fil. Pour les autres, la grille vous dira si un agent a sa place."],
       boutons: [['Recevoir la grille', '#grille'], ['15 min avec Simon', 'APPEL']],
-      mention: "PDF de 9 pages, par e-mail. Ou 15 minutes d'appel gratuit, même si la réponse est « gardez votre logiciel »." },
+      mention: "PDF de 13 pages, par e-mail. Ou 15 minutes d'appel gratuit, même si la réponse est « gardez votre logiciel »." },
   ],
 };

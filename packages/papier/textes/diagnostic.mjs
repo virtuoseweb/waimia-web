@@ -10,7 +10,7 @@ export default {
       boutons: [['Faire le diagnostic', '#questionnaire'], ['15 min avec Simon', 'APPEL']],
       mention: "Quatre minutes, un niveau, une priorité. Si vous avez déjà un cas précis, prenez plutôt l'appel gratuit de 15 minutes.",
       reponse: "Le diagnostic IA situe votre entreprise sur cinq niveaux de maturité, de l'exploration à la transformation, à partir de cinq dimensions : données, process, compétences, gouvernance et direction. Dix questions, quatre minutes : vous obtenez un niveau de 1 à 5, une note par dimension et le point à traiter en premier.",
-      franc: "Je suis [consultant IA indépendant pour PME](/services/consultant-ia-claude), et pourtant, au niveau 1, je vous dis de ne pas lancer de projet. Au niveau 5, de vous passer d'audit.",
+      franc: "Je suis consultant IA indépendant pour PME, et pourtant, au niveau 1, je vous dis de ne pas lancer de projet. Au niveau 5, de vous passer d'audit.",
       signature: { nom: 'Simon Beros', maj: 'Mis à jour le 25 décembre 2026' },
       reperes: [['Le résultat', 'À l’écran, sans e-mail'], ['Le rapport en PDF', 'Par e-mail, si vous le demandez'], ['Vos réponses', 'Gardées dans votre navigateur']] },
 
@@ -82,13 +82,13 @@ export default {
       libelles: ['Portrait type', 'À faire'],
       niveaux: [
         { t: 'Niveau 1, Exploration', points: '0 à 6 points', lecture: "Curiosité sans passage à l'action. Pas d'outil utilisé régulièrement, des données et des process peu formalisés.",
-          suite: "Ne lancez pas de projet IA maintenant. Écrivez vos tâches récurrentes, centralisez les données clients, et testez un assistant sur un seul métier. Pour l'assistant, j'ai comparé [Claude et ChatGPT en entreprise](/ressources/comparatifs/claude-vs-chatgpt-pme)." },
+          suite: "Ne lancez pas de projet IA maintenant. Écrivez vos tâches récurrentes, centralisez les données clients, et testez un assistant sur un seul métier. Le [guide de l'IA en PME](/blog/ia-pme-guide-complet-2026) dit dans quel ordre avancer ensuite." },
         { t: 'Niveau 2, Expérimentation', points: '7 à 13 points', lecture: 'Des usages individuels, sans cadre ni objectif. Des essais isolés, rien en production.',
-          suite: "Passez d'essais dispersés à un seul cas cadré : une tâche répétitive, mesurée avant, automatisée avec validation humaine, mesurée après. Cinq critères aident à trouver [quelles tâches automatiser en premier](/ressources/guides/taches-a-automatiser-pme). Vous pouvez aussi choisir avec moi, pendant [l'audit gratuit](/audit-ia-pme)." },
+          suite: "Passez d'essais dispersés à un seul cas cadré : une tâche répétitive, mesurée avant, automatisée avec validation humaine, mesurée après. Choisissez-la seul, ou avec moi pendant [l'audit gratuit](/audit-ia-pme)." },
         { t: 'Niveau 3, Adoption', points: '14 à 20 points', lecture: "Un à trois cas d'usage actifs, des premiers résultats mesurés, des données en partie structurées.",
           suite: "Cartographiez l'ensemble des tâches, puis choisissez les deux chantiers suivants d'après leur volume. L'[audit IA pour PME](/audit-ia-pme) commence ce travail : 45 minutes en visio, gratuit, un ou deux chantiers classés." },
         { t: 'Niveau 4, Intégration', points: '21 à 26 points', lecture: "L'IA est intégrée aux process principaux, avec une gouvernance, des équipes formées et une mesure régulière.",
-          suite: "L'enjeu devient la fiabilité et le coût : supervision des agents, traçabilité des actions, revue des validations humaines. Passez en revue [les accès et les droits de chaque agent IA](/blog/acces-agent-ia-identifiants-pme), un par un." },
+          suite: "L'enjeu devient la fiabilité et le coût : supervision des agents, traçabilité des actions, revue des validations humaines. Passez en revue les accès et les droits de chaque agent IA, un par un." },
         { t: 'Niveau 5, Transformation', points: '27 à 30 points', lecture: "L'IA est présente dans toute l'activité, pilotée avec des objectifs et un budget.",
           suite: "Vous n'avez pas besoin d'un audit de découverte. Si un sujet précis bloque, décrivez-le directement par [le formulaire de contact](/contact?intent=message)." }] },
 

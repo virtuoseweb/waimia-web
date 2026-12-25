@@ -6,8 +6,8 @@ const e = euros, ht = (n) => `${e(n)} HT`, [MIEUX, SYSTEME] = ['standard', 'syst
 const ANNEE = [0, CADRAGE, PREMIER, -CADRAGE, 12 * FORFAITS[0]], AN = ht(ANNEE.reduce((a, b) => a + b)), COMPRIS = Object.values(HEBERGEMENT).reduce((a, b) => a + b);
 
 export default {
-  page: { modele: 'tarifs', route: '/tarifs', requete: 'tarif agence ia', title: `Tarif agence IA : audit gratuit, sprint de ${SCOPING_SPRINT_HOURS} h à ${ht(CADRAGE)}`,
-    description: `Audit IA gratuit de ${MIN} min, sprint de cadrage à ${ht(CADRAGE)}, pilote dès ${ht(PREMIER)}, maintenance dès ${ht(FORFAITS[0])}/mois. Devis ferme après l'audit.` },
+  page: { modele: 'tarifs', route: '/tarifs', requete: 'tarif agence ia', title: `Tarif agence IA : audit gratuit, projet dès ${ht(PREMIER)}`,
+    description: `Audit IA gratuit de ${MIN} min, premier système dès ${ht(PREMIER)}, cadrage facultatif à ${ht(CADRAGE)}, suivi dès ${ht(FORFAITS[0])} par mois. Le devis ferme suit l'audit.` },
 
   sections: [
     { id: 'heros', fond: 'bleu, jour', 
@@ -36,7 +36,7 @@ export default {
       h2: `Une première année entière : ${AN}, ligne par ligne`,
       intro: "Client inventé, prix publiés : un loueur de matériel ne recopie plus ses bons de retour. Sous chaque ligne, où vérifier le prix.",
       lignes: [`Audit, ${MIN} minutes`, `Cadrage, ${SCOPING_SPRINT_HOURS} heures`, 'Premier système, au prix de départ', 'Cadrage déduit, projet signé sous 30 jours', `Douze mois de Suivi à ${e(FORFAITS[0])}, hébergement compris`].map((t, i) => [t, e(ANNEE[i]).replace('-', '−')]),
-      ou: ['[Audit IA](/audit-ia-pme)', '[Application métier](/services/applications-internes)', '[Automatisation](/services/automatisations)', 'Même page', '[Forfait Suivi](#maintenance)'],
+      ou: ['[Audit IA](/audit-ia-pme)', '[Application métier](/services/applications-internes)', '[Automatisation](/services/systemes-operationnels-ia)', 'Même page', '[Forfait Suivi](#maintenance)'],
       total: ['Première année, hors taxes', AN.replace(' HT', '')],
       lecture: "Sans cadrage, le total est le même.",
       mois: { h3: "Ce qui peut s'ajouter", p: `L'usage du modèle, n8n s'il en faut un, vos demandes nouvelles à ${ht(HOURLY_RATE_EUR)} de l'heure.` },
@@ -55,13 +55,13 @@ export default {
       intro: `Vos clients s'y connectent. **Dès ${ht(PREMIER)}** : ils suivent leur dossier. **${e(MIEUX)}**, indicatif : plusieurs démarches, reliées à votre logiciel de suivi client. **${e(RELIES)}**, indicatif : dossiers, documents, devis et demandes. **${e(SYSTEME)} et plus** : plusieurs systèmes à relier. Pour payer moins : une seule tâche, des fiches sans doublon.`,
       invitation: 'Quel projet ressemble au vôtre ?',
       choix: [
-        { id: 'tache', t: 'Supprimer une ressaisie', prix: `Dès ${ht(PREMIER)}`, dit: 'Premier système : une automatisation.', exemple: "Un bon de commande reçu par e-mail entre dans votre logiciel.", lien: ['Automatisation', '/services/automatisations'] },
+        { id: 'tache', t: 'Supprimer une ressaisie', prix: `Dès ${ht(PREMIER)}`, dit: 'Premier système : une automatisation.', exemple: "Un bon de commande reçu par e-mail entre dans votre logiciel.", lien: ['Automatisation', '/services/systemes-operationnels-ia'] },
         { id: 'agent', t: 'Confier une tâche à un agent', prix: `Dès ${ht(PREMIER)}`, dit: 'Premier système : un agent IA.', exemple: 'Il lit la boîte contact@, prépare la réponse, attend votre accord.', lien: ['Agents IA', '/services/agents-ia'] },
         { id: 'site', t: 'Créer ou refaire un site', prix: `${ht(SITES.vitrine)}, prix fixe`, dit: 'Cinq pages, une maquette, deux tours de retouches.', exemple: `Boutique : ${e(SITES.boutique)}. Site complet : ${e(SITES.complet)}.`, lien: ['Site internet', '/services/site-web-ia'] },
         { id: 'entretien', t: 'Faire entretenir un site', prix: `Dès ${ht(WEB.maintenance.essentielle)} par mois`, dit: 'Mises à jour, sauvegardes, hébergement compris.', exemple: `Un site et un agent : un seul forfait, dès ${e(FORFAITS[0])}.`, lien: ['Maintenance de site', '/services/maintenance-growth'] },
         { id: 'outil', t: "Donner un outil à l'équipe", prix: `${ht(MIEUX)}, indicatif`, dit: 'Une application de 3 à 5 écrans, avec un agent.', exemple: 'Le technicien note sa visite, le compte rendu se rédige.', lien: ['Application métier', '/services/applications-internes'] },
-        { id: 'espace', t: 'Ouvrir un espace client', prix: `Dès ${ht(PREMIER)}`, dit: 'Premier système : vos clients suivent leur dossier.', exemple: `De ${nu(PREMIER)} à ${e(SYSTEME)} : le détail est juste dessous.`, lien: ['Portail client', '/services/portail-client'] },
-        { id: 'relier', t: 'Relier plusieurs services', prix: `Dès ${ht(RELIES)}`, dit: 'Automatisations et agents sur une même base.', exemple: "Commandes, stock et factures lisent la même fiche.", lien: ["Agence d'automatisation IA", '/services/systemes-operationnels-ia'] },
+        { id: 'espace', t: 'Ouvrir un espace client', prix: `Dès ${ht(PREMIER)}`, dit: 'Premier système : vos clients suivent leur dossier.', exemple: `De ${nu(PREMIER)} à ${e(SYSTEME)} : le détail est juste dessous.`, lien: ["Le prix d'un logiciel sur mesure", '/blog/combien-coute-logiciel-metier-sur-mesure'] },
+        { id: 'relier', t: 'Relier plusieurs services', prix: `Dès ${ht(RELIES)}`, dit: 'Automatisations et agents sur une même base.', exemple: "Commandes, stock et factures lisent la même fiche.", lien: ['ERP et CRM sur mesure', '/services/erp-crm-sur-mesure'] },
         { id: 'produit', t: 'Vendre votre logiciel', prix: `${ht(WEB.app.mvp)}, prix fixe`, dit: 'Inscription, comptes séparés et paiement compris.', exemple: 'Votre savoir-faire devient un service en ligne.', lien: ['MVP SaaS', '/services/mvp-saas'] }],
       autre: ['Formation, visibilité, prospection', '#autres'],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
@@ -90,7 +90,7 @@ export default {
       table: { legende: 'Hors taxes', tetes: ['Vous voulez', 'Prix HT', 'Bon à savoir'], lignes: [
         ['[Formations IA](/formations)', FORMATIONS.map(({ price, hours }) => `${e(price)} les ${hours} heures`).join(', '), 'Par session de 8 personnes au plus, via Akigora, certifié Qualiopi'],
         ['[Un agent vocal IA](/services/agent-vocal-ia)', `Dès ${e(PREMIER)}`, 'Sur devis'],
-        ['Une application mobile', `Dès ${e(WEB.app.mobile)}`, 'Sur devis'],
+        ['[Une application mobile](/services/application-mobile)', `Dès ${e(WEB.app.mobile)}`, 'Sur devis'],
         ['Être trouvé sur Google et par les IA', `Dès ${e(WEB.pack.visibilite)} par mois`, 'Engagement de 3 mois'],
         ['Des annonces sur Google et Meta', `Dès ${e(WEB.ads.essentiel)} par mois`, "Le budget des annonces s'ajoute"],
         ['Une prospection automatisée', `${e(WEB.option.prospection)} par mois`, `Essai gratuit sur ${SALES_SYSTEM_TRIAL_LEADS} contacts, engagement de 3 mois`],
@@ -101,7 +101,7 @@ export default {
       h2: 'Le devis ne grimpe pas sans votre accord',
       qui: 'Celui qui chiffre est celui qui construit : Simon Beros, ingénieur en systèmes IA.',
       questions: [
-        { q: 'Combien coûte une agence IA pour une PME ?', r: [`Dès ${ht(PREMIER)} chez Waimia. Ailleurs, les prix d'entrée publiés vont de 200 € HT par mois (une automatisation) à 3 000 € HT (un audit) : [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme).`] },
+        { q: 'Combien coûte une agence IA pour une PME ?', r: [`Dès ${ht(PREMIER)} chez Waimia. Ailleurs, les prix d'entrée publiés vont de 200 € HT par mois (une automatisation) à 3 000 € HT (un audit) : [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme). Pour une application entière, comparez le [prix d'un logiciel sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure) chez trois prestataires.`] },
         { q: 'Le devis peut-il grimper en route ?', r: ['Pas sans vous : une demande non prévue passe par un nouveau devis.'] },
         { q: 'Quand faut-il payer ?', r: [`La moitié à la commande, l'autre moitié à la livraison. Si vous arrêtez en route, vous ne devez que la première. Les ${e(CADRAGE)} d'un cadrage s'en déduisent en entier ([conditions de vente](/cgv)).`] },
         { q: "Et si nous en restons à l'audit ?", r: ["Vous ne devez rien, et la cartographie reste à vous."] },

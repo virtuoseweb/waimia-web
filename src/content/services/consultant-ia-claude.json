@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Consultant IA pour PME : conseil et mise en œuvre · Waimia",
+  "title_fr": "Consultant IA pour PME : conseil et réalisation · Waimia",
   "title_en": "AI consultant for SMEs: advice and implementation · Waimia",
-  "seoTitle_fr": "Consultant IA pour PME : missions, livrables et prix",
-  "description_fr": "Consultant IA pour PME : état des lieux, cas d'usage chiffrés, feuille de route et règles d'usage. Sprint de cadrage {{prix.sprint}} € HT, audit gratuit.",
+  "seoTitle_fr": "Consultant IA pour PME : conseil, livrables, prix",
+  "description_fr": "Consultant IA pour PME : état des lieux, cas d'usage chiffrés, feuille de route. Audit gratuit, puis dix heures de cadrage à {{prix.sprint}} € HT, facultatives.",
   "description_en": "AI consultant for SMBs: assessment, costed use cases, roadmap and usage rules. Scoping sprint €{{prix.sprint.en}} excl. VAT, free audit. Then delivery by the same person.",
   "slug": "consultant-ia-claude",
   "publishedAt": "2026-06-22T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "conseil",
   "tags": [
     "consultant-ia-claude",
@@ -19,103 +19,68 @@
   ],
   "sources": [
     {
-      "name": "France Num, jeu de données des activateurs (fiche Beros Simon, référencée le 11 mars 2024 ; lu le 6 octobre 2026)",
+      "name": "France Num, fiche de l'activateur Beros Simon, référencée le 11 mars 2024",
       "url": "https://www.francenum.gouv.fr/activateurs/beros-simon",
       "type": "state"
     },
     {
-      "name": "Anthropic, Claude Partner Network (lu le 5 octobre 2026)",
-      "url": "https://www.anthropic.com/news/claude-partner-network",
-      "type": "enterprise"
-    },
-    {
-      "name": "Anthropic, aide d'administration Team et Enterprise (lue le 5 octobre 2026)",
-      "url": "https://support.claude.com/en/articles/13455879",
-      "type": "enterprise"
-    },
-    {
-      "name": "Claude, conformité régionale (lue le 6 octobre 2026)",
-      "url": "https://claude.com/regional-compliance",
-      "type": "enterprise"
-    },
-    {
-      "name": "Claude Code, documentation des coûts (lue le 5 octobre 2026)",
-      "url": "https://code.claude.com/docs/en/costs",
-      "type": "enterprise"
-    },
-    {
-      "name": "Anthropic, Claude Cowork et le chat ne font plus qu'un (lue le 5 octobre 2026)",
-      "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
-      "type": "enterprise"
-    },
-    {
-      "name": "Studeria, TJM d'un consultant IA en 2026 (organisme de formation ; publié le 20 juillet 2026, mis à jour le 5 octobre 2026 ; lu le 16 octobre 2026)",
+      "name": "Studeria, organisme de formation, prix à la journée d'un consultant IA en 2026 (mis à jour le 5 octobre 2026)",
       "url": "https://www.studeria.fr/articles-de-blog/tjm-consultant-ia-2026-tarifs-grille",
       "type": "enterprise",
       "publishedAt": "2026-07-20",
       "author": "Matthieu Baranez"
     },
     {
-      "name": "OpenAI, « Bringing dots to more people in ChatGPT » (2 décembre 2026), lu le 3 décembre 2026",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "name": "Palantir, page de recrutement des étudiants : développeur ou forward deployed engineer",
+      "url": "https://www.palantir.com/careers/students/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, où sont traitées et gardées les données",
+      "url": "https://privacy.claude.com/en/articles/7996890",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, annonce du Claude Partner Network et de sa certification (12 mars 2026)",
+      "url": "https://www.anthropic.com/news/claude-partner-network",
       "type": "enterprise",
-      "publishedAt": "2026-12-02"
+      "publishedAt": "2026-03-12"
     }
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Conseil IA / Cadrage / Accompagnement Claude",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "serviceType": "Conseil en intelligence artificielle pour PME : audit, cadrage et feuille de route",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Combien coûte un consultant IA pour une PME ?",
-      "a": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : état des lieux d'une équipe et cadrage d'un premier chantier. Une feuille de route sur plusieurs services fait l'objet d'un devis, que vous validez avant de commencer. Rien ne part en production pendant le conseil ; un chantier retenu passe ensuite en pilote, dès {{prix.pilote}} € HT."
+      "q": "Comment préparer le premier appel ?",
+      "a": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'une d'elles vous fera penser à la vôtre."
     },
     {
-      "q": "Consultant IA ou freelance IA : quelle différence ?",
-      "a": "Le consultant décide quoi faire et dans quel ordre ; le freelance réalise un chantier déjà défini. Chez Waimia, la même personne cadre puis construit, donc chaque recommandation arrive avec son coût de réalisation."
-    },
-    {
-      "q": "Comment choisir un consultant IA ?",
-      "a": "Choisissez sur preuves. Demandez un livrable d'une mission passée, même anonymisé, et lisez-le. Demandez qui construit après le conseil, et à quel prix. Demandez enfin ce qu'il vous déconseille de faire : un consultant qui ne sait pas chiffrer la réalisation de ses recommandations, ou qui n'en écarte aucune, vous vend une étude."
-    },
-    {
-      "q": "Un consultant Claude, ça sert à quoi si on a déjà les licences ?",
-      "a": "Il fait rapporter les licences que vous payez déjà. Il règle l'offre et le nombre de sièges, la console d'administration (Cowork, exécution dans le cloud, connecteurs, plugins) et les données autorisées, transforme les bonnes consignes en skills diffusés par plugin, puis forme un référent. Sans ce travail, Claude reste un chat de plus."
-    },
-    {
-      "q": "Par où commencer un projet IA en PME ?",
-      "a": "Par une seule équipe et ses tâches récurrentes, chiffrées en heures. Nous gardons celle où le gain est le plus net et le risque le plus bas, nous la prototypons et la testons, puis un pilote (dès {{prix.pilote}} € HT) l'installe en production. Vous mesurez avant de passer à la suivante. Je déconseille d'en lancer deux à la fois."
-    },
-    {
-      "q": "Qu'est-ce qu'une charte IA d'entreprise ?",
-      "a": "Un document court qui fixe les règles d'usage de l'IA : outils autorisés, données interdites, usages qui exigent une relecture humaine, personne à contacter. Il protège l'entreprise et donne aux salariés un cadre clair. Le bon format tient sur une page, signée par la direction."
+      "q": "Nous avons déjà Claude ou ChatGPT : à quoi sert un consultant ?",
+      "a": "À faire servir les licences que vous payez. Je règle les accès et les données autorisées, j'écris avec vos équipes les consignes de leurs tâches les plus fréquentes, puis je forme un référent. Sans ce travail, chacun redécouvre l'outil dans son coin."
     },
     {
       "q": "Combien de temps dure une mission de conseil IA ?",
-      "a": "Le délai est écrit dans votre devis. L'état des lieux d'une équipe va plus vite qu'une feuille de route qui couvre plusieurs services. Des personnes à interroger indisponibles retardent l'étude : réservez-leur du temps avant le démarrage."
+      "a": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
     },
     {
-      "q": "Le conseil couvre-t-il le RGPD et l'AI Act ?",
-      "a": "Pour une PME qui utilise l'IA, oui : charte d'usage, recensement des traitements de données personnelles pour votre registre, situation de vos usages face à l'AI Act, réglages de l'outil retenu. Le conseil ne remplace pas un juriste : sur un contrat ou un traitement sensible, votre DPO ou votre avocat a le dernier mot."
+      "q": "Où partent nos données ?",
+      "a": "Chez l'éditeur du modèle que nous retenons ensemble. Les applications Claude, par exemple, <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">gardent les données aux États-Unis</a>, écrit Anthropic, leur éditeur. C'est à décider avant d'ouvrir les comptes : le registre le note, usage par usage, et certains dossiers n'y entrent jamais."
     },
     {
-      "q": "Intervenez-vous à distance ou sur site ?",
-      "a": "Les deux. Nous travaillons à distance depuis Bordeaux pour des entreprises partout en France, et nous nous déplaçons à Bordeaux, Montpellier, Lyon et Paris quand la mission le demande."
+      "q": "Le conseil couvre-t-il le RGPD et le règlement européen sur l'IA ?",
+      "a": "Oui, pour vos usages : la charte, la liste des traitements à porter à votre registre, et ce que le règlement européen, l'AI Act, demande pour chacun. Je ne remplace pas un juriste : sur un contrat ou des données de santé, votre avocat a le dernier mot."
     },
     {
-      "q": "Que comprend un conseil en stratégie IA pour une PME ?",
-      "a": "Cinq livrables : un état des lieux par équipe, des cas d'usage classés par valeur et par faisabilité, une feuille de route chiffrée de trois chantiers au plus, une charte d'usage de l'IA et un plan de formation. La construction se chiffre à part, une fois la décision prise."
+      "q": "Un consultant IA doit-il être certifié ?",
+      "a": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un livrable, même anonymisé, et un client à appeler."
     },
     {
-      "q": "Accompagnement intelligence artificielle : jusqu'où va la mission ?",
-      "a": "Le conseil s'arrête à la décision. L'accompagnement continue : comités réguliers pour piloter les chantiers retenus, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis, que vous validez avant de commencer. Le travail technique, lui, passe par l'intégration."
-    },
-    {
-      "q": "Pourquoi une mission de conseil IA échoue-t-elle ?",
-      "a": "Pour trois raisons. La feuille de route dort dans un tiroir parce que personne n'en répond et qu'aucune date n'est posée. La liste est si longue que tout y est prioritaire. Ou la décision s'est prise sans les équipes qui utiliseront l'outil. Nos garde-fous : un responsable interne par chantier, trois chantiers au plus, des entretiens dès le départ."
+      "q": "Vous déplacez-vous ?",
+      "a": "Oui. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé."
     }
   ],
   "faq_en": [
@@ -178,27 +143,27 @@
         "alt_en": "Illustration: a large map unfolded on the ground, one person points at a precise spot, another plants a flag",
         "side": "right"
       },
-      "kicker_fr": "§ Consultant IA",
+      "kicker_fr": "Conseil IA",
       "kicker_en": "§ AI consultant",
-      "h1_fr": "Consultant IA <i class=\"acc\">indépendant</i> pour PME",
+      "h1_fr": "Conseil IA pour PME, par un <i class=\"acc\">consultant indépendant</i> qui construit aussi",
       "h1_en": "<i class=\"acc\">Independent</i> AI consultant for SMEs",
-      "lede_fr": "Consultant IA, nous disons à la direction d'une TPE ou d'une PME où l'IA vaut son prix, et où elle ne le vaut pas : état des lieux, cas d'usage chiffrés, feuille de route. Sprint de cadrage de 10 h à {{prix.sprint}} € HT, audit préalable gratuit.",
+      "lede_fr": "Trois éditeurs vous ont vendu trois outils, deux salariés utilisent leur compte personnel, et personne ne sait ce que l'IA vous rapporte. Je regarde vos tâches avec vous : ce qui vaut la peine, dans quel ordre, et ce qu'il faut laisser tranquille. Ensuite, je peux construire.",
       "lede_en": "An AI consultant helps the management of a small or mid-size business decide where AI is worth the money. The consultant delivers an assessment, costed use cases and a roadmap; Simon Beros builds afterwards.",
       "badges": [
         {
-          "label_fr": "Indépendant",
+          "label_fr": "Un seul ingénieur, du conseil à l'outil",
           "label_en": "Independent"
         },
         {
-          "label_fr": "Cas d'usage chiffrés",
+          "label_fr": "Activateur France Num",
           "label_en": "Costed use cases"
         },
         {
-          "label_fr": "Feuille de route",
+          "label_fr": "À Bordeaux et à distance",
           "label_en": "Roadmap"
         },
         {
-          "label_fr": "Conseil et mise en œuvre",
+          "label_fr": "TPE et PME, jusqu'à 250 personnes",
           "label_en": "Advice and delivery"
         }
       ],
@@ -209,176 +174,281 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Recevoir le kit conformité Claude",
-        "label_en": "Get the Claude compliance kit",
-        "href": "#kit-conformite",
+        "label_fr": "Lire un exemple",
+        "label_en": "Lire un exemple",
+        "href": "#exemple",
         "variant": "ghost"
       }
     },
     {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "anchor": "que-fait-un-consultant-ia",
+      "question_fr": "Que fait un consultant IA, et combien coûte-t-il ?",
+      "question_en": "Que fait un consultant IA, et combien coûte-t-il ?",
+      "answer_fr": "Un consultant IA (intelligence artificielle) regarde vos tâches, dit lesquelles confier à un outil et écrit dans quel ordre le faire. Chez Waimia, l'audit de 45 minutes est gratuit. Un cadrage de dix heures, facultatif, coûte {{prix.sprint}} € HT, déduits du projet signé sous 30 jours. Le consultant est aussi l'ingénieur qui construit.",
+      "answer_en": "Un consultant IA (intelligence artificielle) regarde vos tâches, dit lesquelles confier à un outil et écrit dans quel ordre le faire. Chez Waimia, l'audit de 45 minutes est gratuit. Un cadrage de dix heures, facultatif, coûte {{prix.sprint}} € HT, déduits du projet signé sous 30 jours. Le consultant est aussi l'ingénieur qui construit."
+    },
+    {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
-          "label_en": "10-hour scoping sprint, deducted from the project signed within 30 days",
+          "value": "Gratuit",
+          "label_fr": "l'audit de 45 minutes en visio, et la cartographie écrite qui suit",
+          "label_en": "l'audit de 45 minutes en visio, et la cartographie écrite qui suit",
           "emphasis": true
         },
         {
-          "value": "Écrit au devis",
-          "label_fr": "le délai : il dépend des personnes à interroger",
-          "label_en": "the timeline: it depends on the people to interview",
+          "value": "{{prix.sprint}} €",
+          "label_fr": "HT pour dix heures de cadrage, si le périmètre reste flou",
+          "label_en": "HT pour dix heures de cadrage, si le périmètre reste flou",
           "emphasis": false
         },
         {
-          "value": "3 chantiers au plus",
-          "label_fr": "chiffrés et classés dans la feuille de route",
-          "label_en": "three projects at most, costed and ranked in the roadmap",
+          "value": "12 h → 1 h",
+          "label_fr": "de travail de publication chez Amploi, avant et avec l'agent que j'ai construit (mon estimation, décembre 2026)",
+          "label_en": "de travail de publication chez Amploi, avant et avec l'agent que j'ai construit (mon estimation, décembre 2026)",
           "emphasis": false
         },
         {
-          "value": "Activateur France Num",
-          "label_fr": "référencé par France Num depuis mars 2024",
-          "label_en": "listed by France Num since March 2024",
+          "value": "600 à 900 €",
+          "label_fr": "par jour, le prix d'un consultant IA confirmé en France, selon Studeria (octobre 2026)",
+          "label_en": "par jour, le prix d'un consultant IA confirmé en France, selon Studeria (octobre 2026)",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Que fait un consultant IA ?",
-      "kicker_en": "§ What does an AI consultant do?",
-      "statement_fr": "Un <i class=\"acc\">consultant IA</i> (ou expert IA) est un intervenant extérieur chargé d'accompagner les entreprises dans trois décisions : où l'IA fait gagner un temps mesurable, dans quel ordre s'y attaquer et sous quelles règles. Il livre cette décision argumentée, pas un outil.",
-      "statement_en": "An <i class=\"acc\">AI consultant</i> (or AI expert) is an outside adviser who supports companies in identifying the tasks where artificial intelligence brings a measurable gain, ranks them by value and feasibility, and sets usage rules. The deliverable is a reasoned decision, not a tool.",
-      "pills": [
+      "maxWidth": "wide",
+      "anchor": "exemple",
+      "html_fr": "<h2>Ce que vous recevez après l'audit : un exemple, tâche par tâche</h2>\n<p>L'entreprise est inventée : un négoce de 25 personnes, 45 minutes d'appel. Votre document aura la même forme.</p>\n<table><thead><tr><th>La tâche</th><th>Par semaine</th><th>Verdict</th></tr></thead><tbody>\n<tr><td>Recopier les commandes reçues par e-mail</td><td>10 h</td><td>S'automatise. À faire en premier</td></tr>\n<tr><td>Relancer les devis</td><td>4 h</td><td>S'automatise. Un commercial relit avant l'envoi</td></tr>\n<tr><td>Rapprocher les factures des bons de commande</td><td>3 h 45</td><td>En partie : la comptable tranche les écarts</td></tr>\n<tr><td>Répondre aux questions sur le stock</td><td>3 h 45</td><td>En partie, une fois le stock juste dans le logiciel</td></tr>\n<tr><td>Préparer le reporting des ventes</td><td>1 h 30</td><td>S'automatise, plus tard</td></tr>\n<tr><td>Négocier les tarifs</td><td>1 h 30</td><td>Ne s'automatise pas : c'est du jugement, et une relation</td></tr>\n</tbody></table>\n<p>La dernière ligne vaut autant que la première : elle vous évite de payer pour rien. Le document entier se feuillette à la page de l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>. Il reste à vous, même si vous continuez sans moi.</p>",
+      "html_en": "<h2>Ce que vous recevez après l'audit : un exemple, tâche par tâche</h2>\n<p>L'entreprise est inventée : un négoce de 25 personnes, 45 minutes d'appel. Votre document aura la même forme.</p>\n<table><thead><tr><th>La tâche</th><th>Par semaine</th><th>Verdict</th></tr></thead><tbody>\n<tr><td>Recopier les commandes reçues par e-mail</td><td>10 h</td><td>S'automatise. À faire en premier</td></tr>\n<tr><td>Relancer les devis</td><td>4 h</td><td>S'automatise. Un commercial relit avant l'envoi</td></tr>\n<tr><td>Rapprocher les factures des bons de commande</td><td>3 h 45</td><td>En partie : la comptable tranche les écarts</td></tr>\n<tr><td>Répondre aux questions sur le stock</td><td>3 h 45</td><td>En partie, une fois le stock juste dans le logiciel</td></tr>\n<tr><td>Préparer le reporting des ventes</td><td>1 h 30</td><td>S'automatise, plus tard</td></tr>\n<tr><td>Négocier les tarifs</td><td>1 h 30</td><td>Ne s'automatise pas : c'est du jugement, et une relation</td></tr>\n</tbody></table>\n<p>La dernière ligne vaut autant que la première : elle vous évite de payer pour rien. Le document entier se feuillette à la page de l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>. Il reste à vous, même si vous continuez sans moi.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "Le déroulé",
+      "kicker_en": "§ How it runs",
+      "h2_fr": "Comment je travaille : vos équipes d'abord, les outils ensuite",
+      "h2_en": "How an AI consulting engagement runs",
+      "intro_fr": "Le délai est écrit dans votre devis. Il dépend surtout des personnes à rencontrer.",
+      "intro_en": "The timeline is written in your quote. It depends mostly on the availability of the people to interview.",
+      "steps": [
         {
-          "label_fr": "État des lieux",
-          "label_en": "Assessment"
+          "title_fr": "L'audit",
+          "title_en": "L'audit",
+          "meta_fr": "45 minutes, gratuit",
+          "meta_en": "45 minutes, gratuit",
+          "body_fr": "Vous racontez votre semaine. Vous savez ensuite, par écrit, si une mission vous sert ou si vous pouvez vous en passer.",
+          "body_en": "Vous racontez votre semaine. Vous savez ensuite, par écrit, si une mission vous sert ou si vous pouvez vous en passer."
         },
         {
-          "label_fr": "Priorisation",
-          "label_en": "Prioritisation"
+          "title_fr": "Les entretiens",
+          "title_en": "Les entretiens",
+          "meta_fr": "Avec ceux qui font le travail",
+          "meta_en": "Avec ceux qui font le travail",
+          "body_fr": "Je m'assois à côté de la personne qui traite les commandes, ou je regarde son écran partagé. Je note chaque étape, et surtout les exceptions.",
+          "body_en": "Je m'assois à côté de la personne qui traite les commandes, ou je regarde son écran partagé. Je note chaque étape, et surtout les exceptions."
         },
         {
-          "label_fr": "Règles d'usage",
-          "label_en": "Usage rules"
+          "title_fr": "Le tri",
+          "title_en": "Le tri",
+          "meta_fr": "Trois chantiers au plus",
+          "meta_en": "Trois chantiers au plus",
+          "body_fr": "Le temps gagné, le prix pour construire, le coût à l'usage, le risque. Ce qui ne passe pas est écarté, avec la raison.",
+          "body_en": "Le temps gagné, le prix pour construire, le coût à l'usage, le risque. Ce qui ne passe pas est écarté, avec la raison."
         },
         {
-          "label_fr": "Plan de formation",
-          "label_en": "Training plan"
+          "title_fr": "La décision",
+          "title_en": "La décision",
+          "meta_fr": "La vôtre",
+          "meta_en": "La vôtre",
+          "body_fr": "Vous construisez avec moi, avec un autre, ou pas du tout. Les documents servent dans les trois cas.",
+          "body_en": "Vous construisez avec moi, avec un autre, ou pas du tout. Les documents servent dans les trois cas."
+        }
+      ]
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper-3",
+      "kicker_fr": "Les livrables",
+      "kicker_en": "§ What you keep",
+      "title_fr": "À la fin d'une mission de conseil : six documents courts, pas un rapport",
+      "title_en": "What you keep at the end",
+      "lead_fr": "Une page chacun, ou presque. Demandez les mêmes à tout consultant IA : sans eux, vous avez acheté une conversation.",
+      "lead_en": "Short documents, written to be used by your management and teams.",
+      "items": [
+        {
+          "title_fr": "La carte des usages",
+          "title_en": "La carte des usages",
+          "body_fr": "Les tâches retenues, classées par gain et par risque. Celles que j'écarte, et pourquoi.",
+          "body_en": "Les tâches retenues, classées par gain et par risque. Celles que j'écarte, et pourquoi.",
+          "format_fr": "Liste classée",
+          "format_en": "Liste classée"
+        },
+        {
+          "title_fr": "Le schéma d'ensemble",
+          "title_en": "Le schéma d'ensemble",
+          "body_fr": "Quel outil parle à quel modèle, par quel chemin, avec quelles données. C'est l'architecture IA de votre projet.",
+          "body_en": "Quel outil parle à quel modèle, par quel chemin, avec quelles données. C'est l'architecture IA de votre projet.",
+          "format_fr": "Une page",
+          "format_en": "Une page"
+        },
+        {
+          "title_fr": "Le registre des données",
+          "title_en": "Le registre des données",
+          "body_fr": "Ce qui part chez l'éditeur du modèle, où c'est gardé, et combien de temps.",
+          "body_en": "Ce qui part chez l'éditeur du modèle, où c'est gardé, et combien de temps.",
+          "format_fr": "Données",
+          "format_en": "Données"
+        },
+        {
+          "title_fr": "Les droits",
+          "title_en": "Les droits",
+          "body_fr": "Ce que l'IA fait seule, ce qui attend l'accord d'une personne, et de laquelle.",
+          "body_en": "Ce que l'IA fait seule, ce qui attend l'accord d'une personne, et de laquelle.",
+          "format_fr": "Accès",
+          "format_en": "Accès"
+        },
+        {
+          "title_fr": "Le plan de mesure",
+          "title_en": "Le plan de mesure",
+          "body_fr": "Un chiffre par usage, relevé avant de commencer, puis après.",
+          "body_en": "Un chiffre par usage, relevé avant de commencer, puis après.",
+          "format_fr": "Mesure",
+          "format_en": "Mesure"
+        },
+        {
+          "title_fr": "La charte d'usage",
+          "title_en": "La charte d'usage",
+          "body_fr": "Les règles que vos équipes ont lues, signées par la direction.",
+          "body_en": "Les règles que vos équipes ont lues, signées par la direction.",
+          "format_fr": "Une page",
+          "format_en": "Une page"
         }
       ],
-      "specs": [
-        {
-          "label_fr": "Entretiens par métier",
-          "label_en": "Interviews per function"
-        },
-        {
-          "label_fr": "Chiffrage temps et coût",
-          "label_en": "Time and cost estimate"
-        },
-        {
-          "label_fr": "RGPD et AI Act",
-          "label_en": "GDPR and AI Act"
-        },
-        {
-          "label_fr": "Charte IA",
-          "label_en": "AI policy"
-        }
-      ]
+      "anchor": "livrables"
     },
     {
-      "type": "direct-answer",
+      "type": "pricing-cards",
       "background": "paper",
-      "question_fr": "Que fait un consultant IA, et combien ça coûte ?",
-      "question_en": "What does an AI consultant do, and what does it cost?",
-      "term_fr": "Consultant IA",
-      "term_en": "AI consultant",
-      "answer_fr": "Un consultant IA repère où l'IA vaut un investissement, chiffre chaque piste, fixe les règles d'usage et remet une feuille de route. Chez Waimia, l'audit de 45 minutes est gratuit et le sprint de cadrage de 10 heures coûte {{prix.sprint}} € HT. Au-delà, le prix est celui d'un devis que vous validez. Rien ne part en production pendant le conseil : un pilote est un chantier distinct, dès {{prix.pilote}} € HT. Pour situer ces prix, Studeria, un organisme de formation, annonce 600 à 900 € par jour pour un consultant IA confirmé en France.",
-      "answer_en": "It spots where AI is worth an investment, costs each lead, sets usage rules and hands over a roadmap. At Waimia, the audit is free (45 minutes), the 10-hour scoping sprint costs €{{prix.sprint.en}} excl. VAT; beyond that, the price is the one on a quote you approve. Nothing goes into production during the advisory phase: a pilot is a separate project, from €{{prix.pilote.en}} excl. VAT. For comparison, according to Studeria (a training provider, article updated on 5 October 2026, read on 16 October 2026), the daily rate of an experienced AI consultant in France is €600 to €900, a range whose method the publisher does not detail."
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "Les prix",
+      "kicker_en": "§ Two ways to engage",
+      "h2_fr": "Combien coûte une mission de conseil IA ? Souvent rien, parfois dix heures",
+      "h2_en": "How much does AI advisory cost",
+      "lede_fr": "L'audit suffit quand le chantier est clair. Le cadrage sert quand vous hésitez entre plusieurs, ou quand il faut essayer avant de chiffrer.",
+      "lede_en": "The fixed-price scoping sprint covers one team: a maturity diagnostic and a costed roadmap in hand. For several departments, the engagement is quoted: we work out the price with you, you approve it, then we work in sprints. Technical implementation, if decided, moves to integration, with a pilot in production from €{{prix.pilote.en}} excl. VAT.",
+      "tiers": [
+        {
+          "name_fr": "L'audit",
+          "name_en": "Scoping sprint",
+          "price": "Gratuit",
+          "period_fr": "45 minutes en visio",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Vos tâches passées en revue, une par une",
+            "Une cartographie écrite sous trois jours ouvrés",
+            "Un ou deux chantiers classés",
+            "Aucune relance ensuite"
+          ],
+          "features_en": [
+            "Vos tâches passées en revue, une par une",
+            "Une cartographie écrite sous trois jours ouvrés",
+            "Un ou deux chantiers classés",
+            "Aucune relance ensuite"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Le cadrage, facultatif",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "HT, pour dix heures",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Une équipe rencontrée, ses tâches chiffrées",
+            "Un premier essai sur vos données",
+            "Le prix et le délai de la suite, par écrit",
+            "Déduit du projet signé sous 30 jours"
+          ],
+          "features_en": [
+            "Une équipe rencontrée, ses tâches chiffrées",
+            "Un premier essai sur vos données",
+            "Le prix et le délai de la suite, par écrit",
+            "Déduit du projet signé sous 30 jours"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Plusieurs services",
+          "name_en": "Engagement on quote",
+          "price": "Sur devis",
+          "period_fr": "un prix que vous validez avant",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Des entretiens dans chaque équipe",
+            "Une feuille de route de trois chantiers au plus",
+            "La charte d'usage et le plan de formation",
+            "Un point régulier avec la direction"
+          ],
+          "features_en": [
+            "Des entretiens dans chaque équipe",
+            "Une feuille de route de trois chantiers au plus",
+            "La charte d'usage et le plan de formation",
+            "Un point régulier avec la direction"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=consultant-ia-claude&intent=suite",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ],
+      "footnote_fr": "Construire est un autre budget, sur devis : dès {{prix.pilote}} € HT pour un premier système, dès {{prix.deploiement}} € HT pour un déploiement. Pour comparer, un consultant IA confirmé facture 600 à 900 € la journée en France, <a href=\"https://www.studeria.fr/articles-de-blog/tjm-consultant-ia-2026-tarifs-grille\" rel=\"noopener noreferrer\" target=\"_blank\">selon Studeria</a>, un organisme de formation (octobre 2026).",
+      "footnote_en": "Beyond the sprint, advice is at the price on a quote you approve before we start. No subscription, no lock-in: technical implementation, if decided, moves to integration.",
+      "anchor": "prix"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Ce que fait un consultant IA, concrètement</h2>\n<p>Il passe du temps avec les personnes qui font le travail. Pour chaque équipe, il liste les tâches récurrentes, le temps qu'elles prennent, les outils et les données en jeu. Il écarte ce qui ne mérite pas d'investissement, garde quelques cas qui peuvent améliorer l'efficacité d'une équipe, avec un gain estimable et une mise en œuvre réaliste, puis chiffre chacun : temps gagné, coût de construction, coût d'usage, risque. Pour nous comparer à d'autres prestataires, lisez <a href=\"/ressources/guides/choisir-agence-ia-pme\">choisir une agence IA</a>.</p>\n<p>Le livrable tient en quelques pages : la liste classée, le premier chantier détaillé, les règles d'usage, et ce qu'il ne faut pas faire. Notre <a href=\"/ressources/guides/accompagnement-ia-pme\">guide de l'accompagnement IA en PME</a> compare les formes que prend une mission et aide à choisir la vôtre. Pour mesurer votre point de départ, le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> prend quelques minutes ; pour repérer les candidats, la <a href=\"/ressources/outils/grille-taches-a-automatiser\">grille des tâches à automatiser</a> les classe en heures par mois.</p>\n<h2>Consultant, expert, freelance ou cabinet : qui choisir</h2>\n<p>Un cabinet apporte une équipe et une méthode, à un tarif calibré pour les grands comptes. Un freelance IA est le plus souvent un développeur qu'on engage sur une réalisation déjà décidée. Waimia est un studio d'une personne, basé à <a href=\"/implantations/bordeaux\">Bordeaux</a> : je cadre, puis je construis. L'avantage est simple, aucune recommandation ne sort sans que je sache ce qu'elle coûte à réaliser. La limite aussi : un seul chantier majeur à la fois par client, et je préfère vous le dire avant la signature.</p>\n<h2>Les règles d'usage, RGPD et AI Act compris</h2>\n<p>Chaque mission inclut une charte d'usage de l'IA : quelles données peuvent être soumises à un modèle, quels usages exigent une relecture humaine, qui décide d'un nouveau cas d'usage. Nous recensons les traitements de données personnelles concernés pour votre registre RGPD et situons vos usages au regard de l'AI Act.</p>\n<h2>Combien de temps, et quel budget derrière</h2>\n<p>Le délai est écrit dans votre devis : l'état des lieux d'une équipe va plus vite qu'une feuille de route dans une entreprise de plusieurs services. Le sprint de cadrage de 10 heures couvre un périmètre volontairement étroit : une équipe, ses tâches, un premier chantier cadré. Pour le coût de ce qui suit, le <a href=\"/ressources/guides/cout-projet-ia-pme\">guide du coût d'un projet IA en PME</a> détaille les huit postes, et celui des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et financements d'un projet IA</a> dit ce qui peut être pris en charge.</p>\n<h2>Ce qui fait échouer une mission</h2>\n<p>Une feuille de route qui dort dans un tiroir : chaque cas retenu reçoit un responsable interne et une date. Une liste où tout est prioritaire : nous retenons trois chantiers au plus. Une décision prise sans les équipes : nous les interrogeons dès le départ, parce que ce sont elles qui utiliseront l'outil.</p>\n<p>La suite logique, c'est la réalisation : <a href=\"/services/automatisations\">automatisation des processus</a>, <a href=\"/services/agents-ia\">agents IA</a> ou <a href=\"/services/integration-claude\">déploiement de Claude</a>. Pour un premier échange sans engagement, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes. Il vous dit si une mission de conseil vous sert, ou si vous pouvez passer directement à la réalisation. L'article sur <a href=\"/blog/architecte-ia-role-pme\">le rôle d'architecte IA en PME</a> aide à savoir si vous avez besoin de quelqu'un à demeure.</p>",
-      "html_en": "<h2>What an AI consultant does, concretely</h2>\n<p>They spend time with the people who do the work. For each team, they list recurring tasks, the time they take, the tools used and the data handled. They discard what does not deserve investment and keep a few cases that can improve a team's efficiency, with an estimable gain and realistic delivery. They cost it: estimated time saved, build cost, usage cost, risk.</p>\n<p>The deliverable fits in a few pages: the prioritised list, the first project in detail, usage rules and what not to do. You can measure your starting point with the <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a>, and spot candidates with the <a href=\"/ressources/outils/grille-taches-a-automatiser\">grid of tasks to automate</a>.</p>\n<h2>Consultant, expert, freelancer or AI consulting firm</h2>\n<p>A consulting firm brings a team and a method, priced for large accounts. An AI freelancer is most often a developer brought in on a build already decided. Waimia is a one-person studio, based in <a href=\"/implantations/bordeaux\">Bordeaux</a>, that does both: scoping, then building. The benefit is that no recommendation is made without knowing what it costs to build. The limit is capacity: one major project at a time per client.</p>\n<h2>The rules: GDPR and AI Act</h2>\n<p>The engagement includes an AI usage policy: which data may be submitted to a model, which uses require human review, who decides on a new use case. We list the personal data processing involved for your GDPR register and place your uses with regard to the AI Act.</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: assessing one team is quicker than a full roadmap in a multi-department company. The 10-hour scoping sprint covers a narrow scope: one team, its tasks, a first scoped project.</p>\n<h2>What can go wrong</h2>\n<p>A roadmap left in a drawer: every retained case has an internal owner and a date. Too long a list: we keep three projects at most. A decision made without the teams: they are interviewed from the start, because they will use the tool.</p>\n<p>The logical next step is delivery: <a href=\"/services/automatisations\">process automation</a>, <a href=\"/services/agents-ia\">AI agents</a> or <a href=\"/services/integration-claude\">Claude rollout</a>. For a first no-commitment conversation, the <a href=\"/audit-ia-pme\">free AI audit</a> lasts 45 minutes.</p>"
-    },
-    {
-      "type": "feature-zigzag",
-      "background": "paper",
-      "kicker_fr": "§ Les deux décisions",
-      "kicker_en": "§ The two decisions",
-      "h2_fr": "Ce que la mission tranche pour vous",
-      "h2_en": "What the engagement decides for you",
-      "rows": [
-        {
-          "kicker_fr": "Priorités",
-          "kicker_en": "Priorities",
-          "h3_fr": "Trois chantiers au plus, les autres écartés par écrit",
-          "h3_en": "Three projects at most, the others discarded in writing",
-          "body_fr": "Une liste d'idées est toujours trop longue. Chaque tâche passe au chiffrage : heures par mois, coût de construction, coût d'usage, risque. Seules celles qui franchissent les trois filtres restent, les autres sont écartées par écrit, raison à l'appui, pour que le débat ne se rouvre pas dans six mois. Le chantier retenu en premier sort avec un périmètre, un responsable et une date.",
-          "body_en": "The list of ideas is always too long. We cost each task in hours per month, estimate build and usage cost, note the risk, and keep what passes all three filters. What is discarded comes with its reason: that is what stops the debate reopening in six months. The first project kept leaves with a scope, an owner and a date.",
-          "points": [
-            {
-              "label_fr": "Gain estimé en heures par mois",
-              "label_en": "Estimated gain in hours per month"
-            },
-            {
-              "label_fr": "Coût de construction et coût d'usage",
-              "label_en": "Build cost and usage cost"
-            }
-          ],
-          "link_label_fr": "Estimer votre temps récupérable",
-          "link_label_en": "Estimate your recoverable time",
-          "link_href": "/ressources/outils/calculateur-roi-ia",
-          "media_src": "/images/illustrations/ds/consultant-ia-claude-v2-tamis-paper.webp",
-          "media_alt_fr": "Illustration : une personne secoue un grand tamis suspendu ; les petits cailloux tombent, trois grosses pierres restent",
-          "media_alt_en": "Illustration: a person shakes a large hanging sieve; small pebbles fall through, three big stones remain"
-        },
-        {
-          "kicker_fr": "Règles",
-          "kicker_en": "Rules",
-          "h3_fr": "Des garde-fous posés avant le premier compte",
-          "h3_en": "Guardrails set before the first account",
-          "body_fr": "Quelles données ne sortent jamais. Quels usages exigent une relecture humaine. Qui valide un nouveau connecteur ou un nouveau plugin. Que faire si un outil se trompe devant un client. Ces règles tiennent sur une page, signée par la direction, et reposent sur les réglages réels de l'outil choisi, pas sur une charte générique.",
-          "body_en": "Which data never leaves. Which uses require human review. Who approves a new connector or plugin. How to react if a tool gets it wrong in front of a client. These rules fit on one page, signed by management, and rest on the actual settings of the chosen tool, not a generic policy.",
-          "points": [
-            {
-              "label_fr": "Charte d'une page, signée",
-              "label_en": "One-page policy, signed"
-            },
-            {
-              "label_fr": "Registre des usages à jour",
-              "label_en": "Up-to-date register of uses"
-            }
-          ],
-          "link_label_fr": "IA conforme en PME",
-          "link_label_en": "Compliant AI for SMBs",
-          "link_href": "/conformite-ia",
-          "media_src": "/images/illustrations/ds/consultant-ia-claude-v2-garde-corps-paper.webp",
-          "media_alt_fr": "Illustration : une personne monte un grand escalier en tenant la rambarde, une autre attend sur la plateforme",
-          "media_alt_en": "Illustration: a person climbs a tall staircase holding the railing, another waits on the platform above"
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"qui-choisir\">Cabinet de conseil IA, freelance ou consultant qui construit : qui choisir ?</h2>\n<table><thead><tr><th>Qui</th><th>Ce qu'il fait bien</th><th>Sa limite</th><th>À prendre si</th></tr></thead><tbody>\n<tr><td>Un cabinet de conseil IA</td><td>Interroger dix services, embarquer une direction</td><td>Un prix pensé pour les grandes entreprises ; d'autres construiront</td><td>Vous avez des centaines de personnes à emmener</td></tr>\n<tr><td>Un développeur freelance</td><td>Réaliser ce qui est déjà décidé</td><td>Il répond à la demande, même mal posée</td><td>Vous savez exactement quoi construire</td></tr>\n<tr><td>Un consultant qui construit</td><td>Chaque conseil arrive avec son prix de réalisation</td><td>Un seul gros chantier à la fois chez vous</td><td>Vous êtes une TPE ou une PME, sans service informatique</td></tr>\n</tbody></table>\n<p>Je suis dans la troisième ligne. Simon Beros, ingénieur en systèmes IA : vous parlez à <a href=\"/agence\">un seul ingénieur</a>, et un partenaire prend le relais s'il est absent. Waimia est <a href=\"https://www.francenum.gouv.fr/activateurs/beros-simon\" rel=\"noopener noreferrer\" target=\"_blank\">Activateur France Num</a> depuis le 11 mars 2024, sur le portail public de la transformation numérique des entreprises.</p>\n<p>Vous êtes vous-même un <a href=\"/secteurs/conseil\">cabinet de conseil</a> ? Une page vous est consacrée.</p>",
+      "html_en": "<h2 id=\"qui-choisir\">Cabinet de conseil IA, freelance ou consultant qui construit : qui choisir ?</h2>\n<table><thead><tr><th>Qui</th><th>Ce qu'il fait bien</th><th>Sa limite</th><th>À prendre si</th></tr></thead><tbody>\n<tr><td>Un cabinet de conseil IA</td><td>Interroger dix services, embarquer une direction</td><td>Un prix pensé pour les grandes entreprises ; d'autres construiront</td><td>Vous avez des centaines de personnes à emmener</td></tr>\n<tr><td>Un développeur freelance</td><td>Réaliser ce qui est déjà décidé</td><td>Il répond à la demande, même mal posée</td><td>Vous savez exactement quoi construire</td></tr>\n<tr><td>Un consultant qui construit</td><td>Chaque conseil arrive avec son prix de réalisation</td><td>Un seul gros chantier à la fois chez vous</td><td>Vous êtes une TPE ou une PME, sans service informatique</td></tr>\n</tbody></table>\n<p>Je suis dans la troisième ligne. Simon Beros, ingénieur en systèmes IA : vous parlez à <a href=\"/agence\">un seul ingénieur</a>, et un partenaire prend le relais s'il est absent. Waimia est <a href=\"https://www.francenum.gouv.fr/activateurs/beros-simon\" rel=\"noopener noreferrer\" target=\"_blank\">Activateur France Num</a> depuis le 11 mars 2024, sur le portail public de la transformation numérique des entreprises.</p>\n<p>Vous êtes vous-même un <a href=\"/secteurs/conseil\">cabinet de conseil</a> ? Une page vous est consacrée.</p>"
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
-      "kicker_fr": "§ Choisir",
+      "kicker_fr": "Avant de signer",
       "kicker_en": "§ Choosing",
       "heading_fr": "Six questions à poser à un consultant IA avant de signer",
       "heading_en": "Six questions to ask an AI consultant before signing",
-      "caption_fr": "Valable pour nous comme pour n'importe quel concurrent. Une seule mauvaise réponse suffit à justifier d'en demander davantage.",
+      "caption_fr": "Posez-les à tout le monde, moi compris. Une seule mauvaise réponse suffit pour en demander davantage.",
       "caption_en": "Checklist valid for Waimia as for a competitor. One bad answer is enough to dig deeper.",
       "columns_fr": [
-        "Question",
-        "Bonne réponse",
-        "Signal d'alerte"
+        "Votre question",
+        "Une bonne réponse",
+        "Un signal d'alerte"
       ],
       "columns_en": [
         "Question",
@@ -387,34 +457,34 @@
       ],
       "rows_fr": [
         [
-          "Que vais-je recevoir, concrètement ?",
-          "Des documents courts : inventaire, feuille de route chiffrée, charte, cadrage du premier chantier",
-          "Un rapport de 80 pages ou un atelier « d'acculturation » sans livrable"
+          "Que vais-je recevoir ?",
+          "Des documents courts, datés, utilisables sans lui",
+          "Un rapport de 80 pages, ou un atelier sans rien d'écrit"
         ],
         [
-          "Qui réalise ensuite, et à quel prix ?",
-          "Un prix ou une méthode de chiffrage écrite, et le droit de confier la suite à un autre",
-          "Une réalisation imposée, ou un silence sur le coût"
+          "Qui construit ensuite, et à quel prix ?",
+          "Un prix écrit, et le droit de confier la suite à un autre",
+          "Un silence sur le coût"
         ],
         [
           "Que me déconseillez-vous ?",
-          "Des usages écartés, avec leur raison",
-          "Tout est faisable, tout est prioritaire"
+          "Des idées écartées, avec la raison",
+          "Tout est faisable, tout est urgent"
         ],
         [
-          "Quelles données vont sortir de chez nous ?",
-          "Une liste par usage, et les réglages de l'outil qui les protègent",
-          "« Les éditeurs sont conformes RGPD »"
+          "Quelles données sortiront de chez nous ?",
+          "Une liste par usage, et le réglage qui les protège",
+          "« Nous sommes conformes », sans rien montrer"
         ],
         [
-          "Comment mesure-t-on que ça marche ?",
-          "Un indicateur par chantier, mesuré avant et après",
-          "Des gains en pourcentage sans point de départ"
+          "Comment saurons-nous que ça marche ?",
+          "Un chiffre par chantier, relevé avant et après",
+          "Un pourcentage de gain, sans point de départ"
         ],
         [
-          "Que se passe-t-il quand vous partez ?",
-          "Un référent interne formé, tout documenté, aucun abonnement obligatoire",
-          "Des accès ou des outils au nom du prestataire"
+          "Et le jour où vous partez ?",
+          "Un référent formé chez vous, tout est documenté",
+          "Personne ne sait dire qui détient les accès"
         ]
       ],
       "rows_en": [
@@ -452,121 +522,68 @@
       "variant": "editorial"
     },
     {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple type : une PME de négoce de 60 personnes",
-      "h2_en": "Typical example: a 60-person trading SMB",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Une envie d'IA, pas de plan",
-      "without_title_en": "An appetite for AI, no plan",
-      "without_items": [
-        {
-          "text_fr": "La direction veut « faire de l'IA » sans savoir par où commencer.",
-          "text_en": "Management wants to \"do AI\" without knowing where to start."
-        },
-        {
-          "text_fr": "Trois éditeurs ont chacun vendu un outil différent.",
-          "text_en": "Three vendors have pitched three different tools."
-        },
-        {
-          "text_fr": "Quelques salariés utilisent des comptes personnels.",
-          "text_en": "A few employees use personal accounts."
-        },
-        {
-          "text_fr": "Aucune règle n'existe sur les données clients.",
-          "text_en": "There is no rule on customer data."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Trois chantiers, un ordre, des règles",
-      "with_title_en": "Three projects, an order, rules",
-      "with_items": [
-        {
-          "text_fr": "Les tâches de quatre services sont inventoriées et chiffrées en heures.",
-          "text_en": "The tasks of four departments are inventoried and costed in hours."
-        },
-        {
-          "text_fr": "Trois chantiers sont retenus, les autres écartés avec la raison.",
-          "text_en": "Three projects are kept, the others discarded with the reason."
-        },
-        {
-          "text_fr": "Le premier chantier est cadré : périmètre, coût, responsable, date.",
-          "text_en": "The first project is scoped: scope, cost, owner, date."
-        },
-        {
-          "text_fr": "Une charte d'une page fixe les données autorisées.",
-          "text_en": "A one-page policy sets permitted data."
-        },
-        {
-          "text_fr": "Un plan de formation est prévu pour les équipes concernées.",
-          "text_en": "A training plan is set for the teams involved."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Des documents courts, faits pour servir à votre direction et à vos équipes, pas pour dormir dans un dossier.",
-      "lead_en": "Short documents, written to be used by your management and teams.",
-      "items": [
-        {
-          "title_fr": "L'inventaire des tâches",
-          "title_en": "The task inventory",
-          "body_fr": "Par service, la cartographie des tâches récurrentes : temps passé, outils, données.",
-          "body_en": "Per department, a map of recurring tasks: time spent, tools, data.",
-          "format_fr": "INVENTAIRE",
-          "format_en": "INVENTAIRE"
-        },
-        {
-          "title_fr": "La feuille de route",
-          "title_en": "The roadmap",
-          "body_fr": "Trois chantiers au plus, classés, chiffrés, avec un responsable.",
-          "body_en": "Three projects at most, ranked, costed, with an owner.",
-          "format_fr": "FEUILLE DE ROUTE",
-          "format_en": "FEUILLE DE ROUTE"
-        },
-        {
-          "title_fr": "La charte d'usage de l'IA",
-          "title_en": "The AI usage policy",
-          "body_fr": "Données autorisées, usages à relire, processus de décision.",
-          "body_en": "Permitted data, uses to review, decision process.",
-          "format_fr": "CHARTE",
-          "format_en": "CHARTE"
-        },
-        {
-          "title_fr": "Le cadrage du premier chantier",
-          "title_en": "Scoping of the first project",
-          "body_fr": "Un cahier des charges utilisable par Waimia ou par un autre prestataire.",
-          "body_en": "A specification usable by Waimia or by another provider.",
-          "format_fr": "CADRAGE",
-          "format_en": "CADRAGE"
-        }
-      ]
-    },
-    {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Consultant Claude : quand l'outil est déjà choisi</h2>\n<p>Vous avez peut-être déjà pris la décision : ce sera Claude. La mission change alors de nature. Nous ne comparons plus les éditeurs, nous faisons en sorte que l'outil rapporte plus qu'il ne coûte. Le guide <a href=\"/ressources/guides/claude-pme\">pour déployer Claude en PME</a> détaille le déploiement pas à pas ; cinq décisions reviennent à chaque mission.</p>\n<p>Offre et sièges d'abord. Team Standard convient à la plupart des équipes, quelques sièges Premium se justifient là où l'usage est intense, et Enterprise ne s'impose que si une exigence de conformité l'y oblige. Les prix et les pièges sont dans le guide <a href=\"/ressources/guides/claude-fonctionnalites-pme\">fonctionnalités, offres et prix de Claude</a>.</p>\n<p>Viennent ensuite les réglages d'administration. Cowork est un réglage d'organisation, activé par défaut en Team, tout comme son exécution dans le cloud. Mieux vaut le décider que le découvrir : <a href=\"/ressources/guides/claude-cowork\">ce que la fusion de Cowork change</a>.</p>\n<p>Les données posent la question la plus sensible. Les applications Claude stockent les données aux États-Unis par défaut ; une résidence européenne passe par l'API sur Amazon Bedrock ou Google Vertex. L'historique local des sessions Cowork, lui, échappe à la politique de rétention de l'organisation. Ces deux faits pèsent dans une analyse d'impact, donc nous les traitons au cadrage, pas après l'ouverture des comptes.</p>\n<p>Pour diffuser le savoir-faire, un skill chargé sur claude.ai reste personnel par défaut ; sur Team et Enterprise, un propriétaire peut le provisionner pour toute l'organisation. Pour cibler un groupe ou livrer un ensemble cohérent, on regroupe des <a href=\"/ressources/guides/claude-skills\">skills Claude</a> dans des <a href=\"/ressources/guides/claude-plugins-entreprise\">plugins</a> diffusés depuis une marketplace privée, avec quatre niveaux : installé par défaut, disponible, requis ou indisponible.</p>\n<p>Si vous employez des développeurs, <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code</a> est inclus dans Team, et son coût à l'API se pilote. Selon la documentation de Claude Code, Anthropic observe environ 13 dollars par développeur et par jour actif en entreprise.</p>\n<h2>Agent d'éditeur, agent sur mesure ou moteur ouvert</h2>\n<p>La question arrive de plus en plus en mission : un dirigeant a vu passer un agent « toujours actif » et se demande s'il lui en faut un. Trois voies existent, et la bonne réponse peut être « aucune pour l'instant ».</p>\n<ul>\n<li>L'agent d'éditeur : <a href=\"/ressources/guides/claude-duet\">Claude Duet</a> (Anthropic, 21 octobre 2026) ou <a href=\"/ressources/guides/chatgpt-dots\">ChatGPT dots</a> (OpenAI, 29 septembre 2026). Rien à héberger, mais un assistant par personne, dans ses propres comptes. Les dots sont ouverts en France depuis le 2 décembre 2026. Duet ne l'est pas encore : vous pouvez seulement rejoindre la liste d'attente. Le face-à-face est dans <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet ou ChatGPT dots</a>.</li>\n<li>L'agent sur mesure, construit sur l'API de Claude ou d'OpenAI pour une mission précise, avec journal et validation humaine. C'est la voie la plus simple à exploiter quand la mission est étroite.</li>\n<li>Le moteur ouvert : Hermes Agent ou OpenClaw, sous licence MIT, installés chez vous. Vos données restent sur votre infrastructure et le modèle se change sans changer d'agent, au prix d'un vrai travail d'exploitation (bac à sable, secrets, mises à jour). Voir <a href=\"/services/agents-ia-open-source\">agents IA open source</a>.</li>\n</ul>\n<p>Mon avis : je déconseille le moteur ouvert tant que personne chez vous ne peut l'exploiter. L'article <a href=\"/blog/agents-ia-toujours-actifs-pme\">agent IA toujours actif : propriétaire ou open source</a> pose les critères. En mission, nous les appliquons à vos données, à vos outils et à la personne qui exploitera l'agent, souvent celle qui tranche.</p>\n<h2>Partenaire certifié ou pas : ce qu'il faut regarder</h2>\n<p>Anthropic a lancé en mars 2026 le Claude Partner Network, avec une certification « Claude Certified Architect, Foundations » et un <a href=\"https://claude.com/marketplace/service-partners\" rel=\"noopener\" target=\"_blank\">annuaire de partenaires de services</a>. C'est un signal utile, pas une garantie. Nous ne l'affichons pas : jugez Waimia, comme tout prestataire, sur ses livrables, ses réalisations publiées et la franchise de ses recommandations. Si votre besoin est d'abord le déploiement, la page <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> décrit la mission ; si c'est la montée en compétence, voyez la <a href=\"/formations/claude\">formation Claude</a>. Nous travaillons à distance, avec des déplacements possibles, à <a href=\"/implantations/lyon\">Lyon</a> par exemple.</p>",
-      "html_en": "<h2>Claude consultant: when the tool is already chosen</h2>\n<p>You may have already decided: it will be Claude. The engagement then changes: we stop comparing vendors and make the tool earn more than it costs. Five decisions come up every time.</p>\n<p>This section summarises the advisory engagement; the guide <a href=\"/ressources/guides/claude-pme\">deploying Claude in an SMB</a> covers the rollout step by step.</p>\n<p><strong>Plan and seat count.</strong> Team Standard for most, a few Premium seats where usage justifies it, Enterprise only if a compliance requirement demands it. Prices and traps are detailed in the guide <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude features, plans and prices</a>.</p>\n<p><strong>Admin settings.</strong> In an engagement, Cowork is an organisation setting: in Team, it is on by default, and so is cloud execution. These are choices to make deliberately, not defaults to discover later: see <a href=\"/ressources/guides/claude-cowork\">what the Cowork merger changes</a>.</p>\n<p><strong>Data.</strong> Claude apps store data in the United States by default; European residency goes through the API on Amazon Bedrock or Google Vertex. The local history of Cowork sessions sits outside the organisation's retention policy. Both facts weigh in an impact assessment: we deal with them during scoping, not after the accounts are open.</p>\n<p><strong>Spreading know-how.</strong> A skill uploaded on claude.ai is personal by default; on Team and Enterprise, an owner can provision it for the whole organisation. To target a group or ship a consistent set, you use <a href=\"/ressources/guides/claude-skills\">Claude skills</a> bundled in <a href=\"/ressources/guides/claude-plugins-entreprise\">plugins</a> rolled out from a private marketplace, with four levels: installed by default, available, required or unavailable.</p>\n<p><strong>Technical profiles.</strong> If you have developers, <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code</a> is included in Team, and its API cost can be steered: Anthropic observes around $13 per developer per active day in companies.</p>\n<h2>Choosing between a vendor agent, a custom agent and an open engine</h2>\n<p>The question now comes up during engagements: a manager has seen an \"always-on\" agent and wants to know whether they need one. Three routes exist. The advice is to say which one fits, or that none fits yet.</p>\n<ul>\n<li><strong>The vendor agent.</strong> <a href=\"/ressources/guides/claude-duet\">Claude Duet</a> (Anthropic, 21 October 2026) or <a href=\"/ressources/guides/chatgpt-dots\">ChatGPT dots</a> (OpenAI, 29 September 2026): nothing to host, but one assistant per person, in their own accounts. Dots have been open in France since 2 December 2026. Duet is not open there yet: all you can do is join the waitlist. The head-to-head is in <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet or ChatGPT dots</a>.</li>\n<li><strong>The custom agent.</strong> Built on the Claude or OpenAI API for a precise mission, with a log and human approval: the simplest route to operate when the mission is narrow.</li>\n<li><strong>The open engine.</strong> Hermes Agent or OpenClaw, under the MIT licence, installed on your premises: data stays on your infrastructure and the model can change without changing the agent, at the cost of operations work (sandbox, secrets, updates). See <a href=\"/services/agents-ia-open-source\">open source AI agents</a>.</li>\n</ul>\n<p>The post <a href=\"/blog/agents-ia-toujours-actifs-pme\">always-on AI agent: proprietary or open source</a> sets out the criteria. In an engagement, we apply them to your data, your tools and the person who will operate the agent: that person often settles it.</p>\n<h2>Certified partner or not: what to look at</h2>\n<p>In March 2026 Anthropic launched the Claude Partner Network, with a \"Claude Certified Architect, Foundations\" certification and a <a href=\"https://claude.com/marketplace/service-partners\" rel=\"noopener\" target=\"_blank\">directory of service partners</a>. It is a useful signal, not a guarantee. Waimia does not claim it on this site: judge Waimia, like any provider, on deliverables, published work and how frank the recommendations are. If your need is first the rollout, the page <a href=\"/services/integration-claude\">Claude integration in business</a> describes the engagement; if it is upskilling, the <a href=\"/formations/claude\">Claude training</a>. The engagement is run remotely; travel is possible, for example to <a href=\"/implantations/lyon\">Lyon</a>.</p>"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"forward-deployed-engineer\">Forward deployed engineer, architecture IA : faut-il recruter ?</h2>\n<p>Un forward deployed engineer, ou FDE, est un ingénieur qui travaille chez le client : il observe, construit, corrige, et reste jusqu'à ce que l'outil serve. Le mot vient de Palantir, un éditeur de logiciels américain. Sa <a href=\"https://www.palantir.com/careers/students/\" rel=\"noopener noreferrer\" target=\"_blank\">page de recrutement</a> résume bien l'idée : un développeur, c'est « une capacité, beaucoup de clients » ; un FDE, « un client, beaucoup de capacités ».</p>\n<p>L'architecture IA est l'autre nom à la mode : décider où un modèle entre dans vos outils, avec quelles données et quels garde-fous. Dans une PME, ces deux métiers tiennent dans la même mission. Le besoin est fort au démarrage, puis il retombe.</p>\n<table><thead><tr><th>Votre cas</th><th>Mon conseil</th></tr></thead><tbody>\n<tr><td>Un à trois usages en tête, pas d'équipe technique</td><td>Une mission extérieure courte, et une personne formée chez vous</td></tr>\n<tr><td>L'IA devient une part du produit que vous vendez</td><td>Recrutez : le besoin sera permanent</td></tr>\n<tr><td>Vous savez déjà quelle tâche traiter</td><td>Sautez le conseil, demandez un devis de réalisation</td></tr>\n<tr><td>Un logiciel du marché fait le travail</td><td>Achetez-le, sans consultant</td></tr>\n<tr><td>Personne chez vous n'a deux heures par semaine à y consacrer</td><td>Attendez. Sans cette personne, rien ne tient, FDE ou pas</td></tr>\n</tbody></table>",
+      "html_en": "<h2 id=\"forward-deployed-engineer\">Forward deployed engineer, architecture IA : faut-il recruter ?</h2>\n<p>Un forward deployed engineer, ou FDE, est un ingénieur qui travaille chez le client : il observe, construit, corrige, et reste jusqu'à ce que l'outil serve. Le mot vient de Palantir, un éditeur de logiciels américain. Sa <a href=\"https://www.palantir.com/careers/students/\" rel=\"noopener noreferrer\" target=\"_blank\">page de recrutement</a> résume bien l'idée : un développeur, c'est « une capacité, beaucoup de clients » ; un FDE, « un client, beaucoup de capacités ».</p>\n<p>L'architecture IA est l'autre nom à la mode : décider où un modèle entre dans vos outils, avec quelles données et quels garde-fous. Dans une PME, ces deux métiers tiennent dans la même mission. Le besoin est fort au démarrage, puis il retombe.</p>\n<table><thead><tr><th>Votre cas</th><th>Mon conseil</th></tr></thead><tbody>\n<tr><td>Un à trois usages en tête, pas d'équipe technique</td><td>Une mission extérieure courte, et une personne formée chez vous</td></tr>\n<tr><td>L'IA devient une part du produit que vous vendez</td><td>Recrutez : le besoin sera permanent</td></tr>\n<tr><td>Vous savez déjà quelle tâche traiter</td><td>Sautez le conseil, demandez un devis de réalisation</td></tr>\n<tr><td>Un logiciel du marché fait le travail</td><td>Achetez-le, sans consultant</td></tr>\n<tr><td>Personne chez vous n'a deux heures par semaine à y consacrer</td><td>Attendez. Sans cette personne, rien ne tient, FDE ou pas</td></tr>\n</tbody></table>"
+    },
+    {
+      "type": "pain-severity-list",
+      "background": "paper",
+      "anchor": "echecs",
+      "kicker_fr": "Les échecs",
+      "kicker_en": "Les échecs",
+      "h2_fr": "Pourquoi une mission de conseil IA échoue, et ce que j'y oppose",
+      "h2_en": "Pourquoi une mission de conseil IA échoue, et ce que j'y oppose",
+      "items": [
+        {
+          "severity": "critical",
+          "title_fr": "La feuille de route dort dans un tiroir",
+          "title_en": "La feuille de route dort dans un tiroir",
+          "desc_fr": "Personne n'en répond, aucune date n'est posée. Six mois plus tard, elle est périmée.",
+          "desc_en": "Personne n'en répond, aucune date n'est posée. Six mois plus tard, elle est périmée.",
+          "fix_fr": "Un responsable chez vous et une date, chantier par chantier.",
+          "fix_en": "Un responsable chez vous et une date, chantier par chantier."
+        },
+        {
+          "severity": "high",
+          "title_fr": "Tout est prioritaire",
+          "title_en": "Tout est prioritaire",
+          "desc_fr": "Vingt idées, toutes bonnes, aucune commencée.",
+          "desc_en": "Vingt idées, toutes bonnes, aucune commencée.",
+          "fix_fr": "Trois chantiers au plus. Les autres sont écartés par écrit, et le débat ne se rouvre pas.",
+          "fix_en": "Trois chantiers au plus. Les autres sont écartés par écrit, et le débat ne se rouvre pas."
+        },
+        {
+          "severity": "high",
+          "title_fr": "Les équipes l'apprennent à la fin",
+          "title_en": "Les équipes l'apprennent à la fin",
+          "desc_fr": "Un projet cale rarement sur la technique. Il cale sur le cas particulier que personne n'avait raconté.",
+          "desc_en": "Un projet cale rarement sur la technique. Il cale sur le cas particulier que personne n'avait raconté.",
+          "fix_fr": "Des entretiens avec ceux qui font le travail, dès le début.",
+          "fix_en": "Des entretiens avec ceux qui font le travail, dès le début."
+        },
+        {
+          "severity": "medium",
+          "title_fr": "Les données sont parties avant les règles",
+          "title_en": "Les données sont parties avant les règles",
+          "desc_fr": "Un contrat collé dans un outil gratuit, parce que personne n'avait dit non.",
+          "desc_en": "Un contrat collé dans un outil gratuit, parce que personne n'avait dit non.",
+          "fix_fr": "Une charte d'une page, lue avant l'ouverture des comptes.",
+          "fix_en": "Une charte d'une page, lue avant l'ouverture des comptes."
+        }
+      ]
     },
     {
       "type": "cta-form-inline",
       "background": "paper-2",
       "anchor": "kit-conformite",
-      "kicker_fr": "§ Kit conformité · PDF gratuit",
+      "kicker_fr": "Kit conformité, PDF gratuit",
       "kicker_en": "§ Compliance kit · free PDF",
-      "h2_fr": "Recevez le kit conformité et administration de Claude (PDF, 19 pages)",
+      "h2_fr": "Vous avez choisi Claude ? Les réglages à vérifier, en 19 pages",
       "h2_en": "Get the Claude compliance and administration kit (PDF, 19 pages)",
-      "body_fr": "Le kit se lit avec le compte administrateur ouvert devant vous. Au sommaire : une fiche de dix cases, les réglages un par un avec leur menu, ce que deviennent vos données, une page de règles à faire signer, un registre des usages, huit questions avant un usage sensible et cinq questions à votre prestataire. Chaque réglage renvoie à sa source, datée. Le PDF part par e-mail, en pièce jointe.",
+      "body_fr": "À lire avec le compte administrateur ouvert devant vous. Une fiche de dix cases, les réglages un par un avec leur menu, et ce que deviennent vos données. Puis une page de règles à faire signer, et cinq questions à votre prestataire. Chaque réglage renvoie à sa source, datée. Le PDF part par e-mail.",
       "body_en": "Read the kit with the admin account open in front of you. Inside: a sheet of ten boxes, the settings one by one with their menu, what happens to your data, a page of rules to have signed, a usage register, eight questions before a sensitive use and five questions for your provider. Each setting points to its source, dated. The file arrives by email, as an attachment.",
       "submit_label_fr": "Recevoir le kit conformité →",
       "submit_label_en": "Get the compliance kit →",
@@ -575,269 +592,54 @@
       "lead_magnet": "kit-conformite-claude-entreprise"
     },
     {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Vous n'avez pas besoin d'un consultant IA si",
-      "heading_en": "You do not need an AI consultant if",
-      "items": [
-        {
-          "label_fr": "Vous savez déjà quel process traiter : passez directement à la réalisation.",
-          "label_en": "You already know which process to tackle: go straight to delivery."
-        },
-        {
-          "label_fr": "Vous voulez un avis qui valide une décision déjà prise : nous dirons ce que nous pensons, y compris non.",
-          "label_en": "You are looking for an opinion to validate a decision already made."
-        },
-        {
-          "label_fr": "Personne dans les équipes ne peut être interrogé pendant la mission.",
-          "label_en": "Nobody in the teams can be interviewed during the engagement."
-        },
-        {
-          "label_fr": "Vous attendez une étude de marché ou une veille technologique générale.",
-          "label_en": "You expect a market study or general technology watch."
-        }
-      ]
-    },
-    {
-      "type": "process-steps",
-      "background": "paper-3",
-      "kicker_fr": "§ Déroulé",
-      "kicker_en": "§ How it runs",
-      "h2_fr": "Comment se déroule une mission de conseil IA",
-      "h2_en": "How an AI consulting engagement runs",
-      "intro_fr": "Le délai est écrit dans votre devis. Il dépend surtout de la disponibilité des personnes à interroger.",
-      "intro_en": "The timeline is written in your quote. It depends mostly on the availability of the people to interview.",
-      "steps": [
-        {
-          "title_fr": "Audit gratuit",
-          "title_en": "Free audit",
-          "meta_fr": "45 minutes",
-          "meta_en": "45 minutes",
-          "body_fr": "Nous parlons de votre contexte, des idées déjà sur la table, des données en jeu. À la fin, nous vous disons si une mission de conseil vous sert, ou si vous pouvez passer directement à la réalisation.",
-          "body_en": "Context, ideas already on the table, data at stake. We tell you whether a consulting engagement is useful, or whether you can go straight to delivery."
-        },
-        {
-          "title_fr": "Entretiens par équipe",
-          "title_en": "Interviews per team",
-          "meta_fr": "Avec vos équipes",
-          "meta_en": "With your teams",
-          "body_fr": "Les personnes qui font le travail : tâches récurrentes, temps passé, outils, données manipulées.",
-          "body_en": "The people who do the work: recurring tasks, time spent, tools, data handled."
-        },
-        {
-          "title_fr": "Chiffrage et tri",
-          "title_en": "Costing and sorting",
-          "meta_fr": "Sprint de cadrage",
-          "meta_en": "Scoping sprint",
-          "body_fr": "Gain estimé, coût de construction et d'usage, risque. Trois chantiers au plus, les autres écartés par écrit.",
-          "body_en": "Estimated gain, build and usage cost, risk. Three projects at most, the others discarded in writing."
-        },
-        {
-          "title_fr": "Règles et outil",
-          "title_en": "Rules and tool",
-          "meta_fr": "En parallèle",
-          "meta_en": "In parallel",
-          "body_fr": "Charte d'une page, réglages de l'outil choisi, registre des usages, plan de formation.",
-          "body_en": "One-page policy, settings of the chosen tool, register of uses, training plan."
-        },
-        {
-          "title_fr": "Décision",
-          "title_en": "Decision",
-          "meta_fr": "Restitution",
-          "meta_en": "Debrief",
-          "body_fr": "Vous repartez avec la feuille de route et le cadrage du premier chantier, réalisable par Waimia ou par un autre prestataire.",
-          "body_en": "You leave with the roadmap and the scoping of the first project, deliverable by Waimia or another provider."
-        }
-      ]
-    },
-    {
-      "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
-      "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Combien coûte un accompagnement IA",
-      "h2_en": "How much does AI advisory cost",
-      "lede_fr": "Le sprint de cadrage, à prix fixe, couvre une équipe : diagnostic de maturité et feuille de route chiffrée en main. Pour plusieurs services, la mission se chiffre sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Si vous décidez de construire, la mise en œuvre bascule sur l'intégration, avec un pilote en production dès {{prix.pilote}} € HT.",
-      "lede_en": "The fixed-price scoping sprint covers one team: a maturity diagnostic and a costed roadmap in hand. For several departments, the engagement is quoted: we work out the price with you, you approve it, then we work in sprints. Technical implementation, if decided, moves to integration, with a pilot in production from €{{prix.pilote.en}} excl. VAT.",
-      "tiers": [
-        {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
-          "features_fr": [
-            "Diagnostic de maturité et repérage des cas d'usage",
-            "Feuille de route chiffrée et séquencée",
-            "Cadre de gouvernance et cadrage du premier chantier",
-            "Les chantiers écartés, avec leur raison, par écrit"
-          ],
-          "features_en": [
-            "Maturity diagnostic and use-case spotting",
-            "Costed, sequenced roadmap",
-            "Governance frame and first project framing",
-            "Discarded projects, with the reason, in writing"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Mission sur devis",
-          "name_en": "Engagement on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Réalisé par sprints, au prix du devis",
-            "Pilotage des chantiers et comités réguliers",
-            "Conduite du changement et montée en compétence"
-          ],
-          "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Run in sprints, at the price on the quote",
-            "Project steering and regular reviews",
-            "Change management and skill-up"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=consultant-ia-claude&intent=suite",
-            "variant": "ghost"
-          }
-        }
-      ],
-      "footnote_fr": "Au-delà du sprint, le conseil est au prix d'un devis que vous validez avant de commencer. Pas d'abonnement, pas de captivité. Si vous décidez de construire, le travail technique passe par l'intégration.",
-      "footnote_en": "Beyond the sprint, advice is at the price on a quote you approve before we start. No subscription, no lock-in: technical implementation, if decided, moves to integration."
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "ops"
-    },
-    {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
+      "kicker_fr": "Questions fréquentes",
       "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Consultant IA : vos questions",
+      "h2_fr": "Vos questions sur le conseil IA",
       "h2_en": "AI consultant: your questions",
       "items": [
         {
-          "q_fr": "Combien coûte un consultant IA pour une PME ?",
-          "a_fr": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : état des lieux d'une équipe et cadrage d'un premier chantier. Une feuille de route sur plusieurs services fait l'objet d'un devis, que vous validez avant de commencer. Rien ne part en production pendant le conseil ; un chantier retenu passe ensuite en pilote, dès {{prix.pilote}} € HT.",
-          "q_en": "How much does an AI consultant cost for an SMB?",
-          "a_en": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: assessment of one team and scoping of a first project. A full multi-department roadmap gets a quote, which you approve before we start. No project goes into production during the advisory phase: a chosen project then moves to a pilot, from €{{prix.pilote.en}} excl. VAT."
+          "q_fr": "Comment préparer le premier appel ?",
+          "q_en": "Comment préparer le premier appel ?",
+          "a_fr": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'une d'elles vous fera penser à la vôtre.",
+          "a_en": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'une d'elles vous fera penser à la vôtre."
         },
         {
-          "q_fr": "Consultant IA ou freelance IA : quelle différence ?",
-          "a_fr": "Le consultant décide quoi faire et dans quel ordre ; le freelance réalise un chantier déjà défini. Chez Waimia, la même personne cadre puis construit, donc chaque recommandation arrive avec son coût de réalisation.",
-          "q_en": "AI consultant or AI freelancer: what is the difference?",
-          "a_en": "The consultant helps decide what to do and in what order, the freelancer delivers a project already defined; at Waimia, the same person scopes and then builds."
-        },
-        {
-          "q_fr": "Comment choisir un consultant IA ?",
-          "a_fr": "Choisissez sur preuves. Demandez un livrable d'une mission passée, même anonymisé, et lisez-le. Demandez qui construit après le conseil, et à quel prix. Demandez enfin ce qu'il vous déconseille de faire : un consultant qui ne sait pas chiffrer la réalisation de ses recommandations, ou qui n'en écarte aucune, vous vend une étude.",
-          "q_en": "How do you choose an AI consultant?",
-          "a_en": "Ask three things. A deliverable from a past engagement, even anonymised. Who builds after the advice, and at what price. What they would advise you not to do. A consultant who cannot cost the delivery of their recommendations, or who discards none, will sell you a study."
-        },
-        {
-          "q_fr": "Un consultant Claude, ça sert à quoi si on a déjà les licences ?",
-          "a_fr": "Il fait rapporter les licences que vous payez déjà. Il règle l'offre et le nombre de sièges, la console d'administration (Cowork, exécution dans le cloud, connecteurs, plugins) et les données autorisées, transforme les bonnes consignes en skills diffusés par plugin, puis forme un référent. Sans ce travail, Claude reste un chat de plus.",
-          "q_en": "What is a Claude consultant for if we already have the licences?",
-          "a_en": "For making the licences pay off. Choosing the plan and seat count, configuring the admin console (Cowork, cloud execution, connectors, plugins), deciding permitted data, turning good instructions into skills rolled out by plugin, training a lead. Without this work, Claude stays one more chat."
-        },
-        {
-          "q_fr": "Par où commencer un projet IA en PME ?",
-          "a_fr": "Par une seule équipe et ses tâches récurrentes, chiffrées en heures. Nous gardons celle où le gain est le plus net et le risque le plus bas, nous la prototypons et la testons, puis un pilote (dès {{prix.pilote}} € HT) l'installe en production. Vous mesurez avant de passer à la suivante. Je déconseille d'en lancer deux à la fois.",
-          "q_en": "Where should an SMB start an AI project?",
-          "a_en": "With the inventory of one team's recurring tasks, costed in hours. Keep the one with the clearest gain and lowest risk, prototype and test it, then a pilot (from €{{prix.pilote.en}} excl. VAT) puts it into production and you measure before moving to the next."
-        },
-        {
-          "q_fr": "Qu'est-ce qu'une charte IA d'entreprise ?",
-          "a_fr": "Un document court qui fixe les règles d'usage de l'IA : outils autorisés, données interdites, usages qui exigent une relecture humaine, personne à contacter. Il protège l'entreprise et donne aux salariés un cadre clair. Le bon format tient sur une page, signée par la direction.",
-          "q_en": "What is a company AI policy?",
-          "a_en": "A short document that sets AI usage rules: permitted tools, forbidden data, uses requiring human review, person to contact. It protects the company and gives employees a clear frame."
+          "q_fr": "Nous avons déjà Claude ou ChatGPT : à quoi sert un consultant ?",
+          "q_en": "Nous avons déjà Claude ou ChatGPT : à quoi sert un consultant ?",
+          "a_fr": "À faire servir les licences que vous payez. Je règle les accès et les données autorisées, j'écris avec vos équipes les consignes de leurs tâches les plus fréquentes, puis je forme un référent. Sans ce travail, chacun redécouvre l'outil dans son coin.",
+          "a_en": "À faire servir les licences que vous payez. Je règle les accès et les données autorisées, j'écris avec vos équipes les consignes de leurs tâches les plus fréquentes, puis je forme un référent. Sans ce travail, chacun redécouvre l'outil dans son coin."
         },
         {
           "q_fr": "Combien de temps dure une mission de conseil IA ?",
-          "a_fr": "Le délai est écrit dans votre devis. L'état des lieux d'une équipe va plus vite qu'une feuille de route qui couvre plusieurs services. Des personnes à interroger indisponibles retardent l'étude : réservez-leur du temps avant le démarrage.",
-          "q_en": "How long does an AI consulting engagement last?",
-          "a_en": "The timeline is written in your quote. Assessing one team is quicker than a multi-department roadmap. It depends mostly on the availability of the people to interview."
+          "q_en": "Combien de temps dure une mission de conseil IA ?",
+          "a_fr": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer.",
+          "a_en": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
         },
         {
-          "q_fr": "Le conseil couvre-t-il le RGPD et l'AI Act ?",
-          "a_fr": "Pour une PME qui utilise l'IA, oui : charte d'usage, recensement des traitements de données personnelles pour votre registre, situation de vos usages face à l'AI Act, réglages de l'outil retenu. Le conseil ne remplace pas un juriste : sur un contrat ou un traitement sensible, votre DPO ou votre avocat a le dernier mot.",
-          "q_en": "Does the advice cover GDPR and the AI Act?",
-          "a_en": "It covers what a user SMB must organise: the usage policy, the list of personal data processing for your register, where your uses stand under the AI Act, the settings of the chosen tool. It is not legal advice: for a contract or sensitive processing, your DPO or lawyer decides."
+          "q_fr": "Où partent nos données ?",
+          "q_en": "Où partent nos données ?",
+          "a_fr": "Chez l'éditeur du modèle que nous retenons ensemble. Les applications Claude, par exemple, <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">gardent les données aux États-Unis</a>, écrit Anthropic, leur éditeur. C'est à décider avant d'ouvrir les comptes : le registre le note, usage par usage, et certains dossiers n'y entrent jamais.",
+          "a_en": "Chez l'éditeur du modèle que nous retenons ensemble. Les applications Claude, par exemple, <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">gardent les données aux États-Unis</a>, écrit Anthropic, leur éditeur. C'est à décider avant d'ouvrir les comptes : le registre le note, usage par usage, et certains dossiers n'y entrent jamais."
         },
         {
-          "q_fr": "Intervenez-vous à distance ou sur site ?",
-          "a_fr": "Les deux. Nous travaillons à distance depuis Bordeaux pour des entreprises partout en France, et nous nous déplaçons à Bordeaux, Montpellier, Lyon et Paris quand la mission le demande.",
-          "q_en": "Do you work remotely or on site?",
-          "a_en": "Both. Waimia is based in Bordeaux and works remotely for companies across France, with on-site visits possible in Bordeaux, Montpellier, Lyon and Paris."
+          "q_fr": "Le conseil couvre-t-il le RGPD et le règlement européen sur l'IA ?",
+          "q_en": "Le conseil couvre-t-il le RGPD et le règlement européen sur l'IA ?",
+          "a_fr": "Oui, pour vos usages : la charte, la liste des traitements à porter à votre registre, et ce que le règlement européen, l'AI Act, demande pour chacun. Je ne remplace pas un juriste : sur un contrat ou des données de santé, votre avocat a le dernier mot.",
+          "a_en": "Oui, pour vos usages : la charte, la liste des traitements à porter à votre registre, et ce que le règlement européen, l'AI Act, demande pour chacun. Je ne remplace pas un juriste : sur un contrat ou des données de santé, votre avocat a le dernier mot."
         },
         {
-          "q_fr": "Que comprend un conseil en stratégie IA pour une PME ?",
-          "a_fr": "Cinq livrables : un état des lieux par équipe, des cas d'usage classés par valeur et par faisabilité, une feuille de route chiffrée de trois chantiers au plus, une charte d'usage de l'IA et un plan de formation. La construction se chiffre à part, une fois la décision prise.",
-          "q_en": "What does AI strategy consulting include for an SMB?",
-          "a_en": "An assessment per team, a list of use cases ranked by value and feasibility, a costed roadmap with three projects at most, an AI usage policy and a training plan. AI transformation consulting stops at the decision: the build is quoted separately, once the decision is made."
+          "q_fr": "Un consultant IA doit-il être certifié ?",
+          "q_en": "Un consultant IA doit-il être certifié ?",
+          "a_fr": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un livrable, même anonymisé, et un client à appeler.",
+          "a_en": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un livrable, même anonymisé, et un client à appeler."
         },
         {
-          "q_fr": "Accompagnement intelligence artificielle : jusqu'où va la mission ?",
-          "a_fr": "Le conseil s'arrête à la décision. L'accompagnement continue : comités réguliers pour piloter les chantiers retenus, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis, que vous validez avant de commencer. Le travail technique, lui, passe par l'intégration.",
-          "q_en": "AI support and advisory: how far does the engagement go?",
-          "a_en": "Consulting stops at the decision: assessment, roadmap, usage rules. Support goes further: steering the chosen projects with regular reviews, change management and skill-up for the teams. It gets a quote, which you approve before we start; technical implementation moves to integration."
-        },
-        {
-          "q_fr": "Pourquoi une mission de conseil IA échoue-t-elle ?",
-          "a_fr": "Pour trois raisons. La feuille de route dort dans un tiroir parce que personne n'en répond et qu'aucune date n'est posée. La liste est si longue que tout y est prioritaire. Ou la décision s'est prise sans les équipes qui utiliseront l'outil. Nos garde-fous : un responsable interne par chantier, trois chantiers au plus, des entretiens dès le départ.",
-          "q_en": "Why does an AI consulting engagement fail?",
-          "a_en": "Three causes come up: a roadmap left in a drawer for lack of an owner and a date, a list so long that everything is a priority, and a decision made without the teams who will use the tool. Hence three safeguards: an internal owner per project, three projects at most, interviews from the start."
-        }
-      ]
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Go further",
-      "cards": [
-        {
-          "kicker_fr": "Guide",
-          "kicker_en": "Guide",
-          "title_fr": "Déployer Claude en PME",
-          "title_en": "Deploying Claude in an SMB",
-          "lead_fr": "Les prérequis, les premiers usages et les 90 premiers jours.",
-          "lead_en": "Prerequisites, first uses and the first 90 days.",
-          "href": "/ressources/guides/claude-pme"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Intégration de Claude",
-          "title_en": "Claude integration",
-          "lead_fr": "Offre, connecteurs, skills, charte et référent formé.",
-          "lead_en": "Plan, connectors, skills, policy and trained lead.",
-          "href": "/services/integration-claude"
-        },
-        {
-          "kicker_fr": "Outil gratuit",
-          "kicker_en": "Free tool",
-          "title_fr": "Diagnostic de maturité IA",
-          "title_en": "AI maturity diagnostic",
-          "lead_fr": "Mesurer votre point de départ en quelques minutes.",
-          "lead_en": "Measure your starting point in a few minutes.",
-          "href": "/ressources/diagnostics/maturite-ia"
+          "q_fr": "Vous déplacez-vous ?",
+          "q_en": "Vous déplacez-vous ?",
+          "a_fr": "Oui. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé.",
+          "a_en": "Oui. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé."
         }
       ]
     },
@@ -848,11 +650,11 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Par quoi commencer, et que laisser de côté ?",
       "h2_en": "Where to start, and what to leave aside?",
-      "subtitle_fr": "Nous y répondons en 45 minutes, gratuitement, sur un périmètre restreint. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_fr": "Racontez-moi votre semaine, 45 minutes en visio, gratuitement. Vous recevez vos tâches triées, par écrit. Si la réponse est « ne changez rien », vous le saurez aussi.",
       "subtitle_en": "The free 45-minute audit answers that question on a narrow scope. Within three business days, you receive a written task map and one or two ranked projects.",
       "buttons": [
         {
@@ -860,12 +662,6 @@
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
-        },
-        {
-          "label_fr": "La méthode Waimia",
-          "label_en": "The Waimia method",
-          "href": "/agence/methode",
-          "variant": "ghost"
         }
       ]
     }

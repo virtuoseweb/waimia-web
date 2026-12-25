@@ -1,14 +1,14 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "ERP et CRM sur mesure pour PME · Waimia",
-  "seoTitle_fr": "ERP et CRM sur mesure : agence de développement, devis",
+  "title_fr": "CRM et ERP sur mesure pour PME · Waimia",
+  "seoTitle_fr": "CRM et ERP sur mesure pour PME : prix et choix",
   "title_en": "Custom ERP and CRM for SMEs · Waimia",
   "seoTitle_en": "Custom ERP and CRM: development agency, quote",
-  "description_fr": "ERP et CRM sur mesure pour PME : quand configurer un outil suffit, quand développer. Dès {{prix.pilote}} € HT, sur devis après un audit gratuit.",
+  "description_fr": "CRM ou ERP sur mesure pour PME : quand régler un outil du marché suffit, quand développer, et à quel prix. Dès {{prix.pilote}} € HT, sur devis après audit gratuit.",
   "description_en": "Custom ERP and CRM for SMEs: when configuring a tool is enough, when to build. From €{{prix.pilote.en}} excl. VAT, quoted after a free audit.",
   "slug": "erp-crm-sur-mesure",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "erp-sur-mesure",
@@ -25,54 +25,68 @@
   },
   "sources": [
     {
-      "name": "DGFiP, fiche 1 « Que va-t-il se passer pour mon entreprise en matière de facturation ? » (mise à jour juin 2026), lue le 7 décembre 2026",
-      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf",
-      "type": "state"
+      "name": "Pipedrive, plans et tarifs (Premium, 59 € HT par poste et par mois à l'année), lus le 25 décembre 2026",
+      "url": "https://www.pipedrive.com/fr/pricing",
+      "type": "enterprise"
     },
     {
-      "name": "CNIL, Le registre des activités de traitement, lu le 7 décembre 2026",
-      "url": "https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement",
-      "type": "state"
+      "name": "HubSpot, tarifs du Sales Hub (Professional, 90 à 100 $ par licence et par mois, mise en route obligatoire de 1 500 $), lus le 25 décembre 2026",
+      "url": "https://www.hubspot.fr/pricing/sales",
+      "type": "enterprise"
     },
     {
-      "name": "Dolibarr, ERP et CRM open source (site officiel), lu le 7 décembre 2026",
+      "name": "Odoo, tarifs (Standard et Personnalisé, à l'année, hors remise de la première année), lus le 25 décembre 2026",
+      "url": "https://www.odoo.com/fr_FR/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Dolibarr, ERP et CRM open source (site officiel), lu le 25 décembre 2026",
       "url": "https://www.dolibarr.fr/",
       "type": "enterprise"
     },
     {
-      "name": "Odoo, dépôt GitHub officiel (présentation des applications), lu le 7 décembre 2026",
-      "url": "https://github.com/odoo/odoo",
-      "type": "enterprise"
+      "name": "Service Public Entreprendre, Se mettre en conformité avec la facturation électronique (vérifié le 7 août 2026), lu le 25 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39785",
+      "type": "state",
+      "publishedAt": "2026-08-07"
+    },
+    {
+      "name": "CNIL, Les durées de conservation des données du secteur de l'assurance (16 juillet 2021), lues le 25 décembre 2026",
+      "url": "https://cnil.fr/fr/les-durees-de-conservation-des-donnees-du-secteur-de-lassurance",
+      "type": "state",
+      "publishedAt": "2021-07-16"
+    },
+    {
+      "name": "CNIL, Le registre des activités de traitement (13 avril 2018), lu le 25 décembre 2026",
+      "url": "https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement",
+      "type": "state",
+      "publishedAt": "2018-04-13"
     }
   ],
   "faq_fr": [
     {
-      "q": "Combien coûte un CRM sur mesure ?",
-      "a": "Le prix est celui du devis, sans prix par module. Un premier outil démarre à {{prix.pilote}} € HT, un déploiement à {{prix.deploiement}} € HT ; un système complet coûte {{prix.systeme}} € HT et plus. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet signé sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure."
-    },
-    {
-      "q": "Combien coûte un ERP sur mesure ?",
-      "a": "Les mêmes prix d'entrée que pour un CRM : un premier outil dès {{prix.pilote}} € HT, un déploiement dès {{prix.deploiement}} € HT, un système complet à {{prix.systeme}} € HT et plus. Le périmètre dépend des modules : nous livrons d'abord celui qui coûte le plus de ressaisie."
-    },
-    {
-      "q": "CRM sur mesure ou CRM du marché : comment choisir ?",
-      "a": "Configurez un CRM du marché tant que votre cycle de vente y tient. Faites développer quand vous le contournez chaque jour, ou quand votre façon de vendre est ce qui vous distingue. Le comparatif détaille le coût sur trois ans."
-    },
-    {
-      "q": "Un ERP sur mesure peut-il émettre des factures électroniques ?",
-      "a": "Oui, en le connectant à une plateforme agréée. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; les PME doivent en émettre dès le 1er septembre 2027."
-    },
-    {
-      "q": "Peut-on reprendre les données de notre CRM actuel ?",
-      "a": "Oui, par API quand l'outil en propose une, sinon par import ou par export planifié. Nous vérifions au cadrage ce que chaque outil permet de lire et d'écrire, avant de promettre une reprise."
-    },
-    {
-      "q": "Un ERP sur mesure pour le BTP, c'est possible ?",
-      "a": "Oui, le principe est le même : nous écrivons vos étapes avec vous (devis, suivi de chantier, achats), puis nous construisons module par module. Des logiciels BTP du marché existent : nous les comparons avec vous avant de développer."
-    },
-    {
       "q": "ERP ou CRM : par lequel commencer ?",
-      "a": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, stocker et facturer. Nous cadrons un module à la fois, celui qui coûte le plus de ressaisie."
+      "a": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, de stocker et de facturer. Dans les deux cas, nous prenons un module à la fois, celui où l'on ressaisit le plus."
+    },
+    {
+      "q": "Airtable ou un outil no-code peut-il suffire ?",
+      "a": "Oui, pour essayer une façon de faire. Il garde deux limites : un abonnement par utilisateur, et une logique qui vit chez un autre éditeur. Faites développer quand la méthode est stable et que ces limites vous coûtent du temps chaque semaine."
+    },
+    {
+      "q": "À qui appartient le logiciel que vous écrivez ?",
+      "a": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Seules nos méthodes et nos briques réutilisables restent à Waimia. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront."
+    },
+    {
+      "q": "Et si nous changeons d'avis en cours de route ?",
+      "a": "Vous ne devez que la première moitié, celle versée à la commande. Comme chaque module sert seul, ce qui est déjà en service continue de vous servir."
+    },
+    {
+      "q": "En combien de temps le premier module est-il prêt ?",
+      "a": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
+    },
+    {
+      "q": "Que se passe-t-il si Waimia s'arrête ?",
+      "a": "Un partenaire prend le relais, et le code comme les comptes vous sont transférés. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite."
     }
   ],
   "faq_en": [
@@ -115,27 +129,27 @@
         "alt_en": "Illustration: a crane removes a worn module from a building of modules, a new module waits on the ground",
         "side": "right"
       },
-      "kicker_fr": "§ ERP et CRM sur mesure",
+      "kicker_fr": "§ CRM et ERP sur mesure",
       "kicker_en": "§ Custom ERP and CRM",
-      "h1_fr": "ERP et CRM <i class=\"acc\">sur mesure</i> : le logiciel qui suit votre process",
+      "h1_fr": "CRM et ERP sur mesure : le logiciel qui suit votre process",
       "h1_en": "Custom ERP and CRM: <i class=\"acc\">the software</i> that follows your process",
-      "lede_fr": "Un CRM sur mesure et un ERP sur mesure se développent pour un seul cycle : le vôtre. Dès {{prix.pilote}} € HT, sur devis après un audit gratuit.",
+      "lede_fr": "Le devis sort du CRM, les remises d'un tableur, et le planning de la tête du chef d'atelier. Quand une équipe contourne son logiciel tous les jours, on lui propose d'en changer. Nous commençons par régler celui que vous avez, puis nous écrivons seulement ce qui lui manque.",
       "lede_en": "A custom CRM and a custom ERP are built for a single cycle: yours. From €{{prix.pilote.en}} excl. VAT, quoted after a free audit.",
       "badges": [
         {
-          "label_fr": "Sur devis",
+          "label_fr": "Régler d'abord, développer ensuite",
           "label_en": "On quote"
         },
         {
-          "label_fr": "Marché d'abord",
+          "label_fr": "Un module à la fois",
           "label_en": "Market first"
         },
         {
-          "label_fr": "Module par module",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Module by module"
         },
         {
-          "label_fr": "Code remis",
+          "label_fr": "Code à reprendre quand vous voulez",
           "label_en": "Code handed over"
         }
       ],
@@ -159,26 +173,26 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Sur devis",
-          "label_fr": "chaque projet est chiffré avec vous, sans prix par module",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "Un module à côté de votre outil",
           "label_en": "each project is priced with you, with no price per module",
           "emphasis": true
         },
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "value": "{{prix.systeme}} € HT et plus",
+          "label_fr": "Un CRM ou un ERP complet",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": false
         },
         {
-          "value": "{{prix.horaire}} € HT / h",
-          "label_fr": "les évolutions après la livraison ; la réalisation est au prix du devis",
+          "value": "Un audit de 45 minutes",
+          "label_fr": "Savoir s'il faut développer",
           "label_en": "changes after delivery; the build is at the price on the quote",
           "emphasis": false
         },
         {
-          "value": "D'abord le marché",
-          "label_fr": "nous vérifions qu'un CRM ou un ERP existant, configuré, ne suffit pas",
+          "value": "Le code et les données",
+          "label_fr": "Ce que vous pouvez reprendre",
           "label_en": "we check that an existing CRM or ERP, configured, is not enough",
           "emphasis": false
         }
@@ -187,183 +201,163 @@
     {
       "type": "direct-answer",
       "background": "paper",
-      "question_fr": "Qu'est-ce qu'un ERP ou un CRM sur mesure ?",
+      "question_fr": "CRM ou ERP sur mesure : quand vaut-il mieux qu'un logiciel du marché ?",
       "question_en": "What is a custom ERP or CRM?",
-      "term_fr": "ERP et CRM sur mesure",
-      "term_en": "Custom ERP and CRM",
-      "answer_fr": "Un CRM sur mesure gère vos contacts, votre pipeline et vos devis selon votre cycle de vente. Un ERP sur mesure y ajoute commandes, stock et facturation. Écrits pour votre entreprise, ils remplacent un logiciel du marché quand celui-ci vous force à contourner votre process.",
+      "answer_fr": "Un CRM (vos clients) ou un ERP (ventes, stocks, compta) sur mesure se justifie quand l'équipe contourne chaque jour le logiciel du marché : champs détournés, tableurs à côté. Sinon, réglez d'abord l'existant. Waimia développe seulement ce qui manque, dès {{prix.pilote}} € HT pour un premier module, sur devis.",
       "answer_en": "A custom CRM manages your contacts, pipeline and quotes according to your sales cycle. A custom ERP adds orders, stock and invoicing. Written for your company, they replace off-the-shelf software when it forces you to work around your process."
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Configurer d'abord, développer ensuite</h2>\n<p>Je commence par la question inverse : un outil du marché suffit-il, une fois configuré ? Souvent oui, et il coûte moins cher.</p>\n<p>Dolibarr, ERP et CRM open source, s'installe chez vous ou s'utilise en ligne. Odoo propose un CRM, la facturation et la gestion d'entrepôt dans une même suite open source.</p>\n<h2>Quand développer</h2>\n<p>Votre cycle de vente ou de production ne rentre dans aucun de ces outils. Ou vous les contournez chaque jour, avec un tableur à côté.</p>\n<p>Pour le CRM, le comparatif <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">CRM sur mesure ou CRM du marché</a> chiffre le coût sur trois ans.</p>\n<p>Pour automatiser un CRM existant, voyez l'<a href=\"/services/crm-scoring-routing\">automatisation CRM et le routage des leads</a>.</p>\n<p>Quand le besoin dépasse un seul outil, nous développons le <a href=\"/services/developpement-sur-mesure\">logiciel sur mesure</a> complet.</p>",
-      "html_en": "<h2>Configure first, build second</h2>\n<p>I start with the opposite question: does an off-the-shelf tool do the job, once configured? Often yes, and it costs less.</p>\n<p>Dolibarr, an open source ERP and CRM, installs on your side or runs online. Odoo offers a CRM, invoicing and warehouse management in one open source suite.</p>\n<h2>When to build</h2>\n<p>Your sales or production cycle fits none of these tools. Or you work around them every day, with a spreadsheet on the side.</p>\n<p>For CRM, the comparison <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">custom CRM or off-the-shelf CRM</a> puts a cost on three years.</p>\n<p>To automate an existing CRM, see <a href=\"/services/crm-scoring-routing\">CRM automation and lead routing</a>.</p>\n<p>When the need goes beyond a single tool, we build the complete <a href=\"/services/developpement-sur-mesure\">custom software</a>.</p>"
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que ça couvre",
-      "kicker_en": "§ What it covers",
-      "title_fr": "Ce que couvre un ERP ou un CRM sur mesure",
-      "title_en": "What a custom ERP or CRM covers",
-      "lead_fr": "Nous construisons module par module, en commençant par celui qui coûte le plus de ressaisie.",
-      "lead_en": "We build module by module, starting with the one that costs the most re-keying.",
-      "items": [
-        {
-          "title_fr": "Contacts et pipeline",
-          "title_en": "Contacts and pipeline",
-          "body_fr": "Une fiche par client, des étapes de vente à votre image, l'historique des échanges.",
-          "body_en": "One record per client, sales stages that match yours, the history of exchanges.",
-          "format_fr": "CRM",
-          "format_en": "CRM"
-        },
-        {
-          "title_fr": "Devis et facturation",
-          "title_en": "Quotes and invoicing",
-          "body_fr": "Devis, factures et relances, reliés à une plateforme agréée pour la facture électronique.",
-          "body_en": "Quotes, invoices and reminders, connected to an approved platform for e-invoicing.",
-          "format_fr": "DEVIS",
-          "format_en": "QUOTES"
-        },
-        {
-          "title_fr": "Commandes et stock",
-          "title_en": "Orders and stock",
-          "body_fr": "Suivi des commandes, des achats et des stocks, avec les alertes dont vous avez besoin.",
-          "body_en": "Order, purchase and stock tracking, with the alerts you need.",
-          "format_fr": "STOCK",
-          "format_en": "STOCK"
-        },
-        {
-          "title_fr": "Droits et historique",
-          "title_en": "Rights and history",
-          "body_fr": "Accès par rôle, journal de chaque modification, sauvegardes.",
-          "body_en": "Role-based access, a log of every change, backups.",
-          "format_fr": "DROITS",
-          "format_en": "RIGHTS"
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "fig_num": "Fig. 04",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Réalisations · données reprises des fiches publiées",
-      "spec_en": "Work · data taken from the published pages",
-      "h2_fr": "Ce que nous avons construit autour des données métier",
-      "h2_en": "What we have built around business data",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · État",
-      "sector_label_en": "Sector · Status",
-      "impact_label_fr": "Ce que dit la fiche",
-      "impact_label_en": "What the page says",
-      "cases": [
-        {
-          "ref": "cases/waimia-os"
-        },
-        {
-          "ref": "cases/amploi"
-        },
-        {
-          "ref": "cases/prototypes-internes"
-        }
-      ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
-    },
-    {
-      "type": "editorial-prose",
       "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Facturation électronique : prévoir la plateforme agréée</h2>\n<p>Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques, selon la DGFiP.</p>\n<p>Les PME et microentreprises doivent en émettre dès le 1er septembre 2027. Un PDF envoyé par e-mail n'est alors plus conforme : la facture passe par une plateforme agréée.</p>\n<p>Un ERP sur mesure qui émet des factures doit donc se connecter à une plateforme agréée. Nous le prévoyons dès le cadrage.</p>\n<h2>Un registre dès le départ</h2>\n<p>Un CRM stocke clients, prospects et fournisseurs. Pour la CNIL, ce sont des traitements non occasionnels, donc inscrits au registre.</p>\n<p>Cette obligation vaut aussi sous 250 salariés. Nous livrons la liste des données stockées, leur finalité et leur durée de conservation, prête pour votre registre.</p>\n<p>La validation juridique reste chez votre juriste ou votre DPO.</p>",
-      "html_en": "<h2>Electronic invoicing: plan for the approved platform</h2>\n<p>Since 1 September 2026, every company must be able to receive electronic invoices, according to the French tax authority.</p>\n<p>SMEs and micro-enterprises must issue them from 1 September 2027. A PDF sent by e-mail is then no longer compliant: the invoice goes through an approved platform.</p>\n<p>A custom ERP that issues invoices must therefore connect to an approved platform. We plan for it from scoping.</p>\n<h2>A register from day one</h2>\n<p>A CRM stores clients, prospects and suppliers. For the French data protection authority (CNIL), these are non-occasional processing operations, so they belong in the register.</p>\n<p>This obligation also applies below 250 employees. We deliver the list of stored data, their purpose and retention period, ready for your register.</p>\n<p>Legal validation stays with your lawyer or your DPO.</p>"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"trois-voies\">CRM sur mesure ou CRM du marché : il existe une troisième voie</h2>\n<p>On vous présente deux portes : louer un logiciel, ou en faire écrire un. La troisième reste souvent fermée, et c'est celle que je recommande le plus. Vous gardez l'outil du marché, et vous faites construire à côté la seule étape qu'il ne sait pas faire.</p>\n<table><thead><tr><th>La voie</th><th>Quand la prendre</th><th>Ce que vous payez</th><th>Qui répare</th></tr></thead><tbody>\n<tr><td>Régler l'outil du marché</td><td>Vos ventes suivent le chemin contact, entreprise, affaire</td><td>L'abonnement, par poste et par mois</td><td>Son éditeur</td></tr>\n<tr><td>Le garder, et construire à côté</td><td>Une à trois étapes ne rentrent pas : une remise à valider, un planning de chantier</td><td>L'abonnement, plus un module dès {{prix.pilote}} € HT</td><td>L'éditeur pour le CRM, nous pour le module</td></tr>\n<tr><td>Tout faire écrire</td><td>Vous suivez des contrats, des dossiers ou des tournées. Ou le CRM doit vivre dans votre propre produit</td><td>{{prix.systeme}} € HT et plus, puis l'entretien</td><td>Nous, ou quelqu'un d'autre : le code se reprend</td></tr>\n</tbody></table>\n<p>Commencez par comparer ce qui existe : un <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">CRM du marché</a> suffit à beaucoup d'équipes. Et si le vôtre est seulement mal rempli, il vous faut un <a href=\"/services/crm-scoring-routing\">intégrateur CRM</a>.</p>",
+      "html_en": "<h2 id=\"trois-voies\">CRM sur mesure ou CRM du marché : il existe une troisième voie</h2>\n<p>On vous présente deux portes : louer un logiciel, ou en faire écrire un. La troisième reste souvent fermée, et c'est celle que je recommande le plus. Vous gardez l'outil du marché, et vous faites construire à côté la seule étape qu'il ne sait pas faire.</p>\n<table><thead><tr><th>La voie</th><th>Quand la prendre</th><th>Ce que vous payez</th><th>Qui répare</th></tr></thead><tbody>\n<tr><td>Régler l'outil du marché</td><td>Vos ventes suivent le chemin contact, entreprise, affaire</td><td>L'abonnement, par poste et par mois</td><td>Son éditeur</td></tr>\n<tr><td>Le garder, et construire à côté</td><td>Une à trois étapes ne rentrent pas : une remise à valider, un planning de chantier</td><td>L'abonnement, plus un module dès {{prix.pilote}} € HT</td><td>L'éditeur pour le CRM, nous pour le module</td></tr>\n<tr><td>Tout faire écrire</td><td>Vous suivez des contrats, des dossiers ou des tournées. Ou le CRM doit vivre dans votre propre produit</td><td>{{prix.systeme}} € HT et plus, puis l'entretien</td><td>Nous, ou quelqu'un d'autre : le code se reprend</td></tr>\n</tbody></table>\n<p>Commencez par comparer ce qui existe : un <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">CRM du marché</a> suffit à beaucoup d'équipes. Et si le vôtre est seulement mal rempli, il vous faut un <a href=\"/services/crm-scoring-routing\">intégrateur CRM</a>.</p>"
     },
     {
       "type": "process-steps",
       "background": "paper-2",
-      "kicker_fr": "§ Méthode Waimia",
-      "kicker_en": "§ Waimia method",
-      "h2_fr": "De l'audit à la bascule, en cinq étapes",
-      "h2_en": "From audit to switchover, in five steps",
-      "intro_fr": "Le sprint de cadrage est facultatif : il sert quand le périmètre reste flou. Le projet se chiffre avec vous, avant toute signature.",
-      "intro_en": "The scoping sprint is optional: it helps when the scope is still unclear. The project is quoted with you, before anything is signed.",
+      "kicker_fr": "§ Le test",
+      "kicker_en": "§ Le test",
+      "h2_fr": "Cinq questions à vous poser avant de demander un devis",
+      "h2_en": "Cinq questions à vous poser avant de demander un devis",
+      "intro_fr": "Répondez seul, sans prestataire dans la pièce. Vos réponses désignent la voie.",
+      "intro_en": "Répondez seul, sans prestataire dans la pièce. Vos réponses désignent la voie.",
       "steps": [
         {
-          "title_fr": "Audit gratuit de 45 minutes",
-          "title_en": "Free 45-minute audit",
-          "meta_fr": "Audit",
-          "meta_en": "Audit",
-          "body_fr": "Nous regardons votre cycle de vente ou de production et disons si un outil du marché suffit. → Vous repartez avec une réponse, même si elle est « configurez ».",
-          "body_en": "We look at your sales or production cycle and say whether an off-the-shelf tool is enough. → You leave with an answer, even if it is \"configure\"."
+          "title_fr": "Que suivez-vous vraiment ?",
+          "title_en": "Que suivez-vous vraiment ?",
+          "body_fr": "Une affaire qui se gagne ou se perd : un CRM du marché sait faire. Un contrat, un dossier, un bien avec ses propres règles : c'est le meilleur argument pour le sur-mesure.",
+          "body_en": "Une affaire qui se gagne ou se perd : un CRM du marché sait faire. Un contrat, un dossier, un bien avec ses propres règles : c'est le meilleur argument pour le sur-mesure."
         },
         {
-          "title_fr": "Sprint de cadrage",
-          "title_en": "Scoping sprint",
-          "meta_fr": "Facultatif · {{prix.sprint}} € HT · 10 h",
-          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT · 10 h",
-          "body_fr": "Nous cartographions le cycle, choisissons le premier module et prototypons un écran. → Vous validez avant la construction ; le montant est déduit du projet signé sous 30 jours.",
-          "body_en": "We map the cycle, choose the first module and prototype a screen. → You approve before the build; the amount is deducted from the project if you sign within 30 days."
+          "title_fr": "Combien d'étapes n'entrent pas dans l'outil ?",
+          "title_en": "Combien d'étapes n'entrent pas dans l'outil ?",
+          "body_fr": "Aucune : réglez. Une à trois : construisez à côté. Davantage : le sur-mesure mérite une étude.",
+          "body_en": "Aucune : réglez. Une à trois : construisez à côté. Davantage : le sur-mesure mérite une étude."
         },
         {
-          "title_fr": "Devis",
-          "title_en": "Quote",
-          "meta_fr": "Estimation",
-          "meta_en": "Estimate",
-          "body_fr": "Nous chiffrons la réalisation avec vous, dès {{prix.pilote}} € HT pour un premier outil. → Vous connaissez le prix et le délai avant de signer.",
-          "body_en": "We price the build with you, from €{{prix.pilote.en}} excl. VAT for a first tool. → You know the price and the lead time before you sign."
+          "title_fr": "Qui écrit dans les fiches, et qui ne fait que lire ?",
+          "title_en": "Qui écrit dans les fiches, et qui ne fait que lire ?",
+          "body_fr": "Un poste payé pour quelqu'un qui ouvre une fiche par semaine coûte autant que celui d'un vendeur. Demandez à l'éditeur ce que permettent ses accès en lecture.",
+          "body_en": "Un poste payé pour quelqu'un qui ouvre une fiche par semaine coûte autant que celui d'un vendeur. Demandez à l'éditeur ce que permettent ses accès en lecture."
         },
         {
-          "title_fr": "Construction module par module",
-          "title_en": "Build module by module",
-          "meta_fr": "Réalisation",
-          "meta_en": "Delivery",
-          "body_fr": "Le développement se fait avec l'IA ; une personne relit et teste. Le module qui coûte le plus de ressaisie passe en premier. → Vous voyez le premier module tourner avant le suivant.",
-          "body_en": "The development is done with AI; a person reviews and tests. The module that costs the most re-keying goes first. → You see the first module running before the next."
+          "title_fr": "Qui s'en occupera dans deux ans ?",
+          "title_en": "Qui s'en occupera dans deux ans ?",
+          "body_fr": "Il faut un nom, et « le prestataire » n'en est pas un. Sans réponse, restez sur un logiciel du marché.",
+          "body_en": "Il faut un nom, et « le prestataire » n'en est pas un. Sans réponse, restez sur un logiciel du marché."
         },
         {
-          "title_fr": "Reprise des données et bascule",
-          "title_en": "Data takeover and switchover",
-          "meta_fr": "Livraison",
-          "meta_en": "Handover",
-          "body_fr": "Import de vos fichiers et de votre CRM actuel, puis une courte période de double saisie. → Vous éteignez l'ancien outil quand les chiffres concordent.",
-          "body_en": "Import of your files and your current CRM, then a short period of double entry. → You switch off the old tool when the figures match."
+          "title_fr": "Votre façon de faire tient-elle sur une page ?",
+          "title_en": "Votre façon de faire tient-elle sur une page ?",
+          "body_fr": "Écrivez-la, cas particuliers compris. Si elle change encore tous les trois mois, attendez : un logiciel écrit pour vous la fige.",
+          "body_en": "Écrivez-la, cas particuliers compris. Si elle change encore tous les trois mois, attendez : un logiciel écrit pour vous la fige."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"cout\">Huit commerciaux pendant trois ans : ce que coûte chaque voie</h2>\n<p>Prix publics de décembre 2026, hors taxes et hors remises, avec un paiement à l'année, sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>La solution</th><th>Le calcul</th><th>Sur trois ans</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Premium</a></td><td>59 € × 8 postes × 36 mois</td><td>16 992 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Sales Hub Professional</a></td><td>90 à 100 $ × 8 × 36, plus 1 500 $ de mise en route obligatoire</td><td>27 420 à 30 300 $</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo, offre Personnalisé</a></td><td>44,90 € × 8 × 36</td><td>12 931 €</td></tr>\n<tr><td>Un module à côté de l'un d'eux</td><td>{{prix.pilote}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 5 564 €, en plus de l'abonnement</td></tr>\n<tr><td>Un CRM complet, écrit pour vous</td><td>{{prix.systeme}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 13 564 €, évolutions en plus</td></tr>\n</tbody></table>\n<p>Nos deux montants sont des planchers, calculés sur nos premiers prix. Un CRM complet demande souvent davantage : les droits, les relances, les rapports, la reprise des données.</p>\n<p>Le sur-mesure ne se décide donc pas sur l'abonnement économisé. Il se décide sur ce que l'outil actuel vous coûte ailleurs : les heures de ressaisie, le devis faux, la personne qui tient le tableur.</p>\n<p>Un cas renverse pourtant le calcul : beaucoup de lecteurs. Quarante postes Pipedrive Premium, dont trente-deux qui ouvrent une fiche par semaine, reviennent à 84 960 € en trois ans. Un logiciel à vous ne se paie pas par personne.</p>\n<p>Et chez les autres ? Les écarts sont grands. L'article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel sur mesure</a> donne les prix publiés, prestataire par prestataire.</p>",
+      "html_en": "<h2 id=\"cout\">Huit commerciaux pendant trois ans : ce que coûte chaque voie</h2>\n<p>Prix publics de décembre 2026, hors taxes et hors remises, avec un paiement à l'année, sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>La solution</th><th>Le calcul</th><th>Sur trois ans</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Premium</a></td><td>59 € × 8 postes × 36 mois</td><td>16 992 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Sales Hub Professional</a></td><td>90 à 100 $ × 8 × 36, plus 1 500 $ de mise en route obligatoire</td><td>27 420 à 30 300 $</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo, offre Personnalisé</a></td><td>44,90 € × 8 × 36</td><td>12 931 €</td></tr>\n<tr><td>Un module à côté de l'un d'eux</td><td>{{prix.pilote}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 5 564 €, en plus de l'abonnement</td></tr>\n<tr><td>Un CRM complet, écrit pour vous</td><td>{{prix.systeme}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 13 564 €, évolutions en plus</td></tr>\n</tbody></table>\n<p>Nos deux montants sont des planchers, calculés sur nos premiers prix. Un CRM complet demande souvent davantage : les droits, les relances, les rapports, la reprise des données.</p>\n<p>Le sur-mesure ne se décide donc pas sur l'abonnement économisé. Il se décide sur ce que l'outil actuel vous coûte ailleurs : les heures de ressaisie, le devis faux, la personne qui tient le tableur.</p>\n<p>Un cas renverse pourtant le calcul : beaucoup de lecteurs. Quarante postes Pipedrive Premium, dont trente-deux qui ouvrent une fiche par semaine, reviennent à 84 960 € en trois ans. Un logiciel à vous ne se paie pas par personne.</p>\n<p>Et chez les autres ? Les écarts sont grands. L'article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel sur mesure</a> donne les prix publiés, prestataire par prestataire.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"erp-pme\">Quand un ERP du marché suffit à une PME</h2>\n<p>Vous achetez, vous stockez, vous revendez ? Un ERP pour PME bien réglé fait l'affaire. <a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo</a> met toutes ses applications au même prix, 24,90 € HT par utilisateur et par mois à l'année. <a href=\"https://www.dolibarr.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a> est libre et s'installe chez vous ou en ligne. Un intégrateur ERP les règle ; nous relions déjà Odoo, et nous vérifions les autres avant le devis.</p>\n<p>Une <a href=\"/secteurs/industrie-logistique\">PME industrielle</a> a déjà le sien : nous le complétons. Quant aux <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a>, elles se lisent et se contrôlent avant d'y entrer, avec un outil à part.</p>\n<h2 id=\"metiers\">CRM assurance, CRM transport : ce que contient un outil écrit pour vous</h2>\n<p>Un CRM du marché range des affaires. Le vôtre part de ce que vous suivez vraiment.</p>\n<table><thead><tr><th>Votre métier</th><th>La fiche centrale</th><th>Ce que nous regardons d'abord</th></tr></thead><tbody>\n<tr><td>Courtier en assurance</td><td>Un contrat : l'assureur, l'échéance, les pièces à réclamer</td><td>S'il existe un logiciel de courtage pour votre spécialité. Puis la date de tri : <a href=\"https://cnil.fr/fr/les-durees-de-conservation-des-donnees-du-secteur-de-lassurance\" rel=\"noopener noreferrer\" target=\"_blank\">trois ans au plus</a> pour un prospect qui n'a rien signé</td></tr>\n<tr><td>Transporteur</td><td>Une tournée : la lettre de voiture, le client, le litige</td><td>Votre logiciel d'exploitation. Il garde les tournées, le CRM s'y branche</td></tr>\n<tr><td>Entreprise du bâtiment</td><td>Un chantier : le devis, l'avancement, les réserves</td><td>Les logiciels de chantier du marché, avant d'écrire quoi que ce soit</td></tr>\n</tbody></table>\n<p>Autour de cette fiche : vos étapes, vos règles de prix, qui voit et qui valide, l'auteur et la date de chaque changement. Vous recevez aussi la liste des données gardées, leur raison et leur durée. Un CRM s'inscrit <a href=\"https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement\" rel=\"noopener noreferrer\" target=\"_blank\">au registre RGPD</a>, même en dessous de 250 salariés.</p>",
+      "html_en": "<h2 id=\"erp-pme\">Quand un ERP du marché suffit à une PME</h2>\n<p>Vous achetez, vous stockez, vous revendez ? Un ERP pour PME bien réglé fait l'affaire. <a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo</a> met toutes ses applications au même prix, 24,90 € HT par utilisateur et par mois à l'année. <a href=\"https://www.dolibarr.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a> est libre et s'installe chez vous ou en ligne. Un intégrateur ERP les règle ; nous relions déjà Odoo, et nous vérifions les autres avant le devis.</p>\n<p>Une <a href=\"/secteurs/industrie-logistique\">PME industrielle</a> a déjà le sien : nous le complétons. Quant aux <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a>, elles se lisent et se contrôlent avant d'y entrer, avec un outil à part.</p>\n<h2 id=\"metiers\">CRM assurance, CRM transport : ce que contient un outil écrit pour vous</h2>\n<p>Un CRM du marché range des affaires. Le vôtre part de ce que vous suivez vraiment.</p>\n<table><thead><tr><th>Votre métier</th><th>La fiche centrale</th><th>Ce que nous regardons d'abord</th></tr></thead><tbody>\n<tr><td>Courtier en assurance</td><td>Un contrat : l'assureur, l'échéance, les pièces à réclamer</td><td>S'il existe un logiciel de courtage pour votre spécialité. Puis la date de tri : <a href=\"https://cnil.fr/fr/les-durees-de-conservation-des-donnees-du-secteur-de-lassurance\" rel=\"noopener noreferrer\" target=\"_blank\">trois ans au plus</a> pour un prospect qui n'a rien signé</td></tr>\n<tr><td>Transporteur</td><td>Une tournée : la lettre de voiture, le client, le litige</td><td>Votre logiciel d'exploitation. Il garde les tournées, le CRM s'y branche</td></tr>\n<tr><td>Entreprise du bâtiment</td><td>Un chantier : le devis, l'avancement, les réserves</td><td>Les logiciels de chantier du marché, avant d'écrire quoi que ce soit</td></tr>\n</tbody></table>\n<p>Autour de cette fiche : vos étapes, vos règles de prix, qui voit et qui valide, l'auteur et la date de chaque changement. Vous recevez aussi la liste des données gardées, leur raison et leur durée. Un CRM s'inscrit <a href=\"https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement\" rel=\"noopener noreferrer\" target=\"_blank\">au registre RGPD</a>, même en dessous de 250 salariés.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"preuve\">Notre premier logiciel maison avait 129 écrans. Nous l'avons arrêté</h2>\n<p>Nous n'avons pas de CRM complet à vous montrer chez un client. Nous en avons écrit un pour nous : suivi commercial, fiches clients, factures, tout au même endroit. Au relevé du 7 décembre 2026, il comptait 129 écrans, 146 tables, et un seul service extérieur réellement branché. Beaucoup de pages, peu de choses qui allaient jusqu'au bout.</p>\n<p>J'en ai tiré la règle que nous appliquons à votre devis : un module à la fois. Il se branche à vos outils, et votre équipe s'en sert avant que le suivant commence. La suite de ce premier essai s'appelle <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, notre projet interne, encore en construction.</p>",
+      "html_en": "<h2 id=\"preuve\">Notre premier logiciel maison avait 129 écrans. Nous l'avons arrêté</h2>\n<p>Nous n'avons pas de CRM complet à vous montrer chez un client. Nous en avons écrit un pour nous : suivi commercial, fiches clients, factures, tout au même endroit. Au relevé du 7 décembre 2026, il comptait 129 écrans, 146 tables, et un seul service extérieur réellement branché. Beaucoup de pages, peu de choses qui allaient jusqu'au bout.</p>\n<p>J'en ai tiré la règle que nous appliquons à votre devis : un module à la fois. Il se branche à vos outils, et votre équipe s'en sert avant que le suivant commence. La suite de ce premier essai s'appelle <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, notre projet interne, encore en construction.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"facture-electronique\">Facture électronique : votre logiciel passera par une plateforme agréée</h2>\n<p>Depuis le 1er septembre 2026, toute entreprise soumise à la TVA doit pouvoir recevoir des factures électroniques. Les PME et les micro-entreprises devront en émettre à partir du 1er septembre 2027, pour leurs clients professionnels établis en France, <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F39785\" rel=\"noopener noreferrer\" target=\"_blank\">obligatoirement par une plateforme agréée</a>. Un PDF joint à un e-mail ne suffira plus.</p>\n<p>Un ERP écrit pour vous ne devient pas une plateforme : il se raccorde à l'une d'elles. Nous la choisissons avec vous avant le devis, parce qu'elle décide de la forme des factures.</p>",
+      "html_en": "<h2 id=\"facture-electronique\">Facture électronique : votre logiciel passera par une plateforme agréée</h2>\n<p>Depuis le 1er septembre 2026, toute entreprise soumise à la TVA doit pouvoir recevoir des factures électroniques. Les PME et les micro-entreprises devront en émettre à partir du 1er septembre 2027, pour leurs clients professionnels établis en France, <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F39785\" rel=\"noopener noreferrer\" target=\"_blank\">obligatoirement par une plateforme agréée</a>. Un PDF joint à un e-mail ne suffira plus.</p>\n<p>Un ERP écrit pour vous ne devient pas une plateforme : il se raccorde à l'une d'elles. Nous la choisissons avec vous avant le devis, parce qu'elle décide de la forme des factures.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "§ De l'ancien au nouveau",
+      "kicker_en": "§ De l'ancien au nouveau",
+      "h2_fr": "Passer de l'ancien outil au nouveau sans arrêter de travailler",
+      "h2_en": "Passer de l'ancien outil au nouveau sans arrêter de travailler",
+      "steps": [
+        {
+          "title_fr": "L'écran que l'équipe contourne",
+          "title_en": "L'écran que l'équipe contourne",
+          "meta_fr": "Audit gratuit, 45 minutes",
+          "meta_en": "Audit gratuit, 45 minutes",
+          "body_fr": "Vous nous le montrez. S'il se règle, nous le disons, et l'histoire s'arrête là.",
+          "body_en": "Vous nous le montrez. S'il se règle, nous le disons, et l'histoire s'arrête là."
+        },
+        {
+          "title_fr": "Ce que l'ancien fait bien",
+          "title_en": "Ce que l'ancien fait bien",
+          "meta_fr": "Avant le devis",
+          "meta_en": "Avant le devis",
+          "body_fr": "Un raccourci, un export, une couleur qui alerte. Avant de <a href=\"/ressources/guides/refonte-logiciel-metier\">changer de logiciel</a>, la liste s'écrit avec ceux qui s'en servent.",
+          "body_en": "Un raccourci, un export, une couleur qui alerte. Avant de <a href=\"/ressources/guides/refonte-logiciel-metier\">changer de logiciel</a>, la liste s'écrit avec ceux qui s'en servent."
+        },
+        {
+          "title_fr": "Le premier module",
+          "title_en": "Le premier module",
+          "meta_fr": "Celui qui coûte le plus de ressaisie",
+          "meta_en": "Celui qui coûte le plus de ressaisie",
+          "body_fr": "Simon le développe avec l'intelligence artificielle, puis relit et teste. Votre équipe s'en sert avant que le suivant commence.",
+          "body_en": "Simon le développe avec l'intelligence artificielle, puis relit et teste. Votre équipe s'en sert avant que le suivant commence."
+        },
+        {
+          "title_fr": "Vos données",
+          "title_en": "Vos données",
+          "meta_fr": "Reprise",
+          "meta_en": "Reprise",
+          "body_fr": "Par l'API, la prise qui relie deux logiciels, quand l'ancien outil en a une. Sinon, par un export. Nous vérifions avant de promettre.",
+          "body_en": "Par l'API, la prise qui relie deux logiciels, quand l'ancien outil en a une. Sinon, par un export. Nous vérifions avant de promettre."
+        },
+        {
+          "title_fr": "La bascule",
+          "title_en": "La bascule",
+          "meta_fr": "En parallèle",
+          "meta_en": "En parallèle",
+          "body_fr": "Les deux outils tournent ensemble. Vous éteignez l'ancien quand les chiffres concordent.",
+          "body_en": "Les deux outils tournent ensemble. Vous éteignez l'ancien quand les chiffres concordent."
         }
       ]
     },
     {
       "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
-      "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Combien coûte un ERP ou un CRM sur mesure ?",
-      "h2_en": "How much does a custom ERP or CRM cost?",
-      "lede_fr": "La réalisation est au prix du devis : premier outil dès {{prix.pilote}} € HT, déploiement dès {{prix.deploiement}} € HT, système complet à {{prix.systeme}} € HT et plus.",
-      "lede_en": "The build is at the price on the quote: first tool from €{{prix.pilote.en}} excl. VAT, deployment from €{{prix.deploiement.en}}, complete system at €{{prix.systeme.en}} or more.",
+      "background": "paper-2",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Prix",
+      "h2_fr": "CRM ou ERP sur mesure : dès {{prix.pilote}} € HT pour un premier module",
+      "h2_en": "CRM ou ERP sur mesure : dès {{prix.pilote}} € HT pour un premier module",
+      "lede_fr": "Le prix suit le nombre d'écrans, les logiciels à relier et l'état des données à reprendre. Il est écrit dans le devis, avec le délai.",
+      "lede_en": "Le prix suit le nombre d'écrans, les logiciels à relier et l'état des données à reprendre. Il est écrit dans le devis, avec le délai.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
+          "name_fr": "Un module à côté de votre outil",
+          "name_en": "Un module à côté de votre outil",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de · HT, sur devis",
+          "period_en": "à partir de · HT, sur devis",
           "features_fr": [
-            "Cycle de vente ou de production cartographié",
-            "Décision écrite : configurer ou développer",
-            "Un premier écran prototypé et testé",
-            "Déduit du projet signé sous 30 jours"
+            "L'étape que votre logiciel ne sait pas faire",
+            "Branchée à votre CRM ou à votre ERP",
+            "Mise en service et formation d'un référent comprises"
           ],
           "features_en": [
-            "Sales or production cycle mapped",
-            "Written decision: configure or build",
-            "A first screen prototyped and tested",
-            "Deducted from the project if you sign within 30 days"
+            "L'étape que votre logiciel ne sait pas faire",
+            "Branchée à votre CRM ou à votre ERP",
+            "Mise en service et formation d'un référent comprises"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -374,83 +368,134 @@
           "featured": true
         },
         {
-          "name_fr": "Projet sur devis",
-          "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
+          "name_fr": "Un CRM ou un ERP complet",
+          "name_en": "Un CRM ou un ERP complet",
+          "price": "{{prix.systeme}} €",
+          "period_fr": "et plus · HT, sur devis",
+          "period_en": "et plus · HT, sur devis",
           "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Développement module par module",
-            "Reprise de vos données et bascule",
-            "Code, accès et documentation remis"
+            "Votre fiche centrale, vos étapes, vos droits",
+            "La reprise de vos données et la bascule",
+            "Livré module par module, dans l'ordre que vous choisissez"
           ],
           "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Development module by module",
-            "Takeover of your data and switchover",
-            "Code, access and documentation handed over"
+            "Votre fiche centrale, vos étapes, vos droits",
+            "La reprise de vos données et la bascule",
+            "Livré module par module, dans l'ordre que vous choisissez"
           ],
           "cta": {
-            "label_fr": "Demander un devis →",
-            "label_en": "Ask for a quote →",
-            "href": "/contact?offer=erp-crm-sur-mesure&intent=devis",
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "Voir tous les tarifs",
+            "href": "/tarifs",
             "variant": "ghost"
-          }
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Le cadrage, facultatif",
+          "name_en": "Le cadrage, facultatif",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "HT · 10 heures",
+          "period_en": "HT · 10 heures",
+          "features_fr": [
+            "La décision par écrit : régler, compléter ou développer",
+            "Un premier écran, essayé sur vos données",
+            "Déduit du projet signé sous 30 jours"
+          ],
+          "features_en": [
+            "La décision par écrit : régler, compléter ou développer",
+            "Un premier écran, essayé sur vos données",
+            "Déduit du projet signé sous 30 jours"
+          ],
+          "cta": {
+            "label_fr": "Comment se passe l'audit",
+            "label_en": "Comment se passe l'audit",
+            "href": "/audit-ia-pme#site-web-logiciel",
+            "variant": "ghost"
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "Le sprint de cadrage ({{prix.sprint}} € HT) est déduit du projet signé sous 30 jours. Pas de prix par module : les évolutions suivantes se facturent {{prix.horaire}} € HT de l'heure.",
-      "footnote_en": "The scoping sprint (€{{prix.sprint.en}} excl. VAT) is deducted from the project if you sign within 30 days. No price per module: later changes are billed at €{{prix.horaire}} excl. VAT an hour."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. L'entretien commence à {{prix.maintenance.p1}} € HT par mois, dont {{prix.hebergement}} € de frais d'hébergement. Une évolution se chiffre à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. L'entretien commence à {{prix.maintenance.p1}} € HT par mois, dont {{prix.hebergement}} € de frais d'hébergement. Une évolution se chiffre à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez."
     },
     {
       "type": "faq-accordion",
-      "background": "paper-2",
+      "background": "paper",
       "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "ERP et CRM sur mesure : vos questions",
-      "h2_en": "Custom ERP and CRM: your questions",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "Propriété, délai, arrêt : vos autres questions",
+      "h2_en": "Propriété, délai, arrêt : vos autres questions",
       "items": [
         {
-          "q_fr": "Combien coûte un CRM sur mesure ?",
-          "a_fr": "Le prix est celui du devis, sans prix par module. Un premier outil démarre à {{prix.pilote}} € HT, un déploiement à {{prix.deploiement}} € HT ; un système complet coûte {{prix.systeme}} € HT et plus. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet signé sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure.",
-          "q_en": "How much does a custom CRM cost?",
-          "a_en": "The price is the one on the quote, with no price per module. A first tool starts at €{{prix.pilote.en}} excl. VAT, a deployment at €{{prix.deploiement.en}}; a complete system costs €{{prix.systeme.en}} or more. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
-        },
-        {
-          "q_fr": "Combien coûte un ERP sur mesure ?",
-          "a_fr": "Les mêmes prix d'entrée que pour un CRM : un premier outil dès {{prix.pilote}} € HT, un déploiement dès {{prix.deploiement}} € HT, un système complet à {{prix.systeme}} € HT et plus. Le périmètre dépend des modules : nous livrons d'abord celui qui coûte le plus de ressaisie.",
-          "q_en": "How much does a custom ERP cost?",
-          "a_en": "The same entry prices as for a CRM: a first tool from €{{prix.pilote.en}} excl. VAT, a deployment from €{{prix.deploiement.en}}, a complete system at €{{prix.systeme.en}} or more. The scope depends on the modules: we deliver first the one that costs the most re-keying."
-        },
-        {
-          "q_fr": "CRM sur mesure ou CRM du marché : comment choisir ?",
-          "a_fr": "Configurez un CRM du marché tant que votre cycle de vente y tient. Faites développer quand vous le contournez chaque jour, ou quand votre façon de vendre est ce qui vous distingue. Le comparatif détaille le coût sur trois ans.",
-          "q_en": "Custom CRM or off-the-shelf CRM: how to choose?",
-          "a_en": "Configure an off-the-shelf CRM as long as your sales cycle fits in it. Build when you work around it every day, or when the way you sell is what sets you apart. The comparison details the cost over three years."
-        },
-        {
-          "q_fr": "Un ERP sur mesure peut-il émettre des factures électroniques ?",
-          "a_fr": "Oui, en le connectant à une plateforme agréée. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; les PME doivent en émettre dès le 1er septembre 2027.",
-          "q_en": "Can a custom ERP issue electronic invoices?",
-          "a_en": "Yes, by connecting it to an approved platform. Since 1 September 2026, every company must be able to receive electronic invoices; SMEs must issue them from 1 September 2027."
-        },
-        {
-          "q_fr": "Peut-on reprendre les données de notre CRM actuel ?",
-          "a_fr": "Oui, par API quand l'outil en propose une, sinon par import ou par export planifié. Nous vérifions au cadrage ce que chaque outil permet de lire et d'écrire, avant de promettre une reprise.",
-          "q_en": "Can you take over the data from our current CRM?",
-          "a_en": "Yes, through an API when the tool offers one, otherwise through import or a scheduled export. At scoping we check what each tool lets us read and write, before promising a takeover."
-        },
-        {
-          "q_fr": "Un ERP sur mesure pour le BTP, c'est possible ?",
-          "a_fr": "Oui, le principe est le même : nous écrivons vos étapes avec vous (devis, suivi de chantier, achats), puis nous construisons module par module. Des logiciels BTP du marché existent : nous les comparons avec vous avant de développer.",
-          "q_en": "Is a custom ERP for construction possible?",
-          "a_en": "Yes, the principle is the same: we write your steps down with you (quotes, site tracking, purchasing), then we build module by module. Off-the-shelf construction software exists: we compare it with you before building."
-        },
-        {
           "q_fr": "ERP ou CRM : par lequel commencer ?",
-          "a_fr": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, stocker et facturer. Nous cadrons un module à la fois, celui qui coûte le plus de ressaisie.",
-          "q_en": "ERP or CRM: which one first?",
-          "a_en": "The CRM if your difficulty is selling and following up. The ERP if it is producing, storing and invoicing. We scope one module at a time, the one that costs the most re-keying."
+          "a_fr": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, de stocker et de facturer. Dans les deux cas, nous prenons un module à la fois, celui où l'on ressaisit le plus.",
+          "q_en": "ERP ou CRM : par lequel commencer ?",
+          "a_en": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, de stocker et de facturer. Dans les deux cas, nous prenons un module à la fois, celui où l'on ressaisit le plus."
+        },
+        {
+          "q_fr": "Airtable ou un outil no-code peut-il suffire ?",
+          "a_fr": "Oui, pour essayer une façon de faire. Il garde deux limites : un abonnement par utilisateur, et une logique qui vit chez un autre éditeur. Faites développer quand la méthode est stable et que ces limites vous coûtent du temps chaque semaine.",
+          "q_en": "Airtable ou un outil no-code peut-il suffire ?",
+          "a_en": "Oui, pour essayer une façon de faire. Il garde deux limites : un abonnement par utilisateur, et une logique qui vit chez un autre éditeur. Faites développer quand la méthode est stable et que ces limites vous coûtent du temps chaque semaine."
+        },
+        {
+          "q_fr": "À qui appartient le logiciel que vous écrivez ?",
+          "a_fr": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Seules nos méthodes et nos briques réutilisables restent à Waimia. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront.",
+          "q_en": "À qui appartient le logiciel que vous écrivez ?",
+          "a_en": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Seules nos méthodes et nos briques réutilisables restent à Waimia. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront."
+        },
+        {
+          "q_fr": "Et si nous changeons d'avis en cours de route ?",
+          "a_fr": "Vous ne devez que la première moitié, celle versée à la commande. Comme chaque module sert seul, ce qui est déjà en service continue de vous servir.",
+          "q_en": "Et si nous changeons d'avis en cours de route ?",
+          "a_en": "Vous ne devez que la première moitié, celle versée à la commande. Comme chaque module sert seul, ce qui est déjà en service continue de vous servir."
+        },
+        {
+          "q_fr": "En combien de temps le premier module est-il prêt ?",
+          "a_fr": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire.",
+          "q_en": "En combien de temps le premier module est-il prêt ?",
+          "a_en": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
+        },
+        {
+          "q_fr": "Que se passe-t-il si Waimia s'arrête ?",
+          "a_fr": "Un partenaire prend le relais, et le code comme les comptes vous sont transférés. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite.",
+          "q_en": "Que se passe-t-il si Waimia s'arrête ?",
+          "a_en": "Un partenaire prend le relais, et le code comme les comptes vous sont transférés. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "kicker_fr": "§ Juste à côté",
+      "kicker_en": "§ Juste à côté",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Intégrateur CRM pour PME",
+          "title_en": "Intégrateur CRM pour PME",
+          "lead_fr": "Quand l'outil est bon, et que personne ne le remplit.",
+          "lead_en": "Quand l'outil est bon, et que personne ne le remplit.",
+          "href": "/services/crm-scoring-routing"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Logiciel sur mesure",
+          "title_en": "Logiciel sur mesure",
+          "lead_fr": "Quand le besoin dépasse les ventes et la gestion.",
+          "lead_en": "Quand le besoin dépasse les ventes et la gestion.",
+          "href": "/services/applications-internes"
+        },
+        {
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "Remplacer Excel par une application",
+          "title_en": "Remplacer Excel par une application",
+          "lead_fr": "Quand le tableur est devenu votre vrai logiciel.",
+          "lead_en": "Quand le tableur est devenu votre vrai logiciel.",
+          "href": "/blog/remplacer-excel-par-une-application"
         }
       ]
     },
@@ -465,7 +510,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Votre CRM vous suit-il, ou le contournez-vous ?",
       "h2_en": "Does your CRM keep up with you, or do you work around it?",
-      "subtitle_fr": "Quarante-cinq minutes pour regarder votre cycle et trancher : configurer un outil existant, ou développer.",
+      "subtitle_fr": "Ouvrez le tableur que l'équipe tient à côté du logiciel : c'est lui qui dit ce qui manque. Nous le lisons avec vous pendant 45 minutes, et vous recevez notre avis par écrit : régler, compléter ou développer.",
       "subtitle_en": "In 45 minutes, we look at your cycle and decide: configure an existing tool, or build.",
       "buttons": [
         {

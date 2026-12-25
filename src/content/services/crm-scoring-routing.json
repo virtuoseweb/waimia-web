@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Automatisation CRM et CRM sur mesure pour PME · Waimia",
-  "seoTitle_fr": "Automatisation CRM et CRM IA : leads notés et affectés",
+  "title_fr": "Intégrateur CRM pour PME · Waimia",
+  "seoTitle_fr": "Intégrateur CRM pour PME : HubSpot, Pipedrive, Odoo",
   "title_en": "CRM automation and custom CRM for SMEs · Waimia",
-  "description_fr": "Automatisation CRM : fiches sans ressaisie, leads notés et affectés au bon commercial, relances déclenchées. HubSpot, Pipedrive, Odoo. Audit gratuit.",
+  "description_fr": "Intégrateur CRM pour PME : données nettoyées, demandes du site inscrites seules, notées et affectées, équipe formée. Dès {{prix.pilote}} € HT, audit gratuit.",
   "description_en": "CRM automation: records with no retyping, leads scored and assigned to the right rep, follow-ups triggered. HubSpot, Pipedrive, Odoo. Free audit.",
   "slug": "crm-scoring-routing",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "crm-scoring-routing",
@@ -18,34 +18,38 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Structuration CRM, lead scoring et routing automatique des leads",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "serviceType": "Intégration CRM : installation, reprise des données, branchements, notation et affectation des demandes",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Combien coûte l'automatisation d'un CRM ?",
-      "a": "Le prix est celui du devis, dès {{prix.pilote}} € HT, que vous validez avant que nous commencions ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : audit du CRM, nettoyage, premières règles de notation et d'affectation. La licence du CRM reste à votre charge, auprès de son éditeur."
+      "q": "En combien de temps un CRM est-il en place ?",
+      "a": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
     },
     {
-      "q": "Qu'est-ce que le lead scoring, en pratique ?",
-      "a": "Une note attribuée à chaque lead d'après des critères écrits : proximité avec votre cible, besoin exprimé, comportement (pages vues, réponse à un e-mail). Elle dit qui rappeler en premier. Si elle ne s'explique pas en une phrase, vos commerciaux l'ignorent. HubSpot réserve son outil natif aux offres Professional et Enterprise ; en dessous, nous calculons le score dans n8n ou Make."
+      "q": "Agence CRM, consultant CRM ou intégrateur : quelle différence ?",
+      "a": "Un consultant CRM vous aide à choisir et à écrire vos règles. Un intégrateur installe, reprend les données et branche. Une agence CRM fait les deux, avec plusieurs personnes. Ici, Simon écrit les règles avec votre responsable commercial et fait les branchements lui-même. S'il faut un autre savoir-faire, il appelle un partenaire."
     },
     {
-      "q": "CRM sur mesure ou CRM du marché : que choisir ?",
-      "a": "Un CRM du marché, dans la grande majorité des cas : son éditeur le maintient et il se connecte à tout. Le sur-mesure se justifie quand votre cycle de vente est trop spécifique pour être configuré ; nous le traitons alors comme une application métier."
+      "q": "Peut-on reprendre les données de l'ancien CRM ?",
+      "a": "Oui, par un export, ou par son API quand il en a une. Nous importons d'abord quelques dizaines de fiches, que vous relisez. Les contacts sans échange depuis des années restent dehors : inutile de payer pour déménager le grenier."
     },
     {
-      "q": "Sur quels CRM travaillez-vous ?",
-      "a": "HubSpot, Pipedrive et Odoo, que nous avons déjà reliés, en partant de l'outil que vous utilisez. Salesforce se relie par son API : nous le vérifions avec vous avant le devis. Sans CRM, nous vous aidons à choisir selon la taille de l'équipe et la complexité de votre cycle de vente."
+      "q": "Qu'est-ce que le lead scoring, et qui décide des points ?",
+      "a": "Une note donnée à chaque demande d'après des critères écrits : le secteur, le besoin exprimé, l'urgence. Elle dit qui rappeler en premier. Vos commerciaux fixent les points ; nous vérifions ensuite, sur d'anciennes demandes, que les bonnes remontent en tête."
     },
     {
-      "q": "Combien de temps pour automatiser un CRM ?",
-      "a": "Le délai est écrit dans votre devis. Une base ancienne le rallonge, parce que le nettoyage passe avant l'automatisation."
+      "q": "Marketing automation : c'est quoi, et quand une PME en a-t-elle besoin ?",
+      "a": "Le marketing automation envoie un message selon ce que fait un contact : il télécharge un document, il reçoit la suite trois jours après. Cela devient utile quand vos fiches sont à jour, que vos contacts savent pourquoi vous leur écrivez, et que vous avez de quoi leur dire. Avant cela, faites partir vos devis plus vite : notre guide du devis automatisé explique comment."
     },
     {
-      "q": "L'IA décide-t-elle à la place du commercial ?",
-      "a": "Non. Elle prépare le terrain : résumé de la demande, score, prochaine action suggérée. Le commercial décide, et le contact avec le client reste le sien."
+      "q": "Combien de temps peut-on garder un prospect dans son CRM ?",
+      "a": "Trois ans après la collecte ou le dernier contact venu de lui, un clic par exemple, selon le référentiel de la CNIL. Ensuite, vous lui demandez s'il veut rester ; sans oui de sa part, la fiche sort. Nous écrivons cette date dans le CRM, pour que le tri ne dépende de la mémoire de personne."
+    },
+    {
+      "q": "Que gardons-nous si nous changeons de prestataire ?",
+      "a": "Le CRM, sa licence et vos fiches sont à votre nom. Vous pouvez aussi reprendre les automatisations et leur documentation, les modifier et les confier à quelqu'un d'autre. L'entretien s'arrête quand vous voulez."
     }
   ],
   "faq_en": [
@@ -78,31 +82,31 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Automatisation CRM",
+      "kicker_fr": "§ Intégrateur CRM",
       "kicker_en": "§ CRM automation",
-      "h1_fr": "Automatisation CRM et <i class=\"acc\">CRM IA</i> pour PME",
+      "h1_fr": "Intégrateur CRM pour PME : un CRM que l'équipe remplit vraiment",
       "h1_en": "CRM automation and <i class=\"acc\">AI CRM</i> for SMBs",
-      "lede_fr": "Une demande qui arrive par le site, un e-mail ou le téléphone attend qu'on la recopie. L'automatisation CRM commence là : nous branchons votre CRM (HubSpot, Pipedrive, Odoo ou un autre) pour qu'il crée la fiche, que l'IA résume et note le lead, et qu'il l'affecte à un commercial. Audit gratuit, sprint de cadrage facultatif de 10 h à {{prix.sprint}} € HT.",
+      "lede_fr": "Votre CRM, le logiciel qui garde vos clients et vos échanges, est payé depuis deux ans. La vraie liste, elle, vit dans un tableur, sur le poste de quelqu'un. Nous nettoyons vos fiches, nous relions votre site et votre messagerie, puis nous formons l'équipe.",
       "lede_en": "CRM automation hands to the CRM what your salespeople do by hand: create the record, score and assign the lead. Waimia, a CRM integrator, configures HubSpot, Pipedrive or Odoo for SMBs whose requests get lost.",
       "badges": [
         {
-          "label_fr": "Fiches sans ressaisie",
+          "label_fr": "HubSpot, Pipedrive, Odoo",
           "label_en": "Records with no retyping"
         },
         {
-          "label_fr": "Notation des leads",
+          "label_fr": "Vos fiches nettoyées d'abord",
           "label_en": "Lead scoring"
         },
         {
-          "label_fr": "Affectation automatique",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Automatic assignment"
         },
         {
-          "label_fr": "Votre CRM actuel",
+          "label_fr": "Un référent formé chez vous",
           "label_en": "Your current CRM"
         }
       ],
-      "cta_sub_fr": "Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "cta_sub_fr": "Ouvrez votre CRM pendant l'appel : nous lisons les fiches avec vous.",
       "cta_sub_en": "Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -127,286 +131,244 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "Premier branchement, sur devis",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "Écrit au devis",
-          "label_fr": "le délai : il dépend de l'âge et de l'état de votre base",
+          "value": "HubSpot, Pipedrive, Odoo",
+          "label_fr": "Déjà reliés par Simon",
           "label_en": "the timeline: it depends on the age and the state of your base",
           "emphasis": false
         },
         {
-          "value": "HubSpot · Pipedrive · Odoo",
-          "label_fr": "on travaille sur l'outil en place",
+          "value": "{{prix.web.extra.outil}} € HT",
+          "label_fr": "Relier un site que nous construisons, prix fixe",
           "label_en": "we work on the tool in place",
           "emphasis": false
         },
         {
-          "value": "À vous",
-          "label_fr": "CRM, règles et données",
+          "value": "Écrit au devis",
+          "label_fr": "Le délai, selon l'état de vos fiches",
           "label_en": "CRM, rules and data",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Que fait un intégrateur CRM, et combien coûte une mise en place ?",
+      "question_en": "Que fait un intégrateur CRM, et combien coûte une mise en place ?",
+      "answer_fr": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Un premier branchement coûte dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise.",
+      "answer_en": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Un premier branchement coûte dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise."
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ En quoi consiste l'automatisation CRM ?",
-      "kicker_en": "§ What does CRM automation involve?",
-      "statement_fr": "L'<i class=\"acc\">automatisation CRM</i> tient en trois mécanismes. La saisie automatique : chaque demande crée ou met à jour une fiche. La notation : un score classe les leads selon des critères écrits. L'affectation : une règle attribue chaque lead à un commercial et lui crée une tâche. Le commercial garde la décision sur le lead.",
-      "statement_en": "<i class=\"acc\">CRM automation</i> covers three mechanisms: automatic entry (each request creates or updates a record), scoring (a score ranks leads on written criteria) and assignment (a rule gives each lead to a rep and creates a task). The rep always decides what to do with the lead.",
-      "pills": [
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"equipe\">Avant de changer de CRM, regardez pourquoi l'équipe l'évite</h2>\n<p>Vous avez sans doute déjà un outil. Deux personnes le tiennent à jour, trois autres gardent leurs contacts dans leur téléphone, et la réunion du lundi part d'un tableau Excel. Changer de logiciel n'y fera rien : vous retrouverez les mêmes fiches à moitié vides, avec une migration à payer en plus.</p>\n<p>Je déconseille de migrer tant que les fiches ne sont pas propres. Laquelle de ces quatre phrases se dit chez vous ?</p>\n<table><thead><tr><th>Ce que dit l'équipe</th><th>Ce que nous changeons</th></tr></thead><tbody>\n<tr><td>« Il y a trente champs à remplir. »</td><td>Nous gardons ceux qui servent à décider : d'où vient la demande, où elle en est, qui la suit, la prochaine action et sa date</td></tr>\n<tr><td>« Je rattrape tout le vendredi soir. »</td><td>Le formulaire, l'e-mail et l'agenda créent la fiche. Il reste à écrire ce qui s'est dit</td></tr>\n<tr><td>« La fiche est fausse, j'appelle un collègue. »</td><td>Doublons fusionnés, contacts morts sortis, et un seul outil qui fait foi pour chaque information</td></tr>\n<tr><td>« Ça sert au patron, pas à moi. »</td><td>Chaque matin, chacun ouvre sa liste : qui rappeler, dans quel ordre, avec le dernier échange sous les yeux</td></tr>\n</tbody></table>\n<p>Reste un cas que nous ne réglerons pas à votre place : l'équipe refuse l'outil. C'est une décision de direction, à prendre avant le devis. Ce qui n'est pas dans le CRM n'existe pas : quelqu'un doit le dire, et s'y tenir.</p>",
+      "html_en": "<h2 id=\"equipe\">Avant de changer de CRM, regardez pourquoi l'équipe l'évite</h2>\n<p>Vous avez sans doute déjà un outil. Deux personnes le tiennent à jour, trois autres gardent leurs contacts dans leur téléphone, et la réunion du lundi part d'un tableau Excel. Changer de logiciel n'y fera rien : vous retrouverez les mêmes fiches à moitié vides, avec une migration à payer en plus.</p>\n<p>Je déconseille de migrer tant que les fiches ne sont pas propres. Laquelle de ces quatre phrases se dit chez vous ?</p>\n<table><thead><tr><th>Ce que dit l'équipe</th><th>Ce que nous changeons</th></tr></thead><tbody>\n<tr><td>« Il y a trente champs à remplir. »</td><td>Nous gardons ceux qui servent à décider : d'où vient la demande, où elle en est, qui la suit, la prochaine action et sa date</td></tr>\n<tr><td>« Je rattrape tout le vendredi soir. »</td><td>Le formulaire, l'e-mail et l'agenda créent la fiche. Il reste à écrire ce qui s'est dit</td></tr>\n<tr><td>« La fiche est fausse, j'appelle un collègue. »</td><td>Doublons fusionnés, contacts morts sortis, et un seul outil qui fait foi pour chaque information</td></tr>\n<tr><td>« Ça sert au patron, pas à moi. »</td><td>Chaque matin, chacun ouvre sa liste : qui rappeler, dans quel ordre, avec le dernier échange sous les yeux</td></tr>\n</tbody></table>\n<p>Reste un cas que nous ne réglerons pas à votre place : l'équipe refuse l'outil. C'est une décision de direction, à prendre avant le devis. Ce qui n'est pas dans le CRM n'existe pas : quelqu'un doit le dire, et s'y tenir.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"suivi-des-leads\">Suivi des leads : chaque canal crée sa fiche, sans ressaisie</h2>\n<p>Un prospect remplit votre formulaire un mardi soir. Le message tombe dans contact@, que l'on ouvre le jeudi. Entre-temps, il a écrit à deux concurrents. Un lead, c'est cela : une demande qui peut devenir une vente, si quelqu'un rappelle à temps.</p>\n<table><thead><tr><th>La demande arrive par</th><th>Ce que nous installons</th><th>Ce qui coince</th></tr></thead><tbody>\n<tr><td>Le formulaire du site</td><td>La fiche se crée avec sa source, une personne la reçoit, une tâche datée s'ouvre</td><td>Rien, si votre site accepte d'être relié</td></tr>\n<tr><td>L'adresse contact@</td><td>La demande devient une fiche ; le CV et la facture partent ailleurs</td><td>C'est du texte libre. Un <a href=\"/services/agent-qualification-leads\">agent de qualification</a> le lit, et écrit pourquoi rappeler</td></tr>\n<tr><td>Le téléphone</td><td>Après l'appel, une fiche courte à compléter</td><td>Sans téléphonie reliée, les <a href=\"/services/agent-vocal-ia\">appels manqués</a> ne laissent aucune trace ; un agent vocal peut les inscrire</td></tr>\n<tr><td>Un portail d'annonces</td><td>Le message du portail est lu, ses champs remplissent la fiche</td><td>Dans une <a href=\"/secteurs/immobilier\">agence immobilière</a>, la même personne écrit souvent deux fois : il faut fusionner</td></tr>\n</tbody></table>\n<p>La date passe et personne n'a rappelé ? Le responsable commercial est prévenu.</p>\n<p>Tant que des demandes attendent, en chercher d'autres agrandit la fuite. Passez d'abord les cinq tests de la <a href=\"/ressources/outils/checklist-systeme-commercial-automatise\">liste à cocher du suivi des demandes</a> ; la <a href=\"/services/prospection-automatisee\">prospection B2B</a> vient après.</p>",
+      "html_en": "<h2 id=\"suivi-des-leads\">Suivi des leads : chaque canal crée sa fiche, sans ressaisie</h2>\n<p>Un prospect remplit votre formulaire un mardi soir. Le message tombe dans contact@, que l'on ouvre le jeudi. Entre-temps, il a écrit à deux concurrents. Un lead, c'est cela : une demande qui peut devenir une vente, si quelqu'un rappelle à temps.</p>\n<table><thead><tr><th>La demande arrive par</th><th>Ce que nous installons</th><th>Ce qui coince</th></tr></thead><tbody>\n<tr><td>Le formulaire du site</td><td>La fiche se crée avec sa source, une personne la reçoit, une tâche datée s'ouvre</td><td>Rien, si votre site accepte d'être relié</td></tr>\n<tr><td>L'adresse contact@</td><td>La demande devient une fiche ; le CV et la facture partent ailleurs</td><td>C'est du texte libre. Un <a href=\"/services/agent-qualification-leads\">agent de qualification</a> le lit, et écrit pourquoi rappeler</td></tr>\n<tr><td>Le téléphone</td><td>Après l'appel, une fiche courte à compléter</td><td>Sans téléphonie reliée, les <a href=\"/services/agent-vocal-ia\">appels manqués</a> ne laissent aucune trace ; un agent vocal peut les inscrire</td></tr>\n<tr><td>Un portail d'annonces</td><td>Le message du portail est lu, ses champs remplissent la fiche</td><td>Dans une <a href=\"/secteurs/immobilier\">agence immobilière</a>, la même personne écrit souvent deux fois : il faut fusionner</td></tr>\n</tbody></table>\n<p>La date passe et personne n'a rappelé ? Le responsable commercial est prévenu.</p>\n<p>Tant que des demandes attendent, en chercher d'autres agrandit la fuite. Passez d'abord les cinq tests de la <a href=\"/ressources/outils/checklist-systeme-commercial-automatise\">liste à cocher du suivi des demandes</a> ; la <a href=\"/services/prospection-automatisee\">prospection B2B</a> vient après.</p>"
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "fig_num": "Cas client",
+      "fig_title_fr": "Cas client",
+      "fig_title_en": "Cas client",
+      "spec_fr": "Projet réalisé",
+      "spec_en": "Projet réalisé",
+      "h2_fr": "Chez Amploi, chaque demande du site devient une fiche HubSpot",
+      "h2_en": "Chez Amploi, chaque demande du site devient une fiche HubSpot",
+      "case_label_fr": "CAS",
+      "case_label_en": "CAS",
+      "sector_label_fr": "Secteur",
+      "sector_label_en": "Secteur",
+      "impact_label_fr": "Ce qui tourne",
+      "impact_label_en": "Ce qui tourne",
+      "cases": [
         {
-          "label_fr": "Saisie automatique",
-          "label_en": "Automatic entry"
-        },
-        {
-          "label_fr": "Score écrit et explicable",
-          "label_en": "Written, explainable score"
-        },
-        {
-          "label_fr": "Règles d'affectation",
-          "label_en": "Assignment rules"
-        },
-        {
-          "label_fr": "Données dédoublonnées",
-          "label_en": "Deduplicated data"
+          "client": "Amploi",
+          "sector_fr": "du cadrage à la mise en ligne, site, formulaires et CRM compris",
+          "sector_en": "du cadrage à la mise en ligne, site, formulaires et CRM compris",
+          "duration": "6 semaines",
+          "stack": "Formulaire du site, API Forms, HubSpot",
+          "impact_fr": "Amploi, dans les ressources humaines et la santé au travail, avait déjà HubSpot. Nous l'avons gardé. Le formulaire du nouveau site y dépose chaque demande par l'API Forms, l'entrée que HubSpot réserve aux formulaires. L'équipe répond, elle ne recopie plus.",
+          "impact_en": "Amploi, dans les ressources humaines et la santé au travail, avait déjà HubSpot. Nous l'avons gardé. Le formulaire du nouveau site y dépose chaque demande par l'API Forms, l'entrée que HubSpot réserve aux formulaires. L'équipe répond, elle ne recopie plus.",
+          "href": "/cas-clients/amploi",
+          "media_src": "/images/cases/amploi/home.webp",
+          "media_alt_fr": "Premier écran du site d'Amploi, avec le bouton qui mène au formulaire",
+          "media_alt_en": "Premier écran du site d'Amploi, avec le bouton qui mène au formulaire"
         }
       ],
-      "specs": [
+      "all_label_fr": "Lire le cas client Amploi →",
+      "all_label_en": "Lire le cas client Amploi →",
+      "all_href": "/cas-clients/amploi"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "§ Dans cet ordre",
+      "kicker_en": "§ Dans cet ordre",
+      "h2_fr": "Configurer votre CRM : huit étapes, dans cet ordre",
+      "h2_en": "Configurer votre CRM : huit étapes, dans cet ordre",
+      "intro_fr": "L'ordre compte plus que l'outil. Si vous le faites vous-même, comptez une dizaine de jours ouvrés sur un CRM déjà en place. Avec nous, le prix et le délai sont écrits dans votre devis.",
+      "intro_en": "L'ordre compte plus que l'outil. Si vous le faites vous-même, comptez une dizaine de jours ouvrés sur un CRM déjà en place. Avec nous, le prix et le délai sont écrits dans votre devis.",
+      "steps": [
         {
-          "label_fr": "HubSpot, Pipedrive, Odoo",
-          "label_en": "HubSpot, Pipedrive, Odoo"
+          "title_fr": "Compter, sans rien toucher",
+          "title_en": "Compter, sans rien toucher",
+          "meta_fr": "Jour 1",
+          "meta_en": "Jour 1",
+          "body_fr": "Combien de contacts, depuis quand, quels champs remplis, à quelle étape les affaires s'arrêtent. Le soir, l'état de votre base tient sur une page.",
+          "body_en": "Combien de contacts, depuis quand, quels champs remplis, à quelle étape les affaires s'arrêtent. Le soir, l'état de votre base tient sur une page."
         },
         {
-          "label_fr": "Formulaires et emails branchés",
-          "label_en": "Forms and emails connected"
+          "title_fr": "Choisir les champs",
+          "title_en": "Choisir les champs",
+          "meta_fr": "Jour 2",
+          "meta_en": "Jour 2",
+          "body_fr": "Peu, mais remplis. Et une règle écrite : quand deux outils se contredisent, lequel a raison.",
+          "body_en": "Peu, mais remplis. Et une règle écrite : quand deux outils se contredisent, lequel a raison."
         },
         {
-          "label_fr": "n8n ou Make",
-          "label_en": "n8n or Make"
+          "title_fr": "Redessiner les étapes",
+          "title_en": "Redessiner les étapes",
+          "meta_fr": "Jour 3",
+          "meta_en": "Jour 3",
+          "body_fr": "Cinq à sept, d'« entrant » à « gagné » ou « perdu ». Chacune dit ce que le client a fait, jamais ce que vous avez fait.",
+          "body_en": "Cinq à sept, d'« entrant » à « gagné » ou « perdu ». Chacune dit ce que le client a fait, jamais ce que vous avez fait."
         },
         {
-          "label_fr": "Tableau du pipeline",
-          "label_en": "Pipeline dashboard"
+          "title_fr": "Noter les demandes",
+          "title_en": "Noter les demandes",
+          "meta_fr": "Jours 4 et 5",
+          "meta_en": "Jours 4 et 5",
+          "body_fr": "Des points pour ce qui compte chez vous : le secteur, le besoin écrit, l'urgence. Et des points en moins quand le contact ne bouge plus.",
+          "body_en": "Des points pour ce qui compte chez vous : le secteur, le besoin écrit, l'urgence. Et des points en moins quand le contact ne bouge plus."
+        },
+        {
+          "title_fr": "Affecter",
+          "title_en": "Affecter",
+          "meta_fr": "Jour 6",
+          "meta_en": "Jour 6",
+          "body_fr": "Qui reçoit quoi, par zone, par métier ou selon la charge, et sous quel délai. Votre responsable commercial valide avant que la règle tourne.",
+          "body_en": "Qui reçoit quoi, par zone, par métier ou selon la charge, et sous quel délai. Votre responsable commercial valide avant que la règle tourne."
+        },
+        {
+          "title_fr": "Préparer les relances",
+          "title_en": "Préparer les relances",
+          "meta_fr": "Jours 7 et 8",
+          "meta_en": "Jours 7 et 8",
+          "body_fr": "Un contact froid reçoit peu de messages. Un contact tiède, la suite de ce qu'il a lu. Un contact chaud reçoit un appel.",
+          "body_en": "Un contact froid reçoit peu de messages. Un contact tiède, la suite de ce qu'il a lu. Un contact chaud reçoit un appel."
+        },
+        {
+          "title_fr": "Brancher le reste",
+          "title_en": "Brancher le reste",
+          "meta_fr": "Jour 9",
+          "meta_en": "Jour 9",
+          "body_fr": "Formulaires, messagerie, agenda, facturation. Le lien prévu par l'éditeur d'abord ; à défaut, un connecteur que nous construisons.",
+          "body_en": "Formulaires, messagerie, agenda, facturation. Le lien prévu par l'éditeur d'abord ; à défaut, un connecteur que nous construisons."
+        },
+        {
+          "title_fr": "Former et mesurer",
+          "title_en": "Former et mesurer",
+          "meta_fr": "Jour 10",
+          "meta_en": "Jour 10",
+          "body_fr": "Où lire sa liste, quand changer une étape : l'adoption se joue là. Puis quatre chiffres, une fois par semaine : demandes par source, passage d'étape, délai du premier rappel, alertes traitées.",
+          "body_en": "Où lire sa liste, quand changer une étape : l'adoption se joue là. Puis quatre chiffres, une fois par semaine : demandes par source, passage d'étape, délai du premier rappel, alertes traitées."
         }
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Avant de changer d'outil, regardez vos données</h2>\n<p>Vous avez sans doute déjà un CRM. Une partie de l'équipe le remplit, chacun utilise les champs à sa façon, les doublons s'accumulent. Changer d'outil n'y fait rien : vous retrouvez les mêmes fiches incomplètes ailleurs, avec une migration en plus. Je déconseille la migration tant que la donnée n'est pas propre. Le travail consiste à nettoyer, à réduire les champs à ceux qui servent, puis à automatiser tout ce qui peut l'être pour que la saisie ne repose plus sur la bonne volonté.</p>\n<h2>Ce que nous automatisons dans un CRM</h2>\n<p>La création des fiches depuis le formulaire du site, la boîte contact et les prises de rendez-vous. L'enrichissement à partir des données publiques de l'entreprise (SIREN, SIRET, code NAF), par exemple avec l'API Recherche d'entreprises de l'État, en accès ouvert. La notation, fondée sur des critères que vous validez (taille, secteur, besoin exprimé, urgence) et non sur une formule opaque. L'affectation au bon commercial, avec une tâche datée. Les rappels quand une affaire ne bouge plus. Le projet <a href=\"/cas-clients/amploi\">Amploi</a> en est l'exemple attesté : les demandes du site sont captées et routées dans HubSpot sans ressaisie.</p>\n<p>Le devis est l'autre endroit où vos commerciaux perdent des heures. Notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> en donne la méthode pas à pas.</p>\n<p>Un point de coût avant de démarrer : selon la documentation de HubSpot, le lead scoring natif n'est inclus que dans Marketing Hub ou Sales Hub en version Professional ou Enterprise. En Starter, nous tranchons dès l'audit : monter d'offre, ou calculer le score dans n8n ou Make puis l'écrire dans un champ de la fiche.</p>\n<p>Le CRM est le centre du <a href=\"/services/systeme-commercial\">système commercial</a> : la <a href=\"/services/prospection-automatisee\">prospection</a> l'alimente, les <a href=\"/services/sequences-de-suivi\">relances de devis</a> en partent. La méthode jour par jour est dans l'article <a href=\"/blog/cabler-son-crm-en-10-jours\">câbler son CRM en 10 jours</a>.</p>\n<h2>CRM sur mesure : rarement nécessaire</h2>\n<p>Un CRM sur mesure ne se justifie que si votre cycle de vente ne rentre dans aucun outil standard : affaires à plusieurs intervenants, tarification complexe, lien fort avec la production. Nous développons alors une <a href=\"/services/applications-internes\">application métier</a>. Dans tous les autres cas, un CRM du marché bien configuré coûte moins cher et son éditeur le maintient. Le comparatif <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">CRM sur mesure ou CRM du marché</a> pose les critères de choix.</p>\n<h2>Combien de temps pour automatiser un CRM</h2>\n<p>Le délai est écrit dans votre devis. Le nettoyage des données prend le plus de temps, en proportion de l'âge de la base.</p>\n<h2>Où ça casse en premier</h2>\n<p>Le score tombe en panne le premier : un commercial qui ne comprend pas une note finit par l'ignorer, donc chaque lead doit pouvoir s'expliquer en une phrase. Les règles d'affectation, elles, ne s'activent qu'après la validation du responsable commercial, sinon elles se contestent. Quant aux automatisations empilées, chacune reçoit sa fiche : sans elle, personne d'autre ne peut les reprendre.</p>\n<p>Pour savoir où votre CRM perd des demandes, réservez l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : 45 minutes, une cartographie écrite à la clé.</p>",
-      "html_en": "<h2>Before changing tools, look at your data</h2>\n<p>You probably already have a CRM. Part of the team fills it in, with fields used differently by each person and duplicates. Switching tools fixes nothing: the same incomplete records show up elsewhere, with a migration on top. The work is to clean the data, cut fields down to the useful ones, then automate everything possible so data entry no longer relies on goodwill.</p>\n<h2>What we automate in a CRM</h2>\n<p>Record creation from the site form, the contact mailbox and meeting bookings. Enrichment from public company data (SIREN, SIRET, NAF code), for instance through the French government's open Recherche d'entreprises API. Scoring: a score based on criteria you approve (size, sector, stated need, urgency), not an opaque formula. Assignment to the right rep with a dated task. Reminders when a deal stops moving. This is the mechanism attested in the <a href=\"/cas-clients/amploi\">Amploi</a> project: site requests are captured and routed into HubSpot with no retyping.</p>\n<p>One cost point to know before starting: in HubSpot, the native lead scoring tool is only included in Marketing Hub or Sales Hub on a Professional or Enterprise plan (HubSpot documentation updated 2 September 2026). On Starter, we settle it at the audit: upgrade, or a score computed in n8n or Make and written to a record field.</p>\n<p>The CRM is the centre of the <a href=\"/services/systeme-commercial\">sales system</a>: <a href=\"/services/prospection-automatisee\">prospecting</a> feeds it, <a href=\"/services/sequences-de-suivi\">quote follow-ups</a> start from it. The day-by-day method is described in <a href=\"/blog/cabler-son-crm-en-10-jours\">wiring your CRM in 10 days</a>.</p>\n<h2>Custom CRM: rarely needed</h2>\n<p>A custom CRM is only justified if your sales cycle fits no standard tool: deals with several parties, complex pricing, a strong link to production. In that case we build a <a href=\"/services/applications-internes\">business application</a>. Otherwise, a well-configured off-the-shelf CRM costs less and is maintained by its vendor.</p>\n<h2>How long CRM automation takes</h2>\n<p>The timeline is written in your quote. Data cleaning takes the longest, and it is proportional to the age of the base.</p>\n<h2>What can go wrong</h2>\n<p>A score salespeople do not understand and ignore: it must be explainable in one sentence per lead. Disputed assignment rules: they are approved by the sales manager before activation. And automations stacked without documentation: each has its sheet.</p>\n<p>To take stock of your CRM, book the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"quel-crm\">HubSpot, Pipedrive ou Odoo : ce qui bloque avant de brancher</h2>\n<p>Nous partons de l'outil que vous avez. Chacun a une limite que l'on découvre en le branchant ; autant la connaître avant le devis.</p>\n<table><thead><tr><th>Votre CRM</th><th>Il vous va bien si</th><th>À vérifier avant de brancher</th></tr></thead><tbody>\n<tr><td>HubSpot</td><td>Le site, les formulaires et les e-mails doivent remplir les fiches</td><td>La <a href=\"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool\" rel=\"noopener noreferrer\" target=\"_blank\">notation des demandes</a> commence à l'offre Professional. En dessous, nous calculons la note à part et nous l'écrivons dans la fiche</td></tr>\n<tr><td>Pipedrive</td><td>Vous suivez des affaires une par une, sur un écran simple</td><td>Notation et répartition arrivent avec l'offre Premium, <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a> à l'année</td></tr>\n<tr><td>Odoo</td><td>Vente, facture et stock doivent vivre au même endroit</td><td>Le relier à un autre logiciel demande l'offre Personnalisé : l'API, la prise qui relie deux logiciels, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">est fermée en Standard</a></td></tr>\n<tr><td>Salesforce, ou un autre</td><td>Votre équipe le maîtrise déjà</td><td>Nous vérifions qu'il accepte d'être relié, avant le devis</td></tr>\n</tbody></table>\n<p>Pas encore équipé ? Voyez <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">quel CRM pour une PME</a> selon votre façon de vendre. Et si vos ventes n'entrent dans aucune étape standard, la question devient celle du <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> : c'est rare, et cela se chiffre autrement.</p>\n<h2 id=\"ia\">L'IA dans un CRM résume, complète et prépare ; vous décidez</h2>\n<p>Sur des fiches fausses, elle résume des erreurs. L'IA passe donc en dernier, une fois la base propre.</p>\n<ul><li>Avant un rendez-vous, elle relit le dossier et dit où l'échange s'est arrêté.</li><li>Après un appel, elle met vos notes au propre et propose la mise à jour de la fiche. Vous relisez, puis elle écrit.</li><li>Quand un prospect écrit, elle prépare la réponse. L'envoi reste à vous, sauf pour les demandes simples que vous lui aurez confiées.</li></ul>\n<p>Elle ne fixe ni prix, ni remise. Votre CRM est HubSpot ? Deux connecteurs officiels existent : <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">Claude lit vos fiches</a>, ChatGPT peut aussi <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">en créer et en modifier, jamais en supprimer</a>. Commencez par des propositions que l'équipe valide une à une ; l'écriture directe attendra que vous ayez vu ses erreurs.</p>\n<p>Compléter une fiche ne demande pas toujours d'IA. L'<a href=\"https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/\" rel=\"noopener noreferrer\" target=\"_blank\">API Recherche d'entreprises</a> de l'État, ouverte à tous, donne le SIREN, le SIRET et le code d'activité d'une société.</p>",
+      "html_en": "<h2 id=\"quel-crm\">HubSpot, Pipedrive ou Odoo : ce qui bloque avant de brancher</h2>\n<p>Nous partons de l'outil que vous avez. Chacun a une limite que l'on découvre en le branchant ; autant la connaître avant le devis.</p>\n<table><thead><tr><th>Votre CRM</th><th>Il vous va bien si</th><th>À vérifier avant de brancher</th></tr></thead><tbody>\n<tr><td>HubSpot</td><td>Le site, les formulaires et les e-mails doivent remplir les fiches</td><td>La <a href=\"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool\" rel=\"noopener noreferrer\" target=\"_blank\">notation des demandes</a> commence à l'offre Professional. En dessous, nous calculons la note à part et nous l'écrivons dans la fiche</td></tr>\n<tr><td>Pipedrive</td><td>Vous suivez des affaires une par une, sur un écran simple</td><td>Notation et répartition arrivent avec l'offre Premium, <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a> à l'année</td></tr>\n<tr><td>Odoo</td><td>Vente, facture et stock doivent vivre au même endroit</td><td>Le relier à un autre logiciel demande l'offre Personnalisé : l'API, la prise qui relie deux logiciels, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">est fermée en Standard</a></td></tr>\n<tr><td>Salesforce, ou un autre</td><td>Votre équipe le maîtrise déjà</td><td>Nous vérifions qu'il accepte d'être relié, avant le devis</td></tr>\n</tbody></table>\n<p>Pas encore équipé ? Voyez <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">quel CRM pour une PME</a> selon votre façon de vendre. Et si vos ventes n'entrent dans aucune étape standard, la question devient celle du <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> : c'est rare, et cela se chiffre autrement.</p>\n<h2 id=\"ia\">L'IA dans un CRM résume, complète et prépare ; vous décidez</h2>\n<p>Sur des fiches fausses, elle résume des erreurs. L'IA passe donc en dernier, une fois la base propre.</p>\n<ul><li>Avant un rendez-vous, elle relit le dossier et dit où l'échange s'est arrêté.</li><li>Après un appel, elle met vos notes au propre et propose la mise à jour de la fiche. Vous relisez, puis elle écrit.</li><li>Quand un prospect écrit, elle prépare la réponse. L'envoi reste à vous, sauf pour les demandes simples que vous lui aurez confiées.</li></ul>\n<p>Elle ne fixe ni prix, ni remise. Votre CRM est HubSpot ? Deux connecteurs officiels existent : <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">Claude lit vos fiches</a>, ChatGPT peut aussi <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">en créer et en modifier, jamais en supprimer</a>. Commencez par des propositions que l'équipe valide une à une ; l'écriture directe attendra que vous ayez vu ses erreurs.</p>\n<p>Compléter une fiche ne demande pas toujours d'IA. L'<a href=\"https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/\" rel=\"noopener noreferrer\" target=\"_blank\">API Recherche d'entreprises</a> de l'État, ouverte à tous, donne le SIREN, le SIRET et le code d'activité d'une société.</p>"
     },
     {
-      "type": "comparison-duo",
+      "type": "pain-severity-list",
       "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple type : les demandes entrantes d'une PME industrielle",
-      "h2_en": "Typical example: incoming requests at an industrial SMB",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Trois canaux, un tableur, des oublis",
-      "without_title_en": "Three channels, a spreadsheet, things forgotten",
-      "without_items": [
-        {
-          "text_fr": "Les demandes arrivent par le formulaire du site, par email et par téléphone.",
-          "text_en": "Requests come in through the site form, email and phone."
-        },
-        {
-          "text_fr": "L'assistante commerciale les recopie dans le CRM quand elle a le temps.",
-          "text_en": "The sales assistant retypes them into the CRM when she has time."
-        },
-        {
-          "text_fr": "Le responsable répartit les demandes à la réunion du lundi.",
-          "text_en": "The manager distributes requests at the Monday meeting."
-        },
-        {
-          "text_fr": "Une demande arrivée le mardi attend six jours.",
-          "text_en": "A request that arrives on Tuesday waits six days."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Une fiche, un score, un responsable, le jour même",
-      "with_title_en": "A record, a score, an owner, the same day",
-      "with_items": [
-        {
-          "text_fr": "Le formulaire et la boîte contact créent la fiche dans le CRM.",
-          "text_en": "The form and contact mailbox create the record in the CRM."
-        },
-        {
-          "text_fr": "La fiche est complétée avec les données publiques de l'entreprise.",
-          "text_en": "The record is completed with the company's public data."
-        },
-        {
-          "text_fr": "Un score classe la demande selon quatre critères validés par le responsable.",
-          "text_en": "A score ranks the request on four criteria approved by the manager."
-        },
-        {
-          "text_fr": "La demande est affectée selon le secteur géographique, avec une tâche à 24 heures.",
-          "text_en": "The request is assigned by territory, with a 24-hour task."
-        },
-        {
-          "text_fr": "Sans action à l'échéance, le responsable est prévenu.",
-          "text_en": "With no action at the deadline, the manager is notified."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Le CRM est le vôtre. On y laisse des règles lisibles, pas une boîte noire.",
-      "lead_en": "The CRM is yours. We leave readable rules in it, not a black box.",
+      "kicker_fr": "§ Ce qui casse",
+      "kicker_en": "§ Ce qui casse",
+      "h2_fr": "Ce qui casse en premier, et comment nous l'évitons",
+      "h2_en": "Ce qui casse en premier, et comment nous l'évitons",
       "items": [
         {
-          "title_fr": "Une base nettoyée",
-          "title_en": "A cleaned base",
-          "body_fr": "Doublons fusionnés, champs réduits à ceux qui servent, valeurs normalisées.",
-          "body_en": "Duplicates merged, fields cut to the useful ones, values normalised.",
-          "format_fr": "DONNÉES",
-          "format_en": "DONNÉES"
+          "severity": "critical",
+          "title_fr": "La note que personne ne comprend",
+          "title_en": "La note que personne ne comprend",
+          "desc_fr": "Un commercial qui ne comprend pas une note finit par l'ignorer, et la liste du matin avec elle.",
+          "desc_en": "Un commercial qui ne comprend pas une note finit par l'ignorer, et la liste du matin avec elle.",
+          "fix_fr": "Chaque note s'explique en une phrase.",
+          "fix_en": "Chaque note s'explique en une phrase."
         },
         {
-          "title_fr": "La grille de notation",
-          "title_en": "The scoring grid",
-          "body_fr": "Les critères, leur poids et la raison de chaque choix, écrits.",
-          "body_en": "The criteria, their weight and the reason for each choice, written down.",
-          "format_fr": "SCORE",
-          "format_en": "SCORE"
+          "severity": "high",
+          "title_fr": "La règle tombée d'en haut",
+          "title_en": "La règle tombée d'en haut",
+          "desc_fr": "Qui prend la demande de Libourne ? La question revient à chaque fois, et le client attend.",
+          "desc_en": "Qui prend la demande de Libourne ? La question revient à chaque fois, et le client attend.",
+          "fix_fr": "Votre responsable commercial écrit la règle avec nous.",
+          "fix_en": "Votre responsable commercial écrit la règle avec nous."
         },
         {
-          "title_fr": "Les règles d'affectation",
-          "title_en": "The assignment rules",
-          "body_fr": "Qui reçoit quoi, dans quel délai, et que se passe-t-il sans réponse.",
-          "body_en": "Who gets what, within what time, and what happens with no response.",
-          "format_fr": "RÈGLES",
-          "format_en": "RÈGLES"
+          "severity": "high",
+          "title_fr": "La connexion qui s'arrête sans bruit",
+          "title_en": "La connexion qui s'arrête sans bruit",
+          "desc_fr": "Un mot de passe change, un formulaire est refait, et plus rien n'arrive. On s'en aperçoit à la réunion du mois.",
+          "desc_en": "Un mot de passe change, un formulaire est refait, et plus rien n'arrive. On s'en aperçoit à la réunion du mois.",
+          "fix_fr": "Un envoi échoué déclenche une alerte.",
+          "fix_en": "Un envoi échoué déclenche une alerte."
         },
         {
-          "title_fr": "La documentation",
-          "title_en": "The documentation",
-          "body_fr": "Une fiche par automatisation et un guide d'usage pour les commerciaux.",
-          "body_en": "One sheet per automation and a user guide for salespeople.",
-          "format_fr": "DOC",
-          "format_en": "DOC"
+          "severity": "medium",
+          "title_fr": "L'automatisation sans propriétaire",
+          "title_en": "L'automatisation sans propriétaire",
+          "desc_fr": "Celui qui l'a montée est parti, et personne n'ose y toucher.",
+          "desc_en": "Celui qui l'a montée est parti, et personne n'ose y toucher.",
+          "fix_fr": "Une page d'explication, et un nom en face.",
+          "fix_en": "Une page d'explication, et un nom en face."
         }
       ]
-    },
-    {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "N'automatisez pas votre CRM si",
-      "heading_en": "Do not automate your CRM if",
-      "items": [
-        {
-          "label_fr": "Vous recevez quelques demandes par mois : un tableur tenu à jour suffit.",
-          "label_en": "You get a few requests a month: an up-to-date spreadsheet is enough."
-        },
-        {
-          "label_fr": "Vous êtes seul à vendre : l'affectation n'a pas d'objet.",
-          "label_en": "You are the only one selling: assignment is pointless."
-        },
-        {
-          "label_fr": "Les commerciaux refusent d'utiliser le CRM : c'est un sujet de management avant d'être technique.",
-          "label_en": "Salespeople refuse to use the CRM: that is a management matter before a technical one."
-        },
-        {
-          "label_fr": "Vous n'avez pas défini ce qu'est un bon lead.",
-          "label_en": "You have not defined what a good lead is."
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "reveal_mode": "cursor",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Cas clients",
-      "fig_title_en": "Client cases",
-      "spec_fr": "Projets publiés",
-      "spec_en": "Client cases · figures taken from the published case pages",
-      "h2_fr": "Deux projets : demandes routées sans ressaisie, abonnements gérés automatiquement",
-      "h2_en": "Two projects: requests routed without retyping, subscriptions managed automatically",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
-      "impact_label_fr": "Ce qui a été livré",
-      "impact_label_en": "What was delivered",
-      "cases": [
-        {
-          "client": "Amploi · groupe Vigiscope",
-          "sector_fr": "RH et santé au travail",
-          "sector_en": "HR and occupational health",
-          "duration": "6 sem.",
-          "stack": "Astro · HubSpot Forms API · schema.org",
-          "impact_fr": "Un site marketing que l'équipe édite sans développeur, et des demandes captées par formulaire puis routées dans HubSpot sans ressaisie. Côté moteurs IA : un graphe schema.org et un fichier llm.md.",
-          "impact_en": "Site side: a marketing site editable without a developer. Data and AI side: form requests captured and routed into HubSpot with no retyping, a schema.org graph and an llm.md file for AI engines. No impact figure published to date.",
-          "href": "/cas-clients/amploi",
-          "media_src": "/images/illustrations/ds/super-girl-ink.webp",
-          "media_alt_fr": "Illustration : des demandes captées et routées vers le CRM.",
-          "media_alt_en": "Illustration: requests captured and routed to the CRM."
-        },
-        {
-          "client": "Les Carnets de Montpellier",
-          "sector_fr": "Patrimoine et média local",
-          "sector_en": "Heritage and local media",
-          "duration": "6 sem.",
-          "stack": "WordPress · Espace membre",
-          "impact_fr": "Gestion des membres automatisée : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
-          "impact_en": "Automated member management: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
-          "href": "/cas-clients/les-carnets-de-montpellier",
-          "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
-          "media_alt_fr": "Illustration : un média local et sa communauté.",
-          "media_alt_en": "Illustration: a local media outlet and its community."
-        }
-      ],
-      "all_label_fr": "Voir tous les cas →",
-      "all_label_en": "See all cases →",
-      "all_href": "/cas-clients"
     },
     {
       "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
-      "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix d'une automatisation CRM",
-      "h2_en": "Price of CRM automation",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : audit du CRM, nettoyage et premières règles de notation et d'affectation. Le projet se règle sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Vous gardez le CRM, les règles et la donnée.",
-      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: CRM audit, cleaning and the first scoring and routing rules in hand. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep the CRM, the rules and the data.",
+      "background": "paper-2",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Prix",
+      "h2_fr": "Intégration CRM : dès {{prix.pilote}} € HT, sur devis",
+      "h2_en": "Intégration CRM : dès {{prix.pilote}} € HT, sur devis",
+      "lede_fr": "Le prix monte avec chaque logiciel à relier et avec la reprise des données : plus la base est ancienne, plus elle demande de tri. Nous n'avons pas encore de nettoyage de base à vous montrer : vous jugez donc sur quelques dizaines de vos fiches, remises au propre avant le reste.",
+      "lede_en": "Le prix monte avec chaque logiciel à relier et avec la reprise des données : plus la base est ancienne, plus elle demande de tri. Nous n'avons pas encore de nettoyage de base à vous montrer : vous jugez donc sur quelques dizaines de vos fiches, remises au propre avant le reste.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
+          "name_fr": "Votre CRM remis en route",
+          "name_en": "Votre CRM remis en route",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de · HT, sur devis",
+          "period_en": "à partir de · HT, sur devis",
           "features_fr": [
-            "Audit du CRM et nettoyage de la donnée",
-            "Dédoublonnage et normalisation des champs",
-            "Premières règles de scoring et de routing posées",
-            "Un CRM nettoyé, prêt à servir dès la fin du sprint"
+            "Champs et étapes remis à plat, un extrait de vos fiches nettoyé",
+            "Une entrée branchée : le site, contact@ ou l'agenda",
+            "Les règles de notation et d'affectation, écrites avec vous",
+            "Un référent formé, une page d'explication par automatisation"
           ],
           "features_en": [
-            "CRM audit and data cleaning",
-            "Deduplication and field normalisation",
-            "First scoring and routing rules in place",
-            "A cleaned CRM, ready to use at the end of the sprint"
+            "Champs et étapes remis à plat, un extrait de vos fiches nettoyé",
+            "Une entrée branchée : le site, contact@ ou l'agenda",
+            "Les règles de notation et d'affectation, écrites avec vous",
+            "Un référent formé, une page d'explication par automatisation"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -417,96 +379,168 @@
           "featured": true
         },
         {
-          "name_fr": "Projet sur devis",
-          "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
+          "name_fr": "Le cadrage, facultatif",
+          "name_en": "Le cadrage, facultatif",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "HT · 10 heures",
+          "period_en": "HT · 10 heures",
           "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Réalisé par sprints, au prix du devis",
-            "Scoring, routing et enrichissement pilotés",
-            "Vous gardez le CRM, les règles et la donnée"
+            "Utile quand personne ne sait dans quel état est la base",
+            "Un premier résultat sur vos données, la suite chiffrée par écrit",
+            "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Run in sprints, at the price on the quote",
-            "Scoring, routing and enrichment steered",
-            "You keep the CRM, the rules and the data"
+            "Utile quand personne ne sait dans quel état est la base",
+            "Un premier résultat sur vos données, la suite chiffrée par écrit",
+            "Déduit du projet signé sous 30 jours"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=crm-scoring-routing&intent=suite",
+            "label_fr": "Comment se passe l'audit",
+            "label_en": "Comment se passe l'audit",
+            "href": "/audit-ia-pme",
             "variant": "ghost"
-          }
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Puis chaque mois",
+          "name_en": "Puis chaque mois",
+          "price": "{{prix.maintenance.p1}} €",
+          "period_fr": "à partir de · HT",
+          "period_en": "à partir de · HT",
+          "features_fr": [
+            "Analyse, compte rendu et contrôle des coûts",
+            "{{prix.hebergement}} € de frais d'hébergement compris",
+            "Sans engagement de durée",
+            "Évolutions à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez"
+          ],
+          "features_en": [
+            "Analyse, compte rendu et contrôle des coûts",
+            "{{prix.hebergement}} € de frais d'hébergement compris",
+            "Sans engagement de durée",
+            "Évolutions à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "Voir tous les tarifs",
+            "href": "/tarifs",
+            "variant": "ghost"
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "Hors sprint, la réalisation est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Aucun engagement de durée, aucun abonnement : le CRM, les règles et la donnée restent à vous. Seule la licence du CRM se paie à part, à l'éditeur.",
-      "footnote_en": "The build is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. No duration commitment, no subscription: the CRM, the rules and the data stay yours. The CRM licence is not included: you pay it to the vendor."
+      "footnote_fr": "Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, payée à son éditeur, et l'abonnement à n8n ou à Make, les outils qui relient vos logiciels. L'usage du modèle d'IA est refacturé au coût réel, sans marge. Nous construisons aussi votre site ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
+      "footnote_en": "Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, payée à son éditeur, et l'abonnement à n8n ou à Make, les outils qui relient vos logiciels. L'usage du modèle d'IA est refacturé au coût réel, sans marge. Nous construisons aussi votre site ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT."
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "commercial"
-    },
-    {
-      "type": "cta-final",
+      "type": "decision-list",
       "background": "paper",
-      "h2_fr": "Chiffrez le gain avant de vous engager",
-      "h2_en": "Chiffrez le gain avant de vous engager",
-      "body_fr": "Entrez vos heures et vos coûts : le calculateur vous donne le temps récupérable sur-le-champ, sans inscription. Le détail par e-mail est facultatif.",
-      "body_en": "Entrez vos heures et vos coûts : le calculateur donne le temps récupérable tout de suite, sans inscription. Vous pouvez ensuite recevoir le détail par e-mail.",
-      "cta_primary": {
-        "label_fr": "Calculer mon gain",
-        "label_en": "Calculer mon gain",
-        "href": "/ressources/outils/calculateur-roi-ia",
-        "variant": "primary"
-      }
+      "kicker_fr": "§ Quand ne pas le faire",
+      "kicker_en": "§ Quand ne pas le faire",
+      "heading_fr": "Ne payez pas d'intégration CRM si",
+      "heading_en": "Ne payez pas d'intégration CRM si",
+      "items": [
+        {
+          "label_fr": "Vous recevez quelques demandes par mois : un tableur tenu à jour suffit.",
+          "label_en": "Vous recevez quelques demandes par mois : un tableur tenu à jour suffit."
+        },
+        {
+          "label_fr": "Vous êtes seul à vendre : il n'y a personne à qui affecter.",
+          "label_en": "Vous êtes seul à vendre : il n'y a personne à qui affecter."
+        },
+        {
+          "label_fr": "Vos ventes tiennent à quelques comptes, que vous connaissez par cœur.",
+          "label_en": "Vos ventes tiennent à quelques comptes, que vous connaissez par cœur."
+        },
+        {
+          "label_fr": "Personne n'a encore écrit ce qu'est une bonne demande. Commencez par là, avec votre meilleur commercial et une feuille.",
+          "label_en": "Personne n'a encore écrit ce qu'est une bonne demande. Commencez par là, avec votre meilleur commercial et une feuille."
+        }
+      ]
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
       "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Automatisation CRM : vos questions",
-      "h2_en": "CRM automation: your questions",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "Délai, reprise, notation : vos autres questions",
+      "h2_en": "Délai, reprise, notation : vos autres questions",
       "items": [
         {
-          "q_fr": "Combien coûte l'automatisation d'un CRM ?",
-          "a_fr": "Le prix est celui du devis, dès {{prix.pilote}} € HT, que vous validez avant que nous commencions ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : audit du CRM, nettoyage, premières règles de notation et d'affectation. La licence du CRM reste à votre charge, auprès de son éditeur.",
-          "q_en": "How much does CRM automation cost?",
-          "a_en": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: CRM audit, cleaning, first scoring and assignment rules. The CRM licence remains at your expense, with its vendor."
+          "q_fr": "En combien de temps un CRM est-il en place ?",
+          "a_fr": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines.",
+          "q_en": "En combien de temps un CRM est-il en place ?",
+          "a_en": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
         },
         {
-          "q_fr": "Qu'est-ce que le lead scoring, en pratique ?",
-          "a_fr": "Une note attribuée à chaque lead d'après des critères écrits : proximité avec votre cible, besoin exprimé, comportement (pages vues, réponse à un e-mail). Elle dit qui rappeler en premier. Si elle ne s'explique pas en une phrase, vos commerciaux l'ignorent. HubSpot réserve son outil natif aux offres Professional et Enterprise ; en dessous, nous calculons le score dans n8n ou Make.",
-          "q_en": "What is lead scoring, in practice?",
-          "a_en": "A score given to each lead on written criteria: fit with your target, stated need, behaviour (pages viewed, email reply). It decides who to call first. It must stay explainable, otherwise salespeople do not use it. In HubSpot, the native tool requires a Professional or Enterprise plan; below that, we compute the score in n8n or Make."
+          "q_fr": "Agence CRM, consultant CRM ou intégrateur : quelle différence ?",
+          "a_fr": "Un consultant CRM vous aide à choisir et à écrire vos règles. Un intégrateur installe, reprend les données et branche. Une agence CRM fait les deux, avec plusieurs personnes. Ici, Simon écrit les règles avec votre responsable commercial et fait les branchements lui-même. S'il faut un autre savoir-faire, il appelle un partenaire.",
+          "q_en": "Agence CRM, consultant CRM ou intégrateur : quelle différence ?",
+          "a_en": "Un consultant CRM vous aide à choisir et à écrire vos règles. Un intégrateur installe, reprend les données et branche. Une agence CRM fait les deux, avec plusieurs personnes. Ici, Simon écrit les règles avec votre responsable commercial et fait les branchements lui-même. S'il faut un autre savoir-faire, il appelle un partenaire."
         },
         {
-          "q_fr": "CRM sur mesure ou CRM du marché : que choisir ?",
-          "a_fr": "Un CRM du marché, dans la grande majorité des cas : son éditeur le maintient et il se connecte à tout. Le sur-mesure se justifie quand votre cycle de vente est trop spécifique pour être configuré ; nous le traitons alors comme une application métier.",
-          "q_en": "Custom CRM or off-the-shelf CRM: which to choose?",
-          "a_en": "An off-the-shelf CRM in the vast majority of cases: it is maintained by its vendor and connects to everything. Custom is justified when your sales cycle is too specific to configure, and is handled as a business application."
+          "q_fr": "Peut-on reprendre les données de l'ancien CRM ?",
+          "a_fr": "Oui, par un export, ou par son API quand il en a une. Nous importons d'abord quelques dizaines de fiches, que vous relisez. Les contacts sans échange depuis des années restent dehors : inutile de payer pour déménager le grenier.",
+          "q_en": "Peut-on reprendre les données de l'ancien CRM ?",
+          "a_en": "Oui, par un export, ou par son API quand il en a une. Nous importons d'abord quelques dizaines de fiches, que vous relisez. Les contacts sans échange depuis des années restent dehors : inutile de payer pour déménager le grenier."
         },
         {
-          "q_fr": "Sur quels CRM travaillez-vous ?",
-          "a_fr": "HubSpot, Pipedrive et Odoo, que nous avons déjà reliés, en partant de l'outil que vous utilisez. Salesforce se relie par son API : nous le vérifions avec vous avant le devis. Sans CRM, nous vous aidons à choisir selon la taille de l'équipe et la complexité de votre cycle de vente.",
-          "q_en": "Which CRMs do you work on?",
-          "a_en": "HubSpot, Pipedrive and Odoo, which we have already connected. We start from the tool you have. Salesforce connects through its API: we check it with you before the quote. If you have none, we help you choose based on team size and sales cycle complexity."
+          "q_fr": "Qu'est-ce que le lead scoring, et qui décide des points ?",
+          "a_fr": "Une note donnée à chaque demande d'après des critères écrits : le secteur, le besoin exprimé, l'urgence. Elle dit qui rappeler en premier. Vos commerciaux fixent les points ; nous vérifions ensuite, sur d'anciennes demandes, que les bonnes remontent en tête.",
+          "q_en": "Qu'est-ce que le lead scoring, et qui décide des points ?",
+          "a_en": "Une note donnée à chaque demande d'après des critères écrits : le secteur, le besoin exprimé, l'urgence. Elle dit qui rappeler en premier. Vos commerciaux fixent les points ; nous vérifions ensuite, sur d'anciennes demandes, que les bonnes remontent en tête."
         },
         {
-          "q_fr": "Combien de temps pour automatiser un CRM ?",
-          "a_fr": "Le délai est écrit dans votre devis. Une base ancienne le rallonge, parce que le nettoyage passe avant l'automatisation.",
-          "q_en": "How long does it take to automate a CRM?",
-          "a_en": "The timeline is written in your quote. An old base lengthens it, because cleaning comes before automation."
+          "q_fr": "Marketing automation : c'est quoi, et quand une PME en a-t-elle besoin ?",
+          "a_fr": "Le marketing automation envoie un message selon ce que fait un contact : il télécharge un document, il reçoit la suite trois jours après. Cela devient utile quand vos fiches sont à jour, que vos contacts savent pourquoi vous leur écrivez, et que vous avez de quoi leur dire. Avant cela, faites partir vos devis plus vite : notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> explique comment.",
+          "q_en": "Marketing automation : c'est quoi, et quand une PME en a-t-elle besoin ?",
+          "a_en": "Le marketing automation envoie un message selon ce que fait un contact : il télécharge un document, il reçoit la suite trois jours après. Cela devient utile quand vos fiches sont à jour, que vos contacts savent pourquoi vous leur écrivez, et que vous avez de quoi leur dire. Avant cela, faites partir vos devis plus vite : notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> explique comment."
         },
         {
-          "q_fr": "L'IA décide-t-elle à la place du commercial ?",
-          "a_fr": "Non. Elle prépare le terrain : résumé de la demande, score, prochaine action suggérée. Le commercial décide, et le contact avec le client reste le sien.",
-          "q_en": "Does the AI decide in place of the salesperson?",
-          "a_en": "No. It ranks and prepares: request summary, score, suggested next action. The salesperson keeps the decision and the customer contact."
+          "q_fr": "Combien de temps peut-on garder un prospect dans son CRM ?",
+          "a_fr": "Trois ans après la collecte ou le dernier contact venu de lui, un clic par exemple, <a href=\"https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des\" rel=\"noopener noreferrer\" target=\"_blank\">selon le référentiel de la CNIL</a>. Ensuite, vous lui demandez s'il veut rester ; sans oui de sa part, la fiche sort. Nous écrivons cette date dans le CRM, pour que le tri ne dépende de la mémoire de personne.",
+          "q_en": "Combien de temps peut-on garder un prospect dans son CRM ?",
+          "a_en": "Trois ans après la collecte ou le dernier contact venu de lui, un clic par exemple, <a href=\"https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des\" rel=\"noopener noreferrer\" target=\"_blank\">selon le référentiel de la CNIL</a>. Ensuite, vous lui demandez s'il veut rester ; sans oui de sa part, la fiche sort. Nous écrivons cette date dans le CRM, pour que le tri ne dépende de la mémoire de personne."
+        },
+        {
+          "q_fr": "Que gardons-nous si nous changeons de prestataire ?",
+          "a_fr": "Le CRM, sa licence et vos fiches sont à votre nom. Vous pouvez aussi reprendre les automatisations et leur documentation, les modifier et les confier à quelqu'un d'autre. L'entretien s'arrête quand vous voulez.",
+          "q_en": "Que gardons-nous si nous changeons de prestataire ?",
+          "a_en": "Le CRM, sa licence et vos fiches sont à votre nom. Vous pouvez aussi reprendre les automatisations et leur documentation, les modifier et les confier à quelqu'un d'autre. L'entretien s'arrête quand vous voulez."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "kicker_fr": "§ Juste à côté",
+      "kicker_en": "§ Juste à côté",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Relance automatique des devis",
+          "title_en": "Relance automatique des devis",
+          "lead_fr": "Le devis est parti, et le client ne dit plus rien.",
+          "lead_en": "Le devis est parti, et le client ne dit plus rien.",
+          "href": "/services/sequences-de-suivi"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "CRM et ERP sur mesure",
+          "title_en": "CRM et ERP sur mesure",
+          "lead_fr": "Quand aucun outil du marché ne suit votre façon de vendre.",
+          "lead_en": "Quand aucun outil du marché ne suit votre façon de vendre.",
+          "href": "/services/erp-crm-sur-mesure"
+        },
+        {
+          "kicker_fr": "Comparatif",
+          "kicker_en": "Comparatif",
+          "title_fr": "Quel CRM choisir pour une PME ?",
+          "title_en": "Quel CRM choisir pour une PME ?",
+          "lead_fr": "Les prix, les limites, et un avis par façon de vendre.",
+          "lead_en": "Les prix, les limites, et un avis par façon de vendre.",
+          "href": "/ressources/comparatifs/meilleurs-crm-pme"
         }
       ]
     },
@@ -521,7 +555,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Combien de demandes se perdent avant d'atteindre un commercial ?",
       "h2_en": "How many requests get lost before reaching a salesperson?",
-      "subtitle_fr": "Gratuit, 45 minutes : nous prenons une demande entrante et suivons son parcours chez vous, jusqu'à l'endroit où elle attend ou disparaît. Vous repartez avec la liste de ce qui s'automatise.",
+      "subtitle_fr": "Pendant la visio, nous prenons une demande reçue ce mois-ci et nous remontons son trajet : qui l'a lue, où elle a attendu, ce qu'elle est devenue. Sous trois jours ouvrés, vous recevez par écrit ce qui se nettoie et ce qui se branche.",
       "subtitle_en": "In 45 minutes, we follow the path of an incoming request in your company and spot where it waits, where it gets lost, and what can be automated.",
       "buttons": [
         {
@@ -531,9 +565,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Le système commercial",
-          "label_en": "The sales system",
-          "href": "/services/systeme-commercial",
+          "label_fr": "Voir tous les tarifs",
+          "label_en": "Voir tous les tarifs",
+          "href": "/tarifs",
           "variant": "ghost"
         }
       ]
@@ -541,15 +575,42 @@
   ],
   "sources": [
     {
-      "name": "HubSpot Knowledge Base, Overview of the lead scoring tool (mise à jour le 2 septembre 2026, lue le 6 octobre 2026)",
+      "name": "HubSpot, base de connaissances : outil de notation des leads, offres requises (mise à jour du 16 novembre 2026), lue le 25 décembre 2026",
       "url": "https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool",
       "type": "enterprise",
-      "publishedAt": "2026-09-02"
+      "publishedAt": "2026-11-16"
     },
     {
-      "name": "data.gouv.fr, API Recherche d'entreprises (DINUM, accès ouvert, lue le 6 octobre 2026)",
+      "name": "HubSpot, connecteur HubSpot pour Claude : accès en lecture seule, lu le 25 décembre 2026",
+      "url": "https://www.hubspot.com/ai-tools/claude-connector",
+      "type": "enterprise"
+    },
+    {
+      "name": "HubSpot, base de connaissances : connecteur HubSpot pour ChatGPT, droits de lecture et d'écriture (mise à jour du 15 décembre 2026), lue le 25 décembre 2026",
+      "url": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt",
+      "type": "enterprise",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "name": "Pipedrive, plans et tarifs, lus le 25 décembre 2026",
+      "url": "https://www.pipedrive.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Odoo 19, documentation de l'API externe : offres qui y donnent accès, lue le 25 décembre 2026",
+      "url": "https://www.odoo.com/documentation/19.0/developer/reference/external_api.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "data.gouv.fr, API Recherche d'entreprises (DINUM, accès ouvert), lue le 25 décembre 2026",
       "url": "https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/",
       "type": "state"
+    },
+    {
+      "name": "CNIL, questions-réponses sur les référentiels de gestion commerciale : durées de conservation (28 janvier 2022), lues le 25 décembre 2026",
+      "url": "https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des",
+      "type": "state",
+      "publishedAt": "2022-01-28"
     }
   ]
 }

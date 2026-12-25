@@ -70,7 +70,7 @@ const LECTURE: Record<Cas, Lecture> = {
   'sans-cout': COUT,
   budget: COUT,
 };
-const RETOUR: Lecture = { t: "Calculer le retour d'une automatisation", href: '/ressources/guides/roi-automatisation' };
+const AIDES: Lecture = { t: 'Quelles aides pour financer un projet IA', href: '/ressources/guides/aides-financement-projet-ia' };
 const AUDIT = `${AUDIT_DUREE.fr} en visio, gratuites`;
 const ENSUITE = `Vous saurez ensuite par écrit, sous ${AUDIT_DELAI.fr},`;
 const VERIFIER = { titre: 'Vérifier ces heures avec Simon', texte: `${AUDIT}, sur les tâches que vous aviez en tête. ${ENSUITE} lesquelles valent un chantier. Si aucune ne le vaut, il vous le dit.` };
@@ -114,7 +114,7 @@ export async function renderRoiPdf(res: RoiResult, ctx: ReportContext): Promise<
   calcul(r, res, cas);
   await prudence(r, res, cas, methode(r, `Cette estimation utilise vos chiffres du ${date}, et aucune donnée de marché. Elle ne vaut pas devis.`, ctx.email));
   fiche(r, FICHE[cas], appel);
-  const fin = await derniere(r, appel, "Joignez votre fiche en répondant à l'e-mail qui contenait ce rapport : Simon la lit.", [LECTURE[cas], RETOUR]);
+  const fin = await derniere(r, appel, "Joignez votre fiche en répondant à l'e-mail qui contenait ce rapport : Simon la lit.", [LECTURE[cas], AIDES]);
   resultat(fin.p, fin.feuille, res, cas, true);
   return { ...(await terminer(r)), depart: 'La réponse est en page 2, le calcul en page 3, une fiche à remplir en page 5.' };
 }

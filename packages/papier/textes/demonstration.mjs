@@ -81,7 +81,7 @@ export default {
       h2: 'Avant de toucher à votre site : cinq réponses',
       questions: [
         { q: 'Vais-je perdre ma place sur Google si je refais mon site ?', r: ["Pas durablement, si chaque ancienne adresse renvoie vers la nouvelle. La migration de Balzeo a gardé le contenu, les fiches produits et les adresses. Le guide : [refonte de site internet](/ressources/guides/refonte-site-internet)."] },
-        { q: 'Faut-il refaire tout le site ?', r: ["Seulement si sa structure bloque votre équipe. Sinon, nous corrigeons l'existant sur devis, sans toucher au design."] },
+        { q: 'Faut-il refaire tout le site ?', r: ["Seulement si sa structure bloque votre équipe. Sinon, nous corrigeons d'abord l'existant, sans refaire le design."] },
         { q: 'Un site intelligent, est-ce un site avec un chatbot ?', r: ["Pas forcément. Sous une dizaine de demandes par semaine, une FAQ à jour suffit. Au-delà, un [agent de service client](/services/agent-support-client) répond d'après vos documents."] },
         { q: 'En combien de temps le site est-il construit ?', r: ['Le délai est écrit sur votre bon de commande. Repères : 6 semaines pour Amploi, 8 pour Balzeo. Il dépend surtout du jour où arrivent vos textes et vos photos.'] },
         { q: 'Faut-il connaître le référencement pour gérer le site ?', r: ["Pas pour modifier vos pages : une interface simple suffit. En écrire chaque mois est un autre travail, à garder ou à nous confier : [le référencement au mois](/services/seo-geo-contenu)."] }] },
@@ -89,7 +89,7 @@ export default {
     { id: 'suites', fond: 'pâle', 
       h2: 'Trois pages pour préparer votre site',
       portes: [
-        { metier: 'sites', type: 'Article', titre: 'Corriger ou refaire son site ?', raison: 'Pour trancher, une fois les cinq gestes faits.', href: '/blog/audit-site-internet-pme' },
+        { metier: 'sites', type: 'Outil', titre: "Grille d'audit de site internet", raison: 'Pour trancher, une fois les cinq gestes faits.', href: '/ressources/outils/grille-audit-site-internet' },
         { metier: 'sites', type: 'Guide', titre: "Le cahier des charges d'un site internet", raison: 'Dix rubriques, et un exemple à copier.', href: '/ressources/guides/cahier-des-charges-site-internet' },
         { metier: 'sites', type: 'Comparatif', titre: 'GEO ou SEO : où investir', raison: 'Google ou ChatGPT, quand il faut choisir.', href: '/ressources/comparatifs/geo-vs-seo' }] },
 

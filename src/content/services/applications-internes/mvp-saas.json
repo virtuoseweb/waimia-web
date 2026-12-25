@@ -1,13 +1,13 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Développement de MVP SaaS pour PME · Waimia",
-  "seoTitle_fr": "Développement SaaS sur mesure : MVP avec comptes et paiement",
+  "title_fr": "Développement de MVP SaaS sur mesure pour PME · Waimia",
+  "seoTitle_fr": "Développement SaaS sur mesure : MVP à {{prix.web.app.mvp}} € HT",
   "title_en": "SaaS MVP development for SMEs · Waimia",
-  "description_fr": "Développement SaaS sur mesure pour PME et fondateurs : un premier produit vendable avec inscription, comptes séparés et paiement. {{prix.web.app.mvp}} € HT, code remis.",
+  "description_fr": "Développement SaaS sur mesure : un MVP avec inscription, comptes séparés et paiement, à {{prix.web.app.mvp}} € HT. Repris d'un prototype Lovable s'il existe déjà.",
   "description_en": "SaaS MVP development for SMEs and founders: a first sellable product with sign-up, separate accounts and payment. €{{prix.web.app.mvp.en}} excl. VAT, code handed over.",
   "slug": "mvp-saas",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "developpement-mvp-saas",
@@ -18,39 +18,35 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Développement de MVP SaaS pour PME et fondateurs",
+    "serviceType": "Développement de MVP SaaS sur mesure pour PME",
     "priceRange": "12900€",
     "priceMin": 12900,
     "priceMax": 12900
   },
   "faq_fr": [
     {
-      "q": "C'est quoi un MVP SaaS ?",
-      "a": "La première version d'un logiciel vendu par abonnement, réduite à ce qu'un client peut utiliser et payer : inscription, comptes séparés par client, paiement et un parcours qui apporte de la valeur. Elle sert à apprendre du marché, et chaque fonction s'ajoute quand l'usage mesuré la justifie."
+      "q": "Comment créer une application mobile, et combien coûte-t-elle ?",
+      "a": "Vérifiez d'abord qu'il vous en faut une : un logiciel en ligne s'ouvre déjà sur un téléphone. Elle devient utile sans réseau, pour lire une puce, ou pour être trouvée dans l'App Store. Nous la développons pour iPhone et Android dès {{prix.web.app.mobile}} € HT, sur devis : voyez la page <a href=\"/services/application-mobile\">application mobile</a>."
     },
     {
-      "q": "Combien coûte un MVP SaaS ?",
-      "a": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, sur devis. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois."
+      "q": "Combien de temps avant la première version ?",
+      "a": "Le délai est écrit dans le bon de commande, une fois la fonction choisie. Nous n'en annonçons pas avant : il dépend de ce que vous retirez de la liste, et de la vitesse à laquelle vous tranchez."
     },
     {
-      "q": "Quelle différence entre un MVP SaaS et un outil interne ?",
-      "a": "Un outil interne sert votre équipe : il porte votre process et personne ne le paie. Un MVP SaaS s'adresse à un marché : des clients s'inscrivent, l'utilisent et le paient. Il faut alors des comptes séparés, un paiement et un tunnel d'inscription. Un outil réservé à votre équipe relève d'une application interne sur mesure."
+      "q": "Peut-on reprendre un projet fait avec Bolt, Replit ou un autre outil ?",
+      "a": "Oui. L'outil change, pas les questions : qui peut lire quoi, où vivent les données, que se passe-t-il quand un paiement échoue. Pendant l'audit, ouvrez le projet avec nous : nous commençons par ces trois points."
     },
     {
-      "q": "Combien de temps faut-il pour sortir une v0 ?",
-      "a": "Le délai est écrit dans votre devis, une fois le parcours à construire arrêté ; nous n'en annonçons pas avant. Ensuite, il dépend surtout de la rapidité de vos décisions."
+      "q": "Le code d'une application Lovable est-il à vous ?",
+      "a": "Oui, écrit l'éditeur sur sa <a href=\"https://lovable.dev/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarifs</a>, sous réserve des droits sur les modèles d'IA. Ses conditions ajoutent que vous êtes seul responsable de la relecture de ce que l'IA a produit."
     },
     {
-      "q": "L'IA accélère le développement : le produit reste-t-il solide ?",
-      "a": "L'IA réduit le temps d'écriture du code, pas le temps de décision. L'architecture, les accès, les sauvegardes et les cas limites (paiement refusé, compte supprimé) restent conçus et testés par une personne. Un produit qu'on vend ne peut pas être fragile, même en version zéro."
+      "q": "Et le code que vous écrivez ?",
+      "a": "Il vous est remis après le paiement complet, avec sa documentation. Vous pouvez le modifier, embaucher un développeur ou changer de prestataire. Nos composants réutilisables restent les nôtres, et vous vous en servez avec le reste (article 9 de nos conditions de vente)."
     },
     {
-      "q": "Gérez-vous l'inscription, l'authentification et le paiement ?",
-      "a": "Oui. Un MVP SaaS a besoin d'un tunnel d'inscription, d'une authentification propre, de comptes cloisonnés et d'un paiement, souvent Stripe. On pose ces briques dès la première version pour que le produit puisse encaisser le jour où un client dit oui."
-    },
-    {
-      "q": "À qui appartient le code, et où est-il hébergé ?",
-      "a": "Le code vous est remis avec sa documentation : vous pouvez le modifier, recruter une équipe technique ou le confier à un autre prestataire sans repartir de zéro. Par défaut, le produit et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
+      "q": "Où le produit est-il hébergé ?",
+      "a": "Sur nos comptes par défaut, en Europe si vous le demandez, ou sur des comptes à votre nom, au même prix. Dans les deux cas, nous en restons responsables."
     }
   ],
   "faq_en": [
@@ -87,23 +83,26 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Développement de MVP SaaS",
+      "media_src": "/images/line-art/livrable-tableau-mesure.svg",
+      "media_alt_fr": "Pictogramme : une fenêtre d'application avec un graphique en barres et une courbe qui monte",
+      "media_alt_en": "Icon: an application window with a bar chart and a rising line",
+      "kicker_fr": "Développement de MVP SaaS",
       "kicker_en": "§ SaaS MVP development",
-      "h1_fr": "Développement de <i class=\"acc\">MVP SaaS</i> sur mesure pour PME",
+      "h1_fr": "Développement de MVP SaaS sur mesure pour PME",
       "h1_en": "<i class=\"acc\">SaaS MVP</i> development for SMEs",
-      "lede_fr": "Vous avez une idée de logiciel et un premier client à convaincre. Notre développement SaaS sur mesure livre la version qu'il peut utiliser et payer : inscription, comptes séparés, paiement, un seul parcours qui apporte de la valeur. Pour les PME et les fondateurs, nous la mettons en ligne prête à encaisser.",
+      "lede_fr": "Trois amis ont essayé votre prototype, et quelqu'un demande où payer. Il faut maintenant des comptes, un paiement, et la certitude qu'un client ne lira pas les données d'un autre. Nous construisons cette première version, celle qui peut se vendre.",
       "lede_en": "A SaaS MVP is the first version of software your customers can use and pay for: sign-up, separate accounts, payment, a single journey that delivers value. Waimia builds it for SMEs and founders, code handed over.",
       "badges": [
         {
-          "label_fr": "Inscription et paiement",
+          "label_fr": "{{prix.web.app.mvp}} € HT, prix fixe",
           "label_en": "Sign-up and payment"
         },
         {
-          "label_fr": "Comptes cloisonnés",
+          "label_fr": "Inscription, comptes, paiement",
           "label_en": "Separate accounts"
         },
         {
-          "label_fr": "Mesure d'usage",
+          "label_fr": "Prototype Lovable repris",
           "label_en": "Usage measurement"
         },
         {
@@ -111,333 +110,113 @@
           "label_en": "Code handed over"
         }
       ],
-      "cta_sub_fr": "Audit gratuit de 45 minutes : nous partons de votre idée et du premier client à convaincre, et vous repartez avec un ou deux chantiers classés.",
+      "cta_sub_fr": "Vous saurez aussi, par écrit, si un MVP est la bonne étape.",
       "cta_sub_en": "Free 45-minute audit: we start from your idea and the first customer to convince, and you leave with one or two ranked projects.",
       "cta_primary": {
-        "label_fr": "Réserver l'audit gratuit →",
+        "label_fr": "Réserver l'audit gratuit",
         "label_en": "Book the free audit →",
         "href": "/contact?offer=audit-ia-pme&intent=audit",
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Voir ce qu'il contient",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme#site-web-logiciel",
+        "href": "#contenu",
         "variant": "ghost"
       },
-      "media_src": "/images/line-art/livrable-tableau-mesure.svg",
-      "media_alt_fr": "Pictogramme : une fenêtre d'application avec un graphique en barres et une courbe qui monte",
-      "media_alt_en": "Icon: an application window with a bar chart and a rising line"
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo de Simon Beros",
+        "name": "Simon",
+        "line_fr": "Apportez l'idée ou le lien du prototype : je vous dis ce que je garderais.",
+        "line_en": "Apportez l'idée ou le lien du prototype : je vous dis ce que je garderais."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "anchor": "reponse-courte",
+      "question_fr": "Qu'est-ce qu'un MVP SaaS, et combien coûte-t-il ?",
+      "question_en": "Qu'est-ce qu'un MVP SaaS, et combien coûte-t-il ?",
+      "answer_fr": "Un MVP SaaS, ou produit minimum viable, est la première version vendable d'un logiciel par abonnement : inscription, comptes séparés, paiement, une seule fonction qui rend service. Waimia, agence de création de SaaS à Bordeaux, la développe pour {{prix.web.app.mvp}} € HT, prix fixe, code remis. Un prototype Lovable existe déjà ? Nous gardons ce qui tient et réécrivons le reste.",
+      "answer_en": "Un MVP SaaS, ou produit minimum viable, est la première version vendable d'un logiciel par abonnement : inscription, comptes séparés, paiement, une seule fonction qui rend service. Waimia, agence de création de SaaS à Bordeaux, la développe pour {{prix.web.app.mvp}} € HT, prix fixe, code remis. Un prototype Lovable existe déjà ? Nous gardons ce qui tient et réécrivons le reste."
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
           "value": "{{prix.web.app.mvp}} € HT",
-          "label_fr": "prix fixe pour une v0 web ou SaaS qui encaisse",
+          "label_fr": "le MVP, à prix fixe, sans devis",
           "label_en": "fixed price for a web or SaaS v0 that takes payment",
           "emphasis": true
         },
         {
-          "value": "Dès {{prix.web.app.mobile}} € HT",
-          "label_fr": "sur devis, pour une application mobile iOS et Android",
+          "value": "Une fonction",
+          "label_fr": "celle pour laquelle vos clients paieront",
           "label_en": "on quote, for an iOS and Android mobile app",
           "emphasis": false
         },
         {
-          "value": "{{prix.web.saas.build}} € HT",
-          "label_fr": "par mois pour construire le SaaS en abonnement, 6 mois minimum",
+          "value": "Dès {{prix.web.app.mobile}} € HT",
+          "label_fr": "l'application mobile, plus tard, sur devis",
           "label_en": "a month to build the SaaS by subscription, 6 months minimum",
           "emphasis": false
         },
         {
-          "value": "Transférable",
-          "label_fr": "le code vous est remis : vous pouvez le modifier ou le confier à quelqu'un d'autre",
+          "value": "Remis",
+          "label_fr": "le code : vous pouvez le confier à quelqu'un d'autre",
           "label_en": "the code is handed over: you can change it or give it to someone else",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
-      "background": "paper",
-      "kicker_fr": "§ Que comprend un MVP SaaS ?",
-      "kicker_en": "§ What does a SaaS MVP include?",
-      "statement_fr": "Un <i class=\"acc\">MVP SaaS</i> est la première version d'un logiciel vendu par abonnement : le minimum qu'un client peut utiliser et payer. Il comprend l'inscription, des comptes séparés par client, un paiement et un seul parcours qui apporte de la valeur. À la différence d'un outil interne, il s'adresse à un marché : on le juge à ce que des inconnus en font.",
-      "statement_en": "A <i class=\"acc\">SaaS MVP</i> is the first version of software sold by subscription: the minimum a customer can use and pay for. It includes sign-up, accounts kept separate per customer, a payment and a single journey that delivers value. Unlike an internal tool, it is aimed at a market: it is judged by what strangers do with it.",
-      "pills": [
-        {
-          "label_fr": "Un parcours vendable",
-          "label_en": "One sellable journey"
-        },
-        {
-          "label_fr": "Inscription et paiement",
-          "label_en": "Sign-up and payment"
-        },
-        {
-          "label_fr": "Comptes cloisonnés",
-          "label_en": "Separate accounts"
-        },
-        {
-          "label_fr": "Mesure d'usage",
-          "label_en": "Usage measurement"
-        },
-        {
-          "label_fr": "Code transférable",
-          "label_en": "Transferable code"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "Tunnel d'inscription",
-          "label_en": "Sign-up funnel"
-        },
-        {
-          "label_fr": "Authentification",
-          "label_en": "Authentication"
-        },
-        {
-          "label_fr": "Paiement Stripe",
-          "label_en": "Stripe payment"
-        },
-        {
-          "label_fr": "Cas limites testés",
-          "label_en": "Edge cases tested"
-        },
-        {
-          "label_fr": "Journal et sauvegardes",
-          "label_en": "Log and backups"
-        },
-        {
-          "label_fr": "Hébergement en Europe possible",
-          "label_en": "Hosting in Europe available"
-        }
-      ]
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"contenu\">Ce que contient le MVP, et ce qu'il laisse pour plus tard</h2>\n<p>Un inconnu s'inscrit, fait la tâche pour laquelle il est venu, puis paie. La première version s'arrête là. Chaque idée mise de côté garde sa place dans une liste, avec ce qui la fera construire.</p>\n<table><caption>La première version, fonction par fonction</caption><thead><tr><th>La fonction</th><th>Quand</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>S'inscrire et se connecter</td><td>Dès le premier jour</td><td>Sans compte, pas de client</td></tr>\n<tr><td>Un espace par client, fermé aux autres</td><td>Dès le premier jour</td><td>Le rajouter ensuite oblige à presque tout reprendre</td></tr>\n<tr><td>Payer, se désabonner</td><td>Dès le premier jour</td><td>C'est ce que le MVP doit prouver</td></tr>\n<tr><td>La tâche que vous vendez</td><td>Une seule</td><td>Deux tâches, et vous ne saurez pas laquelle a plu</td></tr>\n<tr><td>Import de fichiers, notifications</td><td>Plus tard</td><td>Quand plusieurs clients les réclament</td></tr>\n<tr><td>Des rôles dans l'équipe du client</td><td>Plus tard</td><td>Quand un client inscrit dix personnes</td></tr>\n<tr><td>Une application mobile</td><td>Plus tard</td><td>Quand ils s'en servent debout, sans ordinateur</td></tr>\n</tbody></table>\n<p>« Minimum » ne veut pas dire bâclé. Un paiement refusé, un compte supprimé, un mot de passe perdu : tout cela est essayé avant l'ouverture.</p>",
+      "html_en": "<h2 id=\"contenu\">Ce que contient le MVP, et ce qu'il laisse pour plus tard</h2>\n<p>Un inconnu s'inscrit, fait la tâche pour laquelle il est venu, puis paie. La première version s'arrête là. Chaque idée mise de côté garde sa place dans une liste, avec ce qui la fera construire.</p>\n<table><caption>La première version, fonction par fonction</caption><thead><tr><th>La fonction</th><th>Quand</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>S'inscrire et se connecter</td><td>Dès le premier jour</td><td>Sans compte, pas de client</td></tr>\n<tr><td>Un espace par client, fermé aux autres</td><td>Dès le premier jour</td><td>Le rajouter ensuite oblige à presque tout reprendre</td></tr>\n<tr><td>Payer, se désabonner</td><td>Dès le premier jour</td><td>C'est ce que le MVP doit prouver</td></tr>\n<tr><td>La tâche que vous vendez</td><td>Une seule</td><td>Deux tâches, et vous ne saurez pas laquelle a plu</td></tr>\n<tr><td>Import de fichiers, notifications</td><td>Plus tard</td><td>Quand plusieurs clients les réclament</td></tr>\n<tr><td>Des rôles dans l'équipe du client</td><td>Plus tard</td><td>Quand un client inscrit dix personnes</td></tr>\n<tr><td>Une application mobile</td><td>Plus tard</td><td>Quand ils s'en servent debout, sans ordinateur</td></tr>\n</tbody></table>\n<p>« Minimum » ne veut pas dire bâclé. Un paiement refusé, un compte supprimé, un mot de passe perdu : tout cela est essayé avant l'ouverture.</p>"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/mvp-saas-etal-ouvert-paper.webp",
-          "alt_fr": "Un étal ouvert où des clients achètent déjà, devant une grande tour à peine commencée",
-          "alt_en": "An open stall where customers already buy, in front of a large tower barely begun",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Ce que contient la v0, et ce qu'elle laisse de côté</h2>\n<p>La v0 tient en un parcours : un visiteur s'inscrit, accomplit la tâche pour laquelle il vient, puis paie. Tout le reste attend une preuve d'usage : tableau d'administration étendu, notifications, import en masse, <a href=\"/services/application-mobile\">application mobile</a>, rôles supplémentaires. Chaque fonction écartée entre dans une liste, avec le critère qui déclenchera sa construction. Si l'outil ne doit servir qu'à votre équipe, ce n'est pas un MVP : voyez le <a href=\"/services/applications-internes\">logiciel sur mesure interne</a>.</p>\n<h2>Ce que nous posons dès le départ</h2>\n<p>Trois choses se rajoutent mal après coup : la séparation des comptes entre clients, l'authentification et le paiement. Nous les posons dès la première version. Le reste se choisit au cadrage : e-mails, connexions à vos outils par API ou MCP, une fonction IA là où elle porte la valeur du produit.</p>\n<h2>Avec quelle technologie</h2>\n<p><a href=\"/cas-clients/waimia-os\">Waimia OS</a>, projet interne du studio, tourne sur Next.js et PostgreSQL. Pour un client, nous choisissons la technique selon ce que son équipe, ou un futur développeur, saura reprendre.</p>\n<h2>Ce qu'un MVP ne garantit pas</h2>\n<p>Un produit vendable ne se vend pas tout seul. Il lui faut un canal pour trouver ses premiers clients, et c'est l'affaire du <a href=\"/services/systeme-acquisition\">système d'acquisition</a>. Le MVP donne l'objet à vendre et la mesure de ce qui se passe. Je déconseille de signer avec qui vous promet un chiffre d'affaires ou un nombre d'inscrits avant le premier client.</p>",
-      "html_en": "<h2>What the v0 contains, and what it leaves out</h2>\n<p>The v0 fits in one journey: a visitor signs up, does the task they came for, then pays. Everything else waits for proof of use: extended admin panel, notifications, bulk import, <a href=\"/services/application-mobile\">mobile app</a>, extra roles. They go on a list, with the criterion that triggers building each one.</p>\n<h2>What goes in from the start</h2>\n<p>Three things cannot be added cleanly afterwards: separation of accounts between customers, authentication and payment. They go in with the first version. The rest is chosen during scoping: emails, connections to your tools through API or MCP, an AI feature where it carries the value of the product.</p>\n<h2>With which technology</h2>\n<p><a href=\"/cas-clients/waimia-os\">Waimia OS</a>, an internal studio project, runs on Next.js and PostgreSQL. For a client, the stack is chosen according to what their team, or a future developer, can take over.</p>\n<h2>What an MVP does not guarantee</h2>\n<p>A sellable product does not sell itself. It needs a channel to find its first customers, which is an acquisition matter: see the <a href=\"/services/systeme-acquisition\">acquisition system</a>. The MVP provides the thing to sell and the measurement of what happens. It promises neither revenue nor a number of sign-ups.</p>"
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"poc-ou-mvp\">POC, prototype ou MVP : le plus petit essai qui lève votre doute</h2>\n<table><caption>Quel essai financer, selon ce qui vous empêche de décider</caption><thead><tr><th>Votre doute</th><th>L'essai</th><th>Ce qu'il coûte</th></tr></thead><tbody>\n<tr><td>« Est-ce faisable ? »</td><td>Un POC, ou preuve de concept : un seul point difficile, sur vos données</td><td>{{prix.sprint}} € HT, un cadrage de 10 heures</td></tr>\n<tr><td>« Mes clients comprendront-ils ? »</td><td>Un prototype à essayer, avec Lovable ou sur papier</td><td>Souvent quelques soirées à vous</td></tr>\n<tr><td>« Est-ce qu'ils paieront ? »</td><td>Un MVP, avec de vrais inscrits</td><td>{{prix.web.app.mvp}} € HT, prix fixe</td></tr>\n<tr><td>« Mon équipe s'en servira-t-elle ? »</td><td>Un premier module d'<a href=\"/services/applications-internes\">application métier</a>, sans vente</td><td>Dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Eric Ries, qui a fait connaître le mot, décrit le MVP comme la version qui en apprend le plus sur vos clients avec le moins d'effort (<a href=\"https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html\" rel=\"noopener noreferrer\" target=\"_blank\">article du 3 août 2009</a>).</p>\n<p>Deux erreurs coûtent cher. Payer un MVP pour savoir si une idée est faisable : un POC le dit pour bien moins. Et mettre un POC entre les mains de vos clients : il emporte tous ses raccourcis avec lui.</p>",
+      "html_en": "<h2 id=\"poc-ou-mvp\">POC, prototype ou MVP : le plus petit essai qui lève votre doute</h2>\n<table><caption>Quel essai financer, selon ce qui vous empêche de décider</caption><thead><tr><th>Votre doute</th><th>L'essai</th><th>Ce qu'il coûte</th></tr></thead><tbody>\n<tr><td>« Est-ce faisable ? »</td><td>Un POC, ou preuve de concept : un seul point difficile, sur vos données</td><td>{{prix.sprint}} € HT, un cadrage de 10 heures</td></tr>\n<tr><td>« Mes clients comprendront-ils ? »</td><td>Un prototype à essayer, avec Lovable ou sur papier</td><td>Souvent quelques soirées à vous</td></tr>\n<tr><td>« Est-ce qu'ils paieront ? »</td><td>Un MVP, avec de vrais inscrits</td><td>{{prix.web.app.mvp}} € HT, prix fixe</td></tr>\n<tr><td>« Mon équipe s'en servira-t-elle ? »</td><td>Un premier module d'<a href=\"/services/applications-internes\">application métier</a>, sans vente</td><td>Dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Eric Ries, qui a fait connaître le mot, décrit le MVP comme la version qui en apprend le plus sur vos clients avec le moins d'effort (<a href=\"https://www.startuplessonslearned.com/2009/08/minimum-viable-product-guide.html\" rel=\"noopener noreferrer\" target=\"_blank\">article du 3 août 2009</a>).</p>\n<p>Deux erreurs coûtent cher. Payer un MVP pour savoir si une idée est faisable : un POC le dit pour bien moins. Et mettre un POC entre les mains de vos clients : il emporte tous ses raccourcis avec lui.</p>"
     },
     {
-      "type": "method-stepline",
+      "type": "editorial-prose",
       "background": "paper-3",
-      "kicker_fr": "§ Méthode",
-      "kicker_en": "§ Method",
-      "h2_fr": "De l'idée au produit qui encaisse",
-      "h2_en": "From idea to a product that takes payment",
-      "lede_fr": "Six étapes, dans cet ordre. Le cadrage fixe le périmètre avant la première ligne de code ; ensuite nous construisons, mettons en ligne et mesurons.",
-      "lede_en": "Six steps, in this order. Scoping fixes the scope before the first line of code; then we build, go live and measure.",
-      "steps": [
-        {
-          "title_fr": "Audit gratuit",
-          "title_en": "Free audit",
-          "sub_fr": "L'idée, le premier client, ce qui existe déjà",
-          "sub_en": "45 minutes: the idea, the first customer, what already exists"
-        },
-        {
-          "title_fr": "Cadrage",
-          "title_en": "Scoping",
-          "sub_fr": "Parcours, périmètre, modèle de données",
-          "sub_en": "Journey, scope, data model"
-        },
-        {
-          "title_fr": "Construction de la v0",
-          "title_en": "Building the v0",
-          "sub_fr": "Inscription, comptes, paiement et le parcours qui vend",
-          "sub_en": "Sign-up, accounts, payment and the journey that sells"
-        },
-        {
-          "title_fr": "Mise en ligne",
-          "title_en": "Going live",
-          "sub_fr": "Production, sauvegardes, mesure d'usage branchée",
-          "sub_en": "Production, backups, usage measurement wired in"
-        },
-        {
-          "title_fr": "Itérations",
-          "title_en": "Iterations",
-          "sub_fr": "En abonnement, au rythme de l'usage mesuré",
-          "sub_en": "By subscription, paced by measured usage"
-        },
-        {
-          "title_fr": "Passation",
-          "title_en": "Handover",
-          "sub_fr": "Code, accès et documentation remis",
-          "sub_en": "Code, access and documentation handed over"
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper",
-      "kicker_fr": "§ Livrables",
-      "kicker_en": "§ Deliverables",
-      "title_fr": "Ce que vous récupérez",
-      "title_en": "What you get",
-      "lead_fr": "Un autre développeur peut reprendre le produit sans repartir de zéro.",
-      "lead_en": "Another developer can take the product over without starting from scratch.",
-      "items": [
-        {
-          "title_fr": "Le cadrage du produit",
-          "title_en": "The product scoping",
-          "body_fr": "Le parcours vendable, le premier client visé, la liste de ce qui est écarté de la v0 et le périmètre arrêté.",
-          "body_en": "The sellable journey, the first target customer, the list of what is left out of the v0 and the agreed scope.",
-          "format_fr": "SPEC",
-          "format_en": "SPEC"
-        },
-        {
-          "title_fr": "Le produit en production",
-          "title_en": "The product in production",
-          "body_fr": "L'application en ligne : inscription, authentification, comptes cloisonnés et paiement.",
-          "body_en": "The application online: sign-up, authentication, separate accounts and payment.",
-          "format_fr": "CODE + LIVE",
-          "format_en": "CODE + LIVE"
-        },
-        {
-          "title_fr": "Inscription, accès et paiement",
-          "title_en": "Sign-up, access and payment",
-          "body_fr": "Le tunnel d'inscription, les droits par compte et le paiement Stripe, avec les cas limites testés : paiement refusé, compte supprimé.",
-          "body_en": "The sign-up funnel, per-account rights and Stripe payment, with edge cases tested: declined payment, deleted account.",
-          "format_fr": "STRIPE",
-          "format_en": "STRIPE"
-        },
-        {
-          "title_fr": "La mesure d'usage",
-          "title_en": "Usage measurement",
-          "body_fr": "Inscriptions, activation, usage et paiements suivis dès le premier utilisateur, pour décider sur des chiffres.",
-          "body_en": "Sign-ups, activation, usage and payments tracked from the first user, so decisions rest on figures.",
-          "format_fr": "TABLEAU",
-          "format_en": "DASHBOARD"
-        },
-        {
-          "title_fr": "La sécurité de base",
-          "title_en": "Baseline security",
-          "body_fr": "Authentification, contrôle d'accès par compte, journal et sauvegardes.",
-          "body_en": "Authentication, per-account access control, log and backups.",
-          "format_fr": "SÉCURITÉ",
-          "format_en": "SECURITY"
-        },
-        {
-          "title_fr": "Code, base et hébergement",
-          "title_en": "Code, database and hosting",
-          "body_fr": "Le code et sa documentation de reprise vous sont remis. Le produit et sa base tournent sur nos comptes, ou sur les vôtres si vous le demandez.",
-          "body_en": "The code and its handover documentation are delivered to you. The product and its database run on our accounts, or on yours if you ask.",
-          "format_fr": "CODE",
-          "format_en": "CODE"
-        }
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/mvp-saas-portillon-paper.webp",
-          "alt_fr": "Une file de personnes devant un portillon : une carte ouvre l'accès à une grande halle",
-          "alt_en": "A queue of people at a turnstile: a card opens the way into a large hall",
-          "side": "left"
-        }
-      ],
-      "html_fr": "<h2>MVP SaaS, outil interne ou portail : choisir la bonne forme</h2>\n<p>Un MVP SaaS se vend à un marché. Si l'outil sert votre équipe et que personne ne le paie, c'est un <a href=\"/services/applications-internes\">logiciel sur mesure interne</a>, ou un <a href=\"/services/back-office-sur-mesure\">back-office sur mesure</a> quand il remplace des tableurs. Si vos clients existants doivent suivre leurs dossiers ou récupérer leurs documents, c'est un <a href=\"/services/portail-client\">portail client</a>. Pour un logiciel plus large qu'un produit, voyez notre <a href=\"/services/developpement-sur-mesure\">développement de logiciel sur mesure</a>.</p>\n<h2>Développer ou acheter</h2>\n<p>Je déconseille de construire ce qu'un logiciel du marché fait déjà. Notre article <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter son outil interne</a> détaille la grille de décision, et elle vaut aussi pour un produit : si votre différence n'est pas dans le logiciel, n'en construisez pas.</p>\n<h2>Autour du produit</h2>\n<p>Les relances, la facturation ou l'envoi des e-mails d'activation relèvent des <a href=\"/services/automatisations\">automatisations</a>. Une tâche qui demande du jugement dans le produit relève des agents IA.</p>",
-      "html_en": "<h2>SaaS MVP, internal tool or portal: choosing the right form</h2>\n<p>A SaaS MVP is sold to a market. If the tool serves your team and nobody pays for it, it is <a href=\"/services/applications-internes\">bespoke internal software</a>, or a <a href=\"/services/back-office-sur-mesure\">bespoke back office</a> when it replaces spreadsheets. If your existing customers need to follow their cases or retrieve their documents, it is a <a href=\"/services/portail-client\">client portal</a>. For software beyond a product, see our <a href=\"/services/developpement-sur-mesure\">custom software development</a>.</p>\n<h2>Build or buy</h2>\n<p>Before building, check that off-the-shelf software does not already do the job. The decision grid is detailed in <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy your internal tool</a>. It applies to a product too: if your difference is not in the software, do not build it.</p>\n<h2>Around the product</h2>\n<p>Follow-ups, invoicing or activation emails are handled by <a href=\"/services/automatisations\">automations</a>. A task that needs judgement inside the product belongs to AI agents.</p>"
-    },
-    {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Ne faites pas développer de MVP SaaS si",
-      "heading_en": "Do not commission a SaaS MVP if",
-      "items": [
-        {
-          "label_fr": "Vous n'avez parlé à aucun client potentiel : commencez par là, un produit ne remplace pas une conversation.",
-          "label_en": "You have not spoken to a single potential customer: start there, a product is no substitute for a conversation."
-        },
-        {
-          "label_fr": "Un outil du marché ou un site avec abonnement couvre déjà le besoin, sans contournement.",
-          "label_en": "An off-the-shelf tool or a site with subscriptions already covers the need, without workarounds."
-        },
-        {
-          "label_fr": "Vous attendez un produit complet dès la première version : ce n'est plus un MVP.",
-          "label_en": "You expect a complete product from the first version: that is no longer an MVP."
-        },
-        {
-          "label_fr": "Personne ne peut décider du périmètre et consacrer du temps aux tests.",
-          "label_en": "Nobody can decide the scope and give time to testing."
-        },
-        {
-          "label_fr": "L'outil ne servirait que votre équipe et personne ne le paierait : c'est une application interne.",
-          "label_en": "The tool would only serve your team and nobody would pay for it: that is an internal application."
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "reveal_mode": "cursor",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Réalisations · trois projets proches d'un produit à abonnement",
-      "spec_en": "Work · data taken from the published pages, none is a commercial SaaS",
-      "h2_fr": "Un abonnement payant, des prototypes, un produit en construction",
-      "h2_en": "A paid subscription, prototypes, a product under construction",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · État",
-      "sector_label_en": "Sector · Status",
-      "impact_label_fr": "Ce que dit la fiche",
-      "impact_label_en": "What the page says",
-      "cases": [
-        {
-          "ref": "cases/les-carnets-de-montpellier"
-        },
-        {
-          "ref": "cases/prototypes-internes"
-        },
-        {
-          "ref": "cases/waimia-os"
-        }
-      ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"lovable\">Reprendre un prototype Lovable : gardez l'idée, faites relire les accès</h2>\n<p>Lovable, Bolt et leurs voisins écrivent une application à partir de votre description. Pour montrer une idée ou équiper trois collègues, restez-y : je ne vous vendrai pas un développement à la place. Comptez 25 $ par mois pour Lovable Pro et 50 $ pour Business, avec 100 crédits, ou 250 $ et 500 $ à l'année (<a href=\"https://docs.lovable.dev/introduction/subscription-plans\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de l'éditeur</a>, décembre 2026).</p>\n<p>Faites-le reprendre au premier de ces six signes :</p>\n<ul><li>Il garde les données de vraies personnes.</li><li>Deux clients ont un compte, avec des droits différents.</li><li>Quelqu'un paie dedans.</li><li>Il est branché à votre facturation ou à votre fichier clients.</li><li>Vous êtes plusieurs à le modifier.</li><li>Perdre sa base de données serait grave.</li></ul>\n<h3>Ce qui casse en premier</h3>\n<p>Les règles d'accès, celles qui empêchent un client de lire les données d'un autre. Lovable l'écrit lui-même : mal réglées, elles sont une cause courante de fuite, et une application sensible mérite la relecture d'un professionnel (<a href=\"https://docs.lovable.dev/features/security\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de sécurité</a>).</p>\n<h3>Ce que fait une agence Lovable</h3>\n<p>Nous relisons le code, la base et les accès. Nous corrigeons, puis nous essayons avec deux comptes, l'un cherchant à ouvrir les données de l'autre. Ce qui ne tient pas se réécrit. Vous recevez la liste : gardé, corrigé, refait.</p>\n<h3>Ce qui sort, et ce qui résiste</h3>\n<p>Le code se copie vers GitHub, où les développeurs rangent le leur, sur toutes les offres. La base intégrée demande plus de soin : elle s'exporte, puis se réinstalle ailleurs, avec les comptes et les fichiers (<a href=\"https://docs.lovable.dev/features/cloud\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de Lovable</a>). Décidez où elle vivra avant le premier client.</p>\n<h3>Ce que coûte la reprise</h3>\n<p>Un logiciel que vous vendez : le prix du MVP. Un outil pour votre équipe ou un espace client : dès {{prix.pilote}} € HT, sur devis. Un site : le prix de nos autres sites. L'abonnement à Lovable reste à votre nom.</p>",
+      "html_en": "<h2 id=\"lovable\">Reprendre un prototype Lovable : gardez l'idée, faites relire les accès</h2>\n<p>Lovable, Bolt et leurs voisins écrivent une application à partir de votre description. Pour montrer une idée ou équiper trois collègues, restez-y : je ne vous vendrai pas un développement à la place. Comptez 25 $ par mois pour Lovable Pro et 50 $ pour Business, avec 100 crédits, ou 250 $ et 500 $ à l'année (<a href=\"https://docs.lovable.dev/introduction/subscription-plans\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de l'éditeur</a>, décembre 2026).</p>\n<p>Faites-le reprendre au premier de ces six signes :</p>\n<ul><li>Il garde les données de vraies personnes.</li><li>Deux clients ont un compte, avec des droits différents.</li><li>Quelqu'un paie dedans.</li><li>Il est branché à votre facturation ou à votre fichier clients.</li><li>Vous êtes plusieurs à le modifier.</li><li>Perdre sa base de données serait grave.</li></ul>\n<h3>Ce qui casse en premier</h3>\n<p>Les règles d'accès, celles qui empêchent un client de lire les données d'un autre. Lovable l'écrit lui-même : mal réglées, elles sont une cause courante de fuite, et une application sensible mérite la relecture d'un professionnel (<a href=\"https://docs.lovable.dev/features/security\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de sécurité</a>).</p>\n<h3>Ce que fait une agence Lovable</h3>\n<p>Nous relisons le code, la base et les accès. Nous corrigeons, puis nous essayons avec deux comptes, l'un cherchant à ouvrir les données de l'autre. Ce qui ne tient pas se réécrit. Vous recevez la liste : gardé, corrigé, refait.</p>\n<h3>Ce qui sort, et ce qui résiste</h3>\n<p>Le code se copie vers GitHub, où les développeurs rangent le leur, sur toutes les offres. La base intégrée demande plus de soin : elle s'exporte, puis se réinstalle ailleurs, avec les comptes et les fichiers (<a href=\"https://docs.lovable.dev/features/cloud\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de Lovable</a>). Décidez où elle vivra avant le premier client.</p>\n<h3>Ce que coûte la reprise</h3>\n<p>Un logiciel que vous vendez : le prix du MVP. Un outil pour votre équipe ou un espace client : dès {{prix.pilote}} € HT, sur devis. Un site : le prix de nos autres sites. L'abonnement à Lovable reste à votre nom.</p>"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ La gamme",
+      "anchor": "prix",
+      "kicker_fr": "Prix",
       "kicker_en": "§ The range",
-      "h2_fr": "Combien coûte un MVP SaaS",
+      "h2_fr": "Un MVP SaaS coûte {{prix.web.app.mvp}} € HT, un prix fixe et sans devis",
       "h2_en": "How much does a SaaS MVP cost",
-      "lede_fr": "Le MVP web ou SaaS a un prix fixe, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours de la v0. L'application mobile se chiffre sur devis. Ensuite, le produit peut se construire et s'exploiter en abonnement.",
+      "lede_fr": "L'audit gratuit sert à choisir la fonction à construire. Vous signez ensuite un bon de commande qui la décrit, avec le délai. Nos autres offres à <a href=\"/tarifs/marketing-digital\">prix fixe</a>, sites compris, sont sur une page à part.",
       "lede_en": "The web or SaaS MVP has a fixed price, with no quote: the free 45-minute audit by video call is enough to choose the v0 journey. The mobile app is priced on quote. After that, the product can be built and run by subscription.",
       "tiers": [
         {
-          "name_fr": "MVP web ou SaaS",
+          "name_fr": "Le MVP",
           "name_en": "Web or SaaS MVP",
           "price": "{{prix.web.app.mvp}} €",
           "period_fr": "prix fixe · HT",
           "period_en": "fixed price · excl. VAT",
           "features_fr": [
-            "Un parcours vendable, celui qui suffit à vendre",
-            "Inscription, authentification et paiement en ligne",
-            "Comptes séparés, mesure d'usage dès le premier utilisateur",
-            "Code documenté et remis, que vous pouvez confier à quelqu'un d'autre"
+            "La tâche que vous vendez, de l'inscription au paiement",
+            "Un espace par client, fermé aux autres",
+            "Le nombre d'inscrits, de retours et de paiements, dès le premier jour",
+            "Le code et sa documentation, remis"
           ],
           "features_en": [
             "One sellable journey, the one that is enough to sell",
@@ -446,7 +225,7 @@
             "Documented code handed over, which you can give to someone else"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
+            "label_fr": "Réserver l'audit gratuit",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "primary"
@@ -460,9 +239,9 @@
           "period_fr": "à partir de, sur devis · HT",
           "period_en": "from, on quote · excl. VAT",
           "features_fr": [
-            "Application iOS et Android",
-            "Le parcours vendable de la v0, sur mobile",
-            "Code remis, modifiable et transférable"
+            "Sur iPhone et Android",
+            "Reliée aux mêmes comptes que votre logiciel",
+            "Utile quand le téléphone est le seul outil sous la main"
           ],
           "features_en": [
             "iOS and Android app",
@@ -470,22 +249,23 @@
             "Code handed over, editable and transferable"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
+            "label_fr": "Parler de mon application",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=mvp-saas&intent=mobile",
             "variant": "ghost"
-          }
+          },
+          "featured": false
         },
         {
           "name_fr": "SaaS Build",
           "name_en": "SaaS Build",
           "price": "{{prix.web.saas.build}} €",
-          "period_fr": "par mois · HT, 6 mois minimum",
+          "period_fr": "par mois · HT, 6 mois minimum",
           "period_en": "per month · excl. VAT, 6 months minimum",
           "features_fr": [
-            "Le produit construit en abonnement",
-            "Les fonctions s'ajoutent quand l'usage mesuré les justifie",
-            "Code remis, modifiable et transférable"
+            "Le produit se construit mois après mois",
+            "Une fonction s'ajoute quand vos clients la demandent",
+            "Le code vous est remis de la même façon"
           ],
           "features_en": [
             "The product built by subscription",
@@ -493,11 +273,12 @@
             "Code handed over, editable and transferable"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
+            "label_fr": "Construire par abonnement",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=mvp-saas&intent=build",
             "variant": "ghost"
-          }
+          },
+          "featured": false
         },
         {
           "name_fr": "SaaS Manage",
@@ -506,78 +287,179 @@
           "period_fr": "par mois · HT",
           "period_en": "per month · excl. VAT",
           "features_fr": [
-            "Le produit exploité en abonnement, une fois construit",
-            "Comptes ouverts à votre nom si vous le demandez : aucune captivité"
+            "Le produit est lancé, nous le faisons tourner",
+            "Comptes chez nous ou à votre nom"
           ],
           "features_en": [
             "The product run by subscription, once built",
             "Accounts opened in your name if you ask: no lock-in"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
+            "label_fr": "Confier l'exploitation",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=mvp-saas&intent=manage",
             "variant": "ghost"
-          }
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "Le périmètre de la v0 se fixe au cadrage, et vous validez avant que nous construisions. Après la v0, les évolutions passent par l'abonnement SaaS ou par le développement en abonnement : Standard à {{prix.web.dev.standard}} € HT par mois, Pro à {{prix.web.dev.pro}} € HT (deux chantiers en parallèle, applications mobile et SaaS). Pas d'abonnement caché : le code vous est remis.",
+      "footnote_fr": "Le MVP se paie en deux fois : la moitié à la commande, l'autre moitié à la livraison. Vous voulez seulement qu'il reste en ligne et à jour ? L'entretien commence à {{prix.maintenance.p1}} € HT par mois, dont {{prix.hebergement}} € d'hébergement.",
       "footnote_en": "The v0 scope is set at scoping and you approve before anything is built. After the v0, changes go through the SaaS subscription or the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, Pro at €{{prix.web.dev.pro.en}} (two projects in parallel, mobile apps and SaaS). No hidden subscription: the code is handed over to you."
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "apps"
+      "type": "method-stepline",
+      "background": "paper-3",
+      "anchor": "etapes",
+      "kicker_fr": "Le déroulé",
+      "kicker_en": "§ Method",
+      "h2_fr": "De l'idée au premier client qui paie, en cinq étapes",
+      "h2_en": "From idea to a product that takes payment",
+      "lede_fr": "Vous essayez chaque écran avant vos clients. Ce qui allonge un projet, c'est rarement le code : c'est l'attente d'une décision.",
+      "lede_en": "Six steps, in this order. Scoping fixes the scope before the first line of code; then we build, go live and measure.",
+      "steps": [
+        {
+          "title_fr": "Audit gratuit",
+          "title_en": "Free audit",
+          "sub_fr": "L'idée, le prototype, le premier client à convaincre",
+          "sub_en": "45 minutes: the idea, the first customer, what already exists"
+        },
+        {
+          "title_fr": "Bon de commande",
+          "title_en": "Scoping",
+          "sub_fr": "La fonction choisie, ce qui attendra, le délai",
+          "sub_en": "Journey, scope, data model"
+        },
+        {
+          "title_fr": "Construction",
+          "title_en": "Building the v0",
+          "sub_fr": "Vous essayez, vous corrigez, écran par écran",
+          "sub_en": "Sign-up, accounts, payment and the journey that sells"
+        },
+        {
+          "title_fr": "Mise en production",
+          "title_en": "Going live",
+          "sub_fr": "Vrais comptes, vrais paiements, sauvegardes en place",
+          "sub_en": "Production, backups, usage measurement wired in"
+        },
+        {
+          "title_fr": "Remise du code",
+          "title_en": "Iterations",
+          "sub_fr": "Avec de quoi le confier à un autre développeur",
+          "sub_en": "By subscription, paced by measured usage"
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"technologie\">La technologie se choisit pour celui qui prendra la suite</h2>\n<p>Par défaut, Next.js pour les écrans et PostgreSQL pour les données : beaucoup de développeurs les connaissent, et vous n'êtes pas lié à nous. <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, le logiciel que nous construisons pour nous-mêmes, repose dessus. Le paiement passe en général par Stripe.</p>\n<p>L'intelligence artificielle accélère l'écriture du code. Les accès, les sauvegardes et les cas limites restent décidés et essayés par Simon. En développement logiciel, c'est ce travail-là qui se paie.</p>\n<h2 id=\"garantie\">Un MVP vous dit si l'on paie ; il ne trouve pas les clients à votre place</h2>\n<p>Combien s'inscrivent, combien reviennent, combien sortent leur carte : vous le lisez dès la première semaine. Mais il faut quelqu'un pour en parler, écrire, appeler. Méfiez-vous de qui vous promet un nombre d'inscrits avant le premier client.</p>",
+      "html_en": "<h2 id=\"technologie\">La technologie se choisit pour celui qui prendra la suite</h2>\n<p>Par défaut, Next.js pour les écrans et PostgreSQL pour les données : beaucoup de développeurs les connaissent, et vous n'êtes pas lié à nous. <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, le logiciel que nous construisons pour nous-mêmes, repose dessus. Le paiement passe en général par Stripe.</p>\n<p>L'intelligence artificielle accélère l'écriture du code. Les accès, les sauvegardes et les cas limites restent décidés et essayés par Simon. En développement logiciel, c'est ce travail-là qui se paie.</p>\n<h2 id=\"garantie\">Un MVP vous dit si l'on paie ; il ne trouve pas les clients à votre place</h2>\n<p>Combien s'inscrivent, combien reviennent, combien sortent leur carte : vous le lisez dès la première semaine. Mais il faut quelqu'un pour en parler, écrire, appeler. Méfiez-vous de qui vous promet un nombre d'inscrits avant le premier client.</p>"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper-2",
+      "anchor": "quand-attendre",
+      "kicker_fr": "Développer, ou attendre",
+      "kicker_en": "§ When not to do it",
+      "heading_fr": "Ne commandez pas de logiciel SaaS sur mesure dans ces cinq cas",
+      "heading_en": "Do not commission a SaaS MVP if",
+      "items": [
+        {
+          "label_fr": "Vous n'avez parlé à aucun client : cinq conversations vous en apprendront plus que cinq écrans.",
+          "label_en": "You have not spoken to a single potential customer: start there, a product is no substitute for a conversation."
+        },
+        {
+          "label_fr": "Un logiciel du marché, ou un site avec abonnement, fait déjà le travail.",
+          "label_en": "An off-the-shelf tool or a site with subscriptions already covers the need, without workarounds."
+        },
+        {
+          "label_fr": "Ce qui vous distingue n'est pas dans le logiciel. Achetez-le, et gardez votre budget pour le reste.",
+          "label_en": "You expect a complete product from the first version: that is no longer an MVP."
+        },
+        {
+          "label_fr": "Vous voulez tout, dès la première version.",
+          "label_en": "Nobody can decide the scope and give time to testing."
+        },
+        {
+          "label_fr": "Vous êtes déjà <a href=\"/secteurs/startup-logiciel\">éditeur de logiciel</a> et vous cherchez où mettre l'IA dans votre produit : c'est une autre question, et une autre page.",
+          "label_en": "The tool would only serve your team and nobody would pay for it: that is an internal application."
+        }
+      ]
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "fig_num": "Fig. 05",
+      "case_label_fr": "CAS",
+      "case_label_en": "CAS",
+      "sector_label_fr": "Secteur · État",
+      "sector_label_en": "Secteur · État",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "Ce que dit la fiche",
+      "all_href": "/cas-clients",
+      "anchor": "realisations",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Réalisations",
+      "h2_fr": "Un abonnement qui a vendu, un outil construit sur Lovable",
+      "h2_en": "Un abonnement qui a vendu, un outil construit sur Lovable",
+      "spec_fr": "Les Carnets de Montpellier ont eu leur abonnement à trois niveaux et 60 membres payants. L'auteur a ensuite préféré tout ouvrir, et nous avons coupé la vente. Inbound Value travaille sur Lovable : nous avons construit son outil dans son espace, sans l'obliger à en changer.",
+      "spec_en": "Les Carnets de Montpellier ont eu leur abonnement à trois niveaux et 60 membres payants. L'auteur a ensuite préféré tout ouvrir, et nous avons coupé la vente. Inbound Value travaille sur Lovable : nous avons construit son outil dans son espace, sans l'obliger à en changer.",
+      "cases": [
+        {
+          "ref": "cases/les-carnets-de-montpellier"
+        },
+        {
+          "ref": "cases/inbound-value"
+        }
+      ],
+      "all_label_fr": "Voir toutes les réalisations",
+      "all_label_en": "Voir toutes les réalisations"
     },
     {
       "type": "faq-accordion",
-      "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Développement de MVP SaaS : vos questions",
-      "h2_en": "SaaS MVP development: your questions",
+      "background": "paper",
+      "anchor": "questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Mobile, délai, code, hébergement : vos autres questions",
+      "h2_en": "Mobile, délai, code, hébergement : vos autres questions",
       "items": [
         {
-          "q_fr": "C'est quoi un MVP SaaS ?",
-          "q_en": "What is a SaaS MVP?",
-          "a_fr": "La première version d'un logiciel vendu par abonnement, réduite à ce qu'un client peut utiliser et payer : inscription, comptes séparés par client, paiement et un parcours qui apporte de la valeur. Elle sert à apprendre du marché, et chaque fonction s'ajoute quand l'usage mesuré la justifie.",
-          "a_en": "The first version of software sold by subscription: the minimum a customer can use and pay for. It includes sign-up, accounts kept separate per customer, a payment and a single journey that delivers value. You use it to learn from the market, then add a feature when measured usage justifies it."
+          "q_fr": "Comment créer une application mobile, et combien coûte-t-elle ?",
+          "q_en": "Comment créer une application mobile, et combien coûte-t-elle ?",
+          "a_fr": "Vérifiez d'abord qu'il vous en faut une : un logiciel en ligne s'ouvre déjà sur un téléphone. Elle devient utile sans réseau, pour lire une puce, ou pour être trouvée dans l'App Store. Nous la développons pour iPhone et Android dès {{prix.web.app.mobile}} € HT, sur devis : voyez la page <a href=\"/services/application-mobile\">application mobile</a>.",
+          "a_en": "Vérifiez d'abord qu'il vous en faut une : un logiciel en ligne s'ouvre déjà sur un téléphone. Elle devient utile sans réseau, pour lire une puce, ou pour être trouvée dans l'App Store. Nous la développons pour iPhone et Android dès {{prix.web.app.mobile}} € HT, sur devis : voyez la page <a href=\"/services/application-mobile\">application mobile</a>."
         },
         {
-          "q_fr": "Combien coûte un MVP SaaS ?",
-          "q_en": "How much does a SaaS MVP cost?",
-          "a_fr": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, sur devis. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois.",
-          "a_en": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, on quote. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
+          "q_fr": "Combien de temps avant la première version ?",
+          "q_en": "Combien de temps avant la première version ?",
+          "a_fr": "Le délai est écrit dans le bon de commande, une fois la fonction choisie. Nous n'en annonçons pas avant : il dépend de ce que vous retirez de la liste, et de la vitesse à laquelle vous tranchez.",
+          "a_en": "Le délai est écrit dans le bon de commande, une fois la fonction choisie. Nous n'en annonçons pas avant : il dépend de ce que vous retirez de la liste, et de la vitesse à laquelle vous tranchez."
         },
         {
-          "q_fr": "Quelle différence entre un MVP SaaS et un outil interne ?",
-          "q_en": "What is the difference between a SaaS MVP and an internal tool?",
-          "a_fr": "Un outil interne sert votre équipe : il porte votre process et personne ne le paie. Un MVP SaaS s'adresse à un marché : des clients s'inscrivent, l'utilisent et le paient. Il faut alors des comptes séparés, un paiement et un tunnel d'inscription. Un outil réservé à votre équipe relève d'une application interne sur mesure.",
-          "a_en": "An internal tool serves your team: it carries your process and nobody pays for it. A SaaS MVP is aimed at a market: customers sign up, use it and pay for it. That calls for separate accounts, a payment and a sign-up funnel. A tool reserved for your team is a bespoke internal application."
+          "q_fr": "Peut-on reprendre un projet fait avec Bolt, Replit ou un autre outil ?",
+          "q_en": "Peut-on reprendre un projet fait avec Bolt, Replit ou un autre outil ?",
+          "a_fr": "Oui. L'outil change, pas les questions : qui peut lire quoi, où vivent les données, que se passe-t-il quand un paiement échoue. Pendant l'audit, ouvrez le projet avec nous : nous commençons par ces trois points.",
+          "a_en": "Oui. L'outil change, pas les questions : qui peut lire quoi, où vivent les données, que se passe-t-il quand un paiement échoue. Pendant l'audit, ouvrez le projet avec nous : nous commençons par ces trois points."
         },
         {
-          "q_fr": "Combien de temps faut-il pour sortir une v0 ?",
-          "q_en": "How long does it take to ship a v0?",
-          "a_fr": "Le délai est écrit dans votre devis, une fois le parcours à construire arrêté ; nous n'en annonçons pas avant. Ensuite, il dépend surtout de la rapidité de vos décisions.",
-          "a_en": "It depends on the scope and on how available the decision-maker is. Once the journey to build is settled, the lead time is written in your quote. We do not announce one before."
+          "q_fr": "Le code d'une application Lovable est-il à vous ?",
+          "q_en": "Le code d'une application Lovable est-il à vous ?",
+          "a_fr": "Oui, écrit l'éditeur sur sa <a href=\"https://lovable.dev/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarifs</a>, sous réserve des droits sur les modèles d'IA. Ses conditions ajoutent que vous êtes seul responsable de la relecture de ce que l'IA a produit.",
+          "a_en": "Oui, écrit l'éditeur sur sa <a href=\"https://lovable.dev/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarifs</a>, sous réserve des droits sur les modèles d'IA. Ses conditions ajoutent que vous êtes seul responsable de la relecture de ce que l'IA a produit."
         },
         {
-          "q_fr": "L'IA accélère le développement : le produit reste-t-il solide ?",
-          "q_en": "AI speeds up development: does the product stay solid?",
-          "a_fr": "L'IA réduit le temps d'écriture du code, pas le temps de décision. L'architecture, les accès, les sauvegardes et les cas limites (paiement refusé, compte supprimé) restent conçus et testés par une personne. Un produit qu'on vend ne peut pas être fragile, même en version zéro.",
-          "a_en": "AI cuts the time spent writing code, not the time spent deciding. Architecture, access, backups and edge cases (declined payment, deleted account) are still designed and tested by a person. A product you sell cannot be fragile, even in version zero."
+          "q_fr": "Et le code que vous écrivez ?",
+          "q_en": "Et le code que vous écrivez ?",
+          "a_fr": "Il vous est remis après le paiement complet, avec sa documentation. Vous pouvez le modifier, embaucher un développeur ou changer de prestataire. Nos composants réutilisables restent les nôtres, et vous vous en servez avec le reste (article 9 de nos conditions de vente).",
+          "a_en": "Il vous est remis après le paiement complet, avec sa documentation. Vous pouvez le modifier, embaucher un développeur ou changer de prestataire. Nos composants réutilisables restent les nôtres, et vous vous en servez avec le reste (article 9 de nos conditions de vente)."
         },
         {
-          "q_fr": "Gérez-vous l'inscription, l'authentification et le paiement ?",
-          "q_en": "Do you handle sign-up, authentication and payment?",
-          "a_fr": "Oui. Un MVP SaaS a besoin d'un tunnel d'inscription, d'une authentification propre, de comptes cloisonnés et d'un paiement, souvent Stripe. On pose ces briques dès la première version pour que le produit puisse encaisser le jour où un client dit oui.",
-          "a_en": "Yes. A SaaS MVP needs a sign-up funnel, clean authentication, separate accounts and a payment, often Stripe. We lay these blocks in from the first version so the product can take payment the day a customer says yes."
-        },
-        {
-          "q_fr": "À qui appartient le code, et où est-il hébergé ?",
-          "q_en": "Who owns the code, and where is it hosted?",
-          "a_fr": "Le code vous est remis avec sa documentation : vous pouvez le modifier, recruter une équipe technique ou le confier à un autre prestataire sans repartir de zéro. Par défaut, le produit et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
-          "a_en": "The code is handed over with its documentation: you can change it, hire a technical team or give it to another provider without starting over. By default, the product and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
+          "q_fr": "Où le produit est-il hébergé ?",
+          "q_en": "Où le produit est-il hébergé ?",
+          "a_fr": "Sur nos comptes par défaut, en Europe si vous le demandez, ou sur des comptes à votre nom, au même prix. Dans les deux cas, nous en restons responsables.",
+          "a_en": "Sur nos comptes par défaut, en Europe si vous le demandez, ou sur des comptes à votre nom, au même prix. Dans les deux cas, nous en restons responsables."
         }
       ]
     },
@@ -588,23 +470,23 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Free AI audit",
-      "h2_fr": "Quel est le premier client que votre produit doit convaincre ?",
+      "h2_fr": "Quel est le premier client que votre logiciel doit convaincre ?",
       "h2_en": "Who is the first customer your product must convince?",
-      "subtitle_fr": "Nous regardons votre idée et ce qui existe déjà sur le marché, et nous vous disons si un MVP est la bonne étape ou s'il vaut mieux acheter un outil.",
+      "subtitle_fr": "Venez avec son nom, et avec le prototype s'il existe. Après 45 minutes de visio, vous recevez par écrit, sous trois jours ouvrés, ce qu'il faut construire, jeter, ou acheter tout fait.",
       "subtitle_en": "In 45 minutes, we look at your idea and what already exists on the market, and tell you whether an MVP is the right step or whether you should buy a tool instead.",
       "buttons": [
         {
-          "label_fr": "Réserver l'audit gratuit →",
+          "label_fr": "Réserver l'audit gratuit",
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
         },
         {
-          "label_fr": "Voir le logiciel sur mesure",
+          "label_fr": "Comment se passe l'audit",
           "label_en": "See bespoke software",
-          "href": "/services/applications-internes",
+          "href": "/audit-ia-pme#site-web-logiciel",
           "variant": "ghost"
         }
       ]

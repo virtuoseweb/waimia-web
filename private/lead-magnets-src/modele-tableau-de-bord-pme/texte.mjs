@@ -69,12 +69,12 @@ export default {
       {
         si: "Si la ligne « Ventes en cours » reste vide",
         alors: "Remettez d'abord en ordre votre CRM, le logiciel qui suit vos clients.",
-        lien: ["Configurer son CRM en 10 jours", "/blog/cabler-son-crm-en-10-jours"],
+        lien: ["Mettre son CRM en route", "/services/crm-scoring-routing"],
       },
       {
         si: "Si deux outils se contredisent, ou si vous n'avez jamais comparé",
         alors: "Désignez l'outil qui fait foi pour chaque chiffre.",
-        lien: ["Centraliser ses données", "/cas-usages/centraliser-donnees"],
+        lien: ["Centraliser ses données", "/services/donnees-reporting"],
       },
       {
         si: "Si personne ne relève un de ces chiffres",

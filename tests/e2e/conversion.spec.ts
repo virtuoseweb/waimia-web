@@ -198,8 +198,8 @@ for (const path of PAGES_A_BANDE) {
   });
 }
 const PAGES_VERS_OUTIL: Array<[string, string]> = [
-  ["/implantations/montpellier", "/ressources/diagnostics/maturite-ia"],
-  ["/services/crm-scoring-routing", "/ressources/outils/calculateur-roi-ia"],
+  ["/implantations/montpellier", "/ressources/outils/modele-cahier-des-charges-application-metier"],
+  ["/services/crm-scoring-routing", "/ressources/outils/checklist-systeme-commercial-automatise"],
 ];
 for (const [path, outil] of PAGES_VERS_OUTIL) {
   test(`appel vers l'outil : ${path}`, async ({ page }) => {
@@ -315,7 +315,7 @@ for (const [path, selector, errorSel] of FORMULAIRES_LEAD) {
 // Chaque page se charge en entier : le site d'où l'on vient suit le visiteur dans l'adresse du lien, puis en disparaît.
 test("provenance : posée dès qu'on vise un lien, lue par la page suivante, absente de son adresse", async ({ page }) => {
   await page.goto("/", { referer: "https://www.google.com/" });
-  const vise = "/services/automatisations";
+  const vise = "/services/systemes-operationnels-ia";
   const lien = page.locator(`main a[href*="${vise}"]`).first();
   await lien.scrollIntoViewIfNeeded();
   await lien.hover();

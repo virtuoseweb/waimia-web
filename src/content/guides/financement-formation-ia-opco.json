@@ -2,12 +2,12 @@
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Financer une formation IA en entreprise : guide OPCO",
   "title_en": "Funding AI training in a company: the OPCO guide",
-  "seoTitle_fr": "Financement d'une formation IA par l'OPCO : démarches 2026",
+  "seoTitle_fr": "Formation IA et OPCO : financement, CPF, démarches",
   "description_fr": "Financer une formation IA par votre OPCO : Qualiopi, demande à déposer avant la session, devis, convention, paiement après le 1er octobre 2026.",
   "description_en": "Funding AI training through your OPCO: Qualiopi, filing before the session starts, quote, agreement, and who pays the provider after 1 October 2026.",
   "slug": "financement-formation-ia-opco",
   "publishedAt": "2026-10-06T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "formation",
   "lead_magnet": "plan-montee-en-competence-ia-equipe",
   "cluster": "claude",
@@ -33,27 +33,37 @@
       "publishedAt": "2026-02-26"
     },
     {
-      "name": "France compétences, moteur de recherche pour identifier son OPCO",
-      "url": "https://www.francecompetences.fr/fiche/nouveau-systeme-de-collecte-des-contributions-formation-apprentissage-france-competences-lance-un-moteur-de-recherche-pour-identifier-son-opco/",
-      "type": "state",
-      "publishedAt": "2022-02-21"
-    },
-    {
-      "name": "France compétences, Comprendre la formation professionnelle et l'apprentissage (date non affichée, lue le 6 octobre 2026)",
+      "name": "France compétences, Comprendre la formation professionnelle et l'apprentissage",
       "url": "https://www.francecompetences.fr/comprendre-lecosysteme/la-formation-professionnelle/qui-fait-quoi/",
       "type": "state"
     },
     {
-      "name": "service-public.fr, How does your Opco support you in the evolution of your employees' skills?",
-      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18256?lang=en",
-      "type": "state",
-      "publishedAt": "2025-05-13"
+      "name": "France compétences, moteur de recherche « Quel est mon OPCO ? »",
+      "url": "https://quel-est-mon-opco.francecompetences.fr/",
+      "type": "state"
     },
     {
-      "name": "Constructys, Découvrez les modalités de participation financière 2026",
-      "url": "https://www.constructys.fr/decouvrez-les-modalites-de-participation-financiere-2026/",
+      "name": "Ministère du Travail, liste publique des organismes de formation (data.gouv.fr)",
+      "url": "https://www.data.gouv.fr/fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail/",
+      "type": "state"
+    },
+    {
+      "name": "Constructys, Découvrez les modalités de participation financière 2027",
+      "url": "https://www.constructys.fr/decouvrez-les-modalites-de-participation-financiere-2027/",
       "type": "enterprise",
-      "publishedAt": "2025-12-19"
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "name": "Opco EP, conditions générales de gestion et de contrôle",
+      "url": "https://www.opcoep.fr/ressources/centre-ressources/juridique/conditions-generales-gestion-controle-opcoep.pdf",
+      "type": "enterprise",
+      "publishedAt": "2026-11-19"
+    },
+    {
+      "name": "Opco EP, modalités de prise en charge des demandes de formation",
+      "url": "https://www.opcoep.fr/ressources/centre-ressources/fiche/Fiche-modalites-dossiers-formation-opcoep.pdf",
+      "type": "enterprise",
+      "publishedAt": "2025-03-19"
     },
     {
       "name": "OPCO Santé, conditions générales de gestion, hospitalisation privée, applicables au 1er janvier 2026",
@@ -68,14 +78,26 @@
       "publishedAt": "2026-10-01"
     },
     {
-      "name": "AKTO, Facturation électronique et réforme de la TVA des OPCO (mise à jour du 2 octobre 2026)",
+      "name": "AKTO, Facturation électronique et réforme de la TVA des OPCO (mise à jour du 26 novembre 2026)",
       "url": "https://www.akto.fr/facturation-electronique-tva/",
       "type": "enterprise",
       "publishedAt": "2026-06-24"
     },
     {
-      "name": "Ministère du Travail, Liste publique des organismes de formation (data.gouv.fr, lue le 6 octobre 2026)",
-      "url": "https://www.data.gouv.fr/fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail/",
+      "name": "Service-Public, Compte personnel de formation d'un salarié du secteur privé",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10705",
+      "type": "state",
+      "publishedAt": "2026-06-27"
+    },
+    {
+      "name": "Service-Public, CPF : la participation forfaitaire passe à 150 €",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17364?lang=fr",
+      "type": "state",
+      "publishedAt": "2026-04-02"
+    },
+    {
+      "name": "Pix, Explore IA, parcours public et gratuit pour les actifs",
+      "url": "https://pix.fr/intelligence-artificielle-actifs/",
       "type": "state"
     }
   ],
@@ -84,36 +106,32 @@
   },
   "faq_fr": [
     {
-      "q": "Une formation IA peut-elle être financée par un OPCO ?",
-      "a": "Oui, quand votre OPCO l'accepte, et rien n'est automatique : il décide selon ses critères, votre branche et la taille de l'entreprise, sur devis et programme. Une formation bâtie sur les tâches réelles de l'équipe se défend bien, parce que son programme dit ce que les salariés sauront faire ensuite."
-    },
-    {
       "q": "Comment savoir quel est mon OPCO ?",
-      "a": "Le moteur de recherche de France compétences le donne à partir de l'identifiant de votre convention collective (IDCC), ou de votre SIRET depuis le deuxième trimestre 2022. Sans convention collective, une recherche avancée passe par le département et l'activité principale."
+      "a": "Le moteur de recherche de France compétences le donne à partir de votre SIRET ou du code IDCC de votre convention collective. Sans convention collective, sa recherche avancée part du département et de l'activité principale."
     },
     {
-      "q": "Pourquoi l'organisme de formation doit-il être certifié Qualiopi ?",
-      "a": "Parce que, depuis le 1er janvier 2022, tout prestataire d'actions de compétences qui veut accéder à des fonds publics ou mutualisés doit l'être, ceux des OPCO compris, selon France compétences. Nos formations sont dispensées via Akigora, organisme certifié Qualiopi."
+      "q": "Faut-il déposer la demande avant le début de la formation ?",
+      "a": "Oui. Constructys (bâtiment et travaux publics) veut un dossier complet 15 jours calendaires avant le début et ne finance pas ce qui arrive plus tard. Opco EP (entreprises de proximité) demande un mois pour répondre à temps, OPCO Santé deux mois. Comptez à rebours depuis le premier jour de la session."
     },
     {
-      "q": "La certification Qualiopi garantit-elle la prise en charge ?",
-      "a": "Non : Qualiopi qualifie l'organisme, pas votre dossier. L'OPCO instruit chaque demande avec ses propres critères et peut en refuser une présentée par un organisme certifié. Ma règle : la réponse écrite de l'OPCO d'abord, l'engagement ensuite."
+      "q": "Quel montant l'OPCO prend-il en charge ?",
+      "a": "Personne ne peut l'annoncer avant l'examen du dossier, et je me méfie de qui s'y risque. Votre branche fixe les critères : souvent un plafond par heure et par stagiaire, parfois un budget annuel par entreprise. Vous connaîtrez la somme à la réponse écrite de l'OPCO."
     },
     {
-      "q": "Faut-il faire la demande avant le début de la formation ?",
-      "a": "Oui, c'est écrit dans les règles des OPCO. Constructys exige le dossier complet 15 jours calendaires avant le début et ne finance pas une demande reçue après le démarrage (modalités 2026) ; OPCO Santé veut une saisie en amont, et deux mois d'avance pour garantir une réponse avant la session. Mettez le délai de votre OPCO dans votre calendrier."
+      "q": "Une formation à ChatGPT ou à Claude est-elle éligible au CPF ?",
+      "a": "Seulement si elle prépare une certification enregistrée au RNCP ou au Répertoire spécifique, et si elle est proposée sur Mon Compte Formation. Le nom de l'outil ne compte pas. Les sessions de Waimia n'en font pas partie."
     },
     {
-      "q": "Quel montant sera pris en charge pour une formation ?",
-      "a": "Personne ne peut l'annoncer avant l'examen du dossier, et je me méfie de qui s'y risque. Les barèmes changent avec l'OPCO, la branche et l'année : interrogé par service-public.fr, un OPCO fixe par exemple, pour un métier donné, un coût pédagogique pris en charge à l'heure. Vous connaîtrez le montant à la réponse de votre OPCO."
+      "q": "Un salarié peut-il utiliser son CPF sans l'accord de l'employeur ?",
+      "a": "Oui, hors du temps de travail. Pendant ses heures, il demande votre autorisation au moins 60 jours avant le début, 120 jours si la formation dure plus de six mois. Vous avez 30 jours pour répondre, et votre silence vaut accord."
     },
     {
       "q": "Les formations Waimia sont-elles finançables ?",
-      "a": "Elles passent par Akigora, organisme certifié Qualiopi : la condition côté organisme est remplie, la décision reste à votre OPCO. Nous vérifions la prise en charge avec vous et Akigora au cadrage, avant tout engagement. Une session coûte {{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, ou {{prix.formation.f2}} € HT pour {{prix.formation.f2.heures}} heures."
+      "a": "Par un OPCO, c'est possible : elles passent par Akigora, organisme certifié Qualiopi, et la décision reste à votre OPCO. Nous regardons la prise en charge avec vous et Akigora avant tout engagement. Par le CPF, non : nos sessions ne mènent pas à une certification enregistrée."
     },
     {
       "q": "Que faire si la prise en charge est refusée ?",
-      "a": "Deux issues. Vous réduisez le périmètre (format plus court, groupe plus ciblé) et vous redéposez, ou vous financez la session sur le budget de l'entreprise, au tarif connu d'avance, par session et non par participant. Dans les deux cas, décidez sur une réponse écrite, pas sur une hypothèse."
+      "a": "Lisez le motif, qui doit vous être donné. Puis réduisez le périmètre et redéposez, ou payez la session sur le budget de l'entreprise : son prix est connu d'avance. Pour les bases, Explore IA, le parcours public et gratuit de Pix, ouvre en janvier 2027."
     }
   ],
   "faq_en": [
@@ -158,7 +176,7 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Financement d'une formation IA par l'OPCO : devis, convention, paiement",
       "h1_en": "Funding AI training through your OPCO: quote, agreement, payment",
-      "lede_fr": "Le financement d'une formation à Claude ou à l'IA peut venir en partie de l'OPCO de votre entreprise. Cinq pièces suffisent : un OPCO identifié, un organisme certifié Qualiopi, un devis, une demande déposée avant la session, une convention. Chaque règle vient d'un texte officiel ou d'un OPCO, et le tableau des sources la date. Le taux, personne ne peut l'annoncer avant l'examen du dossier.",
+      "lede_fr": "La date est presque posée quand quelqu'un demande : « Et l'OPCO, il paie ? » Posez la question avant. Votre opérateur de compétences (OPCO) peut financer une formation à Claude ou à un autre outil, sur dossier, jamais après coup. Le compte personnel de formation (CPF) paie autre chose : la certification d'une personne.",
       "lede_en": "Part of a Claude or AI training course can be covered by your company's OPCO. The circuit has five pieces: your OPCO, a Qualiopi-certified provider, a quote, a request filed before the session, an agreement. Every rule quoted here comes from an official text or an OPCO, with its date. No promised rate.",
       "badges": [
         {
@@ -166,11 +184,11 @@
           "label_en": "Dated official sources"
         },
         {
-          "label_fr": "Réponse de l'OPCO avant signature",
+          "label_fr": "Réponse écrite avant tout engagement",
           "label_en": "No promised rate"
         },
         {
-          "label_fr": "Règles des OPCO pour 2026",
+          "label_fr": "Règles 2026 et 2027 des OPCO",
           "label_en": "Read on 6 October 2026"
         }
       ],
@@ -198,11 +216,11 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -211,7 +229,7 @@
       "question_en": "How do you fund AI training in a company?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "L'OPCO de votre entreprise peut en prendre une partie en charge, à trois conditions : un organisme certifié Qualiopi, une demande déposée avant le début de la session, l'accord de l'OPCO. Le délai de dépôt change d'un OPCO à l'autre (Constructys veut un dossier complet 15 jours calendaires avant le début en 2026). Le montant, lui, ne se connaît qu'après la réponse.",
+      "answer_fr": "Pour financer une formation à l'intelligence artificielle (IA), déposez une demande à l'OPCO de votre entreprise avant la session. Ses fonds dédiés vont aux moins de 50 salariés ; au-delà, tout dépend de votre branche. L'organisme doit être certifié Qualiopi. Comptez quinze jours à deux mois d'avance, selon l'OPCO, et attendez sa réponse écrite pour vous engager.",
       "answer_en": "Through your company's OPCO. Three conditions: a Qualiopi-certified provider, a request filed before the session starts, and the OPCO's approval. The filing deadline depends on the OPCO: for 2026, Constructys requires a complete file 15 calendar days before the start. The amount is known once the OPCO answers."
     },
     {
@@ -249,7 +267,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Qui fait quoi : entreprise, OPCO, organisme de formation</h2>\n<p>Trois acteurs. L'entreprise commande la formation et verse sa contribution. L'OPCO, opérateur de compétences, redistribue des fonds de formation et appuie les entreprises. L'organisme conçoit et dispense la session.</p>\n<p>D'après <a href=\"https://www.francecompetences.fr/comprendre-lecosysteme/la-formation-professionnelle/qui-fait-quoi/\" rel=\"noopener\">France compétences</a>, l'employeur finance la formation par une contribution annuelle calculée sur la masse salariale, et les 11 OPCO ont trois missions : financer l'alternance, aider les branches à construire leurs certifications, accompagner les entreprises dans l'expression de leurs besoins en compétences.</p>\n<p>Pour la formation des salariés, <a href=\"https://www.francecompetences.fr/fiche-ruf/le-soutien-au-plan-de-developpement-des-competences-des-entreprises/\" rel=\"noopener\">France compétences</a> note que l'essentiel des fonds publics et mutualisés transite par les OPCO. Ils gèrent des fonds dédiés au plan de développement des compétences des entreprises de moins de 50 salariés et offrent un appui technique : catalogue de formation, ingénierie financière ou juridique.</p>\n<p>Pour une PME, tout se résume ainsi : seule la réponse de votre OPCO compte, et ni l'organisme ni nous ne pouvons la donner à sa place. Le plan public Impulsion IA 2027 n'ajoute pas de guichet direct pour les PME à ce stade : ses aides passent par les branches et les OPCO, et <a href=\"/blog/impulsion-ia-2027-dialogue-social\">son calendrier pour les PME</a> commence en janvier 2027. Notre travail consiste à lui remettre un dossier qu'il instruit sans aller-retour. Pour le contenu des formations, voyez la <a href=\"/formations/claude\">formation Claude</a>, la <a href=\"/formations/chatgpt\">formation ChatGPT</a> ou <a href=\"/formations\">toutes les formations</a>. Si vous êtes l'organisme qui monte ces dossiers, la page <a href=\"/secteurs/formation\">IA pour organisme de formation</a> décrit ce qu'un agent IA prépare, de la convention aux convocations.</p>",
+      "html_fr": "<h2>Qui fait quoi : entreprise, OPCO, organisme de formation</h2>\n<p>L'entreprise commande la session. Elle verse déjà pour cela une contribution, calculée sur sa masse salariale. L'OPCO de sa branche professionnelle redistribue une partie de cet argent et décide dossier par dossier. L'organisme conçoit la formation et l'anime.</p>\n<p><a href=\"https://www.francecompetences.fr/comprendre-lecosysteme/la-formation-professionnelle/qui-fait-quoi/\" rel=\"noopener\">France compétences</a> compte onze OPCO. Leurs fonds dédiés au <a href=\"https://www.francecompetences.fr/fiche-ruf/le-soutien-au-plan-de-developpement-des-competences-des-entreprises/\" rel=\"noopener\">plan de développement des compétences</a>, la liste des actions de formation que l'employeur organise, vont aux entreprises de moins de 50 salariés. Au-delà, tout dépend de ce que votre branche finance en plus.</p>\n<p>Vous ne savez pas qui est votre OPCO ? Le <a href=\"https://quel-est-mon-opco.francecompetences.fr/\" rel=\"noopener\">moteur de recherche officiel</a> le retrouve avec votre SIRET. Seule sa réponse compte : ni l'organisme ni nous ne pouvons la donner à sa place.</p>\n<p>Reste à choisir le programme. La <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a> le détaille pour la direction, la finance, les ressources humaines et le marketing. Et si vous êtes l'organisme qui monte ces dossiers, voyez ce que fait l'<a href=\"/secteurs/formation\">IA pour un organisme de formation</a>.</p>",
       "html_en": "<h2>Who does what: company, OPCO, training provider</h2>\n<p>The company orders the training and pays its contribution. The OPCO, a skills operator, redistributes training funds and supports companies. The training provider designs and delivers the session.</p>\n<p>According to <a href=\"https://www.francecompetences.fr/comprendre-lecosysteme/la-formation-professionnelle/qui-fait-quoi/\" rel=\"noopener\">France compétences</a>, the employer takes part in funding training through an annual contribution based on payroll. According to the same document, the 11 OPCOs have the missions of funding work-based training, helping sectors build certifications and supporting companies in defining their skills needs.</p>\n<p>For employee training, <a href=\"https://www.francecompetences.fr/fiche-ruf/le-soutien-au-plan-de-developpement-des-competences-des-entreprises/\" rel=\"noopener\">France compétences</a> states that most public and pooled funds go through OPCOs. They manage funds dedicated to the skills development plan of companies with fewer than 50 employees. They also provide technical support: a training catalogue, financial or legal engineering.</p>\n<p>For an SMB the consequence is simple: the only answer on funding that counts is your OPCO's. Neither the provider nor Waimia can give it in its place. The public Impulsion IA 2027 plan adds no direct funding desk for SMEs at this stage: its support goes through industries and OPCOs, and <a href=\"/blog/impulsion-ia-2027-dialogue-social\">its SME timetable</a> starts in January 2027. Waimia's job is to hand it a file it can process without back-and-forth. For course content, see the <a href=\"/formations/claude\">Claude training</a>, the <a href=\"/formations/chatgpt\">ChatGPT training</a> or <a href=\"/formations\">all training courses</a>. If you are the provider who builds these files, the page <a href=\"/secteurs/formation\">AI for training providers</a> describes what an AI agent prepares, from the agreement to the convocations.</p>",
       "figures": [
         {
@@ -274,7 +292,7 @@
       "kicker_en": "§ What is sourced",
       "heading_fr": "Chaque fait, sa source, sa date",
       "heading_en": "Each fact, its source, its date",
-      "caption_fr": "Les règles d'un OPCO valent pour ses adhérents, pas pour tous. Quand une page source n'affiche pas de date, la colonne de droite le dit.",
+      "caption_fr": "Les règles d'un OPCO ne valent que pour ses adhérents.",
       "caption_en": "Pages read on 6 October 2026. When a page shows no date, the table says so. One OPCO's rules apply to its members, not to everyone.",
       "columns_fr": [
         "Fait",
@@ -288,9 +306,14 @@
       ],
       "rows_fr": [
         [
-          "Qualiopi est exigée des prestataires qui veulent accéder aux fonds des OPCO et d'autres financeurs, depuis le 1er janvier 2022",
+          "Pour toucher les fonds des OPCO, un prestataire doit être certifié Qualiopi, depuis le 1er janvier 2022",
           "France compétences, « Qualiopi : l'obligation qualité en vigueur depuis le 1er janvier 2022 »",
           "21 février 2022"
+        ],
+        [
+          "La liste publique des organismes de formation dit si cette certification est en cours de validité, et pour quelles actions",
+          "Ministère du Travail, jeu de données sur data.gouv.fr",
+          "Mise à jour chaque jour"
         ],
         [
           "Les OPCO gèrent des fonds dédiés au plan de développement des compétences des entreprises de moins de 50 salariés",
@@ -298,39 +321,39 @@
           "26 février 2026"
         ],
         [
-          "Un moteur de recherche permet de trouver son OPCO par IDCC ou par SIRET",
-          "France compétences, page de lancement du moteur de recherche",
-          "21 février 2022"
+          "Constructys (bâtiment et travaux publics) : dossier complet 15 jours calendaires avant le début, sinon pas de financement",
+          "Constructys, « Découvrez les modalités de participation financière 2027 »",
+          "17 décembre 2026"
         ],
         [
-          "L'employeur finance la formation par une contribution annuelle assise sur la masse salariale",
-          "France compétences, « Comprendre la formation professionnelle et l'apprentissage »",
-          "Non affichée"
+          "Constructys, bâtiment, en 2027 : 24 € au plus par heure et par stagiaire sous 11 salariés, 19 € de 11 à 49 salariés",
+          "Constructys, même page",
+          "17 décembre 2026"
         ],
         [
-          "Les barèmes de prise en charge varient selon le secteur professionnel",
-          "service-public.fr, entretien avec un Opco de proximité",
-          "13 mai 2025"
+          "Opco EP (entreprises de proximité) : demande un mois avant le début pour avoir la réponse à temps, et au plus tard le 30 novembre pour une formation de l'année",
+          "Opco EP, conditions générales de gestion et de contrôle",
+          "19 novembre 2026"
         ],
         [
-          "Constructys (BTP) : pour les formations démarrant à partir du 1er janvier 2026, dossier complet 15 jours calendaires avant le début ; une demande arrivée après le début n'est pas financée",
-          "Constructys, « Découvrez les modalités de participation financière 2026 »",
-          "19 décembre 2025"
+          "OPCO Santé (hospitalisation privée) : demande deux mois avant le début pour avoir la réponse à temps",
+          "OPCO Santé, conditions générales de gestion 2026",
+          "18 décembre 2025"
         ],
         [
-          "OPCO Santé (hospitalisation privée) : demande saisie en amont du démarrage, et au moins deux mois avant pour avoir une réponse garantie avant le départ en formation",
-          "OPCO Santé, conditions générales de gestion applicables au 1er janvier 2026",
-          "18 décembre 2025 (date du document)"
+          "Depuis le 1er octobre 2026, l'entreprise paie l'organisme, puis l'OPCO la rembourse. Exception : le plan de développement des compétences des moins de 50 salariés",
+          "Atlas, « Réforme de la TVA : ce qui change pour le financement de vos formations » ; AKTO, page sur la réforme de la TVA",
+          "1er octobre 2026 ; 26 novembre 2026"
         ],
         [
-          "Depuis le 1er octobre 2026, l'OPCO ne paie plus en principe l'organisme à la place de l'entreprise (fin de la subrogation). Exception : le plan de développement des compétences des entreprises de moins de 50 salariés",
-          "Atlas, « Réforme de la TVA : ce qui change pour le financement de vos formations » ; AKTO, page réforme de la TVA",
-          "1er octobre 2026 (Atlas) ; 24 juin 2026, mise à jour le 2 octobre 2026 (AKTO)"
+          "CPF : 1 500 € au plus pour une certification du Répertoire spécifique, depuis le 26 février 2026",
+          "Service-Public, fiche « Compte personnel de formation d'un salarié du secteur privé »",
+          "27 juin 2026"
         ],
         [
-          "La liste publique des organismes de formation indique, pour chacun, s'il détient une certification qualité en cours de validité et pour quelles catégories d'actions",
-          "Ministère du Travail, jeu de données sur data.gouv.fr",
-          "Mise à jour quotidienne"
+          "CPF : 150 € à la charge du salarié depuis le 2 avril 2026, sauf si l'employeur complète",
+          "Service-Public, « CPF : la participation forfaitaire passe à 150 € »",
+          "2 avril 2026"
         ]
       ],
       "rows_en": [
@@ -389,13 +412,13 @@
       "kicker_en": "§ The process",
       "h2_fr": "Six étapes, de l'identification de l'OPCO au suivi",
       "h2_en": "Six steps, from identifying the OPCO to follow-up",
-      "intro_fr": "Les étapes 1, 2 et 4 s'appuient sur des sources officielles ou sur les règles publiées par les OPCO ; les étapes 3, 5 et 6 sont notre méthode. Les pièces exactes restent celles que réclame votre OPCO.",
+      "intro_fr": "Chez Opco EP, un dossier tient en cinq pièces. Le programme et le devis signé partent avant la session ; les feuilles de présence, le certificat de réalisation et la facture suivent. Votre OPCO peut en demander d'autres.",
       "intro_en": "Steps 1, 2 and 4 rest on official sources or on rules published by OPCOs. Steps 3, 5 and 6 are Waimia's method: the exact documents are those your OPCO asks for.",
       "steps": [
         {
           "title_fr": "Identifier votre OPCO",
           "title_en": "Identify your OPCO",
-          "body_fr": "Interrogez le moteur de recherche de France compétences avec le code IDCC de votre convention collective ou votre SIRET, puis notez le nom et le contact de votre conseiller.",
+          "body_fr": "Cherchez-le avec votre SIRET ou le code IDCC de votre convention collective, puis notez le nom de votre conseiller. Demandez-lui les critères de votre branche avant de choisir une date.",
           "body_en": "Use the France compétences search engine with your collective agreement's IDCC code or your SIRET number. Note your adviser's name and contact.",
           "meta_fr": "Source officielle",
           "meta_en": "Official source"
@@ -403,7 +426,7 @@
         {
           "title_fr": "Vérifier la certification Qualiopi",
           "title_en": "Check the Qualiopi certification",
-          "body_fr": "Sans certification, un OPCO ne peut pas financer l'action. La liste publique des organismes de formation, tenue par le ministère du Travail et mise à jour chaque jour, indique si la certification d'un organisme est en cours de validité.",
+          "body_fr": "Sans elle, un OPCO ne finance pas. La liste publique du ministère du Travail dit si celle de votre organisme court toujours.",
           "body_en": "Without certification, the course cannot be funded by an OPCO. The public list of training providers, published by the Ministry of Labour and updated daily, shows whether a provider's certification is currently valid.",
           "meta_fr": "Source officielle",
           "meta_en": "Official source"
@@ -411,33 +434,33 @@
         {
           "title_fr": "Obtenir devis et programme",
           "title_en": "Get a quote and programme",
-          "body_fr": "Exigez un devis par session et un programme daté, avec objectifs, durée et public. Un programme précis rend le dossier lisible pour l'OPCO.",
+          "body_fr": "Un devis par session, un programme avec les objectifs, la durée et le public. Le conseiller doit comprendre ce que l'équipe saura faire ensuite.",
           "body_en": "One quote per session, a dated programme, the objectives, the duration, the audience. The more precise the programme, the more readable the file for the OPCO.",
-          "meta_fr": "Méthode Waimia",
+          "meta_fr": "Mon conseil",
           "meta_en": "Waimia method"
         },
         {
-          "title_fr": "Déposer la demande de prise en charge",
+          "title_fr": "Déposer la demande de prise en charge auprès de l'OPCO",
           "title_en": "File the funding request",
-          "body_fr": "Déposez la demande avant le début de la session, sur l'espace en ligne de votre OPCO. Le délai varie : 15 jours calendaires chez Constructys, deux mois chez OPCO Santé pour une réponse garantie. Ne signez rien de ferme avant la réponse.",
+          "body_fr": "Avant la session, dans son espace en ligne : 15 jours calendaires chez Constructys, un mois chez Opco EP, deux mois chez OPCO Santé pour être sûr d'avoir la réponse à temps.",
           "body_en": "File it before the session starts, on your OPCO's online portal. The deadline varies: 15 calendar days at Constructys, two months at OPCO Santé for a guaranteed answer. No firm signature before the answer.",
           "meta_fr": "Règles publiées par les OPCO",
           "meta_en": "Rules published by OPCOs"
         },
         {
-          "title_fr": "Signer la convention",
+          "title_fr": "Signer sans vous engager trop tôt",
           "title_en": "Sign the agreement",
-          "body_fr": "La convention lie l'entreprise et l'organisme (objet, dates, durée, prix). Elle vient après la réponse de l'OPCO et la reprend telle quelle.",
+          "body_fr": "Opco EP demande un devis ou une convention déjà signés. Faites-y écrire que la commande ne vaut qu'avec l'accord de prise en charge. Si votre OPCO ne demande rien, signez après sa réponse.",
           "body_en": "The agreement binds the company and the provider: subject, dates, duration, price. It follows the OPCO's answer and mirrors it without inventing anything.",
-          "meta_fr": "Méthode Waimia",
+          "meta_fr": "Mon conseil",
           "meta_en": "Waimia method"
         },
         {
           "title_fr": "Suivre et justifier",
           "title_en": "Follow up and justify",
-          "body_fr": "Conservez les feuilles de présence, les livrables et la facture : l'OPCO peut les réclamer après la session.",
+          "body_fr": "L'OPCO paie sur justificatifs, une fois la formation faite, et il peut vérifier après coup. Gardez tout dans un seul dossier.",
           "body_en": "Keep attendance sheets, deliverables and the invoice. These are the documents the OPCO may ask for after the session.",
-          "meta_fr": "Méthode Waimia",
+          "meta_fr": "Règles publiées par les OPCO",
           "meta_en": "Waimia method"
         }
       ]
@@ -445,7 +468,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Qualiopi : ce que ça garantit et ce que ça ne garantit pas</h2>\n<p><a href=\"/blog/formation-ia-cpf-qualiopi\">Qualiopi est la certification qualité des organismes de formation</a>. <a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener\">France compétences</a> l'exige depuis le 1er janvier 2022 de tout prestataire d'actions de compétences qui veut accéder à des fonds publics ou mutualisés, ceux des OPCO compris. Elle est délivrée par des organismes certificateurs accrédités par le Cofrac ou, dans des cas précis, par des instances de labellisation que France compétences reconnaît.</p>\n<p>Ce que Qualiopi atteste : l'organisme respecte un cadre qualité. Ce qu'elle ne dit pas : si la formation convient à votre équipe, ni si votre OPCO dira oui. Un organisme certifié peut très bien voir un dossier refusé.</p>\n<p>Nos formations passent par Akigora, organisme certifié Qualiopi. Quant au taux de prise en charge, il dépend de votre OPCO, de votre branche et de l'année, il ne se connaît qu'à l'instruction du dossier, et je n'en annonce aucun avant. Le contenu est détaillé sur <a href=\"/formations/claude\">la page formation Claude</a>, le cadre de déploiement dans le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>. Pour voir ce que l'équipe apprendrait, lisez <a href=\"/ressources/guides/claude-fonctionnalites-pme\">les fonctionnalités de Claude</a> et <a href=\"/ressources/guides/claude-skills\">les skills Claude</a> ; pour un programme centré sur l'IA générative, <a href=\"/blog/formation-ia-generative-pme\">la formation IA générative en PME</a>.</p>",
+      "html_fr": "<h2>Qualiopi : ce que ça garantit et ce que ça ne garantit pas</h2>\n<p>Qualiopi atteste qu'un organisme de formation respecte un cadre qualité. Depuis le 1er janvier 2022, elle est obligatoire pour toucher des fonds publics ou mutualisés, ceux des OPCO comme ceux du CPF, rappelle <a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener\">France compétences</a>.</p>\n<p>Elle ne juge pas le programme que vous achetez. Un organisme certifié peut vendre un cours sur ChatGPT dont votre comptable ne fera rien le lendemain, et votre dossier peut être refusé quand même. Lisez le programme heure par heure et demandez ce que chacun saura faire en sortant. Les autres questions à poser sont dans notre comparatif : <a href=\"/ressources/comparatifs/formateur-ia-organisme-freelance-agence\">organisme, indépendant ou agence</a>.</p>\n<p>Nos formations passent par Akigora, organisme certifié Qualiopi, qui tient la partie administrative. J'écris le programme et j'anime la session.</p>",
       "html_en": "<h2>Qualiopi: what it guarantees and what it does not</h2>\n<p>Qualiopi is the quality certification for training providers. According to <a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener\">France compétences</a>, it has been required since 1 January 2022 of providers of skills development actions that want access to public or pooled funds, OPCO funds included. It is issued by certifying bodies accredited by Cofrac or, in specific cases, by labelling bodies recognised by France compétences.</p>\n<p>It attests that the provider meets a quality framework. It says nothing about how relevant the course is for your team, and it is not your OPCO's approval. A file can be refused even with a certified provider.</p>\n<p>At Waimia, training is delivered via Akigora, a Qualiopi-certified training organisation. Waimia publishes no funding rate: it depends on your OPCO, your sector and the year, and it is only known once the file has been reviewed. Course content is detailed on <a href=\"/formations/claude\">the Claude training page</a>, and the rollout framework in the <a href=\"/ressources/guides/claude-pme\">Claude guide for SMBs</a>. To see what the team would learn, read <a href=\"/ressources/guides/claude-fonctionnalites-pme\">what Claude can do</a> and <a href=\"/ressources/guides/claude-skills\">Claude skills</a>.</p>",
       "figures": [
         {
@@ -457,13 +480,19 @@
       ]
     },
     {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"cpf\">Formation IA et CPF : pour une certification, à titre individuel</h2>\n<p>Le compte personnel de formation appartient au salarié. Pour l'IA, il ne paie qu'une formation certifiante, vendue sur Mon Compte Formation par un organisme certifié Qualiopi. Elle doit mener à une certification du Répertoire national des certifications professionnelles (RNCP) ou du Répertoire spécifique. Que le cours parle de ChatGPT ou de Claude n'y change rien.</p>\n<table>\n<caption>OPCO ou CPF : qui paie quoi</caption><thead><tr><th>La question</th><th>OPCO</th><th>CPF</th></tr></thead><tbody><tr><td>Qui demande ?</td><td>L'entreprise</td><td>Le salarié</td></tr><tr><td>Pour quoi ?</td><td>Une session sur vos propres tâches, certifiante ou non</td><td>Une certification reconnue, qu'il garde en changeant d'employeur</td></tr><tr><td>Combien ?</td><td>Selon l'OPCO, la branche et l'année</td><td>Ses droits : 500 € par an, 5 000 € au plus (800 € et 8 000 € pour un salarié peu qualifié)</td></tr><tr><td>Que reste-t-il à payer ?</td><td>Ce que l'OPCO ne couvre pas</td><td>150 €, sauf si vous complétez, et tout ce qui dépasse 1 500 € pour une certification du Répertoire spécifique</td></tr><tr><td>Pendant les heures de travail ?</td><td>Oui, vous organisez</td><td>Avec votre accord</td></tr></tbody>\n</table>\n<p>Un calcul : la formation coûte 2 400 € et prépare une certification du Répertoire spécifique. Le CPF en couvre 1 500 € au plus, il manque au moins 900 €. Si vous les ajoutez, le salarié ne doit plus les 150 € de participation.</p>\n<p>Cette participation peut encore monter. Le budget 2027, adopté le 18 décembre 2026 et soumis au Conseil constitutionnel, prévoit <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F10705\" rel=\"noopener\" target=\"_blank\">une majoration</a> selon la situation et la formation choisie, même pour une demande validée depuis le 2 octobre. Un décret en fixera le montant : avant de payer, lisez-le sur Mon Compte Formation, puis demandez le numéro RNCP ou RS et cherchez la fiche chez France compétences. Sans numéro, pas de CPF.</p>\n<p>Nos <a href=\"/formations\">formations IA</a> n'y sont pas : elles forment une équipe sur ses outils, sans certification à la clé. Un salarié qui cherche un titre à montrer ailleurs sera mieux servi par une formation certifiante.</p>",
+      "html_en": "<h2 id=\"cpf\">Formation IA et CPF : pour une certification, à titre individuel</h2>\n<p>Le compte personnel de formation appartient au salarié. Pour l'IA, il ne paie qu'une formation certifiante, vendue sur Mon Compte Formation par un organisme certifié Qualiopi. Elle doit mener à une certification du Répertoire national des certifications professionnelles (RNCP) ou du Répertoire spécifique. Que le cours parle de ChatGPT ou de Claude n'y change rien.</p>\n<table>\n<caption>OPCO ou CPF : qui paie quoi</caption><thead><tr><th>La question</th><th>OPCO</th><th>CPF</th></tr></thead><tbody><tr><td>Qui demande ?</td><td>L'entreprise</td><td>Le salarié</td></tr><tr><td>Pour quoi ?</td><td>Une session sur vos propres tâches, certifiante ou non</td><td>Une certification reconnue, qu'il garde en changeant d'employeur</td></tr><tr><td>Combien ?</td><td>Selon l'OPCO, la branche et l'année</td><td>Ses droits : 500 € par an, 5 000 € au plus (800 € et 8 000 € pour un salarié peu qualifié)</td></tr><tr><td>Que reste-t-il à payer ?</td><td>Ce que l'OPCO ne couvre pas</td><td>150 €, sauf si vous complétez, et tout ce qui dépasse 1 500 € pour une certification du Répertoire spécifique</td></tr><tr><td>Pendant les heures de travail ?</td><td>Oui, vous organisez</td><td>Avec votre accord</td></tr></tbody>\n</table>\n<p>Un calcul : la formation coûte 2 400 € et prépare une certification du Répertoire spécifique. Le CPF en couvre 1 500 € au plus, il manque au moins 900 €. Si vous les ajoutez, le salarié ne doit plus les 150 € de participation.</p>\n<p>Cette participation peut encore monter. <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F10705\" rel=\"noopener\">Le budget 2027 prévoit une majoration</a> selon la situation et la formation choisie, même pour une demande validée depuis le 2 octobre 2026. Avant de payer, lisez donc le montant sur Mon Compte Formation, puis demandez le numéro RNCP ou RS et cherchez la fiche chez France compétences. Sans numéro, pas de CPF.</p>\n<p>Nos <a href=\"/formations\">formations IA</a> n'y sont pas : elles forment une équipe sur ses outils, sans certification à la clé. Un salarié qui cherche un titre à montrer ailleurs sera mieux servi par une formation certifiante.</p>"
+    },
+    {
       "type": "tech-when-dual",
       "background": "paper",
       "kicker_fr": "§ Avis Waimia",
       "kicker_en": "§ Waimia's view",
       "title_fr": "Quand compter sur un financement, quand ne pas le faire",
       "title_en": "When to count on funding, and when not to",
-      "aside_fr": "Waimia dispense des formations via Akigora, donc mon avis n'est pas neutre. Il ne remplace pas la réponse de votre OPCO.",
+      "aside_fr": "Waimia vend des formations via Akigora : mon avis n'est pas neutre. Il ne remplace pas la réponse de votre OPCO.",
       "aside_en": "This is Waimia's view; Waimia delivers training via Akigora. It does not replace your OPCO's answer.",
       "use_title_fr": "Comptez dessus si",
       "use_title_en": "Count on it if",
@@ -471,7 +500,7 @@
         "Votre OPCO est identifié et vous avez son contact",
         "L'organisme est certifié Qualiopi et vous avez son numéro",
         "Le devis et le programme sont écrits, par session",
-        "Vous avez la réponse écrite de l'OPCO avant de signer"
+        "Vous avez la réponse écrite de l'OPCO avant de vous engager"
       ],
       "use_items_en": [
         "Your OPCO is identified and you have its contact",
@@ -497,8 +526,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Le prix d'une formation Waimia, et ce que le financement change</h2>\n<p>Le prix s'entend par session, pas par participant : {{prix.formation.f1.heures}} heures à {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures à {{prix.formation.f2}} € HT. Pas de session catalogue à date fixe : chaque formation se construit pour une entreprise, sur ses tâches réelles. Un exemple côté finance : <a href=\"/blog/formation-ia-finance-pme\">quel programme de formation IA exiger</a>. Le détail est sur <a href=\"/tarifs\">la page tarifs</a>.</p>\n<p>Le financement ne change pas ce prix, il change ce qui reste à votre charge et qui avance l'argent. Sur ce second point, la règle a changé le 1er octobre 2026 avec la réforme de la TVA des OPCO : en principe, l'entreprise paie l'organisme, puis se fait rembourser par son OPCO. Les PME ont une exception utile : une formation financée par le plan de développement des compétences des entreprises de moins de 50 salariés peut encore être réglée directement par l'OPCO à l'organisme, selon Atlas et AKTO. Au-delà de 50 salariés, prévoyez la trésorerie. Pour juger si la dépense se justifie, le <a href=\"/ressources/guides/roi-automatisation\">guide ROI de l'automatisation</a> donne la méthode de calcul.</p>\n<p><a href=\"/blog/architecte-ia-role-pme\">Une formation ne remplace pas une mission</a> : mettre un agent en production ou configurer votre organisation Claude relève du <a href=\"/services/integration-claude\">service d'intégration de Claude</a> ou de l'accompagnement par un <a href=\"/services/consultant-ia-claude\">consultant IA Claude</a>. L'<a href=\"/audit-ia-pme\">audit IA</a> gratuit dit si la formation est la bonne réponse, et la page <a href=\"/conformite-ia\">conformité IA</a> traite des règles d'usage.</p>\n<p>L'OPCO ne finance que la formation. Pour les autres aides à un projet IA (diagnostic Bpifrance, prêt, aides de la Région Nouvelle-Aquitaine), voyez le <a href=\"/ressources/guides/aides-financement-projet-ia\">guide des aides et financements d'un projet IA</a>.</p>",
-      "html_en": "<h2>The price of a Waimia training course, and what funding changes</h2>\n<p>The price is per session, not per participant: {{prix.formation.f1.heures}} hours for {{prix.formation.f1.en}} € ex VAT, or {{prix.formation.f2.heures}} hours for {{prix.formation.f2.en}} € ex VAT. There is no fixed-date catalogue session: each course is built for one company, on its real tasks. An example for a finance team: <a href=\"/blog/formation-ia-finance-pme\">what AI training programme to demand</a>. Details are on <a href=\"/tarifs\">the pricing page</a>.</p>\n<p>Funding does not change that price. It changes what stays on your side, and who advances the money. On that second point the rule changed on 1 October 2026 with the OPCO VAT reform: in principle, the company pays the provider and then claims reimbursement from its OPCO. A useful exception for SMBs: a course funded by the skills development plan of companies with fewer than 50 employees can still be paid by the OPCO directly to the provider (Atlas, 1 October 2026; AKTO, updated 2 October 2026). Above 50 employees, plan the cash flow. To cost your project without inventing anything, first work out its full cost: the <a href=\"/ressources/guides/roi-automatisation\">automation ROI guide</a> gives the method.</p>\n<p>Training does not replace an engagement. Putting an agent into production or configuring your Claude organisation belongs to the <a href=\"/services/integration-claude\">Claude integration service</a> or to support from a <a href=\"/services/consultant-ia-claude\">Claude AI consultant</a>. For a free first opinion, the <a href=\"/audit-ia-pme\">AI audit</a> says whether training is the right answer. On usage rules, see the <a href=\"/conformite-ia\">AI compliance</a> page.</p>\n<p>The OPCO funds training only. For the other aids for an AI project (Bpifrance diagnostic, loan, Nouvelle-Aquitaine Region aids), see the <a href=\"/ressources/guides/aides-financement-projet-ia\">guide to aids and financing for an AI project</a>.</p>"
+      "html_fr": "<h2>Le prix d'une formation Waimia, et ce que le financement change</h2>\n<p>Une session coûte {{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, {{prix.formation.f2}} € HT pour {{prix.formation.f2.heures}} heures. Le prix est le même pour trois personnes ou pour huit, le maximum. Le programme se construit sur vos tâches réelles ; celui de la <a href=\"/formations/claude\">formation Claude</a> en donne un exemple complet.</p>\n<p>Le financement ne change pas ce prix. Il change qui avance l'argent, et cela dépend de votre taille.</p>\n<ul>\n<li><strong>Moins de 50 salariés</strong> : sur les fonds du plan de développement des compétences, vous pouvez demander à l'OPCO de payer l'organisme directement. <a href=\"https://www.opco-atlas.fr/actualites/reforme-de-la-tva-ce-qui-change-pour-le-financement-de-vos-formations.html\" rel=\"noopener\">Atlas</a> et <a href=\"https://www.akto.fr/facturation-electronique-tva/\" rel=\"noopener\">AKTO</a> le confirment.</li>\n<li><strong>50 salariés et plus</strong> : depuis le 1er octobre 2026, vous payez l'organisme, puis l'OPCO vous rembourse la part qu'il a acceptée, hors taxes. AKTO prend l'exemple d'une facture de 1 200 € TTC : l'entreprise la règle, puis reçoit 1 000 €. Prévoyez la trésorerie.</li>\n</ul>\n<p>L'OPCO ne paie que la formation. Mettre un agent en service est un autre travail, celui d'un <a href=\"/services/consultant-ia-claude\">consultant IA Claude</a>. Vous hésitez entre former et construire ? L'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert à trancher.</p>\n<p>Pour le reste du projet, voyez les <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et financements d'un projet IA</a>. Le plan public Impulsion IA 2027 n'ouvre pas de guichet pour votre formation : ses aides passent par les branches et les OPCO.</p>",
+      "html_en": "<h2>The price of a Waimia training course, and what funding changes</h2>\n<p>The price is per session, not per participant: {{prix.formation.f1.heures}} hours for {{prix.formation.f1.en}} € ex VAT, or {{prix.formation.f2.heures}} hours for {{prix.formation.f2.en}} € ex VAT. There is no fixed-date catalogue session: each course is built for one company, on its real tasks. An example for a finance team: <a href=\"/formations/ia-entreprise#finance\">what AI training programme to demand</a>. Details are on <a href=\"/tarifs\">the pricing page</a>.</p>\n<p>Funding does not change that price. It changes what stays on your side, and who advances the money. On that second point the rule changed on 1 October 2026 with the OPCO VAT reform: in principle, the company pays the provider and then claims reimbursement from its OPCO. A useful exception for SMBs: a course funded by the skills development plan of companies with fewer than 50 employees can still be paid by the OPCO directly to the provider (Atlas, 1 October 2026; AKTO, updated 2 October 2026). Above 50 employees, plan the cash flow. To cost your project without inventing anything, first work out its full cost: the <a href=\"/ressources/guides/roi-automatisation\">automation ROI guide</a> gives the method.</p>\n<p>Training does not replace an engagement. Putting an agent into production or configuring your Claude organisation belongs to the <a href=\"/services/integration-claude\">Claude integration service</a> or to support from a <a href=\"/services/consultant-ia-claude\">Claude AI consultant</a>. For a free first opinion, the <a href=\"/audit-ia-pme\">AI audit</a> says whether training is the right answer. On usage rules, see the <a href=\"/conformite-ia\">AI compliance</a> page.</p>\n<p>The OPCO funds training only. For the other aids for an AI project (Bpifrance diagnostic, loan, Nouvelle-Aquitaine Region aids), see the <a href=\"/ressources/guides/aides-financement-projet-ia\">guide to aids and financing for an AI project</a>.</p>"
     },
     {
       "type": "pull-quote-block",
@@ -506,7 +535,7 @@
       "variant": "centered",
       "quote_fr": "Tout taux annoncé avant l'examen du dossier est un argument de vente.",
       "quote_en": "Any rate announced before the file is reviewed is a sales argument.",
-      "cite_fr": "Simon Beros, fondateur de Waimia",
+      "cite_fr": "Simon Beros",
       "cite_en": "Waimia, rule applied to its own offers"
     },
     {
@@ -517,30 +546,30 @@
       "cards": [
         {
           "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation Claude",
-          "title_en": "Claude training",
-          "lead_fr": "Trois niveaux, de l'application à l'API, sur vos cas réels.",
-          "lead_en": "Three levels, from the app to the API, on your real cases.",
-          "href": "/formations/claude"
+          "kicker_en": "Formation",
+          "title_fr": "Formation IA en entreprise",
+          "title_en": "Formation IA en entreprise",
+          "lead_fr": "Le programme par métier : direction, finance, RH, marketing.",
+          "lead_en": "Le programme par métier : direction, finance, RH, marketing.",
+          "href": "/formations/ia-entreprise"
+        },
+        {
+          "kicker_fr": "Comparatif",
+          "kicker_en": "Comparatif",
+          "title_fr": "Formateur IA : organisme ou indépendant ?",
+          "title_en": "Formateur IA : organisme ou indépendant ?",
+          "lead_fr": "Les questions à poser avant de choisir, agence comprise.",
+          "lead_en": "Les questions à poser avant de choisir, agence comprise.",
+          "href": "/ressources/comparatifs/formateur-ia-organisme-freelance-agence"
         },
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Claude pour PME",
-          "title_en": "Claude for SMBs",
-          "lead_fr": "Le cadre de déploiement complet, du choix de l'offre à la charte.",
-          "lead_en": "The full rollout framework, from plan choice to policy.",
-          "href": "/ressources/guides/claude-pme"
-        },
-        {
-          "kicker_fr": "Tarifs",
-          "kicker_en": "Pricing",
-          "title_fr": "Tarifs Waimia",
-          "title_en": "Waimia pricing",
-          "lead_fr": "Audit, sprint de cadrage, pilote et formations, hors taxes.",
-          "lead_en": "Audit, scoping sprint, pilot and training, excluding tax.",
-          "href": "/tarifs"
+          "title_fr": "Aides et financements d'un projet IA",
+          "title_en": "Aides et financements d'un projet IA",
+          "lead_fr": "Diagnostic Bpifrance, prêts, aides régionales : le reste du projet.",
+          "lead_en": "Diagnostic Bpifrance, prêts, aides régionales : le reste du projet.",
+          "href": "/ressources/guides/aides-financement-projet-ia"
         }
       ]
     },
@@ -551,52 +580,46 @@
       "h2_en": "Frequently asked questions",
       "items": [
         {
-          "q_fr": "Une formation IA peut-elle être financée par un OPCO ?",
+          "q_fr": "Comment savoir quel est mon OPCO ?",
           "q_en": "Can an OPCO fund AI training?",
-          "a_fr": "Oui, quand votre OPCO l'accepte, et rien n'est automatique : il décide selon ses critères, votre branche et la taille de l'entreprise, sur devis et programme. Une formation bâtie sur les tâches réelles de l'équipe se défend bien, parce que son programme dit ce que les salariés sauront faire ensuite.",
+          "a_fr": "Le moteur de recherche de France compétences le donne à partir de votre SIRET ou du code IDCC de votre convention collective. Sans convention collective, sa recherche avancée part du département et de l'activité principale.",
           "a_en": "Yes, if your OPCO accepts it. There is no automatic funding for AI courses: the OPCO decides on its own criteria, your sector and your company size, based on a quote and a programme. A course built on the team's real tasks makes a strong file, because its programme states precisely what employees will be able to do."
         },
         {
-          "q_fr": "Comment savoir quel est mon OPCO ?",
+          "q_fr": "Faut-il déposer la demande avant le début de la formation ?",
           "q_en": "How do I find my OPCO?",
-          "a_fr": "Le moteur de recherche de France compétences le donne à partir de l'identifiant de votre convention collective (IDCC), ou de votre SIRET depuis le deuxième trimestre 2022. Sans convention collective, une recherche avancée passe par le département et l'activité principale.",
+          "a_fr": "Oui. Constructys (bâtiment et travaux publics) veut un dossier complet 15 jours calendaires avant le début et ne finance pas ce qui arrive plus tard. Opco EP (entreprises de proximité) demande un mois pour répondre à temps, OPCO Santé deux mois. Comptez à rebours depuis le premier jour de la session.",
           "a_en": "France compétences runs a search engine that returns a company's OPCO from its collective agreement code (IDCC), or from its SIRET number since the second quarter of 2022. Without a collective agreement, an advanced search uses the department and the main activity (page dated 21 February 2022)."
         },
         {
-          "q_fr": "Pourquoi l'organisme de formation doit-il être certifié Qualiopi ?",
+          "q_fr": "Quel montant l'OPCO prend-il en charge ?",
           "q_en": "Why must the training provider be Qualiopi-certified?",
-          "a_fr": "Parce que, depuis le 1er janvier 2022, tout prestataire d'actions de compétences qui veut accéder à des fonds publics ou mutualisés doit l'être, ceux des OPCO compris, selon France compétences. Nos formations sont dispensées via Akigora, organisme certifié Qualiopi.",
+          "a_fr": "Personne ne peut l'annoncer avant l'examen du dossier, et je me méfie de qui s'y risque. Votre branche fixe les critères : souvent un plafond par heure et par stagiaire, parfois un budget annuel par entreprise. Vous connaîtrez la somme à la réponse écrite de l'OPCO.",
           "a_en": "Since 1 January 2022, providers of skills development actions that want access to public or pooled funds must be certified, including for OPCO funds (France compétences, 21 February 2022). Waimia's training courses are delivered via Akigora, a Qualiopi-certified training organisation."
         },
         {
-          "q_fr": "La certification Qualiopi garantit-elle la prise en charge ?",
+          "q_fr": "Une formation à ChatGPT ou à Claude est-elle éligible au CPF ?",
           "q_en": "Does Qualiopi guarantee funding?",
-          "a_fr": "Non : Qualiopi qualifie l'organisme, pas votre dossier. L'OPCO instruit chaque demande avec ses propres critères et peut en refuser une présentée par un organisme certifié. Ma règle : la réponse écrite de l'OPCO d'abord, l'engagement ensuite.",
+          "a_fr": "Seulement si elle prépare une certification enregistrée au RNCP ou au Répertoire spécifique, et si elle est proposée sur Mon Compte Formation. Le nom de l'outil ne compte pas. Les sessions de Waimia n'en font pas partie.",
           "a_en": "No. Qualiopi is a condition for the provider, not a promise for your file. The OPCO reviews each request against its own criteria, and a file can be refused even with a certified provider. Hence the rule: the OPCO's written answer first, commitment second."
         },
         {
-          "q_fr": "Faut-il faire la demande avant le début de la formation ?",
+          "q_fr": "Un salarié peut-il utiliser son CPF sans l'accord de l'employeur ?",
           "q_en": "Must the request be filed before the training starts?",
-          "a_fr": "Oui, c'est écrit dans les règles des OPCO. Constructys exige le dossier complet 15 jours calendaires avant le début et ne finance pas une demande reçue après le démarrage (modalités 2026) ; OPCO Santé veut une saisie en amont, et deux mois d'avance pour garantir une réponse avant la session. Mettez le délai de votre OPCO dans votre calendrier.",
+          "a_fr": "Oui, hors du temps de travail. Pendant ses heures, il demande votre autorisation au moins 60 jours avant le début, 120 jours si la formation dure plus de six mois. Vous avez 30 jours pour répondre, et votre silence vaut accord.",
           "a_en": "Yes. OPCOs write it into their rules: at Constructys, the complete file must arrive 15 calendar days before the start, and a request received after the course has begun is not funded (2026 terms). OPCO Santé requires the request to be entered beforehand, and two months ahead to guarantee an answer before the session. Build your OPCO's deadline into the calendar."
         },
         {
-          "q_fr": "Quel montant sera pris en charge pour une formation ?",
+          "q_fr": "Les formations Waimia sont-elles finançables ?",
           "q_en": "How much will be covered for a course?",
-          "a_fr": "Personne ne peut l'annoncer avant l'examen du dossier, et je me méfie de qui s'y risque. Les barèmes changent avec l'OPCO, la branche et l'année : interrogé par service-public.fr, un OPCO fixe par exemple, pour un métier donné, un coût pédagogique pris en charge à l'heure. Vous connaîtrez le montant à la réponse de votre OPCO.",
+          "a_fr": "Par un OPCO, c'est possible : elles passent par Akigora, organisme certifié Qualiopi, et la décision reste à votre OPCO. Nous regardons la prise en charge avec vous et Akigora avant tout engagement. Par le CPF, non : nos sessions ne mènent pas à une certification enregistrée.",
           "a_en": "Nobody can honestly state it before the file is reviewed, and I distrust anyone who does. Rates vary by OPCO, sector and year: one OPCO interviewed by service-public.fr sets, for a given trade, a covered teaching cost per hour. The amount is known when your OPCO answers."
         },
         {
-          "q_fr": "Les formations Waimia sont-elles finançables ?",
-          "q_en": "Are Waimia's courses eligible for funding?",
-          "a_fr": "Elles passent par Akigora, organisme certifié Qualiopi : la condition côté organisme est remplie, la décision reste à votre OPCO. Nous vérifions la prise en charge avec vous et Akigora au cadrage, avant tout engagement. Une session coûte {{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, ou {{prix.formation.f2}} € HT pour {{prix.formation.f2.heures}} heures.",
-          "a_en": "They are delivered via Akigora, a Qualiopi-certified training organisation: the provider-side condition is met. The decision then rests with your OPCO. Waimia checks funding with you and with Akigora during scoping, before any commitment. A session costs {{prix.formation.f1.en}} € ex VAT for {{prix.formation.f1.heures}} hours or {{prix.formation.f2.en}} € ex VAT for {{prix.formation.f2.heures}} hours."
-        },
-        {
           "q_fr": "Que faire si la prise en charge est refusée ?",
-          "q_en": "What if funding is refused?",
-          "a_fr": "Deux issues. Vous réduisez le périmètre (format plus court, groupe plus ciblé) et vous redéposez, ou vous financez la session sur le budget de l'entreprise, au tarif connu d'avance, par session et non par participant. Dans les deux cas, décidez sur une réponse écrite, pas sur une hypothèse.",
-          "a_en": "Two options. Reduce the scope (a shorter format, a more targeted group) and refile, or fund the session from the company budget: the price is known in advance, per session and not per participant. In both cases the decision rests on a written answer, not an assumption."
+          "q_en": "Are Waimia's courses eligible for funding?",
+          "a_fr": "Lisez le motif, qui doit vous être donné. Puis réduisez le périmètre et redéposez, ou payez la session sur le budget de l'entreprise : son prix est connu d'avance. Pour les bases, Explore IA, le parcours public et gratuit de Pix, ouvre en janvier 2027.",
+          "a_en": "They are delivered via Akigora, a Qualiopi-certified training organisation: the provider-side condition is met. The decision then rests with your OPCO. Waimia checks funding with you and with Akigora during scoping, before any commitment. A session costs {{prix.formation.f1.en}} € ex VAT for {{prix.formation.f1.heures}} hours or {{prix.formation.f2.en}} € ex VAT for {{prix.formation.f2.heures}} hours."
         }
       ]
     },
@@ -606,9 +629,9 @@
       "rounded": true,
       "kicker_fr": "§ Formation",
       "kicker_en": "§ Training",
-      "h2_fr": "On vérifie la prise en charge avant de vous engager.",
+      "h2_fr": "Voyons la prise en charge avant que vous signiez",
       "h2_en": "We check funding before you commit.",
-      "subtitle_fr": "Un audit gratuit de 45 minutes, en visio et sans engagement : nous cadrons le besoin de formation, le niveau de départ et ce qu'il faut demander à votre OPCO, sans promettre de taux.",
+      "subtitle_fr": "Un audit gratuit de 45 minutes, en visio : je regarde avec vous le besoin de formation, le niveau de départ et ce qu'il faut demander à votre OPCO. Aucun taux promis.",
       "subtitle_en": "The 45-minute audit is free, with no commitment, by video call. We scope the training need, the starting level and what to ask your OPCO, without promising a rate.",
       "buttons": [
         {
@@ -618,9 +641,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Voir la formation Claude",
+          "label_fr": "Voir les formations",
           "label_en": "See the Claude training",
-          "href": "/formations/claude",
+          "href": "/formations",
           "variant": "ghost"
         }
       ]

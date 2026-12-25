@@ -48,7 +48,7 @@ export default {
       colonnes: [['Publiez', 'Une illustration qu’on ne prendra pas pour une photo'], ['Signalez', "Une scène réaliste qui n'a jamais eu lieu"], ['Évitez', 'Un faux client, un faux salarié, un chantier inventé']],
       p: [
         "Un texte à écrire dans l'image, un fond à retirer : ChatGPT. Un objet à changer sans toucher au reste : Gemini. Une ambiance : Midjourney, dès 10 $ par mois. Au-delà d'un million de dollars de chiffre d'affaires, il impose au moins l'offre Pro, à 60 $ ([Midjourney](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans), lu le 24 décembre 2026).",
-        "Droits et données sont comparés dans [IA image en entreprise](/ressources/guides/ia-image-entreprise). Pour une publicité, voyez [quelle mention afficher](/blog/ai-act-article-50-images-publicitaires)."] },
+        "Droits et données sont comparés dans [IA image en entreprise](/ressources/guides/ia-image-entreprise). Pour une publicité, voyez [quelle mention afficher](/ressources/guides/chatbot-transparence-article-50#mention-image)."] },
 
     { id: 'video', fond: 'papier', 
       h2: 'Vidéo : faut-il un plan, un avatar ou un doublage ?',
@@ -104,7 +104,13 @@ export default {
           "À prix égal, vos essais départagent. Pour 300 messages par mois, un [agent IA](/services/agents-ia) consomme moins de 10 dollars. Le [simulateur de prix des LLM](/ressources/outils/prix-llm-pme) fait le calcul sur votre volume."] },
         { q: 'Gemini ou Claude ?', r: ["Gemini si vos documents sont dans Google Workspace : un seul contrat, et rien à installer. Claude si vous voulez relier d'autres logiciels, puis confier une tâche entière à un agent."] },
         { q: 'Quelle IA pour générer des vidéos ?', r: ["Google Flow ou Runway pour un plan de quelques secondes, Synthesia ou HeyGen pour un présentateur. Les quatre s'essaient gratuitement. Pour publier, payez : [les conditions de HeyGen](https://www.heygen.com/terms), lues le 24 décembre 2026, interdisent l'usage commercial de l'offre gratuite."] },
-        { q: 'Faut-il changer à chaque nouveau modèle ?', r: ["Non. Opus 5.6 et Sonnet 5.6 sont sortis le 21 décembre 2026 ; les noms changent, votre contrat reste. Payez d'abord au mois, puis à l'année quand l'équipe s'en sert chaque jour."] }] },
+        { q: "Quels sont les derniers modèles d'OpenAI ?", r: [
+          "GPT-6.3 Astra, sorti le 11 décembre 2026, pour le travail le plus difficile ; il comprend aussi le son et la vidéo sans transcription ([OpenAI](https://openai.com/index/introducing-gpt-6-3-astra)). GPT-6.2 Sol, quatre fois moins cher par l'API, pour tous les jours.",
+          "Dans ChatGPT Plus, Pro et Business, OpenAI a triplé l'usage d'Astra par rapport à la version précédente. Par l'API, une demande de plus de 272 000 jetons passe en entier au tarif fort : 16 $ le million de jetons lus, 60 $ écrits ([tarifs d'OpenAI](https://developers.openai.com/api/docs/pricing)).",
+          "Deux défauts relevés par OpenAI dans certains de ses tests : Astra passe plus souvent outre un avertissement, et la [génération 6.2](https://openai.com/index/introducing-gpt-6-2-astra-sol) tait plus souvent un fichier introuvable. Donnez-leur peu d'accès, et contrôlez le résultat : ne les croyez pas sur parole."] },
+        { q: 'Faut-il changer à chaque nouveau modèle ?', r: [
+          "Non. Opus 5.6 et Sonnet 5.6 sont sortis le 21 décembre 2026 ; les noms changent, votre contrat reste. Payez d'abord au mois, puis à l'année quand l'équipe s'en sert chaque jour. Les [sorties de Claude](/ressources/outils/calendrier-sorties-claude) ont leur calendrier.",
+          "Un outil branché par l'API se change après essai : vingt cas réels sur l'ancien modèle et sur le nouveau, puis vous gardez le moins cher qui réussit."] }] },
 
     { id: 'cloture', fond: 'rue, nuit (sombre)', 
       h2: "Vous hésitez encore entre deux outils ?",
