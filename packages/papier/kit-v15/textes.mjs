@@ -16,7 +16,7 @@ export const balises = (t) => t
   .replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/~~(.+?)~~/g, '<s>$1</s>');
 export const rendre = (t) => (estAdresse(t) ? adresse(t) : balises(typo(t)));
 const passe = (o) => (typeof o === 'string' ? rendre(o) : Array.isArray(o) ? o.map(passe) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, TECHNIQUES.has(k) ? v : passe(v)])) : o);
-export const lire = async (modele) => (await import(new URL(`../textes/${modele}.mjs`, import.meta.url).href)).default;
+export const lire = async (modele) => (typeof modele === 'object' ? modele : (await import(new URL(`../textes/${modele}.mjs`, import.meta.url).href)).default);
 export const textes = async (modele) => { const d = await lire(modele); return { page: { ...d.page }, ...Object.fromEntries(d.sections.map((s) => [s.id, passe(s)])) }; };
 const MOIS = 'janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre';
 export const echappe = (s) => s.replace(/&(?!(?:nbsp|amp|lt|gt|#\d+);)/g, '&amp;').replace(/</g, '&lt;');

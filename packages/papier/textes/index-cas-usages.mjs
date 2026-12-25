@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 
 const PORTE = { 'support-sav': 'service', 'finance-comptabilite': 'service', rh: 'service', 'generer-plus-de-leads': 'entre-deux', 'centraliser-donnees': 'entre-deux', 'standardiser-processus': 'entre-deux' };
 const CAS = cat.filter((c) => c.genre === 'cas-usages' && !c.noindex).map((c) => c.slug); const derriere = (p) => Object.keys(PORTE).filter((s) => PORTE[s] === p && CAS.includes(s)); const regle = (p) => `slug dans [${derriere(p).join(', ')}]`;

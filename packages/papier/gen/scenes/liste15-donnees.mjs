@@ -1,4 +1,4 @@
-import fs from 'node:fs'; import { teinte, TEINTES } from '../../kit-v15/teintes.mjs';
+import fs from 'node:fs'; import { teinte, TEINTES } from '../../kit-v15/teintes.mjs'; import CATALOGUE from '../../donnees/catalogue.mjs';
 const S = 'https://waimia.com', V = (n) => +n.toFixed(2);
 const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'], COURTS = ['janv.', 'févr.', 'mars', 'avr.', 'mai', 'juin', 'juil.', 'août', 'sept.', 'oct.', 'nov.', 'déc.'];
 const LU = (f) => JSON.parse(fs.readFileSync(new URL('../../donnees/' + f, import.meta.url), 'utf8')), COURTS_ = LU('courts.json'), T = Object.fromEntries(Object.entries(TEINTES).map(([k, v]) => [k, v.jour]));
@@ -7,7 +7,7 @@ export const THEMES = { claude: ['Claude et autres assistants', 'bleu', 'Claude'
 export const typo = (t) => t.replace(/&(?!\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/'/g, '’').replace(/\s+·\s+/g, ' : ').replace(/ ([:;?!»])/g, '&nbsp;$1').replace(/« /g, '«&nbsp;').replace(/pas à pas/g, 'pas&nbsp;à&nbsp;pas').replace(/AI Act/g, 'AI&nbsp;Act').replace(/(\d|\d+er) (?=(?:€|\$|%|h|min|mois|ans|jours|heures|minutes|euros|janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b|[€$%])/g, '$1&nbsp;');
 export const soude = (t) => t.replace(/(?<![\p{L}\d-])[\p{L}\d]{1,8}-[\p{L}\d]{1,7}(?![\p{L}\d-])/gu, '<span class="insec">$&</span>');
 export const bref = (url = '') => { const c = COURTS_[url.replace(/^https:\/\/waimia\.com/, '').replace(/[?#].*$/, '')]; return c ? { bref: typo(c.titre), raison: typo(c.raison), mot: typo(c.court) } : {}; };
-export const contenus = (genre) => JSON.parse(fs.readFileSync(new URL('../../donnees/catalogue.json', import.meta.url), 'utf8')).filter((x) => x.genre === genre && !x.noindex).map((x) => ({ ...x, href: S + x.url, titre: typo(x.titre.replace(/\s*[·|]\s*Waimia$/, '')), extrait: x.extrait ? typo(x.extrait) : '', nom: (THEMES[x.theme] || [])[1] || 'bleu', ...bref(x.url) })).sort((a, b) => (b.publie || '').localeCompare(a.publie || ''));
+export const contenus = (genre) => CATALOGUE.filter((x) => x.genre === genre && !x.noindex).map((x) => ({ ...x, href: S + x.url, titre: typo(x.titre.replace(/\s*[·|]\s*Waimia$/, '')), extrait: x.extrait ? typo(x.extrait) : '', nom: (THEMES[x.theme] || [])[1] || 'bleu', ...bref(x.url) })).sort((a, b) => (b.publie || '').localeCompare(a.publie || ''));
 export const dateLongue = (d) => { const [a, m, j] = d.split('-').map(Number); return `${j === 1 ? '1er' : j}&nbsp;${MOIS[m - 1]}&nbsp;${a}`; };
 export const dateCourte = (d) => { const [, m, j] = d.split('-').map(Number); return `${j === 1 ? '1er' : j}&nbsp;${COURTS[m - 1]}`; };
 

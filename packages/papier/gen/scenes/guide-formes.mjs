@@ -1,5 +1,5 @@
 import { ht, som, cotes } from './billet-modele.mjs'; import { vitre, carton } from './billet-affiches.mjs';
-import fs from 'node:fs'; const CADRES = JSON.parse(fs.readFileSync(new URL('../../donnees/cadrages-lecture.json', import.meta.url), 'utf8'));
+import CADRES from '../../donnees/cadrages.mjs';
 import { garde } from '../../kit-v15/compteurs.mjs';
 const court = (s) => s.replace(/<[^>]+>/g, '');
 export const slugDe = (img) => { const s = /([^/]+?)(?:-paper)?\.\w+$/.exec(img || '')?.[1]; return s && CADRES[s] ? s : ''; };

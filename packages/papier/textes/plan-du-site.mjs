@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 import hub from './hub-services.mjs';
 import { typo } from '../kit-v15/textes.mjs';
 

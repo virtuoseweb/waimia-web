@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 const duels = cat.filter((e) => e.genre === 'comparatifs' && !e.noindex);
 const jour = (d) => new Date(d).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf', 'vingt'][n] || String(n);

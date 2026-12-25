@@ -1,5 +1,4 @@
-import fs from 'node:fs'; import { theatre, tirage } from '../../kit-v15/theatre.mjs'; import { affichette } from '../../kit-v15/affichettes.mjs';
-const CADRES = JSON.parse(fs.readFileSync(new URL('../../donnees/cadrages-lecture.json', import.meta.url), 'utf8'));
+import CADRES, { neufs } from '../../donnees/cadrages.mjs'; import { theatre, tirage } from '../../kit-v15/theatre.mjs'; import { affichette } from '../../kit-v15/affichettes.mjs';
 const encre = (nom, heure, role) => new RegExp(`--a-${role}:([^;]+)`).exec(tirage(nom, heure))[1];
 const bleus = { shape: encre('bleu', 'nuit', 'shape'), soft: 'var(--b64)', pale: 'var(--b76)' }, verts = { shape: encre('conseil', 'nuit', 'shape'), deep: encre('conseil', 'nuit', 'field'), mid: encre('conseil', 'nuit', 'field'), soft: 'var(--b64)', pale: 'var(--b76)' };
 export const ENCRES = { bleu: { ...bleus, mid: 'var(--champ)' }, agents: bleus, sites: bleus, apps: { shape: bleus.shape }, conseil: verts };
@@ -30,7 +29,7 @@ const PROFILS = {
 };
 const CIELS = new Set(['agent-ia-24-7-pme-jour-nuit', 'lovable-vs-developpement-sur-mesure-bateau-papier']);
 const grand = (r) => +(/ width="([\d.]+)"/.exec(r)?.[1] || 0) >= 1400 && +(/ height="([\d.]+)"/.exec(r)?.[1] || 0) >= 560;
-export const dessin = (h, slug) => { let clair = PROFILS[slug] && !CIELS.has(slug); if (clair) h = h.replace('--fd:var(--a-light)', '--fd:var(--a-field)'); return h.replace(/<rect[^>]*>/g, (r) => { if (/ (?:height|width)="-/.test(r)) return ''; if (clair && grand(r)) { clair = false; return r.replace('var(--a-light)', 'var(--a-field)'); } return r; }); };
+export const dessin = (h, slug) => { let clair = (PROFILS[slug] || neufs.has(slug)) && !CIELS.has(slug); if (clair) h = h.replace('--fd:var(--a-light)', '--fd:var(--a-field)'); return h.replace(/<rect[^>]*>/g, (r) => { if (/ (?:height|width)="-/.test(r)) return ''; if (clair && grand(r)) { clair = false; return r.replace('var(--a-light)', 'var(--a-field)'); } return r; }); };
 const foyer = (p0, x0, x1, f) => { const p = [...p0].map((x) => parseInt(x, 36)), mil = (x0 + x1) / 2; let b = 0, m = -1e9; for (let x = 0; x <= 1456 - f; x += 13) { const i = x / 26, j = (x + f) / 26 - .001; let s = 0; for (let k = Math.floor(i); k <= j; k++) s += p[k]; s -= 1.6 * ((x > 6 ? p[Math.floor(i)] : 0) + (x < 1450 - f ? p[Math.floor(j)] : 0)) + Math.abs(x + f / 2 - mil) / 90; if (s > m) { m = s; b = x; } } return b; };
 const pc = (v) => `${+(-v / 14.56).toFixed(3)}%`;
 export function regler(html, slugs, abri = false) {

@@ -1,6 +1,6 @@
-import fs from 'node:fs'; import { vitre, vues, BAS } from './billet15-affiches.mjs'; import { signe, lignesDe, nu } from './billet-modele.mjs'; import { colle } from './comparatif-modele.mjs';
+import fs from 'node:fs'; import CADRES from '../../donnees/cadrages.mjs'; import { vitre, vues, BAS } from './billet15-affiches.mjs'; import { signe, lignesDe, nu } from './billet-modele.mjs'; import { colle } from './comparatif-modele.mjs';
 import { teinte } from '../../kit-v15/teintes.mjs'; import { cssTheatre } from '../../kit-v15/theatre.mjs'; import { cssAffichettes } from '../../kit-v15/affichettes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs';
-const lit = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), CADRES = lit('../../kit-v15/cadrages.json'), COTES = lit('./comparatif-hauts.json'), PLACES = lit('./actualite-places.json'), n = (x) => +x.toFixed(3);
+const lit = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), COTES = lit('./comparatif-hauts.json'), PLACES = lit('./actualite-places.json'), n = (x) => +x.toFixed(3);
 export const bouge = (css, plus = '') => `@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference)${plus}{${css}}}`;
 
 export const enDeux = (h1) => { const m = /^(.{4,68}?)\s?(:)\s+(.+)$/.exec(h1); return m ? [m[1], m[3]] : [h1, '']; };

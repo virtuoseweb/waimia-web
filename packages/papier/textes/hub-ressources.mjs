@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 const SORTES = { guides: ['guides'], comparatifs: ['comparatifs'], outils: ['outils', 'diagnostics'], articles: ['article'], actualites: ['actualite'] };
 const de = (s) => cat.filter((e) => SORTES[s].includes(e.genre) && !e.noindex);
 const total = Object.keys(SORTES).reduce((a, s) => a + de(s).length, 0);

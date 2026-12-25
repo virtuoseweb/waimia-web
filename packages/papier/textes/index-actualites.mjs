@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 const JOUR = '2026-12-24';
 const REVU = '2026-12-23';
 const MAJ = '2026-12-24';

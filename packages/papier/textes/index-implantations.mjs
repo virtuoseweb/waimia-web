@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 
 const VILLE = {
   bordeaux: { nom: 'Bordeaux', papiers: ['devis'], client: true, travail: 'De très petites entreprises, surtout', pile: 'Des devis et des relances que le dirigeant fait lui-même', apprend: "Où nous trouver, et par quelles tâches l'audit commence" },

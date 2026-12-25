@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 import plan from './plan-du-site.mjs';
 
 const n = (...g) => cat.filter((c) => !c.noindex && g.includes(c.genre)).length;

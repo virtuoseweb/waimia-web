@@ -1,10 +1,11 @@
-import { M6 } from './nav6-maisons.mjs'; import { TEINTES } from '../../kit-v15/teintes.mjs';
+import { M6 } from './nav6-maisons.mjs'; import { TEINTES } from '../../kit-v15/teintes.mjs'; import { garde } from '../../kit-v15/compteurs.mjs';
 export const vert = TEINTES.conseil.jour.fond, lilas = TEINTES.agents.jour.fond;
 const n2 = (x) => +x.toFixed(2);
 const leger = (d) => { if (!d.includes('class="trou"')) return d; return d.replace(/<circle [^>]*class="trou"\/>/g, '').replace('<g class="defile">', '<g class="defile"><path class="trou" d="M9 10V470M141 10V470"/>'); };
 const net = (d) => leger(d).replace(/class="([^"]+)"/g, (_, c) => `class="${c.split(' ').map((x) => `z7-${x}`).join(' ')}"`).replace(/(\d)\.(\d)0+(?=[^\d])/g, '$1.$2').replace(/\n/g, '');
 export const taille7 = (nom, e = 1) => { const m = M6[nom]; if (!m) throw new Error(`maison inconnue : ${nom}`); return { l: n2(m.l * e), h: n2(m.h * e), a: m.a.map((v) => n2(v * e)), b: m.b.map((v) => n2(v * e)) }; };
 let num = 0;
+garde(() => num, (v) => { num = v; });
 export const maison7 = (nom, { e = 1, style = '' } = {}) => { const m = M6[nom], t = taille7(nom, e); num++;
   return `<svg class="mz7 mz7-${nom}" viewBox="0 ${-m.h} ${m.l} ${m.h}" style="--w:${t.l};--h:${t.h}${style ? `;${style}` : ''}" aria-hidden="true" focusable="false"><g class="z7-lev">${net(m.d).replace(/ev5/g, `ev7-${num}`)}</g></svg>`; };
 const cran = (c, b = '44%') => `color-mix(in oklab,${c} calc(${b} + var(--j7)*${100 - parseInt(b)}%),var(--nuit))`;

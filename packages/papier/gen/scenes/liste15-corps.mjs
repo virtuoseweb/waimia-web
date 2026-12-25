@@ -1,4 +1,4 @@
-import fs from 'node:fs'; import { TEINTES } from '../../kit-v15/teintes.mjs'; import { affiche15, pose15 } from './liste15-affiche.mjs';
+import { TEINTES } from '../../kit-v15/teintes.mjs'; import { affiche15, pose15 } from './liste15-affiche.mjs'; import CATALOGUE from '../../donnees/catalogue.mjs';
 import { THEMES, typo, soude, bref, dateCourte, valeurs, pluriel, resume } from './liste15-donnees.mjs';
 export const TEXTES = { champ: 'Chercher dans la liste', aide: 'Un mot, un outil, un sujet', essayez: 'Par exemple', rien: 'Rien ne parle de «&nbsp;<span class="lq-mot"></span>&nbsp;» dans cette liste.', rienChoix: 'Rien ne réunit ces choix pour l’instant.', conseil: 'Essayez un mot plus court, ou prenez une de ces portes.', revoir: 'Tout revoir', portes: [['Toutes nos ressources', 'https://waimia.com/ressources'], ['Nous poser la question', 'https://waimia.com/contact']], changer: 'Changer', trier: 'Trier', chercherTrier: 'Chercher ou trier', trierPar: '', legende: '', suite: (n) => `Voir les ${n} autres` };
 export const nu = (t) => t.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, '\u00a0').replace(/"/g, '&quot;');
@@ -6,7 +6,7 @@ const COLLE = /^(à|au|aux|de|des|du|en|la|le|les|un|une)$/i, COLLE2 = /^(avec|d
 const motde = (t) => { const o = [], l = nu(t).split(' '); l.forEach((x, i) => { const g = (o.at(-1) || '').split('\u00a0'), d = g.at(-1), n = [...g, x].join('\u00a0'), k = o.length - 1; if (k < 0) o.push(x); else if (COLLE.test(d) || COLLE2.test(d) ? n.length < (/^d’/.test(d) ? 14 : 13) : i === l.length - 1 && x.length < 3 && n.length < (/^d’/.test(g[0]) ? 16 : 13)) o[k] = n; else if (g[1] && (COLLE.test(d) || COLLE2.test(d))) { o[k] = g.slice(0, -1).join('\u00a0'); o.push(`${d}\u00a0${x}`); } else if (COLLE.test(d)) o[k] = n; else o.push(x); }); return o.join(' '); }, longueur = (t) => Math.max(...t.split(' ').map((x) => x.replace(/&quot;/g, '"').length));
 const net = (t) => ` ${t.toLowerCase().replace(/&nbsp;/g, ' ').replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()} `;
 
-const CAT = new Map(JSON.parse(fs.readFileSync(new URL('../../donnees/catalogue.json', import.meta.url), 'utf8')).map((x) => [x.url, x]));
+const CAT = new Map(CATALOGUE.map((x) => [x.url, x]));
 export const fiche = (href = '') => { const u = href.replace(/^https:\/\/waimia\.com/, '').replace(/[?#].*$/, ''), c = CAT.get(u); return c ? { ...c, ...bref(u), nom: (THEMES[c.theme] || [])[1] || 'bleu' } : {}; };
 
 export const choix15 = (entrees, c) => { const l = valeurs(entrees, c), b = c.bornes; if (c.forme !== 'ligne' || !b || l.length < 5) return l.filter(({ n }) => n < entrees.length).map(({ v, n }) => ({ id: v, vals: [v], n, nom: c.nom(v) }));

@@ -1,5 +1,5 @@
-import fs from 'node:fs'; import { vitre } from './billet-affiches.mjs'; import { signe } from './billet-modele.mjs'; import { tirage } from '../../kit-v15/theatre.mjs'; import { teinte } from '../../kit-v15/teintes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs'; import { cssTheatre } from '../../kit-v15/theatre.mjs'; import { cssAffichettes } from '../../kit-v15/affichettes.mjs';
-const lit = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), CADRES = lit('../../donnees/cadrages-lecture.json'), COTES = lit('./comparatif-hauts.json'), n = (x) => +x.toFixed(3);
+import fs from 'node:fs'; import CADRES from '../../donnees/cadrages.mjs'; import { vitre } from './billet-affiches.mjs'; import { signe } from './billet-modele.mjs'; import { tirage } from '../../kit-v15/theatre.mjs'; import { teinte } from '../../kit-v15/teintes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs'; import { cssTheatre } from '../../kit-v15/theatre.mjs'; import { cssAffichettes } from '../../kit-v15/affichettes.mjs';
+const lit = (f) => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')), COTES = lit('./comparatif-hauts.json'), n = (x) => +x.toFixed(3);
 export const bouge = (css, plus = '') => `@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference)${plus}{${css}}}`;
 
 const LIEN = / (?:ou|vs|contre) /g, FIN = /,| \(| (?:pour|en|dans|chez|quand) |\s?[?!.]|$/;

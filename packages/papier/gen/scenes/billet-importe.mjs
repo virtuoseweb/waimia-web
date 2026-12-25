@@ -1,7 +1,8 @@
 import fs from 'node:fs'; import path from 'node:path'; import { pathToFileURL } from 'node:url'; import { liste } from '../../bin/affiche.mjs';
-const G = path.resolve(process.env.G || '../../../goal-excellence/src/content/blog'), { applyPricingTokens } = await import(pathToFileURL(path.join(G, '../../data/pricing.ts')).href), DESSINS = new Set(liste());
+const G = process.env.G && path.resolve(process.env.G), { applyPricingTokens } = G ? await import(pathToFileURL(path.join(G, '../../data/pricing.ts')).href) : { applyPricingTokens: (x) => x }, DESSINS = new Set(liste());
 const deco = (s) => s.replace(/&nbsp;|\u00a0|\u202f/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&rsquo;|\u2019/g, "'").replace(/&#x([\da-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16))).replace(/&amp;/g, '&');
-export const ligne = (h) => deco(applyPricingTokens(h).replace(/<code[^>]*>([\s\S]*?)<\/code>/g, '`$1`').replace(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (_, u, x) => `[${x.replace(/<[^>]+>/g, '').replace(/[[\]]/g, '').replace(/\s*→\s*$/, '')}](${u.replace(/\(/g, '%28').replace(/\)/g, '%29')})`).replace(/<\/?(strong|b)\b[^>]*>/g, '**').replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
+const resolu = (h) => { const x = applyPricingTokens(h); if (/\{\{prix\./.test(x)) throw new Error(`prix non résolu : ${x.slice(0, 80)}. Donner G, ou un contenu dont les prix sont posés`); return x; };
+export const ligne = (h) => deco(resolu(h).replace(/<code[^>]*>([\s\S]*?)<\/code>/g, '`$1`').replace(/<a\b[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g, (_, u, x) => `[${x.replace(/<[^>]+>/g, '').replace(/[[\]]/g, '').replace(/\s*→\s*$/, '')}](${u.replace(/\(/g, '%28').replace(/\)/g, '%29')})`).replace(/<\/?(strong|b)\b[^>]*>/g, '**').replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
 export const nMots = (s) => (s.replace(/\]\([^)]*\)/g, '').match(/[\p{L}\d][\p{L}\d’'.,/-]*/gu) || []).length;
 export const phrases = (s) => { const r = []; let d = 0; for (const m of s.matchAll(/(?<=[.!?…](?: ?»)?(?:\*\*)?(?:\))?) (?=[A-ZÀ-ÝŒ«[*`\d])/g)) { const a = s.slice(d, m.index); if (/(?:\b(?:M|MM|Mme|art|p|n°|vs|etc|cf|ex|no|al)\.)$/i.test(a) || (a.match(/\(/g) || []).length > (a.match(/\)/g) || []).length || (a.match(/«/g) || []).length > (a.match(/»/g) || []).length || (a.match(/\*\*/g) || []).length % 2) continue; r.push(a); d = m.index + 1; } r.push(s.slice(d)); return r; };
 export const decoupe = (s, max = 60) => { if (nMots(s) <= max) return [s]; const r = []; for (const p of phrases(s)) { if (r.length && nMots(`${r.at(-1)} ${p}`) <= max) r[r.length - 1] += ` ${p}`; else r.push(p); } if (r.length > 1 && nMots(r.at(-1)) < 9) { const f = r.pop(); r[r.length - 1] += ` ${f}`; } return r; };
@@ -37,25 +38,23 @@ export function importe(d) {
   return { d, dec, lede, rep, bref, apres, hors, p0, parties, bande, affiche, faq: (d.faq_fr || []).map((x) => ({ q: ligne(x.q), r: decoupe(ligne(x.a)) })), sources: (d.sources || []).map((s) => [ligne(s.name), s.url]), suites: (d.relatedPosts || []).map((s) => `/blog/${s}`) };
 }
 const js = (o, n = 2) => { const p = ' '.repeat(n); if (typeof o === 'string') return o.includes("'") || o.includes('\n') ? JSON.stringify(o) : `'${o.replace(/\\/g, '\\\\')}'`; if (Array.isArray(o)) { const c = `[${o.map((x) => js(x, n + 2)).join(', ')}]`; return c.length < 150 ? c : `[\n${o.map((x) => `${p}  ${js(x, n + 2)}`).join(',\n')}]`; } const c = `{ ${Object.entries(o).filter(([, v]) => v !== undefined).map(([k, v]) => `${k}: ${js(v, n + 2)}`).join(', ')} }`; return c; };
+const jourDe = (v) => (v ? new Date(v).toISOString().slice(0, 10) : undefined), pleins = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== ''));
+export const texteDe = (x, page = {}) => { const { d } = x, corps = [...x.apres.map((p) => ({ p })), ...x.hors];
+  return { page: { modele: 'billet', route: `/blog/${d.slug}`, requete: '', ...pleins({ title: d.seoTitle_fr || d.title_fr, ressource: d.lead_magnet, theme: d.category, publie: jourDe(d.publishedAt), maj: jourDe(d.updatedAt), affiche: x.affiche }), ...pleins(page) }, faits: [],
+    sections: [{ id: 'heros', h1: d.h1_fr || d.title_fr, lede: x.lede, ...pleins({ bande: x.bande }) }, { id: 'reponse', ...pleins({ h2: x.p0.h2 }), reponse: x.rep, bref: x.bref, ...(corps.length ? { corps } : {}) },
+      ...x.parties, { id: 'sources', sources: x.sources }, { id: 'suites', affiches: x.suites.map((href) => ({ href })) }, { id: 'questions', questions: x.faq }] }; };
 export function module(nom, x) {
-  const { d } = x, vides = x.faq.length < 5 || x.faq.length > 7 ? [`questions : ${x.faq.length} (5 à 7)`] : [];
-  return `// textes/${nom}.mjs : /blog/${d.slug}. Importé tel quel par gen/scenes/billet-importe.mjs depuis l'article servi, mis à jour le ${d.updatedAt || d.publishedAt}.
+  const { d } = x, T = texteDe(x), vides = x.faq.length < 5 || x.faq.length > 7 ? [`questions : ${x.faq.length} (5 à 7)`] : [];
+  const section = (s) => { const { id, ...r } = s; return `    { id: '${id}',${id === 'reponse' && !s.h2 ? ' // h2 : l’article servi n’en a pas, le modèle met le sien' : ''}\n${Object.entries(r).filter(([, v]) => v !== undefined).map(([k, v]) => `      ${k}: ${js(v, 6)}`).join(',\n')} }`; };
+  return `// textes/${nom}.mjs : /blog/${d.slug}. Importé tel quel par gen/scenes/billet-importe.mjs depuis l'article servi, mis à jour le ${T.page.maj || T.page.publie}.
 // Ce que le modèle remplit seul : affiche, teinte, nom de l'arrêt, titre court, durée, date, sommaire, ressource du milieu, affiches et raisons du quai, correspondances, clôture.
 ${[...x.dec, ...vides].map((v) => `// À DÉCIDER · ${v}`).join('\n')}
 export default {
-  page: { modele: 'billet', route: '/blog/${d.slug}', requete: '', title: ${js(d.seoTitle_fr || d.title_fr)}${d.lead_magnet ? `, ressource: '${d.lead_magnet}'` : ''}, theme: '${d.category}', publie: '${d.publishedAt.slice(0, 10)}'${d.updatedAt ? `, maj: '${d.updatedAt.slice(0, 10)}'` : ''}${x.affiche ? `, affiche: '${x.affiche}'` : ''} },
+  page: ${js(T.page)},
   faits: [],
   sections: [
-    { id: 'heros', h1: ${js(d.h1_fr || d.title_fr)},
-      lede: ${js(x.lede)}${x.bande ? `,\n      bande: ${js(x.bande)}` : ''} },
-    { id: 'reponse', ${x.p0.h2 ? `h2: ${js(x.p0.h2)},` : '// h2 : l’article servi n’en a pas, le modèle met le sien'}
-      reponse: ${js(x.rep)},
-      bref: ${js(x.bref, 6)}${x.apres.length || x.hors.length ? `,\n      corps: ${js([...x.apres.map((p) => ({ p })), ...x.hors], 6)}` : ''} },
-${x.parties.map((p) => `    { id: '${p.id}', h2: ${js(p.h2)},\n      corps: [\n${p.corps.map((b) => `        ${js(b, 8)}`).join(',\n')}] },`).join('\n')}
-    { id: 'sources', sources: ${js(x.sources, 6)} },
-    { id: 'suites', affiches: [${x.suites.map((h) => `{ href: '${h}' }`).join(', ')}] },
-    { id: 'questions', questions: ${js(x.faq, 6)} },
+${T.sections.map(section).join(',\n')},
   ],
 };
 `; }
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) { const [, , slug, nom, ou = 'textes'] = process.argv; const x = importe(JSON.parse(fs.readFileSync(path.join(G, `${slug}.json`), 'utf8'))), f = path.join(ou, `${nom}.mjs`); if (fs.existsSync(f) && !process.env.FORCE) { console.error(`${f} existe déjà : FORCE=1 pour le refaire, les décisions prises à la main seraient perdues`); process.exit(1); } fs.writeFileSync(f, module(nom, x)); console.log(`${f} : ${x.parties.length} parties, ${x.faq.length} questions, ${x.sources.length} sources\n${x.dec.map((v) => `  à décider : ${v}`).join('\n')}`); }
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) { const [, , slug, nom, ou = 'textes'] = process.argv; if (!G) { console.error('G = le dossier des articles servis, src/content/blog'); process.exit(2); } const x = importe(JSON.parse(fs.readFileSync(path.join(G, `${slug}.json`), 'utf8'))), f = path.join(ou, `${nom}.mjs`); if (fs.existsSync(f) && !process.env.FORCE) { console.error(`${f} existe déjà : FORCE=1 pour le refaire, les décisions prises à la main seraient perdues`); process.exit(1); } fs.writeFileSync(f, module(nom, x)); console.log(`${f} : ${x.parties.length} parties, ${x.faq.length} questions, ${x.sources.length} sources\n${x.dec.map((v) => `  à décider : ${v}`).join('\n')}`); }

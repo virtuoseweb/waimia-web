@@ -1,6 +1,6 @@
-import fs from 'node:fs'; import { P } from '../../kit-v15/couleurs.mjs'; import { tirage, decoupe } from '../../kit-v15/theatre.mjs';
+import CADRES from '../../donnees/cadrages.mjs'; import { P } from '../../kit-v15/couleurs.mjs'; import { tirage, decoupe } from '../../kit-v15/theatre.mjs';
 const DE = (t) => Object.fromEntries(t.split(';').map((x) => x.split(/:(.*)/s).slice(0, 2)).filter(([k]) => k.startsWith('--')));
-const PAGE = DE(P.vars), faites = new Map(), CADRES = JSON.parse(fs.readFileSync(new URL('../../kit-v15/cadrages.json', import.meta.url), 'utf8'));
+const PAGE = DE(P.vars), faites = new Map();
 export const pose15 = (slug, nom) => `${nom}${slug && (CADRES[slug]?.[2] ?? 99) <= 6 ? ' haut' : ''}`;
 const encre = (v, L, n = 0) => { const m = /^var\((--[\w-]+)\)$/.exec(v.trim()); if (!m) return v.trim(); const w = L[m[1]] ?? PAGE[m[1]]; if (w === undefined || n > 8) throw new Error(`affiche15 : encre inconnue ${v}`); return encre(w, L, n + 1); };
 export function affiche15(slug, nom = 'bleu', heure = 'jour') {

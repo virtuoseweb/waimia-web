@@ -1,9 +1,9 @@
-import fs from 'node:fs'; import { typo } from '../../kit-v15/textes.mjs';
+import fs from 'node:fs'; import { typo } from '../../kit-v15/textes.mjs'; import CATALOGUE from '../../donnees/catalogue.mjs';
 const lis = (f) => JSON.parse(fs.readFileSync(new URL(`../../donnees/${f}`, import.meta.url), 'utf8')), COURTS = lis('courts.json'), S = 'https://waimia.com';
 const GENRES = { article: 0, guides: 1, outils: 2, diagnostics: 2, comparatifs: 3, actualite: 4 };
 export const net = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 const VIDES = new Set('les des une un du de la le et ou en au aux pour par sur sans avec dans est sont que qui quoi ce ces cette son ses vos votre nos notre plus pas ne se sa il elle on vous nous tout tous toute comment quand leur leurs chez fait faire etre avoir ont peut entre vers comme apres avant deja'.split(' '));
-const RES = lis('catalogue.json').filter((c) => !c.noindex && c.genre in GENRES);
+const RES = CATALOGUE.filter((c) => !c.noindex && c.genre in GENRES);
 export const COMPTE = RES.length;
 export const index = () => `<ul class="ix" id="ix" hidden>${RES.map((c) => { const k = COURTS[c.url] || {}, titre = k.titre || c.titre, raison = k.raison || '', vus = new Set(net(`${titre} ${raison}`).split(' ')), plus = [...new Set(net(`${c.titre} ${c.meta || c.extrait || ''} ${c.theme || ''}`).split(' '))].filter((m) => m.length > 2 && !VIDES.has(m) && !vus.has(m));
   return `<li data-g="${GENRES[c.genre]}" data-m="${plus.join(' ')}"><a href="${S}${c.url}">${typo(titre)}</a><p>${typo(raison)}</p></li>`; }).join('')}</ul>`;

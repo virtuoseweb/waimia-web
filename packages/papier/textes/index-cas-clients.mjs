@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 
 const ETIQUETTE = { realise: 'Projet réalisé', cours: 'Projet en cours', interne: 'Projet interne', ailleurs: 'Cas documenté, non réalisé par Waimia' };
 const ETAT = {

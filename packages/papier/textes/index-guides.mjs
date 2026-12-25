@@ -1,4 +1,4 @@
-import cat from '../donnees/catalogue.json' with { type: 'json' };
+import cat from '../donnees/catalogue.mjs';
 const guides = cat.filter((e) => e.genre === 'guides' && !e.noindex);
 
 const lignes = {

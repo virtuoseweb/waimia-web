@@ -1,5 +1,5 @@
-import fs from 'node:fs'; import { vitre } from './billet-affiches.mjs'; import { teinte } from '../../kit-v15/teintes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs'; import { cssTheatre } from '../../kit-v15/theatre.mjs'; import { cssAffichettes } from '../../kit-v15/affichettes.mjs';
-const CADRES = JSON.parse(fs.readFileSync(new URL('../../donnees/cadrages-lecture.json', import.meta.url), 'utf8')), n = (x) => +x.toFixed(2);
+import CADRES from '../../donnees/cadrages.mjs'; import { vitre } from './billet-affiches.mjs'; import { teinte } from '../../kit-v15/teintes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs'; import { cssTheatre } from '../../kit-v15/theatre.mjs'; import { cssAffichettes } from '../../kit-v15/affichettes.mjs';
+const n = (x) => +x.toFixed(2);
 export const bouge = (css, plus = '') => `@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference)${plus}{${css}}}`;
 
 export const sujetDe = (slug, html) => {

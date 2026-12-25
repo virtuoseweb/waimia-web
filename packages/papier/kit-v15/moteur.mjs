@@ -1,4 +1,4 @@
-import fs from 'node:fs';
+import fs from 'node:fs'; import CATALOGUE from '../donnees/catalogue.mjs'; import CADRES from '../donnees/cadrages.mjs';
 import { cachet } from './papier.mjs'; import { section, direct, tableau, etapes, aparte, temoin, questions, ressource, cloture, suite, bouton, formulaire, jsTache } from './blocs.mjs';
 import * as PA from './papeterie.mjs'; import * as FI from './fichier.mjs'; import * as GE from './gestes.mjs'; import { gabarit, cssGabarit, jsGabarit } from './gabarit.mjs'; import { calcul, cssTicket, jsTicket } from './ticket.mjs'; import { qui, cssQui } from './scenes/cadran.mjs'; import { passage } from './passages.mjs';
 import { heros, planH, cadreH, anneaux, fil, signature } from './heros.mjs'; import { entete } from './base.mjs'; import { pied } from './pied.mjs';
@@ -7,7 +7,7 @@ import { riche as richeKit, nu, TECHNIQUES } from './textes.mjs'; import { ht, l
 import { garde } from './compteurs.mjs';
 const riche = (t, adr = false) => richeKit(t, adr);
 const lis = (f, d) => { try { return JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')); } catch { return d; } };
-const CAT = lis('../donnees/catalogue.json', []), PAR = new Map(CAT.map((p) => [p.url, p])), RUB = lis('../donnees/rubriques.json', {}), COURTS = { ...lis('../donnees/courts.json', {}), ...RUB }, REGLAGE = lis('./hauteurs.json', {}), CADRES = lis('./cadrages.json', {});
+const CAT = CATALOGUE, PAR = new Map(CAT.map((p) => [p.url, p])), RUB = lis('../donnees/rubriques.json', {}), COURTS = { ...lis('../donnees/courts.json', {}), ...RUB }, REGLAGE = lis('./hauteurs.json', {});
 const TH = { applications: 'apps', donnees: 'apps', agents: 'agents', web: 'sites', acquisition: 'sites', studio: 'sites', conformite: 'conseil', conseil: 'conseil', formation: 'conseil' }, MET = { bleu: 'auto', agents: 'agents', apps: 'apps', conseil: 'conseil', sites: 'sites' };
 const GENRE = { article: 'Article', guides: 'Guide', services: 'Service', actualite: 'Actualité', outils: 'Outil', comparatifs: 'Comparatif', secteurs: 'Secteur', cases: 'Cas client', implantations: 'Près de chez vous', formations: 'Formation', 'cas-usages': 'Cas d’usage', diagnostics: 'Diagnostic', demonstrations: 'Démonstration' };
 const PILIER = { applications: '/services/applications-internes', automatisation: '/services/automatisations', agents: '/services/agents-ia', claude: '/services/integration-claude', web: '/services/site-web-ia', commercial: '/services/systeme-commercial', acquisition: '/services/systeme-acquisition', donnees: '/services/donnees-reporting', conseil: '/services/consultant-ia-claude', conformite: '/conformite-ia', formation: '/formations' };

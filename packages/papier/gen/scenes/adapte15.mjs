@@ -1,8 +1,8 @@
-import fs from 'node:fs'; import path from 'node:path';
+import path from 'node:path'; import CATALOGUE from '../../donnees/catalogue.mjs';
 import { ecrire } from '../../kit-v15/page.mjs'; import { monte } from '../../kit-v15/moteur.mjs'; import { estAdresse } from '../../kit-v15/textes.mjs'; import { ouverturePapier } from '../../kit-v15/scenes/papiers.mjs';
 import { PLAN, PAGES } from './plans15.mjs';
 const V2 = path.dirname(path.dirname(path.dirname(new URL(import.meta.url).pathname)));
-const CAT = new Map(JSON.parse(fs.readFileSync(path.join(V2, 'donnees/catalogue.json'), 'utf8')).map((p) => [p.url, p]));
+const CAT = new Map(CATALOGUE.map((p) => [p.url, p]));
 const PHOTO = '/_blob/bc7dd80439284e33239c66b0a9e32f48', AVATAR = '/_blob/783a37e1c787f91a04c42ed89d31bd62';
 const joint = (...l) => l.flat(9).filter(Boolean).join('\n\n');
 
