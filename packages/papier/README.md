@@ -42,6 +42,7 @@ const { page, jsonLd } = await pagePapier('secteurs', slug);
 
 - `src/lib/papier.ts` donne au paquet les collections passées par leurs schémas et le code du site. `jsonLd` porte ce que la page montre : fil d'Ariane, questions, vidéos.
 - `src/layouts/Papier.astro` pose la tête, la police, les cookies et les statistiques. Ni `global.css` ni `ClientRouter`.
+- La police est `public/fonts/schibsted-grotesk.woff2` : Schibsted Grotesk variable, 400 à 900, jeu latin de Google Fonts (v7, licence SIL OFL 1.1). Les flèches « → » n'y sont pas et prennent la police du système.
 - La liste des pages, les pages voisines et le cadrage d'un dessin récent se calculent à chaque construction. En `dev`, relancer le serveur après un changement de contenu.
 - Revenir en arrière : remettre l'ancienne route.
 
@@ -73,7 +74,6 @@ Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à 
 ## Ce qui manque avant la mise en ligne
 
 - Les formulaires des pages uniques (contact, diagnostic, lettre des articles, ressources) se branchent avec leur page.
-- La police Schibsted Grotesk n'est pas dans `public/fonts/`.
 - `/secteurs` et `/modeles-ia` n'existent pas encore, et le menu y renvoie.
 - Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Trois outils (calculateur de rentabilité, prix des modèles, grille des tâches) attendent ce qu'on y remplit.
 - Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `formulaires.mjs`, `hors-build.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.
