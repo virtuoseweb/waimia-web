@@ -38,6 +38,8 @@ export const finir = (S, { M, mod }) => { const L = mod.sections, de = (id) => L
   S.audit = laFin(S.audit, mod);
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--tm:tel:(\d+)-->/g, (_, h) => caissesTel(mod, +h));
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--tm:[\w:-]+-->/g, '');
+  const teintes = (h) => /^\s*<section\b[^>]*style="(--fond:[^"]+)"/.exec(h)?.[1], jour = Object.values(S).map(teintes).find((x) => x?.includes('--t:var(--encre)'));
+  for (const k of Object.keys(S)) if (S[k].includes('<div class="tm-ail ') && !teintes(S[k])) { if (!jour) throw new Error('aucune section teintée : le dessin de ' + k + ' serait noir'); S[k] = S[k].replaceAll('<div class="tm-ail ', () => `<div style="${jour}" class="tm-ail `); }
   if (!charge(mod).some((c) => c.g === 'cv')) for (const k of Object.keys(S)) S[k] = S[k].replaceAll(dessin('cv'), dessin('feuille')); };
 const FEUILLE = `.page{--grain:url(${GRAIN.uri})}` + cssGens + cssOutils + cssOuverture + cssCorps + cssExemple + cssExercice + cssSuite + cssPreuve + cssErreur + cssDecision + cssFin + cssAilleurs + cssMouvement.replace('/*tm:suite*/', () => mouvementExemple + mouvementPreuve + mouvementErreur + mouvementSuite + mouvementDecision + mouvementFin);
 export const cssSite = '.tm-v .tm-dl{font-family:var(--titre);font-weight:800;font-size:20px;line-height:1.2;letter-spacing:-.012em;margin-bottom:10px;color:var(--encre)}@media (max-width:900px){.tm-v .tm-dl{font-size:18px;margin-bottom:6px}}';

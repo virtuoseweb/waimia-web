@@ -84,7 +84,7 @@ const ContactSchema = z.object({
   /** Téléphone : s'il est donné, 9 à 15 chiffres (cf lib/phone.ts). */
   phone: facultatif(z.string().trim().max(30).refine(isValidPhone)),
   /** Ce que la personne a choisi sur une page de campagne : une tâche, un défaut à régler. */
-  tache: facultatif(z.string().trim().max(200)),
+  tache: facultatif(z.string().trim().max(200)).catch(undefined),
   company: z.string().max(100).optional(),
   role: z.string().max(100).optional(),
   /** Objet choisi dans le formulaire (audit, projet, formation, autre). */

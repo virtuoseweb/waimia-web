@@ -82,10 +82,24 @@ export const navigation = ({ titre, css, corps, script }, actif) => {
   if (/à créer/.test(net.slice(0, net.indexOf('</header>')))) throw new Error('menu : la mention « page à créer » est restée');
   return { titre, css: [style], corps: net, script: js };
 };
+// Les maquettes gardent « e-mail » ou « faut-il » d'un seul tenant par un trait d'union spécial (U+2011). On ne le tape pas, on ne le cherche pas,
+// et rien ne dit qu'un moteur le lise comme le vrai : le site écrit le trait ordinaire et garde le mot entier par le style
+const TRAIT = '\u2011', MOT = /[\p{L}\p{N}’'&]*(?:\u2011[\p{L}\p{N}’']+)+/gu;
+const OPAQUE = /(<(?:script|style)\b[\s\S]*?<\/(?:script|style)>|<!--[\s\S]*?-->)/i, BALISE = /(<\/?[a-z](?:[^>"']|"[^"]*"|'[^']*')*>)/i;
+const traits = (html) => {
+  let part = 0; // dans un dessin ou une liste de choix, le mot reste nu
+  const mots = (x, i) => {
+    if (i % 2) part += /^<(?:svg|textarea|option|title)\b/i.test(x) && !x.endsWith('/>') ? 1 : /^<\/(?:svg|textarea|option|title)>/i.test(x) ? -1 : 0;
+    return i % 2 || part ? x : x.replace(MOT, '<bdi class="uni">$&</bdi>');
+  };
+  const r = html.split(OPAQUE).map((x, i) => (i % 2 ? x : x.split(BALISE).map(mots).join(''))).join('').replaceAll(TRAIT, '-');
+  if (part) throw new Error('page mal fermée : un dessin ou une liste de choix reste ouvert');
+  return r;
+};
 // enPage : ce que le site change à une page assemblée. Une page qui a déjà son <main> garde le sien
 export const enPage = ({ titre, css, corps, script }) => {
   const sien = /<main\b/.test(corps);
-  return { titre, css: image(sien ? css.join('\n') : cssMain(css.join('\n'))), corps: lien(image(sien ? corps : corpsMain(corps))), script };
+  return { titre, css: `${image(sien ? css.join('\n') : cssMain(css.join('\n')))}.uni{white-space:nowrap}`, corps: traits(lien(image(sien ? corps : corpsMain(corps)))), script };
 };
 
 async function article(modele, { page: p, sections }, donnees) {
@@ -99,7 +113,7 @@ async function article(modele, { page: p, sections }, donnees) {
     texte.page.affiche = voisine.affiche;
   }
   const y = await M.monter(texte, { dire: () => {}, ...(modele === 'billet' ? {} : { formes: FORMES_SITE, cotesDe: COTES_SITE, plus: cssSite(texte.sections) }) });
-  return { page: compose({ titre: y.titre, sections: y.sections, css: y.css, script: y.script, classe }), voir: [...voir, ...y.voir] };
+  return { page: compose({ titre: y.titre, sections: y.sections, css: y.css + (modele === 'billet' ? '' : ETAPES), script: y.script, classe }), voir: [...voir, ...y.voir] };
 }
 
 // une page de campagne finit par la demande elle-même : deux champs, et ce qu'on a choisi plus haut. Ses mots sont ceux de la maquette, son bouton celui de la page ; ces pages font choisir une tâche ou un défaut, le feuillet dit donc « point de départ »
@@ -112,6 +126,11 @@ const finirParLaDemande = (sections) => {
   C.etats = DEMANDE.etats;
 };
 
+// « Qui intervient » montre la carte de visite, que les maquettes ne posent que dans une section qui a ses couleurs
+const QUI = '.qui-s{--t:var(--encre);--t2:var(--encre-2);--fe-a:var(--pale)}';
+// une liste d'étapes hors d'un billet, qui seul a une couleur de ligne : le trait qui relie les numéros
+const ETAPES = '.bi-etapes{--voie:var(--champ)}';
+
 function scene(modele, M) {
   const S = SCENES[modele], F = PAGES[modele] || {};
   M.page.theme ||= CATALOGUE.get(M.page.route)?.theme || '';
@@ -122,7 +141,7 @@ function scene(modele, M) {
   S.prepare?.(M);
   const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
   S.finir?.(y.sections, { M, mod: M });
-  return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || '') + (S.cssSite || ''), script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
+  return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || '') + (S.cssSite || '') + QUI, script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
 }
 
 // slugDe : la ressource que demande un formulaire. Sur la page d'un outil, l'outil ; dans un article, celle du milieu ; sinon celle de sa section

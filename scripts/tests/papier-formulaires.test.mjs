@@ -8,7 +8,7 @@ import './_src-hooks.mjs';
 import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
-import { existsSync, realpathSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
@@ -43,16 +43,19 @@ const routes = Object.fromEntries(await Promise.all(['contact', 'lead-magnet', '
 // Le script du site, tel que Papier.astro le charge
 const [{ text: SCRIPT }] = depuis('astro')('esbuild').buildSync({ entryPoints: [join(ROOT, 'src/scripts/papier-formulaires.ts')], bundle: true, format: 'iife', write: false }).outputFiles;
 
+// Le script de provenance, que la mise en page pose avant celui de la page
+const [, PROVENANCE] = /<script is:inline>([\s\S]*)<\/script>/.exec(readFileSync(join(ROOT, 'src/components/seo/Provenance.astro'), 'utf8'));
+
 const VISITEUR = 'visiteur@exemple.fr';
 let ip = 0;
 const attend = async (vrai, quoi) => { for (let i = 0; i < 200; i++) { if (vrai()) return; await new Promise((r) => setTimeout(r, 10)); } assert.fail(`rien ne vient : ${quoi}`); };
 
 /** Ouvre une vraie page. `scripts` à faux : ce que voit un navigateur sans JavaScript. */
-async function ouvre(collection, slug, scripts = true) {
-  const { page } = await papier.page(collection, slug), envois = [], erreurs = [], console = new VirtualConsole();
-  console.on('jsdomError', (e) => { if (!/Not implemented|Could not parse CSS/.test(e.message)) erreurs.push(e.detail?.message || e.message); });
-  const { window } = new JSDOM(`<!doctype html><html lang="fr-FR"><body>${page.corps}${scripts ? `<script>(()=>{${page.script}\n})()</script><script>${SCRIPT}</script>` : ''}</body></html>`, {
-    url: `https://waimia.com/${collection}/${slug}`, pretendToBeVisual: true, virtualConsole: console, ...(scripts && { runScripts: 'dangerously' }),
+async function ouvre(collection, slug, scripts = true, requete = '') {
+  const { page } = await papier.page(collection, slug), envois = [], erreurs = [], departs = [], console = new VirtualConsole();
+  console.on('jsdomError', (e) => { if (/navigation/.test(e.message)) departs.push(e.message); else if (!/Not implemented|Could not parse CSS/.test(e.message)) erreurs.push(e.detail?.message || e.message); });
+  const { window } = new JSDOM(`<!doctype html><html lang="fr-FR"><body>${page.corps}${scripts ? `<script>${PROVENANCE}</script><script>(()=>{${page.script}\n})()</script><script>${SCRIPT}</script>` : ''}</body></html>`, {
+    url: `https://waimia.com/${collection}/${slug}${requete}`, pretendToBeVisual: true, virtualConsole: console, ...(scripts && { runScripts: 'dangerously' }),
     beforeParse(w) {
       // Ce que jsdom n'a pas et que les scènes appellent : elles restent immobiles, les formulaires marchent
       w.matchMedia = (media) => ({ media, matches: /reduce/.test(media), addEventListener() {}, removeEventListener() {} });
@@ -63,8 +66,8 @@ async function ouvre(collection, slug, scripts = true) {
       w.fetch = (adresse, init) => { envois.push([adresse, JSON.parse(init.body)]); return appelle(adresse, init.body, 'application/json'); };
     },
   });
-  for (const champ of window.document.querySelectorAll('[name="_t"]')) if (scripts) champ.value = String(Date.now() - 60_000); // page ouverte depuis une minute
-  return { window, document: window.document, envois, erreurs, texte: page.corps };
+  for (const champ of window.document.querySelectorAll('[name="_t"]')) if (champ.value) champ.value = String(champ.value - 60_000); // page ouverte depuis une minute, si elle a noté l'heure
+  return { window, document: window.document, envois, erreurs, departs };
 }
 const appelle = (adresse, body, type, entetes = {}) => {
   assert.ok(routes[adresse], `aucune route ${adresse}`);
@@ -77,7 +80,7 @@ const envoie = (form) => form.dispatchEvent(new form.ownerDocument.defaultView.E
 const PAGES = [['guides', 'claude-skills'], ['comparatifs', 'claude-vs-chatgpt-pme'], ['blog', 'claude-max-pme'], ['blog', 'claude-opus-5-6-sonnet-5-6'], ['outils', 'guide-achat-claude-pme'], ['services', 'integration-claude'], ['services', 'consultant-ia-claude']];
 
 for (const [collection, slug] of PAGES) test(`${collection}/${slug} : la ressource demandée part en pièce jointe, et la page le dit`, async () => {
-  const { document, envois, erreurs } = await ouvre(collection, slug), form = document.querySelector('form[data-envoi="ressource"]'), dit = form.querySelector('.fo-dit');
+  const { document, envois, erreurs } = await ouvre(collection, slug, true, '?utm_source=linkedin'), form = document.querySelector('form[data-envoi="ressource"]'), dit = form.querySelector('.fo-dit');
   assert.deepEqual(erreurs, []);
   remplis(form, { email: 'visiteur@' });
   envoie(form);
@@ -91,6 +94,8 @@ for (const [collection, slug] of PAGES) test(`${collection}/${slug} : la ressour
   assert.deepEqual([adresse, corps.email, corps.company, corps.website, corps.lang], ['/api/lead-magnet', VISITEUR, 'Atelier Test', '', 'fr']);
   assert.deepEqual(chez(VISITEUR).flatMap((e) => (e.attachments || []).map((a) => a.filename)), ressource.attachments.map((a) => a.filename));
   assert.ok(dit.textContent.includes(VISITEUR));
+  assert.deepEqual([corps.source.utm_source, corps.source.landing, corps.source.entry], ['linkedin', `/${collection}/${slug}`, 'direct'], 'la provenance suit la demande');
+  assert.ok(form.querySelector('a[href="/politique-confidentialite"]') && form.textContent.includes('Responsable'), 'qui reçoit l’adresse, et pourquoi');
   assert.equal(appels.some((a) => a.host === 'connect.mailerlite.com'), false, 'sans la case, personne n’est inscrit');
 });
 
@@ -99,8 +104,9 @@ test('ressource : la case cochée inscrit à la lettre ; un échec se lit et l�
   remplis(form, { email: VISITEUR });
   panne = true;
   envoie(form);
-  await attend(() => form.dataset.etat === 'erreur', 'l’erreur');
-  assert.ok(dit.textContent.length > 20 && form.elements.namedItem('email').value === VISITEUR, dit.textContent);
+  await attend(() => form.dataset.etat === 'echec', 'l’échec');
+  assert.ok(dit.textContent.includes('contact@virtuoseweb.fr') && form.elements.namedItem('email').value === VISITEUR, dit.textContent);
+  assert.equal(form.elements.namedItem('email').getAttribute('aria-invalid'), null, 'l’adresse n’y est pour rien');
   panne = false;
   form.elements.namedItem('newsletter').checked = true;
   envoie(form);
@@ -109,7 +115,7 @@ test('ressource : la case cochée inscrit à la lettre ; un échec se lit et l�
 });
 
 test('lettre du pied : inscrite, ou échec dit à l’écran ; jamais un envoi joué', async () => {
-  const { document, envois, erreurs } = await ouvre('secteurs', 'batiment'), form = document.querySelector('form.pied-lettre');
+  const { document, envois, erreurs, departs } = await ouvre('secteurs', 'batiment'), form = document.querySelector('form.pied-lettre');
   assert.deepEqual(erreurs, []);
   remplis(form, { email: 'visiteur' });
   envoie(form);
@@ -118,9 +124,11 @@ test('lettre du pied : inscrite, ou échec dit à l’écran ; jamais un envoi j
   panne = true;
   envoie(form);
   await attend(() => form.dataset.etat === 'echec', 'l’échec');
+  assert.ok(document.querySelector('#pied-etat').textContent.includes('contact@virtuoseweb.fr'));
   panne = false;
   envoie(form);
   await attend(() => form.dataset.etat === 'envoyee', 'la confirmation');
+  await attend(() => departs.length, 'la page de remerciement');
   assert.deepEqual(envois.map(([a, c]) => [a, c.email]), [['/api/newsletter', VISITEUR], ['/api/newsletter', VISITEUR]]);
   assert.equal(appels.filter((a) => a.host === 'connect.mailerlite.com').at(-1).corps.email, VISITEUR);
 });
@@ -136,6 +144,9 @@ test('lettre du pied : une adresse à confirmer se lit dans les mots du serveur'
 test('page de campagne : la demande et le point de départ choisi arrivent à l’équipe', async () => {
   const { document, envois, erreurs } = await ouvre('lp', 'implementation-ia'), form = document.querySelector('form.lt-fo'), choix = document.querySelector('input[name="tache"]');
   assert.deepEqual(erreurs, []);
+  remplis(form, { email: 'jean@gmail' });
+  envoie(form);
+  assert.deepEqual([envois.length, form.elements.namedItem('email').getAttribute('aria-invalid')], [0, 'true'], 'une adresse sans extension se corrige sur place');
   choix.checked = true;
   remplis(form, { email: VISITEUR });
   envoie(form);
@@ -164,8 +175,13 @@ test('sans JavaScript : chaque formulaire porte tout ce que sa route attend, et 
     for (const form of document.forms) {
       const nom = `${collection}/${slug}, ${form.className}`;
       assert.equal(form.method, 'post', nom);
-      remplis(form, { email: VISITEUR, _t: String(Date.now() - 60_000) }); // `_t` est vide sans script : la route le dit, et l'équipe est prévenue (lettre.test.mjs)
-      const reponse = await appelle(new URL(form.action).pathname, new URLSearchParams([...new window.FormData(form)]), 'application/x-www-form-urlencoded', { accept: 'text/html', referer: window.location.href });
+      const chemin = new URL(form.action).pathname, poste = () => appelle(chemin, new URLSearchParams([...new window.FormData(form)]), 'application/x-www-form-urlencoded', { accept: 'text/html', referer: window.location.href });
+      // sans script, l'heure d'arrivée manque : l'équipe reçoit la demande, marquée [Suspect] ; la lettre, elle, dit qu'elle n'a rien enregistré
+      remplis(form, { email: VISITEUR });
+      const seul = await poste();
+      assert.deepEqual([seul.status, /<html/.test(await seul.text())], [chemin === '/api/newsletter' ? 400 : 200, true], nom);
+      remplis(form, { _t: String(Date.now() - 60_000) });
+      const reponse = await poste();
       assert.equal(reponse.status, 303, nom);
       const page = new URL(reponse.headers.get('location'), 'https://waimia.com').pathname;
       assert.ok(existsSync(join(ROOT, 'src/pages', `${page}.astro`)), `${nom} : ${page}`);
@@ -173,18 +189,19 @@ test('sans JavaScript : chaque formulaire porte tout ce que sa route attend, et 
   }
 });
 
-test('un formulaire sans destination, une ressource inconnue ou un envoi encore joué arrêtent la page', () => {
-  const options = { ressources: { guide: {} }, slugDe: () => 'guide', relance: true };
+test('un formulaire sans destination, une ressource sans fichier ou un envoi encore joué arrêtent la page', async () => {
+  await assert.rejects(papier.page('outils', 'grille-taches-a-automatiser'), /aucun fichier à envoyer/);
+  const options = { ressources: { guide: { fichier: true } }, slugDe: () => 'guide', relance: true };
   const page = (corps, script = '') => () => branche({ corps, script }, options);
   assert.throws(page('<form class="nouveau"><input name="email"></form>'), /sans destination/);
-  assert.throws(() => branche({ corps: '<form class="formulaire" id="f-x"></form>', script: '' }, { ...options, slugDe: () => 'autre' }), /ressource inconnue/);
+  assert.throws(() => branche({ corps: '<form class="formulaire" id="f-x"></form>', script: '' }, { ...options, slugDe: () => 'autre' }), /aucun fichier à envoyer/);
   assert.throws(page('', "setTimeout(()=>dit(navigator.onLine?'envoyee':'echec'),900)"), /encore joué/);
   assert.match(page('<form role="search"></form>')().corps, /data-form-local/);
 });
 
 test('relance à trois jours : annoncée et refusable seulement si le site l’envoie', async () => {
   const { formulaire } = await import('../../packages/papier/kit-v15/blocs.mjs');
-  const corps = (relance) => branche({ corps: formulaire({ id: 'f-x', bouton: 'Recevoir' }), script: '' }, { ressources: { guide: {} }, slugDe: () => 'guide', relance }).corps;
+  const corps = (relance) => branche({ corps: formulaire({ id: 'f-x', bouton: 'Recevoir' }), script: '' }, { ressources: { guide: { fichier: true } }, slugDe: () => 'guide', relance }).corps;
   assert.ok(corps(true).includes('name="no_followup"') && corps(true).includes('trois jours plus tard'));
-  assert.ok(!corps(false).includes('no_followup') && !corps(false).includes('trois jours') && corps(false).includes('Un seul e-mail'));
+  assert.ok(!corps(false).includes('no_followup') && !corps(false).includes('trois jours') && /Un seul e.mail/.test(corps(false)));
 });

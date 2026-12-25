@@ -46,5 +46,5 @@ export const finir = (S, { M, mod }) => {
   for (const k of Object.keys(S)) S[k] = S[k].replace(TITRES, serre);
 };
 export const css = cssMatiere + cssMains + cssOuverture + cssLivre + cssPages + cssMois + cssTaches + cssFin + cssAutres;
-export const cssSite = '.gl-s .ge-li{list-style:none;padding:0;margin-top:18px;display:grid;gap:8px;font-size:17px;line-height:1.4;color:var(--encre)}.ge-li li{position:relative;padding-left:20px}.ge-li li::before{content:"";position:absolute;left:0;top:.42em;width:9px;height:12px;background:var(--champ)}@media (max-width:900px){.gl-s .ge-li{margin-top:6px;gap:5px;font-size:16px;line-height:1.37}.gl-s .ge-c:has(.ge-li) .ge-p{position:static;padding:2px 0 0}}';
+export const cssSite = '.gl-s{z-index:1}.gl-s .ge-li{list-style:none;padding:0;margin-top:18px;display:grid;gap:8px;font-size:17px;line-height:1.4;color:var(--encre)}.ge-li li{position:relative;padding-left:20px}.ge-li li::before{content:"";position:absolute;left:0;top:.42em;width:9px;height:12px;background:var(--champ)}@media (max-width:900px){.gl-s .ge-li{margin-top:6px;gap:5px;font-size:16px;line-height:1.37}.gl-s .ge-c:has(.ge-li) .ge-p{position:static;padding:2px 0 0}}';
 export const script = [scriptFin];

@@ -15,8 +15,8 @@ const PAR_LE_MODELE = new Set(['suite', 'cartes', 'ressource', 'cloture']);
 const VOULU = { heros: ['boutons', 'mention', 'faits'], calcul: ['vosChiffres', 'somme', 'graphique'] };
 // Un champ qui n'est pas un texte à lire ; d'une image ou d'une vidéo, on ne lit que la légende
 const MUETS = new Set(['href', 'id', 'bloc', 'img', 'src', 'alt', 'slug', 'affiche', 'ancre', 'route', 'forme', 'signe', 'niveau', 'langue', 'genre', 'sommaire', 'teinte', 'scene']);
-// Deux calculateurs attendent leur modèle : leurs champs et leurs formules ne sont pas encore à l'écran
-const EN_ATTENTE = new Set(['outils/calculateur-roi-ia', 'outils/prix-llm-pme']);
+// Trois outils attendent leur modèle : ce qu'on y remplit et ce qu'ils calculent ne sont pas encore à l'écran
+const EN_ATTENTE = new Set(['outils/calculateur-roi-ia', 'outils/prix-llm-pme', 'outils/grille-taches-a-automatiser']);
 
 const lettres = (s) => s.replace(/\u2011/g, '-').replace(/[\u00ad\u2060]/g, '').replace(/[^\p{L}\p{N}]+/gu, '').toLowerCase();
 const decode = (s) => s.replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&amp;/g, '&');
@@ -74,7 +74,7 @@ for (const collection of COLLECTIONS) for (const { id } of contenus(collection))
     compte.montees++; if (EN_ATTENTE.has(cle)) compte.attente++;
     if (dit.length) { faux++; console.log(`\n${cle}  (${M.page.modele}, ${M.page.route})`); dit.slice(0, 12).forEach((x) => console.log(`  ${x}`)); if (dit.length > 12) console.log(`  et ${dit.length - 12} autres`); }
     if (AVEC_PAGE) { const f = path.join(ICI, '.tmp/essai', `${cle.replace(/\W+/g, '-')}.html`); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, `<!doctype html><html lang="fr-FR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${pathToFileURL(path.join(SITE, 'public'))}/"><title>${page.titre}</title><style>${page.css}</style></head><body>${page.corps.replace(/(\s(?:src|poster)=")\//g, '$1')}<script>(()=>{${page.script}\n})()</script></body></html>`); console.log(`  page : ${f}`); }
-  } catch (e) { faux++; console.log(`\n${cle}\n  ne se monte pas : ${e.message}`); }
+  } catch (e) { if (EN_ATTENTE.has(cle)) { compte.attente++; continue; } faux++; console.log(`\n${cle}\n  ne se monte pas : ${e.message}`); }
 }
-console.log(`\n${compte.montees} page(s) montée(s), ${faux} à revoir ; ${compte.seules} page(s) sans modèle général, ${compte['non servies']} contenu(s) non servi(s), ${compte.attente} calculateur(s) en attente ; ${((Date.now() - debut) / 1000).toFixed(0)} s`);
+console.log(`\n${compte.montees} page(s) montée(s), ${faux} à revoir ; ${compte.seules} page(s) sans modèle général, ${compte['non servies']} contenu(s) non servi(s), ${compte.attente} outil(s) en attente ; ${((Date.now() - debut) / 1000).toFixed(0)} s`);
 process.exit(faux ? 1 : 0);

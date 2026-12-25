@@ -51,12 +51,13 @@ const { page, jsonLd } = await pagePapier('secteurs', slug);
 - Boutons de l'ouverture, ressource principale, pages voisines et clôture prennent les mots du modèle.
 - Les anciens dessins placés dans le texte des guides et des comparatifs ne sont pas repris ; les captures et les vidéos le sont.
 - Un troisième lien vers la même page redevient du texte, ou quitte la liste s'il y était seul.
+- Le trait d'union insécable des maquettes devient un trait ordinaire ; le style garde le mot entier (`.uni`).
 
 Tout le reste du texte doit se lire sur la page : `essai.mjs` le contrôle phrase par phrase.
 
 ## Les formulaires
 
-Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à chaque `<form>` sa route, le piège à robots, l'heure d'arrivée et ce que la route attend ; un formulaire qu'il ne connaît pas, ou un envoi encore joué, arrête la construction.
+Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à chaque `<form>` sa route, le piège à robots, l'heure d'arrivée et ce que la route attend ; un formulaire qu'il ne connaît pas, une ressource sans fichier à joindre ou un envoi encore joué arrêtent la construction.
 
 | Formulaire | Route |
 | --- | --- |
@@ -74,5 +75,5 @@ Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à 
 - Les formulaires des pages uniques (contact, diagnostic, lettre des articles, ressources) se branchent avec leur page.
 - La police Schibsted Grotesk n'est pas dans `public/fonts/`.
 - `/secteurs` et `/modeles-ia` n'existent pas encore, et le menu y renvoie.
-- Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Deux calculateurs attendent le leur.
+- Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Trois outils (calculateur de rentabilité, prix des modèles, grille des tâches) attendent ce qu'on y remplit.
 - Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `formulaires.mjs`, `hors-build.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.

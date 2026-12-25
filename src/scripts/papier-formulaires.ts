@@ -11,7 +11,7 @@ import { SITE } from '../site.config';
 
 interface Reponse {
   ok: boolean;
-  /** Phrase du serveur : elle passe avant celle de la page. */
+  /** Phrase à lire : elle passe avant celle de la page. Un échec en a toujours une, avec notre adresse. */
   message?: string;
 }
 declare global {
@@ -29,6 +29,14 @@ const SUIVI: Record<string, string> = {
   '/api/contact': 'contact_submitted',
 };
 
+const echec = (phrase = 'L’envoi n’a pas abouti. Réessayez.'): Reponse => ({
+  ok: false,
+  message: phrase.includes(SITE.email) ? phrase : `${phrase} Vous pouvez aussi écrire à ${SITE.email}.`,
+});
+
+/** Vrai dès qu'une page de remerciement va s'ouvrir. */
+let part = false;
+
 async function envoie(form: HTMLFormElement): Promise<Reponse> {
   const adresse = new URL(form.action).pathname;
   const corps: Record<string, unknown> = {};
@@ -44,21 +52,24 @@ async function envoie(form: HTMLFormElement): Promise<Reponse> {
   try {
     const reponse = await fetch(adresse, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps) });
     const lu = (await reponse.json()) as { ok?: boolean; message?: string; error?: string; redirect?: string; delivered?: boolean };
-    if (!reponse.ok || !lu.ok) return { ok: false, message: lu.error };
+    if (!reponse.ok || !lu.ok) return echec(lu.error);
     // Un succès sans suite nommée : la demande est tenue pour suspecte (src/lib/honeypot.ts). L'équipe l'a
     // reçue, mais rien n'est parti tout seul : la page ne promet donc ni document ni redirection.
     if (!lu.redirect && !lu.message && !lu.delivered) return { ok: true, message: 'Votre demande est bien arrivée. Nous vous répondons par e-mail.' };
     window.wmTrack?.(SUIVI[adresse]);
-    if (lu.redirect) setTimeout(() => location.assign(lu.redirect as string), 1200);
+    if (lu.redirect) {
+      part = true;
+      setTimeout(() => location.assign(lu.redirect as string), 1200);
+    }
     return { ok: true, message: lu.message };
   } catch {
-    return { ok: false }; // réseau coupé, ou réponse illisible : rien ne prouve que la demande soit arrivée
+    return echec(); // réseau coupé, ou réponse illisible : rien ne prouve que la demande soit arrivée
   }
 }
 window.wmEnvoi = envoie;
 
-// Le serveur écarte un envoi sans heure d'arrivée, ou parti en moins de deux secondes (src/lib/honeypot.ts).
-for (const champ of document.querySelectorAll<HTMLInputElement>('input[data-form-t]')) champ.value ||= String(Date.now());
+// Revenir de la page de remerciement rend la page comme on l'a quittée, « Redirection… » compris : elle repart à neuf.
+addEventListener('pageshow', (e) => { if (e.persisted && part) location.reload(); });
 
 const ADRESSE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -70,7 +81,8 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-envoi="
   form.noValidate = true;
   email.setAttribute('aria-describedby', (dit.id = `${form.id}-dit`));
 
-  const montre = (etat: '' | 'erreur' | 'encours' | 'envoyee', texte = '') => {
+  /** `erreur` : l'adresse est à corriger. `echec` : l'envoi n'est pas arrivé, l'adresse n'y est pour rien. */
+  const montre = (etat: '' | 'erreur' | 'echec' | 'encours' | 'envoyee', texte = '') => {
     form.dataset.etat = etat;
     dit.textContent = texte;
     if (etat === 'erreur') email.setAttribute('aria-invalid', 'true');
@@ -78,7 +90,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-envoi="
     bouton.textContent = etat === 'encours' ? 'Envoi en cours…' : mot;
     bouton.setAttribute('aria-disabled', String(etat === 'encours'));
   };
-  email.addEventListener('input', () => { if (form.dataset.etat === 'erreur') montre(''); });
+  email.addEventListener('input', () => { if (form.dataset.etat === 'erreur' || form.dataset.etat === 'echec') montre(''); });
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -92,7 +104,7 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-envoi="
     montre('encours');
     const { ok, message } = await envoie(form);
     if (ok) montre('envoyee', message ?? `C’est parti\u00a0: le document arrive en pièce jointe à ${adresse}. Rien dans quelques minutes\u00a0? Regardez dans les indésirables.`);
-    else montre('erreur', message ?? `L’envoi n’a pas abouti. Réessayez, ou écrivez à ${SITE.email}.`);
+    else montre('echec', message);
     dit.focus({ preventScroll: true });
   });
 }

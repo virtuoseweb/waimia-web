@@ -81,10 +81,6 @@ for (const file of files) {
   }
 }
 
-if (slugRefs.size === 0) {
-  console.log(`PASS - aucune reference /api/* dans un form detectee (${files.length} fichiers scannes). Rien a verifier.`);
-  process.exit(0);
-}
 
 // Verifier l'existence de chaque endpoint reference
 const violations = [];
