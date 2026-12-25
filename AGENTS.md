@@ -88,7 +88,7 @@ Une leçon nouvelle remplace ou ajoute une ligne ici (20 maximum) ; une leçon d
 
 Design
 
-- Changement de design d'une famille : comparer au site en ligne titres, métas, H1, types JSON-LD, ancres et liens entrants de chaque page ; le 25/12/2026, le nouveau design avait perdu 1 200 liens de maillage et la date de mise à jour de 90 pages sans qu'aucune porte ne le dise.
+- Changement de design d'une famille : comparer au site en ligne titres, métas, H1, types JSON-LD, ancres et liens entrants de chaque page ; le 25/12/2026, le nouveau design avait perdu 1 200 liens de maillage et la date de mise à jour de 90 pages, puis, vu seulement après la mise en ligne, la fin d'article selon l'intention, les autres cas clients et la mesure des clics. Compter les liens perdus par famille et par destination (service, formation, ressource, cas, contact), et les attributs `data-*` que lit un script.
 - Décider alignement, densité et fond par rôle de section, pas par règle uniforme .
 - Un type de page = un template canonique ; sous-page : air de famille, pas copie de la home.
 - Effet livré seulement s'il est vu à l'écran, aux deux tailles, sur une vraie page.
