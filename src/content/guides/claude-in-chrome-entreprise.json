@@ -8,7 +8,7 @@
   "description_en": "Claude in Chrome extension for business: install, permissions, allowed sites and prompt injection risks to close before rollout. Checked on 16 October 2026.",
   "slug": "claude-in-chrome-entreprise",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "kit-conformite-claude-entreprise",
   "cluster": "claude",
@@ -23,58 +23,63 @@
   ],
   "sources": [
     {
-      "name": "Centre d'aide Claude, Claude in Chrome admin controls (activation, listes de sites, déploiement, pilote, réseau), lu le 11 novembre 2026",
-      "url": "https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls",
+      "name": "Anthropic, page de Claude in Chrome, lue le 25 décembre 2026",
+      "url": "https://claude.com/chrome",
       "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, Get started with Claude in Chrome (installation, autorisations demandées au navigateur, panneau latéral), lu le 11 novembre 2026",
-      "url": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
-      "type": "enterprise"
-    },
-    {
-      "name": "Centre d'aide Claude, Use Claude in Chrome safely (injection de consignes, test interne inférieur à 0,08 %, données réglementées, responsabilité), lu le 11 novembre 2026",
-      "url": "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely",
-      "type": "enterprise"
-    },
-    {
-      "name": "Centre d'aide Claude, Claude in Chrome permissions guide (modes d'approbation, actions protégées et interdites), lu le 11 novembre 2026",
-      "url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
-      "type": "enterprise"
-    },
-    {
-      "name": "Anthropic, page produit Claude in Chrome, lue le 16 octobre 2026",
-      "url": "https://claude.com/claude-in-chrome",
-      "type": "enterprise"
-    },
-    {
-      "name": "Anthropic, page tarifs de Claude (Claude in Chrome selon l'offre), lue le 11 novembre 2026",
-      "url": "https://claude.com/pricing",
-      "type": "enterprise"
-    },
-    {
-      "name": "Documentation Claude Desktop pour déploiements tiers (Chrome ou Edge), lue le 16 octobre 2026",
-      "url": "https://claude.com/docs/third-party/claude-desktop/browser",
-      "type": "enterprise"
-    },
-    {
-      "name": "Documentation Claude Code, Use Claude Code with Chrome (navigateurs pris en charge), lue le 16 octobre 2026",
-      "url": "https://code.claude.com/docs/en/chrome",
-      "type": "enterprise"
-    },
-    {
-      "name": "Chrome Web Store, fiche de l'extension Claude, lue le 16 octobre 2026",
+      "name": "Chrome Web Store, fiche de l'extension Claude (éditeur, version, utilisateurs, langue), lue le 25 décembre 2026",
       "url": "https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn",
       "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, Dépannage de Claude dans Chrome (symptômes, causes, solutions), lu le 26 octobre 2026",
+      "name": "Centre d'aide Claude, Get started with Claude in Chrome (installation, autorisations, panneau latéral), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Claude in Chrome permissions guide (trois modes, actions protégées et interdites), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Use Claude in Chrome safely (injection, sites bloqués, captures d'écran), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Claude in Chrome admin controls (accès, listes de sites, déploiement, réseau), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Dépannage de Claude dans Chrome, lu le 25 décembre 2026",
       "url": "https://support.claude.com/fr/articles/12902405-depannage-de-claude-dans-chrome",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, page produit Claude in Chrome (lien officiel d'installation), lue le 26 octobre 2026",
-      "url": "https://claude.com/chrome",
+      "name": "Documentation Claude Code, Use Claude Code with Chrome (navigateurs acceptés), lue le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/chrome",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, page de prix de Claude (offres qui comprennent l'extension), lue le 25 décembre 2026",
+      "url": "https://claude.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Consumer Terms of Service, version pour l'Espace économique européen (usage non commercial), lues le 25 décembre 2026",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, « Piloting Claude for Chrome » (25 août 2025), lu le 25 décembre 2026",
+      "url": "https://www.anthropic.com/news/claude-for-chrome",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide du Chrome Web Store, installer et gérer des extensions, lue le 25 décembre 2026",
+      "url": "https://support.google.com/chrome_webstore/answer/2664769?hl=fr",
       "type": "enterprise"
     }
   ],
@@ -83,32 +88,32 @@
   },
   "faq_fr": [
     {
-      "q": "Qu'est-ce que Claude in Chrome ?",
-      "a": "Une extension de navigateur qui permet à Claude de lire, cliquer et naviguer sur des sites pour le compte de l'utilisateur. Elle se lance depuis le panneau latéral de Chrome, depuis Claude Cowork ou depuis Claude Code."
+      "q": "Claude for Chrome et Claude in Chrome, est-ce la même extension ?",
+      "a": "Oui. Anthropic l'a testée en août 2025 sous le nom « Claude for Chrome » et l'appelle aujourd'hui « Claude in Chrome », ou « Claude dans Chrome » dans son aide en français. Dans le Chrome Web Store, elle s'appelle simplement « Claude »."
     },
     {
-      "q": "Claude in Chrome est-il gratuit ?",
-      "a": "Non. L'extension est incluse dans les offres payantes Pro, Max, Ultra, Team et Enterprise, pas dans l'offre Free (page tarifs d'Anthropic). Pour une équipe, le contrat pertinent est Team ou Enterprise : le guide des offres et prix de Claude donne les montants."
+      "q": "L'extension Claude est-elle en français ?",
+      "a": "Sa fiche n'annonce que l'anglais pour l'interface, d'où les menus en anglais. Claude, lui, lit les pages et répond en français : écrivez-lui comme d'habitude."
     },
     {
-      "q": "Comment déployer l'extension pour toute une équipe ?",
-      "a": "Un propriétaire de l'organisation vérifie l'interrupteur dans Organization settings > Claude in Chrome (activé par défaut sur Team). Les utilisateurs installent ensuite l'extension depuis le Chrome Web Store, ou vous la déployez vers des groupes ciblés avec la console d'administration Google Workspace ou un outil de gestion des appareils."
+      "q": "Claude voit-il les mots de passe que je tape ?",
+      "a": "Il est conçu pour ne voir ni les champs de mot de passe, ni les cartes bancaires, ni les codes à usage unique. Anthropic précise que cette détection ne repère pas tout. Connectez-vous vous-même, et n'écrivez jamais un mot de passe dans la conversation."
     },
     {
-      "q": "Comment limiter les sites auxquels Claude peut accéder ?",
-      "a": "Avec une liste de sites autorisés, qui restreint Claude aux seuls sites ajoutés, et une liste de sites bloqués, qui interdit des sites quels que soient les autres réglages. Anthropic recommande de commencer par une liste autorisée restrictive, puis de l'élargir. Ces listes sont réservées aux offres Team et Enterprise."
+      "q": "Peut-il acheter ou payer à ma place ?",
+      "a": "Ne le prévoyez pas. L'aide d'Anthropic classe les achats et les transactions parmi les actions interdites à Claude, et vous restez responsable de ce qui se fait dans votre navigateur. Une personne passe la commande."
     },
     {
-      "q": "Une page web peut-elle piéger Claude in Chrome ?",
-      "a": "Oui, c'est le risque principal que décrit Anthropic : des consignes cachées dans une page, un e-mail ou un document peuvent être prises pour des demandes de l'utilisateur. L'éditeur filtre les contenus, contrôle chaque action et mesure moins de 0,08 % d'attaques réussies dans ses tests internes, tout en écrivant que le risque n'est pas nul."
+      "q": "Peut-on programmer une tâche dans Chrome ?",
+      "a": "Oui, depuis Claude Desktop. Créez une tâche planifiée et activez « Exiger cet ordinateur » : elle part à l'heure dite si l'ordinateur est allumé et l'application ouverte."
     },
     {
-      "q": "Peut-on l'utiliser avec des données personnelles ou réglementées ?",
-      "a": "Anthropic le déconseille sur des pages contenant des données réglementées. Dans une organisation HIPAA, l'extension est désactivée par défaut et n'est pas couverte par l'accord BAA, et la conservation zéro des données n'est pas prise en charge. Pour le RGPD, traitez l'extension comme tout traitement de données personnelles, avec une ligne au registre."
+      "q": "Peut-on l'ouvrir sur le fichier clients ?",
+      "a": "Évitez. Anthropic déconseille l'extension sur les pages qui montrent les données personnelles d'autrui. Si une tâche l'exige, passez par un compte Team, limitez Claude à ce seul site et inscrivez ce traitement à votre registre RGPD."
     },
     {
-      "q": "Fonctionne-t-elle sur Edge, Brave ou sur mobile ?",
-      "a": "Le centre d'aide d'Anthropic indique que Claude in Chrome n'est pas pris en charge sur les autres navigateurs basés sur Chromium ni sur mobile. D'autres pages d'Anthropic sont moins strictes (Edge pour Claude Desktop, d'autres navigateurs pour Claude Code), mais pour un déploiement d'équipe je m'en tiens à Chrome sur ordinateur."
+      "q": "Comment désinstaller l'extension Claude ?",
+      "a": "Clic droit sur son icône, puis « Supprimer de Chrome ». Pour la couper dans toute l'entreprise, le propriétaire du compte désactive Claude dans Chrome, dans les paramètres de l'organisation."
     }
   ],
   "faq_en": [
@@ -149,20 +154,24 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Claude in <i class=\"acc\">Chrome</i> : installer l'extension, usages et sécurité en entreprise",
       "h1_en": "Claude in <i class=\"acc\">Chrome</i>: install the extension, uses and security in business",
-      "lede_fr": "L'extension d'Anthropic lit, clique et navigue à votre place. Elle s'installe depuis <a href=\"https://claude.com/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/chrome</a>, dans Chrome sur ordinateur, avec une offre Claude payante.",
+      "lede_fr": "L'extension de Claude, l'assistant d'intelligence artificielle d'Anthropic, s'installe depuis <a href=\"https://claude.com/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/chrome</a>, dans Google Chrome sur ordinateur, avec un abonnement payant. « Ajouter à Google Chrome », connexion, icône épinglée, autorisations : Claude s'ouvre dans un panneau, à côté de la page.",
       "lede_en": "Anthropic's extension reads, clicks and navigates for you. It installs from <a href=\"https://claude.com/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/chrome</a>, in desktop Chrome, with a paid Claude plan.",
       "badges": [
         {
-          "label_fr": "Sources Anthropic citées",
-          "label_en": "Anthropic sources checked on 16 October 2026"
+          "label_fr": "Comprise dans Pro, Max, Ultra, Team et Enterprise ; absente de l'offre gratuite",
+          "label_en": "Comprise dans Pro, Max, Ultra, Team et Enterprise ; absente de l'offre gratuite"
         },
         {
-          "label_fr": "Panneau Chrome = session Cowork",
-          "label_en": "Chrome panel in beta at Anthropic"
+          "label_fr": "Google Chrome sur ordinateur : ni téléphone, ni Edge, ni Brave pour le panneau",
+          "label_en": "Google Chrome sur ordinateur : ni téléphone, ni Edge, ni Brave pour le panneau"
         },
         {
-          "label_fr": "Valeur de départ pour chaque réglage",
-          "label_en": "Not legal advice"
+          "label_fr": "Éditeur à vérifier avant d'installer : Anthropic, claude.com",
+          "label_en": "Éditeur à vérifier avant d'installer : Anthropic, claude.com"
+        },
+        {
+          "label_fr": "Banque, paie, santé, contrats : à garder hors de sa portée",
+          "label_en": "Banque, paie, santé, contrats : à garder hors de sa portée"
         }
       ],
       "cta_primary": {
@@ -172,9 +181,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir Claude Cowork et ses contrôles",
-        "label_en": "See Claude Cowork and its controls",
-        "href": "/ressources/guides/claude-cowork",
+        "label_fr": "Voir les cinq étapes",
+        "label_en": "See the five steps",
+        "href": "#installer",
         "variant": "ghost"
       },
       "illustration": {
@@ -193,267 +202,72 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Comment encadrer Claude in Chrome dans une équipe ?",
+      "question_fr": "Comment installer l'extension Claude dans Chrome ?",
       "question_en": "How do you govern Claude in Chrome in a team?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Décidez avant l'installation, pas après. Sur Team, l'extension est activée par défaut : un propriétaire peut la couper dans Organization settings > Claude in Chrome, puis choisir un groupe pilote, limiter Claude à quelques sites autorisés et garder l'approbation manuelle des actions. Écrivez ensuite une règle d'une page : quels sites, quelles données, qui relit. Anthropic recommande une liste restrictive au départ, à élargir ensuite.",
+      "answer_fr": "Ouvrez la <a href=\"https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn\" rel=\"noopener noreferrer\" target=\"_blank\">fiche « Claude » du Chrome Web Store</a>, éditée par Anthropic, et cliquez sur « Ajouter à Google Chrome ». Connectez-vous avec un compte Claude payant, épinglez l'icône, acceptez les autorisations : un clic ouvre Claude à côté de la page. Au bureau, choisissez d'abord les sites permis et laissez la banque en dehors.",
       "answer_en": "Decide before installing, not after. On Team, the extension is on by default: an owner can switch it off in Organization settings > Claude in Chrome, then choose a pilot group, limit Claude to a few allowed sites and keep manual approval of actions. Then write a one-page rule: which sites, which data, who reviews. Anthropic recommends a restrictive list at the start, widened afterwards. Checked on 16 October 2026."
     },
     {
-      "type": "key-metric-grid",
-      "background": "paper",
-      "variant": "accent",
-      "columns": 4,
-      "eyebrow_fr": "§ Les repères",
-      "eyebrow_en": "§ Key figures",
-      "title_fr": "Quels chiffres et réglages retenir avant de déployer ?",
-      "title_en": "Which figures and settings should you remember before rolling out?",
-      "metrics": [
-        {
-          "value": "3 modes",
-          "label_fr": "d'approbation dans l'extension : Manually approve, Automatically approve et Skip all approvals ; le troisième supprime tout contrôle automatique (Anthropic)",
-          "label_en": "of approval in the extension: Manually approve, Automatically approve and Skip all approvals; the third removes every automatic check (Anthropic)"
-        },
-        {
-          "value": "< 0,08 %",
-          "label_fr": "d'attaques par consigne cachée réussies dans les tests internes d'Anthropic, avec sa configuration actuelle ; l'éditeur écrit que le risque n'est pas nul",
-          "label_en": "of hidden-instruction attacks succeeded in Anthropic's internal tests, with its current configuration; the vendor writes that the risk is not zero"
-        },
-        {
-          "value": "Activée",
-          "label_fr": "par défaut sur Team ; sur Enterprise aussi, sauf désactivation préalable : à décider avant d'annoncer l'outil à l'équipe",
-          "label_en": "by default on Team; on Enterprise too unless previously disabled: decide before announcing the tool to the team"
-        },
-        {
-          "value": "Pas de ZDR",
-          "label_fr": "la conservation zéro des données n'est pas prise en charge par Claude in Chrome (article d'administration d'Anthropic)",
-          "label_en": "zero data retention is not supported by Claude in Chrome (Anthropic's admin article)"
-        }
-      ]
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Les réglages",
-      "kicker_en": "§ The settings",
-      "heading_fr": "Quels réglages d'administration, et quelle valeur de départ ?",
-      "heading_en": "Which admin settings, and which starting value?",
-      "caption_fr": "Sources : article d'administration de Claude in Chrome et pages d'aide associées. Les contrôles d'administration concernent les offres Team et Enterprise. La colonne « Valeur de départ » est notre lecture, pas une consigne d'Anthropic.",
-      "caption_en": "Sources: the Claude in Chrome admin article and related help pages, read on 16 October 2026. Admin controls apply to the Team and Enterprise plans. The \"Starting value\" column is Waimia's reading, not an Anthropic instruction.",
-      "columns_fr": [
-        "Réglage",
-        "Ce que dit Anthropic",
-        "Valeur de départ"
-      ],
-      "columns_en": [
-        "Setting",
-        "What Anthropic says",
-        "Starting value"
-      ],
-      "rows_fr": [
-        [
-          "Activation pour l'organisation",
-          "Interrupteur « Enable for your team » dans Organization settings > Claude in Chrome. Team : activé par défaut. Enterprise : activé sauf désactivation préalable ; avec HIPAA, désactivé jusqu'à ce qu'un propriétaire l'active.",
-          "Décider avant l'annonce. Pour un pilote : activé, installation limitée à quelques postes."
-        ],
-        [
-          "Liste de sites autorisés",
-          "Restreint Claude aux sites ajoutés. Anthropic recommande de commencer par une liste restrictive puis de l'élargir. La même liste gouverne le navigateur intégré de Cowork.",
-          "Les outils métier sur lesquels l'équipe travaille déjà, et rien d'autre."
-        ],
-        [
-          "Liste de sites bloqués",
-          "Interdit des sites quels que soient les autres réglages, en plus des catégories bloquées par défaut.",
-          "Webmail et réseaux personnels, banques, sites de paie ou de santé."
-        ],
-        [
-          "Déploiement de l'extension",
-          "Installation libre depuis le Chrome Web Store, ou déploiement par vos outils de gestion de Chrome (console d'administration Google Workspace, gestion des appareils) vers des utilisateurs ou groupes ciblés. La politique Chrome forceLoginOrgUUID limite l'extension à une organisation.",
-          "Déploiement ciblé sur le groupe pilote ; politique forceLoginOrgUUID."
-        ],
-        [
-          "Permission par rôle (Enterprise)",
-          "Claude in Chrome a sa propre permission, distincte de Cowork, accordée par rôle personnalisé. Elle n'hérite pas de l'accès à Cowork.",
-          "Réserver aux rôles du pilote."
-        ],
-        [
-          "Réseau",
-          "Le trafic passe par claude.ai, api.anthropic.com et platform.claude.com ; l'extension se connecte aussi à wss://bridge.claudeusercontent.com.",
-          "Ouvrir ces connexions si le pare-feu est strict."
-        ],
-        [
-          "Mots de passe",
-          "1Password for Claude : désactivé par défaut pour l'organisation. Claude ne voit ni le mot de passe ni le code à usage unique (bêta, macOS).",
-          "Laisser désactivé tant que le pilote n'est pas mesuré."
-        ]
-      ],
-      "rows_en": [
-        [
-          "Activation for the organization",
-          "\"Enable for your team\" switch in Organization settings > Claude in Chrome. Team: on by default. Enterprise: on unless previously disabled; with HIPAA, off until an owner turns it on.",
-          "Decide before the announcement. For a pilot: on, installation limited to a few machines."
-        ],
-        [
-          "Allowlist",
-          "Restricts Claude to the added sites. Anthropic recommends starting with a restrictive list then widening it. The same list governs Cowork's built-in browser.",
-          "The business tools the team already works in, and nothing else."
-        ],
-        [
-          "Blocklist",
-          "Forbids sites whatever the other settings, on top of the categories blocked by default.",
-          "Webmail and personal networks, banks, payroll or health sites."
-        ],
-        [
-          "Extension deployment",
-          "Open installation from the Chrome Web Store, or deployment through your Chrome management tools (Google Workspace admin console, device management) to targeted users or groups. The forceLoginOrgUUID Chrome policy limits the extension to one organization.",
-          "Targeted deployment to the pilot group; forceLoginOrgUUID policy."
-        ],
-        [
-          "Per-role permission (Enterprise)",
-          "Claude in Chrome has its own permission, separate from Cowork, granted through custom roles. It does not inherit Cowork access.",
-          "Reserve it for the pilot roles."
-        ],
-        [
-          "Network",
-          "Traffic goes through claude.ai, api.anthropic.com and platform.claude.com; the extension also connects to wss://bridge.claudeusercontent.com.",
-          "Open these connections if the firewall is strict."
-        ],
-        [
-          "Passwords",
-          "1Password for Claude: off by default for the organization. Claude sees neither the password nor the one-time code (beta, macOS).",
-          "Leave it off until the pilot is measured."
-        ]
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2>Comment installer Claude in Chrome ?</h2>\n<p>L'extension est disponible sur les offres payantes (Pro, Max, Ultra, Team et Enterprise), pas sur Free (<a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page tarifs d'Anthropic</a>). Il faut Google Chrome à jour et un compte Claude payant. L'installation tient en cinq étapes, poste par poste :</p>\n<ol>\n<li>Ouvrez Google Chrome, pas Edge, Brave ou Arc, et mettez-le à jour si besoin (menu ⋮, Aide, À propos de Google Chrome).</li>\n<li>Ouvrez la fiche « Claude » du Chrome Web Store, publiée par Anthropic, puis cliquez sur « Ajouter à Chrome ». Le lien officiel se trouve sur <a href=\"https://claude.com/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/chrome</a>. Vérifiez l'éditeur avant d'installer : une extension qui demande ces droits ne s'installe pas depuis un lien reçu par e-mail.</li>\n<li>Lisez la liste des autorisations que Chrome affiche, puis acceptez. Elle est longue, ce qui est normal pour un agent qui clique à votre place ; les quatre qui pèsent dans une décision d'équipe sont détaillées plus bas.</li>\n<li>Connectez-vous avec le compte Claude de votre offre payante. Sur Team ou Enterprise, utilisez l'adresse de l'entreprise.</li>\n<li>Épinglez l'extension : l'icône en forme de pièce de puzzle, à droite de la barre d'adresse, puis la punaise à côté de « Claude ». Un clic sur l'icône ouvre le panneau latéral.</li>\n</ol>\n<p>Pour un premier test sans risque, ouvrez un article public et demandez « résume ce texte en cinq points ». Claude ne fait alors que lire. Si le résumé tient la route, l'extension voit bien la page. Le <a href=\"https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">centre d'aide</a> précise qu'elle n'est pas prise en charge sur les autres navigateurs basés sur Chromium ni sur mobile. Pour le cadre d'ensemble d'un déploiement (offres, règle d'usage, mesure), partez du <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a>.</p>\n<p>D'autres pages d'Anthropic sont moins strictes : la documentation de Claude Desktop pour les déploiements tiers cite Chrome et Edge, celle de Claude Code cite d'autres navigateurs Chromium. Pour une équipe, je m'en tiens à la règle du centre d'aide : Chrome, sur ordinateur.</p>\n<h3>Ce que l'installation autorise</h3>\n<p>Le navigateur demande plusieurs autorisations, dont quatre pèsent dans une décision d'équipe. Au-delà de l'extension, <a href=\"/ressources/guides/claude-ia\">l'ensemble de la gamme Claude</a> est présenté dans notre guide.</p>\n<ul>\n<li><code>debugger</code> permet à Claude de cliquer, de saisir du texte et de prendre des captures d'écran.</li>\n<li><code>scripting</code> lui donne le texte des pages.</li>\n<li><code>downloads</code> l'autorise à télécharger des fichiers depuis des sites et à les ouvrir.</li>\n<li><code>nativeMessaging</code> le fait dialoguer avec Claude Desktop et Claude Code installés sur le poste.</li>\n</ul>\n<p>Ces autorisations sont larges, ce qui est une raison de piloter avant de généraliser, pas de s'en passer.</p>\n<h3>Panneau latéral, Cowork et Enterprise</h3>\n<p>Le panneau latéral de Chrome fonctionne comme une session Claude Cowork : l'historique est conservé, le mode « Automatically approve » est le mode par défaut, et les compétences, extensions et connecteurs de l'utilisateur sont disponibles. Sur Enterprise, l'administrateur doit activer Cowork dans le cloud et Claude in Chrome pour l'organisation ; sinon les utilisateurs gardent le panneau classique. Le réglage de Cowork est traité dans le guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a>.</p>",
-      "html_en": "<h2>How do you install Claude in Chrome?</h2>\n<p>The extension is available on the paid plans (Pro, Max, Ultra, Team and Enterprise), not on Free (<a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's pricing page</a>). You need an up-to-date Google Chrome and a paid Claude account. Installation takes five steps, machine by machine:</p>\n<ol>\n<li>Open Google Chrome, not Edge, Brave or Arc, and update it if needed (menu ⋮, Help, About Google Chrome).</li>\n<li>Open the \"Claude\" listing in the Chrome Web Store, published by Anthropic, then click \"Add to Chrome\". The official link is on <a href=\"https://claude.com/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/chrome</a>. Check the publisher before installing: an extension asking for these rights is not installed from a link received by email.</li>\n<li>Read the permission list Chrome shows, then accept. It is long, which is normal for an agent that clicks on your behalf; the four that matter in a team decision are detailed below.</li>\n<li>Sign in with the Claude account of your paid plan. On Team or Enterprise, use the company address.</li>\n<li>Pin the extension: the puzzle-piece icon to the right of the address bar, then the pin next to \"Claude\". A click on the icon opens the side panel.</li>\n</ol>\n<p>For a safe first test, open a public article and ask \"summarise this text in five points\". Claude only reads. If the summary holds up, the extension sees the page. The <a href=\"https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">help centre</a> states that it is not supported on other Chromium-based browsers or on mobile. For the overall frame of a rollout (plans, usage rule, measurement), start from the <a href=\"/ressources/guides/claude-pme\">guide to deploying Claude in an SMB</a>.</p>\n<p>Other Anthropic pages are less strict: the Claude Desktop documentation for third-party deployments mentions Chrome and Edge, and the Claude Code one mentions other Chromium browsers. For a team, keep the help centre's rule: Chrome, on desktop.</p>\n<h3>What the installation allows</h3>\n<p>The browser asks for several permissions, four of which matter in a team decision:</p>\n<ul>\n<li><strong>debugger</strong>: this is what lets Claude click, type and take screenshots.</li>\n<li><strong>scripting</strong>: read the text of pages.</li>\n<li><strong>downloads</strong>: download files from websites and open them.</li>\n<li><strong>nativeMessaging</strong>: talk to Claude Desktop and Claude Code installed on the machine.</li>\n</ul>\n<p>Waimia's reading: these permissions are broad, which is a reason to pilot before rolling out widely, not to go without.</p>\n<h3>Side panel, Cowork and Enterprise</h3>\n<p>On Team and Max, the Chrome side panel runs as a Claude Cowork session: history is kept, \"Automatically approve\" is the default mode, and the user's skills, extensions and connectors are available. On Enterprise, the administrator has to enable Cowork in the cloud and Claude in Chrome for the organization; otherwise users keep the classic panel. Cowork settings are covered in the <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a> guide.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Quelles autorisations régler, et quel mode d'approbation choisir ?</h2>\n<p>Dans le panneau, un menu au-dessus de la zone de saisie propose trois modes (<a href=\"https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide\" rel=\"noopener noreferrer\" target=\"_blank\">guide des autorisations d'Anthropic</a>).</p>\n<ul>\n<li>« Manually approve » : Claude demande l'accord avant chaque action, et l'utilisateur répond « Allow all for this website », « Allow this time only » ou « Deny ».</li>\n<li>« Automatically approve » : Claude continue seul, contrôle chaque action (fuite de données, injection) et bloque ce qu'il juge dangereux, ou s'arrête pour demander. C'est le mode par défaut du panneau Cowork, et Anthropic précise qu'il consomme plus de la limite d'usage que les autres.</li>\n<li>« Skip all approvals » : Claude ne s'arrête plus et aucun contrôle automatique ne vérifie ses actions. Anthropic le réserve aux tâches où vous faites entièrement confiance à chaque action, connecteur, fichier et application.</li>\n</ul>\n<p>Quel que soit le mode, trois actions exigent un accord explicite : modifier les réglages d'autorisation, accorder des autorisations, saisir des informations potentiellement sensibles. Même avec « Always allow actions on this site », Claude redemande avant de télécharger un fichier. Certaines actions lui sont interdites dans tous les cas : achats et transactions financières, création de comptes, suppression définitive, instructions trouvées dans des e-mails ou du contenu web.</p>\n<p>Pendant le pilote, je laisse « Manually approve ». « Automatically approve » se discute ensuite, sur les seuls sites de la liste autorisée. Je range « Skip all approvals » hors règle d'usage : l'article d'administration d'Anthropic ne décrit aucun réglage pour l'interdire, donc l'interdiction se pose par écrit. Quant à « Always allow actions on this site », il se réserve aux sites que l'équipe maîtrise entièrement.</p>",
-      "html_en": "<h2>Which permissions should you set, and which approval mode?</h2>\n<p>In the panel, a menu above the input box offers three modes (<a href=\"https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's permissions guide</a>):</p>\n<ul>\n<li><strong>Manually approve</strong>: Claude asks for approval before each action. The user chooses \"Allow all for this website\", \"Allow this time only\" or \"Deny\".</li>\n<li><strong>Automatically approve</strong>: Claude keeps working, checks each action (data leaks, injection) and blocks what it judges dangerous, or stops to ask. It is the default mode of the Cowork panel. Anthropic notes that it uses more of the usage limit than the other modes.</li>\n<li><strong>Skip all approvals</strong>: Claude no longer stops and nothing checks its actions automatically. Anthropic reserves it for tasks where you fully trust every action, connector, file and app.</li>\n</ul>\n<p>Whatever the mode, three actions require explicit approval: changing permission settings, granting authorizations, entering potentially sensitive information. Even with \"Always allow actions on this site\", Claude asks again before downloading a file. Some actions are forbidden in every case: purchases and financial transactions, creating accounts, permanent deletion, instructions found in emails or web content.</p>\n<p><strong>Our reading.</strong> During the pilot, keep \"Manually approve\". \"Automatically approve\" can be discussed afterwards, on the allowlisted sites only. \"Skip all approvals\" stays outside the usage rule: Anthropic's admin article describes no setting to forbid it (read on 16 October 2026), so the ban is put in writing. \"Always allow actions on this site\" is for sites the team fully controls.</p>"
-    },
-    {
-      "type": "editorial-callout",
-      "background": "paper",
-      "variant": "quote",
-      "size": "md",
-      "body_fr": "Claude voit ce qui est affiché. Les captures d'écran de ses onglets entrent dans la conversation, et il ne sait pas écarter un contenu sensible : la liste de sites autorisés vaut mieux qu'une consigne de prudence.",
-      "body_en": "Claude sees what is displayed. Screenshots of its tabs enter the conversation, and it cannot filter out sensitive content: an allowlist is worth more than a call for caution."
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Quels risques fermer avant le déploiement ?</h2>\n<p>Six points, dans l'ordre où nous les traitons avec une équipe, d'après l'article <a href=\"https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely\" rel=\"noopener noreferrer\" target=\"_blank\">Use Claude in Chrome safely</a> d'Anthropic.</p>\n<ol>\n<li>Des consignes cachées dans une page, un e-mail ou un document peuvent être prises pour une demande de l'utilisateur. Anthropic donne l'exemple d'un texte invisible qui demande de récupérer des relevés bancaires et de les partager dans un document. L'éditeur filtre le contenu entrant, contrôle chaque action avant son exécution, et mesure moins de 0,08 % d'attaques réussies dans ses tests internes avec sa configuration actuelle. Il écrit aussi que le risque n'est pas nul et qu'une attaque réussie pourrait mener à une fuite de données. Ce qui le ferme : une liste de sites autorisés, aucun site alimenté par des inconnus, et un arrêt immédiat si Claude change de sujet, ouvre un site inattendu ou réclame une information sensible.</li>\n<li>Claude prend des captures d'écran des onglets sur lesquels il travaille, et tout ce qui y figure entre dans la conversation, sans filtre. Les sessions du panneau sont enregistrées dans l'historique et suivent l'utilisateur d'un appareil à l'autre. Un profil de navigateur séparé, sans accès aux comptes sensibles, et pas de panneau ouvert sur une page confidentielle ferment ce point.</li>\n<li>Anthropic déconseille l'extension sur les pages contenant des données réglementées. Dans une organisation HIPAA, elle est désactivée par défaut et n'entre pas dans l'accord BAA, et la conservation zéro des données n'est pas prise en charge. Listez les sites à données réglementées dans la liste de blocage ; pour le RGPD, voyez <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</li>\n<li>Les pages d'Anthropic ne disent pas la même chose sur les sites financiers : l'une écrit que Claude demande l'autorisation avant d'y accéder, une autre les range parmi les catégories bloquées par défaut. Ne vous reposez pas sur le blocage, et inscrivez vos banques et sites de paiement en liste de blocage.</li>\n<li>L'utilisateur reste responsable de tout ce que Claude fait en son nom : contenus publiés, messages envoyés, achats, données modifiées, et respect des conditions des sites tiers sur l'accès automatisé. Une règle d'usage qui dit qui relit avant un envoi règle ce point.</li>\n<li>Les contrôles d'administration s'appliquent à l'organisation Team ou Enterprise. Un salarié connecté avec son propre compte Pro ou Max n'y est pas soumis, et ces offres relèvent des conditions grand public, détaillées dans <a href=\"/ressources/guides/claude-gratuit\">Claude gratuit</a>. La politique Chrome « forceLoginOrgUUID », qui limite l'extension à votre organisation, ferme ce trou.</li>\n</ol>\n<p>Pour les mots de passe, Anthropic propose 1Password for Claude (bêta, macOS) : 1Password remplit l'identifiant sans que Claude voie le mot de passe ni le code à usage unique. Le réglage est désactivé par défaut pour l'organisation.</p>",
-      "html_en": "<h2>Which risks should you close before rollout?</h2>\n<p>Six points, in the order we handle them with a team. The facts come from Anthropic's <a href=\"https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely\" rel=\"noopener noreferrer\" target=\"_blank\">Use Claude in Chrome safely</a> article, read on 16 October 2026.</p>\n<ol>\n<li><strong>Hidden instructions.</strong> Instructions concealed in a page, an email or a document can be mistaken for a user request. Anthropic's example: invisible text asking to retrieve bank statements and share them in a document. Anthropic filters incoming content, checks each action before it runs, and measures under 0.08% successful attacks in its internal tests with its current configuration. It writes that the risk is not zero and that a successful attack could lead to data exfiltration. To close: an allowlist, no sites fed by strangers, stop at once if Claude changes subject, opens an unexpected site or asks for sensitive information.</li>\n<li><strong>What is visible on screen.</strong> Claude takes screenshots of the tabs it works in; everything shown enters the conversation, unfiltered. Panel sessions are saved in the history and follow the user from one device to another. To close: a separate browser profile with no access to sensitive accounts, and no opening the panel on a confidential page.</li>\n<li><strong>Regulated data and retention.</strong> Anthropic advises against the extension on pages containing regulated data. In a HIPAA organization it is off by default and outside the BAA. Zero data retention is not supported. To close: list regulated-data sites in the blocklist. For GDPR, see <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a>.</li>\n<li><strong>Financial sites.</strong> Anthropic's pages do not say the same thing: one writes that Claude asks for permission before accessing financial sites, another lists them among the categories blocked by default. Do not rely on the block: put your banks and payment sites in the blocklist.</li>\n<li><strong>Responsibility.</strong> The user remains responsible for everything Claude does on their behalf: content published, messages sent, purchases, data changed, and compliance with third-party sites' terms on automated access. To close: a usage rule that says who reviews before anything is sent.</li>\n<li><strong>Personal accounts.</strong> The admin controls apply to the Team or Enterprise organization. Waimia's reading: an employee signed in with their own Pro or Max account is not subject to them, and those plans fall under consumer terms, detailed in <a href=\"/ressources/guides/claude-gratuit\">Free Claude</a>. To close: the Chrome policy \"forceLoginOrgUUID\", which limits the extension to your organization.</li>\n</ol>\n<p>For passwords, Anthropic offers 1Password for Claude (beta, macOS): 1Password fills in the login without Claude seeing the password or the one-time code. The setting is off by default for the organization.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2 id=\"depannage\">L'extension ne marche pas : symptôme, cause, solution</h2>\n<p>Tableau établi d'après la <a href=\"https://support.claude.com/fr/articles/12902405-depannage-de-claude-dans-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">page de dépannage d'Anthropic en français</a>. Les noms de menus évoluent : cherchez le réglage par sa fonction plutôt que par son libellé exact.</p>\n<table><thead><tr><th>Symptôme</th><th>Cause la plus probable</th><th>Ce qu'il faut faire</th></tr></thead><tbody>\n<tr><td>L'extension ne s'installe pas ou ne se connecte pas</td><td>Pas d'abonnement payant actif, ou extension désactivée par l'administrateur (Team, Enterprise)</td><td>Vérifier l'offre ; demander à l'administrateur ; vider le cache et les cookies de claude.ai ; se déconnecter puis se reconnecter</td></tr>\n<tr><td>Claude « ne voit pas » la page</td><td>Page pas encore chargée, ou site non autorisé</td><td>Actualiser la page ; vérifier que l'extension est active et que le site est autorisé ; sur un site très dynamique, attendre la fin du chargement</td></tr>\n<tr><td>Les clics tombent à côté ou rien ne se passe</td><td>Chrome pas à jour, autre extension qui interfère</td><td>Mettre Chrome à jour ; désactiver les autres extensions sur ce site ; actualiser et relancer</td></tr>\n<tr><td>Claude refuse un site</td><td>Catégorie bloquée par défaut, site restreint par l'administrateur, ou permission non accordée</td><td>Lire la catégorie du site ; demander à l'administrateur ; revoir « Your approved sites »</td></tr>\n<tr><td>Claude Desktop ou Claude Code ne trouve pas l'extension</td><td>Une des trois briques n'est pas à jour</td><td>Redémarrer ou mettre à jour l'extension ; si le bouton Claude in Chrome est grisé dans les connecteurs de Claude Desktop, redémarrer ou mettre à jour Claude Desktop ; même chose pour Claude Code</td></tr>\n<tr><td>La limite d'usage part vite</td><td>La navigation consomme plus qu'une conversation</td><td>Découper la tâche ; fermer les onglets inutiles</td></tr>\n<tr><td>Rien ne marche dans Edge, Brave ou Arc</td><td>Navigateur non pris en charge</td><td>Utiliser Google Chrome sur ordinateur</td></tr>\n</tbody></table>\n<p>Si l'extension refuse une action alors que tout est installé, ce n'est pas forcément une panne : certaines catégories de sites sont bloquées par défaut (banques et services financiers, plateformes d'investissement, échanges de cryptomonnaies, contenus pour adultes ou piratés), et certaines actions sont interdites quels que soient les réglages, comme les achats ou les suppressions définitives.</p>",
-      "html_en": "<h2 id=\"troubleshooting\">The extension does not work: symptom, cause, fix</h2>\n<p>Table based on <a href=\"https://support.claude.com/fr/articles/12902405-depannage-de-claude-dans-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's troubleshooting page</a> (French version). Menu names move: look for the setting by its function rather than its exact label.</p>\n<table><thead><tr><th>Symptom</th><th>Likely cause</th><th>What to do</th></tr></thead><tbody>\n<tr><td>Will not install or connect</td><td>No active paid plan, or disabled by the administrator (Team, Enterprise)</td><td>Check the plan; ask the administrator; clear the claude.ai cache and cookies; sign out and back in</td></tr>\n<tr><td>Claude cannot see the page</td><td>Page not loaded yet, or site not allowed</td><td>Refresh the page; check the extension is on and the site allowed; on a very dynamic site, wait for loading to finish</td></tr>\n<tr><td>Clicks miss or nothing happens</td><td>Outdated Chrome, or another extension interfering</td><td>Update Chrome; disable other extensions on that site; refresh and retry</td></tr>\n<tr><td>Claude refuses a site</td><td>Category blocked by default, site restricted by the administrator, or permission not granted</td><td>Check the site's category; ask the administrator; review \"Your approved sites\"</td></tr>\n<tr><td>Claude Desktop or Claude Code cannot find the extension</td><td>One of the three components is outdated</td><td>Restart or update the extension; if the Claude in Chrome button is greyed out in Claude Desktop's connectors, restart or update Claude Desktop; same for Claude Code</td></tr>\n<tr><td>The usage limit drains fast</td><td>Browsing uses more than a conversation</td><td>Split the task; close unused tabs</td></tr>\n<tr><td>Nothing works in Edge, Brave or Arc</td><td>Unsupported browser</td><td>Use Google Chrome on a computer</td></tr>\n</tbody></table>\n<p>If the extension refuses an action although everything is installed, it is not necessarily a fault: some site categories are blocked by default (banking and financial services, investment platforms, crypto exchanges, adult or pirated content), and some actions are forbidden whatever the settings, such as purchases or permanent deletions.</p>"
-    },
-    {
-      "type": "tech-when-dual",
-      "background": "paper",
-      "kicker_fr": "§ Périmètre",
-      "kicker_en": "§ Scope",
-      "title_fr": "Que confier à Claude in Chrome, et que garder hors du navigateur ?",
-      "title_en": "What should you hand to Claude in Chrome, and what should stay out of the browser?",
-      "aside_fr": "Anthropic conseille de commencer par des tâches simples, comme la recherche ou le remplissage de formulaires, avant les enchaînements complexes. Claude propose, une personne décide.",
-      "aside_en": "Anthropic advises starting with simple tasks, such as research or form-filling, before complex multi-step workflows. Claude proposes, a person decides.",
-      "use_title_fr": "À confier, sur des sites autorisés",
-      "use_title_en": "To hand over, on allowed sites",
-      "use_items_fr": [
-        "Extraire des informations de pages sans export, vers un tableau que vous relisez",
-        "Remplir un formulaire interne ou un portail fournisseur dont vous maîtrisez le compte",
-        "Comparer ou résumer le contenu de plusieurs onglets d'outils de l'entreprise",
-        "Tester votre propre site, en liaison avec Claude Code"
-      ],
-      "use_items_en": [
-        "Extract information from pages that have no export, into a spreadsheet you review",
-        "Fill in an internal form or a supplier portal whose account you control",
-        "Compare or summarise the content of several tabs of company tools",
-        "Test your own website, together with Claude Code"
-      ],
-      "avoid_title_fr": "À garder hors du navigateur de Claude",
-      "avoid_title_en": "To keep out of Claude's browser",
-      "avoid_items_fr": [
-        "Les comptes financiers et les investissements (déconseillé par Anthropic)",
-        "Les contrats et documents juridiques",
-        "Les informations médicales ou de santé",
-        "Les comptes de travail qui contiennent des données sensibles de l'entreprise",
-        "Les sites qui contiennent des données personnelles de tiers",
-        "Tout achat, et tout envoi ou publication sans relecture humaine : l'utilisateur en reste responsable"
-      ],
-      "avoid_items_en": [
-        "Financial accounts and investments (advised against by Anthropic)",
-        "Contracts and legal documents",
-        "Medical or health information",
-        "Work accounts holding sensitive company data",
-        "Sites holding other people's personal data",
-        "Any purchase, and any sending or publishing without human review: the user remains responsible"
-      ]
-    },
-    {
       "type": "process-steps",
-      "background": "paper-2",
-      "kicker_fr": "§ Le pilote",
-      "kicker_en": "§ The pilot",
-      "h2_fr": "Comment mener un pilote en quatre temps ?",
-      "h2_en": "How do you run a pilot in four stages?",
-      "intro_fr": "Anthropic décrit un pilote en six gestes : activer l'extension, restreindre les sites, limiter les installations, partager le guide de sécurité, recueillir les retours, élargir. Nous y ajoutons une mesure et une décision à chaque étape.",
-      "intro_en": "Anthropic describes a pilot itself: enable the extension, restrict sites, limit installations, share the safety guide, gather feedback, widen access. Our version adds a measurement and a decision to each stage.",
+      "background": "paper",
+      "anchor": "installer",
+      "kicker_fr": "§ Installer",
+      "kicker_en": "§ Installer",
+      "h2_fr": "Les cinq étapes, de la fiche officielle au premier essai",
+      "h2_en": "Les cinq étapes, de la fiche officielle au premier essai",
+      "intro_fr": "Il faut Google Chrome à jour, sur un ordinateur, et un compte Claude payant. Dans une offre Team ou Enterprise, un administrateur peut avoir coupé l'extension : posez-lui la question avant de chercher une panne.",
+      "intro_en": "Il faut Google Chrome à jour, sur un ordinateur, et un compte Claude payant. Dans une offre Team ou Enterprise, un administrateur peut avoir coupé l'extension : posez-lui la question avant de chercher une panne.",
       "steps": [
         {
-          "title_fr": "Avant : décider et écrire",
-          "title_en": "Before: decide and write",
-          "body_fr": "L'interrupteur d'organisation, la liste de sites autorisés, la liste de blocage et la règle d'une page, avec le nom de la personne qui relit.",
-          "body_en": "The organization switch, the allowlist, the blocklist and the one-page rule, with the name of the person who reviews.",
-          "meta_fr": "Décision : on pilote ?",
-          "meta_en": "Decision: do we pilot?"
+          "title_fr": "Ouvrir la fiche officielle",
+          "title_en": "Ouvrir la fiche officielle",
+          "body_fr": "Dans Chrome, allez sur claude.com/chrome, qui mène à la fiche du Chrome Web Store. L'extension s'appelle « Claude », son éditeur est Anthropic. La fiche annonçait 29 millions d'utilisateurs le 25 décembre 2026 : un nom voisin et quelques milliers d'utilisateurs, ce n'est pas elle. Ne la téléchargez nulle part ailleurs.",
+          "body_en": "Dans Chrome, allez sur claude.com/chrome, qui mène à la fiche du Chrome Web Store. L'extension s'appelle « Claude », son éditeur est Anthropic. La fiche annonçait 29 millions d'utilisateurs le 25 décembre 2026 : un nom voisin et quelques milliers d'utilisateurs, ce n'est pas elle. Ne la téléchargez nulle part ailleurs."
         },
         {
-          "title_fr": "Semaine 1 : installer chez deux ou trois personnes",
-          "title_en": "Week 1: install for two or three people",
-          "body_fr": "Déploiement ciblé par vos outils de gestion de Chrome, mode « Manually approve », profil de navigateur séparé, lecture du guide de sécurité d'Anthropic.",
-          "body_en": "Targeted deployment through your Chrome management tools, \"Manually approve\" mode, a separate browser profile, reading of Anthropic's safety guide.",
-          "meta_fr": "Décision : les accès sont-ils les bons ?",
-          "meta_en": "Decision: are the accesses right?"
+          "title_fr": "Cliquer sur « Ajouter à Google Chrome »",
+          "title_en": "Cliquer sur « Ajouter à Google Chrome »",
+          "body_fr": "Chrome vous demande de confirmer. Les droits sont larges : lire le texte des pages, cliquer, taper, prendre des captures d'écran, ouvrir des onglets, télécharger un fichier. <a href=\"https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic les explique un par un</a>.",
+          "body_en": "Chrome vous demande de confirmer. Les droits sont larges : lire le texte des pages, cliquer, taper, prendre des captures d'écran, ouvrir des onglets, télécharger un fichier. <a href=\"https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic les explique un par un</a>."
         },
         {
-          "title_fr": "Semaines 2 et 3 : un seul usage, mesuré",
-          "title_en": "Weeks 2 and 3: a single use, measured",
-          "body_fr": "Une tâche répétée sur un site autorisé. On note le temps avec et sans Claude, les interventions nécessaires et tout comportement inattendu, signalé à Anthropic par le retour intégré.",
-          "body_en": "One repeated task on an allowed site. We note the time with and without Claude, the interventions needed and any unexpected behaviour, reported to Anthropic through the built-in feedback.",
-          "meta_fr": "Décision : le gain est-il réel ?",
-          "meta_en": "Decision: is the gain real?"
+          "title_fr": "Se connecter",
+          "title_en": "Se connecter",
+          "body_fr": "Avec le compte Claude payant, et celui de l'entreprise si c'est pour le travail : les conversations du panneau s'enregistrent dans ce compte.",
+          "body_en": "Avec le compte Claude payant, et celui de l'entreprise si c'est pour le travail : les conversations du panneau s'enregistrent dans ce compte."
         },
         {
-          "title_fr": "Semaine 4 : élargir, ajuster ou couper",
-          "title_en": "Week 4: widen, adjust or switch off",
-          "body_fr": "Ajouter un site à la liste, discuter « Automatically approve » sur les sites autorisés, ou couper l'interrupteur. Une tâche qui touche plusieurs logiciels relève d'un workflow, pas d'une extension.",
-          "body_en": "Add a site to the list, discuss \"Automatically approve\" on allowed sites, or switch the extension off. A task that touches several tools calls for a workflow, not an extension.",
-          "meta_fr": "Décision : on poursuit ?",
-          "meta_en": "Decision: carry on?"
+          "title_fr": "Épingler l'icône",
+          "title_en": "Épingler l'icône",
+          "body_fr": "Cliquez sur la pièce de puzzle de Chrome, puis sur la punaise à côté de « Claude ». L'icône reste dans la barre d'outils.",
+          "body_en": "Cliquez sur la pièce de puzzle de Chrome, puis sur la punaise à côté de « Claude ». L'icône reste dans la barre d'outils."
+        },
+        {
+          "title_fr": "Autoriser, puis essayer",
+          "title_en": "Autoriser, puis essayer",
+          "body_fr": "Un clic sur l'icône ouvre le panneau. Acceptez les accès demandés et commencez par une page publique : « Résume la page ouverte en cinq lignes, et dis ce qui manque. »",
+          "body_en": "Un clic sur l'icône ouvre le panneau. Acceptez les accès demandés et commencez par une page publique : « Résume la page ouverte en cinq lignes, et dis ce qui manque. »"
         }
       ]
     },
     {
       "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"abonnement\">Quel abonnement faut-il pour utiliser l'extension ?</h2>\n<p>Un abonnement payant, n'importe lequel : Pro, Max, Ultra, Team ou Enterprise. L'extension est comprise, sans supplément. Elle puise dans les mêmes limites que vos conversations, et une tâche menée dans le navigateur consomme davantage qu'une question écrite.</p>\n<p>Pour le travail, prenez Team, à partir de deux personnes. Les conditions européennes d'Anthropic excluent l'usage professionnel de Pro, Max et Ultra, et les listes de sites permis, plus bas, n'existent que sur Team et Enterprise. Les montants en euros sont dans le guide des <a href=\"/ressources/guides/claude-fonctionnalites-pme\">prix de l'abonnement Claude</a>.</p>\n<h2 id=\"usages\">Que sait faire Claude dans une page ouverte ?</h2>\n<p>Claude lit la page affichée, clique, remplit un champ et passe d'un onglet à l'autre. Pour qu'il compare plusieurs pages, glissez leurs onglets dans son groupe, que Chrome affiche d'une autre couleur. La conversation reste dans votre historique : commencée dans Chrome, elle se reprend sur le web, dans l'application ou sur le téléphone.</p>\n<p>Exemple imaginé : chaque lundi, une assistante relève l'état de douze commandes sur le portail d'un fournisseur qui n'offre aucun export. Elle ouvre le portail et demande un tableau : numéro, date promise, retard. Puis elle contrôle trois lignes au hasard. Elle relit au lieu de recopier.</p>\n<p>D'autres tâches s'y prêtent bien :</p>\n<ul>\n<li>résumer ou comparer les pages déjà ouvertes ;</li>\n<li>reporter les détails d'une page dans une note ou un document ;</li>\n<li>remplir un formulaire interne, champ par champ, sous vos yeux ;</li>\n<li>tester votre propre site, avec Claude Code.</li>\n</ul>\n<p>Une consigne qui revient souvent s'enregistre comme un <a href=\"/ressources/guides/claude-skills\">skill Claude</a> et s'appelle avec « / » dans le panneau. Un tutoriel qui parle de « raccourcis » ou d'enregistrement d'un parcours est ancien : ces fonctions ne restent que dans l'ancien panneau, encore en service dans certaines organisations Enterprise.</p>",
+      "html_en": "<h2 id=\"abonnement\">Quel abonnement faut-il pour utiliser l'extension ?</h2>\n<p>Un abonnement payant, n'importe lequel : Pro, Max, Ultra, Team ou Enterprise. L'extension est comprise, sans supplément. Elle puise dans les mêmes limites que vos conversations, et une tâche menée dans le navigateur consomme davantage qu'une question écrite.</p>\n<p>Pour le travail, prenez Team, à partir de deux personnes. Les conditions européennes d'Anthropic excluent l'usage professionnel de Pro, Max et Ultra, et les listes de sites permis, plus bas, n'existent que sur Team et Enterprise. Les montants en euros sont dans le guide des <a href=\"/ressources/guides/claude-fonctionnalites-pme\">prix de l'abonnement Claude</a>.</p>\n<h2 id=\"usages\">Que sait faire Claude dans une page ouverte ?</h2>\n<p>Claude lit la page affichée, clique, remplit un champ et passe d'un onglet à l'autre. Pour qu'il compare plusieurs pages, glissez leurs onglets dans son groupe, que Chrome affiche d'une autre couleur. La conversation reste dans votre historique : commencée dans Chrome, elle se reprend sur le web, dans l'application ou sur le téléphone.</p>\n<p>Exemple imaginé : chaque lundi, une assistante relève l'état de douze commandes sur le portail d'un fournisseur qui n'offre aucun export. Elle ouvre le portail et demande un tableau : numéro, date promise, retard. Puis elle contrôle trois lignes au hasard. Elle relit au lieu de recopier.</p>\n<p>D'autres tâches s'y prêtent bien :</p>\n<ul>\n<li>résumer ou comparer les pages déjà ouvertes ;</li>\n<li>reporter les détails d'une page dans une note ou un document ;</li>\n<li>remplir un formulaire interne, champ par champ, sous vos yeux ;</li>\n<li>tester votre propre site, avec Claude Code.</li>\n</ul>\n<p>Une consigne qui revient souvent s'enregistre comme un <a href=\"/ressources/guides/claude-skills\">skill Claude</a> et s'appelle avec « / » dans le panneau. Un tutoriel qui parle de « raccourcis » ou d'enregistrement d'un parcours est ancien : ces fonctions ne restent que dans l'ancien panneau, encore en service dans certaines organisations Enterprise.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Quand faut-il se faire accompagner ?</h2>\n<p>Pour une équipe qui veut gagner du temps sur quelques portails, les réglages ci-dessus et le centre d'aide d'Anthropic suffisent. L'accompagnement se justifie quand la tâche est répétée, traverse plusieurs logiciels ou touche des données sensibles. Un agent qui clique dans un navigateur est le moyen le moins prévisible d'automatiser, et je préfère un connecteur ou une automatisation branchée par API, qui se contrôle mieux (voir le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a>). Si c'est toute l'équipe que vous voulez équiper de Claude, avec des comptes, des règles d'usage et des réglages posés une fois pour toutes, c'est le service <a href=\"/services/integration-claude\">Claude en entreprise</a>. Chez Waimia, un audit gratuit de 45 minutes ouvre la marche. Le pilote de mise en production démarre à {{prix.pilote}} € HT (page <a href=\"/tarifs\">Tarifs</a>) ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, aboutit d'abord à un prototype testé.</p>",
-      "html_en": "<h2>When should you get support?</h2>\n<p>For a team that wants to save time on a few portals, this guide and Anthropic's help centre are enough. Support is justified when the task is repeated, crosses several tools or touches sensitive data. Waimia's reading: an agent that clicks in a browser is the least predictable way to automate, and a connector or an automation wired through an API is easier to control (see the <a href=\"/ressources/guides/mcp-claude\">MCP guide</a>). At Waimia: a free 45-minute audit. Going live is then the pilot, from €{{prix.pilote.en}} excl. VAT, as on the <a href=\"/tarifs\">Pricing</a> page; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first delivers a tested prototype.</p>"
+      "html_fr": "<h2 id=\"trois-navigateurs\">Extension, application ou navigateur intégré : lequel prendre ?</h2>\n<p>Claude peut se servir d'un navigateur de trois façons. Ce qui change, ce sont les comptes auxquels il accède.</p>\n<table><thead><tr><th>Façon</th><th>Ce qu'il faut</th><th>À choisir quand</th></tr></thead><tbody>\n<tr><td>Le panneau dans Chrome</td><td>L'extension installée</td><td>Vous êtes déjà sur la page et vous regardez Claude faire</td></tr>\n<tr><td>Chrome, piloté depuis Claude Desktop</td><td>L'extension, et son connecteur activé dans l'application</td><td>La tâche mêle un site où vous êtes connecté et des fichiers de votre ordinateur, ou revient à heure fixe</td></tr>\n<tr><td>Le navigateur intégré à Claude Desktop</td><td>Claude Desktop, rien d'autre</td><td>La page ne demande pas vos comptes : il est séparé de vos onglets et de vos connexions</td></tr>\n</tbody></table>\n<p>Pour relier l'extension à <a href=\"/ressources/guides/claude-desktop\">Claude Desktop</a>, l'application de bureau, cliquez sur vos initiales, puis Paramètres, Connecteurs, Claude dans Chrome et « Configurer ». Le lien est coupé par défaut : vous l'activez conversation par conversation. Si vous utilisez déjà l'extension, l'application la garde comme navigateur préféré ; ce choix se change dans ses paramètres.</p>\n<h2 id=\"autorisations\">Faut-il approuver chaque geste de Claude ?</h2>\n<p>Au début, oui. Le panneau s'ouvre en approbation automatique, pas en manuel. Un menu, dans la zone de saisie, propose trois modes (<a href=\"https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide\" rel=\"noopener noreferrer\" target=\"_blank\">guide des autorisations d'Anthropic</a>).</p>\n<table><thead><tr><th>Mode affiché</th><th>Ce qui se passe</th><th>Quand le prendre</th></tr></thead><tbody>\n<tr><td>« Manually approve », approuver à la main</td><td>Claude demande avant chaque action : tout permettre sur ce site, une seule fois, ou refuser</td><td>Les premières semaines, et sur tout outil de l'entreprise</td></tr>\n<tr><td>« Automatically approve », approuver automatiquement</td><td>Claude avance, contrôle chacune de ses actions et s'arrête s'il a un doute</td><td>Sur des sites que vous avez permis, une fois la tâche rodée</td></tr>\n<tr><td>« Skip all approvals », ignorer les approbations</td><td>Plus de question, plus de contrôle automatique</td><td>Jamais sur un compte de l'entreprise</td></tr>\n</tbody></table>\n<p>Le panneau garde le mode que vous choisissez. Dans les trois, Claude est conçu pour redemander avant de saisir une information sensible, de changer des droits ou d'effacer quelque chose pour de bon.</p>",
+      "html_en": "<h2 id=\"trois-navigateurs\">Extension, application ou navigateur intégré : lequel prendre ?</h2>\n<p>Claude peut se servir d'un navigateur de trois façons. Ce qui change, ce sont les comptes auxquels il accède.</p>\n<table><thead><tr><th>Façon</th><th>Ce qu'il faut</th><th>À choisir quand</th></tr></thead><tbody>\n<tr><td>Le panneau dans Chrome</td><td>L'extension installée</td><td>Vous êtes déjà sur la page et vous regardez Claude faire</td></tr>\n<tr><td>Chrome, piloté depuis Claude Desktop</td><td>L'extension, et son connecteur activé dans l'application</td><td>La tâche mêle un site où vous êtes connecté et des fichiers de votre ordinateur, ou revient à heure fixe</td></tr>\n<tr><td>Le navigateur intégré à Claude Desktop</td><td>Claude Desktop, rien d'autre</td><td>La page ne demande pas vos comptes : il est séparé de vos onglets et de vos connexions</td></tr>\n</tbody></table>\n<p>Pour relier l'extension à <a href=\"/ressources/guides/claude-desktop\">Claude Desktop</a>, l'application de bureau, cliquez sur vos initiales, puis Paramètres, Connecteurs, Claude dans Chrome et « Configurer ». Le lien est coupé par défaut : vous l'activez conversation par conversation. Si vous utilisez déjà l'extension, l'application la garde comme navigateur préféré ; ce choix se change dans ses paramètres.</p>\n<h2 id=\"autorisations\">Faut-il approuver chaque geste de Claude ?</h2>\n<p>Au début, oui. Le panneau s'ouvre en approbation automatique, pas en manuel. Un menu, dans la zone de saisie, propose trois modes (<a href=\"https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide\" rel=\"noopener noreferrer\" target=\"_blank\">guide des autorisations d'Anthropic</a>).</p>\n<table><thead><tr><th>Mode affiché</th><th>Ce qui se passe</th><th>Quand le prendre</th></tr></thead><tbody>\n<tr><td>« Manually approve », approuver à la main</td><td>Claude demande avant chaque action : tout permettre sur ce site, une seule fois, ou refuser</td><td>Les premières semaines, et sur tout outil de l'entreprise</td></tr>\n<tr><td>« Automatically approve », approuver automatiquement</td><td>Claude avance, contrôle chacune de ses actions et s'arrête s'il a un doute</td><td>Sur des sites que vous avez permis, une fois la tâche rodée</td></tr>\n<tr><td>« Skip all approvals », ignorer les approbations</td><td>Plus de question, plus de contrôle automatique</td><td>Jamais sur un compte de l'entreprise</td></tr>\n</tbody></table>\n<p>Le panneau garde le mode que vous choisissez. Dans les trois, Claude est conçu pour redemander avant de saisir une information sensible, de changer des droits ou d'effacer quelque chose pour de bon.</p>"
     },
     {
       "type": "lead-capture-band",
@@ -466,87 +280,194 @@
       "h2_en": "Before rolling out to the team: get the Claude compliance and administration kit"
     },
     {
-      "type": "related-cards-band",
+      "type": "editorial-prose",
       "background": "paper-2",
+      "html_fr": "<h2 id=\"depannage\">L'extension Claude ne fonctionne pas : que vérifier ?</h2>\n<p>Partez de ce que vous voyez. Les remèdes viennent de la <a href=\"https://support.claude.com/fr/articles/12902405-depannage-de-claude-dans-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">page de dépannage d'Anthropic</a>.</p>\n<table><thead><tr><th>Ce que vous voyez</th><th>À vérifier, dans l'ordre</th></tr></thead><tbody>\n<tr><td>Elle ne s'installe pas, ou refuse la connexion</td><td>Un abonnement payant et actif ; l'accord de l'administrateur sur Team ou Enterprise ; les cookies de claude.ai, à effacer ; une déconnexion, puis une reconnexion</td></tr>\n<tr><td>L'icône ne s'affiche pas</td><td>La pièce de puzzle de Chrome, puis la punaise à côté de « Claude »</td></tr>\n<tr><td>Claude ne voit pas la page</td><td>Actualiser ; extension active ; site autorisé ; un peu de patience sur une page lourde</td></tr>\n<tr><td>Les clics ne donnent rien</td><td>Chrome à jour ; les autres extensions, à couper une par une ; page actualisée, puis tâche relancée</td></tr>\n<tr><td>Un site reste fermé</td><td>La liste de votre administrateur. Les contenus pour adultes ou piratés sont bloqués par Anthropic</td></tr>\n<tr><td>Claude Desktop ou Claude Code ne la trouve pas</td><td>Redémarrer ou mettre à jour l'extension, puis l'application</td></tr>\n<tr><td>Votre limite s'épuise vite</td><td>Couper la tâche en étapes plus courtes, fermer les onglets inutiles</td></tr>\n</tbody></table>\n<h2 id=\"navigateurs\">Edge, Brave, Arc ou téléphone : est-ce possible ?</h2>\n<p>Pour le panneau, non. L'aide d'Anthropic ne prend en charge que Google Chrome sur ordinateur, et écarte les téléphones comme les autres navigateurs bâtis sur Chromium, la base technique de Chrome. Si Edge est imposé sur vos postes, servez-vous du navigateur intégré à Claude Desktop.</p>\n<p>Claude Code fait exception. <a href=\"https://code.claude.com/docs/en/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">Sa documentation</a> accepte la même extension dans Edge, Brave, Arc, Vivaldi ou Opera, avec la commande <code>claude --chrome</code>. C'est un usage de développeur, pour tester un site.</p>\n<h2 id=\"sites-a-exclure\">Banque, paie, santé : où ne pas ouvrir Claude ?</h2>\n<p>N'attendez pas que l'extension s'arrête seule devant votre banque. Anthropic ne cite que deux familles de sites fermés d'office, les contenus pour adultes et les contenus piratés. Pour les autres pages sensibles, <a href=\"https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely\" rel=\"noopener noreferrer\" target=\"_blank\">son aide prévient</a> : ne comptez pas sur Claude pour demander avant de les ouvrir. C'est à vous de les exclure. À laisser dehors :</p>\n<ul>\n<li>la banque et tout compte qui peut payer ;</li>\n<li>la paie et les dossiers du personnel ;</li>\n<li>les contrats et les pièces juridiques ;</li>\n<li>les informations de santé ;</li>\n<li>les fiches qui affichent les données d'un client ou d'un candidat.</li>\n</ul>\n<p>Pour travailler, Claude prend des captures d'écran de ses onglets. Ce qui s'y affiche entre dans la conversation, puis dans votre historique. Un profil Chrome réservé à Claude, sans compte bancaire ni messagerie personnelle, évite les accidents.</p>\n<h2 id=\"injection\">Quand une page donne des ordres à Claude</h2>\n<p>Une page ou un e-mail peut contenir un texte invisible qui dit à Claude de copier vos relevés ailleurs. C'est l'injection de consignes, le premier risque selon Anthropic. L'éditeur analyse ce qui entre et contrôle chaque action. Dans ses tests internes, menés sur le modèle Opus 4.8, moins de 0,08 % des attaques aboutissent, et il écrit lui-même que le risque n'est pas nul (aide d'Anthropic, décembre 2026).</p>\n<p>Trois habitudes le réduisent. Ouvrez Claude sur des sites que vous connaissez. Gardez l'approbation manuelle là où il y a des données. Et arrêtez la tâche s'il change de sujet ou réclame une information que vous n'attendiez pas.</p>",
+      "html_en": "<h2 id=\"depannage\">L'extension Claude ne fonctionne pas : que vérifier ?</h2>\n<p>Partez de ce que vous voyez. Les remèdes viennent de la <a href=\"https://support.claude.com/fr/articles/12902405-depannage-de-claude-dans-chrome\" rel=\"noopener noreferrer\" target=\"_blank\">page de dépannage d'Anthropic</a>.</p>\n<table><thead><tr><th>Ce que vous voyez</th><th>À vérifier, dans l'ordre</th></tr></thead><tbody>\n<tr><td>Elle ne s'installe pas, ou refuse la connexion</td><td>Un abonnement payant et actif ; l'accord de l'administrateur sur Team ou Enterprise ; les cookies de claude.ai, à effacer ; une déconnexion, puis une reconnexion</td></tr>\n<tr><td>L'icône ne s'affiche pas</td><td>La pièce de puzzle de Chrome, puis la punaise à côté de « Claude »</td></tr>\n<tr><td>Claude ne voit pas la page</td><td>Actualiser ; extension active ; site autorisé ; un peu de patience sur une page lourde</td></tr>\n<tr><td>Les clics ne donnent rien</td><td>Chrome à jour ; les autres extensions, à couper une par une ; page actualisée, puis tâche relancée</td></tr>\n<tr><td>Un site reste fermé</td><td>La liste de votre administrateur. Les contenus pour adultes ou piratés sont bloqués par Anthropic</td></tr>\n<tr><td>Claude Desktop ou Claude Code ne la trouve pas</td><td>Redémarrer ou mettre à jour l'extension, puis l'application</td></tr>\n<tr><td>Votre limite s'épuise vite</td><td>Couper la tâche en étapes plus courtes, fermer les onglets inutiles</td></tr>\n</tbody></table>\n<h2 id=\"navigateurs\">Edge, Brave, Arc ou téléphone : est-ce possible ?</h2>\n<p>Pour le panneau, non. L'aide d'Anthropic ne prend en charge que Google Chrome sur ordinateur, et écarte les téléphones comme les autres navigateurs bâtis sur Chromium, la base technique de Chrome. Si Edge est imposé sur vos postes, servez-vous du navigateur intégré à Claude Desktop.</p>\n<p>Claude Code fait exception. <a href=\"https://code.claude.com/docs/en/chrome\" rel=\"noopener noreferrer\" target=\"_blank\">Sa documentation</a> accepte la même extension dans Edge, Brave, Arc, Vivaldi ou Opera, avec la commande <code>claude --chrome</code>. C'est un usage de développeur, pour tester un site.</p>\n<h2 id=\"sites-a-exclure\">Banque, paie, santé : où ne pas ouvrir Claude ?</h2>\n<p>N'attendez pas que l'extension s'arrête seule devant votre banque. Anthropic ne cite que deux familles de sites fermés d'office, les contenus pour adultes et les contenus piratés. Pour les autres pages sensibles, <a href=\"https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely\" rel=\"noopener noreferrer\" target=\"_blank\">son aide prévient</a> : ne comptez pas sur Claude pour demander avant de les ouvrir. C'est à vous de les exclure. À laisser dehors :</p>\n<ul>\n<li>la banque et tout compte qui peut payer ;</li>\n<li>la paie et les dossiers du personnel ;</li>\n<li>les contrats et les pièces juridiques ;</li>\n<li>les informations de santé ;</li>\n<li>les fiches qui affichent les données d'un client ou d'un candidat.</li>\n</ul>\n<p>Pour travailler, Claude prend des captures d'écran de ses onglets. Ce qui s'y affiche entre dans la conversation, puis dans votre historique. Un profil Chrome réservé à Claude, sans compte bancaire ni messagerie personnelle, évite les accidents.</p>\n<h2 id=\"injection\">Quand une page donne des ordres à Claude</h2>\n<p>Une page ou un e-mail peut contenir un texte invisible qui dit à Claude de copier vos relevés ailleurs. C'est l'injection de consignes, le premier risque selon Anthropic. L'éditeur analyse ce qui entre et contrôle chaque action. Dans ses tests internes, menés sur le modèle Opus 4.8, moins de 0,08 % des attaques aboutissent, et il écrit lui-même que le risque n'est pas nul (aide d'Anthropic, décembre 2026).</p>\n<p>Trois habitudes le réduisent. Ouvrez Claude sur des sites que vous connaissez. Gardez l'approbation manuelle là où il y a des données. Et arrêtez la tâche s'il change de sujet ou réclame une information que vous n'attendiez pas.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "anchor": "reglages-equipe",
+      "kicker_fr": "§ Les sept réglages",
+      "kicker_en": "§ Les sept réglages",
+      "heading_fr": "Comment régler l'extension pour une équipe ?",
+      "heading_en": "Comment régler l'extension pour une équipe ?",
+      "caption_fr": "Sur Team et Enterprise, les trois premiers se trouvent dans Paramètres de l'organisation, Capacités, Accès au navigateur. Source : aide d'Anthropic sur l'administration de Claude in Chrome, décembre 2026. La dernière colonne est mon avis.",
+      "caption_en": "Sur Team et Enterprise, les trois premiers se trouvent dans Paramètres de l'organisation, Capacités, Accès au navigateur. Source : aide d'Anthropic sur l'administration de Claude in Chrome, décembre 2026. La dernière colonne est mon avis.",
+      "columns_fr": [
+        "Réglage",
+        "Au départ",
+        "Ce que je conseille"
+      ],
+      "columns_en": [
+        "Réglage",
+        "Au départ",
+        "Ce que je conseille"
+      ],
+      "rows_fr": [
+        [
+          "Accès de l'organisation",
+          "Ouvert sur Team ; ouvert sur Enterprise, sauf si vous l'aviez coupé",
+          "Décider avant d'annoncer l'outil. Sur Enterprise, l'ouvrir rôle par rôle"
+        ],
+        [
+          "Sites permis",
+          "Un seul choix pour toute l'organisation : tout permettre ou tout bloquer, avec des exceptions",
+          "Tout bloquer, puis ajouter trois ou quatre outils, avec les deux formes example.com et *.example.com"
+        ],
+        [
+          "Sites interdits",
+          "Contenus pour adultes et contenus piratés",
+          "Banque, paie, santé et messageries personnelles, si vous laissez le reste ouvert"
+        ],
+        [
+          "Installation",
+          "Chacun installe depuis le Chrome Web Store",
+          "L'envoyer à un petit groupe, depuis la console Google Workspace ou votre outil de gestion des postes"
+        ],
+        [
+          "Compte utilisé",
+          "N'importe quel compte Claude",
+          "La règle Chrome forceLoginOrgUUID, qui limite l'extension à votre organisation"
+        ],
+        [
+          "Mots de passe et CAPTCHA",
+          "Coupés : ni remplissage par 1Password, ni tentative de CAPTCHA (le test « je ne suis pas un robot »)",
+          "Laisser coupé jusqu'à la fin de l'essai"
+        ],
+        [
+          "Réseau",
+          "claude.ai, api.anthropic.com, platform.claude.com et wss://bridge.claudeusercontent.com",
+          "Ouvrir ces quatre adresses si votre pare-feu filtre"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Accès de l'organisation",
+          "Ouvert sur Team ; ouvert sur Enterprise, sauf si vous l'aviez coupé",
+          "Décider avant d'annoncer l'outil. Sur Enterprise, l'ouvrir rôle par rôle"
+        ],
+        [
+          "Sites permis",
+          "Un seul choix pour toute l'organisation : tout permettre ou tout bloquer, avec des exceptions",
+          "Tout bloquer, puis ajouter trois ou quatre outils, avec les deux formes example.com et *.example.com"
+        ],
+        [
+          "Sites interdits",
+          "Contenus pour adultes et contenus piratés",
+          "Banque, paie, santé et messageries personnelles, si vous laissez le reste ouvert"
+        ],
+        [
+          "Installation",
+          "Chacun installe depuis le Chrome Web Store",
+          "L'envoyer à un petit groupe, depuis la console Google Workspace ou votre outil de gestion des postes"
+        ],
+        [
+          "Compte utilisé",
+          "N'importe quel compte Claude",
+          "La règle Chrome forceLoginOrgUUID, qui limite l'extension à votre organisation"
+        ],
+        [
+          "Mots de passe et CAPTCHA",
+          "Coupés : ni remplissage par 1Password, ni tentative de CAPTCHA (le test « je ne suis pas un robot »)",
+          "Laisser coupé jusqu'à la fin de l'essai"
+        ],
+        [
+          "Réseau",
+          "claude.ai, api.anthropic.com, platform.claude.com et wss://bridge.claudeusercontent.com",
+          "Ouvrir ces quatre adresses si votre pare-feu filtre"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<p>Ces listes ont deux limites. Un lien ou un bouton d'une page permise peut encore mener à un site interdit. Et l'extension n'est pas compatible avec la rétention zéro, l'option par laquelle Anthropic ne garde pas vos échanges (<a href=\"https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls\" rel=\"noopener noreferrer\" target=\"_blank\">aide aux administrateurs</a>).</p>\n<h2 id=\"essai\">Par où commencer, et avec qui ?</h2>\n<p>Commencez avec deux ou trois personnes, un seul site et une tâche qu'elles font déjà. Elles notent le temps passé avant et après, et ce que Claude a mal compris. Au bout d'un mois, la suite se décide sur ces notes : ajouter un site, ou couper.</p>\n<p>Parfois, l'essai montre autre chose. Quand la tâche traverse trois logiciels, un <a href=\"/ressources/guides/mcp-claude\">connecteur MCP</a> lit la donnée à la source, sans cliquer dans des pages qui changent. Personne chez vous pour tenir ces listes ? C'est une partie de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> : les sites permis, la règle d'usage et une personne formée.</p>",
+      "html_en": "<p>Ces listes ont deux limites. Un lien ou un bouton d'une page permise peut encore mener à un site interdit. Et l'extension n'est pas compatible avec la rétention zéro, l'option par laquelle Anthropic ne garde pas vos échanges (<a href=\"https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls\" rel=\"noopener noreferrer\" target=\"_blank\">aide aux administrateurs</a>).</p>\n<h2 id=\"essai\">Par où commencer, et avec qui ?</h2>\n<p>Commencez avec deux ou trois personnes, un seul site et une tâche qu'elles font déjà. Elles notent le temps passé avant et après, et ce que Claude a mal compris. Au bout d'un mois, la suite se décide sur ces notes : ajouter un site, ou couper.</p>\n<p>Parfois, l'essai montre autre chose. Quand la tâche traverse trois logiciels, un <a href=\"/ressources/guides/mcp-claude\">connecteur MCP</a> lit la donnée à la source, sans cliquer dans des pages qui changent. Personne chez vous pour tenir ces listes ? C'est une partie de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> : les sites permis, la règle d'usage et une personne formée.</p>"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
       "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Further reading",
+      "kicker_en": "§ Pour aller plus loin",
       "cards": [
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
           "title_fr": "Claude Cowork est désormais Claude",
-          "title_en": "Claude Cowork is now Claude",
-          "lead_fr": "Le panneau de Chrome fonctionne comme une session Cowork : réglages, navigateur intégré, contrôles d'administration.",
-          "lead_en": "The Chrome panel runs as a Cowork session: settings, built-in browser, admin controls.",
+          "title_en": "Claude Cowork est désormais Claude",
+          "lead_fr": "Le panneau de Chrome en est une session : tâches, dossiers et réglages.",
+          "lead_en": "Le panneau de Chrome en est une session : tâches, dossiers et réglages.",
           "href": "/ressources/guides/claude-cowork"
         },
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
           "title_fr": "Claude et RGPD en PME",
-          "title_en": "Claude and GDPR for SMBs",
-          "lead_fr": "DPA, stockage, entraînement : l'effet de chaque offre sur votre registre des traitements.",
-          "lead_en": "Accounts, training, storage, data processing agreement: what changes by plan.",
+          "title_en": "Claude et RGPD en PME",
+          "lead_fr": "Contrat, stockage, entraînement : ce que l'offre change à votre registre.",
+          "lead_en": "Contrat, stockage, entraînement : ce que l'offre change à votre registre.",
           "href": "/ressources/guides/claude-rgpd-pme"
         },
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Guide MCP : brancher Claude à vos outils",
-          "title_en": "MCP guide: connecting Claude to your tools",
-          "lead_fr": "Quand un connecteur vaut mieux qu'un agent qui clique dans un navigateur.",
-          "lead_en": "When a connector beats an agent that clicks in a browser.",
-          "href": "/ressources/guides/mcp-claude"
+          "title_fr": "Installer et utiliser Claude Desktop",
+          "title_en": "Installer et utiliser Claude Desktop",
+          "lead_fr": "L'application de bureau, ses dossiers et son navigateur intégré.",
+          "lead_en": "L'application de bureau, ses dossiers et son navigateur intégré.",
+          "href": "/ressources/guides/claude-desktop"
         }
       ]
     },
     {
       "type": "faq-accordion",
       "background": "paper",
-      "h2_fr": "Claude in Chrome en entreprise : questions fréquentes",
-      "h2_en": "Claude in Chrome for business: frequently asked questions",
+      "h2_fr": "Extension Claude pour Chrome : vos questions",
+      "h2_en": "Extension Claude pour Chrome : vos questions",
       "items": [
         {
-          "q_fr": "Qu'est-ce que Claude in Chrome ?",
-          "a_fr": "Une extension de navigateur qui permet à Claude de lire, cliquer et naviguer sur des sites pour le compte de l'utilisateur. Elle se lance depuis le panneau latéral de Chrome, depuis Claude Cowork ou depuis Claude Code.",
-          "q_en": "What is Claude in Chrome?",
-          "a_en": "A browser extension that lets Claude read, click and navigate websites on the user's behalf. It is used from the Chrome side panel, from Claude Cowork or from Claude Code. Anthropic states that the Chrome side panel is in beta. Checked on 16 October 2026."
+          "q_fr": "Claude for Chrome et Claude in Chrome, est-ce la même extension ?",
+          "q_en": "Claude for Chrome et Claude in Chrome, est-ce la même extension ?",
+          "a_fr": "Oui. Anthropic l'a testée en août 2025 sous le nom « Claude for Chrome » et l'appelle aujourd'hui « Claude in Chrome », ou « Claude dans Chrome » dans son aide en français. Dans le Chrome Web Store, elle s'appelle simplement « Claude ».",
+          "a_en": "Oui. Anthropic l'a testée en août 2025 sous le nom « Claude for Chrome » et l'appelle aujourd'hui « Claude in Chrome », ou « Claude dans Chrome » dans son aide en français. Dans le Chrome Web Store, elle s'appelle simplement « Claude »."
         },
         {
-          "q_fr": "Claude in Chrome est-il gratuit ?",
-          "a_fr": "Non. L'extension est incluse dans les offres payantes Pro, Max, Ultra, Team et Enterprise, pas dans l'offre Free (page tarifs d'Anthropic). Pour une équipe, le contrat pertinent est Team ou Enterprise : le guide des offres et prix de Claude donne les montants.",
-          "q_en": "Is Claude in Chrome free?",
-          "a_en": "No. The extension is included in the paid Pro, Max, Team and Enterprise plans, not in the Free plan (Anthropic's pricing page). For a team, the relevant contract is Team or Enterprise: see the guide on Claude plans for a very small business. Checked on 16 October 2026."
+          "q_fr": "L'extension Claude est-elle en français ?",
+          "q_en": "L'extension Claude est-elle en français ?",
+          "a_fr": "Sa fiche n'annonce que l'anglais pour l'interface, d'où les menus en anglais. Claude, lui, lit les pages et répond en français : écrivez-lui comme d'habitude.",
+          "a_en": "Sa fiche n'annonce que l'anglais pour l'interface, d'où les menus en anglais. Claude, lui, lit les pages et répond en français : écrivez-lui comme d'habitude."
         },
         {
-          "q_fr": "Comment déployer l'extension pour toute une équipe ?",
-          "a_fr": "Un propriétaire de l'organisation vérifie l'interrupteur dans Organization settings > Claude in Chrome (activé par défaut sur Team). Les utilisateurs installent ensuite l'extension depuis le Chrome Web Store, ou vous la déployez vers des groupes ciblés avec la console d'administration Google Workspace ou un outil de gestion des appareils.",
-          "q_en": "How do you roll the extension out to a whole team?",
-          "a_en": "An organization owner checks the switch in Organization settings > Claude in Chrome (on by default for Team). Users then install the extension from the Chrome Web Store, or you deploy it to targeted groups with the Google Workspace admin console or a device-management tool. Checked on 16 October 2026."
+          "q_fr": "Claude voit-il les mots de passe que je tape ?",
+          "q_en": "Claude voit-il les mots de passe que je tape ?",
+          "a_fr": "Il est conçu pour ne voir ni les champs de mot de passe, ni les cartes bancaires, ni les codes à usage unique. Anthropic précise que cette détection ne repère pas tout. Connectez-vous vous-même, et n'écrivez jamais un mot de passe dans la conversation.",
+          "a_en": "Il est conçu pour ne voir ni les champs de mot de passe, ni les cartes bancaires, ni les codes à usage unique. Anthropic précise que cette détection ne repère pas tout. Connectez-vous vous-même, et n'écrivez jamais un mot de passe dans la conversation."
         },
         {
-          "q_fr": "Comment limiter les sites auxquels Claude peut accéder ?",
-          "a_fr": "Avec une liste de sites autorisés, qui restreint Claude aux seuls sites ajoutés, et une liste de sites bloqués, qui interdit des sites quels que soient les autres réglages. Anthropic recommande de commencer par une liste autorisée restrictive, puis de l'élargir. Ces listes sont réservées aux offres Team et Enterprise.",
-          "q_en": "How do you limit which sites Claude can reach?",
-          "a_en": "With an allowlist, which restricts Claude to the sites you add, and a blocklist, which forbids sites whatever the other settings. Anthropic recommends starting with a restrictive allowlist, then widening it. These lists are for the Team and Enterprise plans. Checked on 16 October 2026."
+          "q_fr": "Peut-il acheter ou payer à ma place ?",
+          "q_en": "Peut-il acheter ou payer à ma place ?",
+          "a_fr": "Ne le prévoyez pas. L'aide d'Anthropic classe les achats et les transactions parmi les actions interdites à Claude, et vous restez responsable de ce qui se fait dans votre navigateur. Une personne passe la commande.",
+          "a_en": "Ne le prévoyez pas. L'aide d'Anthropic classe les achats et les transactions parmi les actions interdites à Claude, et vous restez responsable de ce qui se fait dans votre navigateur. Une personne passe la commande."
         },
         {
-          "q_fr": "Une page web peut-elle piéger Claude in Chrome ?",
-          "a_fr": "Oui, c'est le risque principal que décrit Anthropic : des consignes cachées dans une page, un e-mail ou un document peuvent être prises pour des demandes de l'utilisateur. L'éditeur filtre les contenus, contrôle chaque action et mesure moins de 0,08 % d'attaques réussies dans ses tests internes, tout en écrivant que le risque n'est pas nul.",
-          "q_en": "Can a web page trick Claude in Chrome?",
-          "a_en": "Yes, it is the main risk Anthropic describes: instructions hidden in a page, an email or a document can be mistaken for the user's requests. Anthropic filters content and checks every action, measures under 0.08% successful attacks in its internal tests, and writes that the risk is not zero. Checked on 16 October 2026."
+          "q_fr": "Peut-on programmer une tâche dans Chrome ?",
+          "q_en": "Peut-on programmer une tâche dans Chrome ?",
+          "a_fr": "Oui, depuis Claude Desktop. Créez une tâche planifiée et activez « Exiger cet ordinateur » : elle part à l'heure dite si l'ordinateur est allumé et l'application ouverte.",
+          "a_en": "Oui, depuis Claude Desktop. Créez une tâche planifiée et activez « Exiger cet ordinateur » : elle part à l'heure dite si l'ordinateur est allumé et l'application ouverte."
         },
         {
-          "q_fr": "Peut-on l'utiliser avec des données personnelles ou réglementées ?",
-          "a_fr": "Anthropic le déconseille sur des pages contenant des données réglementées. Dans une organisation HIPAA, l'extension est désactivée par défaut et n'est pas couverte par l'accord BAA, et la conservation zéro des données n'est pas prise en charge. Pour le RGPD, traitez l'extension comme tout traitement de données personnelles, avec une ligne au registre.",
-          "q_en": "Can it be used with personal or regulated data?",
-          "a_en": "Anthropic advises against it on pages containing regulated data. In a HIPAA organization the extension is off by default and is not covered by the BAA, and zero data retention is not supported. For GDPR, treat it like any processing of personal data. This is not legal advice. Checked on 16 October 2026."
+          "q_fr": "Peut-on l'ouvrir sur le fichier clients ?",
+          "q_en": "Peut-on l'ouvrir sur le fichier clients ?",
+          "a_fr": "Évitez. Anthropic déconseille l'extension sur les pages qui montrent les données personnelles d'autrui. Si une tâche l'exige, passez par un compte Team, limitez Claude à ce seul site et inscrivez ce traitement à votre registre RGPD.",
+          "a_en": "Évitez. Anthropic déconseille l'extension sur les pages qui montrent les données personnelles d'autrui. Si une tâche l'exige, passez par un compte Team, limitez Claude à ce seul site et inscrivez ce traitement à votre registre RGPD."
         },
         {
-          "q_fr": "Fonctionne-t-elle sur Edge, Brave ou sur mobile ?",
-          "a_fr": "Le centre d'aide d'Anthropic indique que Claude in Chrome n'est pas pris en charge sur les autres navigateurs basés sur Chromium ni sur mobile. D'autres pages d'Anthropic sont moins strictes (Edge pour Claude Desktop, d'autres navigateurs pour Claude Code), mais pour un déploiement d'équipe je m'en tiens à Chrome sur ordinateur.",
-          "q_en": "Does it work on Edge, Brave or mobile?",
-          "a_en": "Anthropic's help centre states that Claude in Chrome is not supported on other Chromium-based browsers or on mobile. Other Anthropic pages are less strict (Edge for Claude Desktop, other browsers for Claude Code): for a team rollout, stick to Chrome on desktop. Checked on 16 October 2026."
+          "q_fr": "Comment désinstaller l'extension Claude ?",
+          "q_en": "Comment désinstaller l'extension Claude ?",
+          "a_fr": "Clic droit sur son icône, puis « Supprimer de Chrome ». Pour la couper dans toute l'entreprise, le propriétaire du compte désactive Claude dans Chrome, dans les paramètres de l'organisation.",
+          "a_en": "Clic droit sur son icône, puis « Supprimer de Chrome ». Pour la couper dans toute l'entreprise, le propriétaire du compte désactive Claude dans Chrome, dans les paramètres de l'organisation."
         }
       ]
     },
@@ -554,11 +475,11 @@
       "type": "footer-cta-band",
       "background": "ink",
       "rounded": true,
-      "kicker_fr": "§ Déployer proprement",
+      "kicker_fr": "§ Avant de déployer",
       "kicker_en": "§ Roll out properly",
-      "h2_fr": "Une liste de sites, une règle d'une page, un groupe pilote : avant l'installation.",
+      "h2_fr": "Quel site ouvrir à Claude en premier ?",
       "h2_en": "A list of sites, a one-page rule, a pilot group: before the installation.",
-      "subtitle_fr": "Audit gratuit de 45 minutes : nous examinons les tâches que vous voulez confier au navigateur, les sites concernés et vos données, puis nous disons si une liste de sites autorisés suffit ou si une tâche mérite un workflow.",
+      "subtitle_fr": "Montrez-nous la tâche et le site pendant l'audit gratuit de 45 minutes, en visio. Vous saurez par écrit si l'extension suffit ou s'il faut un connecteur.",
       "subtitle_en": "The 45-minute audit is free. We look at the tasks you want to hand to the browser, the sites involved and your data, and tell you whether an allowlist is enough or whether a task deserves a workflow.",
       "buttons": [
         {

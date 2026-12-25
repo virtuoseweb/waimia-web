@@ -35,9 +35,9 @@ export default {
         { slug: 'maturite-ia', pour: 'Si vous ne savez pas par où commencer', raison: "Quatre minutes. Au niveau 1, le résultat vous dit de ne pas lancer de projet." },
         { slug: 'taches-a-automatiser-pme', pour: 'Si tout vous paraît bon à automatiser', raison: 'Cinq critères pour choisir la première tâche, et celles à laisser tranquilles. Moins de dix minutes.' },
         { slug: 'calculateur-roi-ia', pour: 'Si votre associé demande ce que ça rapporte', raison: 'Vos propres chiffres, et le budget à ne pas dépasser pour vous y retrouver en 12 mois.' },
-        { slug: 'cout-projet-ia-pme', pour: "Si un devis vient d'arriver", raison: "Huit postes de coût. Regardez lesquels il a oubliés. Un quart d'heure." },
+        { slug: 'cout-projet-ia-pme', pour: "Si un devis vient d'arriver", raison: "Huit postes de coût. Regardez lesquels il a oubliés. Moins de dix minutes." },
         { slug: 'claude-pme', pour: "Si toute l'équipe réclame un assistant", raison: "Ce qu'il faut régler avant d'ouvrir les comptes, puis un plan sur 90 jours. Une demi-heure de lecture." },
-        { slug: 'claude-vs-chatgpt-pme', pour: 'Si la réunion bloque sur « Claude ou ChatGPT »', raison: "Le verdict part de celui que vos équipes ont déjà ouvert. Un quart d'heure." },
+        { slug: 'claude-vs-chatgpt-pme', pour: 'Si la réunion bloque sur « Claude ou ChatGPT »', raison: "Le verdict part de celui que vos équipes ont déjà ouvert. Une dizaine de minutes." },
       ] },
 
     { id: 'franchise', fond: 'bleu, nuit', 
@@ -84,7 +84,7 @@ export default {
       sortes: {
         intro: 'Chaque sorte a aussi sa page, rangée à sa manière.',
         l: [
-          ['[Les guides pratiques](/ressources/guides)', 'Par étape du projet, avec ce qui casse en premier. Souvent dix à vingt minutes.'],
+          ['[Les guides pratiques](/ressources/guides)', 'Par étape du projet, avec ce qui casse en premier. Souvent une dizaine de minutes.'],
           ["[Les comparatifs d'outils IA](/ressources/comparatifs)", 'Avec le critère qui a tranché.'],
           ['[Les outils IA gratuits](/ressources/outils)', "Avec ce que chacun vous demande, e-mail compris."],
           ['[Les articles de terrain](/blog)', `Par durée de lecture, de ${minutes[0]} à ${minutes.at(-1)} minutes.`],
@@ -99,7 +99,7 @@ export default {
         { t: 'Les agents IA', q: 'Que fera-t-il sans vous demander ?', p: "Lisez d'abord ce qui sépare [un agent IA d'un chatbot](/ressources/guides/agent-ia-definition). Une tâche s'y prête ? Voyez nos [agents IA pour PME](/services/agents-ia)." },
         { t: "L'automatisation", q: 'Quelle tâche, avant quel outil ?', p: "Le guide des [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme) la fait choisir avec une grille. Pas le temps ? Notre [agence d'automatisation IA](/services/systemes-operationnels-ia) s'en charge." },
         { t: 'La loi', q: 'Qui utilise quoi, et pour quoi faire ?', p: "Vos obligations changent avec l'usage. L'article sur [l'AI Act pour une PME](/blog/ai-act-pme-utilisatrice-ia) donne une grille à remplir." },
-        { t: 'Le budget', q: "De quelle aide avez-vous besoin ?", p: "Audit, cadrage, formation, travail payé à l'heure : [choisir un accompagnement IA](/ressources/guides/accompagnement-ia-pme) les compare, et dit où s'arrêter." },
+        { t: 'Le budget', q: "De quelle aide avez-vous besoin ?", p: "Audit, conseil, formation ou construction : [choisir un accompagnement IA](/ressources/guides/accompagnement-ia-pme) les compare, prix compris, et dit où s'arrêter." },
       ] },
 
     { id: 'absent', fond: 'papier', 
@@ -109,11 +109,11 @@ export default {
         { q: 'Agent IA sur mesure ou logiciel SaaS du marché : lequel revient le moins cher sur un an ?', r: `L'abonnement : Dust, par exemple, coûte 1 440 € HT par an à cinq personnes, 2 880 € à dix. Un premier agent sur mesure part de ${euros(PREMIER + 12 * ENTRETIEN)} HT la première année : ${euros(PREMIER)} pour le construire, ${euros(ENTRETIEN)} par mois pour l'héberger et le maintenir. L'usage du modèle d'IA s'ajoute. L'un aide chacun, l'autre travaille seul : voyez [ce que vaut Dust en PME](/blog/dust-avis-prix).` },
         { q: 'Quelle alternative no-code pour créer un logiciel métier sur mesure ?', r: "Lovable, qui écrit l'application à partir de vos phrases, suffit pour montrer une idée vite. Avant d'y mettre de vrais clients, faites [reprendre le prototype par un développeur](/services/mvp-saas)." },
         { q: 'Quel logiciel de GED avec IA pour une PME ?', r: "Pour interroger quelques dizaines de pages, un projet Claude suffit. Au-delà, une [base de connaissance IA](/services/base-de-connaissance-ia) répond d'après vos documents et cite ses sources." },
-        { q: 'Quelle agence no-code pour une PME B2B ?', r: "Celle qui montre un outil en service, vous remet les accès sur demande et déconseille parfois le sien. Nos outils : Lovable, et Make ou n8n pour relier vos logiciels. Pour comparer : [dix critères, huit agences et la nôtre](/ressources/guides/choisir-agence-ia-pme)." },
+        { q: 'Quelle agence no-code pour une PME B2B ?', r: "Celle qui montre un outil en service, vous remet les accès sur demande et déconseille parfois le sien. Nos outils : Lovable, et Make ou n8n pour relier vos logiciels. Pour comparer : [huit agences, la nôtre à part, et dix questions à poser](/ressources/guides/choisir-agence-ia-pme)." },
       ],
       fin: "Posez la vôtre à Simon.",
       boutons: [['15 min avec Simon', 'APPEL']],
-      mention: 'Appel gratuit de 15 minutes. Vous repartez avec la réponse ou la page à lire.' },
+      mention: 'Appel gratuit de 15 minutes. Vous aurez la réponse, ou la page à lire.' },
 
     { id: 'cloture', ancres: ['newsletter'], fond: 'bleu, nuit', 
       h2: 'Une page ne connaît pas votre entreprise',

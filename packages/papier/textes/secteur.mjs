@@ -47,7 +47,7 @@ export default {
         'Les dossiers en comptabilité de trésorerie : le réglage de Pennylane ne les couvre pas.',
         'Les encaissements, et ce qui date de plus de 15 jours avant son activation.',
         "Les réponses arrivées dans la boîte d'un collaborateur, photo en pièce jointe."] },
-      facture: { h3: 'La facture électronique va-t-elle régler le problème ?', p: "En partie. Elle couvre les factures entre entreprises établies en France et assujetties à la TVA ([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique), décembre 2026). L'abonnement d'un éditeur étranger n'y passe pas. Jusqu'au 1er septembre 2027, une PME peut encore envoyer un PDF : voyez [ce qui change à la réception](/blog/facture-electronique-reception-pme)." } },
+      facture: { h3: 'La facture électronique va-t-elle régler le problème ?', p: "En partie. Elle couvre les factures entre entreprises établies en France et assujetties à la TVA ([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique), décembre 2026). L'abonnement d'un éditeur étranger n'y passe pas. Jusqu'au 1er septembre 2027, une PME peut encore envoyer un PDF : voyez [les dates pour une PME](/blog/facture-electronique-reception-pme#dates)." } },
 
     { id: 'marche', fond: 'papier', 
       h2: 'Deux cabinets ont commencé par un logiciel du marché, sans nous',

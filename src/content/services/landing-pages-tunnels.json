@@ -2,8 +2,8 @@
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Création de landing page pour votre site · Waimia",
   "title_en": "Website landing pages and conversion funnels · Waimia",
-  "seoTitle_fr": "Création de landing page : {{prix.web.extra.page}} € HT sur votre site",
-  "description_fr": "Landing page pour PME : une page par offre et un formulaire qui trie les demandes. {{prix.web.extra.page}} € HT la page, prix fixe ; {{prix.web.extra.outil}} € HT de plus pour la relier à votre CRM.",
+  "seoTitle_fr": "Création de landing page pour PME : {{prix.web.extra.page}} € HT la page",
+  "description_fr": "Landing page pour PME : une offre, un formulaire court. {{prix.web.extra.page}} € HT sur un site fait ou suivi par nous ; {{prix.web.extra.outil}} € de plus pour trier les demandes dans votre CRM.",
   "description_en": "Landing pages for SMBs: one page per offer and a form that sorts requests. €{{prix.web.extra.page.en}} excl. VAT per page, fixed price; €{{prix.web.extra.outil.en}} more to connect it to your CRM.",
   "slug": "landing-pages-tunnels",
   "publishedAt": "2026-06-22T00:00:00.000Z",
@@ -63,7 +63,7 @@
     },
     {
       "q": "Où voir des exemples ?",
-      "a": "Nous avons passé six vrais premiers écrans au crible, avec les questions qu'un visiteur se pose en arrivant : voyez ces <a href=\"/ressources/exemples-landing-pages\">exemples de landing pages</a>. Puis posez les mêmes questions à la vôtre, sur votre téléphone."
+      "a": "Nous n'avons pas encore de page de campagne à vous montrer chez un client. Le plus proche : les pages d'accueil de six clients, passées au crible avec les questions d'un visiteur. Lisez l'analyse, puis posez les mêmes questions à votre page, sur votre téléphone."
     }
   ],
   "faq_en": [
@@ -100,9 +100,9 @@
       },
       "kicker_fr": "Landing pages",
       "kicker_en": "§ Landing pages",
-      "h1_fr": "Création de <i class=\"acc\">landing page</i> : une page qui reçoit et trie les demandes",
+      "h1_fr": "Création de <i class=\"acc\">landing page</i> : une page par offre, un formulaire qui pose les bonnes questions",
       "h1_en": "A website landing page that <i class=\"acc\">converts</i> and sorts your leads.",
-      "lede_fr": "Vous payez un clic. Le visiteur arrive sur votre page d'accueil, cherche l'offre de l'annonce, ne la trouve pas et repart. Une landing page reprend la promesse là où l'annonce l'a laissée, pose quelques questions, et vous passe une demande prête à rappeler.",
+      "lede_fr": "Vous payez un clic. Le visiteur arrive sur votre page d'accueil, cherche l'offre de l'annonce, ne la trouve pas et repart. Une landing page reprend la promesse là où l'annonce l'a laissée, pose quelques questions, et vous transmet une demande complète.",
       "lede_en": "A landing page is devoted to one offer and one action. We add a form that sorts requests. One more page on your site: €{{prix.web.extra.page.en}} excl. VAT, fixed price. Connecting it to your CRM, so that each answer creates a record, costs €{{prix.web.extra.outil.en}} excl. VAT more. The audit beforehand is free.",
       "badges": [
         {
@@ -110,7 +110,7 @@
           "label_en": "One offer, one page"
         },
         {
-          "label_fr": "Un formulaire qui trie",
+          "label_fr": "Trois à cinq questions utiles",
           "label_en": "Qualification questions"
         },
         {
@@ -118,14 +118,14 @@
           "label_en": "CRM connection as an option"
         },
         {
-          "label_fr": "Reliée à votre CRM en option",
+          "label_fr": "En option : reliée à votre CRM, demandes triées",
           "label_en": "Conversion tracking"
         }
       ],
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
-        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "href": "/contact?offer=landing-pages-tunnels&intent=audit",
         "variant": "primary"
       },
       "cta_secondary": {
@@ -133,6 +133,14 @@
         "label_en": "Voir les prix",
         "href": "#prix",
         "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Montrez-moi une annonce et la page où elle mène : 45 minutes en visio, gratuites. Vous saurez, par écrit, s'il faut une page de plus ou deux phrases à changer.",
+        "line_en": "Montrez-moi une annonce et la page où elle mène : 45 minutes en visio, gratuites. Vous saurez, par écrit, s'il faut une page de plus ou deux phrases à changer."
       }
     },
     {
@@ -141,7 +149,7 @@
       "anchor": "definition",
       "question_fr": "Une landing page, c'est quoi ?",
       "question_en": "Une landing page, c'est quoi ?",
-      "answer_fr": "Une landing page, ou page de destination, est faite pour une seule offre : le visiteur y arrive depuis une publicité ou un e-mail, et n'a qu'une chose à faire. Waimia l'ajoute à votre site pour {{prix.web.extra.page}} € HT, à prix fixe. La relier à votre CRM, le fichier de vos clients, coûte {{prix.web.extra.outil}} € HT de plus.",
+      "answer_fr": "Une landing page, ou page de destination, est faite pour une seule offre : le visiteur y arrive depuis une publicité ou un e-mail, et n'a qu'une chose à faire. Sur un site fait ou suivi par Waimia, elle coûte {{prix.web.extra.page}} € HT, à prix fixe, et {{prix.web.extra.outil}} € de plus pour la relier à votre CRM, le fichier de vos clients, et trier les demandes.",
       "answer_en": "Une landing page, ou page de destination, est faite pour une seule offre : le visiteur y arrive depuis une publicité ou un e-mail, et n'a qu'une chose à faire. Waimia l'ajoute à votre site pour {{prix.web.extra.page}} € HT, à prix fixe. La relier à votre CRM, le fichier de vos clients, coûte {{prix.web.extra.outil}} € HT de plus."
     },
     {
@@ -151,26 +159,26 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.web.extra.page}} €",
-          "label_fr": "HT la page, ajoutée au site que vous avez déjà",
+          "value": "{{prix.web.extra.page}} € HT",
+          "label_fr": "Une landing page, sur un site fait ou suivi par nous",
           "label_en": "HT la page, ajoutée au site que vous avez déjà",
           "emphasis": true
         },
         {
-          "value": "{{prix.web.extra.outil}} €",
-          "label_fr": "HT de plus pour que chaque demande crée une fiche dans votre CRM",
+          "value": "{{prix.web.extra.outil}} € HT de plus",
+          "label_fr": "La même, reliée à votre CRM : une fiche par demande, déjà triée",
           "label_en": "HT de plus pour que chaque demande crée une fiche dans votre CRM",
           "emphasis": false
         },
         {
-          "value": "{{prix.web.ads.essentiel}} €",
-          "label_fr": "HT par mois si nous gérons aussi vos annonces, pages comprises",
+          "value": "{{prix.web.ads.essentiel}} € HT par mois",
+          "label_fr": "Vos annonces gérées par nous, pages comprises",
           "label_en": "HT par mois si nous gérons aussi vos annonces, pages comprises",
           "emphasis": false
         },
         {
           "value": "3 à 5",
-          "label_fr": "questions dans le formulaire, celles qui changent votre réponse",
+          "label_fr": "Questions dans le formulaire, celles qui changent votre réponse",
           "label_en": "questions dans le formulaire, celles qui changent votre réponse",
           "emphasis": false
         }
@@ -192,12 +200,12 @@
           "name_fr": "Une page de plus",
           "name_en": "One more page",
           "price": "{{prix.web.extra.page}} €",
-          "period_fr": "HT la page",
+          "period_fr": "HT, sur un site fait ou suivi par nous",
           "period_en": "per page · excl. VAT",
           "features_fr": [
-            "Ajoutée à votre site, à vos couleurs",
+            "Ajoutée à votre site, à vos couleurs, avec vos textes et vos photos",
             "Le formulaire et la mesure des demandes compris",
-            "Votre CRM relié : {{prix.web.extra.outil}} € de plus",
+            "Votre CRM relié, et vos demandes triées : {{prix.web.extra.outil}} € de plus",
             "Ni gestion d'annonces, ni essais de versions"
           ],
           "features_en": [
@@ -235,7 +243,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=landing-pages-tunnels&intent=annonces",
             "variant": "primary"
           },
           "featured": true
@@ -259,13 +267,13 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=landing-pages-tunnels&intent=site-vitrine",
             "variant": "ghost"
           },
           "featured": false
         }
       ],
-      "footnote_fr": "Prix hors taxes. Au-delà de deux canaux, la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a> passe à {{prix.web.ads.croissance}} € par mois ; le budget des annonces se paie en plus, à Google ou à Meta. Une page seule, sans site autour, se commande au prix d'un <a href=\"/services/site-web-ia\">site vitrine</a>.",
+      "footnote_fr": "45 minutes en visio, gratuites : vous saurez, par écrit, laquelle des trois prendre. Prix hors taxes. Au-delà de deux canaux, la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a> passe à {{prix.web.ads.croissance}} € par mois ; le budget des annonces se paie en plus, à Google ou à Meta. Votre site est tenu par quelqu'un d'autre ? Nous le regardons, puis nous chiffrons la page. Une page seule, sans site autour, se commande au prix d'un <a href=\"/services/site-web-ia\">site vitrine</a>.",
       "footnote_en": "Fixed prices, excl. VAT. The Growth plan (€{{prix.web.ads.croissance.en}} excl. VAT per month) opens all four channels; ad spend is paid to the platforms, on top. To add organic search, the Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month, 2 A/B tests a month) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month, 4 A/B tests) also include landing pages, with a 3-month commitment, then cancellable. A one-page site falls under the showcase website, at €{{prix.web.site.vitrine.en}} excl. VAT. Automatic scoring and routing of requests belong to the automated CRM.",
       "anchor": "prix"
     },
@@ -303,7 +311,7 @@
       ],
       "with_label_fr": "Après",
       "with_label_en": "After",
-      "with_title_fr": "Une page par formation",
+      "with_title_fr": "Une page par formation, reliée au CRM",
       "with_title_en": "One page per course, sorted requests",
       "with_items": [
         {
@@ -330,9 +338,9 @@
       "anchor": "apres-le-formulaire",
       "kicker_fr": "Après le formulaire",
       "kicker_en": "Après le formulaire",
-      "h2_fr": "Après le formulaire, la demande arrive triée, avec son origine",
+      "h2_fr": "Reliée à votre CRM, la page trie les demandes et garde leur origine",
       "h2_en": "Après le formulaire, la demande arrive triée, avec son origine",
-      "intro_fr": "Une meilleure page amène plus de demandes. Si personne ne les rappelle, elle n'amène rien.",
+      "intro_fr": "Une meilleure page amène plus de demandes. Si personne ne les rappelle, elle n'amène rien. Les étapes 2 et 3 viennent avec la liaison à votre CRM : {{prix.web.extra.outil}} € HT de plus.",
       "intro_en": "Une meilleure page amène plus de demandes. Si personne ne les rappelle, elle n'amène rien.",
       "steps": [
         {
@@ -346,7 +354,7 @@
         {
           "title_fr": "La demande crée une fiche",
           "title_en": "La demande crée une fiche",
-          "meta_fr": "En option",
+          "meta_fr": "Avec votre CRM relié",
           "meta_en": "En option",
           "body_fr": "Nom, réponses, annonce d'origine : tout arrive dans votre CRM, sans rien recopier. Le site d'<a href=\"/cas-clients/amploi\">Amploi</a> le fait déjà avec HubSpot.",
           "body_en": "Nom, réponses, annonce d'origine : tout arrive dans votre CRM, sans rien recopier. Le site d'<a href=\"/cas-clients/amploi\">Amploi</a> le fait déjà avec HubSpot."
@@ -354,7 +362,7 @@
         {
           "title_fr": "Vos règles la classent",
           "title_en": "Vos règles la classent",
-          "meta_fr": "Écrites avec vous",
+          "meta_fr": "Avec votre CRM relié, règles écrites avec vous",
           "meta_en": "Écrites avec vous",
           "body_fr": "À rappeler aujourd'hui, à recontacter, hors sujet. En cas de doute, une personne tranche.",
           "body_en": "À rappeler aujourd'hui, à recontacter, hors sujet. En cas de doute, une personne tranche."
@@ -370,6 +378,18 @@
       ]
     },
     {
+      "type": "cta-inline",
+      "background": "paper-2",
+      "text_fr": "Vos annonces tournent déjà ? Montrez-nous où elles mènent : 45 minutes en visio, gratuites, puis notre avis par écrit, page par page.",
+      "text_en": "Vos annonces tournent déjà ? Montrez-nous où elles mènent : 45 minutes en visio, gratuites, puis notre avis par écrit, page par page.",
+      "cta": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Réserver l'audit gratuit →",
+        "href": "/contact?offer=landing-pages-tunnels&intent=audit",
+        "variant": "primary"
+      }
+    },
+    {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
@@ -382,7 +402,7 @@
       "anchor": "echecs",
       "kicker_fr": "Les causes",
       "kicker_en": "Les causes",
-      "h2_fr": "Pourquoi une landing page échoue : quatre causes à regarder d'abord",
+      "h2_fr": "Pourquoi une landing page échoue : quatre causes, de la plus grave à la moins grave",
       "h2_en": "Pourquoi une landing page échoue : quatre causes à regarder d'abord",
       "items": [
         {
@@ -486,8 +506,43 @@
         {
           "q_fr": "Où voir des exemples ?",
           "q_en": "Où voir des exemples ?",
-          "a_fr": "Nous avons passé six vrais premiers écrans au crible, avec les questions qu'un visiteur se pose en arrivant : voyez ces <a href=\"/ressources/exemples-landing-pages\">exemples de landing pages</a>. Puis posez les mêmes questions à la vôtre, sur votre téléphone.",
+          "a_fr": "Nous n'avons pas encore de page de campagne à vous montrer chez un client. Le plus proche : les pages d'accueil de six clients, passées au crible avec les questions d'un visiteur. Lisez <a href=\"/ressources/exemples-landing-pages\">l'analyse</a>, puis posez les mêmes questions à votre page, sur votre téléphone.",
           "a_en": "Nous avons passé six vrais premiers écrans au crible, avec les questions qu'un visiteur se pose en arrivant : voyez ces <a href=\"/ressources/exemples-landing-pages\">exemples de landing pages</a>. Puis posez les mêmes questions à la vôtre, sur votre téléphone."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "Juste à côté",
+      "kicker_en": "Juste à côté",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Publicité Google et Meta",
+          "title_en": "Publicité Google et Meta",
+          "lead_fr": "Les annonces, leurs pages et les relances, chaque mois.",
+          "lead_en": "Les annonces, leurs pages et les relances, chaque mois.",
+          "href": "/services/publicite-en-ligne"
+        },
+        {
+          "kicker_fr": "Exemples",
+          "kicker_en": "Exemples",
+          "title_fr": "Six premiers écrans analysés",
+          "title_en": "Six premiers écrans analysés",
+          "lead_fr": "Les pages d'accueil de six clients, avec les questions d'un visiteur.",
+          "lead_en": "Les pages d'accueil de six clients, avec les questions d'un visiteur.",
+          "href": "/ressources/exemples-landing-pages"
+        },
+        {
+          "kicker_fr": "Outil",
+          "kicker_en": "Outil",
+          "title_fr": "Grille d'audit de site internet",
+          "title_en": "Grille d'audit de site internet",
+          "lead_fr": "Huit points à contrôler sur vos pages, avec le geste à faire.",
+          "lead_en": "Huit points à contrôler sur vos pages, avec le geste à faire.",
+          "href": "/ressources/outils/grille-audit-site-internet"
         }
       ]
     },
@@ -508,7 +563,7 @@
         {
           "label_fr": "Réserver l'audit gratuit →",
           "label_en": "Book the free audit →",
-          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "href": "/contact?offer=landing-pages-tunnels&intent=audit",
           "variant": "primary"
         }
       ]

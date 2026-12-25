@@ -2,7 +2,7 @@
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Gemini : le guide complet (2026)",
   "title_en": "Gemini: the complete guide (2026)",
-  "seoTitle_fr": "Gemini en entreprise : guide, offres Workspace, prix, données",
+  "seoTitle_fr": "Gemini en entreprise : guide, prix Workspace et données",
   "seoTitle_en": "Gemini: complete guide, Workspace plans, price and data",
   "description_fr": "Gemini, l'IA de Google : guide complet des modèles, des offres Workspace, Team et Enterprise, des prix en France, des données et du RGPD pour une PME.",
   "description_en": "Gemini, Google's AI: complete guide to models, Workspace and Gemini Enterprise plans, prices in France, data and GDPR for an SMB.",
@@ -25,96 +25,183 @@
   },
   "sources": [
     {
-      "name": "Google, « Introducing Gemini 4 Hydrogen » (12 novembre 2026), lu le 13 novembre 2026",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-      "type": "enterprise",
-      "publishedAt": "2026-11-12"
-    },
-    {
-      "name": "Google, « Google Search gets a major upgrade with Gemini 4 Hydrogen » (12 novembre 2026), lu le 13 novembre 2026",
-      "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-      "type": "enterprise",
-      "publishedAt": "2026-11-12"
-    },
-    {
-      "name": "Google Workspace, tarifs en euros (Starter, Standard, Plus, Enterprise, fonctionnalités Gemini par édition), lu le 11 novembre 2026",
+      "name": "Google Workspace, tarifs affichés en France, lus le 25 décembre 2026",
       "url": "https://workspace.google.com/intl/fr/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Google Cloud, Gemini pour les entreprises : offres Team, Enterprise et à l'usage, lu le 25 décembre 2026",
+      "name": "Google Workspace, aide : comparaison des éditions Business, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, abonnements Gemini affichés en France, lus le 25 décembre 2026",
+      "url": "https://gemini.google/fr/subscriptions/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Cloud, Gemini pour les entreprises : offres Team et Enterprise, lu le 25 décembre 2026",
       "url": "https://cloud.google.com/gemini",
       "type": "enterprise"
     },
     {
-      "name": "Gemini, abonnements en France (Google AI Plus, Pro, Ultra, offres Team et Enterprise), lu le 25 décembre 2026",
-      "url": "https://gemini.google/subscriptions/",
+      "name": "Google Cloud, documentation des forfaits Gemini Team, lue le 25 décembre 2026",
+      "url": "https://docs.cloud.google.com/gemini-enterprise/client/team",
       "type": "enterprise"
     },
     {
-      "name": "Google Workspace Help, Generative AI in Google Workspace Privacy Hub (mis à jour le 6 octobre 2026), lu le 11 novembre 2026",
-      "url": "https://support.google.com/a/answer/15706919",
+      "name": "Google Workspace, aide : Gemini Team et la console d'administration Gemini, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, présentation et limites de Gemini, lue le 25 décembre 2026",
+      "url": "https://gemini.google/fr/overview/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, guide de confidentialité de l'IA (mis à jour le 10 décembre 2026), lu le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
       "type": "enterprise",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-12-10"
     },
     {
-      "name": "Gemini, présentation et fonctionnement (origine, usages, limites), lu le 11 novembre 2026",
-      "url": "https://gemini.google/overview/",
+      "name": "Google Workspace, aide : choisir la région de stockage, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data",
       "type": "enterprise"
     },
     {
-      "name": "Google DeepMind, modèles Gemini (Gemini 4 Argon, Gemini 4 Carbon, modèles Flash), lu le 11 novembre 2026",
-      "url": "https://deepmind.google/models/gemini/",
+      "name": "Google Workspace, aide : données couvertes par les régions, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions",
       "type": "enterprise"
     },
     {
-      "name": "Gemini Apps Help, Upload & analyze files in Gemini Apps (fichiers, contexte), lu le 11 novembre 2026",
-      "url": "https://support.google.com/gemini/answer/14903178",
+      "name": "Google Workspace, Gemini Notebook pour les entreprises, lu le 25 décembre 2026",
+      "url": "https://workspace.google.com/intl/fr/products/gemini-notebook/",
       "type": "enterprise"
     },
     {
-      "name": "Google, « Introducing Gemini Helium » (18 décembre 2026), lu le 19 décembre 2026",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "name": "Google Workspace, aide : des Gems aux compétences, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr",
       "type": "enterprise"
     },
     {
-      "name": "Google Workspace Updates, « Introducing Gemini Helium in Google Workspace » (18 décembre 2026), lu le 19 décembre 2026",
+      "name": "Google Workspace, aide : préparer la transition vers les compétences, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/prepare-for-the-transition-to-skills?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide Gemini : fin des Gems sur les comptes personnels, lue le 25 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/18560919?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide Gemini : importer une compétence créée ailleurs, lue le 25 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/18977944?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide : limites des agents pendant la bêta, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/ai-and-agents/agent-management/about-custom-agents",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, avenant sur les outils d'IA de Workspace, lu le 25 décembre 2026",
+      "url": "https://workspace.google.com/terms/ai-tools/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, niveaux d'usage et règle MCP pour les agents, lus le 25 décembre 2026",
+      "url": "https://developers.google.com/workspace/guides/quota-usage-tiers",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, exception d'usage interne, lue le 25 décembre 2026",
+      "url": "https://developers.google.com/workspace/guides/quota-dashboard",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide : contrôler l'accès des applications et des agents, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, Gemini Helium dans Workspace (18 décembre 2026), lu le 25 décembre 2026",
       "url": "https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html",
+      "type": "enterprise",
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "name": "Google, documentation : nouveautés de Gemini Helium, lue le 25 décembre 2026",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, tarifs de l'API Gemini, lus le 25 décembre 2026",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, modèles Gemini arrêtés ou redirigés, lus le 25 décembre 2026",
+      "url": "https://aistudio.google.com/docs/deprecations",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, Gemini Decision 2 (15 décembre 2026), lu le 25 décembre 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "name": "Google, documentation : l'API Decisions, lue le 25 décembre 2026",
+      "url": "https://aistudio.google.com/docs/decisions-api",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, conditions de l'API Gemini, lues le 25 décembre 2026",
+      "url": "https://aistudio.google.com/docs/terms",
+      "type": "enterprise"
+    },
+    {
+      "name": "n8n, documentation du nœud Google Gemini, lue le 25 décembre 2026",
+      "url": "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.googlegemini/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, tarifs de l'API Claude, lus le 25 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide Gemini : joindre des fichiers, lue le 25 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/14903178?hl=fr",
       "type": "enterprise"
     }
   ],
   "faq_fr": [
     {
       "q": "Gemini est-il gratuit ?",
-      "a": "Oui, avec un compte Google personnel : l'application gratuite donne accès au modèle Flash-Lite (et, selon Google depuis le 18 décembre 2026, à Gemini Helium par la sélection automatique du modèle quand la demande s'y prête), à Deep Research, à Gemini Live et à Canvas. Les modèles plus puissants et les limites d'usage plus larges passent par Google AI Plus, Pro ou Ultra. Pour une entreprise, ce n'est pas la bonne porte : la version qui compte est celle d'un abonnement Workspace, dont le contrat encadre vos données."
+      "a": "Oui, avec un compte Google personnel. L'application choisit le modèle elle-même, Gemini Helium compris. Pour le travail, prenez une autre porte : ce compte n'entre pas dans le contrat Workspace, celui qui encadre vos données. Essayez-le avec des textes sans nom de client, puis passez au compte de l'entreprise."
     },
     {
-      "q": "Gemini est-il inclus dans Google Workspace ?",
-      "a": "Oui, dans toutes les éditions Business de la page de tarifs, mais pas avec le même périmètre. Starter met Gemini dans Gmail et Vids, avec un chat Gemini ; Standard ajoute Docs, Sheets, Slides, Drive, Meet et Chat. Les offres Team et Enterprise de Google Cloud sont à part, vendues par licence."
+      "q": "Gemini dans Workspace, Gemini Team, Gemini Enterprise : quelle différence ?",
+      "a": "Le premier vous aide dans Gmail, Docs ou Meet. Gemini Team est un agent qui agit dans plusieurs logiciels, pour 200 personnes au plus. Google le vend à part, dès 20 $ par mois, et l'ajoute peu à peu aux éditions Business de Workspace. Il a remplacé l'édition Business de Gemini Enterprise. L'offre Enterprise part de 30 $ par personne et par mois."
     },
     {
-      "q": "Quelle différence entre Gemini dans Workspace et Gemini Enterprise ?",
-      "a": "Gemini dans Workspace est l'IA des applications Google : elle vous aide dans Gmail, Docs ou Meet. Du côté de Google Cloud, l'offre Team (200 personnes au plus) ou Enterprise est une application à part, qui se relie à Microsoft 365, Slack, HubSpot ou Jira, et à laquelle vous confiez une tâche entière. L'une se prend sans l'autre."
+      "q": "Peut-on utiliser Gemini avec Microsoft 365 ?",
+      "a": "Oui, par l'offre Gemini Team, qui s'y connecte. Mais vous payez et réglez un outil de plus, à côté de Word et d'Outlook. Si toute l'entreprise travaille chez Microsoft, regardez d'abord Copilot, qui s'ouvre dans ces logiciels."
     },
     {
-      "q": "Google utilise-t-il mes e-mails et mes documents pour entraîner Gemini ?",
-      "a": "Pas sans votre permission, d'après Google. Pour les éditions Workspace éligibles, les invites, le contenu Workspace et les réponses ne sont ni relus par des humains ni utilisés pour entraîner ses modèles hors de votre domaine. Cette promesse vaut pour un compte professionnel : un abonnement personnel Google AI Pro n'entre pas dans le champ du document où Google l'écrit."
-    },
-    {
-      "q": "Gemini peut-il lire tout mon Drive ?",
-      "a": "Il ne lit que ce que l'utilisateur peut déjà ouvrir. Sans accès à un fichier, Gemini ne le récupère pas, et les restrictions de droits (téléchargement, copie et impression désactivés) le tiennent aussi à distance. Le risque est donc interne : un dossier partagé trop largement devient lisible par l'IA de quiconque y a accès."
-    },
-    {
-      "q": "Combien de temps Gemini garde-t-il les conversations ?",
-      "a": "Dans les applications Workspace, de 90 jours à une durée illimitée, au choix de l'administrateur. Dans l'application Gemini, jusqu'à 36 mois, avec 18 mois par défaut ; historique coupé, les échanges restent 72 heures. Gemini Notebook ne conserve pas les invites après la session."
-    },
-    {
-      "q": "Gemini Notebook convient-il à des documents clients ?",
-      "a": "Pas tant qu'aucune règle ne l'encadre. Les fichiers importés y sont copiés, hors des réglages de partage et de région de données de votre organisation ; Notebook n'est pas relié à la protection contre la perte de données, et Google écrit qu'il ne couvre pas encore ISO, SOC ni FedRAMP. Un administrateur peut le couper pour toute l'organisation, ou seulement pour une unité ou un groupe."
+      "q": "Quels fichiers peut-on donner à Gemini ?",
+      "a": "Dix fichiers par demande : documents, tableaux, images ou vidéos. Chacun pèse 100 Mo au plus, une vidéo 2 Go. Google prévient qu'un fichier trop gros donne une réponse moins précise. Découpez un long dossier, et vérifiez les chiffres dans l'original."
     },
     {
       "q": "Gemini est-il conforme au RGPD ?",
-      "a": "Google répond que Gemini suit les mêmes principes de confidentialité que le reste de Workspace, sous son Cloud Data Processing Addendum, et publie un guide d'aide à l'analyse d'impact. C'est un cadre contractuel, pas une conformité livrée clé en main : base légale, durée de conservation et registre des traitements restent à votre charge."
+      "a": "Google fournit le cadre : un contrat de sous-traitance, l'engagement de ne pas entraîner ses modèles sans votre accord, un guide pour l'analyse d'impact. Le reste vous revient. Dites pourquoi vous traitez ces données et combien de temps, inscrivez-le à votre registre, et prévenez les personnes concernées."
+    },
+    {
+      "q": "Comment désactiver Gemini dans Google Workspace ?",
+      "a": "Dans la console d'administration. L'application Gemini se coupe pour tous, ou pour un service. Le panneau latéral de Gmail ou de Docs, Gemini Notebook et Gemini dans Chrome ont chacun leur réglage. Faites d'abord sauvegarder les conversations utiles, car la coupure lance leur effacement sous trente jours. Et proposez un autre outil, sinon les comptes personnels reviendront."
     }
   ],
   "faq_en": [
@@ -165,16 +252,24 @@
       "kicker_en": "§ Guide · Gemini",
       "h1_fr": "Gemini en entreprise : <i class=\"acc\">le guide complet</i> de l'IA de Google",
       "h1_en": "Gemini: <i class=\"acc\">the complete guide</i> to Google's AI",
-      "lede_fr": "Gemini est l'IA de Google : une application, des modèles, et une couche installée dans Gmail, Docs, Drive et Meet. Si votre entreprise travaille déjà sous Google Workspace, vous l'avez peut-être payée sans jamais l'ouvrir. Ce guide dit ce qu'elle fait, ce que chaque abonnement contient, où vont vos données et quand la choisir.",
+      "lede_fr": "Votre entreprise est sur Gmail et Drive ? Gemini est déjà dans votre abonnement, et personne ne vous l'a peut-être montré. Ce guide dit ce que chaque offre contient, ce que Google fait de vos données, et quoi régler avant d'ouvrir l'IA à l'équipe.",
       "lede_en": "Gemini is Google's AI: an app, models, and a layer built into Gmail, Docs, Drive and Meet. If your company already runs on Google Workspace, you may have paid for it without ever opening it. This guide says what it does, what each subscription contains, where your data goes and when to choose it.",
       "badges": [
         {
-          "label_fr": "Offres Workspace, Team et Enterprise",
-          "label_en": "Workspace and Gemini Enterprise plans"
+          "label_fr": "Compris dans Workspace, de 6,80 € à 21,10 € par personne et par mois",
+          "label_en": "Compris dans Workspace, de 6,80 € à 21,10 € par personne et par mois"
         },
         {
-          "label_fr": "Réglages d'administration",
-          "label_en": "Admin settings"
+          "label_fr": "Business Standard : Gemini dans Docs, Drive et Meet",
+          "label_en": "Business Standard : Gemini dans Docs, Drive et Meet"
+        },
+        {
+          "label_fr": "1er février 2027 : une règle pour les agents sur Gmail",
+          "label_en": "1er février 2027 : une règle pour les agents sur Gmail"
+        },
+        {
+          "label_fr": "Mars 2027 au plus tôt : les Gems deviennent des compétences",
+          "label_en": "Mars 2027 au plus tôt : les Gems deviennent des compétences"
         }
       ],
       "cta_primary": {
@@ -199,223 +294,27 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "11 novembre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Gemini, c'est quoi ?",
+      "question_fr": "Que vaut Gemini si votre entreprise est déjà sur Google Workspace ?",
       "question_en": "What is Gemini?",
-      "term_fr": "Réponse courte",
-      "term_en": "Short answer",
-      "answer_fr": "Gemini est l'assistant d'intelligence artificielle de Google, ancien Bard, propulsé par les modèles de Google DeepMind. Il existe sous trois formes : l'application Gemini, une couche d'IA dans Gmail, Docs, Drive et Meet avec Google Workspace, et une offre Google Cloud, Team ou Enterprise, pour des agents reliés à vos outils. En entreprise, c'est le contrat Workspace qui fixe le sort de vos données.",
+      "answer_fr": "Gemini est l'intelligence artificielle de Google, comprise dans toutes les éditions Business de Workspace. Votre équipe vit dans Gmail et Drive ? Essayez-le avant tout autre abonnement : rien à installer, des comptes déjà gérés. Prenez Business Standard, à 13,60 € par personne et par mois : au-dessous, il n'entre ni dans Docs, ni dans Meet.",
       "answer_en": "Gemini is Google's AI assistant, formerly Bard, powered by Google DeepMind's models. It comes in three forms: the Gemini app, an AI layer inside Gmail, Docs, Drive and Meet with Google Workspace, and Gemini Enterprise for agents connected to your tools. In a company, the Workspace contract decides what happens to your data."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Un nom, trois objets : modèle, application, couche Workspace</h2><p>Chez Google, « Gemini » désigne trois choses que les offres commerciales mélangent volontiers.</p><ul><li>Une famille de modèles, conçue par Google DeepMind. Sur sa <a href=\"https://deepmind.google/models/gemini/\" rel=\"noopener noreferrer\" target=\"_blank\">page des modèles</a>, Google met en avant Gemini 4 Argon (lancé à l'automne 2026) et Gemini 4 Carbon, annoncé disponible en novembre 2026. Depuis le 12 novembre 2026, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini 4 Hydrogen</a> prend la suite de Gemini 3.8 Flash comme modèle rapide : il est disponible dans l'application Gemini, dans l'API, dans Gemini pour les entreprises et dans Gemini dans Google Sheets pour les abonnements professionnels éligibles, et Google l'a déployé dans sa recherche, mode IA compris, pour tous les utilisateurs. Le 18 décembre 2026, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini Helium</a> lui a succédé au même tarif : il le remplace dans l'application Gemini et arrive progressivement dans Docs, Sheets, Slides et Apps Script. Dans l'API, Hydrogen reste disponible, et la lecture des PDF change avec Helium : à vérifier avant de basculer une automatisation.</li><li>Une application, sur le web et sur mobile. Google l'a lancée en mars 2023 sous le nom de Bard, comme il le rappelle dans sa <a href=\"https://gemini.google/overview/\" rel=\"noopener noreferrer\" target=\"_blank\">présentation de Gemini</a>. On y discute, on lance des recherches approfondies (Deep Research), on génère des <a href=\"/ressources/guides/ia-image-entreprise\">images</a> et des <a href=\"/ressources/guides/ia-video-entreprise\">vidéos</a>, on parle à voix haute avec Gemini Live, on enregistre ses consignes en compétences réutilisables, qui remplacent les Gems.</li><li>Une couche d'IA dans les produits Google : Gmail, Docs, Sheets, Slides, Drive, Meet, Chat, et Gemini Notebook, l'ancien NotebookLM, où l'on charge ses documents pour les interroger (le <a href=\"https://support.google.com/a/answer/15706919\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité de Google Workspace</a> en fait la liste).</li></ul><p>Ce découpage change votre achat. Le modèle n'est pas ce que vous louez : vous louez l'accès, les limites d'usage et le contrat qui va avec. Dans Workspace, Google ne nomme d'ailleurs pas le modèle utilisé ; son centre de confidentialité parle d'« une collection de modèles ». Je ne signerais jamais sur un numéro de version : il change plus vite qu'un contrat.</p>",
-      "html_en": "<h2>One name, three objects: model, app, Workspace layer</h2><p>At Google, \"Gemini\" means three things that commercial offers like to blur together.</p><ul><li>A family of models, built by Google DeepMind. On its <a href=\"https://deepmind.google/models/gemini/\" rel=\"noopener noreferrer\" target=\"_blank\">models page</a>, Google features Gemini 4 Argon (launched in autumn 2026) and Gemini 4 Carbon, announced as available in November 2026. Since 12 November 2026, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini 4 Hydrogen</a> succeeds Gemini 3.8 Flash as the fast model: it is available in the Gemini app, the API, Gemini for business and Gemini in Google Sheets for eligible business subscriptions, and Google has rolled it out in Search, AI Mode included, for all users. On 18 December 2026, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini Helium</a> succeeded it at the same rate: it replaces Hydrogen in the Gemini app and is gradually reaching Docs, Sheets, Slides and Apps Script. In the API, Hydrogen remains available, and PDFs are read differently with Helium: check this before switching an automation.</li><li>An app, on the web and on mobile. Google launched it in March 2023 under the name Bard, as it recalls in its <a href=\"https://gemini.google/overview/\" rel=\"noopener noreferrer\" target=\"_blank\">overview of Gemini</a>. You chat, run in-depth research (Deep Research), generate <a href=\"/ressources/guides/ia-image-entreprise\">images</a> and <a href=\"/ressources/guides/ia-video-entreprise\">videos</a>, talk out loud with Gemini Live, and save your instructions as reusable skills, which replace Gems.</li><li>An AI layer inside Google's products: Gmail, Docs, Sheets, Slides, Drive, Meet, Chat, and Gemini Notebook, the former NotebookLM, where you load your documents to query them (the <a href=\"https://support.google.com/a/answer/15706919\" rel=\"noopener noreferrer\" target=\"_blank\">Google Workspace Privacy Hub</a> lists them).</li></ul><p>This split changes what you buy. The model is not what you rent: you rent access, usage limits and the contract that comes with them. In Workspace, Google does not even name the model in use; its privacy hub speaks of \"a collection of models\". I would never sign on a version number: it changes faster than a contract.</p>"
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Offres",
-      "kicker_en": "§ Plans",
-      "heading_fr": "Sept façons d'obtenir Gemini, et ce que chacune contient",
-      "heading_en": "Seven ways to get Gemini, and what each contains",
-      "caption_fr": "Source : pages de tarifs et d'abonnements de Google pour la France. Workspace en euros, hors taxes, par utilisateur et par mois ; offres Team et Enterprise en dollars. Les remises de lancement ne sont pas retenues. Google modifie souvent ces pages : relisez-les avant d'acheter.",
-      "caption_en": "Source: Google's pricing and subscription pages for France. Workspace in euros, excluding tax, per user per month; Gemini Enterprise in dollars. Launch discounts are not counted. Google changes these pages often: reread them before buying.",
-      "columns_fr": [
-        "Formule",
-        "Compte",
-        "Ce que Gemini y fait",
-        "Prix affiché"
-      ],
-      "columns_en": [
-        "Plan",
-        "Account",
-        "What Gemini does there",
-        "Listed price"
-      ],
-      "rows_fr": [
-        [
-          "Gemini gratuit",
-          "Compte Google personnel",
-          "Application avec le modèle Flash-Lite, Deep Research, Gemini Live, Canvas, compétences et Gemini Notebook",
-          "0 €"
-        ],
-        [
-          "Google AI Plus, Pro et Ultra",
-          "Compte Google personnel que vous gérez vous-même, 18 ans et plus",
-          "Plus : modèle Flash, Gemini dans Gmail et Vids. Pro : Gemini 4 Argon et Gemini dans Docs. Ultra : accès maximal à Argon et à Carbon",
-          "4,99 €, 21,99 € et dès 99,99 € par mois"
-        ],
-        [
-          "Workspace Business Starter",
-          "Compte professionnel, 300 utilisateurs au plus",
-          "Gemini dans Gmail et Vids, chat Gemini, Gemini Notebook en accès de base",
-          "6,80 €"
-        ],
-        [
-          "Workspace Business Standard",
-          "Compte professionnel, 300 utilisateurs au plus",
-          "Tout Starter, plus Gemini dans Docs, Sheets, Slides, Drive, Meet et Chat, les modèles les plus performants et Gemini Notebook en accès étendu",
-          "13,60 €"
-        ],
-        [
-          "Workspace Business Plus et Enterprise",
-          "Plus : 300 utilisateurs au plus ; Enterprise : sans plafond",
-          "Même Gemini que Standard. Plus ajoute Vault et eDiscovery ; Enterprise ajoute les régions de données, la protection contre la perte de données et la classification par IA dans Drive",
-          "21,10 € ; Enterprise sur devis"
-        ],
-        [
-          "Offre Team de Google Cloud",
-          "Compte professionnel, 200 personnes au plus",
-          "Agent Gemini, connecteurs (Microsoft 365, Slack, GitHub, HubSpot, Jira), Gemini Notebook et compétences partagées",
-          "20 $ par mois à l'année, 25 $ au mois ; siège Premium à 100 ou 125 $"
-        ],
-        [
-          "Offre Enterprise de Google Cloud",
-          "Sans plafond de personnes, exigences de sécurité plus strictes",
-          "Tout Team, plus un quota partagé, des contrôles de dépense, la région des données au choix et les clés de chiffrement gérées par vous",
-          "Dès 30 $ par personne et par mois, sur contact commercial"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Free Gemini",
-          "Personal Google account",
-          "App with the Flash-Lite model, Deep Research, Gemini Live, Canvas, skills and Gemini Notebook",
-          "€0"
-        ],
-        [
-          "Google AI Plus, Pro and Ultra",
-          "Personal Google account you manage yourself, 18 and over",
-          "Plus: Flash model, Gemini in Gmail and Vids. Pro: Gemini 4 Argon and Gemini in Docs. Ultra: top access to Argon and Carbon",
-          "€4.99, €21.99 and from €99.99 a month"
-        ],
-        [
-          "Workspace Business Starter",
-          "Business account, up to 300 users",
-          "Gemini in Gmail and Vids, Gemini chat, Gemini Notebook with basic access",
-          "€6.80"
-        ],
-        [
-          "Workspace Business Standard",
-          "Business account, up to 300 users",
-          "Everything in Starter, plus Gemini in Docs, Sheets, Slides, Drive, Meet and Chat, the most capable models and Gemini Notebook with extended access",
-          "€13.60"
-        ],
-        [
-          "Workspace Business Plus and Enterprise",
-          "Plus: up to 300 users; Enterprise: no cap",
-          "Same Gemini as Standard. Plus adds Vault and eDiscovery; Enterprise adds data regions, data loss prevention and AI classification in Drive",
-          "€21.10; Enterprise on quote"
-        ],
-        [
-          "Gemini Enterprise, Business edition",
-          "Business account, up to 300 licences",
-          "Connectors (Microsoft 365, Jira, HubSpot, Slack), Deep Research agent, Gemini Notebook and no-code Workflow Builder",
-          "From $21 per licence a month, 30-day trial"
-        ],
-        [
-          "Gemini Enterprise, Standard and Plus editions",
-          "Unlimited licences, stricter security requirements",
-          "Higher usage limits, third-party agents, customer-managed encryption keys, sovereign data boundaries",
-          "From $30 per licence a month, through sales"
-        ]
-      ],
-      "variant": "editorial"
+      "html_fr": "<h2 id=\"prix\">Combien coûte Gemini en entreprise, selon l'offre Workspace ?</h2>\n<table>\n<thead><tr><th>Offre</th><th>Prix affiché en France</th><th>Ce que vous avez</th></tr></thead>\n<tbody>\n<tr><td>Gemini gratuit, compte Google personnel</td><td>0 €</td><td>Le chat. Pour essayer, sans donnée de l'entreprise</td></tr>\n<tr><td>Google AI Plus, Pro ou Ultra, compte personnel</td><td>4,99 €, 21,99 €, dès 99,99 € par mois</td><td>Plus d'usage, mais hors du contrat de l'entreprise</td></tr>\n<tr><td>Workspace Business Starter</td><td>6,80 €</td><td>Gemini dans Gmail et Vids, et le chat</td></tr>\n<tr><td>Workspace Business Standard</td><td>13,60 €</td><td>Docs, Sheets, Slides, Drive, Meet et Chat en plus</td></tr>\n<tr><td>Workspace Business Plus</td><td>21,10 €</td><td>Le même Gemini, avec l'archivage des messages (Vault)</td></tr>\n<tr><td>Workspace Enterprise</td><td>Sur devis</td><td>Un filtre contre la fuite de données, et le calcul en Europe sur Enterprise Plus</td></tr>\n<tr><td>Gemini Team, chez Google Cloud</td><td>20 $ par mois à l'année, 25 $ au mois</td><td>Un agent relié à Microsoft 365, Slack ou HubSpot. Google l'ajoute peu à peu à Workspace Business</td></tr>\n</tbody></table>\n<p>Les prix de Workspace sont par personne et par mois, hors taxes, avec un engagement d'un an (<a href=\"https://workspace.google.com/intl/fr/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">tarifs de Google</a>, décembre 2026). Comptez sur le prix plein : la remise de lancement s'arrête au bout de trois mois.</p>\n<p>Pour dix personnes, Standard coûte 136 € par mois, contre 68 € en Starter. L'écart fait entrer Gemini dans vos documents et vos réunions. En Starter, chacun recopie son texte dans un chat à part.</p>\n<p>Autre différence, moins visible : ce que Gemini lit en une fois. Starter s'arrête à 32 000 jetons, des morceaux de mots, soit une cinquantaine de pages. Standard monte à un million, environ 1 500 pages (<a href=\"https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions\" target=\"_blank\" rel=\"noopener noreferrer\">comparaison des éditions</a>). Une option payante, AI Expanded Access, repousse les autres limites. Attendez que quelqu'un bute dessus.</p>",
+      "html_en": "<h2 id=\"prix\">Combien coûte Gemini en entreprise, selon l'offre Workspace ?</h2>\n<table>\n<thead><tr><th>Offre</th><th>Prix affiché en France</th><th>Ce que vous avez</th></tr></thead>\n<tbody>\n<tr><td>Gemini gratuit, compte Google personnel</td><td>0 €</td><td>Le chat. Pour essayer, sans donnée de l'entreprise</td></tr>\n<tr><td>Google AI Plus, Pro ou Ultra, compte personnel</td><td>4,99 €, 21,99 €, dès 99,99 € par mois</td><td>Plus d'usage, mais hors du contrat de l'entreprise</td></tr>\n<tr><td>Workspace Business Starter</td><td>6,80 €</td><td>Gemini dans Gmail et Vids, et le chat</td></tr>\n<tr><td>Workspace Business Standard</td><td>13,60 €</td><td>Docs, Sheets, Slides, Drive, Meet et Chat en plus</td></tr>\n<tr><td>Workspace Business Plus</td><td>21,10 €</td><td>Le même Gemini, avec l'archivage des messages (Vault)</td></tr>\n<tr><td>Workspace Enterprise</td><td>Sur devis</td><td>Un filtre contre la fuite de données, et le calcul en Europe sur Enterprise Plus</td></tr>\n<tr><td>Gemini Team, chez Google Cloud</td><td>20 $ par mois à l'année, 25 $ au mois</td><td>Un agent relié à Microsoft 365, Slack ou HubSpot. Google l'ajoute peu à peu à Workspace Business</td></tr>\n</tbody></table>\n<p>Les prix de Workspace sont par personne et par mois, hors taxes, avec un engagement d'un an (<a href=\"https://workspace.google.com/intl/fr/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">tarifs de Google</a>, décembre 2026). Comptez sur le prix plein : la remise de lancement s'arrête au bout de trois mois.</p>\n<p>Pour dix personnes, Standard coûte 136 € par mois, contre 68 € en Starter. L'écart fait entrer Gemini dans vos documents et vos réunions. En Starter, chacun recopie son texte dans un chat à part.</p>\n<p>Autre différence, moins visible : ce que Gemini lit en une fois. Starter s'arrête à 32 000 jetons, des morceaux de mots, soit une cinquantaine de pages. Standard monte à un million, environ 1 500 pages (<a href=\"https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions\" target=\"_blank\" rel=\"noopener noreferrer\">comparaison des éditions</a>). Une option payante, AI Expanded Access, repousse les autres limites. Attendez que quelqu'un bute dessus.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Gemini dans Google Workspace : ce que l'IA fait dans vos outils</h2><p>D'après la <a href=\"https://workspace.google.com/intl/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarifs de Google Workspace</a>, Gemini y fait un travail précis dans chaque application : retrouver, résumer et rédiger des e-mails dans Gmail ; sortir de la page blanche ou peaufiner un brouillon dans Docs ; visualiser des données et en extraire des informations dans Sheets ; chercher, résumer et analyser des fichiers dans Drive ; résumer, traduire et prendre des notes pendant une réunion Meet ; chercher, résumer et traduire des discussions dans Chat. Workspace Studio ajoute des agents qui automatisent des tâches courantes.</p><p>Le détail qui compte pour un dirigeant : toutes les éditions n'ouvrent pas toutes ces portes. Starter n'ajoute Gemini que dans Gmail et Vids, avec un chat à part. Docs, Sheets, Slides, Drive, Meet et Chat commencent à Standard, comme l'accès aux modèles les plus performants de Google. Je déconseille Starter pour un déploiement d'équipe : l'IA n'y entre que par la messagerie, et le reste, vos collaborateurs risquent d'aller le chercher ailleurs, avec des comptes personnels.</p><p>Google applique des limites d'usage à Gemini dans Workspace et vend en option « AI Expanded Access » pour les repousser (plus d'automatisations Workspace Studio, génération d'images et de vidéos, traduction vocale en temps réel). Ne l'achetez pas avant d'avoir vu vos équipes buter sur une limite.</p><h3>Trois usages à tester la première semaine</h3><p>Je commence toujours par ce qui se répète : le compte rendu d'une réunion récurrente, le résumé d'un long fil d'e-mails, la recherche d'un document dans Drive. Trois usages que chacun mesure en une semaine, sans rien promettre à personne.</p><h3>Gemini ne crée pas de droits, il montre ceux que vous avez donnés</h3><p>Gemini ne récupère que les contenus que l'utilisateur a déjà le droit d'ouvrir, selon le centre de confidentialité de Google. C'est rassurant, et c'est aussi un test : un dossier de paie partagé « avec toute personne disposant du lien » devient une source de réponse pour n'importe qui. Nettoyez les partages Drive avant d'ouvrir Gemini à l'équipe, pas après.</p>",
-      "html_en": "<h2>Gemini in Google Workspace: what the AI does in your tools</h2><p>According to the <a href=\"https://workspace.google.com/intl/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Google Workspace pricing page</a>, Gemini does a specific job in each app: find, summarise and draft emails in Gmail; get past the blank page or polish a draft in Docs; visualise data and extract insights in Sheets; search, summarise and analyse files in Drive; summarise, translate and take notes during a Meet call; search, summarise and translate conversations in Chat. Workspace Studio adds agents that automate everyday tasks.</p><p>The detail that matters to an owner: not every edition opens all these doors. Starter only adds Gemini in Gmail and Vids, with a separate chat. Docs, Sheets, Slides, Drive, Meet and Chat start at Standard, as does access to Google's most capable models. I advise against Starter for a team rollout: AI enters only through email, and your staff may well look for the rest elsewhere, with personal accounts.</p><p>Google applies usage limits to Gemini in Workspace and sells \"AI Expanded Access\" as an option to push them back (more Workspace Studio automations, image and video generation, real-time voice translation). Do not buy it before you have seen your teams hit a limit.</p><h3>Three uses to test in week one</h3><p>I always start with what repeats: the minutes of a recurring meeting, the summary of a long email thread, finding a document in Drive. Three uses that everyone can measure in a week, with nothing promised to anyone.</p><h3>Gemini does not create rights, it shows the ones you have given</h3><p>Gemini only retrieves content the user is already allowed to open, according to Google's privacy hub. That is reassuring, and it is also a test: a payroll folder shared with \"anyone with the link\" becomes an answer source for anyone. Clean up Drive sharing before opening Gemini to the team, not after.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Vos données : la promesse de Google, et l'endroit où elle s'arrête</h2><p>Pour les éditions Workspace éligibles, le <a href=\"https://support.google.com/a/answer/15706919\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité de Google</a> énonce trois engagements. Vos échanges avec Gemini restent dans votre organisation. Les protections existantes de Workspace s'appliquent d'office. Votre contenu n'est ni relu par des humains ni utilisé pour entraîner l'IA générative hors de votre domaine sans votre permission. La clause d'interdiction d'entraînement figure dans les conditions spécifiques des services Workspace, et l'avenant de traitement des données (Cloud Data Processing Addendum) encadre vos invites comme des données client.</p><h3>Quatre endroits hors du cadre</h3><ul><li>Les comptes personnels. Ce document ne s'applique qu'avec une édition Workspace éligible. Un collaborateur qui paie Google AI Pro de sa poche pour travailler vite n'a pas le même contrat que vous.</li><li>Gemini Notebook. Il copie les fichiers importés dans son propre espace : vos réglages de partage et de région de données ne s'y appliquent pas, la protection contre la perte de données ne l'atteint pas, et Google précise qu'il ne couvre pas encore les certifications ISO, SOC ou FedRAMP.</li><li>Gemini dans Chrome. Même absence de couverture ISO et SOC ; il traite les adresses et le contenu des onglets que l'utilisateur partage avec lui.</li><li>L'API gratuite. Sur la <a href=\"https://gemini.google/subscriptions/\" rel=\"noopener noreferrer\" target=\"_blank\">page des abonnements</a>, l'offre gratuite de Google AI Studio indique que le contenu sert à améliorer les produits de Google. Un développeur qui y teste avec vos données sort du cadre Workspace.</li></ul><p>Je coupe Notebook et Gemini dans Chrome pour toute équipe qui manipule des dossiers clients ou RH, tant qu'aucune règle écrite ne dit ce qu'on peut y déposer. L'administrateur peut le faire par unité d'organisation ou par groupe, sans toucher au reste de Gemini.</p><h3>RGPD et règlement européen sur l'IA</h3><p>Google indique que Gemini suit les mêmes principes de confidentialité que le reste de Workspace, et dit signer le code de bonnes pratiques européen sur l'IA à usage général. Ça ne remplace ni votre registre des traitements ni votre analyse d'impact : les questions à poser sont dans la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>, et les échéances dans le guide <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act pour les PME</a>.</p><p>Ce que Gemini peut lire, ce que l'équipe a le droit de lui soumettre, qui relit une réponse avant qu'elle parte chez un client : cela s'écrit dans une charte avant le déploiement. Notre <a href=\"/ressources/outils/charte-ia-entreprise\">modèle de charte IA pour PME</a> donne la trame, à adapter à vos réglages Gemini.</p>",
-      "html_en": "<h2>Your data: Google's promise, and where it stops</h2><p>For eligible Workspace editions, the <a href=\"https://support.google.com/a/answer/15706919\" rel=\"noopener noreferrer\" target=\"_blank\">Google privacy hub</a> states three commitments. Your interactions with Gemini stay within your organisation. Your existing Workspace protections apply automatically. Your content is neither human-reviewed nor used to train generative AI outside your domain without your permission. The training restriction sits in the Workspace service-specific terms, and the Cloud Data Processing Addendum treats your prompts as customer data.</p><h3>Four places outside the frame</h3><ul><li>Personal accounts. That document only applies with an eligible Workspace edition. An employee who pays for Google AI Pro out of pocket to work faster does not have the same contract as you.</li><li>Gemini Notebook. It copies imported files into its own space: your sharing and data region settings do not apply there, data loss prevention does not reach it, and Google states it does not yet cover ISO, SOC or FedRAMP certifications.</li><li>Gemini in Chrome. The same lack of ISO and SOC coverage; it processes the addresses and content of the tabs the user shares with it.</li><li>The free API. On the <a href=\"https://gemini.google/subscriptions/\" rel=\"noopener noreferrer\" target=\"_blank\">subscriptions page</a>, the free Google AI Studio tier states that content is used to improve Google's products. A developer testing there with your data steps outside the Workspace frame.</li></ul><p>I turn off Notebook and Gemini in Chrome for any team that handles client or HR files, until a written rule says what may be put in. The admin can do it per organisational unit or group, without touching the rest of Gemini.</p><h3>GDPR and the European AI regulation</h3><p>Google says Gemini follows the same privacy principles as the rest of Workspace, and says it is signing the European code of practice for general-purpose AI. This replaces neither your record of processing nor your impact assessment: the questions to ask are in the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a>, and the deadlines in the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act for SMBs</a> guide.</p><p>What Gemini may read, what the team may submit to it, who reviews an answer before it goes to a client: that is written into a policy before rollout. Our <a href=\"/ressources/outils/charte-ia-entreprise\">company AI policy template</a> gives the frame, to adapt to your Gemini settings.</p>"
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Conservation",
-      "kicker_en": "§ Retention",
-      "heading_fr": "Combien de temps Gemini garde vos échanges",
-      "heading_en": "How long Gemini keeps your exchanges",
-      "caption_fr": "Source : centre de confidentialité de Google Workspace (page mise à jour le 6 octobre 2026). Durées réglées par l'administrateur de votre domaine.",
-      "caption_en": "Source: Google Workspace privacy hub (page updated on 6 October 2026). Durations are set by your domain's admin.",
-      "columns_fr": [
-        "Produit",
-        "Ce qui est conservé",
-        "Durée"
-      ],
-      "columns_en": [
-        "Product",
-        "What is kept",
-        "Duration"
-      ],
-      "rows_fr": [
-        [
-          "Gemini dans les applications Workspace",
-          "Invites et réponses du panneau latéral, séparées par application",
-          "De 90 jours à une durée illimitée, selon l'administrateur ; l'utilisateur supprime ses conversations sauf interdiction"
-        ],
-        [
-          "Application Gemini",
-          "Invites et réponses",
-          "3, 18 ou 36 mois, 18 par défaut ; historique coupé : 72 heures"
-        ],
-        [
-          "Gemini Notebook",
-          "Invites et réponses",
-          "Non conservées après la session"
-        ],
-        [
-          "Gemini Notebook",
-          "Fichiers importés et notebooks",
-          "Règles de l'avenant de traitement des données ; suppression ou export par l'utilisateur"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Gemini in Workspace apps",
-          "Side-panel prompts and responses, separate for each app",
-          "From 90 days to indefinitely, as the admin decides; users delete their conversations unless barred"
-        ],
-        [
-          "Gemini app",
-          "Prompts and responses",
-          "3, 18 or 36 months, 18 by default; history off: 72 hours"
-        ],
-        [
-          "Gemini Notebook",
-          "Prompts and responses",
-          "Not kept after the session"
-        ],
-        [
-          "Gemini Notebook",
-          "Uploaded files and notebooks",
-          "Rules of the data processing addendum; deletion or export by the user"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Ce que Gemini accepte en entrée, et ce qu'il rate</h2><p>Dans l'application, d'après l'<a href=\"https://support.google.com/gemini/answer/14903178\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Gemini</a>, une même requête reçoit jusqu'à 10 fichiers ; chaque fichier va jusqu'à 100 Mo et chaque vidéo jusqu'à 2 Go. Un dépôt de code ou un dossier de code peut compter jusqu'à 5 000 fichiers et 100 Mo. Avec une fenêtre de contexte d'un million de tokens, Gemini lit environ 1 500 pages de texte ou 30 000 lignes de code. </p><p>Google range lui-même ses limites dans sa <a href=\"https://gemini.google/overview/\" rel=\"noopener noreferrer\" target=\"_blank\">présentation de Gemini</a> : exactitude, biais, faux refus, vulnérabilité aux instructions hostiles. Il écrit que Gemini peut produire des informations inexactes présentées avec assurance. Pour une PME, une seule consigne en découle : tout ce que Gemini rédige et qui part chez un client, un financeur ou une administration est relu par quelqu'un qui connaît le dossier.</p>",
-      "html_en": "<h2>What Gemini accepts as input, and what it gets wrong</h2><p>In the app, according to the <a href=\"https://support.google.com/gemini/answer/14903178\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini help</a>, a single prompt takes up to 10 files; each file can be up to 100 MB and each video up to 2 GB. A code folder or repository can hold up to 5,000 files and 100 MB. With a one-million-token context window, Gemini reads about 1,500 pages of text or 30,000 lines of code. In Gemini Enterprise Business, a notebook is built from at most 300 internal documents.</p><p>Google lists its own limits in its <a href=\"https://gemini.google/overview/\" rel=\"noopener noreferrer\" target=\"_blank\">overview of Gemini</a>: accuracy, bias, false refusals, vulnerability to hostile prompts. It writes that Gemini can produce inaccurate information presented with confidence. For an SMB, one rule follows: anything Gemini drafts that goes to a client, a funder or an authority is reviewed by someone who knows the file.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2>Offre Team et Workspace Studio : les agents de Google, jusqu'où</h2><p>L'offre Team, décrite sur la <a href=\"https://cloud.google.com/gemini\" target=\"_blank\" rel=\"noopener noreferrer\">page de Google Cloud</a>, vise les équipes de 200 personnes au plus. Elle se relie à Microsoft 365, Google Workspace, Slack, GitHub, HubSpot ou Jira. Vous confiez une tâche à l'agent Gemini, qui la mène dans vos e-mails, vos documents et vos applications ; Gemini Notebook travaille sur vos fichiers, et les compétences partagées gardent les consignes de l'équipe. Elle a pris la place de l'édition Business de Gemini Enterprise : ceux qui l'ont déjà gardent leur accès.</p><p>Pour un tri de messages ou une relance simple sous Google Workspace, Workspace Studio suffit à tester l'idée. Dans un workflow n8n ou Make, le tri peut aussi passer par Gemini Decision 2, le modèle de décision de Google, qui répond par probabilités au lieu de rédiger. Dès qu'un agent touche une facture ou un fichier client, je veux une validation humaine à chaque étape sensible et un journal de chaque action. Vous faites le paiement vous-même. À ce stade, ce n'est plus un réglage de licence, c'est un projet. Si vous hésitez entre un agent livré par Google et un agent bâti sur vos outils, notre <a href=\"/ressources/guides/agent-ia-definition\">définition d'un agent IA</a> pose les mots, et la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> montre ce que nous construisons.</p><p>L'offre Enterprise ajoute un quota partagé entre les utilisateurs, des contrôles de dépense, le choix de la région où restent vos données et des clés de chiffrement gérées par vous. Si votre dossier de conformité exige l'Europe pour le stockage ou le traitement, c'est cette porte qu'il faut ouvrir, pas l'offre Team.</p>",
-      "html_en": "<h2>Gemini Enterprise and Workspace Studio: Google's agents, and how far to go</h2><p>The Business edition of Gemini Enterprise, described on the <a href=\"https://cloud.google.com/gemini-enterprise/business\" rel=\"noopener noreferrer\" target=\"_blank\">Google Cloud page</a>, targets teams of up to 300 people, with no IT set-up. It connects to Microsoft 365, Google Workspace, Jira, GitHub, HubSpot or Slack, and the admin chooses which connectors are open: an invited user only connects their own data if the admin has allowed that connector. It ships the Deep Research agent, which produces a cited report rather than a chat answer, Canvas for co-writing documents and presentations, Gemini Notebook, and Workflow Builder to create agents with no code, in natural language.</p><p>For sorting messages or a simple follow-up, Workflow Builder is enough to test the idea. As soon as an agent touches an invoice or a client file, I want human approval at each sensitive step and a log of every action. You make the payment yourself. At that point it is no longer a licence setting, it is a project. If you hesitate between an agent delivered by Google and one built on your tools, our <a href=\"/ressources/guides/agent-ia-definition\">definition of an AI agent</a> sets the vocabulary, and the <a href=\"/services/agents-ia\">AI agents for business</a> page shows what we build.</p><p>The Standard and Plus editions of Gemini Enterprise add higher usage limits, third-party agents, sovereign data boundaries for data residency, and customer-managed encryption keys. If your compliance file requires Europe for storage or processing, that is the door to open, not the Business edition.</p>"
+      "html_fr": "<h2 id=\"usages\">Que fait Gemini dans Gmail, Docs, Drive et Meet ?</h2>\n<p>Dans Gmail, il travaille dès Starter. Les autres applications de la liste commencent à Standard.</p>\n<ul>\n<li><strong>Gmail.</strong> Il résume un long fil et prépare une réponse. Avec Standard, il lit aussi les PDF joints.</li>\n<li><strong>Docs et Slides.</strong> Il écrit un premier jet ou reprend le vôtre.</li>\n<li><strong>Sheets.</strong> Il construit un tableau et répond à une question sur vos chiffres.</li>\n<li><strong>Drive.</strong> Il retrouve un fichier et le résume.</li>\n<li><strong>Meet.</strong> Il prend les notes de la réunion, les résume, et traduit.</li>\n</ul>\n<p>Commencez par ce qui revient chaque semaine : un compte rendu, un fil d'e-mails interminable, un document que personne ne retrouve. Donnez une semaine à l'équipe, puis demandez à chacun lequel il garderait.</p>\n<h3 id=\"droits\">Il montre les droits que vous avez donnés</h3>\n<p>Une commerciale demande à Gemini les derniers tarifs d'un client. Il les trouve, avec un tableau de salaires oublié dans un dossier ouvert à toute la société. Il n'a rien forcé : elle avait déjà le droit de l'ouvrir. C'est pour cela que le premier réglage se fait dans Drive.</p>\n<p>Google prévient aussi que Gemini donne parfois une information fausse sous une forme <a href=\"https://gemini.google/fr/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">« convaincante et sans la moindre réserve »</a>. Ce qui part chez un client, une banque ou une administration se relit.</p>",
+      "html_en": "<h2 id=\"usages\">Que fait Gemini dans Gmail, Docs, Drive et Meet ?</h2>\n<p>Dans Gmail, il travaille dès Starter. Les autres applications de la liste commencent à Standard.</p>\n<ul>\n<li><strong>Gmail.</strong> Il résume un long fil et prépare une réponse. Avec Standard, il lit aussi les PDF joints.</li>\n<li><strong>Docs et Slides.</strong> Il écrit un premier jet ou reprend le vôtre.</li>\n<li><strong>Sheets.</strong> Il construit un tableau et répond à une question sur vos chiffres.</li>\n<li><strong>Drive.</strong> Il retrouve un fichier et le résume.</li>\n<li><strong>Meet.</strong> Il prend les notes de la réunion, les résume, et traduit.</li>\n</ul>\n<p>Commencez par ce qui revient chaque semaine : un compte rendu, un fil d'e-mails interminable, un document que personne ne retrouve. Donnez une semaine à l'équipe, puis demandez à chacun lequel il garderait.</p>\n<h3 id=\"droits\">Il montre les droits que vous avez donnés</h3>\n<p>Une commerciale demande à Gemini les derniers tarifs d'un client. Il les trouve, avec un tableau de salaires oublié dans un dossier ouvert à toute la société. Il n'a rien forcé : elle avait déjà le droit de l'ouvrir. C'est pour cela que le premier réglage se fait dans Drive.</p>\n<p>Google prévient aussi que Gemini donne parfois une information fausse sous une forme <a href=\"https://gemini.google/fr/overview/\" target=\"_blank\" rel=\"noopener noreferrer\">« convaincante et sans la moindre réserve »</a>. Ce qui part chez un client, une banque ou une administration se relit.</p>"
     },
     {
       "type": "process-steps",
@@ -424,73 +323,33 @@
       "kicker_en": "§ Rollout",
       "h2_fr": "Ouvrir Gemini à l'équipe : quatre réglages, dans cet ordre",
       "h2_en": "Opening Gemini to the team: four settings, in this order",
-      "intro_fr": "Ces réglages se font dans la console d'administration de Google Workspace. Pour savoir quels usages ouvrir en premier, l'audit gratuit de 45 minutes classe vos chantiers.",
+      "intro_fr": "Le premier se fait dans Drive, avec ceux qui possèdent les dossiers. Les trois autres sont dans la console d'administration de Workspace.",
       "intro_en": "These settings are made in the Google Workspace admin console. To know which uses to open first, the free 45-minute audit ranks your projects.",
       "steps": [
         {
-          "title_fr": "Choisir qui y accède",
+          "title_fr": "Nettoyer les partages de Drive",
           "title_en": "Choose who gets access",
-          "body_fr": "L'application Gemini est un service de base, activé par défaut : l'administrateur peut la couper, ou limiter Gemini et son panneau latéral dans Gmail, Drive, Docs et d'autres services. Commencez par un groupe test.",
+          "body_fr": "Fermez l'accès « avec le lien » aux dossiers de paie, de salariés et de clients. Un fichier que vous interdisez de télécharger, de copier et d'imprimer échappe aussi à Gemini.",
           "body_en": "The Gemini app is a core service, on by default: the admin can turn it off, or limit Gemini and its side panel in Gmail, Drive, Docs and other services. Start with a test group."
         },
         {
-          "title_fr": "Régler la mémoire",
+          "title_fr": "Choisir qui y accède",
           "title_en": "Set the memory",
-          "body_fr": "Fixez la durée de conservation des conversations : 3, 18 ou 36 mois pour l'application (18 par défaut), de 90 jours à illimité pour le panneau latéral.",
+          "body_fr": "L'application Gemini est ouverte à tous par défaut. Limitez-la à un groupe d'essai. Le panneau de Gmail ou de Docs se règle à part, et Gemini Team aussi, s'il est arrivé chez vous.",
           "body_en": "Set how long conversations are kept: 3, 18 or 36 months for the app (18 by default), from 90 days to indefinitely for the side panel."
         },
         {
-          "title_fr": "Nettoyer les partages Drive",
+          "title_fr": "Fixer la durée et la région",
           "title_en": "Clean up Drive sharing",
-          "body_fr": "Retirez les partages « avec le lien » sur les dossiers de paie, de RH et de clients. Un fichier dont le téléchargement, la copie et l'impression sont désactivés n'est pas récupéré par Gemini.",
+          "body_fr": "Décidez combien de temps les conversations sont gardées. Dès Business Standard, choisissez l'Europe pour le stockage. Ces deux réglages ne touchent pas Gemini Team.",
           "body_en": "Remove \"anyone with the link\" sharing on payroll, HR and client folders. A file with download, copy and print disabled is not retrieved by Gemini."
         },
         {
           "title_fr": "Décider pour Notebook et Chrome",
           "title_en": "Decide on Notebook and Chrome",
-          "body_fr": "Coupez Gemini Notebook et Gemini dans Chrome pour les équipes qui traitent des données de clients, jusqu'à la règle écrite. Réactivez par unité d'organisation ou par groupe.",
+          "body_fr": "Coupez les deux pour ceux qui traitent des dossiers de clients ou de salariés, tant que la règle n'est pas écrite. Le réglage se fait par service ou par groupe.",
           "body_en": "Turn off Gemini Notebook and Gemini in Chrome for teams handling client data, until the written rule exists. Turn back on per organisational unit or group."
         }
-      ]
-    },
-    {
-      "type": "tech-when-dual",
-      "background": "paper",
-      "kicker_fr": "§ Pour une entreprise",
-      "kicker_en": "§ For a company",
-      "title_fr": "Gemini pour votre entreprise : le bon choix, ou pas",
-      "title_en": "Gemini for your company: the right choice, or not",
-      "aside_fr": "Mon avis, pas celui de Google. Il vaut pour une TPE ou une PME.",
-      "aside_en": "My view, not Google's. It applies to a small or mid-size business.",
-      "use_title_fr": "À choisir si",
-      "use_title_en": "Choose it if",
-      "use_items_fr": [
-        "Votre équipe vit déjà dans Gmail, Drive, Docs et Meet, et vous ne voulez pas gouverner un second outil",
-        "Les comptes rendus de réunion et les longs fils d'e-mails pèsent sur vos journées",
-        "Vous voulez des contrôles d'administrateur sur la conservation, les accès et les fonctions ouvertes",
-        "Vos documents de référence tiennent dans quelques notebooks, avec des données peu sensibles"
-      ],
-      "use_items_en": [
-        "Your team already lives in Gmail, Drive, Docs and Meet, and you do not want to govern a second tool",
-        "Meeting minutes and long email threads weigh on your days",
-        "You want admin controls over retention, access and enabled features",
-        "Your reference documents fit in a few notebooks, with low-sensitivity data"
-      ],
-      "avoid_title_fr": "À éviter si",
-      "avoid_title_en": "Avoid it if",
-      "avoid_items_fr": [
-        "Votre équipe travaille sous Microsoft 365 : l'offre Team s'y relie, mais vous payez et gouvernez un outil de plus",
-        "Vos collaborateurs utilisent Gemini avec leur compte Google personnel pour le travail",
-        "Des dossiers clients ou RH partent dans Notebook ou dans Gemini dans Chrome sans règle écrite",
-        "Un processus doit tourner à l'identique chaque jour : c'est le travail d'un workflow, pas d'un assistant",
-        "Une réponse part chez un client sans relecture humaine"
-      ],
-      "avoid_items_en": [
-        "Your team works on Microsoft 365: Gemini Enterprise connects to it, but you pay for and govern one more tool",
-        "Your staff use Gemini with their personal Google account for work",
-        "Client or HR files go into Notebook or Gemini in Chrome with no written rule",
-        "A process must run identically every day: that is a workflow's job, not an assistant's",
-        "An answer goes to a client without human review"
       ]
     },
     {
@@ -506,128 +365,88 @@
       "body_en": "A nine-article policy template: approved tools, banned data, human review. You get it by email, ready to adapt to your Workspace settings."
     },
     {
-      "type": "related-cards-band",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Les services",
-      "kicker_en": "§ Services",
-      "cards": [
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agents IA pour entreprise",
-          "title_en": "AI agents for business",
-          "lead_fr": "Un agent par mission, branché à vos outils, avec validation humaine et journal.",
-          "lead_en": "One agent per mission, wired to your tools, with human approval and a log.",
-          "href": "/services/agents-ia"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Base de connaissance IA",
-          "title_en": "AI knowledge base",
-          "lead_fr": "Vos documents interrogeables par l'équipe, sur des règles d'accès que vous fixez.",
-          "lead_en": "Your documents queryable by the team, under access rules you set.",
-          "href": "/services/base-de-connaissance-ia"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agence d'automatisation IA pour PME",
-          "title_en": "AI automation agency",
-          "lead_fr": "Du workflow à l'application métier : une tâche dès 2 000 € HT, un ensemble dès 7 000 €.",
-          "lead_en": "AI automation agency for SMBs: n8n and Make workflows, AI agents connected to your tools, every run logged. Free 45-min video audit.",
-          "href": "/services/systemes-operationnels-ia"
-        }
-      ]
+      "html_fr": "<h2 id=\"donnees\">Que deviennent les données de l'entreprise ?</h2>\n<ul>\n<li><strong>Entraînement : non, sauf si vous l'autorisez.</strong> Dans Workspace, vos demandes et vos fichiers ne sont ni relus par des humains, ni utilisés pour entraîner les modèles hors de votre domaine (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub\" target=\"_blank\" rel=\"noopener noreferrer\">guide de confidentialité</a>).</li>\n<li><strong>Stockage : l'Europe, dès Business Standard.</strong> Un administrateur <a href=\"https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">choisit la région</a> pour toute l'entreprise, demandes à Gemini comprises. Starter n'a pas ce réglage. Le calcul en Europe, lui, demande Enterprise Plus.</li>\n<li><strong>Durée : 18 mois par défaut dans l'application Gemini.</strong> L'administrateur peut passer à 3 ou 36 mois. Dans Gmail ou Docs, il fixe une durée, de 90 jours à illimitée.</li>\n</ul>\n<h3 id=\"hors-cadre\">Quatre portes qui sortent de ce cadre</h3>\n<ul>\n<li><strong>Le compte personnel d'un salarié.</strong> Le contrat de l'entreprise ne le couvre pas, même en Google AI Pro.</li>\n<li><strong>Gemini Team, sans l'avoir choisi.</strong> Google l'ajoute peu à peu aux abonnements Business, les nouveaux clients d'abord. Regardez l'adresse. Sur enterprise.gemini.google.com, vos conversations ne suivent ni la région choisie, ni l'effacement automatique, et aucune certification ISO ou SOC ne les couvre (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Google</a>). Un administrateur peut le couper et garder l'application, sur gemini.google.com.</li>\n<li><strong>Gemini Notebook.</strong> La région choisie et la protection contre la fuite de données ne s'y appliquent pas.</li>\n<li><strong>Gemini dans Chrome.</strong> Il lit les onglets partagés avec lui, hors des certifications ISO et SOC.</li>\n</ul>\n<p>Un agent va lire des données de clients ? Les questions à poser avant sont dans la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>.</p>",
+      "html_en": "<h2 id=\"donnees\">Que deviennent les données de l'entreprise ?</h2>\n<ul>\n<li><strong>Entraînement : non, sauf si vous l'autorisez.</strong> Dans Workspace, vos demandes et vos fichiers ne sont ni relus par des humains, ni utilisés pour entraîner les modèles hors de votre domaine (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub\" target=\"_blank\" rel=\"noopener noreferrer\">guide de confidentialité</a>).</li>\n<li><strong>Stockage : l'Europe, dès Business Standard.</strong> Un administrateur <a href=\"https://knowledge.workspace.google.com/admin/compliance/choose-a-geographic-location-for-your-data\" target=\"_blank\" rel=\"noopener noreferrer\">choisit la région</a> pour toute l'entreprise, demandes à Gemini comprises. Starter n'a pas ce réglage. Le calcul en Europe, lui, demande Enterprise Plus.</li>\n<li><strong>Durée : 18 mois par défaut dans l'application Gemini.</strong> L'administrateur peut passer à 3 ou 36 mois. Dans Gmail ou Docs, il fixe une durée, de 90 jours à illimitée.</li>\n</ul>\n<h3 id=\"hors-cadre\">Quatre portes qui sortent de ce cadre</h3>\n<ul>\n<li><strong>Le compte personnel d'un salarié.</strong> Le contrat de l'entreprise ne le couvre pas, même en Google AI Pro.</li>\n<li><strong>Gemini Team, sans l'avoir choisi.</strong> Google l'ajoute peu à peu aux abonnements Business, les nouveaux clients d'abord. Regardez l'adresse. Sur enterprise.gemini.google.com, vos conversations ne suivent ni la région choisie, ni l'effacement automatique, et aucune certification ISO ou SOC ne les couvre (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Google</a>). Un administrateur peut le couper et garder l'application, sur gemini.google.com.</li>\n<li><strong>Gemini Notebook.</strong> La région choisie et la protection contre la fuite de données ne s'y appliquent pas.</li>\n<li><strong>Gemini dans Chrome.</strong> Il lit les onglets partagés avec lui, hors des certifications ISO et SOC.</li>\n</ul>\n<p>Un agent va lire des données de clients ? Les questions à poser avant sont dans la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>.</p>"
     },
     {
-      "type": "related-cards-band",
-      "background": "paper-2",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Further reading",
-      "cards": [
-        {
-          "kicker_fr": "Comparatif",
-          "kicker_en": "Comparison",
-          "title_fr": "Quel assistant IA choisir pour une PME",
-          "title_en": "Which AI assistant to choose for an SMB",
-          "lead_fr": "Gemini mis à côté des autres assistants : prix d'équipe, limites, données.",
-          "lead_en": "Gemini set beside the other assistants: team prices, limits, data.",
-          "href": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme"
-        },
-        {
-          "kicker_fr": "Outil",
-          "kicker_en": "Tool",
-          "title_fr": "Modèle de charte IA pour PME",
-          "title_en": "AI policy template for SMBs",
-          "lead_fr": "Les règles d'usage de l'IA, à compléter en Word puis à faire signer. Le PDF part par e-mail.",
-          "lead_en": "AI usage rules, to complete in Word and then have signed. The PDF is sent by email.",
-          "href": "/ressources/outils/charte-ia-entreprise"
-        },
-        {
-          "kicker_fr": "Guide",
-          "kicker_en": "Guide",
-          "title_fr": "Checklist RGPD des agents IA",
-          "title_en": "GDPR checklist for AI agents",
-          "lead_fr": "Les questions à poser avant de brancher une IA sur vos données.",
-          "lead_en": "The questions to ask before wiring an AI to your data.",
-          "href": "/ressources/guides/rgpd-agents-ia-checklist"
-        }
-      ]
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"notebooklm\">NotebookLM, devenu Gemini Notebook : à quoi sert-il en entreprise ?</h2>\n<p>À interroger vos propres documents. Vous y déposez un manuel, un appel d'offres, vingt procédures. Il répond en citant le passage, et peut en tirer un résumé à écouter. Il est compris dans <a href=\"https://workspace.google.com/intl/fr/products/gemini-notebook/\" target=\"_blank\" rel=\"noopener noreferrer\">tous les forfaits Workspace</a>, avec des limites plus larges dès Standard.</p>\n<ul>\n<li><strong>Il aide</strong> à accueillir un salarié, préparer une réponse à un appel d'offres, retrouver une clause dans deux cents pages.</li>\n<li><strong>Il accepte</strong> les PDF, Google Docs et Slides, les pages web, l'audio. Une source va jusqu'à 500 000 mots ou 200 Mo.</li>\n<li><strong>Il copie.</strong> Un fichier pris dans Drive part dans son propre espace, où vos règles de partage ne le suivent plus. Google dit aussi qu'il n'est pas couvert par ses certifications de sécurité ISO et SOC (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub\" target=\"_blank\" rel=\"noopener noreferrer\">guide de confidentialité</a>).</li>\n</ul>\n<p>Mettez-y des procédures et des documents publics. Les dossiers de clients ou de salariés attendront une règle écrite.</p>\n<p>Toute l'équipe doit interroger des documents qui changent, chacun avec ses droits ? Un notebook n'y suffit plus. C'est le rôle d'un <a href=\"/services/base-de-connaissance-ia\">chatbot interne branché sur vos documents</a>.</p>",
+      "html_en": "<h2 id=\"notebooklm\">NotebookLM, devenu Gemini Notebook : à quoi sert-il en entreprise ?</h2>\n<p>À interroger vos propres documents. Vous y déposez un manuel, un appel d'offres, vingt procédures. Il répond en citant le passage, et peut en tirer un résumé à écouter. Il est compris dans <a href=\"https://workspace.google.com/intl/fr/products/gemini-notebook/\" target=\"_blank\" rel=\"noopener noreferrer\">tous les forfaits Workspace</a>, avec des limites plus larges dès Standard.</p>\n<ul>\n<li><strong>Il aide</strong> à accueillir un salarié, préparer une réponse à un appel d'offres, retrouver une clause dans deux cents pages.</li>\n<li><strong>Il accepte</strong> les PDF, Google Docs et Slides, les pages web, l'audio. Une source va jusqu'à 500 000 mots ou 200 Mo.</li>\n<li><strong>Il copie.</strong> Un fichier pris dans Drive part dans son propre espace, où vos règles de partage ne le suivent plus. Google dit aussi qu'il n'est pas couvert par ses certifications de sécurité ISO et SOC (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub\" target=\"_blank\" rel=\"noopener noreferrer\">guide de confidentialité</a>).</li>\n</ul>\n<p>Mettez-y des procédures et des documents publics. Les dossiers de clients ou de salariés attendront une règle écrite.</p>\n<p>Toute l'équipe doit interroger des documents qui changent, chacun avec ses droits ? Un notebook n'y suffit plus. C'est le rôle d'un <a href=\"/services/base-de-connaissance-ia\">chatbot interne branché sur vos documents</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"gems\">Gems et compétences Gemini : que faire avant mars 2027 ?</h2>\n<p>Un Gem est un Gemini réglé une fois, avec ses consignes et ses fichiers. Google le remplace par la compétence, que l'on appelle en tapant « / » dans n'importe quelle conversation. Dans Workspace, les Gems s'arrêtent au plus tôt le 1er mars 2027, et Google détaillera la conversion au moins trente jours avant (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Google</a>).</p>\n<table>\n<thead><tr><th>Votre Gem</th><th>Ce que fait Google</th><th>Ce que vous faites</th></tr></thead>\n<tbody>\n<tr><td>Il sert dans l'application Gemini</td><td>Il devient une compétence en brouillon, inactive</td><td>La relire et l'activer, ou supprimer le Gem avant</td></tr>\n<tr><td>Il sert à écrire des e-mails ou des documents</td><td>Le brouillon reste dans l'application Gemini</td><td>Le refaire dans Workspace Studio, pour l'avoir dans Gmail et Docs</td></tr>\n<tr><td>Un flux Workspace Studio l'appelle</td><td>Rien : l'étape est à changer avant la conversion</td><td>Remplacer « Demander à un Gem » par « Demander à Gemini »</td></tr>\n<tr><td>Un salarié l'avait créé sur son compte personnel</td><td>Supprimé le 17 décembre 2026, recopié en compétence sur ce même compte</td><td>Ramener la compétence dans le compte de l'entreprise</td></tr>\n</tbody></table>\n<p>Dans ce dernier cas, vérifiez les fichiers : l'audio, la vidéo, les archives et les vieux formats .doc ou .xls <a href=\"https://support.google.com/gemini/answer/18560919?hl=fr\" target=\"_blank\" rel=\"noopener noreferrer\">n'ont pas suivi</a>.</p>\n<p>Ne refaites que les Gems qui servent. En décembre 2026, Google ne propose encore les compétences qu'en anglais : essayez vos consignes françaises sur deux comptes avant d'en parler à l'équipe. Une compétence écrite pour Claude s'importe aussi.</p>",
+      "html_en": "<h2 id=\"gems\">Gems et compétences Gemini : que faire avant mars 2027 ?</h2>\n<p>Un Gem est un Gemini réglé une fois, avec ses consignes et ses fichiers. Google le remplace par la compétence, que l'on appelle en tapant « / » dans n'importe quelle conversation. Dans Workspace, les Gems s'arrêtent au plus tôt le 1er mars 2027, et Google détaillera la conversion au moins trente jours avant (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Google</a>).</p>\n<table>\n<thead><tr><th>Votre Gem</th><th>Ce que fait Google</th><th>Ce que vous faites</th></tr></thead>\n<tbody>\n<tr><td>Il sert dans l'application Gemini</td><td>Il devient une compétence en brouillon, inactive</td><td>La relire et l'activer, ou supprimer le Gem avant</td></tr>\n<tr><td>Il sert à écrire des e-mails ou des documents</td><td>Le brouillon reste dans l'application Gemini</td><td>Le refaire dans Workspace Studio, pour l'avoir dans Gmail et Docs</td></tr>\n<tr><td>Un flux Workspace Studio l'appelle</td><td>Rien : l'étape est à changer avant la conversion</td><td>Remplacer « Demander à un Gem » par « Demander à Gemini »</td></tr>\n<tr><td>Un salarié l'avait créé sur son compte personnel</td><td>Supprimé le 17 décembre 2026, recopié en compétence sur ce même compte</td><td>Ramener la compétence dans le compte de l'entreprise</td></tr>\n</tbody></table>\n<p>Dans ce dernier cas, vérifiez les fichiers : l'audio, la vidéo, les archives et les vieux formats .doc ou .xls <a href=\"https://support.google.com/gemini/answer/18560919?hl=fr\" target=\"_blank\" rel=\"noopener noreferrer\">n'ont pas suivi</a>.</p>\n<p>Ne refaites que les Gems qui servent. En décembre 2026, Google ne propose encore les compétences qu'en anglais : essayez vos consignes françaises sur deux comptes avant d'en parler à l'équipe. Une compétence écrite pour Claude s'importe aussi.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"agents-mcp\">Agents IA et MCP : la règle de Google Workspace au 1er février 2027</h2>\n<p>Claude, ChatGPT ou n8n lisent votre Gmail ? À partir du 1er février 2027, un agent IA externe doit passer par les serveurs MCP de Google, ou par son outil en ligne de commande (<a href=\"https://developers.google.com/workspace/guides/quota-usage-tiers\" target=\"_blank\" rel=\"noopener noreferrer\">calendrier de Google</a>). MCP (Model Context Protocol) est la prise commune entre une IA et un logiciel.</p>\n<p>La règle est large. Un scénario qui relève chaque e-mail pour le faire classer par un modèle est visé, même si ce modèle ne choisit rien. Ce que l'outil construit avec vos données, un index ou une mémoire, ne se garde pas plus de 30 jours. Rien ne reste après la déconnexion, et rien ne peut entraîner un modèle (<a href=\"https://workspace.google.com/terms/ai-tools/\" target=\"_blank\" rel=\"noopener noreferrer\">avenant de Google</a>).</p>\n<p>Que faire, montage par montage :</p>\n<table>\n<thead><tr><th>Votre montage</th><th>Qui agit</th><th>Ce que vous faites</th></tr></thead>\n<tbody>\n<tr><td>Le connecteur Gmail ou Drive de Claude ou de ChatGPT</td><td>L'éditeur</td><td>Vérifier que l'application est autorisée dans votre console</td></tr>\n<tr><td>n8n sur votre serveur, dès qu'une IA lit vos e-mails</td><td>Vous</td><td>Passer par les serveurs MCP, ou demander l'exception d'usage interne avant février</td></tr>\n<tr><td>n8n Cloud, Make ou Zapier, dès qu'une IA lit vos e-mails</td><td>L'éditeur</td><td>Lui demander sa date de passage</td></tr>\n<tr><td>Une automatisation sans IA</td><td>Personne</td><td>Rien : la règle ne la vise pas</td></tr>\n</tbody></table>\n<p>L'exception garde l'ancienne connexion, l'API de Gmail ou de Drive. Un super-administrateur la demande dans la console Google Cloud. Elle est réservée aux outils internes, qui traitent les données <a href=\"https://developers.google.com/workspace/guides/quota-dashboard\" target=\"_blank\" rel=\"noopener noreferrer\">« strictement au sein de votre organisation »</a>. Vos e-mails partent chez Claude ou chez OpenAI pour être classés ? Relisez l'attestation avant de la cocher.</p>\n<p>Un outil en retard n'est pas coupé d'office : il retombe aux quotas gratuits, et ses appels peuvent être freinés. N'achetez rien d'avance : ce niveau gratuit va jusqu'à 5 000 requêtes par jour sur chaque serveur MCP.</p>\n<p>Un réglage à regarder dès maintenant : console d'administration, IA et agents, Contrôles des accès agent. Par défaut, un agent externe passé par ces serveurs <a href=\"https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data\" target=\"_blank\" rel=\"noopener noreferrer\">demande un accord</a> avant d'écrire à quelqu'un. Laissez-le ainsi. N'y comptez pas pour un scénario qui tourne sans personne devant l'écran : limitez plutôt ce que l'application a le droit d'ouvrir.</p>\n<p>Vous voulez un agent qui prépare vos réponses, avec un journal et une validation avant l'envoi ? C'est ce que nous construisons : voyez nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>.</p>\n<h3 id=\"minis\">Et les agents de Google, l'agent Gemini et les minis ?</h3>\n<p>Depuis le 9 décembre 2026, Google ajoute à Workspace un agent qui enchaîne les étapes : lire un fil, préparer un document, proposer un rendez-vous. Un mini est un agent spécialisé. Un mini d'équipe a même son adresse e-mail.</p>\n<p>Rien ne presse. Pendant la bêta, il n'y a ni assistance, ni stockage garanti en Europe, et aucun bouton n'arrête tous les agents d'un coup (<a href=\"https://knowledge.workspace.google.com/admin/ai-and-agents/agent-management/about-custom-agents\" target=\"_blank\" rel=\"noopener noreferrer\">limites de la bêta</a>). Qui aura le droit d'en créer, et qui répondra de chacun ? Tranchez ces deux points avant d'activer <a href=\"/blog/gemini-agent-minis-workspace-pme\">les minis de Workspace</a>.</p>",
+      "html_en": "<h2 id=\"agents-mcp\">Agents IA et MCP : la règle de Google Workspace au 1er février 2027</h2>\n<p>Claude, ChatGPT ou n8n lisent votre Gmail ? À partir du 1er février 2027, un agent IA externe doit passer par les serveurs MCP de Google, ou par son outil en ligne de commande (<a href=\"https://developers.google.com/workspace/guides/quota-usage-tiers\" target=\"_blank\" rel=\"noopener noreferrer\">calendrier de Google</a>). MCP (Model Context Protocol) est la prise commune entre une IA et un logiciel.</p>\n<p>La règle est large. Un scénario qui relève chaque e-mail pour le faire classer par un modèle est visé, même si ce modèle ne choisit rien. Ce que l'outil construit avec vos données, un index ou une mémoire, ne se garde pas plus de 30 jours. Rien ne reste après la déconnexion, et rien ne peut entraîner un modèle (<a href=\"https://workspace.google.com/terms/ai-tools/\" target=\"_blank\" rel=\"noopener noreferrer\">avenant de Google</a>).</p>\n<p>Que faire, montage par montage :</p>\n<table>\n<thead><tr><th>Votre montage</th><th>Qui agit</th><th>Ce que vous faites</th></tr></thead>\n<tbody>\n<tr><td>Le connecteur Gmail ou Drive de Claude ou de ChatGPT</td><td>L'éditeur</td><td>Vérifier que l'application est autorisée dans votre console</td></tr>\n<tr><td>n8n sur votre serveur, dès qu'une IA lit vos e-mails</td><td>Vous</td><td>Passer par les serveurs MCP, ou demander l'exception d'usage interne avant février</td></tr>\n<tr><td>n8n Cloud, Make ou Zapier, dès qu'une IA lit vos e-mails</td><td>L'éditeur</td><td>Lui demander sa date de passage</td></tr>\n<tr><td>Une automatisation sans IA</td><td>Personne</td><td>Rien : la règle ne la vise pas</td></tr>\n</tbody></table>\n<p>L'exception garde l'ancienne connexion, l'API de Gmail ou de Drive. Un super-administrateur la demande dans la console Google Cloud. Elle est réservée aux outils internes, qui traitent les données <a href=\"https://developers.google.com/workspace/guides/quota-dashboard\" target=\"_blank\" rel=\"noopener noreferrer\">« strictement au sein de votre organisation »</a>. Vos e-mails partent chez Claude ou chez OpenAI pour être classés ? Relisez l'attestation avant de la cocher.</p>\n<p>Un outil en retard n'est pas coupé d'office : il retombe aux quotas gratuits, et ses appels peuvent être freinés. N'achetez rien d'avance : ce niveau gratuit va jusqu'à 5 000 requêtes par jour sur chaque serveur MCP.</p>\n<p>Un réglage à regarder dès maintenant : console d'administration, IA et agents, Contrôles des accès agent. Par défaut, un agent externe passé par ces serveurs <a href=\"https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data\" target=\"_blank\" rel=\"noopener noreferrer\">demande un accord</a> avant d'écrire à quelqu'un. Laissez-le ainsi. N'y comptez pas pour un scénario qui tourne sans personne devant l'écran : limitez plutôt ce que l'application a le droit d'ouvrir.</p>\n<p>Vous voulez un agent qui prépare vos réponses, avec un journal et une validation avant l'envoi ? C'est ce que nous construisons : voyez nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>.</p>\n<h3 id=\"minis\">Et les agents de Google, l'agent Gemini et les minis ?</h3>\n<p>Depuis le 9 décembre 2026, Google ajoute à Workspace un agent qui enchaîne les étapes : lire un fil, préparer un document, proposer un rendez-vous. Un mini est un agent spécialisé. Un mini d'équipe a même son adresse e-mail.</p>\n<p>Rien ne presse. Pendant la bêta, il n'y a ni assistance, ni stockage garanti en Europe, et aucun bouton n'arrête tous les agents d'un coup (<a href=\"https://knowledge.workspace.google.com/admin/ai-and-agents/agent-management/about-custom-agents\" target=\"_blank\" rel=\"noopener noreferrer\">limites de la bêta</a>). Qui aura le droit d'en créer, et qui répondra de chacun ? Tranchez ces deux points avant d'activer <a href=\"/blog/gemini-agent-minis-workspace-pme\">les minis de Workspace</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"helium\">Gemini Helium, Neon, Carbon : quel modèle, et quoi vérifier ?</h2>\n<p>Gemini Helium est le modèle rapide de Google, sorti le 18 décembre 2026. Dans Workspace, il arrive tout seul : dans l'application Gemini, puis dans Docs, Sheets, Slides et Apps Script (<a href=\"https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html\" target=\"_blank\" rel=\"noopener noreferrer\">annonce de Google</a>). Rien à installer. Rejouez seulement les consignes auxquelles vous tenez, car le style des réponses peut bouger.</p>\n<table>\n<thead><tr><th>Modèle</th><th>Son emploi, d'après Google</th><th>Demandes au plus par tranche de cinq heures, dès Standard</th></tr></thead>\n<tbody>\n<tr><td>Helium</td><td>L'aide au quotidien</td><td>100</td></tr>\n<tr><td>Neon</td><td>Une analyse plus poussée</td><td>30</td></tr>\n<tr><td>Carbon</td><td>Le code et les tâches complexes</td><td>10</td></tr>\n</tbody></table>\n<p>En Starter, Helium et Neon sont en accès « de base », sans chiffre garanti, et Carbon n'y est pas.</p>\n<h3 id=\"pdf\">Une automatisation lit vos factures en PDF ? Vérifiez ce réglage</h3>\n<p>Un scénario n8n ou Make garde l'ancien modèle, Hydrogen, tant que personne ne change le nom. Helium coûte pareil : 1,50 $ par million de jetons lus, 7,50 $ par million écrits. Mais il ne reçoit plus que l'image des pages d'un PDF, sans leur texte (<a href=\"https://aistudio.google.com/docs/whats-new-gemini-helium\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>).</p>\n<p>Sur une facture, un IBAN lu sur une image peut perdre un chiffre. Demandez à votre prestataire de régler <code>content_layers</code> sur <code>[\"page_image\", \"page_text\"]</code> : le texte revient, et se paie en jetons. Comparez ensuite trente factures déjà saisies, champ par champ.</p>\n<p>Deux autres noms à chercher dans vos scénarios. Gemini 3.6 Flash et 3.8 Flash <a href=\"https://aistudio.google.com/docs/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">doublent de prix</a> le 1er janvier 2027 : ils coûteront autant que Helium. Et un appel à Gemini 2.5 Pro part <a href=\"https://aistudio.google.com/docs/deprecations\" target=\"_blank\" rel=\"noopener noreferrer\">vers la 3.8 Flash</a> depuis le 1er décembre.</p>\n<p>Et si un chiffre faux passe quand même ? Les contrôles qui le rattrapent, quel que soit le modèle, sont dans le guide des <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs automatisées</a>.</p>",
+      "html_en": "<h2 id=\"helium\">Gemini Helium, Neon, Carbon : quel modèle, et quoi vérifier ?</h2>\n<p>Gemini Helium est le modèle rapide de Google, sorti le 18 décembre 2026. Dans Workspace, il arrive tout seul : dans l'application Gemini, puis dans Docs, Sheets, Slides et Apps Script (<a href=\"https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html\" target=\"_blank\" rel=\"noopener noreferrer\">annonce de Google</a>). Rien à installer. Rejouez seulement les consignes auxquelles vous tenez, car le style des réponses peut bouger.</p>\n<table>\n<thead><tr><th>Modèle</th><th>Son emploi, d'après Google</th><th>Demandes au plus par tranche de cinq heures, dès Standard</th></tr></thead>\n<tbody>\n<tr><td>Helium</td><td>L'aide au quotidien</td><td>100</td></tr>\n<tr><td>Neon</td><td>Une analyse plus poussée</td><td>30</td></tr>\n<tr><td>Carbon</td><td>Le code et les tâches complexes</td><td>10</td></tr>\n</tbody></table>\n<p>En Starter, Helium et Neon sont en accès « de base », sans chiffre garanti, et Carbon n'y est pas.</p>\n<h3 id=\"pdf\">Une automatisation lit vos factures en PDF ? Vérifiez ce réglage</h3>\n<p>Un scénario n8n ou Make garde l'ancien modèle, Hydrogen, tant que personne ne change le nom. Helium coûte pareil : 1,50 $ par million de jetons lus, 7,50 $ par million écrits. Mais il ne reçoit plus que l'image des pages d'un PDF, sans leur texte (<a href=\"https://aistudio.google.com/docs/whats-new-gemini-helium\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>).</p>\n<p>Sur une facture, un IBAN lu sur une image peut perdre un chiffre. Demandez à votre prestataire de régler <code>content_layers</code> sur <code>[\"page_image\", \"page_text\"]</code> : le texte revient, et se paie en jetons. Comparez ensuite trente factures déjà saisies, champ par champ.</p>\n<p>Deux autres noms à chercher dans vos scénarios. Gemini 3.6 Flash et 3.8 Flash <a href=\"https://aistudio.google.com/docs/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">doublent de prix</a> le 1er janvier 2027 : ils coûteront autant que Helium. Et un appel à Gemini 2.5 Pro part <a href=\"https://aistudio.google.com/docs/deprecations\" target=\"_blank\" rel=\"noopener noreferrer\">vers la 3.8 Flash</a> depuis le 1er décembre.</p>\n<p>Et si un chiffre faux passe quand même ? Les contrôles qui le rattrapent, quel que soit le modèle, sont dans le guide des <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs automatisées</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"decision-2\">Gemini Decision 2 : trier des leads ou des tickets sans faire écrire l'IA</h2>\n<p>Ce modèle, sorti le 15 décembre 2026, ne rédige rien. Vous lui donnez un message et une question fermée, il rend une probabilité pour chaque réponse (<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\" target=\"_blank\" rel=\"noopener noreferrer\">annonce de Google</a>). « Facturation, livraison ou technique ? » Facturation, à 0,93.</p>\n<p>Son intérêt : le doute se voit. Sous un seuil que vous fixez, le ticket part vers une personne. Réglez ce seuil sur cent tickets déjà traités. Et prévoyez toujours une case « autre », sinon un message hors sujet finit dans la moins mauvaise. Un candidat, un client à qui l'on refuse un geste ? Une personne décide, quel que soit le score.</p>\n<p>Le prix ne décidera pas. Dix mille tickets de 1 500 jetons coûtent 1,50 $ avec Decision 2, et 1,75 $ avec Claude Haiku 5.5, réponse de 50 jetons comprise. Decision 2 ne recopie ni montant, ni date. Quelques dizaines de demandes par mois ? Une règle sur des mots-clés suffit.</p>\n<p>Dans n8n, il s'appelle par le nœud HTTP Request : le <a href=\"https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.googlegemini/\" target=\"_blank\" rel=\"noopener noreferrer\">nœud Google Gemini</a> ne le propose pas. Reliez le projet Google à un compte de facturation, exigé dès que l'outil sert des <a href=\"https://aistudio.google.com/docs/terms\" target=\"_blank\" rel=\"noopener noreferrer\">utilisateurs européens</a>. Vous voulez aussi un brouillon de réponse ? Prenez plutôt le <a href=\"/blog/trier-emails-entrant-claude-n8n\">tri d'e-mails avec Claude et n8n</a>.</p>",
+      "html_en": "<h2 id=\"decision-2\">Gemini Decision 2 : trier des leads ou des tickets sans faire écrire l'IA</h2>\n<p>Ce modèle, sorti le 15 décembre 2026, ne rédige rien. Vous lui donnez un message et une question fermée, il rend une probabilité pour chaque réponse (<a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/\" target=\"_blank\" rel=\"noopener noreferrer\">annonce de Google</a>). « Facturation, livraison ou technique ? » Facturation, à 0,93.</p>\n<p>Son intérêt : le doute se voit. Sous un seuil que vous fixez, le ticket part vers une personne. Réglez ce seuil sur cent tickets déjà traités. Et prévoyez toujours une case « autre », sinon un message hors sujet finit dans la moins mauvaise. Un candidat, un client à qui l'on refuse un geste ? Une personne décide, quel que soit le score.</p>\n<p>Le prix ne décidera pas. Dix mille tickets de 1 500 jetons coûtent 1,50 $ avec Decision 2, et 1,75 $ avec Claude Haiku 5.5, réponse de 50 jetons comprise. Decision 2 ne recopie ni montant, ni date. Quelques dizaines de demandes par mois ? Une règle sur des mots-clés suffit.</p>\n<p>Dans n8n, il s'appelle par le nœud HTTP Request : le <a href=\"https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.googlegemini/\" target=\"_blank\" rel=\"noopener noreferrer\">nœud Google Gemini</a> ne le propose pas. Reliez le projet Google à un compte de facturation, exigé dès que l'outil sert des <a href=\"https://aistudio.google.com/docs/terms\" target=\"_blank\" rel=\"noopener noreferrer\">utilisateurs européens</a>. Vous voulez aussi un brouillon de réponse ? Prenez plutôt le <a href=\"/blog/trier-emails-entrant-claude-n8n\">tri d'e-mails avec Claude et n8n</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"comparer\">Gemini, ChatGPT ou Claude : lequel prendre ?</h2>\n<table>\n<thead><tr><th>Votre situation</th><th>Ce que je prendrais</th></tr></thead>\n<tbody>\n<tr><td>Toute l'équipe est dans Gmail, Drive et Meet</td><td>Gemini, avec Business Standard</td></tr>\n<tr><td>ChatGPT est déjà ouvert sur la moitié des postes</td><td>ChatGPT Business, et la fin des comptes personnels</td></tr>\n<tr><td>L'IA doit agir dans votre CRM, le logiciel qui suit vos clients, ou dans votre gestion</td><td>Claude, celui que je déploie</td></tr>\n<tr><td>La même tâche doit tourner chaque jour, sans variation</td><td>Aucun des trois : une automatisation</td></tr>\n</tbody></table>\n<p>Prix, stockage et limites sont mis côte à côte dans le <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">comparatif de ChatGPT, Claude, Gemini et Perplexity</a>.</p>",
+      "html_en": "<h2 id=\"comparer\">Gemini, ChatGPT ou Claude : lequel prendre ?</h2>\n<table>\n<thead><tr><th>Votre situation</th><th>Ce que je prendrais</th></tr></thead>\n<tbody>\n<tr><td>Toute l'équipe est dans Gmail, Drive et Meet</td><td>Gemini, avec Business Standard</td></tr>\n<tr><td>ChatGPT est déjà ouvert sur la moitié des postes</td><td>ChatGPT Business, et la fin des comptes personnels</td></tr>\n<tr><td>L'IA doit agir dans votre CRM, le logiciel qui suit vos clients, ou dans votre gestion</td><td>Claude, celui que je déploie</td></tr>\n<tr><td>La même tâche doit tourner chaque jour, sans variation</td><td>Aucun des trois : une automatisation</td></tr>\n</tbody></table>\n<p>Prix, stockage et limites sont mis côte à côte dans le <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">comparatif de ChatGPT, Claude, Gemini et Perplexity</a>.</p>"
     },
     {
       "type": "faq-accordion",
       "background": "paper",
-      "h2_fr": "Questions fréquentes sur Gemini",
+      "h2_fr": "Gemini en entreprise : vos questions",
       "h2_en": "Gemini FAQ",
       "items": [
         {
           "q_fr": "Gemini est-il gratuit ?",
-          "a_fr": "Oui, avec un compte Google personnel : l'application gratuite donne accès au modèle Flash-Lite (et, selon Google depuis le 18 décembre 2026, à Gemini Helium par la sélection automatique du modèle quand la demande s'y prête), à Deep Research, à Gemini Live et à Canvas. Les modèles plus puissants et les limites d'usage plus larges passent par Google AI Plus, Pro ou Ultra. Pour une entreprise, ce n'est pas la bonne porte : la version qui compte est celle d'un abonnement Workspace, dont le contrat encadre vos données.",
-          "q_en": "Is Gemini free?",
-          "a_en": "Yes, with a personal Google account: the free app gives access to the Flash-Lite model (and, according to Google since 18 December 2026, to Gemini Helium through automatic model selection when the request suits it), Deep Research, Gemini Live and Canvas. More powerful models and wider usage limits come with Google AI Plus, Pro or Ultra. For a company this is the wrong door: the version that matters is the one inside a Workspace subscription, whose contract governs your data."
+          "q_en": "Gemini est-il gratuit ?",
+          "a_fr": "Oui, avec un compte Google personnel. L'application choisit le modèle elle-même, Gemini Helium compris. Pour le travail, prenez une autre porte : ce compte n'entre pas dans le contrat Workspace, celui qui encadre vos données. Essayez-le avec des textes sans nom de client, puis passez au compte de l'entreprise.",
+          "a_en": "Oui, avec un compte Google personnel. L'application choisit le modèle elle-même, Gemini Helium compris. Pour le travail, prenez une autre porte : ce compte n'entre pas dans le contrat Workspace, celui qui encadre vos données. Essayez-le avec des textes sans nom de client, puis passez au compte de l'entreprise."
         },
         {
-          "q_fr": "Gemini est-il inclus dans Google Workspace ?",
-          "a_fr": "Oui, dans toutes les éditions Business de la page de tarifs, mais pas avec le même périmètre. Starter met Gemini dans Gmail et Vids, avec un chat Gemini ; Standard ajoute Docs, Sheets, Slides, Drive, Meet et Chat. Les offres Team et Enterprise de Google Cloud sont à part, vendues par licence.",
-          "q_en": "Is Gemini included in Google Workspace?",
-          "a_en": "Yes, in every Business edition on the pricing page, though not with the same scope. Starter puts Gemini in Gmail and Vids, with a Gemini chat; Standard adds Docs, Sheets, Slides, Drive, Meet and Chat. Gemini Enterprise is a separate product, sold per licence."
+          "q_fr": "Gemini dans Workspace, Gemini Team, Gemini Enterprise : quelle différence ?",
+          "q_en": "Gemini dans Workspace, Gemini Team, Gemini Enterprise : quelle différence ?",
+          "a_fr": "Le premier vous aide dans Gmail, Docs ou Meet. Gemini Team est un agent qui agit dans plusieurs logiciels, pour 200 personnes au plus. Google le vend à part, dès 20 $ par mois, et l'ajoute peu à peu aux éditions Business de Workspace. Il a remplacé l'édition Business de Gemini Enterprise. L'offre Enterprise part de 30 $ par personne et par mois.",
+          "a_en": "Le premier vous aide dans Gmail, Docs ou Meet. Gemini Team est un agent qui agit dans plusieurs logiciels, pour 200 personnes au plus. Google le vend à part, dès 20 $ par mois, et l'ajoute peu à peu aux éditions Business de Workspace. Il a remplacé l'édition Business de Gemini Enterprise. L'offre Enterprise part de 30 $ par personne et par mois."
         },
         {
-          "q_fr": "Quelle différence entre Gemini dans Workspace et Gemini Enterprise ?",
-          "a_fr": "Gemini dans Workspace est l'IA des applications Google : elle vous aide dans Gmail, Docs ou Meet. Du côté de Google Cloud, l'offre Team (200 personnes au plus) ou Enterprise est une application à part, qui se relie à Microsoft 365, Slack, HubSpot ou Jira, et à laquelle vous confiez une tâche entière. L'une se prend sans l'autre.",
-          "q_en": "What is the difference between Gemini in Workspace and Gemini Enterprise?",
-          "a_en": "Gemini in Workspace is the AI of Google's apps: it helps you in Gmail, Docs or Meet. Gemini Enterprise is a business app that connects to Microsoft 365, Jira, HubSpot or Slack, runs agents such as Deep Research and builds its own with Workflow Builder. You can take one without the other."
+          "q_fr": "Peut-on utiliser Gemini avec Microsoft 365 ?",
+          "q_en": "Peut-on utiliser Gemini avec Microsoft 365 ?",
+          "a_fr": "Oui, par l'offre Gemini Team, qui s'y connecte. Mais vous payez et réglez un outil de plus, à côté de Word et d'Outlook. Si toute l'entreprise travaille chez Microsoft, regardez d'abord Copilot, qui s'ouvre dans ces logiciels.",
+          "a_en": "Oui, par l'offre Gemini Team, qui s'y connecte. Mais vous payez et réglez un outil de plus, à côté de Word et d'Outlook. Si toute l'entreprise travaille chez Microsoft, regardez d'abord Copilot, qui s'ouvre dans ces logiciels."
         },
         {
-          "q_fr": "Google utilise-t-il mes e-mails et mes documents pour entraîner Gemini ?",
-          "a_fr": "Pas sans votre permission, d'après Google. Pour les éditions Workspace éligibles, les invites, le contenu Workspace et les réponses ne sont ni relus par des humains ni utilisés pour entraîner ses modèles hors de votre domaine. Cette promesse vaut pour un compte professionnel : un abonnement personnel Google AI Pro n'entre pas dans le champ du document où Google l'écrit.",
-          "q_en": "Does Google use my emails and documents to train Gemini?",
-          "a_en": "Not without your permission, according to Google. For eligible Workspace editions, prompts, Workspace content and responses are neither human-reviewed nor used to train its models outside your domain. That promise holds for a business account: a personal Google AI Pro subscription falls outside the document where Google writes it."
-        },
-        {
-          "q_fr": "Gemini peut-il lire tout mon Drive ?",
-          "a_fr": "Il ne lit que ce que l'utilisateur peut déjà ouvrir. Sans accès à un fichier, Gemini ne le récupère pas, et les restrictions de droits (téléchargement, copie et impression désactivés) le tiennent aussi à distance. Le risque est donc interne : un dossier partagé trop largement devient lisible par l'IA de quiconque y a accès.",
-          "q_en": "Can Gemini read my whole Drive?",
-          "a_en": "It only reads what the user can already open. Without access to a file, Gemini does not retrieve it, and rights restrictions (download, copy and print disabled) keep it out too. The risk is therefore internal: a folder shared too widely becomes readable by the AI of anyone who has access."
-        },
-        {
-          "q_fr": "Combien de temps Gemini garde-t-il les conversations ?",
-          "a_fr": "Dans les applications Workspace, de 90 jours à une durée illimitée, au choix de l'administrateur. Dans l'application Gemini, jusqu'à 36 mois, avec 18 mois par défaut ; historique coupé, les échanges restent 72 heures. Gemini Notebook ne conserve pas les invites après la session.",
-          "q_en": "How long does Gemini keep conversations?",
-          "a_en": "In Workspace apps, from 90 days to indefinitely, as the admin decides. In the Gemini app, up to 36 months, with 18 months by default; with history off, chats stay for 72 hours. Gemini Notebook does not keep prompts after the session."
-        },
-        {
-          "q_fr": "Gemini Notebook convient-il à des documents clients ?",
-          "a_fr": "Pas tant qu'aucune règle ne l'encadre. Les fichiers importés y sont copiés, hors des réglages de partage et de région de données de votre organisation ; Notebook n'est pas relié à la protection contre la perte de données, et Google écrit qu'il ne couvre pas encore ISO, SOC ni FedRAMP. Un administrateur peut le couper pour toute l'organisation, ou seulement pour une unité ou un groupe.",
-          "q_en": "Is Gemini Notebook suitable for client documents?",
-          "a_en": "Not until a rule frames it. Imported files are copied into it, outside your organisation's sharing and data region settings; Notebook is not wired to data loss prevention, and Google writes that it does not yet cover ISO, SOC or FedRAMP. An admin can turn it off for the whole organisation, or only for a unit or group."
+          "q_fr": "Quels fichiers peut-on donner à Gemini ?",
+          "q_en": "Quels fichiers peut-on donner à Gemini ?",
+          "a_fr": "Dix fichiers par demande : documents, tableaux, images ou vidéos. Chacun pèse 100 Mo au plus, une vidéo 2 Go. Google prévient qu'un fichier trop gros donne une réponse moins précise. Découpez un long dossier, et vérifiez les chiffres dans l'original.",
+          "a_en": "Dix fichiers par demande : documents, tableaux, images ou vidéos. Chacun pèse 100 Mo au plus, une vidéo 2 Go. Google prévient qu'un fichier trop gros donne une réponse moins précise. Découpez un long dossier, et vérifiez les chiffres dans l'original."
         },
         {
           "q_fr": "Gemini est-il conforme au RGPD ?",
-          "a_fr": "Google répond que Gemini suit les mêmes principes de confidentialité que le reste de Workspace, sous son Cloud Data Processing Addendum, et publie un guide d'aide à l'analyse d'impact. C'est un cadre contractuel, pas une conformité livrée clé en main : base légale, durée de conservation et registre des traitements restent à votre charge.",
-          "q_en": "Is Gemini GDPR compliant?",
-          "a_en": "Google says Gemini follows the same privacy principles as the rest of Workspace, under its Cloud Data Processing Addendum, and publishes a guide to help with impact assessments. That is a contractual frame, not turnkey compliance: legal basis, retention period and record of processing stay your responsibility."
+          "q_en": "Gemini est-il conforme au RGPD ?",
+          "a_fr": "Google fournit le cadre : un contrat de sous-traitance, l'engagement de ne pas entraîner ses modèles sans votre accord, un guide pour l'analyse d'impact. Le reste vous revient. Dites pourquoi vous traitez ces données et combien de temps, inscrivez-le à votre registre, et prévenez les personnes concernées.",
+          "a_en": "Google fournit le cadre : un contrat de sous-traitance, l'engagement de ne pas entraîner ses modèles sans votre accord, un guide pour l'analyse d'impact. Le reste vous revient. Dites pourquoi vous traitez ces données et combien de temps, inscrivez-le à votre registre, et prévenez les personnes concernées."
+        },
+        {
+          "q_fr": "Comment désactiver Gemini dans Google Workspace ?",
+          "q_en": "Comment désactiver Gemini dans Google Workspace ?",
+          "a_fr": "Dans la console d'administration. L'application Gemini se coupe pour tous, ou pour un service. Le panneau latéral de Gmail ou de Docs, Gemini Notebook et Gemini dans Chrome ont chacun leur réglage. Faites d'abord sauvegarder les conversations utiles, car la coupure lance leur effacement sous trente jours. Et proposez un autre outil, sinon les comptes personnels reviendront.",
+          "a_en": "Dans la console d'administration. L'application Gemini se coupe pour tous, ou pour un service. Le panneau latéral de Gmail ou de Docs, Gemini Notebook et Gemini dans Chrome ont chacun leur réglage. Faites d'abord sauvegarder les conversations utiles, car la coupure lance leur effacement sous trente jours. Et proposez un autre outil, sinon les comptes personnels reviendront."
         }
       ]
     },
@@ -639,7 +458,7 @@
       "kicker_en": "§ AI for SMBs",
       "h2_fr": "Gemini est peut-être déjà dans votre abonnement : faites le point en 45 minutes.",
       "h2_en": "Gemini may already be in your subscription: take stock in 45 minutes.",
-      "subtitle_fr": "Audit gratuit en visio, sans engagement : une cartographie écrite de vos usages de l'IA et un ou deux chantiers classés.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Nous regardons votre édition Workspace, les partages à fermer et les tâches qui en valent la peine. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
       "subtitle_en": "Free video audit, no commitment: a written map of your AI uses and one or two ranked projects.",
       "buttons": [
         {

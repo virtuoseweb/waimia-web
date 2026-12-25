@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Reporting financier et commercial pour PME · Waimia",
-  "seoTitle_fr": "Reporting PME : financier, commercial, automatisé",
+  "seoTitle_fr": "Reporting financier de PME : définition, chiffres, prix",
   "title_en": "Data and business steering for SMBs · Waimia",
-  "description_fr": "Reporting financier et commercial pour PME : vos sources réunies, chaque chiffre défini une fois, un tableau à jour chaque matin. Dès {{prix.pilote}} € HT, sur devis.",
+  "description_fr": "Reporting financier de PME : les quatre chiffres à suivre, d'où ils viennent, et un tableau qui se met à jour chaque nuit. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Data and steering for SMBs: your sources gathered, indicators defined once, reliable figures to decide on. Scoping sprint at €{{prix.sprint.en}} excl. VAT.",
   "slug": "donnees-reporting",
   "publishedAt": "2026-07-13T00:00:00.000Z",
@@ -24,8 +24,8 @@
   },
   "faq_fr": [
     {
-      "q": "Reporting financier, reporting de gestion : quelle différence ?",
-      "a": "Le reporting financier dit ce que l'entreprise gagne, doit et garde en caisse. Le reporting de gestion ajoute ce qui l'explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux."
+      "q": "Reporting financier, comptable ou de gestion : quelle différence ?",
+      "a": "Le reporting comptable reste dans les écritures : grand livre, balances, comptes détaillés. Il sert à tenir les comptes. Le reporting financier n'en garde que quelques chiffres et les compare au mois d'avant ou au budget : il sert à décider. Le reporting de gestion ajoute ce qui les explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux derniers."
     },
     {
       "q": "Dataviz : quel graphique pour quelle question ?",
@@ -94,7 +94,7 @@
       },
       "kicker_fr": "Données et reporting",
       "kicker_en": "§ Data and steering",
-      "h1_fr": "Reporting financier et commercial pour PME : des chiffres justes, sans tableur refait",
+      "h1_fr": "Reporting financier et commercial pour PME : des chiffres justes, sans ressaisie",
       "h1_en": "<i class=\"acc\">Steering</i> by data, with no spreadsheet rebuilt by hand.",
       "lede_fr": "En réunion, le commerce annonce un chiffre d'affaires, la compta un autre, et l'heure se passe à chercher le bon. Nous réunissons les données de vos logiciels, et nous écrivons une fois pour toutes ce que chaque chiffre veut dire.",
       "lede_en": "Steering by data means reading the same figures, with the same definition, without waiting for an export. We gather the data from your tools into a single base, fix each indicator and keep the tracking up to date.",
@@ -112,7 +112,7 @@
           "label_en": "Automatic refresh"
         },
         {
-          "label_fr": "Délai écrit au devis",
+          "label_fr": "Une personne formée chez vous",
           "label_en": "Your data stays yours"
         }
       ],
@@ -141,9 +141,9 @@
       "type": "direct-answer",
       "background": "paper",
       "anchor": "reponse-courte",
-      "question_fr": "Que contient un reporting financier de PME, et qui le tient à jour ?",
+      "question_fr": "Qu'est-ce qu'un reporting financier, et que contient celui d'une PME ?",
       "question_en": "Que contient un reporting financier de PME, et qui le tient à jour ?",
-      "answer_fr": "Un reporting financier de PME tient en peu de chiffres : l'argent encaissé, la trésorerie à venir, la marge, les factures en retard. Avec les ventes en cours, cinq à huit suffisent pour décider. Waimia réunit les sources, écrit la définition de chaque chiffre et met le tableau à jour chaque nuit, dès {{prix.pilote}} € HT, sur devis.",
+      "answer_fr": "Le reporting financier est le relevé régulier des chiffres d'argent d'une entreprise, présenté de la même façon à ceux qui décident : dirigeant, associé, banque. Dans une PME, quatre chiffres suffisent : facturé et encaissé, trésorerie à venir, marge, délai de paiement. Waimia réunit les sources et met le tableau à jour chaque nuit, dès {{prix.pilote}} € HT, sur devis.",
       "answer_en": "Un reporting financier de PME tient en peu de chiffres : l'argent encaissé, la trésorerie à venir, la marge, les factures en retard. Avec les ventes en cours, cinq à huit suffisent pour décider. Waimia réunit les sources, écrit la définition de chaque chiffre et met le tableau à jour chaque nuit, dès {{prix.pilote}} € HT, sur devis."
     },
     {
@@ -153,26 +153,26 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "5 à 8",
-          "label_fr": "chiffres par écran, chacun relié à une décision",
+          "value": "5 à 8 chiffres, chacun relié à une décision",
+          "label_fr": "Sur chaque écran",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
           "value": "Dès {{prix.pilote}} € HT",
-          "label_fr": "le premier tableau, sur devis",
+          "label_fr": "Le premier tableau, sur devis",
           "label_en": "the timeline: it depends on the state of your data",
           "emphasis": false
         },
         {
           "value": "Chaque nuit",
-          "label_fr": "le relevé des sources, puis les contrôles",
+          "label_fr": "Le relevé des sources, puis les contrôles",
           "label_en": "data from your tools gathered in one place",
           "emphasis": false
         },
         {
-          "value": "Remis",
-          "label_fr": "la base, les définitions et les tableaux : quelqu'un d'autre peut les reprendre",
+          "value": "Remis : quelqu'un d'autre peut les reprendre",
+          "label_fr": "La base, les définitions et les tableaux",
           "label_en": "database, dashboards and indicator dictionary",
           "emphasis": false
         }
@@ -182,7 +182,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"reporting-financier\">Le reporting financier : quatre chiffres, une décision derrière chacun</h2>\n<p>Un reporting financier, c'est le même relevé, au même rythme, pour les mêmes lecteurs : vous, votre associé, parfois la banque. Un chiffre qui ne change aucune décision n'y a pas sa place.</p>\n<table><caption>Les quatre chiffres de l'argent</caption><thead><tr><th>Le chiffre</th><th>Ce qu'il vous fait décider</th><th>D'où il vient</th></tr></thead><tbody>\n<tr><td>Facturé et encaissé</td><td>Relancer avant d'acheter : l'écart entre les deux est encore chez vos clients</td><td>Facturation, banque</td></tr>\n<tr><td>Trésorerie à 30, 60 et 90 jours</td><td>Embaucher, investir ou attendre</td><td>Compta, facturation</td></tr>\n<tr><td>Marge par offre</td><td>Pousser celle qui rapporte, même si une autre se vend mieux</td><td>Facturation, compta</td></tr>\n<tr><td>Délai de paiement</td><td>Demander un acompte, ou relancer plus tôt</td><td>Facturation</td></tr>\n</tbody></table>\n<p>Entre entreprises, le contrat prévoit au plus 60 jours après la facture, ou 45 jours fin de mois ; certains secteurs ont des délais plus courts (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>, fiche du 7 août 2026). Au-delà, c'est vous qui faites la banque.</p>\n<p>Des chiffres justes demandent une compta tenue. Si les factures s'entassent encore dans une boîte mail, commencez par l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>",
+      "html_fr": "<h2 id=\"reporting-financier\">Le reporting financier : quatre chiffres, une décision derrière chacun</h2>\n<p>Un chiffre qui ne change aucune décision n'a pas sa place dans ce relevé. Ces quatre-là peuvent en changer une chaque mois.</p>\n<table><caption>Les quatre chiffres de l'argent</caption><thead><tr><th>Le chiffre</th><th>Ce qu'il vous fait décider</th><th>D'où il vient</th></tr></thead><tbody>\n<tr><td>Facturé et encaissé</td><td>Relancer avant d'acheter : l'écart entre les deux est encore chez vos clients</td><td>Facturation, banque</td></tr>\n<tr><td>Trésorerie à 30, 60 et 90 jours</td><td>Embaucher, investir ou attendre</td><td>Compta, facturation</td></tr>\n<tr><td>Marge par offre</td><td>Pousser celle qui rapporte, même si une autre se vend mieux</td><td>Facturation, compta</td></tr>\n<tr><td>Délai de paiement</td><td>Demander un acompte, ou relancer plus tôt</td><td>Facturation</td></tr>\n</tbody></table>\n<p>Entre entreprises, le contrat prévoit au plus 60 jours après la facture, ou 45 jours fin de mois ; certains secteurs ont des délais plus courts (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>, fiche du 7 août 2026). Au-delà, c'est vous qui faites la banque.</p>\n<p>Des chiffres justes demandent une compta tenue. Si les factures s'entassent encore dans une boîte mail, commencez par l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>",
       "html_en": "<h2 id=\"reporting-financier\">Le reporting financier : quatre chiffres, une décision derrière chacun</h2>\n<p>Un reporting financier, c'est le même relevé, au même rythme, pour les mêmes lecteurs : vous, votre associé, parfois la banque. Un chiffre qui ne change aucune décision n'y a pas sa place.</p>\n<table><caption>Les quatre chiffres de l'argent</caption><thead><tr><th>Le chiffre</th><th>Ce qu'il vous fait décider</th><th>D'où il vient</th></tr></thead><tbody>\n<tr><td>Facturé et encaissé</td><td>Relancer avant d'acheter : l'écart entre les deux est encore chez vos clients</td><td>Facturation, banque</td></tr>\n<tr><td>Trésorerie à 30, 60 et 90 jours</td><td>Embaucher, investir ou attendre</td><td>Compta, facturation</td></tr>\n<tr><td>Marge par offre</td><td>Pousser celle qui rapporte, même si une autre se vend mieux</td><td>Facturation, compta</td></tr>\n<tr><td>Délai de paiement</td><td>Demander un acompte, ou relancer plus tôt</td><td>Facturation</td></tr>\n</tbody></table>\n<p>Entre entreprises, le contrat prévoit au plus 60 jours après la facture, ou 45 jours fin de mois ; certains secteurs ont des délais plus courts (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>, fiche du 7 août 2026). Au-delà, c'est vous qui faites la banque.</p>\n<p>Des chiffres justes demandent une compta tenue. Si les factures s'entassent encore dans une boîte mail, commencez par l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>"
     },
     {
@@ -203,7 +203,7 @@
       "type": "editorial-prose",
       "background": "paper-3",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"centraliser-les-donnees\">Centraliser ses données : une copie chaque nuit, dans une seule base</h2>\n<p>« Nos outils ne se parlent pas » et « le rapport nous prend deux jours » : c'est la même panne. L'équipe continue de saisir là où elle a l'habitude. La nuit, une copie de ce qui sert au tableau part dans une base unique, avec sa date.</p>\n<p>Deux ou trois sources pour commencer : une seule bien branchée vaut mieux que dix à moitié. Cinq tables suffisent ? Il n'y en aura pas vingt. Laissez l'entrepôt de données aux groupes : il faut une équipe pour le faire vivre.</p>\n<p>Un <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui réunit ventes, stocks et compta, fait déjà une bonne part du travail, à condition d'être rempli.</p>\n<h3>Le même client, trois orthographes</h3>\n<p>Une clé réunit les fiches : l'e-mail, le SIRET ou votre référence. Quand deux fiches se ressemblent sans certitude, la machine ne devine pas. Le cas attend dans une file, et quelqu'un chez vous tranche.</p>\n<h3>Une source qui se tait</h3>\n<p>Le responsable est prévenu, et le tableau affiche la date du dernier relevé. Vous savez toujours de quand date ce que vous lisez.</p>\n<h3>Qui voit quoi</h3>\n<p>La paie reste invisible pour l'équipe commerciale. Chaque accès porte un nom, et se retire le jour d'un départ.</p>\n<h3>Une question posée en français</h3>\n<p>« Quels clients n'ont pas commandé depuis six mois ? » Une fois la base propre, une IA cherche, et la liste arrive avec les lignes qui la justifient.</p>",
+      "html_fr": "<h2 id=\"centraliser-les-donnees\">Centraliser ses données : une copie chaque nuit, dans une seule base</h2>\n<p>« Nos outils ne se parlent pas » et « le rapport nous prend deux jours » : c'est la même panne. L'équipe continue de saisir là où elle a l'habitude. La nuit, une copie de ce qui sert au tableau part dans une base unique, avec sa date.</p>\n<p>Une ou deux sources pour commencer : nous n'en ajoutons une que si une décision en dépend. Laissez l'entrepôt de données aux groupes : il faut une équipe pour le faire vivre.</p>\n<p>Un <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui réunit ventes, stocks et compta, fait déjà une bonne part du travail, à condition d'être rempli.</p>\n<h3>Le même client, trois orthographes</h3>\n<p>Une clé réunit les fiches : l'e-mail, le SIRET ou votre référence. Quand deux fiches se ressemblent sans certitude, la machine ne devine pas. Le cas attend dans une file, et quelqu'un chez vous tranche.</p>\n<h3>Une source qui se tait</h3>\n<p>Le responsable est prévenu, et le tableau affiche la date du dernier relevé. Vous savez toujours de quand date ce que vous lisez.</p>\n<h3>Qui voit quoi</h3>\n<p>La paie reste invisible pour l'équipe commerciale. Chaque accès porte un nom, et se retire le jour d'un départ.</p>\n<h3>Une question posée en français</h3>\n<p>« Quels clients n'ont pas commandé depuis six mois ? » Une fois la base propre, une IA cherche, et la liste arrive avec les lignes qui la justifient.</p>",
       "html_en": "<h2 id=\"centraliser-les-donnees\">Centraliser ses données : une copie chaque nuit, dans une seule base</h2>\n<p>« Nos outils ne se parlent pas » et « le rapport nous prend deux jours » : c'est la même panne. L'équipe continue de saisir là où elle a l'habitude. La nuit, une copie de ce qui sert au tableau part dans une base unique, avec sa date.</p>\n<p>Deux ou trois sources pour commencer : une seule bien branchée vaut mieux que dix à moitié. Cinq tables suffisent ? Il n'y en aura pas vingt. Laissez l'entrepôt de données aux groupes : il faut une équipe pour le faire vivre.</p>\n<p>Un <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui réunit ventes, stocks et compta, fait déjà une bonne part du travail, à condition d'être rempli.</p>\n<h3>Le même client, trois orthographes</h3>\n<p>Une clé réunit les fiches : l'e-mail, le SIRET ou votre référence. Quand deux fiches se ressemblent sans certitude, la machine ne devine pas. Le cas attend dans une file, et quelqu'un chez vous tranche.</p>\n<h3>Une source qui se tait</h3>\n<p>Le responsable est prévenu, et le tableau affiche la date du dernier relevé. Vous savez toujours de quand date ce que vous lisez.</p>\n<h3>Qui voit quoi</h3>\n<p>La paie reste invisible pour l'équipe commerciale. Chaque accès porte un nom, et se retire le jour d'un départ.</p>\n<h3>Une question posée en français</h3>\n<p>« Quels clients n'ont pas commandé depuis six mois ? » Une fois la base propre, une IA cherche, et la liste arrive avec les lignes qui la justifient.</p>"
     },
     {
@@ -272,7 +272,7 @@
       "anchor": "prix",
       "kicker_fr": "Prix",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Un reporting automatisé coûte dès {{prix.pilote}} € HT, sur devis",
+      "h2_fr": "Combien coûte un reporting automatisé ? {{prix.pilote}} € HT au minimum, sur devis",
       "h2_en": "Pricing: on quote, with an optional scoping sprint",
       "lede_fr": "Le prix suit le nombre de sources à relier et leur état : des fiches en double ou des dates tapées en toutes lettres se corrigent avant d'être affichées.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: priority KPIs scoped and a first dashboard online. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep your data, your access and your base.",
@@ -280,12 +280,12 @@
         {
           "name_fr": "Votre premier tableau",
           "name_en": "Scoping sprint",
-          "price": "{{prix.pilote}} €",
-          "period_fr": "à partir de, sur devis · HT",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
           "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Les définitions écrites avec la direction",
-            "Vos premières sources reliées et relevées chaque nuit",
+            "Une ou deux sources reliées, relevées chaque nuit",
             "Un écran que votre équipe peut modifier",
             "Une alerte quand une source se tait, et une personne formée"
           ],
@@ -298,7 +298,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=donnees-reporting&intent=premier-tableau",
             "variant": "primary"
           },
           "featured": true
@@ -322,9 +322,9 @@
             "You keep the data, access and base"
           ],
           "cta": {
-            "label_fr": "Voir d'où viennent les écarts",
+            "label_fr": "Comment se passe l'audit",
             "label_en": "Book the free audit →",
-            "href": "#definitions",
+            "href": "/audit-ia-pme",
             "variant": "ghost"
           },
           "featured": false
@@ -332,8 +332,8 @@
         {
           "name_fr": "Chaque mois, ensuite",
           "name_en": "Chaque mois, ensuite",
-          "price": "{{prix.maintenance.p1}} €",
-          "period_fr": "à partir de · HT par mois",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
           "period_en": "à partir de · HT par mois",
           "features_fr": [
             "Un contrôle des relevés chaque mois, et {{prix.hebergement}} € d'hébergement inclus",
@@ -354,7 +354,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis ; il dépend de l'état de vos données, et du temps que met la direction à trancher les définitions.",
+      "footnote_fr": "L'audit gratuit, 45 minutes en visio, vous dit par écrit quelle source relier en premier. La moitié à la commande, l'autre moitié à la livraison. Le délai, indicatif, est écrit dans votre devis : il dépend de l'état de vos données, et du temps que met la direction à trancher les définitions.",
       "footnote_en": "The build is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € excl. VAT an hour. No subscription, no lock-in: at the end, your data, your access and your base are yours."
     },
     {
@@ -392,7 +392,7 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"realisations\">Déjà en service : chaque demande entre seule dans HubSpot</h2>\n<p>Nous n'avons pas encore de tableau de bord client à vous montrer. Le vôtre tournera donc à côté de votre tableur, jusqu'à ce que les deux totaux tombent juste.</p>\n<p>Le branchement, lui, tourne déjà. Chez Amploi, une demande déposée sur le site arrive dans HubSpot, leur CRM, et personne ne la recopie : c'est le <a href=\"/cas-clients/amploi\">cas Amploi</a>. Simon a aussi relié Pipedrive, Odoo, PayFit et Graneet.</p>",
+      "html_fr": "<h2 id=\"realisations\">Votre tableau tournera d'abord à côté de votre tableur</h2>\n<p>Nous n'avons pas encore de tableau de bord client à vous montrer. Le vôtre tournera donc en double, jusqu'à ce que les deux totaux tombent juste.</p>\n<p>Le branchement, lui, tourne déjà. Chez Amploi, une demande déposée sur le site arrive dans HubSpot, leur CRM, et personne ne la recopie : c'est le <a href=\"/cas-clients/amploi\">cas Amploi</a>. Simon a aussi relié Pipedrive, Odoo, PayFit et Graneet.</p>",
       "html_en": "<h2 id=\"realisations\">Déjà en service : chaque demande entre seule dans HubSpot</h2>\n<p>Nous n'avons pas encore de tableau de bord client à vous montrer. Le vôtre tournera donc à côté de votre tableur, jusqu'à ce que les deux totaux tombent juste.</p>\n<p>Le branchement, lui, tourne déjà. Chez Amploi, une demande déposée sur le site arrive dans HubSpot, leur CRM, et personne ne la recopie : c'est le <a href=\"/cas-clients/amploi\">cas Amploi</a>. Simon a aussi relié Pipedrive, Odoo, PayFit et Graneet.</p>"
     },
     {
@@ -405,9 +405,9 @@
       "h2_en": "Excel, dataviz, agence data : vos autres questions",
       "items": [
         {
-          "q_fr": "Reporting financier, reporting de gestion : quelle différence ?",
+          "q_fr": "Reporting financier, comptable ou de gestion : quelle différence ?",
           "q_en": "Reporting financier, reporting de gestion : quelle différence ?",
-          "a_fr": "Le reporting financier dit ce que l'entreprise gagne, doit et garde en caisse. Le reporting de gestion ajoute ce qui l'explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux.",
+          "a_fr": "Le reporting comptable reste dans les écritures : grand livre, balances, comptes détaillés. Il sert à tenir les comptes. Le reporting financier n'en garde que quelques chiffres et les compare au mois d'avant ou au budget : il sert à décider. Le reporting de gestion ajoute ce qui les explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux derniers.",
           "a_en": "Le reporting financier dit ce que l'entreprise gagne, doit et garde en caisse. Le reporting de gestion ajoute ce qui l'explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux."
         },
         {

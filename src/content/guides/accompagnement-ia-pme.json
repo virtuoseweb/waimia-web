@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/generated/guides.page.schema.json",
-  "title_fr": "Accompagnement IA en PME : les formes, comment choisir, ce que vous gardez en main",
+  "title_fr": "Accompagnement IA en PME : quatre formes, leurs prix, et où s'arrêter",
   "title_en": "AI support for SMBs: the forms it takes, how to choose, what you keep in hand",
-  "seoTitle_fr": "Accompagnement IA en PME : formes, choix et financement",
+  "seoTitle_fr": "Accompagnement IA pour PME : formes, prix, aides",
   "seoTitle_en": "AI support for SMBs: forms, choice and funding",
-  "description_fr": "Accompagnement IA en PME : audit, sprint de cadrage, formation ou régie. Comment choisir la forme, quelles aides, où s'arrêter.",
+  "description_fr": "Accompagnement IA pour PME : audit, conseil, formation ou construction. Ce que livre chaque forme, ce qu'elle coûte, les aides, et quand vous en passer.",
   "description_en": "AI support for an SMB: audit, scoping sprint, training or time-and-materials. How to choose, which aid exists, where to stop. Checked on 16 October 2026.",
   "slug": "accompagnement-ia-pme",
   "publishedAt": "2026-10-16",
@@ -23,13 +23,48 @@
   ],
   "sources": [
     {
-      "name": "Bpifrance, Diag Data IA (8 jours d'expert agréé, devis de 10 000 € HT au plus, subvention de 40 %, conditions), lu le 16 octobre 2026",
+      "name": "Direction générale des Entreprises, baromètre France Num 2026 (28 septembre 2026), lu le 25 décembre 2026",
+      "url": "https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence",
+      "type": "state"
+    },
+    {
+      "name": "Bpifrance, Diag Data IA : huit jours d'expert, devis de 10 000 € HT, prise en charge de 40 %, conditions, lu le 25 décembre 2026",
       "url": "https://www.bpifrance.fr/catalogue-offres/diag-data-ia",
+      "type": "state"
+    },
+    {
+      "name": "Opco EP, « Intelligence artificielle dans les TPME », Nouvelle-Aquitaine (fiche du 29 janvier 2026), lue le 25 décembre 2026",
+      "url": "https://www.opcoep.fr/ressources/centre-ressources/fiche/actions-regionales/fiche-intelligence-artificielle-dans-les-tpme-na-opcoep.pdf",
+      "type": "state"
+    },
+    {
+      "name": "Région Nouvelle-Aquitaine, programme « Les défis numériques des très petites entreprises », lu le 25 décembre 2026",
+      "url": "https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/programme-les-defis-numeriques-des-tres-petites-entreprises-tpe",
+      "type": "state"
+    },
+    {
+      "name": "Freeland, prix à la journée d'un consultant IA indépendant (154 profils, octobre 2026), lu le 25 décembre 2026",
+      "url": "https://barometre.freeland.com/tjm/consultant-ia",
       "type": "enterprise"
     },
     {
-      "name": "Kayro, Accompagnement IA (étapes décrites par un prestataire bien classé sur la requête, fourchette de prix annoncée), lu le 16 octobre 2026",
-      "url": "https://kayro.ai/accompagnement-ia",
+      "name": "Mister IA, page Tarifs (audit, formation), lue le 25 décembre 2026",
+      "url": "https://www.mister-ia.com/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "IA4OPS, questions fréquentes (journée de formation, audit de 30 minutes), lues le 25 décembre 2026",
+      "url": "https://ia4ops.com/faq",
+      "type": "enterprise"
+    },
+    {
+      "name": "COV 360, page agents IA et automatisation, lue le 25 décembre 2026",
+      "url": "https://cov-360.com/service-ia-automatisation",
+      "type": "enterprise"
+    },
+    {
+      "name": "Agregative Systems, prix affichés en page d'accueil, lus le 25 décembre 2026",
+      "url": "https://agregative-systems.fr/",
       "type": "enterprise"
     }
   ],
@@ -38,28 +73,28 @@
   },
   "faq_fr": [
     {
-      "q": "Qu'est-ce qu'un accompagnement IA ?",
-      "a": "Une aide extérieure à une entreprise qui veut utiliser l'IA : elle aide à décider (audit, conseil), à construire (sprint de cadrage, pilote), à former les équipes ou à faire évoluer ce qui tourne (régie, maintenance). Le mot recouvre plusieurs prestations qui ne livrent pas la même chose : demandez toujours le livrable."
+      "q": "Quelle différence entre conseil et accompagnement IA ?",
+      "a": "Le conseil s'arrête à une décision : quelles tâches, dans quel ordre, avec quelles règles. L'accompagnement continue jusqu'à ce que l'équipe s'en serve : essais, mise en service, formation, corrections. Bien des prestataires emploient un mot pour l'autre. Regardez ce qui est livré, et à quelle date."
     },
     {
-      "q": "Combien coûte un accompagnement IA en PME ?",
-      "a": "Cela dépend de la forme. Chez Waimia, les prix sont publics : audit gratuit, sprint de cadrage facultatif de 10 heures à {{prix.sprint}} € HT, pilote dès {{prix.pilote}} € HT, évolutions après la livraison à {{prix.horaire}} € HT de l'heure. Un autre prestataire annonce des forfaits PME « autour de quelques dizaines de milliers d'euros » pour un diagnostic plus un déploiement initial. Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette."
+      "q": "Combien de temps dure un accompagnement IA ?",
+      "a": "Un audit prend 30 à 45 minutes, une formation d'un à trois jours. Le Diag Data IA de Bpifrance étale huit jours d'expert sur trois mois au plus. Pour une construction, tout dépend de vos logiciels et de vos disponibilités : le délai est écrit dans votre devis."
     },
     {
-      "q": "Quelle différence entre conseil et accompagnement ?",
-      "a": "Le conseil s'arrête à la décision : état des lieux, feuille de route, règles d'usage. L'accompagnement va plus loin : pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis que vous validez. La mise en œuvre technique relève de l'intégration."
+      "q": "Un accompagnement à distance suffit-il ?",
+      "a": "Le plus souvent, oui. L'audit, les essais et la formation se font en visio, écran partagé. Venir sur place sert quand le travail ne se voit pas à l'écran : un atelier, un entrepôt, un comptoir. Chez nous, la journée est comprise à Bordeaux. Ailleurs, elle est facturée en plus, au prix écrit dans le devis."
     },
     {
-      "q": "Un accompagnement IA peut-il être financé ?",
-      "a": "En partie, selon votre situation. Bpifrance subventionne à 40 % un diagnostic de 8 jours d'expert agréé (Diag Data IA) : 6 000 € HT restent à votre charge sur un devis de 10 000 € HT, pour les PME et ETI indépendantes de 10 à 2 000 ETP qui réalisent au moins 1 000 000 € de chiffre d'affaires. Une formation peut être prise en charge par un OPCO. Le guide des aides détaille le reste."
+      "q": "Peut-on changer de prestataire en cours de route ?",
+      "a": "Oui, si chaque étape laisse quelque chose d'utilisable sans lui : un document après l'audit, du code documenté après la construction. Faites-le écrire au contrat. Chez Waimia, vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
     },
     {
-      "q": "Faut-il former les équipes ?",
-      "a": "Si elles doivent utiliser le système au quotidien, oui : un système que personne ne sait faire évoluer reste chez le prestataire. La formation est une prestation distincte de l'audit, décrite sur la page formations. Elle se construit sur vos propres processus, et une prise en charge est possible selon votre situation."
+      "q": "Quel accompagnement pour une TPE de moins de dix salariés ?",
+      "a": "Commencez par ce qui ne coûte rien : un audit gratuit, ou le conseiller numérique de votre chambre de commerce ou de métiers. En Nouvelle-Aquitaine, il peut suivre une TPE jusqu'à quatre jours sans rien à payer. Le Diag Data IA vous est fermé : il demande dix salariés."
     },
     {
-      "q": "Comment savoir quand arrêter ?",
-      "a": "Par une décision écrite à l'avance à chaque étape. Après l'audit : y a-t-il un chantier, et est-ce le moment ? Après le sprint : le prototype tient-il ? Après le pilote : le gain est-il réel, mesuré avant et après ? En régie et en maintenance, vous arrêtez quand vous voulez, sans engagement de durée."
+      "q": "Un accompagnement IA nous met-il en règle avec le RGPD et l'AI Act ?",
+      "a": "Pas à lui seul. Il aide à écrire la charte, à lister les données qui sortent et à préparer ce que demande l'AI Act, le règlement européen sur l'IA. La responsabilité reste celle de l'entreprise. Pour des données de santé ou un contrat délicat, voyez un juriste."
     }
   ],
   "faq_en": [
@@ -98,24 +133,24 @@
         "side": "right"
       },
       "background": "paper",
-      "kicker_fr": "§ Guide",
+      "kicker_fr": "Guide",
       "kicker_en": "§ Guide",
       "h1_fr": "<i class=\"acc\">Accompagnement IA</i> en PME : quelle forme choisir, et où s'arrêter",
       "h1_en": "<i class=\"acc\">AI support</i> for SMBs: which form to choose, and where to stop",
-      "lede_fr": "Un accompagnement IA est une aide extérieure pour décider (audit), construire (pilote, après un sprint de cadrage si besoin), former les équipes ou faire évoluer ce qui tourne (régie, maintenance). Je conseille de partir de ce qui vous manque, de commencer par la forme la plus courte et de fixer où vous vous arrêtez avant de signer.",
+      "lede_fr": "Un associé veut « faire de l'IA ». La comptable voudrait ne plus recopier les factures. Deux commerciaux se servent déjà de l'IA générative, sur leur compte personnel. Ces demandes n'appellent pas la même aide : voici laquelle prendre, à quel prix, et quand cesser de payer.",
       "lede_en": "AI support is outside help to decide (audit), build (pilot, after a scoping sprint if needed), train teams or evolve what is running (time-and-materials, maintenance). Choose according to what you lack, start with the shortest form, and set where you stop before signing. Sources checked on 16 October 2026.",
       "badges": [
         {
-          "label_fr": "Prix Waimia publics, page Tarifs",
-          "label_en": "Waimia prices are public, Pricing page"
+          "label_fr": "Audit : gratuit, 45 minutes en visio",
+          "label_en": "Audit : gratuit, 45 minutes en visio"
         },
         {
-          "label_fr": "Aides : voir le guide dédié",
-          "label_en": "Funding: see the dedicated guide"
+          "label_fr": "Formation : {{prix.formation.f1}} € HT les dix heures, huit personnes au plus",
+          "label_en": "Formation : {{prix.formation.f1}} € HT les dix heures, huit personnes au plus"
         },
         {
-          "label_fr": "Un livrable à chaque étape",
-          "label_en": "Sources checked on 16 October 2026"
+          "label_fr": "Construction d'un premier outil : dès {{prix.pilote}} € HT, sur devis",
+          "label_en": "Construction d'un premier outil : dès {{prix.pilote}} € HT, sur devis"
         }
       ],
       "cta_primary": {
@@ -125,9 +160,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir comment se passe l'audit",
+        "label_fr": "Comparer les quatre formes",
         "label_en": "See how the audit works",
-        "href": "/audit-ia-pme",
+        "href": "#formes",
         "variant": "ghost"
       }
     },
@@ -140,216 +175,157 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Quelle forme d'accompagnement IA choisir pour une PME ?",
+      "question_fr": "Quel accompagnement IA choisir pour une PME ?",
       "question_en": "Which form of AI support should an SMB choose?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Choisissez selon ce qui vous manque. Une décision à prendre : un audit, puis du conseil si besoin. Un système qui tourne : un pilote, après un sprint de cadrage si le périmètre reste flou. Une équipe capable de s'en servir : une formation. Un système à faire évoluer : une régie. Chez Waimia, l'audit de 45 minutes est gratuit, le sprint de 10 heures coûte {{prix.sprint}} € HT, le pilote démarre à {{prix.pilote}} € HT et une évolution après la livraison est facturée {{prix.horaire}} € HT de l'heure.",
+      "answer_fr": "Un accompagnement IA (intelligence artificielle) prend quatre formes : audit pour choisir la première tâche, conseil pour écrire la feuille de route, formation de l'équipe, construction d'un outil. Une PME commence par l'audit, souvent gratuit. Des aides publiques paient une partie du conseil et de la formation. Refusez un rapport qui ne nomme ni la première tâche, ni son prix.",
       "answer_en": "It depends on what you lack. A decision: an audit, then advice if needed. A working system: a pilot, after a scoping sprint if the scope is still unclear. A capable team: training. A system to evolve: time-and-materials. At Waimia, the 45-minute audit is free, the 10-hour sprint costs €{{prix.sprint.en}} excl. VAT, the pilot starts at €{{prix.pilote.en}} excl. VAT, and a change after delivery is billed at €{{prix.horaire}} excl. VAT an hour."
     },
     {
-      "type": "key-metric-grid",
-      "background": "paper",
-      "variant": "accent",
-      "columns": 4,
-      "eyebrow_fr": "§ Les repères",
-      "eyebrow_en": "§ Key figures",
-      "title_fr": "Quels repères retenir avant de demander un devis ?",
-      "title_en": "Which figures should you keep in mind before asking for a quote?",
-      "metrics": [
-        {
-          "value": "0 €",
-          "label_fr": "l'audit IA de 45 minutes, en visio : une cartographie écrite, un ou deux chantiers classés et un avis net sur la suite, que l'on travaille ensemble ou non.",
-          "label_en": "the 45-minute AI audit, by video: a written map, one or two ranked projects and a clear opinion on what next, whether or not we work together."
-        },
-        {
-          "value": "10 h",
-          "label_fr": "le sprint de cadrage, {{prix.sprint}} € HT à prix fixe : il livre un prototype testé, pas une mise en production.",
-          "label_en": "the scoping sprint, €{{prix.sprint.en}} excl. VAT at a fixed price: it delivers a tested prototype, not a go-live."
-        },
-        {
-          "value": "dès {{prix.pilote}} €",
-          "label_fr": "HT, le pilote : un premier système en production sur un périmètre réduit, avec une mesure avant et après.",
-          "label_en": "excl. VAT, the pilot: a first system in production on a reduced scope, with a before-and-after measurement."
-        },
-        {
-          "value": "{{prix.horaire}} €/h",
-          "label_fr": "HT pour les évolutions après la livraison, non dégressif, sur un temps estimé avec vous et validé avant exécution.",
-          "label_en": "excl. VAT for changes after delivery, not degressive, on a time estimated with you and validated before execution."
-        }
-      ]
-    },
-    {
       "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Les formes",
-      "kicker_en": "§ The forms",
-      "heading_fr": "Quelles formes d'accompagnement IA existe-t-il, et où s'arrêter ?",
-      "heading_en": "Which forms of AI support exist, and where should you stop?",
-      "caption_fr": "Barème et livrables tels que Waimia les publie (pages Tarifs, audit IA et consultant IA). Le mot « accompagnement » recouvre ces sept prestations, qui ne livrent pas la même chose : demandez toujours le livrable.",
-      "caption_en": "Prices and deliverables: Waimia's Pricing, AI audit and AI consultant pages, reread on 16 October 2026. The word \"support\" covers these seven services: always ask for the deliverable.",
+      "background": "paper",
+      "anchor": "formes",
+      "kicker_fr": "Les formes",
+      "kicker_en": "Les formes",
+      "heading_fr": "Quatre formes d'accompagnement IA, et où s'arrêter pour chacune",
+      "heading_en": "Quatre formes d'accompagnement IA, et où s'arrêter pour chacune",
+      "caption_fr": "Un prestataire peut en vendre plusieurs. Demandez alors un prix par forme, et le droit de vous arrêter entre deux.",
+      "caption_en": "Un prestataire peut en vendre plusieurs. Demandez alors un prix par forme, et le droit de vous arrêter entre deux.",
       "columns_fr": [
-        "Forme",
+        "La forme",
+        "À prendre si",
         "Ce que vous recevez",
-        "Quand la choisir",
         "Où vous arrêter"
       ],
       "columns_en": [
-        "Form",
-        "What you receive",
-        "When to choose it",
-        "Where to stop"
+        "La forme",
+        "À prendre si",
+        "Ce que vous recevez",
+        "Où vous arrêter"
       ],
       "rows_fr": [
         [
-          "Audit (gratuit, 45 minutes)",
-          "Une cartographie écrite envoyée par e-mail sous trois jours ouvrés et un ou deux chantiers classés, avec ce qui est écarté.",
-          "Vous avez plusieurs idées d'usage de l'IA et vous ne savez pas laquelle traiter en premier.",
-          "Si rien ne mérite d'être automatisé, ou si ce n'est pas le moment, l'audit le dit et s'arrête là."
+          "Audit",
+          "Vous avez dix idées et aucune priorité",
+          "Vos tâches triées par écrit, une ou deux à traiter d'abord",
+          "Tout de suite, s'il conclut que rien ne mérite un budget"
         ],
         [
-          "Conseil (consultant IA)",
-          "État des lieux par équipe, cas d'usage chiffrés, feuille de route de trois chantiers au plus, règles d'usage.",
-          "La question est une décision à défendre, sur plusieurs services.",
-          "Le conseil s'arrête à la décision : la construction est chiffrée à part."
-        ],
-        [
-          "Sprint de cadrage (10 heures)",
-          "Périmètre, données, outils à brancher, risques, et un prototype testé. Prix fixe : {{prix.sprint}} € HT.",
-          "Le périmètre n'est pas clair, ou vous voulez voir un prototype avant de financer la suite.",
-          "À la fin du sprint : le prototype tient ou non. Rien n'est mis en production."
-        ],
-        [
-          "Pilote",
-          "Un premier système en production sur un périmètre réduit, une mesure avant et après, puis le code et la documentation remis à vos équipes. Dès {{prix.pilote}} € HT.",
-          "Le prototype a fait ses preuves.",
-          "Après la mesure, avant de passer au chantier suivant."
-        ],
-        [
-          "Accompagnement dans la durée",
-          "Pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence. Au prix d'un devis que vous validez ; les évolutions sont à {{prix.horaire}} € HT de l'heure.",
-          "Plusieurs chantiers à tenir ensemble, avec des équipes à embarquer.",
-          "Quand vous le décidez : rien ne commence sans devis validé."
+          "Conseil",
+          "Plusieurs services sont concernés, et il faut convaincre",
+          "Trois chantiers au plus, chiffrés, avec les règles d'usage",
+          "Quand chaque chantier a un responsable et une date"
         ],
         [
           "Formation",
-          "Vos équipes formées à l'IA et à l'automatisation à partir de vos propres processus (page formations).",
-          "Les équipes doivent s'en servir et le faire évoluer. Elle ne fait pas partie de l'audit.",
-          "Quand le référent sait faire évoluer le système. Prise en charge possible selon votre situation."
+          "L'outil est choisi, l'équipe s'en sert peu ou mal",
+          "Des consignes prêtes pour vos tâches, et une personne référente",
+          "Quand le référent répond aux questions sans rappeler le formateur"
         ],
         [
-          "Maintenance",
-          "Un forfait mensuel pour garder en état de marche un système en production (trois paliers sur la page Tarifs).",
-          "Un système tourne et doit être surveillé.",
-          "Sans engagement de durée : vous arrêtez quand vous voulez."
+          "Construction",
+          "Une tâche connue revient chaque semaine",
+          "Un outil branché à vos logiciels, sa documentation et son code",
+          "Après la mesure, si le temps gagné n'y est pas"
         ]
       ],
       "rows_en": [
         [
-          "Audit (free, 45 minutes)",
-          "A written map sent by email within three business days and one or two ranked projects, with what is set aside.",
-          "You have several ideas for using AI and do not know which to handle first.",
-          "If nothing deserves automating, or it is not the right time, the audit says so and stops there."
+          "Audit",
+          "Vous avez dix idées et aucune priorité",
+          "Vos tâches triées par écrit, une ou deux à traiter d'abord",
+          "Tout de suite, s'il conclut que rien ne mérite un budget"
         ],
         [
-          "Advice (AI consultant)",
-          "A snapshot by team, costed use cases, a roadmap of three projects at most, usage rules.",
-          "The question is a decision to defend, across several departments.",
-          "Advice stops at the decision: the build is quoted separately."
+          "Conseil",
+          "Plusieurs services sont concernés, et il faut convaincre",
+          "Trois chantiers au plus, chiffrés, avec les règles d'usage",
+          "Quand chaque chantier a un responsable et une date"
         ],
         [
-          "Scoping sprint (10 hours)",
-          "Scope, data, tools to connect, risks, and a tested prototype. Fixed price: €{{prix.sprint.en}} excl. VAT.",
-          "The scope is unclear, or you want to see a prototype before funding what follows.",
-          "At the end of the sprint: the prototype holds or it does not. Nothing goes live."
+          "Formation",
+          "L'outil est choisi, l'équipe s'en sert peu ou mal",
+          "Des consignes prêtes pour vos tâches, et une personne référente",
+          "Quand le référent répond aux questions sans rappeler le formateur"
         ],
         [
-          "Pilot",
-          "A first system in production on a reduced scope, a before-and-after measurement, then the code and documentation handed to your teams. From €{{prix.pilote.en}} excl. VAT.",
-          "The prototype has proved itself.",
-          "After the measurement, before moving on to the next project."
-        ],
-        [
-          "Ongoing support",
-          "Steering of the chosen projects with regular committees, change management, upskilling. At the price on a quote you approve; changes are at €{{prix.horaire}} excl. VAT an hour.",
-          "Several projects to hold together, with teams to bring on board.",
-          "Whenever you decide: nothing starts without an approved quote."
-        ],
-        [
-          "Training",
-          "Your teams trained in AI and automation on your own processes (training page).",
-          "Teams must use it and evolve it. It is not part of the audit.",
-          "When the lead person can evolve the system. Funding may be available depending on your situation."
-        ],
-        [
-          "Maintenance",
-          "A monthly fee to keep a system in production in working order (three tiers on the Pricing page).",
-          "A system is running and must be watched.",
-          "No commitment period: you stop whenever you want."
+          "Construction",
+          "Une tâche connue revient chaque semaine",
+          "Un outil branché à vos logiciels, sa documentation et son code",
+          "Après la mesure, si le temps gagné n'y est pas"
         ]
       ]
     },
     {
       "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"comprend\">Audit, conseil, formation, construction : que comprend chacun ?</h2>\n<p>Le même mot sert à vendre une étude, deux jours en salle ou un agent branché sur votre boîte e-mail. Voici ce qu'il faut trouver dans chaque devis.</p>\n<h3>L'audit trie vos tâches</h3>\n<p>Il part de votre semaine : qui fait quoi, combien de fois, en combien de temps. Un audit sérieux écarte autant d'idées qu'il en retient, et il l'écrit. Méfiez-vous de celui qui se termine toujours par un devis. Le nôtre est gratuit, et <a href=\"/audit-ia-pme\">le document que vous en gardez</a> peut servir chez un concurrent.</p>\n<h3>Le conseil décide de l'ordre et des règles</h3>\n<p>Des entretiens avec ceux qui font le travail, la liste des données qui sortiront de chez vous, une charte que l'équipe peut lire. Le conseil s'arrête à la décision. Demandez donc, avant de signer, qui construira et combien cela coûtera. La page <a href=\"/services/consultant-ia-claude\">consultant IA pour PME</a> énumère les six documents à exiger, chez nous ou ailleurs.</p>\n<h3>La formation met l'équipe au travail</h3>\n<p>Elle se fait sur vos dossiers, avec l'outil que vous avez déjà choisi : former dix personnes à un assistant qui n'est pas ouvert, c'est devoir recommencer. Nommez un référent par service, puis écrivez qui apprend quoi. Notre <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, gratuit, donne la trame, avec un relevé à 30 et à 90 jours. Les programmes et les dates se règlent sur la page <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a>.</p>\n<h3>La construction relie un outil à vos logiciels</h3>\n<p>Un agent prépare les réponses aux e-mails. Une automatisation reporte les commandes dans l'ERP, le logiciel qui réunit ventes, stocks et comptabilité. Le devis compte les essais sur vos données, la mise en service et la formation du référent ; il dit aussi qui répare le jour où un logiciel change.</p>\n<p>Le périmètre reste flou ? Un cadrage sert à essayer avant de chiffrer. Chez Waimia il est facultatif : {{prix.sprint}} € HT pour dix heures, déduits du projet signé sous 30 jours.</p>",
+      "html_en": "<h2 id=\"comprend\">Audit, conseil, formation, construction : que comprend chacun ?</h2>\n<p>Le même mot sert à vendre une étude, deux jours en salle ou un agent branché sur votre boîte e-mail. Voici ce qu'il faut trouver dans chaque devis.</p>\n<h3>L'audit trie vos tâches</h3>\n<p>Il part de votre semaine : qui fait quoi, combien de fois, en combien de temps. Un audit sérieux écarte autant d'idées qu'il en retient, et il l'écrit. Méfiez-vous de celui qui se termine toujours par un devis. Le nôtre est gratuit, et <a href=\"/audit-ia-pme\">le document que vous en gardez</a> peut servir chez un concurrent.</p>\n<h3>Le conseil décide de l'ordre et des règles</h3>\n<p>Des entretiens avec ceux qui font le travail, la liste des données qui sortiront de chez vous, une charte que l'équipe peut lire. Le conseil s'arrête à la décision. Demandez donc, avant de signer, qui construira et combien cela coûtera. La page <a href=\"/services/consultant-ia-claude\">consultant IA pour PME</a> énumère les six documents à exiger, chez nous ou ailleurs.</p>\n<h3>La formation met l'équipe au travail</h3>\n<p>Elle se fait sur vos dossiers, avec l'outil que vous avez déjà choisi : former dix personnes à un assistant qui n'est pas ouvert, c'est devoir recommencer. Nommez un référent par service, puis écrivez qui apprend quoi. Notre <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, gratuit, donne la trame, avec un relevé à 30 et à 90 jours. Les programmes et les dates se règlent sur la page <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a>.</p>\n<h3>La construction relie un outil à vos logiciels</h3>\n<p>Un agent prépare les réponses aux e-mails. Une automatisation reporte les commandes dans l'ERP, le logiciel qui réunit ventes, stocks et comptabilité. Le devis compte les essais sur vos données, la mise en service et la formation du référent ; il dit aussi qui répare le jour où un logiciel change.</p>\n<p>Le périmètre reste flou ? Un cadrage sert à essayer avant de chiffrer. Chez Waimia il est facultatif : {{prix.sprint}} € HT pour dix heures, déduits du projet signé sous 30 jours.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Comment choisir la forme qui vous convient ?</h2>\n<p>Commencez par la question de fond : qu'achetez-vous ? Il n'existe que trois achats, une décision, un système qui tourne ou une équipe capable, et chacun appelle un accompagnement différent. Écrivez votre besoin en une phrase avant de téléphoner à qui que ce soit. Si vous n'y arrivez pas, c'est le signe que vous avez besoin du premier : une décision.</p>\n<p>Quand cette décision touche plusieurs services et doit se défendre devant une direction ou des associés, c'est le travail du <a href=\"/services/consultant-ia-claude\">consultant IA indépendant</a> : un état des lieux, des cas d'usage chiffrés et une feuille de route de trois chantiers au plus, avant de construire quoi que ce soit. Si vous hésitez entre recruter et sous-traiter, la même page dit quand un poste interne se justifie, et ce qui doit rester chez vous à la fin de la mission.</p>\n<p>Vous achetez un système qui tourne ? Partez de ce qui coince, pas de l'outil : <a href=\"/services\">nos services</a> sont rangés ainsi, chacun avec son prix de départ.</p>\n<p>Le choix du prestataire est un autre sujet, avec une grille de dix critères dont trois éliminatoires : <a href=\"/ressources/guides/choisir-agence-ia-pme\">choisir une agence IA en PME</a>. Le budget se détaille dans <a href=\"/ressources/guides/cout-projet-ia-pme\">le coût d'un projet IA</a>.</p>",
-      "html_en": "<h2>How do you choose the form that suits you?</h2>\n<p>Start with the underlying question: what are you buying? There are only three purchases: a decision, a working system, a capable team. They do not call for the same support. Write your need in one sentence before calling anyone. If you cannot, that is the sign you need the first one, a decision.</p>\n<p>This guide deals with choosing the form. Choosing the provider, with a grid of ten criteria of which three are eliminatory, is in <a href=\"/ressources/guides/choisir-agence-ia-pme\">choosing an AI agency for an SMB</a>. The budget detail is in <a href=\"/ressources/guides/cout-projet-ia-pme\">the cost of an AI project</a>.</p>"
+      "html_fr": "<h2 id=\"prix\">Combien coûte un accompagnement IA ? Les prix affichés, forme par forme</h2>\n<p>Des agences et des indépendants publient leurs prix. Les voici en décembre 2026, à côté des nôtres.</p>\n<table><thead><tr><th>Forme</th><th>Chez Waimia</th><th>Ailleurs</th></tr></thead><tbody>\n<tr><td>Audit</td><td>Gratuit, 45 minutes</td><td>De gratuit, pour un échange de 30 minutes, à 3 000 € HT par métier audité (<a href=\"https://www.mister-ia.com/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Mister IA</a>)</td></tr>\n<tr><td>Conseil</td><td>Sur devis, après l'audit</td><td>580 € la journée, en médiane, chez les indépendants (<a href=\"https://barometre.freeland.com/tjm/consultant-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Freeland</a>, 154 profils, octobre 2026)</td></tr>\n<tr><td>Formation</td><td>{{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, huit personnes au plus</td><td>1 500 € HT la journée par groupe (<a href=\"https://ia4ops.com/faq\" rel=\"noopener noreferrer\" target=\"_blank\">IA4OPS</a>), 1 800 € HT (Mister IA)</td></tr>\n<tr><td>Construction</td><td>Dès {{prix.pilote}} € HT, sur devis</td><td>Dès 2 000 € par agent (<a href=\"https://cov-360.com/service-ia-automatisation\" rel=\"noopener noreferrer\" target=\"_blank\">COV 360</a>), ou 200 € HT par mois et par automatisation (<a href=\"https://agregative-systems.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Agregative Systems</a>)</td></tr>\n</tbody></table>\n<p>Ces montants ne se comparent pas ligne à ligne. Demandez combien d'heures ils couvrent, ce que vous aurez en main à la fin, et ce que coûtera l'année suivante. Un outil en service s'entretient : dès {{prix.maintenance.p1}} € HT par mois chez nous, sans engagement de durée. Le reste de la grille est sur la page <a href=\"/tarifs\">Tarifs</a>.</p>\n<p>Vous hésitez déjà entre deux prestataires ? Lisez plutôt <a href=\"/ressources/guides/choisir-agence-ia-pme\">quelle agence IA choisir pour une PME</a> : huit agences y sont comparées, et je dis quand ne pas prendre la nôtre.</p>",
+      "html_en": "<h2 id=\"prix\">Combien coûte un accompagnement IA ? Les prix affichés, forme par forme</h2>\n<p>Des agences et des indépendants publient leurs prix. Les voici en décembre 2026, à côté des nôtres.</p>\n<table><thead><tr><th>Forme</th><th>Chez Waimia</th><th>Ailleurs</th></tr></thead><tbody>\n<tr><td>Audit</td><td>Gratuit, 45 minutes</td><td>De gratuit, pour un échange de 30 minutes, à 3 000 € HT par métier audité (<a href=\"https://www.mister-ia.com/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Mister IA</a>)</td></tr>\n<tr><td>Conseil</td><td>Sur devis, après l'audit</td><td>580 € la journée, en médiane, chez les indépendants (<a href=\"https://barometre.freeland.com/tjm/consultant-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Freeland</a>, 154 profils, octobre 2026)</td></tr>\n<tr><td>Formation</td><td>{{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, huit personnes au plus</td><td>1 500 € HT la journée par groupe (<a href=\"https://ia4ops.com/faq\" rel=\"noopener noreferrer\" target=\"_blank\">IA4OPS</a>), 1 800 € HT (Mister IA)</td></tr>\n<tr><td>Construction</td><td>Dès {{prix.pilote}} € HT, sur devis</td><td>Dès 2 000 € par agent (<a href=\"https://cov-360.com/service-ia-automatisation\" rel=\"noopener noreferrer\" target=\"_blank\">COV 360</a>), ou 200 € HT par mois et par automatisation (<a href=\"https://agregative-systems.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Agregative Systems</a>)</td></tr>\n</tbody></table>\n<p>Ces montants ne se comparent pas ligne à ligne. Demandez combien d'heures ils couvrent, ce que vous aurez en main à la fin, et ce que coûtera l'année suivante. Un outil en service s'entretient : dès {{prix.maintenance.p1}} € HT par mois chez nous, sans engagement de durée. Le reste de la grille est sur la page <a href=\"/tarifs\">Tarifs</a>.</p>\n<p>Vous hésitez déjà entre deux prestataires ? Lisez plutôt <a href=\"/ressources/guides/choisir-agence-ia-pme\">quelle agence IA choisir pour une PME</a> : huit agences y sont comparées, et je dis quand ne pas prendre la nôtre.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"aides\">Quelles aides paient une partie de la facture ?</h2>\n<p>L'argent public va surtout au diagnostic, au conseil et à la formation.</p>\n<ul>\n<li><strong>Le diagnostic court.</strong> L'Opco EP est l'un des OPCO, ces organismes de branche qui financent la formation. Il suit les entreprises de proximité et leur propose, dans plusieurs régions, un accompagnement sur l'IA. En <a href=\"https://www.opcoep.fr/ressources/centre-ressources/fiche/actions-regionales/fiche-intelligence-artificielle-dans-les-tpme-na-opcoep.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Nouvelle-Aquitaine</a>, il dure 14 heures et ne coûte rien sous 50 salariés ; de 50 à 249, l'entreprise en paie la moitié.</li>\n<li><strong>Le conseil.</strong> Le <a href=\"https://www.bpifrance.fr/catalogue-offres/diag-data-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Diag Data IA</a> de Bpifrance paie 40 % d'un devis de 10 000 € HT, pour huit jours d'expert. Il faut au moins dix salariés et un million d'euros de chiffre d'affaires.</li>\n<li><strong>La formation.</strong> L'OPCO de votre branche peut en prendre une part, si le formateur passe par un organisme certifié Qualiopi.</li>\n</ul>\n<p>La construction est la moins aidée : quelques subventions locales, et des prêts qui se remboursent. Un détail à prévoir avec le Diag Data IA : l'expert vient d'une liste agréée par Bpifrance, celui qui construira ensuite peut être un autre. Mon guide des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et subventions IA</a> dit ce qui est ouvert, Région par Région, et le temps que cela prend.</p>",
+      "html_en": "<h2 id=\"aides\">Quelles aides paient une partie de la facture ?</h2>\n<p>L'argent public va surtout au diagnostic, au conseil et à la formation.</p>\n<ul>\n<li><strong>Le diagnostic court.</strong> L'Opco EP est l'un des OPCO, ces organismes de branche qui financent la formation. Il suit les entreprises de proximité et leur propose, dans plusieurs régions, un accompagnement sur l'IA. En <a href=\"https://www.opcoep.fr/ressources/centre-ressources/fiche/actions-regionales/fiche-intelligence-artificielle-dans-les-tpme-na-opcoep.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Nouvelle-Aquitaine</a>, il dure 14 heures et ne coûte rien sous 50 salariés ; de 50 à 249, l'entreprise en paie la moitié.</li>\n<li><strong>Le conseil.</strong> Le <a href=\"https://www.bpifrance.fr/catalogue-offres/diag-data-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Diag Data IA</a> de Bpifrance paie 40 % d'un devis de 10 000 € HT, pour huit jours d'expert. Il faut au moins dix salariés et un million d'euros de chiffre d'affaires.</li>\n<li><strong>La formation.</strong> L'OPCO de votre branche peut en prendre une part, si le formateur passe par un organisme certifié Qualiopi.</li>\n</ul>\n<p>La construction est la moins aidée : quelques subventions locales, et des prêts qui se remboursent. Un détail à prévoir avec le Diag Data IA : l'expert vient d'une liste agréée par Bpifrance, celui qui construira ensuite peut être un autre. Mon guide des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et subventions IA</a> dit ce qui est ouvert, Région par Région, et le temps que cela prend.</p>"
     },
     {
       "type": "decision-list",
-      "background": "paper-2",
-      "kicker_fr": "§ Les critères",
+      "background": "paper",
+      "kicker_fr": "Le choix",
       "kicker_en": "§ The criteria",
-      "heading_fr": "Six questions pour choisir la forme d'accompagnement",
+      "heading_fr": "Comment choisir ? Cinq questions, dans cet ordre",
       "heading_en": "Six questions to choose the form of support",
       "items": [
         {
-          "label_fr": "Que vous manque-t-il : une décision, un système qui tourne ou une équipe capable ? Une seule réponse.",
-          "label_en": "What are you missing: a decision, a working system or a capable team? One answer only."
+          "label_fr": "Savez-vous nommer la première tâche à confier à l'IA ? Sinon, prenez un audit et rien d'autre.",
+          "label_en": "Savez-vous nommer la première tâche à confier à l'IA ? Sinon, prenez un audit et rien d'autre."
         },
         {
-          "label_fr": "Y a-t-il un outil à connecter et des données clients ? Si oui, comptez un sprint puis un pilote. Sinon, un audit ou une formation peut suffire.",
-          "label_en": "Is there a tool to connect and customer data? If so, count on a sprint then a pilot. If not, an audit or training may be enough."
+          "label_fr": "Un logiciel du commerce fait-il déjà cette tâche ? Achetez-le, et formez l'équipe dessus.",
+          "label_en": "Un logiciel du commerce fait-il déjà cette tâche ? Achetez-le, et formez l'équipe dessus."
         },
         {
-          "label_fr": "Qui sera le référent chez vous, pour chaque chantier ? Sans responsable ni date, une feuille de route reste dans un tiroir.",
-          "label_en": "Who will be the lead person on your side, for each project? Without an owner or a date, a roadmap stays in a drawer."
+          "label_fr": "Faut-il relier plusieurs logiciels, ou lire des dossiers clients ? C'est une construction : demandez un devis, avec des essais sur vos données.",
+          "label_en": "Faut-il relier plusieurs logiciels, ou lire des dossiers clients ? C'est une construction : demandez un devis, avec des essais sur vos données."
         },
         {
-          "label_fr": "Combien de chantiers ? Trois au plus, les autres écartés par écrit avec leur raison.",
-          "label_en": "How many projects? Three at most, the others set aside in writing with the reason."
+          "label_fr": "Plusieurs services se disputent-ils la priorité ? Payez un conseil, qui tranche et l'écrit.",
+          "label_en": "Plusieurs services se disputent-ils la priorité ? Payez un conseil, qui tranche et l'écrit."
         },
         {
-          "label_fr": "Le livrable est-il utilisable sans le prestataire ? La cartographie de l'audit est écrite pour être confiée à votre équipe ou à un autre prestataire.",
-          "label_en": "Can the deliverable be used without the provider? The audit's map is written to be handed to your team or to another provider."
-        },
-        {
-          "label_fr": "Que coûte le premier pas, et que livre-t-il ? Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette.",
-          "label_en": "What does the first step cost, and what does it deliver? Compare the number of hours, the deliverable and the cap, not the label."
+          "label_fr": "Qui, chez vous, y passera deux heures par semaine ? Sans ce nom, reportez. Aucun prestataire ne remplace un référent.",
+          "label_en": "Qui, chez vous, y passera deux heures par semaine ? Sans ce nom, reportez. Aucun prestataire ne remplace un référent."
         }
       ]
     },
     {
       "type": "tech-when-dual",
-      "background": "paper",
-      "kicker_fr": "§ Qui fait quoi",
+      "background": "paper-2",
+      "kicker_fr": "Les rôles",
       "kicker_en": "§ Who does what",
-      "title_fr": "Que confier à un prestataire, et que garder chez vous ?",
+      "title_fr": "Que confier au prestataire, et que garder chez vous ?",
       "title_en": "What should you hand to a provider, and what should you keep in-house?",
-      "aside_fr": "Quelle que soit la forme choisie, la propriété ne se sous-traite pas : règles et procédures écrites restent chez vous, et le code, les comptes et les accès doivent pouvoir passer à votre nom quand vous le demandez.",
+      "aside_fr": "Les comptes peuvent rester chez le prestataire. Vérifiez seulement que le code, les accès et les documents passent à votre nom le jour où vous le demandez.",
       "aside_en": "Whatever form you choose, ownership is not outsourced: rules and written procedures stay with you, and the code, the accounts and the access must be transferable to your name whenever you ask.",
-      "use_title_fr": "À confier à un prestataire",
+      "use_title_fr": "À confier",
       "use_title_en": "To hand to a provider",
       "use_items_fr": [
-        "Le cadrage : périmètre, données, outils à brancher, risques",
-        "Les connecteurs vers vos logiciels et le premier agent ou la première automatisation",
-        "La documentation, et le code remis à vos équipes à la fin",
-        "Un travail ponctuel qu'une équipe interne mettrait longtemps à apprendre pour ne s'en servir qu'une fois"
+        "Le repérage des tâches et l'estimation du temps à gagner",
+        "Les liens entre vos logiciels, et les essais sur vos vrais dossiers",
+        "La documentation, écrite pour quelqu'un qui n'était pas là",
+        "Ce que votre équipe mettrait des mois à apprendre pour s'en servir une fois"
       ],
       "use_items_en": [
         "Scoping: scope, data, tools to connect, risks",
@@ -357,13 +333,13 @@
         "Documentation, and the code handed to your teams at the end",
         "One-off work that an in-house team would take long to learn only to use it once"
       ],
-      "avoid_title_fr": "À garder chez vous",
+      "avoid_title_fr": "À garder",
       "avoid_title_en": "To keep in-house",
       "avoid_items_fr": [
-        "Les règles écrites, et le droit de reprendre les comptes et les accès",
-        "Un référent par chantier, qui apprend à faire évoluer le système",
-        "La relecture des résultats : ce qui change tous les jours et touche vos données",
-        "La décision de passer à l'étape suivante, prise sur une mesure"
+        "Les règles : qui a le droit de faire quoi, avec quelles données",
+        "Un référent par outil, pris parmi ceux qui font le travail",
+        "La relecture de ce qui part chez un client",
+        "La décision de continuer, prise sur un chiffre relevé avant et après"
       ],
       "avoid_items_en": [
         "Written rules, and the right to take over the accounts and the access",
@@ -373,159 +349,93 @@
       ]
     },
     {
-      "type": "process-steps",
-      "background": "paper-2",
-      "kicker_fr": "§ Le parcours",
-      "kicker_en": "§ The path",
-      "h2_fr": "Comment se déroule un parcours, étape par étape ?",
-      "h2_en": "How does a path unfold, step by step?",
-      "intro_fr": "La méthode est publiée sur la page de l'audit : un audit, puis, si un chantier se dégage, un devis, un pilote en production sur un périmètre réduit, une mesure avant et après, et le transfert du code et de la documentation. La formation se place là où vos équipes en ont besoin. À chaque étape, une décision.",
-      "intro_en": "Method published on the audit page: audit, then, if a project emerges, a quote, a pilot put into production on a reduced scope, a before-and-after measurement, and the handover of code and documentation. Training goes where your teams need it. At each stage, a decision.",
-      "steps": [
-        {
-          "title_fr": "Audit de 45 minutes",
-          "title_en": "45-minute audit",
-          "body_fr": "Contexte et outils (10 minutes), deux ou trois process déroulés tâche par tâche (20 minutes), le tri (10 minutes), le premier chantier et la suite (5 minutes).",
-          "body_en": "Context and tools (10 minutes), two or three processes walked through task by task (20 minutes), the sorting (10 minutes), the first project and what next (5 minutes).",
-          "meta_fr": "Décision : y a-t-il un chantier, et est-ce le moment ?",
-          "meta_en": "Decision: is there a project, and is it the right time?"
-        },
-        {
-          "title_fr": "Cadrage facultatif : sprint de 10 heures",
-          "title_en": "Optional scoping: 10-hour sprint",
-          "body_fr": "Périmètre, données, outils à brancher, risques, et un prototype testé. Prix fixe de {{prix.sprint}} € HT. Rien n'est mis en production.",
-          "body_en": "Scope, data, tools to connect, risks, and a tested prototype. Fixed price of €{{prix.sprint.en}} excl. VAT. Nothing goes live.",
-          "meta_fr": "Décision : le prototype tient-il ?",
-          "meta_en": "Decision: does the prototype hold?"
-        },
-        {
-          "title_fr": "Pilote en production",
-          "title_en": "Pilot in production",
-          "body_fr": "Un premier système en production sur un périmètre réduit, branché à vos outils, avec une mesure avant et après. Dès {{prix.pilote}} € HT.",
-          "body_en": "A first system in production on a reduced scope, connected to your tools, with a before-and-after measurement. From €{{prix.pilote.en}} excl. VAT.",
-          "meta_fr": "Décision : le gain est-il réel ?",
-          "meta_en": "Decision: is the gain real?"
-        },
-        {
-          "title_fr": "Transfert",
-          "title_en": "Handover",
-          "body_fr": "Le code et la documentation remis à vos équipes, un référent qui apprend à faire évoluer le système.",
-          "body_en": "The code and documentation handed to your teams, a lead person who learns to evolve the system.",
-          "meta_fr": "Décision : qui fait évoluer, vous ou nous ?",
-          "meta_en": "Decision: who evolves it, you or us?"
-        },
-        {
-          "title_fr": "Régie ou maintenance, si vous le voulez",
-          "title_en": "Time-and-materials or maintenance, if you want it",
-          "body_fr": "Des évolutions estimées avec vous et validées avant exécution, à {{prix.horaire}} € HT de l'heure, ou un forfait mensuel de maintenance. Sans engagement de durée.",
-          "body_en": "Changes estimated with you and validated before execution, at €{{prix.horaire}} excl. VAT an hour, or a monthly maintenance fee. No commitment period.",
-          "meta_fr": "Décision : on continue ce mois-ci ?",
-          "meta_en": "Decision: do we continue this month?"
-        }
-      ]
-    },
-    {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Quand vaut-il mieux ne pas se faire accompagner ?</h2>\n<p>Je déconseille l'accompagnement dans trois cas. Faire seul, ou attendre, coûte alors moins cher.</p>\n<ul>\n<li><strong>Le besoin est simple.</strong> Moins de dix personnes, de la rédaction et de la synthèse, aucune donnée sensible, aucun connecteur métier : le <a href=\"/ressources/guides/claude-pme\">guide Claude en PME</a> et sa checklist des 90 jours suffisent. Pour voir ce que l'IA apporte déjà sans aide extérieure, le <a href=\"/blog/ia-pme-guide-complet-2026\">guide complet de l'IA pour PME en 2026</a> donne six chantiers et leurs outils. Des calculs, des grilles et des modèles à remplir vous attendent aussi parmi nos <a href=\"/ressources/outils\">outils gratuits</a>.</li>\n<li>Rien n'est encore répétitif. Sous cinq personnes, sans tâche qui revienne, il n'y a pas assez de volume pour qu'une automatisation se justifie.</li>\n<li>Le cahier des charges est déjà écrit. Envoyez-le directement : vous gagnez une étape.</li>\n</ul>\n<p>L'audit n'est ni un audit de conformité RGPD ou AI Act, ni un audit de sécurité : pour la conformité, voyez <a href=\"/conformite-ia\">IA conforme en PME</a>. Et pour comparer les trois voies (faire seul, se faire accompagner, faire faire), le guide Claude en PME les détaille.</p>",
-      "html_en": "<h2>When is it better not to get support?</h2>\n<p>Three cases where the best move is to do it alone or wait:</p>\n<ul>\n<li><strong>The need is simple.</strong> Fewer than ten people, writing and summarising, no sensitive data, no business connector: the <a href=\"/ressources/guides/claude-pme\">Claude for SMBs guide</a> and the 90-day checklist are enough.</li>\n<li><strong>Nothing is repetitive yet.</strong> Under five people, with no recurring task, there is not enough volume to justify automation.</li>\n<li><strong>The specification is already written.</strong> Send it directly: it saves a step.</li>\n</ul>\n<p>The audit is also not a GDPR or AI Act compliance audit, nor a security audit. To compare the routes (do it alone, get support, have it done), the Claude for SMBs guide details them.</p>"
+      "html_fr": "<h2 id=\"arreter\">Où s'arrêter ? Quand votre équipe se passe du prestataire</h2>\n<p>Écrivez la sortie avant de signer. Une question par étape suffit. Après l'audit, une tâche mérite-t-elle un budget ? Après les essais, l'outil tient-il sur vos vrais dossiers ? Un mois après la mise en service, combien d'heures avez-vous reprises ? Si la réponse déçoit, vous vous arrêtez là.</p>\n<p>Faites aussi écrire ce que vous devrez ce jour-là. Chez nous, la moitié se paie à la commande et l'autre à la livraison : un projet arrêté en route ne vous coûte que la première.</p>\n<p>Le bon signe est facile à voir, l'équipe n'appelle plus. Createca, un centre d'art-thérapie et organisme de formation de Bordeaux, a reçu son nouveau site en octobre 2026, avec un agent IA pour le tenir à jour. L'équipe lui demande en français de changer un tarif ou d'annoncer une session. Il modifie la page, résume ce qu'il a fait, attend l'accord, puis publie. Aucun logiciel d'administration à apprendre, mais une habitude à garder : relire avant de dire oui. <a href=\"/cas-clients/createca\">L'étude de cas de Createca</a> montre les cinq consignes livrées.</p>",
+      "html_en": "<h2 id=\"arreter\">Où s'arrêter ? Quand votre équipe se passe du prestataire</h2>\n<p>Écrivez la sortie avant de signer. Une question par étape suffit. Après l'audit, une tâche mérite-t-elle un budget ? Après les essais, l'outil tient-il sur vos vrais dossiers ? Un mois après la mise en service, combien d'heures avez-vous reprises ? Si la réponse déçoit, vous vous arrêtez là.</p>\n<p>Faites aussi écrire ce que vous devrez ce jour-là. Chez nous, la moitié se paie à la commande et l'autre à la livraison : un projet arrêté en route ne vous coûte que la première.</p>\n<p>Le bon signe est facile à voir, l'équipe n'appelle plus. Createca, un centre d'art-thérapie et organisme de formation de Bordeaux, a reçu son nouveau site en octobre 2026, avec un agent IA pour le tenir à jour. L'équipe lui demande en français de changer un tarif ou d'annoncer une session. Il modifie la page, résume ce qu'il a fait, attend l'accord, puis publie. Aucun logiciel d'administration à apprendre, mais une habitude à garder : relire avant de dire oui. <a href=\"/cas-clients/createca\">L'étude de cas de Createca</a> montre les cinq consignes livrées.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Quelles aides, et que penser des fourchettes de prix ?</h2>\n<p>Les prix de Waimia sont publics, sur la page <a href=\"/tarifs\">Tarifs</a>. Pour les aides, le guide <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et financements d'un projet IA</a> fait le tour de ce qui existe. La plus proche d'un accompagnement est le Diag Data IA de Bpifrance : 8 jours d'intervention d'un expert en data science et IA agréé par Bpifrance, répartis sur 3 mois au plus, pour un état des lieux, des cas d'usage priorisés et une feuille de route.</p>\n<p>Le devis est plafonné à 10 000 € HT et subventionné à 40 % : il vous reste 6 000 € HT. <a href=\"https://www.bpifrance.fr/catalogue-offres/diag-data-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance</a> demande une PME ou une ETI indépendante de 10 à 2 000 ETP, au moins 1 000 000 € de chiffre d'affaires sur un bilan de 12 mois et plus d'un an d'existence. Avant de signer, regardez aussi le <a href=\"/ressources/guides/aides-financement-projet-ia\">diagnostic IA financé par votre Région</a>, gratuit en Normandie. Retenez un point : l'expert est choisi parmi les experts agréés, ce n'est pas forcément le prestataire qui construira ensuite. Une formation, elle, peut se financer par un OPCO (voir le <a href=\"/ressources/guides/financement-formation-ia-opco\">guide OPCO</a>).</p>\n<p>Un prestataire bien classé sur cette requête <a href=\"https://kayro.ai/accompagnement-ia\" rel=\"noopener noreferrer\" target=\"_blank\">écrit</a> que les forfaits PME démarrent « généralement autour de quelques dizaines de milliers d'euros » pour un diagnostic et un déploiement initial. C'est une annonce commerciale, pas un barème. Ce qui décide du prix, c'est votre périmètre : combien d'heures, quel livrable, quel plafond.</p>",
-      "html_en": "<h2>Which aid exists, and what to make of price ranges?</h2>\n<p>Waimia's prices are public on the <a href=\"/tarifs\">Pricing</a> page. For aid, the <a href=\"/ressources/guides/aides-financement-projet-ia\">aid and funding for an AI project</a> guide details what exists. The closest to support is Bpifrance's Diag Data IA, which the organisation's page describes as follows: 8 days of work by a data science and AI expert approved by Bpifrance, spread over 3 months at most, for a snapshot, prioritised use cases and a roadmap.</p>\n<p>The quote is capped at 10,000 euros excl. VAT, with a 40% subsidy: 6,000 euros excl. VAT left to you. Conditions read on the page: an independent SME or mid-cap of 10 to 2,000 FTEs, at least 1,000,000 euros in revenue over a 12-month balance sheet, more than one year of existence.</p>\n<p>Before signing, also check the <a href=\"/ressources/guides/aides-financement-projet-ia\">AI diagnostic funded by your region</a>, free in Normandy. The expert is chosen among approved experts: not necessarily the provider who will build afterwards. Training, for its part, can be funded by an OPCO: see the <a href=\"/ressources/guides/financement-formation-ia-opco\">OPCO guide</a>.</p>\n<p>A provider well ranked on this query writes that, for an SMB, packages \"generally start around a few tens of thousands of euros\" for a diagnostic and an initial rollout (page read on 16 October 2026). This is neither a verified price nor a standard. What matters is your scope: how many hours, what deliverable, what cap.</p>"
-    },
-    {
-      "type": "cta-final",
-      "background": "ink",
-      "h2_fr": "Où en est votre entreprise avec l'IA ?",
-      "h2_en": "Where does your company stand with AI?",
-      "body_fr": "Le diagnostic de maturité prend quelques minutes et donne un niveau et une première piste. Le résultat s'affiche tout de suite ; vous pouvez aussi le recevoir par e-mail.",
-      "body_en": "The maturity assessment takes a few minutes and gives a level and a first step. The result shows straight away; you can also receive it by email.",
-      "cta_primary": {
-        "label_fr": "Faire le diagnostic",
-        "label_en": "Take the assessment",
-        "href": "/ressources/diagnostics/maturite-ia",
-        "variant": "primary"
-      }
+      "html_fr": "<h2 id=\"seul\">Quand s'en passer ? Dans trois cas au moins</h2>\n<p>Beaucoup d'entreprises commencent seules : 40 % des TPE et PME utilisent l'IA, contre 26 % un an plus tôt, et 19 % seulement paient un outil, d'après le <a href=\"https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence\" rel=\"noopener noreferrer\" target=\"_blank\">baromètre France Num</a> de septembre 2026. C'est parfois la bonne décision.</p>\n<ul>\n<li><strong>Un abonnement suffit.</strong> Moins de dix personnes, des textes et des résumés à produire, rien de confidentiel : ouvrez des comptes professionnels, écrivez une page de règles, et suivez le guide pour <a href=\"/ressources/guides/claude-pme\">déployer Claude dans votre PME</a>.</li>\n<li><strong>Rien ne revient assez souvent.</strong> Une tâche d'une heure par mois ne remboursera pas un outil sur mesure. Notez les vôtres pendant deux semaines, sur l'une de nos <a href=\"/ressources/outils\">grilles gratuites</a>, puis recomptez.</li>\n<li><strong>Le besoin est déjà écrit.</strong> Vous avez un cahier des charges ? Sautez l'audit et le conseil, et demandez un devis à deux ou trois prestataires.</li>\n</ul>",
+      "html_en": "<h2 id=\"seul\">Quand s'en passer ? Dans trois cas au moins</h2>\n<p>Beaucoup d'entreprises commencent seules : 40 % des TPE et PME utilisent l'IA, contre 26 % un an plus tôt, et 19 % seulement paient un outil, d'après le <a href=\"https://www.entreprises.gouv.fr/espace-presse/barometre-france-num-2026-quatre-tpe-pme-sur-dix-utilisent-desormais-lintelligence\" rel=\"noopener noreferrer\" target=\"_blank\">baromètre France Num</a> de septembre 2026. C'est parfois la bonne décision.</p>\n<ul>\n<li><strong>Un abonnement suffit.</strong> Moins de dix personnes, des textes et des résumés à produire, rien de confidentiel : ouvrez des comptes professionnels, écrivez une page de règles, et suivez le guide pour <a href=\"/ressources/guides/claude-pme\">déployer Claude dans votre PME</a>.</li>\n<li><strong>Rien ne revient assez souvent.</strong> Une tâche d'une heure par mois ne remboursera pas un outil sur mesure. Notez les vôtres pendant deux semaines, sur l'une de nos <a href=\"/ressources/outils\">grilles gratuites</a>, puis recomptez.</li>\n<li><strong>Le besoin est déjà écrit.</strong> Vous avez un cahier des charges ? Sautez l'audit et le conseil, et demandez un devis à deux ou trois prestataires.</li>\n</ul>"
     },
     {
       "type": "related-cards-band",
       "background": "paper",
-      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_fr": "Pour aller plus loin",
       "kicker_en": "§ Further reading",
       "cards": [
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Choisir une agence IA en PME : le guide honnête",
-          "title_en": "Choosing an AI agency for an SMB: the honest guide",
-          "lead_fr": "La grille de dix critères pour choisir le prestataire, une fois la forme d'accompagnement décidée.",
-          "lead_en": "The grid of ten criteria for choosing the provider, once the form of support is decided.",
+          "title_fr": "Combien coûte un projet IA en PME ?",
+          "title_en": "Combien coûte un projet IA en PME ?",
+          "lead_fr": "Huit postes de dépense, dont celui que les devis oublient.",
+          "lead_en": "Huit postes de dépense, dont celui que les devis oublient.",
+          "href": "/ressources/guides/cout-projet-ia-pme"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Quelle est la meilleure agence IA pour votre PME ?",
+          "title_en": "Quelle est la meilleure agence IA pour votre PME ?",
+          "lead_fr": "Huit agences comparées sur des faits que vous pouvez vérifier.",
+          "lead_en": "Huit agences comparées sur des faits que vous pouvez vérifier.",
           "href": "/ressources/guides/choisir-agence-ia-pme"
         },
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Aides et financements d'un projet IA en PME",
-          "title_en": "Aid and funding for an AI project in an SMB",
-          "lead_fr": "Diag Data IA, Prêt Boost IA, aides régionales et limites du crédit d'impôt innovation.",
-          "lead_en": "Diag Data IA, Prêt Boost IA, regional aid and the limits of the innovation tax credit.",
+          "title_fr": "Aides et subventions IA pour une PME",
+          "title_en": "Aides et subventions IA pour une PME",
+          "lead_fr": "Ce qui est ouvert, ce qui est fermé, et ce qu'il faut avant de demander.",
+          "lead_en": "Ce qui est ouvert, ce qui est fermé, et ce qu'il faut avant de demander.",
           "href": "/ressources/guides/aides-financement-projet-ia"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Consultant IA indépendant pour PME",
-          "title_en": "Independent AI consultant for SMBs",
-          "lead_fr": "État des lieux, cas d'usage chiffrés, feuille de route et règles d'usage, avant toute construction.",
-          "lead_en": "Snapshot, costed use cases, roadmap and usage rules, before any build.",
-          "href": "/services/consultant-ia-claude"
         }
       ]
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "h2_fr": "Accompagnement IA en PME : questions fréquentes",
+      "h2_fr": "Accompagnement IA en PME : vos questions",
       "h2_en": "AI support for SMBs: frequently asked questions",
       "items": [
         {
-          "q_fr": "Qu'est-ce qu'un accompagnement IA ?",
-          "a_fr": "Une aide extérieure à une entreprise qui veut utiliser l'IA : elle aide à décider (audit, conseil), à construire (sprint de cadrage, pilote), à former les équipes ou à faire évoluer ce qui tourne (régie, maintenance). Le mot recouvre plusieurs prestations qui ne livrent pas la même chose : demandez toujours le livrable.",
-          "q_en": "What is AI support?",
-          "a_en": "Outside help for a company that wants to use AI: it helps to decide (audit, advice), to build (scoping sprint, pilot), to train teams or to evolve what is running (time-and-materials, maintenance). The word covers several services that do not deliver the same thing: always ask for the deliverable. Checked on 16 October 2026."
+          "q_fr": "Quelle différence entre conseil et accompagnement IA ?",
+          "a_fr": "Le conseil s'arrête à une décision : quelles tâches, dans quel ordre, avec quelles règles. L'accompagnement continue jusqu'à ce que l'équipe s'en serve : essais, mise en service, formation, corrections. Bien des prestataires emploient un mot pour l'autre. Regardez ce qui est livré, et à quelle date.",
+          "q_en": "Quelle différence entre conseil et accompagnement IA ?",
+          "a_en": "Le conseil s'arrête à une décision : quelles tâches, dans quel ordre, avec quelles règles. L'accompagnement continue jusqu'à ce que l'équipe s'en serve : essais, mise en service, formation, corrections. Bien des prestataires emploient un mot pour l'autre. Regardez ce qui est livré, et à quelle date."
         },
         {
-          "q_fr": "Combien coûte un accompagnement IA en PME ?",
-          "a_fr": "Cela dépend de la forme. Chez Waimia, les prix sont publics : audit gratuit, sprint de cadrage facultatif de 10 heures à {{prix.sprint}} € HT, pilote dès {{prix.pilote}} € HT, évolutions après la livraison à {{prix.horaire}} € HT de l'heure. Un autre prestataire annonce des forfaits PME « autour de quelques dizaines de milliers d'euros » pour un diagnostic plus un déploiement initial. Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette.",
-          "q_en": "How much does AI support cost for an SMB?",
-          "a_en": "It depends on the form. At Waimia, prices are public: free audit, optional 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, pilot from €{{prix.pilote.en}} excl. VAT, changes after delivery at €{{prix.horaire}} excl. VAT an hour. Another provider announces SMB packages \"around a few tens of thousands of euros\" for a diagnostic plus an initial rollout: compare the number of hours, the deliverable and the cap, not the label."
+          "q_fr": "Combien de temps dure un accompagnement IA ?",
+          "a_fr": "Un audit prend 30 à 45 minutes, une formation d'un à trois jours. Le Diag Data IA de Bpifrance étale huit jours d'expert sur trois mois au plus. Pour une construction, tout dépend de vos logiciels et de vos disponibilités : le délai est écrit dans votre devis.",
+          "q_en": "Combien de temps dure un accompagnement IA ?",
+          "a_en": "Un audit prend 30 à 45 minutes, une formation d'un à trois jours. Le Diag Data IA de Bpifrance étale huit jours d'expert sur trois mois au plus. Pour une construction, tout dépend de vos logiciels et de vos disponibilités : le délai est écrit dans votre devis."
         },
         {
-          "q_fr": "Quelle différence entre conseil et accompagnement ?",
-          "a_fr": "Le conseil s'arrête à la décision : état des lieux, feuille de route, règles d'usage. L'accompagnement va plus loin : pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis que vous validez. La mise en œuvre technique relève de l'intégration.",
-          "q_en": "What is the difference between advice and support?",
-          "a_en": "Advice stops at the decision: snapshot, roadmap, usage rules. Support goes further: steering the chosen projects with regular committees, change management and upskilling of teams. It is quoted, and you approve the quote; technical implementation falls under integration."
+          "q_fr": "Un accompagnement à distance suffit-il ?",
+          "a_fr": "Le plus souvent, oui. L'audit, les essais et la formation se font en visio, écran partagé. Venir sur place sert quand le travail ne se voit pas à l'écran : un atelier, un entrepôt, un comptoir. Chez nous, la journée est comprise à Bordeaux. Ailleurs, elle est facturée en plus, au prix écrit dans le devis.",
+          "q_en": "Un accompagnement à distance suffit-il ?",
+          "a_en": "Le plus souvent, oui. L'audit, les essais et la formation se font en visio, écran partagé. Venir sur place sert quand le travail ne se voit pas à l'écran : un atelier, un entrepôt, un comptoir. Chez nous, la journée est comprise à Bordeaux. Ailleurs, elle est facturée en plus, au prix écrit dans le devis."
         },
         {
-          "q_fr": "Un accompagnement IA peut-il être financé ?",
-          "a_fr": "En partie, selon votre situation. Bpifrance subventionne à 40 % un diagnostic de 8 jours d'expert agréé (Diag Data IA) : 6 000 € HT restent à votre charge sur un devis de 10 000 € HT, pour les PME et ETI indépendantes de 10 à 2 000 ETP qui réalisent au moins 1 000 000 € de chiffre d'affaires. Une formation peut être prise en charge par un OPCO. Le guide des aides détaille le reste.",
-          "q_en": "Can AI support be funded?",
-          "a_en": "Partly, depending on your situation. Bpifrance subsidises 40% of an 8-day diagnostic by an approved expert (Diag Data IA), leaving 6,000 euros excl. VAT to pay on a 10,000 euro quote, for independent SMEs and mid-caps of 10 to 2,000 FTEs with at least 1,000,000 euros in revenue. Training may be covered by an OPCO. The aid guide details the rest."
+          "q_fr": "Peut-on changer de prestataire en cours de route ?",
+          "a_fr": "Oui, si chaque étape laisse quelque chose d'utilisable sans lui : un document après l'audit, du code documenté après la construction. Faites-le écrire au contrat. Chez Waimia, vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "q_en": "Peut-on changer de prestataire en cours de route ?",
+          "a_en": "Oui, si chaque étape laisse quelque chose d'utilisable sans lui : un document après l'audit, du code documenté après la construction. Faites-le écrire au contrat. Chez Waimia, vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
         },
         {
-          "q_fr": "Faut-il former les équipes ?",
-          "a_fr": "Si elles doivent utiliser le système au quotidien, oui : un système que personne ne sait faire évoluer reste chez le prestataire. La formation est une prestation distincte de l'audit, décrite sur la page formations. Elle se construit sur vos propres processus, et une prise en charge est possible selon votre situation.",
-          "q_en": "Do you need to train your teams?",
-          "a_en": "If they must use the system every day, yes: a system nobody knows how to evolve stays with the provider. Training is a service distinct from the audit, described on the training page. It is built on your own processes, and funding may be available depending on your situation."
+          "q_fr": "Quel accompagnement pour une TPE de moins de dix salariés ?",
+          "a_fr": "Commencez par ce qui ne coûte rien : un audit gratuit, ou le conseiller numérique de votre chambre de commerce ou de métiers. En Nouvelle-Aquitaine, il peut suivre une TPE jusqu'à quatre jours sans rien à payer. Le Diag Data IA vous est fermé : il demande dix salariés.",
+          "q_en": "Quel accompagnement pour une TPE de moins de dix salariés ?",
+          "a_en": "Commencez par ce qui ne coûte rien : un audit gratuit, ou le conseiller numérique de votre chambre de commerce ou de métiers. En Nouvelle-Aquitaine, il peut suivre une TPE jusqu'à quatre jours sans rien à payer. Le Diag Data IA vous est fermé : il demande dix salariés."
         },
         {
-          "q_fr": "Comment savoir quand arrêter ?",
-          "a_fr": "Par une décision écrite à l'avance à chaque étape. Après l'audit : y a-t-il un chantier, et est-ce le moment ? Après le sprint : le prototype tient-il ? Après le pilote : le gain est-il réel, mesuré avant et après ? En régie et en maintenance, vous arrêtez quand vous voulez, sans engagement de durée.",
-          "q_en": "How do you know when to stop?",
-          "a_en": "At each stage, a decision written in advance. After the audit: is there a project and is it the right time? After the sprint: does the prototype hold? After the pilot: is the gain real, measured before and after? On time-and-materials and maintenance, you stop whenever you want, with no commitment period."
+          "q_fr": "Un accompagnement IA nous met-il en règle avec le RGPD et l'AI Act ?",
+          "a_fr": "Pas à lui seul. Il aide à écrire la charte, à lister les données qui sortent et à préparer ce que demande l'AI Act, le règlement européen sur l'IA. La responsabilité reste celle de l'entreprise. Pour des données de santé ou un contrat délicat, voyez un juriste.",
+          "q_en": "Un accompagnement IA nous met-il en règle avec le RGPD et l'AI Act ?",
+          "a_en": "Pas à lui seul. Il aide à écrire la charte, à lister les données qui sortent et à préparer ce que demande l'AI Act, le règlement européen sur l'IA. La responsabilité reste celle de l'entreprise. Pour des données de santé ou un contrat délicat, voyez un juriste."
         }
       ]
     },
@@ -533,11 +443,11 @@
       "type": "footer-cta-band",
       "background": "ink",
       "rounded": true,
-      "kicker_fr": "§ Premier pas",
+      "kicker_fr": "Premier pas",
       "kicker_en": "§ First step",
-      "h2_fr": "Savoir quelle forme vous convient, avant de signer quoi que ce soit.",
+      "h2_fr": "Quelle aide vous faut-il ? Voyons-le avant tout devis",
       "h2_en": "Know which form suits you, before signing anything.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit, en visio. Vous recevez sous trois jours ouvrés une cartographie écrite, un ou deux chantiers classés et un avis net sur la suite, que vous travailliez avec Waimia ou non. Si rien ne mérite d'être automatisé aujourd'hui, on vous le dit.",
+      "subtitle_fr": "Racontez-moi votre semaine, 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés. Une seule question sur ce guide ? L'appel de 15 minutes suffit. Les deux sont gratuits.",
       "subtitle_en": "The 45-minute audit is free, by video. Within three business days, you receive a written map, one or two ranked projects and a clear opinion on what next, whether or not you work with Waimia. If nothing deserves automating today, we tell you.",
       "buttons": [
         {
@@ -547,9 +457,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Voir le consultant IA",
+          "label_fr": "Voir comment se passe l'audit",
           "label_en": "See the AI consultant",
-          "href": "/services/consultant-ia-claude",
+          "href": "/audit-ia-pme",
           "variant": "ghost"
         }
       ]

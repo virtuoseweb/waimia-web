@@ -20,8 +20,8 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, page de prix de Claude (dollars hors taxe), lue le 7 décembre 2026",
-      "url": "https://claude.com/pricing",
+      "name": "Anthropic, page tarifs de Claude en France, lue le 25 décembre 2026",
+      "url": "https://claude.com/fr/pricing",
       "type": "enterprise"
     },
     {
@@ -43,7 +43,7 @@
     },
     {
       "q": "Combien coûtent les licences Claude Team ?",
-      "a": "Selon la page de prix d'Anthropic, un siège Standard coûte 20 $ par mois en facturation annuelle (25 $ en mensuel), et un siège Premium 100 $ par mois en annuel (125 $ en mensuel), hors taxe. Une organisation Team compte de 2 à 150 sièges. Les montants en euros TTC et la comparaison avec Pro et Max sont dans notre guide des prix de Claude."
+      "a": "En France, un siège Standard coûte 21,60 € par mois en facturation annuelle (25,25 € en mensuel), et un siège Premium 108 € par mois en annuel (126,28 € en mensuel), TVA comprise, selon la page de prix d'Anthropic. Une organisation Team compte de 2 à 150 sièges. Les montants hors taxes et la comparaison avec Pro et Max sont dans notre guide des prix de Claude."
     },
     {
       "q": "Combien coûte Claude Enterprise, et avec quel minimum ?",
@@ -140,8 +140,8 @@
           "emphasis": true
         },
         {
-          "value": "20 à 25 $",
-          "label_fr": "par siège Team Standard et par mois, selon la facturation (tarif Anthropic hors taxe)",
+          "value": "21,60 à 25,25 €",
+          "label_fr": "par siège Team Standard et par mois, selon la facturation (tarif Anthropic en France, TVA comprise)",
           "label_en": "per Team Standard seat per month, depending on billing (Anthropic price excl. tax)",
           "emphasis": false
         },
@@ -177,7 +177,7 @@
       "kicker_en": "§ Team or Enterprise",
       "heading_fr": "Ce qui change côté administration",
       "heading_en": "What changes on the administration side",
-      "caption_fr": "Prix et fonctions tels qu'Anthropic les affiche sur sa page de prix et dans son centre d'aide, en dollars hors taxe. Les montants en euros sont dans notre guide des prix de Claude.",
+      "caption_fr": "Prix et fonctions tels qu'Anthropic les affiche sur sa page de prix et dans son centre d'aide : Team en euros, TVA comprise, Enterprise en dollars, hors taxe.",
       "caption_en": "Prices and features as Anthropic lists them on its pricing page and help centre, in dollars excluding tax. Euro amounts are in our Claude pricing guide.",
       "columns_fr": [
         "Réglage",
@@ -197,7 +197,7 @@
         ],
         [
           "Prix affiché",
-          "Standard : 20 $ par siège et par mois en annuel, 25 $ en mensuel. Premium : 100 $ en annuel, 125 $ en mensuel",
+          "Standard : 21,60 € par siège et par mois en annuel, 25,25 € en mensuel. Premium : 108 € en annuel, 126,28 € en mensuel",
           "20 $ par siège et par mois, plus l'usage facturé au tarif de l'API"
         ],
         [
@@ -258,8 +258,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Licences Claude : vous achetez, nous configurons</h2>\n<p>Vous créez l'organisation Claude avec l'adresse de votre entreprise, vous payez Anthropic et vous restez propriétaire. Pas d'intermédiaire sur la facture, pas de compte que seul le prestataire sait ouvrir. Quand nous partons, vous gardez les droits d'administrateur.</p>\n<p>Notre travail commence juste avant l'achat, quand il faut décider du nombre de sièges et de leur type, et se poursuit jusqu'à l'équipe formée. Pour l'intégration de Claude à vos outils, aux consignes partagées et à la charte, c'est <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a> qui prend le relais. Ici, il s'agit de la licence et de l'organisation qui la porte.</p>\n<h2>Ce que nous réglons dans l'organisation</h2>\n<ul>\n<li>Le domaine et l'authentification : capture de domaine, authentification unique, création de comptes à la volée. SCIM en plus sur Enterprise.</li>\n<li>Les types de sièges. Standard pour la plupart des personnes, Premium pour les deux ou trois qui butent sur les limites, dans la même organisation.</li>\n<li>Les plafonds de dépense et les crédits d'usage : ce qui se passe quand un siège atteint sa limite, et qui décide d'en payer plus.</li>\n<li>Les connecteurs : lesquels sont autorisés, avec quels droits, qui peut en ajouter. Le détail du branchement est dans le <a href=\"/ressources/guides/mcp-claude\">guide sur MCP et Claude</a>.</li>\n<li>Les comptes personnels : le travail y reste tant que personne ne les ferme. Nous listons qui les utilise et nous les fermons une fois l'organisation ouverte.</li>\n<li>L'arrivée et le départ d'un salarié : qui ouvre le siège, qui le ferme, où vont ses projets.</li>\n</ul>\n<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez. Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>",
-      "html_en": "<h2>Claude licences: you buy, we configure</h2>\n<p>You create the Claude organisation with your company address, you pay Anthropic and you stay the owner. No intermediary on the invoice, no account only the contractor knows how to open. When we leave, you keep the administrator rights.</p>\n<p>Our work starts just before the purchase, when seat count and type must be decided, and runs until the team is trained. For connecting Claude to your tools, shared instructions and the usage policy, <a href=\"/services/integration-claude\">our Claude integration service</a> takes over. Here, the subject is the licence and the organisation that carries it.</p>\n<h2>What we set up in the organisation</h2>\n<ul>\n<li>Domain and sign-in: domain capture, single sign-on, just-in-time account creation. SCIM on top on Enterprise.</li>\n<li>Seat types. Standard for most people, Premium for the two or three who hit the limits, in the same organisation.</li>\n<li>Spending limits and usage credits: what happens when a seat reaches its limit, and who decides to pay for more.</li>\n<li>Connectors: which are allowed, with what rights, who can add one. Connection details are in the <a href=\"/ressources/guides/mcp-claude\">guide to MCP and Claude</a>.</li>\n<li>Personal accounts: work stays there as long as nobody closes them. We list who uses them and close them once the organisation is open.</li>\n<li>A joiner and a leaver: who opens the seat, who closes it, where their projects go.</li>\n</ul>\n<h2>Team or Enterprise: the rule I apply</h2>\n<p>I start from Team. Enterprise is justified by a precise requirement: SCIM, audit logs, custom retention, IP filtering, or more than 150 seats. Its price adds a seat and usage at API rates: I calculate it on your volumes before you sign. Euro amounts and the comparison with Pro and Max are in the <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude pricing guide</a>; <a href=\"/blog/claude-pro-vs-team\">Claude Pro or Team</a> helps decide for a small team, and the <a href=\"/ressources/guides/claude-pme\">guide to deploying Claude in an SMB</a> gives the first 90 days.</p>"
+      "html_fr": "<h2>Licences Claude : vous achetez, nous configurons</h2>\n<p>Vous créez l'organisation Claude avec l'adresse de votre entreprise, vous payez Anthropic et vous restez propriétaire. Pas d'intermédiaire sur la facture, pas de compte que seul le prestataire sait ouvrir. Quand nous partons, vous gardez les droits d'administrateur.</p>\n<p>Notre travail commence juste avant l'achat, quand il faut décider du nombre de sièges et de leur type, et se poursuit jusqu'à l'équipe formée. Pour l'intégration de Claude à vos outils, aux consignes partagées et à la charte, c'est <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a> qui prend le relais. Ici, il s'agit de la licence et de l'organisation qui la porte.</p>\n<h2>Ce que nous réglons dans l'organisation</h2>\n<ul>\n<li>Le domaine et l'authentification : vérification du domaine, authentification unique, création de comptes à la volée. SCIM en plus sur Enterprise.</li>\n<li>Les types de sièges. Standard pour la plupart des personnes, Premium pour les deux ou trois qui butent sur les limites, dans la même organisation.</li>\n<li>Les plafonds de dépense et les crédits d'usage : ce qui se passe quand un siège atteint sa limite, et qui décide d'en payer plus.</li>\n<li>Les connecteurs : lesquels sont autorisés, avec quels droits, qui peut en ajouter. Le détail du branchement est dans le <a href=\"/ressources/guides/mcp-claude\">guide sur MCP et Claude</a>.</li>\n<li>Les comptes personnels : le travail y reste tant que personne ne les ferme. Nous listons qui les utilise et nous les fermons une fois l'organisation ouverte.</li>\n<li>L'arrivée et le départ d'un salarié : qui ouvre le siège, qui le ferme, où vont ses projets.</li>\n</ul>\n<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez. Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>",
+      "html_en": "<h2>Claude licences: you buy, we configure</h2>\n<p>You create the Claude organisation with your company address, you pay Anthropic and you stay the owner. No intermediary on the invoice, no account only the contractor knows how to open. When we leave, you keep the administrator rights.</p>\n<p>Our work starts just before the purchase, when seat count and type must be decided, and runs until the team is trained. For connecting Claude to your tools, shared instructions and the usage policy, <a href=\"/services/integration-claude\">our Claude integration service</a> takes over. Here, the subject is the licence and the organisation that carries it.</p>\n<h2>What we set up in the organisation</h2>\n<ul>\n<li>Domain and sign-in: domain verification, single sign-on, just-in-time account creation. SCIM on top on Enterprise.</li>\n<li>Seat types. Standard for most people, Premium for the two or three who hit the limits, in the same organisation.</li>\n<li>Spending limits and usage credits: what happens when a seat reaches its limit, and who decides to pay for more.</li>\n<li>Connectors: which are allowed, with what rights, who can add one. Connection details are in the <a href=\"/ressources/guides/mcp-claude\">guide to MCP and Claude</a>.</li>\n<li>Personal accounts: work stays there as long as nobody closes them. We list who uses them and close them once the organisation is open.</li>\n<li>A joiner and a leaver: who opens the seat, who closes it, where their projects go.</li>\n</ul>\n<h2>Team or Enterprise: the rule I apply</h2>\n<p>I start from Team. Enterprise is justified by a precise requirement: SCIM, audit logs, custom retention, IP filtering, or more than 150 seats. Its price adds a seat and usage at API rates: I calculate it on your volumes before you sign. Euro amounts and the comparison with Pro and Max are in the <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude pricing guide</a>; <a href=\"/blog/claude-pro-vs-team\">Claude Pro or Team</a> helps decide for a small team, and the <a href=\"/ressources/guides/claude-pme\">guide to deploying Claude in an SMB</a> gives the first 90 days.</p>"
     },
     {
       "type": "process-steps",
@@ -463,7 +463,7 @@
         },
         {
           "q_fr": "Combien coûtent les licences Claude Team ?",
-          "a_fr": "Selon la page de prix d'Anthropic, un siège Standard coûte 20 $ par mois en facturation annuelle (25 $ en mensuel), et un siège Premium 100 $ par mois en annuel (125 $ en mensuel), hors taxe. Une organisation Team compte de 2 à 150 sièges. Les montants en euros TTC et la comparaison avec Pro et Max sont dans notre guide des prix de Claude.",
+          "a_fr": "En France, un siège Standard coûte 21,60 € par mois en facturation annuelle (25,25 € en mensuel), et un siège Premium 108 € par mois en annuel (126,28 € en mensuel), TVA comprise, selon la page de prix d'Anthropic. Une organisation Team compte de 2 à 150 sièges. Les montants hors taxes et la comparaison avec Pro et Max sont dans notre guide des prix de Claude.",
           "q_en": "How much do Claude Team licences cost?",
           "a_en": "According to Anthropic's pricing page, a Standard seat costs $20 per month billed annually ($25 monthly), and a Premium seat $100 per month annually ($125 monthly), excluding tax. A Team organisation has 2 to 150 seats. Euro amounts including VAT and the comparison with Pro and Max are in our Claude pricing guide."
         },

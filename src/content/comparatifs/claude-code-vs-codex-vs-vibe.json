@@ -1,14 +1,14 @@
 {
   "$schema": "../../schemas/generated/comparatifs.page.schema.json",
-  "title_fr": "Claude Code, Codex ou Mistral Vibe : quel agent de code pour une PME",
+  "title_fr": "Claude Code, Codex, Cursor ou Mistral Vibe : quel agent de code pour une PME",
   "title_en": "Claude Code, Codex or Mistral Vibe: which coding agent for an SMB",
-  "seoTitle_fr": "Claude Code, Codex ou Mistral Vibe : lequel pour une PME",
+  "seoTitle_fr": "Codex vs Claude Code, Cursor, Vibe : le comparatif",
   "seoTitle_en": "Claude Code vs Codex vs Mistral Vibe for an SMB",
-  "description_fr": "Claude Code, Codex ou Mistral Vibe : offre incluse, prix, entraînement, hébergement, accès GitHub et clés d'API comparés.",
+  "description_fr": "Claude Code, Codex, Cursor ou Mistral Vibe : offre incluse, prix, entraînement, hébergement, accès GitHub et clés d'API comparés.",
   "description_en": "Claude Code, Codex or Mistral Vibe: included plan, price, training, hosting, GitHub access and API keys compared, vendor pages read on 3 Nov 2026.",
   "slug": "claude-code-vs-codex-vs-vibe",
   "publishedAt": "2026-11-03T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "tags": [
@@ -25,28 +25,32 @@
   },
   "faq_fr": [
     {
-      "q": "Claude Code, Codex ou Mistral Vibe : lequel choisir pour une PME ?",
-      "a": "Celui qui est déjà inclus dans l'offre d'équipe que vous payez, sauf contrainte sur l'hébergement. Claude Code est dans chaque siège Claude Team, Codex dans chaque siège ChatGPT Business, Mistral Vibe dans Vibe Team. Si votre code ou celui de vos clients doit rester dans l'Union européenne, Mistral Vibe est le seul des trois qui y héberge par défaut, à condition de couper l'entraînement le premier jour."
+      "q": "Cursor et Grok Build, est-ce le même outil ?",
+      "a": "Oui. Cursor a pris le nom de Grok Build le 30 novembre 2026. Vous étiez abonné ? Votre offre et son prix continuent, Pro à 20 $ par exemple. Passer à la nouvelle grille est facultatif, et définitif. Un nouveau client choisit entre 8 et 200 $ par mois, avec l'assistant Grok et le réseau X compris."
     },
     {
-      "q": "Combien coûtent Claude Code, Codex et Mistral Vibe pour une équipe ?",
-      "a": "Ils ne se vendent pas seuls : ils sont inclus dans l'abonnement d'équipe. ChatGPT Business coûte 20 $ par utilisateur et par mois en annuel (25 $ en mensuel) et Vibe Team 24,99 $ HT par utilisateur et par mois. Claude Team coûte 20 $ en annuel ou 25 $ en mensuel par siège Standard. Au-delà des limites incluses, les trois facturent un usage supplémentaire."
+      "q": "À quoi sert le fichier CLAUDE.md ?",
+      "a": "C'est la note que Claude Code relit au début de chaque session : commandes à lancer, conventions, erreurs à ne plus refaire. Écrivez-la courte. Codex, Cursor et Mistral Vibe lisent un fichier équivalent, AGENTS.md. Claude Code le lit aussi quand il n'y a pas de CLAUDE.md : avec un seul fichier, vous changez d'agent sans tout réécrire."
     },
     {
-      "q": "Ces agents entraînent-ils leurs modèles sur notre code ?",
-      "a": "Claude Team et ChatGPT Business, non, par défaut. Vibe Team, oui, tant que l'administrateur n'a pas coupé le réglage pour toute l'organisation dans le panneau d'administration ; sur Vibe Enterprise, il est désactivé par défaut. Le réglage de l'API Mistral est séparé : il se coupe à part."
+      "q": "Peut-on utiliser Claude dans Cursor ?",
+      "a": "Oui, de deux façons. Choisissez un modèle Claude dans la liste, à partir de l'offre Premium : il se paie alors en plus, au prix de l'API. Ou installez l'extension Claude Code dans l'éditeur : elle utilise votre siège Claude Team, dans la limite de son quota."
     },
     {
-      "q": "Où sont hébergées les données de Claude Code, Codex et Mistral Vibe ?",
-      "a": "Anthropic stocke les données de ses offres commerciales aux États-Unis. OpenAI réserve la résidence des données en Europe aux clients Enterprise, Edu et API éligibles, pas à ChatGPT Business. Mistral AI héberge dans l'Union européenne par défaut, avec des transferts temporaires possibles selon la fonction, encadrés par des clauses contractuelles types."
+      "q": "GitHub Copilot suffit-il pour coder avec une IA ?",
+      "a": "Pour compléter ce que vous tapez, oui, et sans limite sur les offres payantes. Copilot Business coûte 19 $ par siège et par mois. Le chat, l'agent et la revue de code consomment des crédits : 1 900 par personne et par mois, soit 19 $ d'usage. Au-delà, votre administrateur autorise un dépassement, ou Copilot se met en pause jusqu'au mois suivant."
     },
     {
-      "q": "Un agent de code peut-il voir nos clés d'API ?",
-      "a": "Cela dépend de la façon dont vous les donnez. Claude Code et Codex proposent des secrets réseau, ajoutés aux requêtes par un proxy pour les seuls domaines autorisés, sans que l'agent lise la clé. Une clé posée en variable d'environnement, en revanche, est lisible en clair par les programmes de la tâche chez Codex. Ne mettez jamais un fichier .env dans le dépôt que l'agent lit."
+      "q": "Et Antigravity, l'agent de code de Google ?",
+      "a": "Antigravity remplace Gemini CLI, qui ne sert plus les comptes personnels depuis le 18 juin 2026. L'offre de base est gratuite. Une adresse professionnelle Google Workspace donne un quota de départ, si votre administrateur ne l'a pas coupé. Au-delà, il faut l'offre Gemini Team, dès 20 $ par siège et par mois, ou un paiement à l'usage."
     },
     {
-      "q": "Claude Code peut-il accéder à tous nos dépôts GitHub ?",
-      "a": "Oui, si le compte GitHub connecté les voit : une session cloud de Claude Code peut accéder à tout dépôt visible par ce compte, d'après la documentation d'Anthropic. Installer l'application GitHub de Claude ne limite rien. Pour restreindre l'accès, réduisez les droits du compte GitHub connecté et protégez la branche principale par une règle sur GitHub."
+      "q": "Peut-on créer un outil interne sans développeur ?",
+      "a": "Un prototype, oui : Claude Code et Codex ont une application, sans terminal. Un outil dont l'entreprise dépend, non, tant que personne ne sait relire le code et le réparer un lundi matin. Achetez alors un logiciel existant, ou confiez l'outil à quelqu'un qui s'engage à le maintenir."
+    },
+    {
+      "q": "Un agent de code est-il dangereux, puisqu'il agit seul ?",
+      "a": "Il l'est quand personne ne pose de cadre. Faites-le travailler sur une copie du projet, sans accès à la base de vos clients, et relisez chaque changement avant la mise en ligne. Méfiez-vous aussi de ce qu'il lit : un fichier ou une page web piégés peuvent tenter de lui donner des ordres."
     }
   ],
   "faq_en": [
@@ -77,87 +81,151 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, Plans & pricing, lu le 3 novembre 2026",
-      "url": "https://claude.com/pricing",
+      "name": "Anthropic, prix de Claude Team en France, lus le 25 décembre 2026",
+      "url": "https://claude.com/fr/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Utiliser Claude Code avec votre plan Team ou Enterprise, lu le 3 novembre 2026",
+      "name": "Anthropic, Claude Code avec Team ou Enterprise, lu le 25 décembre 2026",
       "url": "https://support.claude.com/fr/articles/11845131-utiliser-claude-code-avec-votre-plan-team-ou-enterprise",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude Code pour l'entreprise, lu le 3 novembre 2026",
-      "url": "https://claude.com/fr/product/claude-code/enterprise",
+      "name": "Anthropic, modes d'autorisation de Claude Code, lus le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/permission-modes",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Use Claude Code in the cloud, lu le 3 novembre 2026",
+      "name": "Anthropic, Claude Code dans le cloud et accès GitHub, lu le 25 décembre 2026",
       "url": "https://code.claude.com/docs/en/claude-code-on-the-web",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Cloud environments, lu le 3 novembre 2026",
+      "name": "Anthropic, environnements cloud et secrets réseau, lus le 25 décembre 2026",
       "url": "https://code.claude.com/docs/en/cloud-environments",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Where are your servers located? (15 juin 2026), lu le 3 novembre 2026",
+      "name": "Anthropic, Claude Code dans VS Code et Cursor, lu le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/vs-code",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, coûts de Claude Code, lus le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/costs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, fichiers CLAUDE.md et AGENTS.md, lus le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/memory",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, lieu de stockage des offres professionnelles (15 juin 2026), lu le 25 décembre 2026",
       "url": "https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers",
       "type": "enterprise",
       "publishedAt": "2026-06-15"
     },
     {
-      "name": "OpenAI, Codex Pricing, lu le 3 novembre 2026",
+      "name": "Anthropic, conditions grand public, version européenne, lues le 25 décembre 2026",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, tarifs Business affichés en France, lus le 25 décembre 2026",
+      "url": "https://openai.com/fr-FR/business/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, tarifs et quotas de Codex, lus le 25 décembre 2026",
       "url": "https://learn.chatgpt.com/docs/pricing",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, Flexible pricing for the Enterprise, Edu, and Business plans, lu le 3 novembre 2026",
-      "url": "https://help.openai.com/articles/11487671",
+      "name": "OpenAI, autorisations et sécurité de Codex, lues le 25 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, Codex cloud environments, lu le 3 novembre 2026",
-      "url": "https://learn.chatgpt.com/docs/environments/cloud-environment",
+      "name": "OpenAI, environnements cloud de Codex, lus le 25 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, Admin rollout guide, lu le 3 novembre 2026",
-      "url": "https://learn.chatgpt.com/docs/enterprise/admin-setup",
+      "name": "OpenAI, où sont stockés les contenus de ChatGPT Business, lu le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, Business data privacy, security, and compliance, lu le 3 novembre 2026",
-      "url": "https://openai.com/business-data/",
+      "name": "Grok, « Cursor is now Grok Build » (30 novembre 2026), lu le 25 décembre 2026",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "type": "enterprise",
+      "publishedAt": "2026-11-30"
+    },
+    {
+      "name": "Grok Build, tarifs d'équipe, lus le 25 décembre 2026",
+      "url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Mistral AI, Pricing, lu le 3 novembre 2026",
-      "url": "https://mistral.ai/en/pricing",
+      "name": "Grok Build, offres et anciens abonnements Cursor, lus le 25 décembre 2026",
+      "url": "https://grok.com/help/account-and-billing/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Mistral AI, Vibe, lu le 3 novembre 2026",
-      "url": "https://mistral.ai/products/vibe/",
+      "name": "Grok Build, confidentialité et données, lu le 25 décembre 2026",
+      "url": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance",
       "type": "enterprise"
     },
     {
-      "name": "Mistral AI, dépôt mistral-vibe (licence Apache 2.0, version 3.0.4), lu le 3 novembre 2026",
-      "url": "https://github.com/mistralai/mistral-vibe",
+      "name": "Grok Build, sécurité des agents dans le cloud, lue le 25 décembre 2026",
+      "url": "https://docs.grok.com/build/agents-window/cloud-agent/security",
       "type": "enterprise"
     },
     {
-      "name": "Mistral AI, Where do you store my data or my Organization's data? (12 août 2026), lu le 3 novembre 2026",
+      "name": "Mistral AI, tarifs de Vibe, lus le 25 décembre 2026",
+      "url": "https://mistral.ai/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, autorisations de Vibe Code, lues le 25 décembre 2026",
+      "url": "https://docs.mistral.ai/vibe/code/safety-approvals-permissions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, dépôts GitHub et autorisations de Vibe, lus le 25 décembre 2026",
+      "url": "https://docs.mistral.ai/vibe/code/web/github-repositories-permissions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, stockage des données, lu le 25 décembre 2026",
       "url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
-      "type": "enterprise",
-      "publishedAt": "2026-08-12"
+      "type": "enterprise"
     },
     {
-      "name": "Mistral AI, Can I opt out of my input or output data being used for training? (3 septembre 2026), lu le 3 novembre 2026",
+      "name": "Mistral AI, refuser l'entraînement, lu le 25 décembre 2026",
       "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
-      "type": "enterprise",
-      "publishedAt": "2026-09-03"
+      "type": "enterprise"
+    },
+    {
+      "name": "GitHub, offres de Copilot, lues le 25 décembre 2026",
+      "url": "https://docs.github.com/en/copilot/get-started/plans",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, tarifs d'Antigravity, lus le 25 décembre 2026",
+      "url": "https://antigravity.google/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide : accès à Antigravity avec un compte professionnel, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, fin de Gemini CLI pour les comptes personnels, lue le 25 décembre 2026",
+      "url": "https://developers.google.com/gemini-code-assist/docs/deprecations/code-assist-individuals",
+      "type": "enterprise"
     }
   ],
   "sections": [
@@ -166,24 +234,28 @@
       "background": "paper",
       "kicker_fr": "§ Comparatif · agents de code",
       "kicker_en": "§ Comparison · coding agents",
-      "h1_fr": "Claude Code, Codex ou Mistral Vibe : <i class=\"acc\">quel agent de code pour une PME</i> ?",
+      "h1_fr": "Claude Code, Codex, Cursor ou Mistral Vibe : <i class=\"acc\">quel agent de code pour une PME</i> ?",
       "h1_en": "Claude Code, Codex or Mistral Vibe: <i class=\"acc\">which coding agent for an SMB</i>?",
       "definition_kicker_fr": "En une phrase",
       "definition_kicker_en": "In one sentence",
-      "lede_fr": "Les trois agents lisent un dépôt, modifient le code, lancent les tests et ouvrent une demande de fusion. Pour une PME, ils se départagent moins sur la qualité du code que sur l'offre qui les inclut, l'endroit où part le code, l'entraînement sur vos données et la façon dont ils accèdent à GitHub et à vos clés.",
+      "lede_fr": "Un agent de code lit votre projet, modifie les fichiers, lance les tests et propose le changement. Je compare ceux d'Anthropic, d'OpenAI et de Mistral, plus l'éditeur Cursor, devenu Grok Build, sur ce qui décide un achat : l'abonnement, l'endroit où part le code, et les droits que vous donnez.",
       "lede_en": "All three agents read a repository, edit code, run tests and open a pull request. For an SMB, they differ less on code quality than on the plan that includes them, where the code goes, training on your data and how they reach GitHub and your keys.",
       "badges": [
         {
-          "label_fr": "Pages officielles des éditeurs",
-          "label_en": "Vendor pages read on 3 November 2026"
+          "label_fr": "Un abonnement déjà payé ? Commencez par son agent",
+          "label_en": "Un abonnement déjà payé ? Commencez par son agent"
         },
         {
-          "label_fr": "Critères d'achat, pas bancs d'essai",
-          "label_en": "Buying criteria, not benchmarks"
+          "label_fr": "Trois développeurs, au mois : de 75 à 90 € environ",
+          "label_en": "Trois développeurs, au mois : de 75 à 90 € environ"
         },
         {
-          "label_fr": "Verdict par situation",
-          "label_en": "Verdict by situation"
+          "label_fr": "Code à héberger en Europe : Mistral Vibe",
+          "label_en": "Code à héberger en Europe : Mistral Vibe"
+        },
+        {
+          "label_fr": "Personne ne relit de code : aucun des quatre",
+          "label_en": "Personne ne relit de code : aucun des quatre"
         }
       ],
       "cta_primary": {
@@ -208,12 +280,60 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Claude Code, Codex ou Mistral Vibe : lequel choisir pour une PME ?",
+      "question_fr": "Quelle est la meilleure IA pour coder ?",
       "question_en": "Claude Code, Codex or Mistral Vibe: which one should an SMB choose?",
-      "term_fr": "Claude Code vs Codex vs Mistral Vibe",
-      "term_en": "Claude Code vs Codex vs Mistral Vibe",
-      "answer_fr": "Mon choix : celui qui est déjà inclus dans l'offre d'équipe que vous payez. Claude Code dans Claude Team, Codex dans ChatGPT Business (20 $ par utilisateur et par mois en annuel), Mistral Vibe dans Vibe Team (24,99 $ HT par utilisateur et par mois). Une seule exception change ce choix : si votre code doit rester dans l'Union européenne, Mistral Vibe est le seul des trois à y héberger par défaut, à condition de couper l'entraînement sur vos données, actif par défaut sur Vibe Team.",
+      "answer_fr": "La meilleure IA pour coder est celle dont votre équipe relit le plus vite le travail, sur votre propre code. Commencez par l'agent de l'abonnement que vous payez : Claude Code avec Claude Team, Codex avec ChatGPT Business. Prenez Mistral Vibe si le code doit être hébergé en Europe, Cursor pour garder la main ligne à ligne.",
       "answer_en": "Take the one already included in the team plan you pay for: Claude Code in Claude Team, Codex in ChatGPT Business ($20 per user per month annually), Mistral Vibe in Vibe Team ($24.99 excl. tax per user per month), according to pages read on 3 November 2026. One exception changes this choice: if your code must stay in the European Union, Mistral Vibe is the only one of the three hosting there by default, provided you turn off training on your data, which is on by default on Vibe Team."
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Quand choisir quoi",
+      "kicker_en": "§ When to choose which",
+      "heading_fr": "Le bon agent selon <i>votre situation</i>",
+      "heading_en": "The right agent for <i>your situation</i>",
+      "items": [
+        {
+          "label_fr": "Vous payez déjà Claude Team : Claude Code est dans chaque siège. Choisissez d'abord les dépôts qu'il atteint.",
+          "label_en": "Vous payez déjà Claude Team : Claude Code est dans chaque siège. Choisissez d'abord les dépôts qu'il atteint."
+        },
+        {
+          "label_fr": "Vous payez déjà ChatGPT Business : Codex est inclus. Rangez vos clés en secrets réseau avant sa première tâche.",
+          "label_en": "Vous payez déjà ChatGPT Business : Codex est inclus. Rangez vos clés en secrets réseau avant sa première tâche."
+        },
+        {
+          "label_fr": "Le code doit être hébergé en Europe : Mistral Vibe Team, avec l'entraînement coupé le premier jour.",
+          "label_en": "Le code doit être hébergé en Europe : Mistral Vibe Team, avec l'entraînement coupé le premier jour."
+        },
+        {
+          "label_fr": "Vous validez chaque ligne en tapant : Cursor, devenu Grok Build. C'est aussi le plus doux pour débuter.",
+          "label_en": "Vous validez chaque ligne en tapant : Cursor, devenu Grok Build. C'est aussi le plus doux pour débuter."
+        },
+        {
+          "label_fr": "Le calcul doit rester dans votre cloud : Claude Code, par Amazon, Google ou Microsoft.",
+          "label_en": "Le calcul doit rester dans votre cloud : Claude Code, par Amazon, Google ou Microsoft."
+        },
+        {
+          "label_fr": "Tout est sur GitHub, avec un petit budget : GitHub Copilot Business, 19 $ par siège, suggestions illimitées.",
+          "label_en": "Tout est sur GitHub, avec un petit budget : GitHub Copilot Business, 19 $ par siège, suggestions illimitées."
+        },
+        {
+          "label_fr": "Personne ne relit de code chez vous : aucun des quatre. Un agent accélère un développeur, il ne le remplace pas.",
+          "label_en": "Personne ne relit de code chez vous : aucun des quatre. Un agent accélère un développeur, il ne le remplace pas."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"codex-claude-code\">Codex vs Claude Code : lequel prendre ?</h2>\n<p>Claude Code est un agent de code, Codex aussi. Vous décrivez la tâche ; il lit le projet, écrit un plan, modifie les fichiers, lance les tests, puis vous donne le changement à relire. Le prix d'entrée se vaut : à l'année, 21,60 € par siège et par mois chez Anthropic, TVA comprise, 21 € chez OpenAI.</p>\n<p>Trois écarts comptent dès le premier jour :</p>\n<ul>\n<li><strong>Ce qu'il fait sans vous demander.</strong> Claude Code démarre en mode « auto » : un second modèle contrôle ses actions et bloque celles qu'il juge risquées (<a href=\"https://code.claude.com/docs/en/permission-modes\" target=\"_blank\" rel=\"noopener noreferrer\">documentation d'Anthropic</a>). Codex travaille dans un enclos : il écrit dans le dossier du projet, sans internet, et demande pour en sortir (<a href=\"https://learn.chatgpt.com/docs/agent-approvals-security\" target=\"_blank\" rel=\"noopener noreferrer\">documentation d'OpenAI</a>).</li>\n<li><strong>Où dort votre code.</strong> Anthropic le garde aux États-Unis. OpenAI peut proposer une région européenne à l'achat, avec une copie temporaire aux États-Unis.</li>\n<li><strong>Ce que vous pouvez inspecter.</strong> Le programme de Codex est libre, sous <a href=\"https://github.com/openai/codex/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">licence Apache 2.0</a>. Celui de Claude Code appartient à Anthropic.</li>\n</ul>\n<p>Chez les deux, le code et les conversations puisent dans la même réserve. Quelqu'un code toute la journée ? Donnez-lui un siège Premium, et gardez les autres en Standard.</p>\n<p>Vous partez de zéro ? J'installe Claude Code, parce que c'est celui que je règle le mieux. Ce choix n'enferme personne : une fois les consignes du projet écrites, l'autre agent les lit.</p>\n<p>Exemple livré : chez <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie à Bordeaux, l'équipe met à jour les textes de son site en écrivant en français. L'agent modifie les fichiers, vérifie, puis publie après accord. Claude et Codex lisent les mêmes consignes.</p>",
+      "html_en": "<h2 id=\"codex-claude-code\">Codex vs Claude Code : lequel prendre ?</h2>\n<p>Claude Code est un agent de code, Codex aussi. Vous décrivez la tâche ; il lit le projet, écrit un plan, modifie les fichiers, lance les tests, puis vous donne le changement à relire. Le prix d'entrée se vaut : à l'année, 21,60 € par siège et par mois chez Anthropic, TVA comprise, 21 € chez OpenAI.</p>\n<p>Trois écarts comptent dès le premier jour :</p>\n<ul>\n<li><strong>Ce qu'il fait sans vous demander.</strong> Claude Code démarre en mode « auto » : un second modèle contrôle ses actions et bloque celles qu'il juge risquées (<a href=\"https://code.claude.com/docs/en/permission-modes\" target=\"_blank\" rel=\"noopener noreferrer\">documentation d'Anthropic</a>). Codex travaille dans un enclos : il écrit dans le dossier du projet, sans internet, et demande pour en sortir (<a href=\"https://learn.chatgpt.com/docs/agent-approvals-security\" target=\"_blank\" rel=\"noopener noreferrer\">documentation d'OpenAI</a>).</li>\n<li><strong>Où dort votre code.</strong> Anthropic le garde aux États-Unis. OpenAI peut proposer une région européenne à l'achat, avec une copie temporaire aux États-Unis.</li>\n<li><strong>Ce que vous pouvez inspecter.</strong> Le programme de Codex est libre, sous <a href=\"https://github.com/openai/codex/blob/main/LICENSE\" target=\"_blank\" rel=\"noopener noreferrer\">licence Apache 2.0</a>. Celui de Claude Code appartient à Anthropic.</li>\n</ul>\n<p>Chez les deux, le code et les conversations puisent dans la même réserve. Quelqu'un code toute la journée ? Donnez-lui un siège Premium, et gardez les autres en Standard.</p>\n<p>Vous partez de zéro ? J'installe Claude Code, parce que c'est celui que je règle le mieux. Ce choix n'enferme personne : une fois les consignes du projet écrites, l'autre agent les lit.</p>\n<p>Exemple livré : chez <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie à Bordeaux, l'équipe met à jour les textes de son site en écrivant en français. L'agent modifie les fichiers, vérifie, puis publie après accord. Claude et Codex lisent les mêmes consignes.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"cursor\">Claude Code vs Cursor : un agent, ou un éditeur ?</h2>\n<p>Cursor s'appelle Grok Build depuis le 30 novembre 2026, après son rachat par SpaceX. L'éditeur et ses agents fonctionnent comme avant, d'après <a href=\"https://grok.com/news/cursor-is-now-grok-build\" target=\"_blank\" rel=\"noopener noreferrer\">l'annonce</a>. Je garde ici le nom que vous avez sans doute tapé.</p>\n<p>Un client signale que sa facture arrondit mal la TVA. Avec Cursor, vous ouvrez le fichier et vous tapez : l'éditeur complète la ligne, vous acceptez ou non. Avec Claude Code, vous collez le message du client, vous dites quel test doit passer, et vous relisez le changement à la fin.</p>\n<p>La frontière s'efface : Cursor a aussi son agent, ses agents dans le cloud et une version pour le terminal. L'écart le plus net est aujourd'hui sur la facture.</p>\n<table>\n<thead><tr><th>Critère</th><th>Claude Code</th><th>Cursor (Grok Build)</th></tr></thead>\n<tbody>\n<tr><td>Sa place</td><td>Un agent : vous confiez, vous relisez</td><td>Un éditeur : vous tapez, il complète. Un agent en plus</td></tr>\n<tr><td>Siège d'équipe, par mois, en dollars hors taxes</td><td>25 $, ou 20 $ à l'année</td><td>30 $</td></tr>\n<tr><td>Compris dans le siège</td><td>Les modèles Claude, dans la limite du quota</td><td>Les modèles de la maison, Grok et Composer</td></tr>\n<tr><td>Claude, GPT ou Gemini</td><td>Claude seulement</td><td>Les trois, payés en plus dès la première demande</td></tr>\n<tr><td>Entraînement sur votre code</td><td>Non, par défaut</td><td>Non, si le « Privacy Mode » est actif</td></tr>\n<tr><td>Où le code est stocké</td><td>États-Unis</td><td>À demander : seule une option États-Unis est décrite</td></tr>\n<tr><td>Code de l'outil ouvert</td><td>Non</td><td>Pour la version terminal</td></tr>\n</tbody></table>\n<p>Dans Cursor, un modèle Claude se paie au prix de l'API, le tarif à l'usage (<a href=\"https://docs.grok.com/build/agents-window/account/teams/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">tarifs d'équipe</a>). Ce tarif monte vite : sans siège, Claude Code revient en moyenne à 13 $ par développeur et par jour actif, soit 150 à 250 $ par mois, d'après <a href=\"https://code.claude.com/docs/en/costs\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic</a>.</p>\n<p>Faut-il vraiment choisir ? <a href=\"https://code.claude.com/docs/en/vs-code\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Code</a> et <a href=\"https://learn.chatgpt.com/docs/ide\" target=\"_blank\" rel=\"noopener noreferrer\">Codex</a> s'installent aussi dans Cursor, par une extension. C'est le réglage que je recommande à un développeur : l'éditeur pour le travail fin, l'agent pour les tâches longues. Si vous débutez, commencez par Cursor seul, où vous voyez chaque suggestion avant de l'accepter.</p>",
+      "html_en": "<h2 id=\"cursor\">Claude Code vs Cursor : un agent, ou un éditeur ?</h2>\n<p>Cursor s'appelle Grok Build depuis le 30 novembre 2026, après son rachat par SpaceX. L'éditeur et ses agents fonctionnent comme avant, d'après <a href=\"https://grok.com/news/cursor-is-now-grok-build\" target=\"_blank\" rel=\"noopener noreferrer\">l'annonce</a>. Je garde ici le nom que vous avez sans doute tapé.</p>\n<p>Un client signale que sa facture arrondit mal la TVA. Avec Cursor, vous ouvrez le fichier et vous tapez : l'éditeur complète la ligne, vous acceptez ou non. Avec Claude Code, vous collez le message du client, vous dites quel test doit passer, et vous relisez le changement à la fin.</p>\n<p>La frontière s'efface : Cursor a aussi son agent, ses agents dans le cloud et une version pour le terminal. L'écart le plus net est aujourd'hui sur la facture.</p>\n<table>\n<thead><tr><th>Critère</th><th>Claude Code</th><th>Cursor (Grok Build)</th></tr></thead>\n<tbody>\n<tr><td>Sa place</td><td>Un agent : vous confiez, vous relisez</td><td>Un éditeur : vous tapez, il complète. Un agent en plus</td></tr>\n<tr><td>Siège d'équipe, par mois, en dollars hors taxes</td><td>25 $, ou 20 $ à l'année</td><td>30 $</td></tr>\n<tr><td>Compris dans le siège</td><td>Les modèles Claude, dans la limite du quota</td><td>Les modèles de la maison, Grok et Composer</td></tr>\n<tr><td>Claude, GPT ou Gemini</td><td>Claude seulement</td><td>Les trois, payés en plus dès la première demande</td></tr>\n<tr><td>Entraînement sur votre code</td><td>Non, par défaut</td><td>Non, si le « Privacy Mode » est actif</td></tr>\n<tr><td>Où le code est stocké</td><td>États-Unis</td><td>À demander : seule une option États-Unis est décrite</td></tr>\n<tr><td>Code de l'outil ouvert</td><td>Non</td><td>Pour la version terminal</td></tr>\n</tbody></table>\n<p>Dans Cursor, un modèle Claude se paie au prix de l'API, le tarif à l'usage (<a href=\"https://docs.grok.com/build/agents-window/account/teams/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">tarifs d'équipe</a>). Ce tarif monte vite : sans siège, Claude Code revient en moyenne à 13 $ par développeur et par jour actif, soit 150 à 250 $ par mois, d'après <a href=\"https://code.claude.com/docs/en/costs\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic</a>.</p>\n<p>Faut-il vraiment choisir ? <a href=\"https://code.claude.com/docs/en/vs-code\" target=\"_blank\" rel=\"noopener noreferrer\">Claude Code</a> et <a href=\"https://learn.chatgpt.com/docs/ide\" target=\"_blank\" rel=\"noopener noreferrer\">Codex</a> s'installent aussi dans Cursor, par une extension. C'est le réglage que je recommande à un développeur : l'éditeur pour le travail fin, l'agent pour les tâches longues. Si vous débutez, commencez par Cursor seul, où vous voyez chaque suggestion avant de l'accepter.</p>"
     },
     {
       "type": "comparison-table",
@@ -235,180 +355,144 @@
       ],
       "rows": [
         {
-          "feature_fr": "Éditeur",
-          "feature_en": "Vendor",
+          "feature_fr": "Qui l'édite",
+          "feature_en": "Qui l'édite",
           "values": [
-            "Anthropic",
-            "OpenAI",
-            "Mistral AI"
+            "Anthropic, États-Unis",
+            "OpenAI, États-Unis",
+            "Mistral AI, France"
           ]
         },
         {
-          "feature_fr": "Où l'agent travaille",
-          "feature_en": "Where the agent works",
+          "feature_fr": "Ce qu'il fait seul, au départ",
+          "feature_en": "Ce qu'il fait seul, au départ",
           "values": [
-            "Terminal, IDE, application de bureau, web et Slack ; sessions cloud en machine virtuelle isolée",
-            "CLI, extension IDE, web et iOS ; tâches cloud dans un environnement géré par OpenAI",
-            "CLI, VS Code, JetBrains et Zed ; agents distants lancés depuis Vibe"
+            "Il agit, sous le contrôle d'un second modèle",
+            "Il écrit dans le dossier du projet, sans internet",
+            "Il modifie les fichiers, et demande avant une commande"
           ]
         },
         {
-          "feature_fr": "Offre d'équipe qui l'inclut",
-          "feature_en": "Team plan that includes it",
+          "feature_fr": "Aide pendant la frappe",
+          "feature_en": "Aide pendant la frappe",
           "values": [
-            "Claude Team, dans chaque siège (Standard ou Premium, 5 fois plus d'usage)",
-            "ChatGPT Business : 20 $ par utilisateur et par mois en annuel, 25 $ en mensuel, dès un siège d'après l'aide d'OpenAI",
-            "Vibe Team : 24,99 $ HT par utilisateur et par mois"
+            "Aucune annoncée",
+            "Aucune annoncée",
+            "Oui, dans VS Code et JetBrains"
           ]
         },
         {
-          "feature_fr": "Offre individuelle d'entrée",
-          "feature_en": "Entry individual plan",
+          "feature_fr": "Modèles proposés",
+          "feature_en": "Modèles proposés",
           "values": [
-            "Claude Pro : 17 $ par mois en annuel, 20 $ en mensuel, pour un usage personnel",
-            "ChatGPT Plus : 20 $ par mois",
-            "Vibe Pro : 14,99 $ HT par mois, avec 15 $ de crédits API"
+            "Ceux de Claude",
+            "Ceux d'OpenAI",
+            "Ceux de Mistral, ou un modèle installé chez vous"
           ]
         },
         {
-          "feature_fr": "Entraînement sur vos données (offre d'équipe)",
-          "feature_en": "Training on your data (team plan)",
+          "feature_fr": "Siège d'équipe, par mois",
+          "feature_en": "Siège d'équipe, par mois",
           "values": [
-            "Aucun par défaut",
-            "Aucun par défaut",
-            "Actif tant que l'administrateur ne le coupe pas"
+            "21,60 € à l'année, 25,25 € au mois, TVA comprise",
+            "21 € à l'année, 26 € au mois",
+            "24,99 € HT"
           ]
         },
         {
-          "feature_fr": "Où sont stockées les données",
-          "feature_en": "Where data is stored",
+          "feature_fr": "Entraînement sur votre code, en équipe",
+          "feature_en": "Entraînement sur votre code, en équipe",
           "values": [
-            "Aux États-Unis ; trafic routé aux États-Unis, en Europe, en Asie ou en Australie",
-            "Résidence en Europe réservée aux clients Enterprise, Edu et API éligibles",
-            "Dans l'Union européenne par défaut ; transferts temporaires possibles selon la fonction"
+            "Non, par défaut",
+            "Non, par défaut",
+            "Oui, tant que l'administrateur ne le coupe pas"
           ]
         },
         {
-          "feature_fr": "SSO",
-          "feature_en": "SSO",
+          "feature_fr": "Où le code est stocké",
+          "feature_en": "Où le code est stocké",
           "values": [
-            "Oui (Team)",
-            "SAML (Business)",
-            "SAML en Enterprise ; non listé pour Team"
+            "États-Unis",
+            "Région choisie à l'achat, si elle est proposée",
+            "Union européenne, avec des transferts possibles"
           ]
         },
         {
-          "feature_fr": "Journaux d'audit, SCIM, rôles fins",
-          "feature_en": "Audit logs, SCIM, fine-grained roles",
+          "feature_fr": "Dépôts GitHub atteints",
+          "feature_en": "Dépôts GitHub atteints",
           "values": [
-            "Enterprise",
-            "Enterprise",
-            "Enterprise (journaux d'audit)"
+            "Ceux où l'application est installée, ou tous ceux du développeur",
+            "Ceux de l'environnement, une fois la limite activée",
+            "Ceux où l'application est installée"
           ]
         },
         {
-          "feature_fr": "Clés d'API utilisées par l'agent dans le cloud",
-          "feature_en": "API keys used by the agent in the cloud",
+          "feature_fr": "Clé d'API dans le cloud",
+          "feature_en": "Clé d'API dans le cloud",
           "values": [
-            "Secrets réseau ajoutés par un proxy hors de la machine : la session ne voit pas la clé",
-            "Secrets réseau remplacés par le proxy ; les variables d'environnement restent lisibles en clair",
-            "À demander à Mistral avant de lui confier des dépôts privés"
+            "Secret réseau, hors de sa portée",
+            "Secret réseau, hors de sa portée",
+            "Clés de test seulement"
           ]
         },
         {
-          "feature_fr": "Accès aux dépôts GitHub",
-          "feature_en": "GitHub repository access",
+          "feature_fr": "Connexion unique (SSO)",
+          "feature_en": "Connexion unique (SSO)",
           "values": [
-            "Application GitHub ou jeton gh : la session voit tout dépôt visible par le compte connecté",
-            "Dépôts connectés à Codex cloud ; aucune fonction cloud en mode clé d'API",
-            "Contexte GitHub et GitLab annoncé ; droits non détaillés"
+            "Comprise dans Team",
+            "Comprise dans Business",
+            "En Enterprise"
           ]
         },
         {
-          "feature_fr": "Licence de la CLI",
-          "feature_en": "CLI licence",
+          "feature_fr": "Par votre propre cloud",
+          "feature_en": "Par votre propre cloud",
           "values": [
-            "Licence à lire avant installation",
-            "Licence à lire avant installation",
-            "Apache 2.0 (version 3.0.4 du 30 octobre 2026)"
+            "Amazon, Google ou Microsoft",
+            "Amazon",
+            "Chez vous ou en cloud privé, en Enterprise"
           ]
         },
         {
-          "feature_fr": "Installation sur vos serveurs",
-          "feature_en": "On-premises deployment",
+          "feature_fr": "Code de l'outil ouvert",
+          "feature_en": "Code de l'outil ouvert",
           "values": [
-            "Via Bedrock, Vertex AI ou Microsoft Foundry dans votre cloud",
-            "À demander à OpenAI",
-            "Sur site ou cloud privé en Enterprise"
+            "Non",
+            "Oui, Apache 2.0",
+            "Oui, Apache 2.0, pour la version terminal"
           ]
         }
       ]
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Ce que je compare, et ce que je ne compare pas</h2>\n<p>Un agent de code est un assistant IA qui lit un dépôt de code, propose un plan, modifie plusieurs fichiers, lance les tests et ouvre une demande de fusion (pull request). Claude Code (Anthropic), Codex (OpenAI) et Mistral Vibe (Mistral AI) sont les agents inclus dans les offres d'équipe des trois éditeurs, comparées dans notre <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme#offres-equipe\">comparatif des offres d'équipe</a>. Si Claude est votre point de départ, lisez d'abord notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> ; pour l'usage de Claude Code par une équipe, le <a href=\"/ressources/guides/claude-code-entreprise\">guide Claude Code en entreprise</a>.</p>\n<p>Je ne note pas la qualité du code produit. Les comparatifs qui le font s'appuient sur quelques tâches d'essai ou sur des bancs d'essai publics, et le résultat dépend de votre dépôt. Je compare ce qui décide l'achat dans une PME : ce que l'offre inclut, où part le code, ce que l'administrateur contrôle, et comment l'agent accède à GitHub et à vos clés. Une condition vaut pour les trois : quelqu'un dans l'équipe relit le code avant fusion. Toutes les lignes viennent des pages des éditeurs, listées en bas de page.</p>\n<h2>Ce que chaque offre inclut</h2>\n<p>Claude Code est inclus dans toutes les offres payantes de Claude et en partage les limites d'usage : le terminal et les conversations puisent dans la même réserve. Sur Claude Team, chaque siège l'inclut, et un siège Premium donne cinq fois l'usage d'un siège Standard. Anthropic affiche 20 $ par siège Standard en facturation annuelle, 25 $ en mensuelle, et 100 $ ou 125 $ pour un siège Premium (voir le <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme#offres-equipe\">comparatif des offres d'équipe</a>). Claude Enterprise coûte 20 $ par siège et par mois, plus tout l'usage facturé au tarif de l'API : contrairement à Team, le siège ne comprend aucun usage. Au-delà des limites incluses, les trois éditeurs facturent l'usage supplémentaire en crédits ou au tarif de l'API. Les prix sont en dollars ; Anthropic et Mistral les affichent hors taxes.</p>\n<p>Codex est inclus dans toutes les offres ChatGPT, de Free à Enterprise. ChatGPT Business coûte 20 $ par utilisateur et par mois en annuel (25 $ en mensuel) et donne de plus grandes machines virtuelles pour les tâches cloud. Un seul siège payant suffit pour ouvrir un espace, d'après <a href=\"https://help.openai.com/en/articles/8792828-chatgpt-business-overview\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>. Une page de sa <a href=\"https://learn.chatgpt.com/docs/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">documentation</a> indique pourtant encore « 2+ users », deux utilisateurs au moins : vérifiez-le au moment de souscrire. Les limites se comptent par période de cinq heures, au même niveau pour un siège Business Standard que pour Plus, d'après OpenAI. Depuis le 24 juin 2026, selon l'aide d'OpenAI, les sièges « Codex seulement » facturés à l'usage ne sont plus proposés aux nouveaux espaces Business : une PME qui démarre passe par des sièges Business et des crédits partagés.</p>\n<p>Mistral Vibe réunit, depuis le changement de nom de Le Chat, l'assistant de travail et l'agent de code. Vibe Pro coûte 14,99 $ HT par mois avec 15 $ de crédits API, Vibe Team 24,99 $ HT par utilisateur et par mois. Enterprise est sur devis, avec SSO SAML, journaux d'audit et déploiement sur site. La CLI de Vibe est publiée sous licence Apache 2.0 sur GitHub (version 3.0.4 du 30 octobre 2026) : votre équipe peut en lire le code.</p>",
-      "html_en": "<h2>How to read this comparison</h2>\n<p>A coding agent is an AI assistant that reads a code repository, proposes a plan, edits several files, runs the tests and opens a pull request. Claude Code (Anthropic), Codex (OpenAI) and Mistral Vibe (Mistral AI) are the coding agents included in the team plans of the three vendors compared in our <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">team plans comparison</a>.</p>\n<p>This comparison does not rate the quality of the code produced. We ran no test for this page, and the comparisons read on 3 November 2026 that rank these agents rely on a few trial tasks or public benchmarks. One condition applies to all three: someone on the team reviews the code before merging. It compares what decides the purchase in an SMB: what the plan includes, where the code goes, what the administrator controls, and how the agent reaches GitHub and your keys. Every row comes from vendor pages read on 3 November 2026, listed at the bottom.</p>\n<h2>What each plan includes</h2>\n<p><strong>Claude Code</strong> is included in every paid Claude plan and shares its usage limits: the terminal and chats draw on the same pool. On Claude Team, every seat includes it; a Premium seat gives five times the usage of a Standard seat. The Claude Team seat price was not readable by our tool on the pricing page on 3 November 2026: on 1 November 2026 it was $20 annual or $25 monthly for a Standard seat, and $100 or $125 for a Premium seat (see our <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">team plans comparison</a>). Claude Enterprise costs $20 per seat per month plus all usage billed at API rates: the seat includes no usage, unlike Team. Beyond included limits, all three vendors bill extra usage in credits or at API rates. Prices are in dollars, excluding tax at Anthropic and Mistral; the OpenAI page read does not say.</p>\n<p><strong>Codex</strong> is included in every ChatGPT plan, from Free to Enterprise. ChatGPT Business costs $20 per user per month annually ($25 monthly) and gives larger virtual machines for cloud tasks. A single paid seat is enough to open a workspace, according to <a href=\"https://help.openai.com/en/articles/8792828-chatgpt-business-overview\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's help centre</a>. Yet one page of its <a href=\"https://learn.chatgpt.com/docs/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">documentation</a> still says \"2+ users\": check when you subscribe. Limits are counted per five-hour window, at the same level for a Standard Business seat as for Plus according to OpenAI. Usage-billed \"Codex only\" seats are no longer offered to new Business workspaces since 24 June 2026, according to OpenAI's help centre: an SMB starting now goes through Business seats and shared credits.</p>\n<p><strong>Mistral Vibe</strong> brings together, since Le Chat was renamed, the work assistant and the coding agent. Vibe Pro costs $14.99 excl. tax per month with $15 of API credits; Vibe Team $24.99 excl. tax per user per month; Enterprise is on quote, with SAML SSO, audit logs and on-premises deployment. The Vibe CLI is published under the Apache 2.0 licence on GitHub (version 3.0.4 of 30 October 2026): your team can read its code.</p>"
+      "background": "paper",
+      "html_fr": "<h2 id=\"methode\">Ce que je compare, et ce que je ne compare pas</h2>\n<p>Je ne note pas la qualité du code produit. Elle dépend de votre projet, et un classement vieillit à chaque nouveau modèle. Je compare ce qu'un dirigeant signe : un abonnement, un lieu de stockage, des droits d'accès.</p>\n<p>Les prix sont ceux de décembre 2026, hors taxes ; OpenAI ne précise pas si la TVA est comprise. Un « dépôt » est le dossier du projet avec tout son historique. Et sachez de quel côté je penche : j'installe Claude chez mes clients. L'essai proposé plus bas dira si j'ai tort chez vous.</p>",
+      "html_en": "<h2 id=\"methode\">Ce que je compare, et ce que je ne compare pas</h2>\n<p>Je ne note pas la qualité du code produit. Elle dépend de votre projet, et un classement vieillit à chaque nouveau modèle. Je compare ce qu'un dirigeant signe : un abonnement, un lieu de stockage, des droits d'accès.</p>\n<p>Les prix sont ceux de décembre 2026, hors taxes ; OpenAI ne précise pas si la TVA est comprise. Un « dépôt » est le dossier du projet avec tout son historique. Et sachez de quel côté je penche : j'installe Claude chez mes clients. L'essai proposé plus bas dira si j'ai tort chez vous.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Où part votre code, et qui s'entraîne dessus</h2>\n<p>Un agent de code envoie au modèle les fichiers qu'il lit. Même quand il tourne sur le poste du développeur, le code part chez l'éditeur pour être traité. La bonne question n'est donc pas « local ou cloud » mais « chez qui, où, et pour quel usage ».</p>\n<p>Anthropic écrit que les données de ses offres commerciales sont stockées aux États-Unis et que le trafic peut être routé aux États-Unis, en Europe, en Asie ou en Australie (article du 15 juin 2026). Claude Team et Enterprise n'entraînent aucun modèle sur vos données par défaut. Une entreprise qui doit garder le traitement dans son propre cloud peut faire tourner Claude Code sur Amazon Bedrock, Google Vertex AI ou Microsoft Foundry, avec ses propres clés. Pour le reste de l'offre d'Anthropic, le guide pour <a href=\"/ressources/guides/claude-ia\">bien utiliser Claude</a> fait le tour.</p>\n<p>OpenAI n'entraîne pas ses modèles sur les données de ChatGPT Business et Enterprise par défaut. La résidence des données en Europe est réservée aux clients Enterprise, Edu et API éligibles : ChatGPT Business n'y a pas accès.</p>\n<p>Mistral AI héberge dans l'Union européenne par défaut, avec des transferts temporaires hors de l'Union possibles selon la fonction utilisée, encadrés par les clauses contractuelles types (article du 12 août 2026). C'est le seul des trois où l'entraînement est actif par défaut : sur Vibe Team, il le reste tant que l'administrateur ne le coupe pas pour toute l'organisation, alors que sur Vibe Enterprise il est désactivé par défaut (article du 3 septembre 2026). Le réglage de l'API est séparé : couper l'un ne coupe pas l'autre.</p>\n<p>Pour une PME qui écrit du code pour ses clients, la ligne qui pèse est souvent le contrat client : certains interdisent d'envoyer leur code hors de l'Union européenne. Je le lis avant de comparer les outils, parce qu'il peut décider à lui seul.</p>",
-      "html_en": "<h2>Where your code goes, and who trains on it</h2>\n<p>A coding agent sends the files it reads to the model. Even when the agent runs on the developer's machine, the code goes to the vendor for processing. So the question is not \"local or cloud\" but \"with whom, where, and for what use\".</p>\n<ul>\n<li><strong>Anthropic</strong> writes that data from its commercial plans is stored in the US, and that traffic may be routed to the US, Europe, Asia or Australia (article of 15 June 2026). Claude Team and Enterprise train no model on your data by default. A company that must keep processing in its own cloud can run Claude Code on Amazon Bedrock, Google Vertex AI or Microsoft Foundry, with its own keys.</li>\n<li><strong>OpenAI</strong> does not train its models on ChatGPT Business and Enterprise data by default. Data residency in Europe is reserved for eligible Enterprise, Edu and API customers: ChatGPT Business does not get it.</li>\n<li><strong>Mistral AI</strong> hosts data in the European Union by default, with temporary transfers outside the Union possible depending on the feature, covered by standard contractual clauses (article of 12 August 2026). On Vibe Team, training on your exchanges stays on until the administrator turns it off for the whole organisation; on Vibe Enterprise, it is off by default (article of 3 September 2026). The API setting is separate: turning one off does not turn off the other.</li>\n</ul>\n<p>For an SMB writing code for its clients, the line that matters is often the client contract: some forbid sending their code outside the European Union. Read it before choosing the tool.</p>"
+      "html_fr": "<h2 id=\"prix\">Combien coûte chaque agent pour trois développeurs ?</h2>\n<table>\n<thead><tr><th>Offre d'équipe</th><th>Trois sièges, payés au mois</th><th>Ce qui s'ajoute</th></tr></thead>\n<tbody>\n<tr><td>Claude Team, Standard</td><td>3 × 25,25 € = 75,75 € TTC</td><td>L'usage au-delà du quota, si vous l'autorisez</td></tr>\n<tr><td>ChatGPT Business, Standard</td><td>3 × 26 € = 78 €</td><td>L'usage au-delà du quota, en crédits</td></tr>\n<tr><td>Grok Build Teams, Premium</td><td>3 × 30 $ = 90 $ HT</td><td>Claude, GPT et Gemini, dès la première demande</td></tr>\n<tr><td>Mistral Vibe Team</td><td>3 × 24,99 € = 74,97 € HT</td><td>L'usage au-delà du quota, en crédits</td></tr>\n</tbody></table>\n<p>Une quinzaine d'euros par mois sépare le moins cher du plus cher : ce n'est pas le siège qui tranche. Une heure de relecture en plus par semaine coûte davantage.</p>\n<p>Anthropic et OpenAI vendent aussi un siège Premium, à 126,28 € et à 130 € au mois. Le premier donne cinq fois l'usage d'un siège Standard, le second retire la limite par tranche de cinq heures. Commencez en Standard, vous verrez vite qui bute.</p>\n<p>Évitez les offres individuelles, même pour une personne seule. En Europe, les conditions de Claude Pro excluent l'usage professionnel, et OpenAI destine Plus aux particuliers.</p>\n<p>L'abonnement sert aussi à ceux qui ne codent pas. Ce qu'ils y gagnent est dans le <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">comparatif de ChatGPT, Claude, Gemini et Perplexity</a> ; les sièges et les réglages d'OpenAI, dans le guide <a href=\"/ressources/guides/chatgpt-business\">ChatGPT Business</a>.</p>",
+      "html_en": "<h2 id=\"prix\">Combien coûte chaque agent pour trois développeurs ?</h2>\n<table>\n<thead><tr><th>Offre d'équipe</th><th>Trois sièges, payés au mois</th><th>Ce qui s'ajoute</th></tr></thead>\n<tbody>\n<tr><td>Claude Team, Standard</td><td>3 × 25,25 € = 75,75 € TTC</td><td>L'usage au-delà du quota, si vous l'autorisez</td></tr>\n<tr><td>ChatGPT Business, Standard</td><td>3 × 26 € = 78 €</td><td>L'usage au-delà du quota, en crédits</td></tr>\n<tr><td>Grok Build Teams, Premium</td><td>3 × 30 $ = 90 $ HT</td><td>Claude, GPT et Gemini, dès la première demande</td></tr>\n<tr><td>Mistral Vibe Team</td><td>3 × 24,99 € = 74,97 € HT</td><td>L'usage au-delà du quota, en crédits</td></tr>\n</tbody></table>\n<p>Une quinzaine d'euros par mois sépare le moins cher du plus cher : ce n'est pas le siège qui tranche. Une heure de relecture en plus par semaine coûte davantage.</p>\n<p>Anthropic et OpenAI vendent aussi un siège Premium, à 126,28 € et à 130 € au mois. Le premier donne cinq fois l'usage d'un siège Standard, le second retire la limite par tranche de cinq heures. Commencez en Standard, vous verrez vite qui bute.</p>\n<p>Évitez les offres individuelles, même pour une personne seule. En Europe, les conditions de Claude Pro excluent l'usage professionnel, et OpenAI destine Plus aux particuliers.</p>\n<p>L'abonnement sert aussi à ceux qui ne codent pas. Ce qu'ils y gagnent est dans le <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">comparatif de ChatGPT, Claude, Gemini et Perplexity</a> ; les sièges et les réglages d'OpenAI, dans le guide <a href=\"/ressources/guides/chatgpt-business\">ChatGPT Business</a>.</p>"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>GitHub et clés d'API : ce qu'il faut régler le premier jour</h2>\n<p>Un agent qui pousse du code et appelle des API agit avec vos droits. Les pages des éditeurs font ressortir trois pièges, que les comparatifs listés en bas de page ne citent pas.</p>\n<ol>\n<li>L'accès GitHub de Claude Code se règle sur GitHub, pas sur Claude. D'après la documentation d'Anthropic, une session cloud peut accéder à tout dépôt que le compte GitHub connecté peut voir, pas seulement à ceux où l'application Claude est installée : l'installation sert aux notifications de demandes de fusion, pas au contrôle d'accès. Le proxy GitHub refuse la suppression de branches et l'envoi d'étiquettes, mais ne limite pas les branches sur lesquelles l'agent pousse. Réglage du premier jour : un compte GitHub qui ne voit que les dépôts utiles, et une règle de protection sur la branche principale.</li>\n<li>Chez Codex, une variable d'environnement n'est pas un secret. Dans l'environnement cloud actuel, le proxy remplace un secret réseau pour les seuls domaines autorisés, alors qu'une variable d'environnement est lue en clair par les programmes de la tâche : une clé d'API rangée là est lisible par l'agent. Côté Anthropic, les secrets réseau de Claude Code sont aussi ajoutés hors de la machine de la session, qui ne voit jamais la clé.</li>\n<li>Chez Mistral, l'entraînement se coupe à la main. Dans le panneau d'administration, rubrique Vibe puis Privacy, désactivez « Allow your interactions to be used to train our models » ; refaites la même chose pour l'API dans Privacy, rubrique Anonymous improvement data, si l'équipe utilise une clé d'API.</li>\n</ol>\n<p>Deux réglages valent pour les trois : un accès réseau minimal pour les tâches cloud (Claude Code démarre au niveau « Trusted », limité aux registres de paquets et à quelques domaines ; Codex Cloud (Legacy), la version précédente selon OpenAI, coupait internet pendant la phase de travail de l'agent par défaut), et un plafond de dépense ou une alerte d'usage dès l'ouverture des comptes.</p>\n<p>Régler ces droits avant que l'agent touche vos dépôts fait partie d'une <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> : l'outil est déployé avec ses limites écrites, pas livré avec ses réglages par défaut.</p>",
-      "html_en": "<h2>GitHub and API keys: what to set on day one</h2>\n<p>An agent that pushes code and calls APIs acts with your rights. The vendor pages read on 3 November 2026 show three traps none of the five top-ranking comparisons read the same day (listed at the bottom) mention.</p>\n<ol>\n<li><strong>Claude Code's GitHub access is set on GitHub, not in Claude.</strong> According to Anthropic's documentation, a cloud session can reach any repository the connected GitHub account can see, not only those where the Claude app is installed: installing it enables pull request webhooks, it is not an access control. The GitHub proxy refuses branch deletions and tag pushes, but does not limit which branches the agent pushes to. Day-one setting: a GitHub account that only sees the useful repositories, and a protection rule on the main branch.</li>\n<li><strong>In Codex, an environment variable is not a secret.</strong> In the current Codex cloud environment, a network secret is substituted by the proxy for allowed domains only, while an environment variable is read in clear by the task's programs. An API key stored as an environment variable is readable by the agent. On Anthropic's side, Claude Code network secrets are also attached outside the session's machine, which never sees the key.</li>\n<li><strong>At Mistral, training is turned off by hand.</strong> In the admin panel, under Vibe then Privacy, turn off \"Allow your interactions to be used to train our models\"; do the same for the API under Privacy, Anonymous improvement data, if the team uses an API key.</li>\n</ol>\n<p>Two settings apply to all three: minimal network access for cloud tasks (Claude Code starts at the \"Trusted\" level, limited to package registries and a few domains; Codex Cloud (Legacy), the previous version according to OpenAI, cut internet during the agent phase by default), and a spending cap or usage alert as soon as accounts open.</p>"
-    },
-    {
-      "type": "decision-list",
       "background": "paper",
-      "kicker_fr": "§ Quand choisir quoi",
-      "kicker_en": "§ When to choose which",
-      "heading_fr": "Le bon agent selon <i>votre situation</i>",
-      "heading_en": "The right agent for <i>your situation</i>",
-      "items": [
-        {
-          "label_fr": "Toute l'équipe a déjà Claude Team : commencez par Claude Code, il est dans chaque siège. Réglez d'abord les droits du compte GitHub connecté.",
-          "label_en": "The whole team already has Claude Team: start with Claude Code, it is in every seat. Set the connected GitHub account's rights first."
-        },
-        {
-          "label_fr": "L'entreprise travaille déjà dans ChatGPT Business : Codex est inclus, avec de plus grandes machines pour les tâches cloud. Rangez les clés en secrets réseau, pas en variables d'environnement.",
-          "label_en": "The company already works in ChatGPT Business: Codex is included, with larger machines for cloud tasks. Store keys as network secrets, not environment variables."
-        },
-        {
-          "label_fr": "Votre code ou celui de vos clients doit rester dans l'Union européenne : Mistral Vibe Team, avec l'entraînement coupé le premier jour. Le déploiement sur vos serveurs demande Vibe Enterprise.",
-          "label_en": "Your code or your clients' must stay in the European Union: Mistral Vibe Team, with training turned off on day one. Deployment on your servers requires Vibe Enterprise."
-        },
-        {
-          "label_fr": "Vous devez garder le traitement dans votre propre compte cloud : Claude Code sur Bedrock, Vertex AI ou Microsoft Foundry, ou Vibe Enterprise sur site.",
-          "label_en": "You must keep processing in your own cloud account: Claude Code on Bedrock, Vertex AI or Microsoft Foundry, or Vibe Enterprise on premises."
-        },
-        {
-          "label_fr": "Vous avez besoin de journaux d'audit, de SCIM ou de rôles fins : les trois éditeurs les réservent à leur offre Enterprise. Pour une équipe de quelques développeurs, ce critère ne tranche pas.",
-          "label_en": "You need audit logs, SCIM or fine-grained roles: all three vendors reserve them for Enterprise. For a team of a few developers, it is not the deciding criterion."
-        },
-        {
-          "label_fr": "Votre équipe veut lire le code de l'agent qu'elle installe : la CLI de Mistral Vibe est sous licence Apache 2.0.",
-          "label_en": "Your team wants to read the code of the agent it installs: the Mistral Vibe CLI is under the Apache 2.0 licence."
-        },
-        {
-          "label_fr": "Personne dans l'entreprise ne relit de code : aucun des trois. Un agent de code accélère un développeur, il ne le remplace pas.",
-          "label_en": "Nobody in the company reviews code: none of the three. A coding agent speeds up a developer, it does not replace one."
-        }
-      ]
+      "html_fr": "<h2 id=\"donnees\">Où part votre code, et qui s'entraîne dessus ?</h2>\n<p>Un agent envoie au modèle les fichiers qu'il lit, même quand il tourne sur votre ordinateur. Partez donc de votre contrainte :</p>\n<ul>\n<li><strong>Rien ne doit entraîner un modèle.</strong> Claude Team et ChatGPT Business ne le font pas par défaut. Dans Cursor, imposez le « Privacy Mode » à toute l'équipe. Chez Mistral, coupez « Allow your interactions to be used to train our models », rubrique Vibe puis Privacy ; l'API a son propre réglage (<a href=\"https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Mistral</a>).</li>\n<li><strong>Le code doit être hébergé en Europe.</strong> Mistral le fait par défaut, avec des transferts temporaires possibles selon la fonction (<a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Mistral</a>). ChatGPT Business peut proposer une région à l'achat, sans retour possible ; une copie de chaque échange reste un temps aux États-Unis (<a href=\"https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored\" target=\"_blank\" rel=\"noopener noreferrer\">aide d'OpenAI</a>).</li>\n<li><strong>Le calcul doit rester dans votre cloud.</strong> Claude Code fonctionne par Amazon, Google ou Microsoft (<a href=\"https://code.claude.com/docs/en/third-party-integrations\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>), Codex <a href=\"https://learn.chatgpt.com/docs/amazon-bedrock\" target=\"_blank\" rel=\"noopener noreferrer\">par Amazon</a>.</li>\n<li><strong>Rien ne doit sortir de vos murs.</strong> Mistral Vibe accepte un <a href=\"https://docs.mistral.ai/vibe/code/cli/offline-models\" target=\"_blank\" rel=\"noopener noreferrer\">modèle ouvert installé chez vous</a>. Il faut une carte graphique de 24 Go au moins, et l'agent lit alors moins de code à la fois.</li>\n</ul>\n<p>Vous codez pour des clients ? Relisez leurs contrats avant de comparer les outils. Certains interdisent que leur code quitte l'Union européenne, et cette ligne décide avant le prix.</p>",
+      "html_en": "<h2 id=\"donnees\">Où part votre code, et qui s'entraîne dessus ?</h2>\n<p>Un agent envoie au modèle les fichiers qu'il lit, même quand il tourne sur votre ordinateur. Partez donc de votre contrainte :</p>\n<ul>\n<li><strong>Rien ne doit entraîner un modèle.</strong> Claude Team et ChatGPT Business ne le font pas par défaut. Dans Cursor, imposez le « Privacy Mode » à toute l'équipe. Chez Mistral, coupez « Allow your interactions to be used to train our models », rubrique Vibe puis Privacy ; l'API a son propre réglage (<a href=\"https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Mistral</a>).</li>\n<li><strong>Le code doit être hébergé en Europe.</strong> Mistral le fait par défaut, avec des transferts temporaires possibles selon la fonction (<a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Mistral</a>). ChatGPT Business peut proposer une région à l'achat, sans retour possible ; une copie de chaque échange reste un temps aux États-Unis (<a href=\"https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored\" target=\"_blank\" rel=\"noopener noreferrer\">aide d'OpenAI</a>).</li>\n<li><strong>Le calcul doit rester dans votre cloud.</strong> Claude Code fonctionne par Amazon, Google ou Microsoft (<a href=\"https://code.claude.com/docs/en/third-party-integrations\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>), Codex <a href=\"https://learn.chatgpt.com/docs/amazon-bedrock\" target=\"_blank\" rel=\"noopener noreferrer\">par Amazon</a>.</li>\n<li><strong>Rien ne doit sortir de vos murs.</strong> Mistral Vibe accepte un <a href=\"https://docs.mistral.ai/vibe/code/cli/offline-models\" target=\"_blank\" rel=\"noopener noreferrer\">modèle ouvert installé chez vous</a>. Il faut une carte graphique de 24 Go au moins, et l'agent lit alors moins de code à la fois.</li>\n</ul>\n<p>Vous codez pour des clients ? Relisez leurs contrats avant de comparer les outils. Certains interdisent que leur code quitte l'Union européenne, et cette ligne décide avant le prix.</p>"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Trois vérifications avant de signer</h2>\n<ul>\n<li>La qualité du code sur votre dépôt : donnez la même tâche réelle aux agents que vous hésitez à prendre, laissez-les travailler une semaine et relisez les demandes de fusion. Aucun tableau ne remplace cet essai.</li>\n<li>La licence des CLI de Claude Code et de Codex, si votre équipe doit lire ou auditer le code de l'outil qu'elle installe.</li>\n<li>La gestion des secrets et des droits GitHub des agents distants de Mistral Vibe : demandez-la à Mistral avant de lui confier des dépôts privés.</li>\n</ul>\n<h2>Sources</h2>\n<ul>\n<li>Anthropic : <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs</a> ; <a href=\"https://support.claude.com/fr/articles/11845131-utiliser-claude-code-avec-votre-plan-team-ou-enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code avec Team ou Enterprise</a> ; <a href=\"https://claude.com/fr/product/claude-code/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code pour l'entreprise</a> ; <a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code dans le cloud</a> ; <a href=\"https://code.claude.com/docs/en/cloud-environments\" rel=\"noopener noreferrer\" target=\"_blank\">environnements cloud</a> ; <a href=\"https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers\" rel=\"noopener noreferrer\" target=\"_blank\">localisation des serveurs</a> (15 juin 2026).</li>\n<li>OpenAI : <a href=\"https://learn.chatgpt.com/docs/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de Codex</a> ; <a href=\"https://help.openai.com/articles/11487671\" rel=\"noopener noreferrer\" target=\"_blank\">tarification flexible Business et Enterprise</a> ; <a href=\"https://learn.chatgpt.com/docs/environments/cloud-environment\" rel=\"noopener noreferrer\" target=\"_blank\">environnements cloud de Codex</a> ; <a href=\"https://learn.chatgpt.com/docs/enterprise/admin-setup\" rel=\"noopener noreferrer\" target=\"_blank\">guide de déploiement administrateur</a> ; <a href=\"https://openai.com/business-data/\" rel=\"noopener noreferrer\" target=\"_blank\">données des entreprises</a>.</li>\n<li>Mistral AI : <a href=\"https://mistral.ai/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs</a> ; <a href=\"https://mistral.ai/products/vibe/\" rel=\"noopener noreferrer\" target=\"_blank\">Vibe</a> ; <a href=\"https://github.com/mistralai/mistral-vibe\" rel=\"noopener noreferrer\" target=\"_blank\">dépôt de la CLI</a> ; <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">stockage des données</a> (12 août 2026) ; <a href=\"https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training\" rel=\"noopener noreferrer\" target=\"_blank\">entraînement</a> (3 septembre 2026).</li>\n<li>Comparatifs publiés sur le sujet : <a href=\"https://lobsterone.ai/blog/claude-code-vs-codex-vs-mistral-vibe/\" rel=\"noopener noreferrer\" target=\"_blank\">LobsterOne</a> (9 juin 2026) ; <a href=\"https://findskill.ai/blog/mistral-vibe-vs-claude-code-vs-codex-day-3/\" rel=\"noopener noreferrer\" target=\"_blank\">FindSkill</a> (2 mai 2026) ; <a href=\"https://www.datacamp.com/fr/blog/codex-vs-claude-code\" rel=\"noopener noreferrer\" target=\"_blank\">DataCamp</a> (17 avril 2026) ; <a href=\"https://ethanolle.com/claude-code-vs-codex/\" rel=\"noopener noreferrer\" target=\"_blank\">Ethan Olle</a> (27 août 2026) ; <a href=\"https://getunblocked.com/blog/claude-code-vs-codex/\" rel=\"noopener noreferrer\" target=\"_blank\">Unblocked</a> (6 août 2026).</li>\n</ul>",
-      "html_en": "<h2>What this comparison does not know</h2>\n<ul>\n<li>No test of the three agents was run for this page: nothing here says which writes the best code.</li>\n<li>The licence of the Claude Code and Codex CLIs was not checked on 3 November 2026.</li>\n<li>The Claude Team seat price dates from 1 November 2026 (page not readable on 3 November 2026).</li>\n<li>Secret handling and GitHub rights of Mistral Vibe remote agents are not described in the pages read.</li>\n</ul>\n<h2>Sources, read on 3 November 2026</h2>\n<ul>\n<li>Anthropic : <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs</a> ; <a href=\"https://support.claude.com/fr/articles/11845131-utiliser-claude-code-avec-votre-plan-team-ou-enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code avec Team ou Enterprise</a> ; <a href=\"https://claude.com/fr/product/claude-code/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code pour l'entreprise</a> ; <a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Code dans le cloud</a> ; <a href=\"https://code.claude.com/docs/en/cloud-environments\" rel=\"noopener noreferrer\" target=\"_blank\">environnements cloud</a> ; <a href=\"https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers\" rel=\"noopener noreferrer\" target=\"_blank\">localisation des serveurs</a> (15 June 2026).</li>\n<li>OpenAI : <a href=\"https://learn.chatgpt.com/docs/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs de Codex</a> ; <a href=\"https://help.openai.com/articles/11487671\" rel=\"noopener noreferrer\" target=\"_blank\">tarification flexible Business et Enterprise</a> ; <a href=\"https://learn.chatgpt.com/docs/environments/cloud-environment\" rel=\"noopener noreferrer\" target=\"_blank\">environnements cloud de Codex</a> ; <a href=\"https://learn.chatgpt.com/docs/enterprise/admin-setup\" rel=\"noopener noreferrer\" target=\"_blank\">guide de déploiement administrateur</a> ; <a href=\"https://openai.com/business-data/\" rel=\"noopener noreferrer\" target=\"_blank\">données des entreprises</a>.</li>\n<li>Comparisons read in the top results : <a href=\"https://lobsterone.ai/blog/claude-code-vs-codex-vs-mistral-vibe/\" rel=\"noopener noreferrer\" target=\"_blank\">LobsterOne</a> (9 June 2026) ; <a href=\"https://findskill.ai/blog/mistral-vibe-vs-claude-code-vs-codex-day-3/\" rel=\"noopener noreferrer\" target=\"_blank\">FindSkill</a> (2 May 2026) ; <a href=\"https://www.datacamp.com/fr/blog/codex-vs-claude-code\" rel=\"noopener noreferrer\" target=\"_blank\">DataCamp</a> (17 April 2026) ; <a href=\"https://ethanolle.com/claude-code-vs-codex/\" rel=\"noopener noreferrer\" target=\"_blank\">Ethan Olle</a> (27 August 2026) ; <a href=\"https://getunblocked.com/blog/claude-code-vs-codex/\" rel=\"noopener noreferrer\" target=\"_blank\">Unblocked</a> (6 August 2026).</li>\n<li>Mistral AI : <a href=\"https://mistral.ai/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs</a> ; <a href=\"https://mistral.ai/products/vibe/\" rel=\"noopener noreferrer\" target=\"_blank\">Vibe</a> ; <a href=\"https://github.com/mistralai/mistral-vibe\" rel=\"noopener noreferrer\" target=\"_blank\">dépôt de la CLI</a> ; <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">stockage des données</a> (12 August 2026) ; <a href=\"https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training\" rel=\"noopener noreferrer\" target=\"_blank\">entraînement</a> (3 septembre 2026).</li>\n</ul>"
+      "background": "paper",
+      "html_fr": "<h2 id=\"github\">GitHub et clés d'API : cinq réglages avant la première tâche</h2>\n<p>Un agent qui modifie du code agit avec vos droits. Réglez-les avant de lui ouvrir un dépôt, pendant que rien n'est encore branché.</p>\n<ol>\n<li><strong>Choisissez les dépôts un par un.</strong> Claude, Cursor et Mistral passent par une application GitHub : cochez les dépôts utiles, jamais « All repositories ». Chez Codex, activez « Limit Git access to selected repositories ».</li>\n<li><strong>Laissez fermé le raccourci de Claude Code.</strong> La commande <code>/web-setup</code> envoie le jeton GitHub du développeur et ouvre tout ce qu'il voit. Sur Team, elle reste masquée tant qu'un propriétaire n'active pas « Quick setup » (<a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>).</li>\n<li><strong>Protégez la branche principale.</strong> La règle se pose dans GitHub, et vaut pour les quatre. Sans elle, l'agent peut envoyer son travail droit dans la version que vos clients utilisent.</li>\n<li><strong>Rangez chaque clé en secret réseau.</strong> Chez Claude, <a href=\"https://learn.chatgpt.com/docs/environments/cloud-environments\" target=\"_blank\" rel=\"noopener noreferrer\">Codex</a> et Cursor, la clé reste hors de la machine de l'agent et ne part que vers les adresses autorisées. Une variable d'environnement, elle, se lit en clair. Mistral demande <a href=\"https://docs.mistral.ai/vibe/code/web/sandbox-environment\" target=\"_blank\" rel=\"noopener noreferrer\">des clés de test</a>, sans rien de réel.</li>\n<li><strong>Limitez internet et la dépense.</strong> N'ouvrez que les sites d'où viennent les bibliothèques du projet ; Mistral n'offre pas encore ce filtre. Posez ensuite un plafond mensuel.</li>\n</ol>\n<p>Vous voulez aussi lui brancher votre suivi de tickets ? Les quatre parlent MCP (Model Context Protocol), la prise commune des agents. Commencez par un compte en lecture seule.</p>\n<p>Qui pose ces réglages, et qui les relit quand un développeur s'en va ? Le guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a> donne la marche à suivre. Vous préférez confier ce travail ? Il fait partie d'une <a href=\"/services/integration-claude\">intégration de Claude</a>.</p>",
+      "html_en": "<h2 id=\"github\">GitHub et clés d'API : cinq réglages avant la première tâche</h2>\n<p>Un agent qui modifie du code agit avec vos droits. Réglez-les avant de lui ouvrir un dépôt, pendant que rien n'est encore branché.</p>\n<ol>\n<li><strong>Choisissez les dépôts un par un.</strong> Claude, Cursor et Mistral passent par une application GitHub : cochez les dépôts utiles, jamais « All repositories ». Chez Codex, activez « Limit Git access to selected repositories ».</li>\n<li><strong>Laissez fermé le raccourci de Claude Code.</strong> La commande <code>/web-setup</code> envoie le jeton GitHub du développeur et ouvre tout ce qu'il voit. Sur Team, elle reste masquée tant qu'un propriétaire n'active pas « Quick setup » (<a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\" target=\"_blank\" rel=\"noopener noreferrer\">documentation</a>).</li>\n<li><strong>Protégez la branche principale.</strong> La règle se pose dans GitHub, et vaut pour les quatre. Sans elle, l'agent peut envoyer son travail droit dans la version que vos clients utilisent.</li>\n<li><strong>Rangez chaque clé en secret réseau.</strong> Chez Claude, <a href=\"https://learn.chatgpt.com/docs/environments/cloud-environments\" target=\"_blank\" rel=\"noopener noreferrer\">Codex</a> et Cursor, la clé reste hors de la machine de l'agent et ne part que vers les adresses autorisées. Une variable d'environnement, elle, se lit en clair. Mistral demande <a href=\"https://docs.mistral.ai/vibe/code/web/sandbox-environment\" target=\"_blank\" rel=\"noopener noreferrer\">des clés de test</a>, sans rien de réel.</li>\n<li><strong>Limitez internet et la dépense.</strong> N'ouvrez que les sites d'où viennent les bibliothèques du projet ; Mistral n'offre pas encore ce filtre. Posez ensuite un plafond mensuel.</li>\n</ol>\n<p>Vous voulez aussi lui brancher votre suivi de tickets ? Les quatre parlent MCP (Model Context Protocol), la prise commune des agents. Commencez par un compte en lecture seule.</p>\n<p>Qui pose ces réglages, et qui les relit quand un développeur s'en va ? Le guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a> donne la marche à suivre. Vous préférez confier ce travail ? Il fait partie d'une <a href=\"/services/integration-claude\">intégration de Claude</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"essai\">Comment les départager sur votre propre code ?</h2>\n<p>Une semaine suffit, avec deux agents : celui que vous payez déjà, et un autre.</p>\n<ol>\n<li>Prenez un vrai ticket, un bug connu par exemple, et écrivez le test qui doit passer.</li>\n<li>Écrivez les consignes du projet dans un fichier <code>AGENTS.md</code> : les commandes à lancer, les dossiers à ne pas toucher. Les quatre le lisent.</li>\n<li>Donnez le même ticket aux deux, chacun sur sa branche.</li>\n<li>Notez le temps de relecture, le nombre de relances et la part du quota consommée.</li>\n<li>Recommencez avec un ticket facile, puis avec un ticket que personne ne veut prendre.</li>\n</ol>\n<p>Gardez l'agent dont le travail se relit le plus vite. Jusque-là, payez au mois.</p>\n<p>Rien n'est installé ? Une ligne de commande suffit, ou l'application de bureau : voyez <a href=\"/ressources/guides/installer-claude-code\">comment installer Claude Code</a>. Votre équipe n'a jamais confié une tâche à un agent ? La <a href=\"/formations/claude-code\">formation Claude Code</a> se fait sur votre projet.</p>",
+      "html_en": "<h2 id=\"essai\">Comment les départager sur votre propre code ?</h2>\n<p>Une semaine suffit, avec deux agents : celui que vous payez déjà, et un autre.</p>\n<ol>\n<li>Prenez un vrai ticket, un bug connu par exemple, et écrivez le test qui doit passer.</li>\n<li>Écrivez les consignes du projet dans un fichier <code>AGENTS.md</code> : les commandes à lancer, les dossiers à ne pas toucher. Les quatre le lisent.</li>\n<li>Donnez le même ticket aux deux, chacun sur sa branche.</li>\n<li>Notez le temps de relecture, le nombre de relances et la part du quota consommée.</li>\n<li>Recommencez avec un ticket facile, puis avec un ticket que personne ne veut prendre.</li>\n</ol>\n<p>Gardez l'agent dont le travail se relit le plus vite. Jusque-là, payez au mois.</p>\n<p>Rien n'est installé ? Une ligne de commande suffit, ou l'application de bureau : voyez <a href=\"/ressources/guides/installer-claude-code\">comment installer Claude Code</a>. Votre équipe n'a jamais confié une tâche à un agent ? La <a href=\"/formations/claude-code\">formation Claude Code</a> se fait sur votre projet.</p>"
     },
     {
       "type": "related-cards-band",
@@ -417,22 +501,22 @@
       "kicker_en": "§ Go further",
       "cards": [
         {
-          "kicker_fr": "Comparatif",
-          "kicker_en": "Comparison",
-          "title_fr": "ChatGPT, Claude, Gemini ou Perplexity ?",
-          "title_en": "ChatGPT, Claude, Gemini or Perplexity: which AI to choose",
-          "lead_fr": "Gemini sous Workspace, Perplexity pour la veille : six situations, une réponse chacune.",
-          "lead_en": "ChatGPT, Claude, Gemini or Perplexity for an SMB: grid by use, team plan prices and data conditions, read at the source on 16 October 2026.",
-          "href": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme"
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Claude Code en entreprise",
+          "title_en": "Claude Code en entreprise",
+          "lead_fr": "Ce qu'il fait, ce qu'il coûte, et les réglages d'un déploiement en équipe.",
+          "lead_en": "Ce qu'il fait, ce qu'il coûte, et les réglages d'un déploiement en équipe.",
+          "href": "/ressources/guides/claude-code-entreprise"
         },
         {
-          "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation Claude Code",
-          "title_en": "Claude Code training",
-          "lead_fr": "Apprendre à faire avancer un projet réel avec un agent de code, étape par étape.",
-          "lead_en": "Learn to move a real project forward with a coding agent, step by step.",
-          "href": "/formations/claude-code"
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "Application métier : acheter ou faire développer",
+          "title_en": "Application métier : acheter ou faire développer",
+          "lead_fr": "Vous n'avez pas de développeur ? Commencez par cette question, avant tout agent.",
+          "lead_en": "Vous n'avez pas de développeur ? Commencez par cette question, avant tout agent.",
+          "href": "/blog/application-metier-exemples-pme"
         }
       ]
     },
@@ -441,44 +525,50 @@
       "background": "paper-2",
       "kicker_fr": "§ Questions fréquentes",
       "kicker_en": "§ Frequently asked",
-      "h2_fr": "Claude Code, Codex ou Mistral Vibe : vos questions",
+      "h2_fr": "Claude Code, Codex, Cursor ou Vibe : vos questions",
       "h2_en": "Claude Code, Codex or Mistral Vibe: your questions",
       "items": [
         {
-          "q_fr": "Claude Code, Codex ou Mistral Vibe : lequel choisir pour une PME ?",
-          "a_fr": "Celui qui est déjà inclus dans l'offre d'équipe que vous payez, sauf contrainte sur l'hébergement. Claude Code est dans chaque siège Claude Team, Codex dans chaque siège ChatGPT Business, Mistral Vibe dans Vibe Team. Si votre code ou celui de vos clients doit rester dans l'Union européenne, Mistral Vibe est le seul des trois qui y héberge par défaut, à condition de couper l'entraînement le premier jour.",
-          "q_en": "Claude Code, Codex or Mistral Vibe: which should an SMB choose?",
-          "a_en": "The one already included in the team plan you pay for, unless hosting is a constraint. Claude Code is in every Claude Team seat, Codex in every ChatGPT Business seat, Mistral Vibe in Vibe Team. If your code or your clients' must stay in the European Union, Mistral Vibe is the only one of the three hosting there by default, provided training is turned off on day one (vendor pages read on 3 November 2026)."
+          "q_fr": "Cursor et Grok Build, est-ce le même outil ?",
+          "q_en": "Cursor et Grok Build, est-ce le même outil ?",
+          "a_fr": "Oui. Cursor a pris le nom de Grok Build le 30 novembre 2026. Vous étiez abonné ? Votre offre et son prix continuent, Pro à 20 $ par exemple. Passer à la nouvelle grille est facultatif, et définitif. Un nouveau client choisit entre 8 et 200 $ par mois, avec l'assistant Grok et le réseau X compris.",
+          "a_en": "Oui. Cursor a pris le nom de Grok Build le 30 novembre 2026. Vous étiez abonné ? Votre offre et son prix continuent, Pro à 20 $ par exemple. Passer à la nouvelle grille est facultatif, et définitif. Un nouveau client choisit entre 8 et 200 $ par mois, avec l'assistant Grok et le réseau X compris."
         },
         {
-          "q_fr": "Combien coûtent Claude Code, Codex et Mistral Vibe pour une équipe ?",
-          "a_fr": "Ils ne se vendent pas seuls : ils sont inclus dans l'abonnement d'équipe. ChatGPT Business coûte 20 $ par utilisateur et par mois en annuel (25 $ en mensuel) et Vibe Team 24,99 $ HT par utilisateur et par mois. Claude Team coûte 20 $ en annuel ou 25 $ en mensuel par siège Standard. Au-delà des limites incluses, les trois facturent un usage supplémentaire.",
-          "q_en": "How much do Claude Code, Codex and Mistral Vibe cost for a team?",
-          "a_en": "They are not sold alone: they are included in the team subscription. ChatGPT Business costs $20 per user per month annually ($25 monthly) and Vibe Team $24.99 excl. tax per user per month, according to pages read on 3 November 2026. Claude Team cost $20 annual or $25 monthly per Standard seat on 1 November 2026. Beyond included limits, all three bill extra usage."
+          "q_fr": "À quoi sert le fichier CLAUDE.md ?",
+          "q_en": "À quoi sert le fichier CLAUDE.md ?",
+          "a_fr": "C'est la note que Claude Code relit au début de chaque session : commandes à lancer, conventions, erreurs à ne plus refaire. Écrivez-la courte. Codex, Cursor et Mistral Vibe lisent un fichier équivalent, AGENTS.md. Claude Code le lit aussi quand il n'y a pas de CLAUDE.md : avec un seul fichier, vous changez d'agent sans tout réécrire.",
+          "a_en": "C'est la note que Claude Code relit au début de chaque session : commandes à lancer, conventions, erreurs à ne plus refaire. Écrivez-la courte. Codex, Cursor et Mistral Vibe lisent un fichier équivalent, AGENTS.md. Claude Code le lit aussi quand il n'y a pas de CLAUDE.md : avec un seul fichier, vous changez d'agent sans tout réécrire."
         },
         {
-          "q_fr": "Ces agents entraînent-ils leurs modèles sur notre code ?",
-          "a_fr": "Claude Team et ChatGPT Business, non, par défaut. Vibe Team, oui, tant que l'administrateur n'a pas coupé le réglage pour toute l'organisation dans le panneau d'administration ; sur Vibe Enterprise, il est désactivé par défaut. Le réglage de l'API Mistral est séparé : il se coupe à part.",
-          "q_en": "Do these agents train their models on our code?",
-          "a_en": "Claude Team and ChatGPT Business, no, by default. Vibe Team, yes, until the administrator turns the setting off for the whole organisation in the admin panel; on Vibe Enterprise, it is off by default. The Mistral API setting is separate and is also turned off on its own."
+          "q_fr": "Peut-on utiliser Claude dans Cursor ?",
+          "q_en": "Peut-on utiliser Claude dans Cursor ?",
+          "a_fr": "Oui, de deux façons. Choisissez un modèle Claude dans la liste, à partir de l'offre Premium : il se paie alors en plus, au prix de l'API. Ou installez l'extension Claude Code dans l'éditeur : elle utilise votre siège Claude Team, dans la limite de son quota.",
+          "a_en": "Oui, de deux façons. Choisissez un modèle Claude dans la liste, à partir de l'offre Premium : il se paie alors en plus, au prix de l'API. Ou installez l'extension Claude Code dans l'éditeur : elle utilise votre siège Claude Team, dans la limite de son quota."
         },
         {
-          "q_fr": "Où sont hébergées les données de Claude Code, Codex et Mistral Vibe ?",
-          "a_fr": "Anthropic stocke les données de ses offres commerciales aux États-Unis. OpenAI réserve la résidence des données en Europe aux clients Enterprise, Edu et API éligibles, pas à ChatGPT Business. Mistral AI héberge dans l'Union européenne par défaut, avec des transferts temporaires possibles selon la fonction, encadrés par des clauses contractuelles types.",
-          "q_en": "Where is Claude Code, Codex and Mistral Vibe data hosted?",
-          "a_en": "Anthropic stores its commercial plans' data in the US. OpenAI reserves European data residency for eligible Enterprise, Edu and API customers, not ChatGPT Business. Mistral AI hosts in the European Union by default, with temporary transfers possible depending on the feature, covered by standard contractual clauses."
+          "q_fr": "GitHub Copilot suffit-il pour coder avec une IA ?",
+          "q_en": "GitHub Copilot suffit-il pour coder avec une IA ?",
+          "a_fr": "Pour compléter ce que vous tapez, oui, et sans limite sur les offres payantes. Copilot Business coûte 19 $ par siège et par mois. Le chat, l'agent et la revue de code consomment des crédits : 1 900 par personne et par mois, soit 19 $ d'usage. Au-delà, votre administrateur autorise un dépassement, ou Copilot se met en pause jusqu'au mois suivant.",
+          "a_en": "Pour compléter ce que vous tapez, oui, et sans limite sur les offres payantes. Copilot Business coûte 19 $ par siège et par mois. Le chat, l'agent et la revue de code consomment des crédits : 1 900 par personne et par mois, soit 19 $ d'usage. Au-delà, votre administrateur autorise un dépassement, ou Copilot se met en pause jusqu'au mois suivant."
         },
         {
-          "q_fr": "Un agent de code peut-il voir nos clés d'API ?",
-          "a_fr": "Cela dépend de la façon dont vous les donnez. Claude Code et Codex proposent des secrets réseau, ajoutés aux requêtes par un proxy pour les seuls domaines autorisés, sans que l'agent lise la clé. Une clé posée en variable d'environnement, en revanche, est lisible en clair par les programmes de la tâche chez Codex. Ne mettez jamais un fichier .env dans le dépôt que l'agent lit.",
-          "q_en": "Can a coding agent see our API keys?",
-          "a_en": "It depends on how you provide them. Claude Code and Codex offer network secrets, added to requests by a proxy for allowed domains only, without the agent reading the key. A key set as an environment variable, however, is readable in clear by the task's programs in Codex. Never put a .env file in the repository the agent reads."
+          "q_fr": "Et Antigravity, l'agent de code de Google ?",
+          "q_en": "Et Antigravity, l'agent de code de Google ?",
+          "a_fr": "Antigravity remplace Gemini CLI, qui ne sert plus les comptes personnels depuis le 18 juin 2026. L'offre de base est gratuite. Une adresse professionnelle Google Workspace donne un quota de départ, si votre administrateur ne l'a pas coupé. Au-delà, il faut l'offre Gemini Team, dès 20 $ par siège et par mois, ou un paiement à l'usage.",
+          "a_en": "Antigravity remplace Gemini CLI, qui ne sert plus les comptes personnels depuis le 18 juin 2026. L'offre de base est gratuite. Une adresse professionnelle Google Workspace donne un quota de départ, si votre administrateur ne l'a pas coupé. Au-delà, il faut l'offre Gemini Team, dès 20 $ par siège et par mois, ou un paiement à l'usage."
         },
         {
-          "q_fr": "Claude Code peut-il accéder à tous nos dépôts GitHub ?",
-          "a_fr": "Oui, si le compte GitHub connecté les voit : une session cloud de Claude Code peut accéder à tout dépôt visible par ce compte, d'après la documentation d'Anthropic. Installer l'application GitHub de Claude ne limite rien. Pour restreindre l'accès, réduisez les droits du compte GitHub connecté et protégez la branche principale par une règle sur GitHub.",
-          "q_en": "Can Claude Code reach all our GitHub repositories?",
-          "a_en": "A Claude Code cloud session can reach any repository the connected GitHub account can see, according to Anthropic's documentation read on 3 November 2026. Installing Claude's GitHub app is not an access control. To limit access, reduce the connected GitHub account's rights and protect the main branch with a GitHub rule."
+          "q_fr": "Peut-on créer un outil interne sans développeur ?",
+          "q_en": "Peut-on créer un outil interne sans développeur ?",
+          "a_fr": "Un prototype, oui : Claude Code et Codex ont une application, sans terminal. Un outil dont l'entreprise dépend, non, tant que personne ne sait relire le code et le réparer un lundi matin. Achetez alors un logiciel existant, ou confiez l'outil à quelqu'un qui s'engage à le maintenir.",
+          "a_en": "Un prototype, oui : Claude Code et Codex ont une application, sans terminal. Un outil dont l'entreprise dépend, non, tant que personne ne sait relire le code et le réparer un lundi matin. Achetez alors un logiciel existant, ou confiez l'outil à quelqu'un qui s'engage à le maintenir."
+        },
+        {
+          "q_fr": "Un agent de code est-il dangereux, puisqu'il agit seul ?",
+          "q_en": "Un agent de code est-il dangereux, puisqu'il agit seul ?",
+          "a_fr": "Il l'est quand personne ne pose de cadre. Faites-le travailler sur une copie du projet, sans accès à la base de vos clients, et relisez chaque changement avant la mise en ligne. Méfiez-vous aussi de ce qu'il lit : un fichier ou une page web piégés peuvent tenter de lui donner des ordres.",
+          "a_en": "Il l'est quand personne ne pose de cadre. Faites-le travailler sur une copie du projet, sans accès à la base de vos clients, et relisez chaque changement avant la mise en ligne. Méfiez-vous aussi de ce qu'il lit : un fichier ou une page web piégés peuvent tenter de lui donner des ordres."
         }
       ]
     },
@@ -490,7 +580,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Choisir l'agent, puis régler ce qu'il a le droit de faire.",
       "h2_en": "Choose the agent, then set what it is allowed to do.",
-      "subtitle_fr": "Audit gratuit de 45 minutes en visio, sans engagement : on regarde le travail de code que vous voulez confier à un agent et l'offre que vous payez déjà, et on vous laisse la liste écrite des réglages du premier jour.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Nous regardons l'abonnement que vous payez et le travail de code à confier. Vous recevez sous trois jours ouvrés une cartographie écrite, avec les réglages du premier jour, que nous travaillions ensemble ou non.",
       "subtitle_en": "A free 45-minute video audit, no commitment: we look at the coding work you want to hand to an agent and the plan you already pay for, and leave you the written list of day-one settings.",
       "buttons": [
         {

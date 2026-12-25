@@ -19,7 +19,7 @@
   ],
   "sources": [
     {
-      "name": "France Num, fiche de l'activateur Beros Simon, référencée le 11 mars 2024",
+      "name": "France Num, fiche de l'activateur Beros Simon, mise à jour le 20 décembre 2026, lue le 25 décembre 2026",
       "url": "https://www.francenum.gouv.fr/activateurs/beros-simon",
       "type": "state"
     },
@@ -45,6 +45,11 @@
       "url": "https://www.anthropic.com/news/claude-partner-network",
       "type": "enterprise",
       "publishedAt": "2026-03-12"
+    },
+    {
+      "name": "Bpifrance, Diag Data IA : entreprises concernées, durée, subvention, lu le 25 décembre 2026",
+      "url": "https://www.bpifrance.fr/catalogue-offres/diag-data-ia",
+      "type": "state"
     }
   ],
   "seo": {
@@ -56,7 +61,7 @@
   "faq_fr": [
     {
       "q": "Comment préparer le premier appel ?",
-      "a": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'une d'elles vous fera penser à la vôtre."
+      "a": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des exemples d'agents IA en entreprise proches de votre métier : l'un d'eux vous donnera une idée."
     },
     {
       "q": "Nous avons déjà Claude ou ChatGPT : à quoi sert un consultant ?",
@@ -64,7 +69,7 @@
     },
     {
       "q": "Combien de temps dure une mission de conseil IA ?",
-      "a": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
+      "a": "Le délai, indicatif, est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
     },
     {
       "q": "Où partent nos données ?",
@@ -76,11 +81,15 @@
     },
     {
       "q": "Un consultant IA doit-il être certifié ?",
-      "a": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un livrable, même anonymisé, et un client à appeler."
+      "a": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son réseau de partenaires : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un client à appeler : je lui pose la question, puis je vous mets en relation."
     },
     {
       "q": "Vous déplacez-vous ?",
-      "a": "Oui. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé."
+      "a": "Oui, une fois le devis signé. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé."
+    },
+    {
+      "q": "Existe-t-il une aide pour payer un conseil en IA ?",
+      "a": "Oui, à partir de dix salariés et d'un million d'euros de chiffre d'affaires, avec plus d'un an d'existence. Le Diag Data IA de Bpifrance subventionne 40 % d'une intervention de huit jours, sur trois mois au maximum. Pour un devis de 10 000 € HT, le plafond, 6 000 € HT restent à votre charge (Bpifrance). L'expert est agréé par Bpifrance : ce n'est pas nous. Les autres pistes sont dans notre guide des aides pour un projet IA."
     }
   ],
   "faq_en": [
@@ -145,7 +154,7 @@
       },
       "kicker_fr": "Conseil IA",
       "kicker_en": "§ AI consultant",
-      "h1_fr": "Conseil IA pour PME, par un <i class=\"acc\">consultant indépendant</i> qui construit aussi",
+      "h1_fr": "Consultant IA pour PME : un <i class=\"acc\">indépendant</i> qui conseille, puis construit",
       "h1_en": "<i class=\"acc\">Independent</i> AI consultant for SMEs",
       "lede_fr": "Trois éditeurs vous ont vendu trois outils, deux salariés utilisent leur compte personnel, et personne ne sait ce que l'IA vous rapporte. Je regarde vos tâches avec vous : ce qui vaut la peine, dans quel ordre, et ce qu'il faut laisser tranquille. Ensuite, je peux construire.",
       "lede_en": "An AI consultant helps the management of a small or mid-size business decide where AI is worth the money. The consultant delivers an assessment, costed use cases and a roadmap; Simon Beros builds afterwards.",
@@ -197,25 +206,25 @@
       "metrics": [
         {
           "value": "Gratuit",
-          "label_fr": "l'audit de 45 minutes en visio, et la cartographie écrite qui suit",
+          "label_fr": "Audit de 45 minutes en visio, cartographie écrite comprise",
           "label_en": "l'audit de 45 minutes en visio, et la cartographie écrite qui suit",
           "emphasis": true
         },
         {
-          "value": "{{prix.sprint}} €",
-          "label_fr": "HT pour dix heures de cadrage, si le périmètre reste flou",
+          "value": "{{prix.sprint}} € HT",
+          "label_fr": "Cadrage de dix heures, si le périmètre reste flou",
           "label_en": "HT pour dix heures de cadrage, si le périmètre reste flou",
           "emphasis": false
         },
         {
-          "value": "12 h → 1 h",
-          "label_fr": "de travail de publication chez Amploi, avant et avec l'agent que j'ai construit (mon estimation, décembre 2026)",
+          "value": "12 h puis 1 h",
+          "label_fr": "Pour publier la même chose chez Amploi, avant puis avec mon agent (mon estimation, décembre 2026)",
           "label_en": "de travail de publication chez Amploi, avant et avec l'agent que j'ai construit (mon estimation, décembre 2026)",
           "emphasis": false
         },
         {
           "value": "600 à 900 €",
-          "label_fr": "par jour, le prix d'un consultant IA confirmé en France, selon Studeria (octobre 2026)",
+          "label_fr": "Une journée de consultant IA confirmé en France, selon Studeria (octobre 2026)",
           "label_en": "par jour, le prix d'un consultant IA confirmé en France, selon Studeria (octobre 2026)",
           "emphasis": false
         }
@@ -236,7 +245,7 @@
       "kicker_en": "§ How it runs",
       "h2_fr": "Comment je travaille : vos équipes d'abord, les outils ensuite",
       "h2_en": "How an AI consulting engagement runs",
-      "intro_fr": "Le délai est écrit dans votre devis. Il dépend surtout des personnes à rencontrer.",
+      "intro_fr": "Le délai, indicatif, est écrit dans votre devis. Il dépend surtout des personnes à rencontrer.",
       "intro_en": "The timeline is written in your quote. It depends mostly on the availability of the people to interview.",
       "steps": [
         {
@@ -280,7 +289,7 @@
       "kicker_en": "§ What you keep",
       "title_fr": "À la fin d'une mission de conseil : six documents courts, pas un rapport",
       "title_en": "What you keep at the end",
-      "lead_fr": "Une page chacun, ou presque. Demandez les mêmes à tout consultant IA : sans eux, vous avez acheté une conversation.",
+      "lead_fr": "Une page chacun, ou presque. Ceux que comprend votre mission sont nommés par écrit avant de commencer. Demandez les mêmes à tout consultant IA : sans eux, vous avez acheté une conversation.",
       "lead_en": "Short documents, written to be used by your management and teams.",
       "items": [
         {
@@ -341,7 +350,7 @@
       "colRatio": "2-3",
       "kicker_fr": "Les prix",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Combien coûte une mission de conseil IA ? Souvent rien, parfois dix heures",
+      "h2_fr": "Combien coûte une mission de conseil IA ? Audit gratuit, cadrage à {{prix.sprint}} € HT",
       "h2_en": "How much does AI advisory cost",
       "lede_fr": "L'audit suffit quand le chantier est clair. Le cadrage sert quand vous hésitez entre plusieurs, ou quand il faut essayer avant de chiffrer.",
       "lede_en": "The fixed-price scoping sprint covers one team: a maturity diagnostic and a costed roadmap in hand. For several departments, the engagement is quoted: we work out the price with you, you approve it, then we work in sprints. Technical implementation, if decided, moves to integration, with a pilot in production from €{{prix.pilote.en}} excl. VAT.",
@@ -367,7 +376,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=consultant-ia-claude&intent=audit",
             "variant": "primary"
           },
           "featured": true
@@ -393,7 +402,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=consultant-ia-claude&intent=cadrage",
             "variant": "ghost"
           },
           "featured": false
@@ -433,7 +442,7 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"qui-choisir\">Cabinet de conseil IA, freelance ou consultant qui construit : qui choisir ?</h2>\n<table><thead><tr><th>Qui</th><th>Ce qu'il fait bien</th><th>Sa limite</th><th>À prendre si</th></tr></thead><tbody>\n<tr><td>Un cabinet de conseil IA</td><td>Interroger dix services, embarquer une direction</td><td>Un prix pensé pour les grandes entreprises ; d'autres construiront</td><td>Vous avez des centaines de personnes à emmener</td></tr>\n<tr><td>Un développeur freelance</td><td>Réaliser ce qui est déjà décidé</td><td>Il répond à la demande, même mal posée</td><td>Vous savez exactement quoi construire</td></tr>\n<tr><td>Un consultant qui construit</td><td>Chaque conseil arrive avec son prix de réalisation</td><td>Un seul gros chantier à la fois chez vous</td><td>Vous êtes une TPE ou une PME, sans service informatique</td></tr>\n</tbody></table>\n<p>Je suis dans la troisième ligne. Simon Beros, ingénieur en systèmes IA : vous parlez à <a href=\"/agence\">un seul ingénieur</a>, et un partenaire prend le relais s'il est absent. Waimia est <a href=\"https://www.francenum.gouv.fr/activateurs/beros-simon\" rel=\"noopener noreferrer\" target=\"_blank\">Activateur France Num</a> depuis le 11 mars 2024, sur le portail public de la transformation numérique des entreprises.</p>\n<p>Vous êtes vous-même un <a href=\"/secteurs/conseil\">cabinet de conseil</a> ? Une page vous est consacrée.</p>",
+      "html_fr": "<h2 id=\"qui-choisir\">Cabinet de conseil IA, freelance ou consultant qui construit : qui choisir ?</h2>\n<table><thead><tr><th>Qui</th><th>Ce qu'il fait bien</th><th>Sa limite</th><th>À prendre si</th></tr></thead><tbody>\n<tr><td>Un cabinet de conseil IA</td><td>Interroger dix services, embarquer une direction</td><td>Un prix pensé pour les grandes entreprises ; d'autres construiront</td><td>Vous avez des centaines de personnes à emmener</td></tr>\n<tr><td>Un développeur freelance</td><td>Réaliser ce qui est déjà décidé</td><td>Il répond à la demande, même mal posée</td><td>Vous savez exactement quoi construire</td></tr>\n<tr><td>Un consultant qui construit</td><td>Chaque conseil arrive avec son prix de réalisation</td><td>Un seul gros chantier à la fois chez vous</td><td>Vous êtes une TPE ou une PME, sans service informatique</td></tr>\n</tbody></table>\n<p>Je suis dans la troisième ligne. Simon Beros, ingénieur en systèmes IA : vous parlez à <a href=\"/agence\">un seul ingénieur</a>, et un partenaire prend le relais s'il est absent. Je suis référencé comme <a href=\"https://www.francenum.gouv.fr/activateurs/beros-simon\" rel=\"noopener noreferrer\" target=\"_blank\">Activateur France Num</a>, sur le portail public de la transformation numérique des entreprises. Je n'ai pas encore publié de cas client en conseil : l'audit, gratuit et suivi d'un écrit, vous sert d'essai.</p>\n<p>Vous êtes vous-même un <a href=\"/secteurs/conseil\">cabinet de conseil</a> ? Une page vous est consacrée.</p>",
       "html_en": "<h2 id=\"qui-choisir\">Cabinet de conseil IA, freelance ou consultant qui construit : qui choisir ?</h2>\n<table><thead><tr><th>Qui</th><th>Ce qu'il fait bien</th><th>Sa limite</th><th>À prendre si</th></tr></thead><tbody>\n<tr><td>Un cabinet de conseil IA</td><td>Interroger dix services, embarquer une direction</td><td>Un prix pensé pour les grandes entreprises ; d'autres construiront</td><td>Vous avez des centaines de personnes à emmener</td></tr>\n<tr><td>Un développeur freelance</td><td>Réaliser ce qui est déjà décidé</td><td>Il répond à la demande, même mal posée</td><td>Vous savez exactement quoi construire</td></tr>\n<tr><td>Un consultant qui construit</td><td>Chaque conseil arrive avec son prix de réalisation</td><td>Un seul gros chantier à la fois chez vous</td><td>Vous êtes une TPE ou une PME, sans service informatique</td></tr>\n</tbody></table>\n<p>Je suis dans la troisième ligne. Simon Beros, ingénieur en systèmes IA : vous parlez à <a href=\"/agence\">un seul ingénieur</a>, et un partenaire prend le relais s'il est absent. Waimia est <a href=\"https://www.francenum.gouv.fr/activateurs/beros-simon\" rel=\"noopener noreferrer\" target=\"_blank\">Activateur France Num</a> depuis le 11 mars 2024, sur le portail public de la transformation numérique des entreprises.</p>\n<p>Vous êtes vous-même un <a href=\"/secteurs/conseil\">cabinet de conseil</a> ? Une page vous est consacrée.</p>"
     },
     {
@@ -443,7 +452,7 @@
       "kicker_en": "§ Choosing",
       "heading_fr": "Six questions à poser à un consultant IA avant de signer",
       "heading_en": "Six questions to ask an AI consultant before signing",
-      "caption_fr": "Posez-les à tout le monde, moi compris. Une seule mauvaise réponse suffit pour en demander davantage.",
+      "caption_fr": "Posez-les à tout le monde, moi compris. Une seule mauvaise réponse ? Creusez avant de signer.",
       "caption_en": "Checklist valid for Waimia as for a competitor. One bad answer is enough to dig deeper.",
       "columns_fr": [
         "Votre question",
@@ -525,7 +534,7 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"forward-deployed-engineer\">Forward deployed engineer, architecture IA : faut-il recruter ?</h2>\n<p>Un forward deployed engineer, ou FDE, est un ingénieur qui travaille chez le client : il observe, construit, corrige, et reste jusqu'à ce que l'outil serve. Le mot vient de Palantir, un éditeur de logiciels américain. Sa <a href=\"https://www.palantir.com/careers/students/\" rel=\"noopener noreferrer\" target=\"_blank\">page de recrutement</a> résume bien l'idée : un développeur, c'est « une capacité, beaucoup de clients » ; un FDE, « un client, beaucoup de capacités ».</p>\n<p>L'architecture IA est l'autre nom à la mode : décider où un modèle entre dans vos outils, avec quelles données et quels garde-fous. Dans une PME, ces deux métiers tiennent dans la même mission. Le besoin est fort au démarrage, puis il retombe.</p>\n<table><thead><tr><th>Votre cas</th><th>Mon conseil</th></tr></thead><tbody>\n<tr><td>Un à trois usages en tête, pas d'équipe technique</td><td>Une mission extérieure courte, et une personne formée chez vous</td></tr>\n<tr><td>L'IA devient une part du produit que vous vendez</td><td>Recrutez : le besoin sera permanent</td></tr>\n<tr><td>Vous savez déjà quelle tâche traiter</td><td>Sautez le conseil, demandez un devis de réalisation</td></tr>\n<tr><td>Un logiciel du marché fait le travail</td><td>Achetez-le, sans consultant</td></tr>\n<tr><td>Personne chez vous n'a deux heures par semaine à y consacrer</td><td>Attendez. Sans cette personne, rien ne tient, FDE ou pas</td></tr>\n</tbody></table>",
+      "html_fr": "<h2 id=\"forward-deployed-engineer\">Faut-il recruter un ingénieur IA, ou prendre une mission ?</h2>\n<p>Un forward deployed engineer, ou FDE, est un ingénieur qui travaille chez le client : il observe, construit, corrige, et reste jusqu'à ce que l'outil serve. Le mot vient de Palantir, un éditeur de logiciels américain. Sa <a href=\"https://www.palantir.com/careers/students/\" rel=\"noopener noreferrer\" target=\"_blank\">page de recrutement</a> résume bien l'idée : un développeur, c'est « une capacité, beaucoup de clients » ; un FDE, « un client, beaucoup de capacités ».</p>\n<p>L'architecture IA est l'autre nom à la mode : décider où un modèle entre dans vos outils, avec quelles données et quels garde-fous. Dans une PME, ces deux métiers tiennent dans la même mission. Le besoin est fort au démarrage, puis il retombe.</p>\n<table><thead><tr><th>Votre cas</th><th>Mon conseil</th></tr></thead><tbody>\n<tr><td>Un à trois usages en tête, pas d'équipe technique</td><td>Une mission extérieure courte, et une personne formée chez vous</td></tr>\n<tr><td>L'IA devient une part du produit que vous vendez</td><td>Recrutez : le besoin sera permanent</td></tr>\n<tr><td>Vous savez déjà quelle tâche traiter</td><td>Sautez le conseil, demandez un devis de réalisation</td></tr>\n<tr><td>Un logiciel du marché fait le travail</td><td>Achetez-le, sans consultant</td></tr>\n<tr><td>Personne chez vous n'a deux heures par semaine à y consacrer</td><td>Attendez. Sans cette personne, rien ne tient, FDE ou pas</td></tr>\n</tbody></table>",
       "html_en": "<h2 id=\"forward-deployed-engineer\">Forward deployed engineer, architecture IA : faut-il recruter ?</h2>\n<p>Un forward deployed engineer, ou FDE, est un ingénieur qui travaille chez le client : il observe, construit, corrige, et reste jusqu'à ce que l'outil serve. Le mot vient de Palantir, un éditeur de logiciels américain. Sa <a href=\"https://www.palantir.com/careers/students/\" rel=\"noopener noreferrer\" target=\"_blank\">page de recrutement</a> résume bien l'idée : un développeur, c'est « une capacité, beaucoup de clients » ; un FDE, « un client, beaucoup de capacités ».</p>\n<p>L'architecture IA est l'autre nom à la mode : décider où un modèle entre dans vos outils, avec quelles données et quels garde-fous. Dans une PME, ces deux métiers tiennent dans la même mission. Le besoin est fort au démarrage, puis il retombe.</p>\n<table><thead><tr><th>Votre cas</th><th>Mon conseil</th></tr></thead><tbody>\n<tr><td>Un à trois usages en tête, pas d'équipe technique</td><td>Une mission extérieure courte, et une personne formée chez vous</td></tr>\n<tr><td>L'IA devient une part du produit que vous vendez</td><td>Recrutez : le besoin sera permanent</td></tr>\n<tr><td>Vous savez déjà quelle tâche traiter</td><td>Sautez le conseil, demandez un devis de réalisation</td></tr>\n<tr><td>Un logiciel du marché fait le travail</td><td>Achetez-le, sans consultant</td></tr>\n<tr><td>Personne chez vous n'a deux heures par semaine à y consacrer</td><td>Attendez. Sans cette personne, rien ne tient, FDE ou pas</td></tr>\n</tbody></table>"
     },
     {
@@ -534,7 +543,7 @@
       "anchor": "echecs",
       "kicker_fr": "Les échecs",
       "kicker_en": "Les échecs",
-      "h2_fr": "Pourquoi une mission de conseil IA échoue, et ce que j'y oppose",
+      "h2_fr": "Pourquoi une mission de conseil IA échoue : quatre causes, par gravité, et ma réponse",
       "h2_en": "Pourquoi une mission de conseil IA échoue, et ce que j'y oppose",
       "items": [
         {
@@ -602,7 +611,7 @@
         {
           "q_fr": "Comment préparer le premier appel ?",
           "q_en": "Comment préparer le premier appel ?",
-          "a_fr": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'une d'elles vous fera penser à la vôtre.",
+          "a_fr": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'un d'eux vous donnera une idée.",
           "a_en": "Notez trois tâches qui reviennent chaque semaine, et le temps qu'elles prennent. C'est tout. Si les idées manquent, regardez des <a href=\"/blog/agent-ia-entreprise-exemples\">exemples d'agents IA en entreprise</a> proches de votre métier : l'une d'elles vous fera penser à la vôtre."
         },
         {
@@ -614,7 +623,7 @@
         {
           "q_fr": "Combien de temps dure une mission de conseil IA ?",
           "q_en": "Combien de temps dure une mission de conseil IA ?",
-          "a_fr": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer.",
+          "a_fr": "Le délai, indicatif, est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer.",
           "a_en": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
         },
         {
@@ -632,14 +641,20 @@
         {
           "q_fr": "Un consultant IA doit-il être certifié ?",
           "q_en": "Un consultant IA doit-il être certifié ?",
-          "a_fr": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un livrable, même anonymisé, et un client à appeler.",
+          "a_fr": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un client à appeler : je lui pose la question, puis je vous mets en relation.",
           "a_en": "Rien ne l'impose. Anthropic a lancé une certification en mars 2026 avec son <a href=\"https://www.anthropic.com/news/claude-partner-network\" rel=\"noopener noreferrer\" target=\"_blank\">réseau de partenaires</a> : elle dit que la personne connaît l'outil. Je n'en affiche pas. Demandez plutôt un livrable, même anonymisé, et un client à appeler."
         },
         {
           "q_fr": "Vous déplacez-vous ?",
           "q_en": "Vous déplacez-vous ?",
-          "a_fr": "Oui. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé.",
+          "a_fr": "Oui, une fois le devis signé. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé.",
           "a_en": "Oui. À Bordeaux, la journée sur place est comprise. Ailleurs, elle se facture en plus, et son prix est écrit dans le devis. Le reste se fait en visio, écran partagé."
+        },
+        {
+          "q_fr": "Existe-t-il une aide pour payer un conseil en IA ?",
+          "q_en": "Existe-t-il une aide pour payer un conseil en IA ?",
+          "a_fr": "Oui, à partir de dix salariés et d'un million d'euros de chiffre d'affaires, avec plus d'un an d'existence. Le Diag Data IA de Bpifrance subventionne 40 % d'une intervention de huit jours, sur trois mois au maximum. Pour un devis de 10 000 € HT, le plafond, 6 000 € HT restent à votre charge (<a href=\"https://www.bpifrance.fr/catalogue-offres/diag-data-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance</a>). L'expert est agréé par Bpifrance : ce n'est pas nous. Les autres pistes sont dans notre guide des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides pour un projet IA</a>.",
+          "a_en": "Oui, à partir de dix salariés et d'un million d'euros de chiffre d'affaires, avec plus d'un an d'existence. Le Diag Data IA de Bpifrance subventionne 40 % d'une intervention de huit jours, sur trois mois au maximum. Pour un devis de 10 000 € HT, le plafond, 6 000 € HT restent à votre charge (<a href=\"https://www.bpifrance.fr/catalogue-offres/diag-data-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance</a>). L'expert est agréé par Bpifrance : ce n'est pas nous. Les autres pistes sont dans notre guide des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides pour un projet IA</a>."
         }
       ]
     },
@@ -654,7 +669,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Par quoi commencer, et que laisser de côté ?",
       "h2_en": "Where to start, and what to leave aside?",
-      "subtitle_fr": "Racontez-moi votre semaine, 45 minutes en visio, gratuitement. Vous recevez vos tâches triées, par écrit. Si la réponse est « ne changez rien », vous le saurez aussi.",
+      "subtitle_fr": "Racontez-moi votre semaine. Si la réponse est « ne changez rien », vous le saurez aussi.",
       "subtitle_en": "The free 45-minute audit answers that question on a narrow scope. Within three business days, you receive a written task map and one or two ranked projects.",
       "buttons": [
         {
