@@ -2,12 +2,12 @@
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Devis automatisé : la méthode pas à pas pour une PME",
   "title_en": "Automated quotes: the step-by-step method for an SMB",
-  "seoTitle_fr": "Devis automatisé : méthode en six étapes pour une PME",
+  "seoTitle_fr": "Devis automatisé : faire ses devis plus vite en PME",
   "description_fr": "Automatiser ses devis : les quatre éléments à écrire, la procédure en six étapes, ce que l'IA apporte, la relance, et les cas où ne pas automatiser.",
   "description_en": "Automated quotes: the four things to write down, the six-step procedure, what AI adds, follow-up, and the cases where it is better not to automate.",
   "slug": "devis-automatise",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "commercial",
   "lead_magnet": "checklist-systeme-commercial-automatise",
   "tags": [
@@ -19,10 +19,15 @@
   ],
   "sources": [
     {
-      "name": "Entreprendre.Service-Public.gouv.fr, fiche « Devis » (F31144), relue le 6 octobre 2026",
+      "name": "Service Public Entreprendre, Devis obligatoire : activités concernées (F31144) : valeur du devis, mentions, amendes, rétractation, lu le 25 décembre 2026",
       "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31144",
+      "type": "state"
+    },
+    {
+      "name": "France Num, La signature électronique : valeur juridique et niveaux (mise à jour du 1er septembre 2026), lue le 25 décembre 2026",
+      "url": "https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/dematerialisation-des-documents/la-signature",
       "type": "state",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-09-01"
     }
   ],
   "seo": {
@@ -30,28 +35,24 @@
   },
   "faq_fr": [
     {
-      "q": "Qu'est-ce qu'un devis automatisé ?",
-      "a": "Un devis automatisé est un devis dont les lignes, les prix et la mise en forme sont produits par un logiciel à partir de données déjà saisies : la demande du client, votre catalogue et vos règles de calcul. Une personne relit et valide avant l'envoi. L'automatisation porte sur la saisie et le calcul, pas sur la décision commerciale."
+      "q": "Peut-on faire un devis automatique avec Excel ?",
+      "a": "Oui, et c'est souvent le bon début. Une feuille pour les prix, une pour la demande, un modèle qui reprend les deux. Excel calcule bien. Il ne vous dira pas quel devis attend une réponse depuis dix jours, ni lequel des trois fichiers est le bon."
     },
     {
-      "q": "Un devis généré automatiquement a-t-il la même valeur qu'un devis fait à la main ?",
-      "a": "Oui. Selon Entreprendre.Service-Public.gouv.fr, le site officiel d'information des entreprises, le devis est une offre de contrat qui engage le professionnel dès que le client l'a accepté. La fiche ne fait aucune différence selon la façon dont le devis a été rédigé. C'est la raison pour laquelle une personne doit relire chaque devis avant l'envoi : une erreur de prix automatisée vous engage autant qu'une erreur manuelle."
+      "q": "ChatGPT ou Claude peuvent-ils faire un devis ?",
+      "a": "Le texte, oui. Les prix, seulement si vous les lui donnez, et en vérifiant chaque ligne. Demandez-lui plutôt la liste de ce qui manque dans la demande du client : c'est là qu'il vous fait gagner du temps."
     },
     {
-      "q": "Faut-il un logiciel de devis ou une automatisation sur mesure ?",
-      "a": "Un logiciel de devis et de facturation suffit quand vos prix tiennent dans un catalogue et que les demandes arrivent déjà structurées. Une automatisation sur mesure se justifie quand la demande arrive en texte libre, quand le prix dépend de plusieurs règles, ou quand le devis doit partir d'un CRM et y revenir sans ressaisie. Commencez par regarder ce que votre logiciel actuel sait déjà faire."
+      "q": "Que faut-il relire avant d'envoyer un devis automatique ?",
+      "a": "Quatre endroits : le nom du client, la ligne la plus chère, les quantités, la date de validité. Comparez ensuite le total avec un devis semblable. S'il s'en éloigne sans raison, cherchez la règle qui s'est trompée."
     },
     {
-      "q": "L'IA peut-elle rédiger un devis toute seule ?",
-      "a": "Un modèle d'IA sait lire une demande en texte libre et en tirer les lignes d'un devis : prestations, quantités, contraintes. Il ne doit pas fixer le prix : le prix vient de votre catalogue et de vos règles, appliqués par un calcul. Il ne doit pas non plus envoyer : une personne valide. L'IA sert à supprimer la ressaisie, pas à décider."
+      "q": "Comment gérer les devis d'une PME à plusieurs ?",
+      "a": "Un seul endroit, un statut par devis, un nom en face. Fixez aussi un montant au-delà duquel une deuxième personne relit. Les couleurs et les graphiques peuvent attendre."
     },
     {
-      "q": "Comment relancer automatiquement un devis resté sans réponse ?",
-      "a": "Fixez les intervalles de relance au moment de l'envoi, et faites-les dépendre du statut du devis dans votre CRM ou votre logiciel : la relance s'arrête d'elle-même dès que le devis est accepté, refusé ou que le client a répondu. Rédigez chaque message pour qu'il apporte quelque chose : une précision, une date limite de validité, une proposition d'appel. Prévoyez une dernière relance qui clôt le dossier."
-    },
-    {
-      "q": "Quand ne faut-il pas automatiser ses devis ?",
-      "a": "Je déconseille d'automatiser quand vous faites moins d'un devis par semaine, quand chaque devis demande une visite ou une étude, ou quand vos prix ne sont écrits nulle part. Dans ces cas, l'automatisation coûte plus à construire et à tenir à jour qu'elle ne rapporte. Écrivez d'abord votre grille de prix : c'est le préalable, et il sert même sans automatisation."
+      "q": "Un client peut-il revenir sur un devis signé ?",
+      "a": "Un particulier que vous avez démarché a 14 jours pour se rétracter, sauf travaux d'urgence. Dans les autres cas, sa signature l'engage. Faites attention à la somme versée d'avance : si rien n'est précisé, elle compte comme des arrhes, et il peut renoncer en la perdant."
     }
   ],
   "faq_en": [
@@ -88,15 +89,15 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Devis automatisé : la méthode pas à pas, quel que soit l'outil",
       "h1_en": "Automated quotes: the step-by-step method, whatever the tool",
-      "lede_fr": "Un devis automatisé commence par quatre choses écrites : ce que le client demande, ce que vous vendez, comment vous calculez, et à quoi ressemble le document. Et une règle : une personne valide avant l'envoi. Suivent la procédure en six étapes, le seul endroit où l'IA est utile, une façon de relancer sans harceler, et les cas où je vous déconseille d'automatiser.",
+      "lede_fr": "Un client vous demande un prix le lundi. Vous rouvrez un ancien devis, vous changez le nom, vous refaites les calculs, et il part le jeudi. Voici comment préparer un devis juste sans rien recopier, et sans laisser un logiciel décider du prix.",
       "lede_en": "An automated quote starts with four things in writing: what the customer asks for, what you sell, how you calculate, and what the document looks like. And one rule: a person approves before it goes out. Here is the six-step procedure, the one place where AI is useful, a way to follow up without pestering, and the cases where I advise against automating.",
       "badges": [
         {
-          "label_fr": "Procédure indépendante de l'outil",
+          "label_fr": "Valable avec tous les logiciels",
           "label_en": "Tool-independent procedure"
         },
         {
-          "label_fr": "Exemple illustratif",
+          "label_fr": "Six étapes, dont deux sur papier",
           "label_en": "Illustrative example"
         }
       ],
@@ -124,384 +125,211 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA, Waimia",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Comment automatiser ses devis ?",
+      "question_fr": "Comment automatiser ses devis sans perdre la main sur le prix ?",
       "question_en": "How do you automate your quotes?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Il faut quatre éléments écrits : un formulaire de demande aux champs fixes, un catalogue de prestations avec leurs prix, des règles de calcul et un modèle de document. Un logiciel assemble le devis à partir de la demande, une personne le relit et l'envoie, et les relances partent à intervalles fixés tant que le client n'a pas répondu. Un devis accepté engage l'entreprise, erreur de prix comprise : la relecture n'est pas facultative.",
+      "answer_fr": "Écrivez d'abord vos prix, vos règles de calcul et votre modèle. Un logiciel les assemble à partir de la demande du client ; vous relisez, puis vous envoyez. Votre outil de facturation sait souvent déjà le faire. L'intelligence artificielle sert à lire une demande en texte libre, jamais à fixer un montant.",
       "answer_en": "You need four things written down: a request form with fixed fields, a catalogue of services with their prices, calculation rules and a document template. Software assembles the quote from the request, a person reviews and sends it, and follow-ups go out at fixed intervals until the customer replies. An accepted quote binds the company, pricing mistakes included."
     },
     {
-      "type": "decision-list",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Avant de commencer",
-      "kicker_en": "§ Before you start",
-      "heading_fr": "Les quatre éléments à écrire avant d'ouvrir un outil",
-      "heading_en": "The four things to write down before opening a tool",
-      "items": [
-        {
-          "label_fr": "La demande : les informations dont vous avez besoin pour chiffrer, sous forme de champs. Pas une zone de texte libre.",
-          "label_en": "The request: the information you need to price, as fields. Not a free-text box."
-        },
-        {
-          "label_fr": "Le catalogue : chaque prestation ou produit, son unité, son prix, son taux de TVA.",
-          "label_en": "The catalogue: each service or product, its unit, its price, its VAT rate."
-        },
-        {
-          "label_fr": "Les règles de calcul : remises, minimum de facturation, frais de déplacement, majorations. Écrites, pas dans la tête d'une personne.",
-          "label_en": "The calculation rules: discounts, minimum charge, travel costs, surcharges. Written down, not in one person's head."
-        },
-        {
-          "label_fr": "Le modèle de document : vos mentions, vos conditions, la durée de validité, la mise en page.",
-          "label_en": "The document template: your legal mentions, your terms, the validity period, the layout."
-        }
-      ]
+      "html_fr": "<h2 id=\"definition\">Un devis automatisé, c'est quoi ?</h2>\n<p>Un devis automatisé, ou devis automatique, est un devis dont les lignes, les prix et la mise en page viennent de données déjà écrites. Vous ne recopiez rien. Vous relisez.</p>\n<p>Il vaut un devis tapé à la main. C'est une offre de contrat, qui <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">vous engage dès que le client l'accepte</a>. Un prix faux vous coûte donc aussi cher, qu'il vienne d'un logiciel ou d'une faute de frappe. D'où la seule règle qui ne se discute pas : une personne relit avant l'envoi.</p>\n<h2 id=\"quatre-elements\">Les quatre éléments à écrire avant d'ouvrir un outil</h2>\n<p>C'est ici que le temps passe, et aucun logiciel ne le fera pour vous.</p>\n<table><thead><tr><th>À écrire</th><th>Ce qu'il y a dedans</th><th>Le piège</th></tr></thead><tbody>\n<tr><td>La demande</td><td>Les informations sans lesquelles vous ne savez pas chiffrer, une par champ : surface, adresse, délai, photos</td><td>Une grande case de texte libre. Il manquera toujours quelque chose</td></tr>\n<tr><td>La bibliothèque de prix</td><td>Chaque prestation, son unité, son prix, son taux de TVA</td><td>Deux personnes, deux prix</td></tr>\n<tr><td>Les règles de calcul</td><td>Remises, minimum de facturation, déplacement, travail du samedi</td><td>Elles sont dans la tête d'une seule personne</td></tr>\n<tr><td>Le modèle de document</td><td>Vos mentions, vos conditions, la durée de validité</td><td>Une mention oubliée, et tous vos devis l'oublient</td></tr>\n</tbody></table>\n<p>Dans le <a href=\"/secteurs/batiment\">bâtiment</a>, la bibliothèque de prix fait presque tout : les ouvrages, le temps de pose, les fournitures, dont les prix bougent. Donnez-lui un seul propriétaire, et une date de mise à jour dans l'agenda.</p>",
+      "html_en": "<h2 id=\"definition\">Un devis automatisé, c'est quoi ?</h2>\n<p>Un devis automatisé, ou devis automatique, est un devis dont les lignes, les prix et la mise en page viennent de données déjà écrites. Vous ne recopiez rien. Vous relisez.</p>\n<p>Il vaut un devis tapé à la main. C'est une offre de contrat, qui <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">vous engage dès que le client l'accepte</a>. Un prix faux vous coûte donc aussi cher, qu'il vienne d'un logiciel ou d'une faute de frappe. D'où la seule règle qui ne se discute pas : une personne relit avant l'envoi.</p>\n<h2 id=\"quatre-elements\">Les quatre éléments à écrire avant d'ouvrir un outil</h2>\n<p>C'est ici que le temps passe, et aucun logiciel ne le fera pour vous.</p>\n<table><thead><tr><th>À écrire</th><th>Ce qu'il y a dedans</th><th>Le piège</th></tr></thead><tbody>\n<tr><td>La demande</td><td>Les informations sans lesquelles vous ne savez pas chiffrer, une par champ : surface, adresse, délai, photos</td><td>Une grande case de texte libre. Il manquera toujours quelque chose</td></tr>\n<tr><td>La bibliothèque de prix</td><td>Chaque prestation, son unité, son prix, son taux de TVA</td><td>Deux personnes, deux prix</td></tr>\n<tr><td>Les règles de calcul</td><td>Remises, minimum de facturation, déplacement, travail du samedi</td><td>Elles sont dans la tête d'une seule personne</td></tr>\n<tr><td>Le modèle de document</td><td>Vos mentions, vos conditions, la durée de validité</td><td>Une mention oubliée, et tous vos devis l'oublient</td></tr>\n</tbody></table>\n<p>Dans le <a href=\"/secteurs/batiment\">bâtiment</a>, la bibliothèque de prix fait presque tout : les ouvrages, le temps de pose, les fournitures, dont les prix bougent. Donnez-lui un seul propriétaire, et une date de mise à jour dans l'agenda.</p>"
     },
     {
       "type": "process-steps",
-      "background": "paper-3",
+      "background": "paper-2",
       "kicker_fr": "§ Procédure",
-      "kicker_en": "§ Procedure",
-      "h2_fr": "Automatiser un devis en six étapes",
-      "h2_en": "Automating a quote in six steps",
-      "intro_fr": "Les deux premières étapes se font sans aucun outil, et ce sont elles qui prennent le plus de temps. Quand j'audite un process de devis, c'est là que je commence.",
-      "intro_en": "The first two steps are done without any tool, and they take the most time.",
+      "kicker_en": "§ Procédure",
+      "h2_fr": "Automatiser un devis en six étapes, dont deux sur papier",
+      "h2_en": "Automatiser un devis en six étapes, dont deux sur papier",
+      "intro_fr": "Les deux premières sont les plus longues. Elles servent même si vous n'automatisez rien ensuite.",
+      "intro_en": "Les deux premières sont les plus longues. Elles servent même si vous n'automatisez rien ensuite.",
       "steps": [
         {
-          "title_fr": "Reprendre vos derniers devis",
-          "title_en": "Go back over your recent quotes",
-          "body_fr": "Sortez vos vingt derniers devis. Notez les lignes qui reviennent, celles qui changent, et ce qui a demandé un coup de téléphone.",
-          "body_en": "Pull out your last twenty quotes. Note the lines that recur, those that change, and what required a phone call.",
-          "meta_fr": "Sans outil",
-          "meta_en": "No tool"
+          "title_fr": "Reprendre vos vingt derniers devis",
+          "title_en": "Reprendre vos vingt derniers devis",
+          "meta_fr": "Sur papier",
+          "meta_en": "Sur papier",
+          "body_fr": "Notez les lignes qui reviennent, celles qui changent, et ce qui a demandé un coup de téléphone.",
+          "body_en": "Notez les lignes qui reviennent, celles qui changent, et ce qui a demandé un coup de téléphone."
         },
         {
-          "title_fr": "Écrire le catalogue et les règles",
-          "title_en": "Write the catalogue and the rules",
-          "body_fr": "Un tableau : prestation, unité, prix, TVA. Une liste de règles. Si deux personnes ne chiffrent pas pareil, tranchez maintenant.",
-          "body_en": "One table: service, unit, price, VAT. One list of rules. If two people price differently, settle it now.",
-          "meta_fr": "L'étape la plus longue",
-          "meta_en": "The longest step"
+          "title_fr": "Écrire les prix et les règles",
+          "title_en": "Écrire les prix et les règles",
+          "meta_fr": "Sur papier aussi",
+          "meta_en": "Sur papier aussi",
+          "body_fr": "Un tableau, une liste. Si deux personnes ne trouvent pas le même montant pour le même travail, tranchez maintenant.",
+          "body_en": "Un tableau, une liste. Si deux personnes ne trouvent pas le même montant pour le même travail, tranchez maintenant."
         },
         {
-          "title_fr": "Structurer la demande",
-          "title_en": "Structure the request",
-          "body_fr": "Un formulaire aux champs obligatoires, sur le site ou rempli par la personne qui prend l'appel. Chaque champ sert au calcul.",
-          "body_en": "A form with mandatory fields, on the website or filled in by whoever takes the call. Every field feeds the calculation.",
-          "meta_fr": "Chaque champ sert au calcul",
-          "meta_en": "Every field feeds the calculation"
+          "title_fr": "Mettre la demande en champs",
+          "title_en": "Mettre la demande en champs",
+          "body_fr": "Un formulaire sur votre site, ou une feuille que remplit la personne qui décroche. Un champ qui ne sert pas au calcul n'a rien à y faire.",
+          "body_en": "Un formulaire sur votre site, ou une feuille que remplit la personne qui décroche. Un champ qui ne sert pas au calcul n'a rien à y faire."
         },
         {
-          "title_fr": "Assembler le devis",
-          "title_en": "Assemble the quote",
-          "body_fr": "L'outil lit la demande, choisit les lignes du catalogue, applique les règles et remplit le modèle. Si vous avez un CRM, le client y est créé au passage.",
-          "body_en": "The tool reads the request, picks the catalogue lines, applies the rules and fills in the template. If you have a CRM, the customer is created there along the way.",
-          "meta_fr": "Sans ressaisie",
-          "meta_en": "Without re-keying"
+          "title_fr": "Assembler",
+          "title_en": "Assembler",
+          "body_fr": "Le logiciel prend les lignes dans la bibliothèque, applique les règles et remplit le modèle. Le client entre dans votre CRM, le logiciel qui suit vos clients, sans être retapé.",
+          "body_en": "Le logiciel prend les lignes dans la bibliothèque, applique les règles et remplit le modèle. Le client entre dans votre CRM, le logiciel qui suit vos clients, sans être retapé."
         },
         {
-          "title_fr": "Faire valider",
-          "title_en": "Get approval",
-          "body_fr": "Le devis arrive en brouillon chez la personne qui valide. Elle corrige si besoin, puis envoie. Les corrections fréquentes deviennent des règles.",
-          "body_en": "The quote lands as a draft with the person who approves. They correct it if needed, then send. Frequent corrections become rules.",
-          "meta_fr": "Aucun envoi automatique",
-          "meta_en": "No automatic sending"
+          "title_fr": "Relire, puis envoyer",
+          "title_en": "Relire, puis envoyer",
+          "body_fr": "Le devis vous attend en brouillon. Vous corrigez deux fois la même chose ? Il manque une règle.",
+          "body_en": "Le devis vous attend en brouillon. Vous corrigez deux fois la même chose ? Il manque une règle."
         },
         {
-          "title_fr": "Relancer et clore",
-          "title_en": "Follow up and close",
-          "body_fr": "Les relances dépendent du statut du devis : elles partent à intervalles fixés d'avance et s'arrêtent dès qu'il change. Un devis sans réponse finit classé, pas oublié.",
-          "body_en": "Follow-ups depend on the quote's status: they go out at intervals set in advance and stop as soon as it changes. An unanswered quote ends up filed, not forgotten.",
-          "meta_fr": "Jusqu'à une réponse",
-          "meta_en": "Until there is an answer"
-        }
-      ]
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Quelle solution",
-      "kicker_en": "§ Which solution",
-      "heading_fr": "Quatre façons d'automatiser un devis, et le cas qui correspond à chacune",
-      "heading_en": "Four ways to automate a quote, and the case that fits each",
-      "caption_fr": "Classement de Waimia, du plus simple au plus construit. Prenez la première ligne qui couvre votre cas : la suivante coûte plus cher à mettre en place et à maintenir.",
-      "caption_en": "Waimia's ranking, from the simplest to the most elaborate. Take the first line that covers your case: the next one costs more to set up and maintain.",
-      "columns_fr": [
-        "Solution",
-        "Ce qu'elle fait",
-        "Convient si",
-        "Limite"
-      ],
-      "columns_en": [
-        "Solution",
-        "What it does",
-        "Fits if",
-        "Limit"
-      ],
-      "rows_fr": [
-        [
-          "Tableur et modèle de document",
-          "Calcule les lignes et remplit un document à partir d'une feuille de saisie",
-          "Peu de devis, une seule personne qui chiffre",
-          "Pas de suivi du statut ni de relance"
-        ],
-        [
-          "Logiciel de devis et de facturation",
-          "Catalogue, devis, signature en ligne, transformation en facture",
-          "Prix au catalogue, demandes simples",
-          "Les règles de calcul complexes n'y entrent pas toujours"
-        ],
-        [
-          "CRM avec devis",
-          "Le devis part de la fiche du prospect et son statut pilote les relances",
-          "Cycle de vente avec plusieurs échanges et un suivi commercial",
-          "Demande que le CRM soit tenu à jour"
-        ],
-        [
-          "Automatisation sur mesure",
-          "Relie formulaire, catalogue, CRM et document, avec un modèle d'IA pour lire les demandes en texte libre",
-          "Demandes hétérogènes, règles nombreuses, plusieurs logiciels à relier",
-          "À construire et à maintenir : à réserver aux volumes qui le justifient"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Spreadsheet and document template",
-          "Calculates the lines and fills in a document from an input sheet",
-          "Few quotes, a single person pricing",
-          "No status tracking and no follow-up"
-        ],
-        [
-          "Quoting and invoicing software",
-          "Catalogue, quotes, online signature, conversion to invoice",
-          "Catalogue prices, simple requests",
-          "Complex calculation rules do not always fit"
-        ],
-        [
-          "CRM with quotes",
-          "The quote starts from the prospect's record and its status drives follow-ups",
-          "A sales cycle with several exchanges and commercial follow-up",
-          "Requires the CRM to be kept up to date"
-        ],
-        [
-          "Custom automation",
-          "Connects form, catalogue, CRM and document, with an AI model to read free-text requests",
-          "Varied requests, many rules, several applications to connect",
-          "Has to be built and maintained: keep it for volumes that justify it"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper-2",
-      "kicker_fr": "§ Exemple type · pas un cas client",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple type : une entreprise de services qui envoie trente devis par mois",
-      "h2_en": "Typical example: a service company sending thirty quotes a month",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Chaque devis repart de zéro",
-      "without_title_en": "Every quote starts from scratch",
-      "without_items": [
-        {
-          "text_fr": "La demande arrive par email, en texte libre. Il manque souvent une information pour chiffrer.",
-          "text_en": "The request arrives by email, as free text. A piece of information needed for pricing is often missing."
-        },
-        {
-          "text_fr": "Le dernier devis ressemblant est dupliqué puis modifié à la main.",
-          "text_en": "The last similar quote is duplicated and then edited by hand."
-        },
-        {
-          "text_fr": "Le client est ressaisi dans le logiciel de facturation.",
-          "text_en": "The customer is re-keyed into the invoicing software."
-        },
-        {
-          "text_fr": "La relance dépend de la mémoire de celui qui a envoyé le devis.",
-          "text_en": "The follow-up depends on the memory of whoever sent the quote."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Le devis arrive en brouillon, prêt à relire",
-      "with_title_en": "The quote arrives as a draft, ready to review",
-      "with_items": [
-        {
-          "text_fr": "Un formulaire aux champs obligatoires remplace l'email libre.",
-          "text_en": "A form with mandatory fields replaces the free-form email."
-        },
-        {
-          "text_fr": "Les lignes et les prix viennent du catalogue et des règles écrites.",
-          "text_en": "The lines and prices come from the catalogue and the written rules."
-        },
-        {
-          "text_fr": "Le client et le devis sont créés dans le CRM sans ressaisie.",
-          "text_en": "The customer and the quote are created in the CRM without re-keying."
-        },
-        {
-          "text_fr": "Une personne relit et envoie ; les relances suivent, tant que le devis reste sans réponse.",
-          "text_en": "A person reviews and sends; follow-ups continue as long as the quote goes unanswered."
+          "title_fr": "Relancer, puis classer",
+          "title_en": "Relancer, puis classer",
+          "body_fr": "Un statut par devis : envoyé, accepté, refusé, sans suite. La relance le regarde avant d'écrire.",
+          "body_en": "Un statut par devis : envoyé, accepté, refusé, sans suite. La relance le regarde avant d'écrire."
         }
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Combien de temps ça fait gagner : faites le calcul avec vos chiffres</h2>\n<p>Exemple illustratif : trente devis par mois, quarante minutes chacun entre la lecture de la demande, le chiffrage, la mise en forme et la saisie du client, soit vingt heures par mois. Si le devis arrive en brouillon et demande huit minutes de relecture, le poste tombe à quatre heures. L'écart est de seize heures par mois.</p>\n<p>Ces chiffres sont des hypothèses. Remplacez-les par vos mesures, relevées sur une semaine réelle, avant de décider. Le guide <a href=\"/ressources/guides/roi-automatisation\">mesurer le ROI d'une automatisation</a> donne la méthode, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur ROI</a> fait le calcul.</p>\n<p>Ce calcul ne dit rien du délai de réponse. Mesurez-le aussi : date de la demande, date d'envoi du devis. C'est le second chiffre à suivre après la mise en place. Une société de services B2B, où le devis suit une demande reçue par e-mail, trouvera ce trajet sur la page <a href=\"/secteurs/services-b2b\">IA pour sociétés de services B2B</a>.</p>\n<h2>Ce que l'IA apporte, et ce qu'elle ne doit pas faire</h2>\n<p>Un modèle d'IA n'est utile qu'à un seul endroit de la chaîne : <a href=\"/services/systemes-operationnels-ia\">quand la demande arrive en texte libre et qu'un formulaire ne suffit pas</a>. Il lit l'email ou le cahier des charges et en tire des lignes structurées : prestations, quantités, contraintes, questions à poser. Le reste est du calcul, et je ne confie jamais un calcul à un modèle de langage.</p>\n<ul><li>Le prix vient du catalogue et des règles. Le modèle propose des lignes, il ne fixe pas un montant.</li><li>L'envoi est fait par une personne. Selon <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">Entreprendre.Service-Public.gouv.fr</a>, le site officiel d'information des entreprises, le devis est une offre de contrat qui engage le professionnel dès que le client l'a accepté.</li><li>Une information manquante donne une question au client, pas une supposition.</li></ul>\n<p>Neuf activités ont un devis obligatoire et des mentions imposées, d'après la même fiche officielle : travaux et dépannage du bâtiment et de l'équipement de la maison, déménagement, location de voiture, optique, audioprothèse, services à la personne, aides à la perte d'autonomie, chirurgie esthétique et prestations funéraires.</p>\n<p>Pour les travaux du bâtiment, le devis doit porter la date, les coordonnées de l'entreprise, le nom du client, le lieu d'intervention et la nature exacte des travaux.</p>\n<p>Il porte aussi un décompte ligne par ligne (quantité, prix unitaire, unité), le taux horaire de main-d'œuvre TTC, les frais de déplacement s'il y en a, le total HT et TTC avec le taux de TVA, la durée de validité, et la mention devis gratuit ou payant.</p>\n<p>Sans devis remis, l'amende administrative peut atteindre 3 000 € pour un entrepreneur individuel et 15 000 € pour une société. Ces mentions s'écrivent une fois dans le modèle, et chaque devis les porte ensuite sans oubli.</p>\n<h2>Ce qui peut rater, et le garde-fou</h2>\n<ul><li>Une règle oubliée donne un mauvais prix. Garde-fou : la relecture avant envoi, et un devis de test pour chaque règle au moment de la mise en place.</li><li>Le catalogue n'est plus à jour : un prix modifié dans un devis mais pas dans le catalogue revient au devis suivant. Garde-fou : une seule personne modifie le catalogue, à date fixe.</li><li>Une relance part alors que le client a répondu par téléphone. Garde-fou : le statut du devis se change en un clic, et la personne qui prend l'appel le fait avant de raccrocher.</li><li>Le modèle d'IA comprend mal une demande. Garde-fou : il produit des lignes à relire, jamais un envoi, et toute information manquante devient une question.</li></ul>\n<h2>Ce que coûte la mise en place</h2>\n<p>Les deux premières solutions du tableau se mettent en place en interne. Pour une automatisation sur mesure, nous commençons par un audit gratuit de 45 minutes. La réalisation est ensuite au prix du devis, remis après l'audit ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. C'est le travail de notre service <a href=\"/services/prospection-automatisee\">système commercial</a>, et le détail des prix est sur la page <a href=\"/tarifs\">tarifs</a>.</p>\n<h2>Relancer sans harceler</h2>\n<p>Je m'en tiens à trois règles. <a href=\"/blog/automatiser-relance-devis-n8n\">La relance dépend du statut du devis</a> : dès que le client répond, accepte ou refuse, tout s'arrête. Chaque message apporte quelque chose : une précision, la date de fin de validité, une proposition d'appel. Et la dernière relance clôt le dossier, pour que le devis ne reste pas ouvert indéfiniment dans vos tableaux.</p>\n<p>Le rythme dépend de votre cycle de vente. Mon point de départ, à ajuster : trois jours, sept jours puis quatorze jours après l'envoi. Fixez-le par écrit, tenez-le un trimestre, puis regardez à quelle relance les réponses arrivent. La page <a href=\"/services/sequences-de-suivi\">séquences de suivi des devis</a> décrit la prestation, et l'article automatiser les relances B2B sans commercial dédié détaille trois séquences. Pour un indépendant ou une profession libérale, qui chiffre moins de devis mais suit des dossiers, la page <a href=\"/secteurs/liberal-independant\">IA pour profession libérale</a> reprend la même logique.</p>\n",
-      "html_en": "<h2>How much time it saves: do the calculation with your own figures</h2>\n<p><strong>Illustrative example.</strong> Thirty quotes a month, forty minutes each between reading the request, pricing, formatting and entering the customer: twenty hours a month. If the quote arrives as a draft and takes eight minutes to review, the line drops to four hours. Difference: sixteen hours a month. These figures are assumptions: replace them with your own measurements, taken over a real week, before deciding. The guide on <a href=\"/ressources/guides/roi-automatisation\">measuring automation ROI</a> gives the method, and the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a> does the maths.</p>\n<p>This calculation does not show response time. Measure that too: date of the request, date the quote was sent. It is the second figure to track after go-live. A B2B services company, where the quote follows a request received by email, will find this path on the page <a href=\"/secteurs/services-b2b\">AI for B2B services companies</a>.</p>\n<h2>What AI adds, and what it must not do</h2>\n<p>An AI model is useful at one point in the chain only: when the request arrives as free text and a form is not enough. It reads the email or the specification and extracts structured lines: services, quantities, constraints, questions to ask. The rest is calculation, and a calculation is not something to hand to a language model.</p>\n<ul><li><strong>The price</strong> comes from the catalogue and the rules. The model proposes lines, it does not set an amount.</li><li><strong>Sending</strong> is done by a person. According to the <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">French government's official business information site</a>, a quote is a contract offer that binds the professional as soon as the customer has accepted it.</li><li><strong>Missing information</strong> leads to a question for the customer, not an assumption.</li></ul>\n<p>In France, nine activities have a mandatory quote with required mentions, according to the same official page (reread on 6 October 2026): building and home-equipment work and repairs, removals, car rental, optics, hearing aids, personal services, loss-of-autonomy aids, cosmetic surgery and funeral services. For building work, the quote must show the date, the company's details, the client's name, the place of work, the exact nature of the work, a line-by-line breakdown (quantity, unit price, unit), the hourly labour rate incl. VAT, travel costs if any, the total excl. and incl. VAT with the VAT rate, the validity period, and whether the quote is free or paid. Failing to provide a quote can bring an administrative fine of up to €3,000 for a sole trader and €15,000 for a company. The good news: these mentions go into the template once, and every quote then carries them without fail.</p>\n<h2>What can go wrong, and the safeguard</h2>\n<ul><li><strong>A forgotten rule gives a wrong price.</strong> Safeguard: the review before sending, and a test quote for each rule at setup.</li><li><strong>The catalogue is out of date.</strong> A price changed in a quote but not in the catalogue comes back in the next quote. Safeguard: one person edits the catalogue, on a fixed date.</li><li><strong>A follow-up goes out although the customer replied by phone.</strong> Safeguard: the quote's status changes in one click, and whoever takes the call does it before hanging up.</li><li><strong>The AI model misreads a request.</strong> Safeguard: it produces lines to review, never a sending, and any missing information becomes a question.</li></ul>\n<h2>What setup costs</h2>\n<p>The first two solutions in the table can be set up in-house. For a custom automation, Waimia starts with a free 45-minute audit. The build is then at the price on the quote, sent after the audit; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Details are on the <a href=\"/tarifs\">pricing</a> page.</p>\n<h2>Following up without pestering</h2>\n<p>Three rules, as applied by Waimia. The follow-up depends on the quote's status: as soon as the customer replies, accepts or refuses, everything stops. Each message adds something: a clarification, the validity end date, an offer to call. And the last follow-up closes the file, so that the quote does not stay open forever in your dashboards.</p>\n<p>The pace depends on your sales cycle. A starting point proposed by Waimia, to adjust: three days, seven days then fourteen days after sending. Write it down, keep to it for a quarter, then look at which follow-up the replies come in on. The <a href=\"/services/sequences-de-suivi\">quote follow-up sequences</a> page describes the service, and the article on automating B2B follow-ups without a dedicated salesperson details three sequences. For a freelancer or a liberal profession, who quotes less but follows case files, the page <a href=\"/secteurs/liberal-independant\">AI for liberal professions</a> applies the same logic.</p>",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/devis-automatise-v3-cadran-solaire-paper.webp",
-          "alt_fr": "Un cadran solaire géant posé au sol, son ombre longue, deux silhouettes lisent l'heure au bord",
-          "alt_en": "A giant sundial laid on the ground with its long shadow, two figures reading the time at its edge"
-        }
-      ]
+      "html_fr": "<h2 id=\"quel-logiciel\">Quel logiciel de devis choisir, ou quel outil relier ?</h2>\n<p>Du plus simple au plus construit. Arrêtez-vous à la première ligne qui couvre votre cas : chacune des suivantes coûte plus cher à installer, puis à entretenir.</p>\n<table><thead><tr><th>La solution</th><th>Elle suffit si</th><th>Elle coince quand</th></tr></thead><tbody>\n<tr><td>Un tableur et un modèle Word</td><td>Une seule personne fait les prix, et vous envoyez peu de devis</td><td>Il faut savoir où en est chaque devis</td></tr>\n<tr><td>Un logiciel de devis et de facturation</td><td>Vos prix tiennent dans un catalogue</td><td>Le prix dépend de plusieurs règles à la fois</td></tr>\n<tr><td>Un CRM qui fait les devis</td><td>La vente demande plusieurs échanges</td><td>Personne ne tient les fiches à jour</td></tr>\n<tr><td>Un montage sur mesure, entre vos outils</td><td>Les demandes arrivent en texte libre, et trois logiciels doivent se parler</td><td>Vous faites trop peu de devis pour l'amortir</td></tr>\n</tbody></table>\n<p>Une société de services passe souvent par la troisième ligne : la page <a href=\"/secteurs/services-b2b\">IA pour sociétés de services B2B</a> suit ce trajet, de l'e-mail au devis. Un indépendant s'arrête plus tôt, et la page <a href=\"/secteurs/liberal-independant\">IA pour profession libérale</a> explique pourquoi.</p>\n<h3>Et la signature électronique ?</h3>\n<p>Votre client n'est engagé que lorsqu'il signe. En ligne, cela compte aussi. Un juge <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/dematerialisation-des-documents/la-signature\" rel=\"noopener noreferrer\" target=\"_blank\">ne peut pas refuser une signature</a> au seul motif qu'elle est électronique : c'est France Num qui le rappelle, le portail public du numérique pour les petites entreprises. Mais toutes ne se valent pas. Un nom dessiné au doigt prouve peu. La signature dite « avancée » identifie la personne et fige le document. Pour un devis qui compte, c'est celle que je prendrais.</p>\n<h2 id=\"ia\">Que peut faire l'IA, et que ne doit-elle pas faire ?</h2>\n<p>Avec un bon formulaire, vous n'avez pas besoin d'elle. Elle devient utile quand la demande arrive comme celle-ci, dans un e-mail. L'exemple est inventé.</p>\n<blockquote><p>Bonjour, on refait nos bureaux, 80 m² environ. Il faudrait deux cloisons et repeindre, avant mi-mars si possible. Merci !</p></blockquote>\n<table><thead><tr><th>Ce que l'IA en tire</th><th>Ce qu'elle doit vous signaler</th></tr></thead><tbody>\n<tr><td>Surface : 80 m²</td><td>« Environ » : à mesurer</td></tr>\n<tr><td>Deux cloisons</td><td>Longueur, hauteur, porte ou non : trois questions à poser</td></tr>\n<tr><td>Peinture</td><td>Les murs seuls, ou les plafonds aussi ?</td></tr>\n<tr><td>Délai : mi-mars</td><td>À comparer avec votre planning</td></tr>\n<tr><td>Prix</td><td>Rien. Il vient de votre bibliothèque</td></tr>\n</tbody></table>\n<p>Vous gagnez la lecture et la saisie. Vous gardez le chiffrage, parce qu'un modèle de langage peut écrire un montant faux avec le même aplomb qu'un montant juste. Je ne lui confie jamais un calcul. Et s'il manque une information, il doit poser une question au client, sans supposer.</p>\n<p>Relier la boîte mail, l'IA et votre logiciel de devis, c'est déjà <a href=\"/services/systemes-operationnels-ia\">automatiser un processus</a> : gardez-le pour le jour où le reste tourne.</p>\n<h2 id=\"relance\">Et la relance ? Trois jours, sept jours, quatorze jours</h2>\n<p>Un devis parti n'est pas un devis fini. Mon point de départ, à régler selon votre métier : un message trois jours après l'envoi, un deuxième à sept jours, un dernier à quatorze. Ensuite, vous appelez ou vous classez.</p>\n<p>Deux règles comptent plus que les délais. Tout s'arrête dès que le client répond, même au téléphone : la personne qui décroche change le statut avant de raccrocher. Et chaque message apporte quelque chose : une précision, une date, la réponse à sa question.</p>\n<p>Vous voulez le monter vous-même ? L'article <a href=\"/blog/automatiser-relance-devis-n8n\">relancer ses devis avec n8n</a> le fait étape par étape. Les pannes à prévoir, dont le client relancé après avoir payé, sont sur la page <a href=\"/services/sequences-de-suivi\">relance automatique des devis</a>.</p>",
+      "html_en": "<h2 id=\"quel-logiciel\">Quel logiciel de devis choisir, ou quel outil relier ?</h2>\n<p>Du plus simple au plus construit. Arrêtez-vous à la première ligne qui couvre votre cas : chacune des suivantes coûte plus cher à installer, puis à entretenir.</p>\n<table><thead><tr><th>La solution</th><th>Elle suffit si</th><th>Elle coince quand</th></tr></thead><tbody>\n<tr><td>Un tableur et un modèle Word</td><td>Une seule personne fait les prix, et vous envoyez peu de devis</td><td>Il faut savoir où en est chaque devis</td></tr>\n<tr><td>Un logiciel de devis et de facturation</td><td>Vos prix tiennent dans un catalogue</td><td>Le prix dépend de plusieurs règles à la fois</td></tr>\n<tr><td>Un CRM qui fait les devis</td><td>La vente demande plusieurs échanges</td><td>Personne ne tient les fiches à jour</td></tr>\n<tr><td>Un montage sur mesure, entre vos outils</td><td>Les demandes arrivent en texte libre, et trois logiciels doivent se parler</td><td>Vous faites trop peu de devis pour l'amortir</td></tr>\n</tbody></table>\n<p>Une société de services passe souvent par la troisième ligne : la page <a href=\"/secteurs/services-b2b\">IA pour sociétés de services B2B</a> suit ce trajet, de l'e-mail au devis. Un indépendant s'arrête plus tôt, et la page <a href=\"/secteurs/liberal-independant\">IA pour profession libérale</a> explique pourquoi.</p>\n<h3>Et la signature électronique ?</h3>\n<p>Votre client n'est engagé que lorsqu'il signe. En ligne, cela compte aussi. Un juge <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/dematerialisation-des-documents/la-signature\" rel=\"noopener noreferrer\" target=\"_blank\">ne peut pas refuser une signature</a> au seul motif qu'elle est électronique : c'est France Num qui le rappelle, le portail public du numérique pour les petites entreprises. Mais toutes ne se valent pas. Un nom dessiné au doigt prouve peu. La signature dite « avancée » identifie la personne et fige le document. Pour un devis qui compte, c'est celle que je prendrais.</p>\n<h2 id=\"ia\">Que peut faire l'IA, et que ne doit-elle pas faire ?</h2>\n<p>Avec un bon formulaire, vous n'avez pas besoin d'elle. Elle devient utile quand la demande arrive comme celle-ci, dans un e-mail. L'exemple est inventé.</p>\n<blockquote><p>Bonjour, on refait nos bureaux, 80 m² environ. Il faudrait deux cloisons et repeindre, avant mi-mars si possible. Merci !</p></blockquote>\n<table><thead><tr><th>Ce que l'IA en tire</th><th>Ce qu'elle doit vous signaler</th></tr></thead><tbody>\n<tr><td>Surface : 80 m²</td><td>« Environ » : à mesurer</td></tr>\n<tr><td>Deux cloisons</td><td>Longueur, hauteur, porte ou non : trois questions à poser</td></tr>\n<tr><td>Peinture</td><td>Les murs seuls, ou les plafonds aussi ?</td></tr>\n<tr><td>Délai : mi-mars</td><td>À comparer avec votre planning</td></tr>\n<tr><td>Prix</td><td>Rien. Il vient de votre bibliothèque</td></tr>\n</tbody></table>\n<p>Vous gagnez la lecture et la saisie. Vous gardez le chiffrage, parce qu'un modèle de langage peut écrire un montant faux avec le même aplomb qu'un montant juste. Je ne lui confie jamais un calcul. Et s'il manque une information, il doit poser une question au client, sans supposer.</p>\n<p>Relier la boîte mail, l'IA et votre logiciel de devis, c'est déjà <a href=\"/services/systemes-operationnels-ia\">automatiser un processus</a> : gardez-le pour le jour où le reste tourne.</p>\n<h2 id=\"relance\">Et la relance ? Trois jours, sept jours, quatorze jours</h2>\n<p>Un devis parti n'est pas un devis fini. Mon point de départ, à régler selon votre métier : un message trois jours après l'envoi, un deuxième à sept jours, un dernier à quatorze. Ensuite, vous appelez ou vous classez.</p>\n<p>Deux règles comptent plus que les délais. Tout s'arrête dès que le client répond, même au téléphone : la personne qui décroche change le statut avant de raccrocher. Et chaque message apporte quelque chose : une précision, une date, la réponse à sa question.</p>\n<p>Vous voulez le monter vous-même ? L'article <a href=\"/blog/automatiser-relance-devis-n8n\">relancer ses devis avec n8n</a> le fait étape par étape. Les pannes à prévoir, dont le client relancé après avoir payé, sont sur la page <a href=\"/services/sequences-de-suivi\">relance automatique des devis</a>.</p>"
     },
     {
       "type": "lead-capture-band",
       "lead_magnet": "checklist-systeme-commercial-automatise",
       "background": "paper-2",
-      "h2_fr": "Du devis à la relance, trouvez l'étape à réparer en premier : recevez la checklist",
+      "h2_fr": "De la demande au devis signé : la liste à cocher, en PDF",
       "h2_en": "From quote to follow-up, find the step to fix first: get the checklist"
-    },
-    {
-      "type": "tech-when-dual",
-      "background": "paper-2",
-      "kicker_fr": "§ Avis Waimia",
-      "kicker_en": "§ Waimia's view",
-      "title_fr": "Quand automatiser vos devis, et quand s'abstenir",
-      "title_en": "When to automate your quotes, and when to hold back",
-      "aside_fr": "Mon repère : en dessous d'un devis par semaine, un bon modèle de document suffit.",
-      "aside_en": "Waimia's rule of thumb: below one quote a week, a good document template is enough.",
-      "use_title_fr": "Automatisez si",
-      "use_title_en": "Automate if",
-      "use_items_fr": [
-        "Vous envoyez des devis chaque semaine, avec des lignes qui reviennent",
-        "Vos prix sont écrits, ou vous êtes prêt à les écrire",
-        "Le client est ressaisi dans deux logiciels ou plus",
-        "Des devis restent sans relance faute de temps"
-      ],
-      "use_items_en": [
-        "You send quotes every week, with recurring lines",
-        "Your prices are written down, or you are ready to write them",
-        "The customer is re-keyed into two or more applications",
-        "Quotes go without follow-up for lack of time"
-      ],
-      "avoid_title_fr": "Abstenez-vous si",
-      "avoid_title_en": "Hold back if",
-      "avoid_items_fr": [
-        "Vous faites moins d'un devis par semaine : un bon modèle de document suffit",
-        "Chaque devis demande une visite, un métré ou une étude",
-        "Le prix se négocie au cas par cas et personne ne veut l'écrire",
-        "Votre logiciel de facturation fait déjà les devis et vous ne l'utilisez pas"
-      ],
-      "avoid_items_en": [
-        "You produce fewer than one quote a week: a good document template is enough",
-        "Every quote requires a visit, a survey or a study",
-        "The price is negotiated case by case and nobody wants to write it down",
-        "Your invoicing software already does quotes and you are not using it"
-      ]
-    },
-    {
-      "type": "pull-quote-block",
-      "background": "ink",
-      "variant": "centered",
-      "quote_fr": "Le plus long n'est pas l'automatisation. C'est d'écrire les prix.",
-      "quote_en": "The longest part is not the automation. It is writing down the prices.",
-      "cite_fr": "La règle de la deuxième étape",
-      "cite_en": "The rule of step two"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Sources</h2><ul><li><a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">Entreprendre.Service-Public.gouv.fr, fiche « Devis »</a> : valeur du devis accepté, neuf activités où le devis est obligatoire, mentions par secteur, amendes</li></ul>",
-      "html_en": "<h2>Sources, reread on 6 October 2026</h2><ul><li><a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">Entreprendre.Service-Public.gouv.fr, “Devis” page (in French)</a>: value of an accepted quote, the nine activities where a quote is mandatory, mentions by sector, fines</li></ul><p>The durations in the example are assumptions, labelled as such. No client result figure is put forward in this guide.</p>"
+      "html_fr": "<h2 id=\"cout\">Combien de temps gagnez-vous, et à quel prix ?</h2>\n<p>Faites le calcul avec vos chiffres. Exemple : trente devis par mois, quarante minutes chacun entre la lecture, les prix et la mise en page. Cela fait vingt heures. S'il ne reste que huit minutes de relecture, vous en passez quatre, et vous en retrouvez seize.</p>\n<p>Chronométrez une vraie semaine avant d'y croire. Et notez un second chiffre, celui que votre client voit : le temps entre sa demande et l'arrivée du devis.</p>\n<table><thead><tr><th>La solution</th><th>Ce qu'elle vous coûte</th></tr></thead><tbody>\n<tr><td>Tableur et modèle Word</td><td>Vos heures de rangement</td></tr>\n<tr><td>Logiciel de devis et de facturation</td><td>Un abonnement, que vous payez peut-être déjà</td></tr>\n<tr><td>CRM qui fait les devis</td><td>Un abonnement par personne, et la discipline de le remplir</td></tr>\n<tr><td>Montage sur mesure</td><td>Chez Waimia, dès {{prix.pilote}} € HT, sur devis ; le détail est sur la page <a href=\"/tarifs\">tarifs</a>. Demandez aussi un prix ailleurs</td></tr>\n</tbody></table>\n<h2 id=\"devis-obligatoire\">Quand le devis est-il obligatoire ?</h2>\n<p>Dans neuf activités, d'après <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">la fiche officielle</a> : les travaux et le dépannage de la maison, le déménagement, la location de voiture, l'optique, l'audioprothèse, les services à la personne, l'aide à la perte d'autonomie, la chirurgie esthétique et les prestations funéraires. Ne pas le remettre peut coûter jusqu'à 3 000 € à un entrepreneur individuel, et 15 000 € à une société.</p>\n<p>Pour des travaux, écrivez ces mentions une bonne fois dans votre modèle :</p>\n<ul><li>la date, votre nom et votre adresse, le nom du client, le lieu du chantier ;</li><li>la nature exacte des travaux ;</li><li>chaque prestation et chaque produit, avec sa quantité, son unité et son prix ;</li><li>le taux horaire de main-d'œuvre TTC, la façon dont vous comptez le temps, et les frais de déplacement s'il y en a ;</li><li>le total HT et TTC, avec le taux de TVA ;</li><li>la durée de validité, et si le devis est gratuit ou payant, avec son prix dans ce cas.</li></ul>\n<p>Prévoyez aussi la place pour la mention « bon pour accord », que le client écrit au-dessus de sa signature.</p>",
+      "html_en": "<h2 id=\"cout\">Combien de temps gagnez-vous, et à quel prix ?</h2>\n<p>Faites le calcul avec vos chiffres. Exemple : trente devis par mois, quarante minutes chacun entre la lecture, les prix et la mise en page. Cela fait vingt heures. S'il ne reste que huit minutes de relecture, vous en passez quatre, et vous en retrouvez seize.</p>\n<p>Chronométrez une vraie semaine avant d'y croire. Et notez un second chiffre, celui que votre client voit : le temps entre sa demande et l'arrivée du devis.</p>\n<table><thead><tr><th>La solution</th><th>Ce qu'elle vous coûte</th></tr></thead><tbody>\n<tr><td>Tableur et modèle Word</td><td>Vos heures de rangement</td></tr>\n<tr><td>Logiciel de devis et de facturation</td><td>Un abonnement, que vous payez peut-être déjà</td></tr>\n<tr><td>CRM qui fait les devis</td><td>Un abonnement par personne, et la discipline de le remplir</td></tr>\n<tr><td>Montage sur mesure</td><td>Chez Waimia, dès {{prix.pilote}} € HT, sur devis ; le détail est sur la page <a href=\"/tarifs\">tarifs</a>. Demandez aussi un prix ailleurs</td></tr>\n</tbody></table>\n<h2 id=\"devis-obligatoire\">Quand le devis est-il obligatoire ?</h2>\n<p>Dans neuf activités, d'après <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">la fiche officielle</a> : les travaux et le dépannage de la maison, le déménagement, la location de voiture, l'optique, l'audioprothèse, les services à la personne, l'aide à la perte d'autonomie, la chirurgie esthétique et les prestations funéraires. Ne pas le remettre peut coûter jusqu'à 3 000 € à un entrepreneur individuel, et 15 000 € à une société.</p>\n<p>Pour des travaux, écrivez ces mentions une bonne fois dans votre modèle :</p>\n<ul><li>la date, votre nom et votre adresse, le nom du client, le lieu du chantier ;</li><li>la nature exacte des travaux ;</li><li>chaque prestation et chaque produit, avec sa quantité, son unité et son prix ;</li><li>le taux horaire de main-d'œuvre TTC, la façon dont vous comptez le temps, et les frais de déplacement s'il y en a ;</li><li>le total HT et TTC, avec le taux de TVA ;</li><li>la durée de validité, et si le devis est gratuit ou payant, avec son prix dans ce cas.</li></ul>\n<p>Prévoyez aussi la place pour la mention « bon pour accord », que le client écrit au-dessus de sa signature.</p>"
     },
     {
-      "type": "related-cards-band",
+      "type": "tech-when-dual",
       "background": "paper-2",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Further reading",
-      "cards": [
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Relance des devis et des factures",
-          "title_en": "Quote and invoice follow-up",
-          "lead_fr": "Devis pré-rempli depuis le CRM, relances déclenchées à date.",
-          "lead_en": "Quote pre-filled from the CRM, follow-ups triggered on a date.",
-          "href": "/services/sequences-de-suivi"
-        },
-        {
-          "kicker_fr": "Guide",
-          "kicker_en": "Guide",
-          "title_fr": "Quelles tâches automatiser d'abord",
-          "title_en": "Which tasks to automate first",
-          "lead_fr": "Cinq critères et une grille de décision pour classer vos tâches.",
-          "lead_en": "Five criteria and a decision grid to rank your tasks.",
-          "href": "/ressources/guides/taches-a-automatiser-pme"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Automatisation de votre CRM",
-          "title_en": "Automating your CRM",
-          "lead_fr": "Fiches créées sans ressaisie, leads notés, relances déclenchées.",
-          "lead_en": "Records created without re-keying, leads scored, follow-ups triggered.",
-          "href": "/services/crm-scoring-routing"
-        }
+      "kicker_fr": "§ Mon avis",
+      "kicker_en": "§ Mon avis",
+      "title_fr": "Quand rester au modèle Word ?",
+      "title_en": "Quand rester au modèle Word ?",
+      "aside_fr": "Mon repère : en dessous d'un devis par semaine, un bon modèle suffit.",
+      "aside_en": "Mon repère : en dessous d'un devis par semaine, un bon modèle suffit.",
+      "use_title_fr": "Gardez Word si",
+      "use_title_en": "Gardez Word si",
+      "use_items_fr": [
+        "Vous faites moins d'un devis par semaine",
+        "Chaque devis demande une visite, un métré ou une étude",
+        "Le prix se négocie au cas par cas, et personne ne veut l'écrire"
+      ],
+      "use_items_en": [
+        "Vous faites moins d'un devis par semaine",
+        "Chaque devis demande une visite, un métré ou une étude",
+        "Le prix se négocie au cas par cas, et personne ne veut l'écrire"
+      ],
+      "avoid_title_fr": "Automatisez si",
+      "avoid_title_en": "Automatisez si",
+      "avoid_items_fr": [
+        "Les mêmes lignes reviennent chaque semaine",
+        "Vos prix sont écrits, ou vous êtes prêt à les écrire",
+        "Le client est retapé dans deux logiciels ou plus",
+        "Votre logiciel de facturation fait déjà les devis, et personne ne s'en sert"
+      ],
+      "avoid_items_en": [
+        "Les mêmes lignes reviennent chaque semaine",
+        "Vos prix sont écrits, ou vous êtes prêt à les écrire",
+        "Le client est retapé dans deux logiciels ou plus",
+        "Votre logiciel de facturation fait déjà les devis, et personne ne s'en sert"
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"ce-qui-rate\">Ce qui peut rater, et comment s'en protéger</h2>\n<table><thead><tr><th>Ce qui rate</th><th>La protection</th></tr></thead><tbody>\n<tr><td>Une règle oubliée donne un mauvais prix</td><td>Un devis d'essai pour chaque règle, le jour où vous la créez. Puis la relecture, toujours</td></tr>\n<tr><td>Un fournisseur augmente, et vous corrigez seulement le devis en cours</td><td>Le prix se change dans la bibliothèque, par une seule personne. Sinon l'ancien revient au devis suivant</td></tr>\n<tr><td>L'IA comprend mal une demande</td><td>Elle prépare des lignes à relire. Elle n'envoie rien</td></tr>\n<tr><td>Trois versions du même devis circulent</td><td>Un numéro de version sur le document, et la dernière efface les autres</td></tr>\n</tbody></table>",
+      "html_en": "<h2 id=\"ce-qui-rate\">Ce qui peut rater, et comment s'en protéger</h2>\n<table><thead><tr><th>Ce qui rate</th><th>La protection</th></tr></thead><tbody>\n<tr><td>Une règle oubliée donne un mauvais prix</td><td>Un devis d'essai pour chaque règle, le jour où vous la créez. Puis la relecture, toujours</td></tr>\n<tr><td>Un fournisseur augmente, et vous corrigez seulement le devis en cours</td><td>Le prix se change dans la bibliothèque, par une seule personne. Sinon l'ancien revient au devis suivant</td></tr>\n<tr><td>L'IA comprend mal une demande</td><td>Elle prépare des lignes à relire. Elle n'envoie rien</td></tr>\n<tr><td>Trois versions du même devis circulent</td><td>Un numéro de version sur le document, et la dernière efface les autres</td></tr>\n</tbody></table>"
     },
     {
       "type": "faq-accordion",
       "background": "paper",
-      "h2_fr": "Devis automatisé : questions fréquentes",
-      "h2_en": "Automated quotes: frequently asked questions",
+      "h2_fr": "Excel, ChatGPT, rétractation : vos autres questions",
+      "h2_en": "Excel, ChatGPT, rétractation : vos autres questions",
       "items": [
         {
-          "q_fr": "Qu'est-ce qu'un devis automatisé ?",
-          "a_fr": "Un devis automatisé est un devis dont les lignes, les prix et la mise en forme sont produits par un logiciel à partir de données déjà saisies : la demande du client, votre catalogue et vos règles de calcul. Une personne relit et valide avant l'envoi. L'automatisation porte sur la saisie et le calcul, pas sur la décision commerciale.",
-          "q_en": "What is an automated quote?",
-          "a_en": "An automated quote is a quote whose lines, prices and layout are produced by software from data already entered: the customer's request, your catalogue and your calculation rules. A person reviews and approves before sending. The automation covers data entry and calculation, not the commercial decision."
+          "q_fr": "Peut-on faire un devis automatique avec Excel ?",
+          "a_fr": "Oui, et c'est souvent le bon début. Une feuille pour les prix, une pour la demande, un modèle qui reprend les deux. Excel calcule bien. Il ne vous dira pas quel devis attend une réponse depuis dix jours, ni lequel des trois fichiers est le bon.",
+          "q_en": "Peut-on faire un devis automatique avec Excel ?",
+          "a_en": "Oui, et c'est souvent le bon début. Une feuille pour les prix, une pour la demande, un modèle qui reprend les deux. Excel calcule bien. Il ne vous dira pas quel devis attend une réponse depuis dix jours, ni lequel des trois fichiers est le bon."
         },
         {
-          "q_fr": "Un devis généré automatiquement a-t-il la même valeur qu'un devis fait à la main ?",
-          "a_fr": "Oui. Selon Entreprendre.Service-Public.gouv.fr, le site officiel d'information des entreprises, le devis est une offre de contrat qui engage le professionnel dès que le client l'a accepté. La fiche ne fait aucune différence selon la façon dont le devis a été rédigé. C'est la raison pour laquelle une personne doit relire chaque devis avant l'envoi : une erreur de prix automatisée vous engage autant qu'une erreur manuelle.",
-          "q_en": "Does an automatically generated quote have the same value as a handwritten one?",
-          "a_en": "Yes. According to Entreprendre.Service-Public.gouv.fr, the French government's official business information site, a quote is a contract offer that binds the professional as soon as the customer has accepted it. The page makes no distinction based on how the quote was drafted. That is why a person must review every quote before sending: an automated pricing mistake binds you just as much as a manual one."
+          "q_fr": "ChatGPT ou Claude peuvent-ils faire un devis ?",
+          "a_fr": "Le texte, oui. Les prix, seulement si vous les lui donnez, et en vérifiant chaque ligne. Demandez-lui plutôt la liste de ce qui manque dans la demande du client : c'est là qu'il vous fait gagner du temps.",
+          "q_en": "ChatGPT ou Claude peuvent-ils faire un devis ?",
+          "a_en": "Le texte, oui. Les prix, seulement si vous les lui donnez, et en vérifiant chaque ligne. Demandez-lui plutôt la liste de ce qui manque dans la demande du client : c'est là qu'il vous fait gagner du temps."
         },
         {
-          "q_fr": "Faut-il un logiciel de devis ou une automatisation sur mesure ?",
-          "a_fr": "Un logiciel de devis et de facturation suffit quand vos prix tiennent dans un catalogue et que les demandes arrivent déjà structurées. Une automatisation sur mesure se justifie quand la demande arrive en texte libre, quand le prix dépend de plusieurs règles, ou quand le devis doit partir d'un CRM et y revenir sans ressaisie. Commencez par regarder ce que votre logiciel actuel sait déjà faire.",
-          "q_en": "Do you need quoting software or a custom automation?",
-          "a_en": "Quoting and invoicing software is enough when your prices fit in a catalogue and requests already arrive structured. A custom automation is justified when the request arrives as free text, when the price depends on several rules, or when the quote must start from a CRM and return to it without re-keying. Start by looking at what your current software can already do."
+          "q_fr": "Que faut-il relire avant d'envoyer un devis automatique ?",
+          "a_fr": "Quatre endroits : le nom du client, la ligne la plus chère, les quantités, la date de validité. Comparez ensuite le total avec un devis semblable. S'il s'en éloigne sans raison, cherchez la règle qui s'est trompée.",
+          "q_en": "Que faut-il relire avant d'envoyer un devis automatique ?",
+          "a_en": "Quatre endroits : le nom du client, la ligne la plus chère, les quantités, la date de validité. Comparez ensuite le total avec un devis semblable. S'il s'en éloigne sans raison, cherchez la règle qui s'est trompée."
         },
         {
-          "q_fr": "L'IA peut-elle rédiger un devis toute seule ?",
-          "a_fr": "Un modèle d'IA sait lire une demande en texte libre et en tirer les lignes d'un devis : prestations, quantités, contraintes. Il ne doit pas fixer le prix : le prix vient de votre catalogue et de vos règles, appliqués par un calcul. Il ne doit pas non plus envoyer : une personne valide. L'IA sert à supprimer la ressaisie, pas à décider.",
-          "q_en": "Can AI draft a quote on its own?",
-          "a_en": "An AI model can read a free-text request and extract the lines of a quote: services, quantities, constraints. It must not set the price: the price comes from your catalogue and your rules, applied by a calculation. And it must not send: a person approves. AI is there to remove re-keying, not to decide."
+          "q_fr": "Comment gérer les devis d'une PME à plusieurs ?",
+          "a_fr": "Un seul endroit, un statut par devis, un nom en face. Fixez aussi un montant au-delà duquel une deuxième personne relit. Les couleurs et les graphiques peuvent attendre.",
+          "q_en": "Comment gérer les devis d'une PME à plusieurs ?",
+          "a_en": "Un seul endroit, un statut par devis, un nom en face. Fixez aussi un montant au-delà duquel une deuxième personne relit. Les couleurs et les graphiques peuvent attendre."
         },
         {
-          "q_fr": "Comment relancer automatiquement un devis resté sans réponse ?",
-          "a_fr": "Fixez les intervalles de relance au moment de l'envoi, et faites-les dépendre du statut du devis dans votre CRM ou votre logiciel : la relance s'arrête d'elle-même dès que le devis est accepté, refusé ou que le client a répondu. Rédigez chaque message pour qu'il apporte quelque chose : une précision, une date limite de validité, une proposition d'appel. Prévoyez une dernière relance qui clôt le dossier.",
-          "q_en": "How do you follow up an unanswered quote automatically?",
-          "a_en": "Set the follow-up intervals when the quote is sent, and make them depend on the quote's status in your CRM or software: the follow-up stops by itself as soon as the quote is accepted, refused or the customer has replied. Write each message so that it adds something: a clarification, a validity deadline, an offer to call. Plan a final follow-up that closes the file."
+          "q_fr": "Un client peut-il revenir sur un devis signé ?",
+          "a_fr": "Un particulier que vous avez démarché a <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">14 jours pour se rétracter</a>, sauf travaux d'urgence. Dans les autres cas, sa signature l'engage. Faites attention à la somme versée d'avance : si rien n'est précisé, elle compte comme des arrhes, et il peut renoncer en la perdant.",
+          "q_en": "Un client peut-il revenir sur un devis signé ?",
+          "a_en": "Un particulier que vous avez démarché a <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31144\" rel=\"noopener noreferrer\" target=\"_blank\">14 jours pour se rétracter</a>, sauf travaux d'urgence. Dans les autres cas, sa signature l'engage. Faites attention à la somme versée d'avance : si rien n'est précisé, elle compte comme des arrhes, et il peut renoncer en la perdant."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour continuer",
+      "kicker_en": "§ Pour continuer",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Quelles tâches automatiser d'abord",
+          "title_en": "Quelles tâches automatiser d'abord",
+          "lead_fr": "Le devis n'est peut-être pas votre première urgence.",
+          "lead_en": "Le devis n'est peut-être pas votre première urgence.",
+          "href": "/ressources/guides/taches-a-automatiser-pme"
         },
         {
-          "q_fr": "Quand ne faut-il pas automatiser ses devis ?",
-          "a_fr": "Je déconseille d'automatiser quand vous faites moins d'un devis par semaine, quand chaque devis demande une visite ou une étude, ou quand vos prix ne sont écrits nulle part. Dans ces cas, l'automatisation coûte plus à construire et à tenir à jour qu'elle ne rapporte. Écrivez d'abord votre grille de prix : c'est le préalable, et il sert même sans automatisation.",
-          "q_en": "When should you not automate your quotes?",
-          "a_en": "When you produce fewer than one quote a week, when every quote requires a site visit or a study, or when your prices are not written down anywhere. In those cases, the automation costs more to build and keep up to date than it brings in. Write your price list first: it is the prerequisite, and it is useful even without automation."
+          "kicker_fr": "Comparatif",
+          "kicker_en": "Comparatif",
+          "title_fr": "Quel CRM choisir pour une PME ?",
+          "title_en": "Quel CRM choisir pour une PME ?",
+          "lead_fr": "Pour que le devis parte de la fiche du client.",
+          "lead_en": "Pour que le devis parte de la fiche du client.",
+          "href": "/ressources/comparatifs/meilleurs-crm-pme"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Relance automatique des devis",
+          "title_en": "Relance automatique des devis",
+          "lead_fr": "Ce qui se passe une fois le devis parti.",
+          "lead_en": "Ce qui se passe une fois le devis parti.",
+          "href": "/services/sequences-de-suivi"
         }
       ]
     },
@@ -511,9 +339,9 @@
       "rounded": true,
       "kicker_fr": "§ Du premier contact au devis signé",
       "kicker_en": "§ From first contact to signed quote",
-      "h2_fr": "Savoir si vos devis valent d'être automatisés, et par où commencer.",
+      "h2_fr": "Une question sur vos devis ? Apportez-en deux.",
       "h2_en": "Find out whether your quotes are worth automating, and where to start.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. On reprend vos derniers devis, on compte le temps passé, et on vous dit quelle solution, la plus simple possible, couvre votre cas. Vous repartez avec un ou deux chantiers classés.",
+      "subtitle_fr": "Le plus simple, et celui qui vous a pris une soirée. Pour une question précise, un appel gratuit de 15 minutes suffit. Pour regarder toute la chaîne, de la demande à la signature, prenez l'audit, gratuit lui aussi : 45 minutes, et un avis écrit.",
       "subtitle_en": "The 45-minute audit is free. We go over your recent quotes, count the time spent, and tell you which solution, the simplest possible, covers your case. You leave with one or two ranked projects.",
       "buttons": [
         {

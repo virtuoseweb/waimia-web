@@ -8,7 +8,7 @@
   "description_en": "ChatGPT, Claude, Gemini or Perplexity for an SMB: grid by use, team plan prices and data conditions, read at the source on 16 October 2026.",
   "slug": "chatgpt-claude-gemini-perplexity-pme",
   "publishedAt": "2026-10-16T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "tags": [
@@ -22,63 +22,78 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, page tarifs de Claude (Team : prix, connecteurs, entraînement), lue le 16 octobre 2026",
+      "name": "Anthropic, tarifs de Claude (Team, Premium, SSO), lus le 25 décembre 2026",
       "url": "https://claude.com/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre de confidentialité : Is my data used for model training ? (mis à jour le 18 août 2026), lu le 16 octobre 2026",
-      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "name": "OpenAI, aide : facturation et sièges de ChatGPT Business, lue le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre de confidentialité : How long do you store my organization's data ? (1er juillet 2026), lu le 16 octobre 2026",
-      "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+      "name": "OpenAI, tarifs de ChatGPT affichés en France, lus le 25 décembre 2026",
+      "url": "https://chatgpt.com/fr-FR/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, Upload files to Claude (limites de fichiers et de PDF dans une conversation), lu le 16 octobre 2026",
+      "name": "Google Cloud, Gemini pour les entreprises (offres Team et Enterprise, données), lu le 25 décembre 2026",
+      "url": "https://cloud.google.com/gemini",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, tarifs en euros, lus le 25 décembre 2026",
+      "url": "https://workspace.google.com/pricing?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, tarifs de Vibe (Team), lus le 25 décembre 2026",
+      "url": "https://mistral.ai/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : abonnements et usage compris, lue le 25 décembre 2026",
+      "url": "https://docs.mistral.ai/admin/billing-usage/subscriptions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Perplexity, aide : prix des sièges Enterprise, lue le 25 décembre 2026",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12742827-perplexity-enterprise-onboarding-guide",
+      "type": "enterprise"
+    },
+    {
+      "name": "Perplexity, aide : contenu des offres Enterprise Pro et Max, lue le 25 décembre 2026",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "type": "enterprise"
+    },
+    {
+      "name": "Perplexity, page des offres (modèles utilisés, citations), lue le 25 décembre 2026",
+      "url": "https://www.perplexity.ai/enterprise/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, crédits d'API des abonnements Max, Ultra et Team, lu le 25 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, aide : crédits d'API des abonnements ChatGPT, lue le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, fichiers acceptés dans une conversation, lu le 25 décembre 2026",
       "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, page tarifs Business (sièges Standard et Premium, équipes de 1 à 200 personnes), relue le 23 décembre 2026 par un index de recherche : la page refuse les requêtes directes",
-      "url": "https://openai.com/business/pricing/",
+      "name": "Centre d'aide Claude, « Can Claude produce images? », lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, aide : ChatGPT Business, présentation (prix des sièges, contenu de l'offre), lue le 16 octobre 2026 par un index de recherche",
-      "url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview",
-      "type": "enterprise"
-    },
-    {
-      "name": "OpenAI, aide : gérer la facturation de ChatGPT Business (un siège payant pour ouvrir un espace, plafond de 200 sièges depuis le 24 août 2026), relue le 23 décembre 2026 par un index de recherche",
-      "url": "https://help.openai.com/en/articles/8792536-manage-billing-on-the-chatgpt-business-subscription-plan",
-      "type": "enterprise"
-    },
-    {
-      "name": "OpenAI, Enterprise privacy (8 janvier 2026), lu le 16 octobre 2026",
-      "url": "https://openai.com/enterprise-privacy/",
-      "type": "enterprise"
-    },
-    {
-      "name": "OpenAI, aide : File Uploads FAQ (limites de fichiers, conservation des conversations), lue le 16 octobre 2026 par un index de recherche",
-      "url": "https://help.openai.com/en/articles/8555545-file-uploads-faq",
-      "type": "enterprise"
-    },
-    {
-      "name": "Google Workspace, tarifs (page en euros : Business Standard, 300 utilisateurs au plus), lus le 16 octobre 2026",
-      "url": "https://workspace.google.com/pricing",
-      "type": "enterprise"
-    },
-    {
-      "name": "Google Cloud, Gemini Enterprise Business edition (prix dès 21 $, connecteurs, Gemini Notebook, données), lu le 16 octobre 2026",
-      "url": "https://cloud.google.com/gemini-enterprise/business",
-      "type": "enterprise"
-    },
-    {
-      "name": "Google Workspace Help, Generative AI in Google Workspace Privacy Hub (14 août 2026), lu le 16 octobre 2026",
-      "url": "https://support.google.com/a/answer/15706919",
+      "name": "OpenAI, aide : fichiers acceptés dans ChatGPT, lue le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt",
       "type": "enterprise"
     },
     {
@@ -87,38 +102,48 @@
       "type": "enterprise"
     },
     {
-      "name": "Google Workspace, Gemini Notebook (limites de sources), lu le 16 octobre 2026",
-      "url": "https://workspace.google.com/products/gemini-notebook/",
+      "name": "Anthropic, centre de confidentialité : Is my data used for model training ? (mis à jour le 18 août 2026), lu le 16 octobre 2026",
+      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
       "type": "enterprise"
     },
     {
-      "name": "Perplexity, page tarifs (orchestration de modèles, citations), lue le 16 octobre 2026",
-      "url": "https://www.perplexity.ai/enterprise/pricing",
+      "name": "Anthropic, centre de confidentialité : durée de conservation des données d'une organisation, lu le 25 décembre 2026",
+      "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
       "type": "enterprise"
     },
     {
-      "name": "Perplexity, centre d'aide : Which Perplexity Subscription Plan is right for you ? (Enterprise Pro et Max, limites, données), lu le 16 octobre 2026",
-      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "name": "Anthropic, centre de confidentialité : lieu de stockage des données, lu le 25 décembre 2026",
+      "url": "https://privacy.claude.com/en/articles/7996890",
       "type": "enterprise"
     },
     {
-      "name": "Perplexity, centre d'aide : Enterprise onboarding guide (prix mensuel et annuel des sièges), lu le 16 octobre 2026",
-      "url": "https://www.perplexity.ai/help-center/en/articles/12742827-perplexity-enterprise-onboarding-guide",
+      "name": "OpenAI, aide : où sont stockés les contenus de ChatGPT Business, lue le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored",
       "type": "enterprise"
     },
     {
-      "name": "SpaceXSI, page des offres (The X Subscription), lue le 11 novembre 2026",
-      "url": "https://x.ai/pricing",
+      "name": "OpenAI, Enterprise privacy (8 janvier 2026), lu le 16 octobre 2026",
+      "url": "https://openai.com/enterprise-privacy/",
       "type": "enterprise"
     },
     {
-      "name": "SpaceXSI, page Grok pour les entreprises (Business et Enterprise), lue le 11 novembre 2026",
-      "url": "https://x.ai/grok/business",
+      "name": "Google Workspace Help, Generative AI in Google Workspace Privacy Hub (14 août 2026), lu le 16 octobre 2026",
+      "url": "https://support.google.com/a/answer/15706919",
       "type": "enterprise"
     },
     {
-      "name": "SpaceXSI, documentation : points d'accès régionaux, lus le 11 novembre 2026",
-      "url": "https://docs.x.ai/developers/advanced-api-usage/regions",
+      "name": "Mistral AI, aide : désactiver l'entraînement, lue le 25 décembre 2026",
+      "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, aide : lieu de stockage des données, lue le 25 décembre 2026",
+      "url": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide : régions de stockage par édition et par service, lue le 25 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions",
       "type": "enterprise"
     },
     {
@@ -133,11 +158,6 @@
       "publishedAt": "2026-02-10"
     },
     {
-      "name": "DeepSeek API Docs, Models & Pricing, lu le 11 novembre 2026",
-      "url": "https://api-docs.deepseek.com/quick_start/pricing",
-      "type": "enterprise"
-    },
-    {
       "name": "Garante per la protezione dei dati personali, provvedimento du 30 janvier 2025 [doc. web 10098477], lu le 11 novembre 2026",
       "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477",
       "type": "state",
@@ -148,12 +168,6 @@
       "url": "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/pressemitteilungen/2025/20250627-BlnBDI-Press-Release_DeepSeek.pdf",
       "type": "state",
       "publishedAt": "2025-06-27"
-    },
-    {
-      "name": "Hugging Face, fiche DeepSeek-V4.1-Flash-1017 (licence MIT), lu le 11 novembre 2026",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "type": "enterprise",
-      "publishedAt": "2026-10-17"
     },
     {
       "name": "Hugging Face, fiche DeepSeek-V4-Pro-0813 (licence MIT), lu le 11 novembre 2026",
@@ -167,32 +181,28 @@
   },
   "faq_fr": [
     {
-      "q": "Quelle IA choisir en 2026 pour une PME ?",
-      "a": "Celle dont le contrat encadre vos données et qui s'insère dans l'outil où vous travaillez déjà. Gemini est inclus dans Google Workspace, Perplexity est conçu pour la recherche citée, ChatGPT Business et Claude Team affichent le même tarif d'équipe. Testez deux outils sur dix cas réels avant de signer."
+      "q": "Claude Team ou ChatGPT Business : lequel est le moins cher ?",
+      "a": "Aucun : le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux, le siège Premium 100 $ ou 125 $. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul."
     },
     {
-      "q": "Perplexity ou ChatGPT : lequel choisir ?",
-      "a": "Ils ne jouent pas dans la même catégorie. Perplexity est un outil de réponses avec citations qui, selon sa page d'aide, orchestre des modèles de plusieurs éditeurs ; ChatGPT est un assistant généraliste. Je garderais l'un pour travailler et j'ajouterais quelques sièges Perplexity pour la veille."
+      "q": "Faut-il plusieurs abonnements ?",
+      "a": "Un seul assistant pour toute l'équipe, dans presque tous les cas. Deux outils, c'est deux contrats sur vos données, deux règles d'usage et deux habitudes à prendre. L'exception courante est Perplexity, pour deux ou trois personnes qui font de la veille."
     },
     {
-      "q": "Quel est le prix des offres d'équipe de ChatGPT, Claude, Gemini et Perplexity ?",
-      "a": "ChatGPT Business et Claude Team : 20 $ par utilisateur et par mois en annuel, 25 $ au mois. Google Workspace Business Standard, Gemini inclus : 13,60 € par utilisateur et par mois, selon la page en euros. Gemini Enterprise Business : dès 21 $. Perplexity Enterprise Pro : 40 $ au mois, 400 $ par an."
+      "q": "Une IA gratuite suffit-elle à une PME ?",
+      "a": "Pour essayer, avec des textes sans conséquence, oui. Pour travailler, non : un compte gratuit n'a pas d'administrateur, et ChatGPT, Claude et Mistral peuvent s'en servir pour l'entraînement tant que l'option n'est pas coupée. Dès qu'il y a un nom de client, prenez une offre d'équipe."
     },
     {
-      "q": "Ces outils entraînent-ils leurs modèles sur les données d'une entreprise ?",
-      "a": "Les quatre éditeurs écrivent que non par défaut sur leurs offres professionnelles. Deux nuances : chez Anthropic, un retour envoyé avec le pouce haut ou bas peut servir, alors que chez OpenAI il n'autorise pas l'entraînement sur une offre professionnelle, sauf si l'organisation a accepté de partager ses données. Et ces engagements ne couvrent pas les comptes personnels de vos salariés. Ce n'est pas un avis juridique."
+      "q": "Laquelle héberge les données en Europe ?",
+      "a": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Claude stocke aux États-Unis."
     },
     {
-      "q": "Quel outil pour analyser des fichiers volumineux ?",
-      "a": "Regardez la limite documentée de l'offre, pas la marque : 500 Mo par fichier et PDF jusqu'à 1 000 pages dans une conversation Claude, 512 Mo par fichier et 2 millions de tokens par document texte dans ChatGPT, jusqu'à 300 documents dans Gemini Notebook (édition Business). Testez vos trois pires documents."
+      "q": "Laquelle choisir pour analyser de gros fichiers ?",
+      "a": "Regardez la limite de l'offre, puis essayez vos trois pires documents. Claude accepte des PDF de 1 000 pages, mais n'y lit les images que jusqu'à 100 pages. ChatGPT accepte 512 Mo par document. Pour un dossier entier, Gemini Notebook est fait pour cela."
     },
     {
-      "q": "Peut-on classer ces quatre IA par qualité de réponse ?",
-      "a": "Non. Je n'ai mesuré la qualité d'aucun des quatre : les faits sont ceux que les éditeurs publient (prix, limites, conditions sur les données, fonctions). Je déploie Claude par défaut, par choix d'outillage et non par classement : le bon outil se décide sur vos tâches et sur un test."
-    },
-    {
-      "q": "Grok ou DeepSeek pour une PME ?",
-      "a": "Aucun des deux n'est mon premier choix. Grok est utile pour la veille en direct sur X, mais ses données du service grand public sont traitées aux États-Unis et aucun hébergement européen n'est documenté pour l'API. DeepSeek stocke en Chine continentale les données de son application et de son site, et deux autorités européennes ont jugé ce schéma illicite ; ses modèles ouverts, sous licence MIT, peuvent tourner sur votre propre serveur."
+      "q": "Quel outil de code est compris dans chaque offre ?",
+      "a": "Claude Code avec Claude Team, Codex avec ChatGPT Business, Vibe dans le terminal ou l'éditeur avec Mistral. Ne choisissez pas sur ce critère si personne chez vous ne développe."
     }
   ],
   "faq_en": [
@@ -235,20 +245,24 @@
       "h1_en": "ChatGPT, Claude, Gemini or Perplexity: <i class=\"acc\">which AI</i> to choose in 2026?",
       "definition_kicker_fr": "En une phrase",
       "definition_kicker_en": "In one sentence",
-      "lede_fr": "Pour une PME, aucun des quatre n'est le meilleur partout. Gemini si vous êtes sous Google Workspace, Perplexity pour chercher avec des sources citées, ChatGPT ou Claude pour rédiger, analyser et brancher vos outils, au même tarif d'équipe de 20 $ par utilisateur et par mois en annuel. Les prix, limites et conditions viennent des pages des éditeurs ; la qualité, elle, se juge sur vos documents.",
+      "lede_fr": "Aucune des quatre n'est la meilleure partout, et trois d'entre elles coûtent le même prix en équipe. Ce qui les départage : l'outil où vous travaillez déjà, le sort de vos données, et un essai sur vos propres documents.",
       "lede_en": "None of the four is best everywhere, and we did not measure the quality of any: this comparison collects the published prices, limits and conditions. Our reading: Gemini if you are on Google Workspace, Perplexity to search with cited sources, ChatGPT or Claude to draft, analyse and connect your tools, at the same team price of $20 per user per month billed annually. Checked on 16 October 2026.",
       "badges": [
         {
-          "label_fr": "D'après les éditeurs",
-          "label_en": "Facts checked at the source"
+          "label_fr": "Prix des offres d'équipe",
+          "label_en": "Prix des offres d'équipe"
         },
         {
-          "label_fr": "Offres d'équipe 2026",
-          "label_en": "Read on 16 October 2026"
+          "label_fr": "Claude Team, ChatGPT Business, Mistral",
+          "label_en": "Claude Team, ChatGPT Business, Mistral"
         },
         {
-          "label_fr": "Usages, prix, données",
-          "label_en": "Uses, prices, data"
+          "label_fr": "Vos données, éditeur par éditeur",
+          "label_en": "Vos données, éditeur par éditeur"
+        },
+        {
+          "label_fr": "Six cas, six choix",
+          "label_en": "Six cas, six choix"
         }
       ],
       "cta_primary": {
@@ -277,7 +291,7 @@
       "question_en": "Which AI should an SMB choose?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Celle dont le contrat encadre vos données et qui s'insère dans l'outil où vous travaillez déjà. Si vos équipes sont dans Google Workspace, Gemini est déjà dans la suite : je n'ajouterais pas un second contrat. Pour chercher avec des sources citées, Perplexity est conçu pour cela. Pour rédiger, analyser des fichiers et brancher vos logiciels, ChatGPT Business et Claude Team coûtent le même prix ; je déploie Claude par défaut, par choix d'outillage et non par classement. Testez deux outils sur dix cas réels avant de signer.",
+      "answer_fr": "Prenez un seul assistant d'intelligence artificielle pour toute l'équipe, en offre d'équipe : un compte gratuit ne protège pas vos données. Gemini si vous travaillez dans Google Workspace. Perplexity pour chercher avec des sources. ChatGPT ou Claude pour rédiger, analyser et brancher vos logiciels ; c'est Claude que je déploie. Essayez-en deux sur dix tâches réelles avant de signer.",
       "answer_en": "The one whose contract protects your data and that fits the tool you already work in. If your teams are in Google Workspace, Gemini is already in the suite. For search with cited sources, Perplexity is built for it. To draft, analyse files and connect your software, ChatGPT Business and Claude Team cost the same; we deploy Claude by default, as a tooling choice. Test two tools on ten real cases before signing. Checked on 16 October 2026."
     },
     {
@@ -285,9 +299,9 @@
       "background": "paper",
       "kicker_fr": "§ Par usage",
       "kicker_en": "§ By use",
-      "heading_fr": "Rédiger, rechercher, analyser un fichier, connecter ses outils : ce que chaque offre d'équipe documente",
+      "heading_fr": "Rédiger, chercher, lire un fichier, agir : ce que documente chaque offre",
       "heading_en": "Drafting, searching, analysing a file, connecting your tools: what each team plan documents",
-      "caption_fr": "Faits tirés des pages des éditeurs (ChatGPT Business, Claude Team, Google Workspace Business Standard et Gemini Enterprise Business, Perplexity Enterprise Pro). Chaque cellule dit ce que l'éditeur documente, pas la qualité du résultat. Les chiffres de fichiers sont ceux des applications, pas de l'API.",
+      "caption_fr": "Ce que chaque éditeur écrit de son offre d'équipe ; la qualité du résultat n'y est pas jugée. Un jeton est un morceau de mot.",
       "caption_en": "Facts read on the vendors' pages on 16 October 2026 (ChatGPT Business, Claude Team, Google Workspace Business Standard and Gemini Enterprise Business, Perplexity Enterprise Pro). Each cell says what the vendor documents, not the quality of the result. File figures are those of the apps, not of the API.",
       "columns_fr": [
         "Usage",
@@ -305,32 +319,39 @@
       ],
       "rows_fr": [
         [
-          "Rédiger",
-          "Plugins, projets partagés, ChatGPT Work",
-          "Projets partagés, Claude Docs, Slides et Design, extensions pour Microsoft 365",
-          "Gemini dans Gmail, Docs et Meet avec Workspace Business Standard ; Canvas dans Gemini Enterprise Business",
-          "Création de fichiers et d'apps : 50 requêtes par mois"
+          "Rédiger et présenter",
+          "Documents, tableurs, présentations",
+          "Documents, présentations, maquettes",
+          "Dans Gmail, Docs et Meet",
+          "Fichiers et petites applications, 50 par mois"
         ],
         [
-          "Rechercher",
-          "Recherche approfondie (Deep research) incluse",
-          "Recherche (Research) et recherche web incluses",
-          "Agent Deep Research prêt à l'emploi dans Gemini Enterprise Business",
-          "Réponses avec citations en ligne ; 400 recherches Pro par semaine et 50 recherches approfondies par mois"
+          "Créer une image",
+          "Oui",
+          "Non : des schémas et des graphiques",
+          "Oui",
+          "Oui"
         ],
         [
-          "Analyser un fichier",
-          "512 Mo par fichier ; 2 millions de tokens par document texte ; tableurs jusqu'à 50 Mo environ ; 40 fichiers par projet",
-          "Conversation : 500 Mo par fichier, 20 fichiers, PDF jusqu'à 1 000 pages (visuels analysés jusqu'à 100 pages) ; fichiers de projet : 30 Mo",
-          "Application Gemini : 10 fichiers par requête ; Gemini Notebook : jusqu'à 300 documents (édition Business), 200 Mo ou 500 000 mots par source",
-          "100 sessions d'envoi de fichiers par semaine"
+          "Chercher sur le web",
+          "Oui, et une recherche approfondie",
+          "Oui, et une recherche approfondie",
+          "Oui, et une recherche approfondie",
+          "Son métier : chaque réponse cite ses sources"
         ],
         [
-          "Connecter ses outils",
-          "Apps et connecteurs (Google Workspace, Slack, GitHub, Microsoft 365) ; l'administrateur choisit les apps activées",
-          "Connecteurs distants et locaux, avec contrôles d'administrateur ; Claude Code et Cowork inclus",
-          "Gemini Enterprise Business : Microsoft 365, Google Workspace, Jira, GitHub, HubSpot, Slack ; Workflow Builder sans code",
-          "Projets partagés et connecteurs de fichiers gouvernés par l'organisation"
+          "Lire un gros fichier",
+          "512 Mo, 2 millions de jetons par document",
+          "500 Mo, 1 000 pages par PDF",
+          "Gemini Notebook, pour un dossier entier",
+          "100 envois par semaine"
+        ],
+        [
+          "Agir dans vos outils",
+          "Applications, navigateur, dots",
+          "Connecteurs, navigateur, Claude Code",
+          "Google Workspace, Microsoft 365, Slack, HubSpot",
+          "Connecteurs réglés par l'administrateur"
         ]
       ],
       "rows_en": [
@@ -365,25 +386,19 @@
       ]
     },
     {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Perplexity ou ChatGPT : pourquoi la comparaison est biaisée ?</h2>\n<p>Comparer « Perplexity vs ChatGPT » revient à mettre face à face un moteur de réponses et un assistant. Selon <a href=\"https://www.perplexity.ai/enterprise/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">la page de Perplexity</a>, il orchestre des modèles de plusieurs éditeurs, dont ceux de ChatGPT, de Google Gemini et d'Anthropic Claude, et choisit le meilleur par requête ; chaque réponse porte des citations en ligne. ChatGPT est un assistant généraliste d'OpenAI, avec ses projets, ses plugins et ses connecteurs.</p>\n<p>Je ne les mets donc pas en concurrence. Gardez ChatGPT Business ou Claude Team comme assistant de travail, et ajoutez quelques sièges Perplexity pour les personnes qui font de la veille. Perplexity permet de mélanger des sièges Enterprise Pro et Enterprise Max dans une même organisation. Une réponse citée reste à vérifier : ouvrez les sources avant de les reprendre dans un devis ou un rapport. Pour juger Claude seul, lisez <a href=\"/ressources/guides/claude-ia\">Claude en entreprise</a>.</p>\n<p>Si Claude figure dans votre sélection, lisez d'abord notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> : par où commencer selon votre profil, coût réel, risques, plan à 90 jours.</p>",
-      "html_en": "<h2>Perplexity or ChatGPT: why is the comparison skewed?</h2>\n<p>The query \"Perplexity vs ChatGPT\" compares two products of a different nature. According to <a href=\"https://www.perplexity.ai/enterprise/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Perplexity's page</a>, it orchestrates models from several vendors, including ChatGPT's, Google Gemini's and Anthropic's Claude, and picks the best one per query; every answer carries inline citations. ChatGPT is OpenAI's general-purpose assistant, with its projects, plugins and connectors.</p>\n<p>Practical consequence, Waimia's reading: it is not an either-or choice. A team can keep ChatGPT Business or Claude Team as its working assistant and add a few Perplexity seats for people who do monitoring. Perplexity lets you mix Enterprise Pro and Enterprise Max seats in one organization. A cited answer still has to be checked: open the sources before reusing them in a quote or a report.</p>"
-    },
-    {
       "type": "editorial-table-block",
       "background": "paper",
       "kicker_fr": "§ Les prix",
       "kicker_en": "§ Prices",
       "heading_fr": "Combien coûte une offre d'équipe chez chaque éditeur ?",
       "heading_en": "How much does a team plan cost at each vendor?",
-      "caption_fr": "Prix publics. Dollars pour ChatGPT, Claude, Gemini Enterprise et Perplexity ; euros pour Google Workspace (page en euros). Anthropic et Google précisent « hors taxes » ; OpenAI et Perplexity ne le précisent pas sur leurs pages. Google affiche aussi des remises de lancement pour les nouveaux clients : elles ne sont pas retenues. OpenAI écrit que les prix peuvent varier selon le pays.",
+      "caption_fr": "Prix publics de décembre 2026, hors remises de lancement. OpenAI affiche 21 € et 26 € aux visiteurs français.",
       "caption_en": "Public prices read on 16 October 2026. Dollars for ChatGPT, Claude, Gemini Enterprise and Perplexity; euros for Google Workspace (page in euros). Anthropic and Google state \"excluding tax\"; the OpenAI and Perplexity pages read do not. Google also shows launch discounts for new customers: they are not counted. OpenAI writes that prices may vary by country.",
       "columns_fr": [
         "Offre",
-        "Prix par utilisateur et par mois",
+        "Prix par personne et par mois",
         "Taille de l'équipe",
-        "Ce que le prix couvre"
+        "À savoir"
       ],
       "columns_en": [
         "Plan",
@@ -393,34 +408,40 @@
       ],
       "rows_fr": [
         [
-          "ChatGPT Business, siège Standard",
-          "20 $ en annuel, 25 $ au mois ; siège Premium 100 $ ou 125 $",
-          "1 à 200 sièges",
-          "ChatGPT, ChatGPT Work et Codex ; usage au-delà des limites par crédits"
+          "ChatGPT Business",
+          "20 $ en annuel, 25 $ au mois",
+          "1 à 200",
+          "Siège Premium à 100 $ ou 125 $"
         ],
         [
-          "Claude Team, siège Standard",
-          "20 $ en annuel, 25 $ au mois ; siège Premium 100 $ ou 125 $",
-          "2 à 150 sièges",
-          "Claude, Claude Code, Cowork, Claude Design, Slides et Docs, connecteurs"
+          "Claude Team",
+          "20 $ en annuel, 25 $ au mois",
+          "2 à 150",
+          "Siège Premium à 100 $ ou 125 $"
+        ],
+        [
+          "Gemini, offre Team de Google Cloud",
+          "20 $ en annuel, 25 $ au mois",
+          "200 au plus",
+          "Siège Premium à 100 $ ou 125 $"
         ],
         [
           "Google Workspace Business Standard",
-          "13,60 € en annuel (engagement d'un an)",
-          "300 utilisateurs au plus",
-          "La suite entière (messagerie, 2 To de stockage, visioconférence) avec Gemini dans Gmail, Docs, Meet et Gemini Notebook"
+          "13,60 € en annuel",
+          "300 au plus",
+          "Messagerie, stockage et visio, Gemini compris"
         ],
         [
-          "Gemini Enterprise Business",
-          "Dès 21 $",
-          "Équipes jusqu'à 300",
-          "Connecteurs, Gemini Notebook, agent Deep Research, Workflow Builder ; essai de 30 jours"
+          "Mistral Vibe Team",
+          "24,99 € HT",
+          "Non indiqué",
+          "Vos données dans l'Union européenne"
         ],
         [
           "Perplexity Enterprise Pro",
-          "40 $ au mois, 400 $ par an et par siège ; Enterprise Max 325 $ ou 3 250 $",
+          "40 $ au mois, 400 $ par an",
           "Non indiqué",
-          "Tout Pro, gestion des sièges, projets partagés, données jamais utilisées pour l'entraînement"
+          "Siège Enterprise Max à 325 $ ou 3 250 $"
         ]
       ],
       "rows_en": [
@@ -457,93 +478,40 @@
       ]
     },
     {
-      "type": "editorial-table-block",
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<p>Pour dix personnes, sur un an, comptez 2 400 $ chez ChatGPT, Claude ou Gemini, 4 000 $ chez Perplexity, un peu moins de 3 000 € chez Mistral, et 1 632 € pour Google Workspace, messagerie comprise. Google a changé ses offres : la page de son ancienne édition Gemini Enterprise Business mène maintenant à cette offre Team (<a href=\"https://cloud.google.com/gemini\" target=\"_blank\" rel=\"noopener noreferrer\">page de Google Cloud</a>).</p>\n<p>Le prix ne départage donc presque rien. Je choisis sur trois points : le contrat sur vos données, l'outil où l'équipe travaille déjà, et la règle d'usage que vous écrivez.</p>",
+      "html_en": "<p>Pour dix personnes, sur un an, comptez 2 400 $ chez ChatGPT, Claude ou Gemini, 4 000 $ chez Perplexity, un peu moins de 3 000 € chez Mistral, et 1 632 € pour Google Workspace, messagerie comprise. Google a changé ses offres : la page de son ancienne édition Gemini Enterprise Business mène maintenant à cette offre Team (<a href=\"https://cloud.google.com/gemini\" target=\"_blank\" rel=\"noopener noreferrer\">page de Google Cloud</a>).</p>\n<p>Le prix ne départage donc presque rien. Je choisis sur trois points : le contrat sur vos données, l'outil où l'équipe travaille déjà, et la règle d'usage que vous écrivez.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper-2",
-      "kicker_fr": "§ Exemple illustratif · pas un cas client",
-      "kicker_en": "§ Illustrative example · not a client case",
-      "heading_fr": "Le même effectif de dix personnes, cinq offres",
-      "heading_en": "The same ten-person team, five plans",
-      "caption_fr": "Effectif fictif de dix personnes, sièges Standard, prix publics du tableau précédent multipliés par douze mois. Les montants sont en dollars, sauf Google Workspace en euros. La suite Google couvre bien plus qu'un assistant : ce n'est pas un tarif d'assistant seul. Gemini Enterprise Business est au tarif « dès » affiché. Taxes et change non inclus.",
-      "caption_en": "Fictional team of ten people, Standard seats, public prices from the previous table multiplied by twelve months. Amounts are in dollars, except Google Workspace in euros. The Google suite covers far more than an assistant: it is not an assistant-only price. Gemini Enterprise Business uses the displayed \"from\" price. Tax and exchange not included.",
-      "columns_fr": [
-        "Offre",
-        "Calcul",
-        "Total par an"
-      ],
-      "columns_en": [
-        "Plan",
-        "Calculation",
-        "Total per year"
-      ],
-      "rows_fr": [
-        [
-          "ChatGPT Business",
-          "10 × 20 $ × 12",
-          "2 400 $ (3 000 $ en facturation mensuelle)"
-        ],
-        [
-          "Claude Team",
-          "10 × 20 $ × 12",
-          "2 400 $ (3 000 $ en facturation mensuelle)"
-        ],
-        [
-          "Google Workspace Business Standard",
-          "10 × 13,60 € × 12",
-          "1 632 €"
-        ],
-        [
-          "Gemini Enterprise Business",
-          "10 × 21 $ × 12",
-          "2 520 $"
-        ],
-        [
-          "Perplexity Enterprise Pro",
-          "10 × 400 $",
-          "4 000 $ (4 800 $ en facturation mensuelle)"
-        ]
-      ],
-      "rows_en": [
-        [
-          "ChatGPT Business",
-          "10 × $20 × 12",
-          "$2,400 ($3,000 billed monthly)"
-        ],
-        [
-          "Claude Team",
-          "10 × $20 × 12",
-          "$2,400 ($3,000 billed monthly)"
-        ],
-        [
-          "Google Workspace Business Standard",
-          "10 × €13.60 × 12",
-          "€1,632"
-        ],
-        [
-          "Gemini Enterprise Business",
-          "10 × $21 × 12",
-          "$2,520"
-        ],
-        [
-          "Perplexity Enterprise Pro",
-          "10 × $400",
-          "$4,000 ($4,800 billed monthly)"
-        ]
-      ]
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"offres-equipe\">Claude Team, ChatGPT Business, Mistral : que compare-t-on ?</h2>\n<p>Une offre d'équipe est l'abonnement qu'un éditeur vend à une entreprise : un espace commun, un administrateur, des engagements écrits sur les données. C'est la condition pour y mettre un document de client. À prix presque égal, voici ce qui change derrière le siège.</p>\n<table>\n<thead><tr><th>Critère</th><th>Claude Team</th><th>ChatGPT Business</th><th>Mistral Vibe Team</th></tr></thead>\n<tbody>\n<tr><td>Siège Premium</td><td>Cinq fois plus d'usage</td><td>Plus d'usage, sans limite de cinq heures</td><td>Aucun</td></tr>\n<tr><td>Crédits d'API compris, par mois</td><td>20 $ par siège, 100 $ par siège Premium, 500 $ au plus</td><td>Les mêmes montants</td><td>Un usage compris, sans montant affiché</td></tr>\n<tr><td>Outil de code</td><td>Claude Code</td><td>Codex</td><td>Vibe, dans le terminal ou l'éditeur</td></tr>\n<tr><td>Agent qui travaille en continu</td><td>Claude Duet, pas encore ouvert en France</td><td>Les dots, ouverts en France</td><td>Des tâches planifiées</td></tr>\n<tr><td>Connexion unique (SSO)</td><td>Comprise</td><td>Comprise</td><td>Réservée à Enterprise</td></tr>\n</tbody></table>\n<p>Les crédits d'API servent à relier le modèle à vos propres programmes. Rattachez-les au compte développeur de l'entreprise, jamais à celui d'un salarié : ils ne se reportent pas d'un mois sur l'autre. Le détail des deux premières offres est dans <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude ou ChatGPT en entreprise</a>.</p>\n<p>Un abonnement individuel ferait-il l'affaire ? En Europe, les conditions de Claude Pro et de <a href=\"/blog/claude-max-pme\">Claude Max</a> excluent l'usage professionnel, et ChatGPT Plus n'a pas d'administrateur. Si vous travaillez seul, ChatGPT Business s'ouvre avec un siège. Claude Team en demande deux.</p>",
+      "html_en": "<h2 id=\"offres-equipe\">Claude Team, ChatGPT Business, Mistral : que compare-t-on ?</h2>\n<p>Une offre d'équipe est l'abonnement qu'un éditeur vend à une entreprise : un espace commun, un administrateur, des engagements écrits sur les données. C'est la condition pour y mettre un document de client. À prix presque égal, voici ce qui change derrière le siège.</p>\n<table>\n<thead><tr><th>Critère</th><th>Claude Team</th><th>ChatGPT Business</th><th>Mistral Vibe Team</th></tr></thead>\n<tbody>\n<tr><td>Siège Premium</td><td>Cinq fois plus d'usage</td><td>Plus d'usage, sans limite de cinq heures</td><td>Aucun</td></tr>\n<tr><td>Crédits d'API compris, par mois</td><td>20 $ par siège, 100 $ par siège Premium, 500 $ au plus</td><td>Les mêmes montants</td><td>Un usage compris, sans montant affiché</td></tr>\n<tr><td>Outil de code</td><td>Claude Code</td><td>Codex</td><td>Vibe, dans le terminal ou l'éditeur</td></tr>\n<tr><td>Agent qui travaille en continu</td><td>Claude Duet, pas encore ouvert en France</td><td>Les dots, ouverts en France</td><td>Des tâches planifiées</td></tr>\n<tr><td>Connexion unique (SSO)</td><td>Comprise</td><td>Comprise</td><td>Réservée à Enterprise</td></tr>\n</tbody></table>\n<p>Les crédits d'API servent à relier le modèle à vos propres programmes. Rattachez-les au compte développeur de l'entreprise, jamais à celui d'un salarié : ils ne se reportent pas d'un mois sur l'autre. Le détail des deux premières offres est dans <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude ou ChatGPT en entreprise</a>.</p>\n<p>Un abonnement individuel ferait-il l'affaire ? En Europe, les conditions de Claude Pro et de <a href=\"/blog/claude-max-pme\">Claude Max</a> excluent l'usage professionnel, et ChatGPT Plus n'a pas d'administrateur. Si vous travaillez seul, ChatGPT Business s'ouvre avec un siège. Claude Team en demande deux.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"gemini-ou-chatgpt\">Gemini ou ChatGPT : la réponse tient à votre messagerie</h2>\n<p>Vos e-mails, vos documents et vos réunions sont dans Google Workspace ? Gemini y est déjà, dans l'abonnement que vous payez. Je n'ajouterais pas un second contrat avant de l'avoir vraiment essayé, et le <a href=\"/ressources/guides/gemini\">guide de Gemini en entreprise</a> montre par où commencer.</p>\n<p>Vous êtes sur une autre messagerie, ou l'équipe a déjà ses habitudes dans ChatGPT ? Prenez ChatGPT Business. Passer de l'un à l'autre coûte plus en habitudes qu'en licences.</p>\n<h2 id=\"perplexity-ou-chatgpt\">Perplexity ou ChatGPT : pourquoi la comparaison est biaisée ?</h2>\n<p>Perplexity est un moteur de réponses. Il fait travailler les modèles des autres, dont ceux de ChatGPT, de Gemini et de Claude, et chaque réponse cite ses sources (<a href=\"https://www.perplexity.ai/enterprise/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">page de Perplexity</a>). ChatGPT est un assistant généraliste, avec vos fichiers, vos projets et vos applications.</p>\n<p>Gardez donc un assistant pour travailler, et ajoutez quelques sièges Perplexity pour ceux qui font de la veille. Une réponse citée reste à vérifier : ouvrez la source avant de la reprendre dans un devis.</p>",
+      "html_en": "<h2 id=\"gemini-ou-chatgpt\">Gemini ou ChatGPT : la réponse tient à votre messagerie</h2>\n<p>Vos e-mails, vos documents et vos réunions sont dans Google Workspace ? Gemini y est déjà, dans l'abonnement que vous payez. Je n'ajouterais pas un second contrat avant de l'avoir vraiment essayé, et le <a href=\"/ressources/guides/gemini\">guide de Gemini en entreprise</a> montre par où commencer.</p>\n<p>Vous êtes sur une autre messagerie, ou l'équipe a déjà ses habitudes dans ChatGPT ? Prenez ChatGPT Business. Passer de l'un à l'autre coûte plus en habitudes qu'en licences.</p>\n<h2 id=\"perplexity-ou-chatgpt\">Perplexity ou ChatGPT : pourquoi la comparaison est biaisée ?</h2>\n<p>Perplexity est un moteur de réponses. Il fait travailler les modèles des autres, dont ceux de ChatGPT, de Gemini et de Claude, et chaque réponse cite ses sources (<a href=\"https://www.perplexity.ai/enterprise/pricing\" target=\"_blank\" rel=\"noopener noreferrer\">page de Perplexity</a>). ChatGPT est un assistant généraliste, avec vos fichiers, vos projets et vos applications.</p>\n<p>Gardez donc un assistant pour travailler, et ajoutez quelques sièges Perplexity pour ceux qui font de la veille. Une réponse citée reste à vérifier : ouvrez la source avant de la reprendre dans un devis.</p>"
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
       "kicker_fr": "§ Vos données",
       "kicker_en": "§ Your data",
-      "heading_fr": "Entraînement et conservation : ce que chaque éditeur écrit",
+      "heading_fr": "Vos données : entraînement, stockage, et le réglage du premier jour",
       "heading_en": "Training and retention: what each vendor writes",
-      "caption_fr": "Engagements des éditeurs, tirés de leurs pages. Ils portent sur les offres professionnelles, pas sur le compte personnel d'un salarié. Ils ne remplacent pas la lecture de l'accord de traitement des données. Pas un avis juridique.",
+      "caption_fr": "Engagements des éditeurs sur leurs offres d'équipe, lus sur leurs pages. Ils ne couvrent pas le compte personnel d'un salarié, et ne remplacent pas la lecture du contrat.",
       "caption_en": "Vendor commitments read on their pages on 16 October 2026. They apply to business plans, not to an employee's personal account. They do not replace reading the data processing agreement. Not legal advice.",
       "columns_fr": [
         "Offre",
-        "Entraînement sur vos données",
-        "Conservation",
-        "À savoir"
+        "Entraînement sur vos contenus",
+        "Stockage",
+        "Le réglage à faire le premier jour"
       ],
       "columns_en": [
         "Plan",
@@ -554,33 +522,33 @@
       "rows_fr": [
         [
           "ChatGPT Business",
-          "Non par défaut. Un pouce haut ou bas ne l'autorise pas, sauf si votre organisation a accepté de partager ses données",
-          "Une conversation supprimée quitte les systèmes sous 30 jours, sauf exceptions (FAQ d'OpenAI sur les fichiers)",
-          "Accord de traitement (DPA) proposé pour Business, Enterprise et l'API"
+          "Non, par défaut",
+          "États-Unis, ou une région au choix quand elle est proposée",
+          "Choisir la région à l'ouverture : elle ne se change plus"
         ],
         [
           "Claude Team",
-          "Non par défaut. Un retour envoyé par le pouce haut ou bas peut servir",
-          "Une conversation supprimée quitte le stockage sous 30 jours ; les données d'un retour sont conservées 5 ans",
-          "Un propriétaire peut désactiver le bouton de retour pour toute l'organisation"
+          "Non, par défaut",
+          "États-Unis",
+          "Couper le bouton d'avis : un pouce levé ou baissé peut servir à l'entraînement"
         ],
         [
           "Gemini dans Google Workspace",
-          "Contenu non utilisé pour entraîner des modèles hors de votre domaine sans permission",
-          "Gemini dans Workspace : de 90 jours à illimité selon l'administrateur ; application Gemini : jusqu'à 36 mois ; Gemini Notebook : invites non conservées après la session",
-          "Le réglage est dans la console d'administration"
-        ],
-        [
-          "Gemini Enterprise Business",
-          "Données, invites et sorties non utilisées pour entraîner les modèles de Google ni ceux d'un autre client",
-          "Non indiquée",
-          "Google écrit ne jamais vendre les données ni les utiliser pour la publicité"
+          "Non, sans votre permission",
+          "Europe ou États-Unis, au choix dès Business Standard",
+          "Choisir l'Europe dans la console, puis la durée de conservation"
         ],
         [
           "Perplexity Enterprise Pro",
-          "Données jamais utilisées pour l'entraînement",
-          "Conservation configurable réservée aux organisations qui ont au moins un siège Enterprise Max",
-          "Sur les comptes individuels Pro et Max, l'entraînement se désactive par un réglage"
+          "Jamais",
+          "Non précisé sur la page des offres",
+          "Prévoir un siège Enterprise Max si vous voulez régler la conservation"
+        ],
+        [
+          "Mistral Vibe Team",
+          "Oui, tant que l'administrateur ne le coupe pas",
+          "Union européenne, avec des transferts possibles selon la fonction",
+          "Couper l'entraînement pour toute l'organisation"
         ]
       ],
       "rows_en": [
@@ -617,12 +585,21 @@
       ]
     },
     {
-      "type": "editorial-callout",
+      "type": "editorial-prose",
       "background": "paper-2",
-      "variant": "quote",
-      "size": "md",
-      "body_fr": "Le prix ne départage presque rien. Je choisis sur trois points : le contrat sur vos données, l'outil où l'équipe travaille déjà, et la règle d'usage que vous écrivez.",
-      "body_en": "The price separates almost nothing here. What does: the contract on your data, the tool your team already works in, and the usage rule you write."
+      "maxWidth": "prose",
+      "html_fr": "<p>Vos contrats exigent-ils un stockage en Europe ? Alors la question passe avant le prix. Chez Mistral, c'est le réglage d'origine. Google Workspace le permet dès Business Standard, si votre administrateur le demande (<a href=\"https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Google</a>). Chez OpenAI, une copie de chaque message reste aux États-Unis un temps limité, même avec une région choisie.</p>\n<p>Dans les trois cas, on parle de l'endroit où les données sont rangées. Le calcul du modèle peut se faire ailleurs, et c'est une question à poser au commercial. Pour juger l'éditeur français sur le reste, lisez <a href=\"/ressources/guides/mistral-ai\">Mistral AI et Vibe, ex-Le Chat</a>.</p>",
+      "html_en": "<p>Vos contrats exigent-ils un stockage en Europe ? Alors la question passe avant le prix. Chez Mistral, c'est le réglage d'origine. Google Workspace le permet dès Business Standard, si votre administrateur le demande (<a href=\"https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions\" target=\"_blank\" rel=\"noopener noreferrer\">aide de Google</a>). Chez OpenAI, une copie de chaque message reste aux États-Unis un temps limité, même avec une région choisie.</p>\n<p>Dans les trois cas, on parle de l'endroit où les données sont rangées. Le calcul du modèle peut se faire ailleurs, et c'est une question à poser au commercial. Pour juger l'éditeur français sur le reste, lisez <a href=\"/ressources/guides/mistral-ai\">Mistral AI et Vibe, ex-Le Chat</a>.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "guide-achat-claude-pme",
+      "background": "ink",
+      "anchor_id": "recevoir-chatgpt-claude-gemini-perplexity-pme",
+      "kicker_fr": "§ Guide d'achat gratuit",
+      "kicker_en": "§ Free buying guide",
+      "h2_fr": "Claude est dans votre sélection ? Recevez le guide d'achat avec trois budgets calculés",
+      "h2_en": "Is Claude on your shortlist? Get the buying guide, with three worked budgets"
     },
     {
       "type": "editorial-table-block",
@@ -631,13 +608,12 @@
       "kicker_en": "§ Waimia view",
       "heading_fr": "Quel outil dans quel cas ?",
       "heading_en": "Which tool in which case?",
-      "caption_fr": "Lecture de Waimia à partir des faits ci-dessus, pas un classement. Nous déployons Claude par défaut, par choix d'outillage : un outil se choisit sur vos contraintes et sur un test.",
+      "caption_fr": "Notre lecture des faits ci-dessus, pas un classement.",
       "caption_en": "Waimia's reading from the facts above, not a ranking. We deploy Claude by default, as a tooling choice: a tool is chosen on your constraints and on a test.",
       "columns_fr": [
         "Votre cas",
-        "Notre lecture",
-        "Pourquoi",
-        "À vérifier"
+        "Ce que je prendrais",
+        "Pourquoi"
       ],
       "columns_en": [
         "Your case",
@@ -647,40 +623,34 @@
       ],
       "rows_fr": [
         [
-          "Toute l'équipe travaille dans Google Workspace",
-          "Gemini via Workspace Business Standard",
-          "Gemini est déjà dans Gmail, Docs et Meet : pas de second outil ni de second contrat",
-          "La durée de conservation réglée dans la console d'administration"
+          "Toute l’équipe est dans Google Workspace",
+          "Gemini, celui de votre abonnement",
+          "Il est déjà dans Gmail, Docs et Meet"
         ],
         [
-          "Vous voulez un assistant polyvalent, déjà connu de vos équipes",
-          "L'outil déjà adopté, en offre d'équipe",
-          "ChatGPT Business et Claude Team affichent le même tarif ; changer d'assistant coûte en habitudes plus qu'en licences",
-          "Que les comptes personnels soient fermés au travail"
+          "L'équipe utilise déjà ChatGPT",
+          "ChatGPT Business",
+          "Les habitudes sont prises ; il reste à fermer les comptes personnels"
         ],
         [
           "Vous voulez brancher l'IA à vos logiciels, puis en faire des agents",
-          "Claude Team, en lecture seule au départ",
-          "Connecteurs avec contrôles d'administrateur, Claude Code inclus ; c'est notre choix d'outillage par défaut",
-          "Que le connecteur existe pour votre logiciel, avant d'acheter des sièges"
+          "Claude Team",
+          "C'est notre choix par défaut, pour ses connecteurs et pour Claude Code"
         ],
         [
-          "Vous faites de la veille ou de la recherche documentée",
-          "Perplexity Enterprise Pro, en complément",
-          "Réponses citées par conception d'après l'éditeur ; quelques sièges suffisent",
-          "Ouvrir les sources : une citation n'est pas une preuve"
+          "Vous faites de la veille ou de la recherche",
+          "Quelques sièges Perplexity, en plus",
+          "Ses réponses citent leurs sources"
         ],
         [
-          "Vous êtes dirigeant seul",
-          "ChatGPT Business, avec un seul siège",
-          "Un seul siège payant suffit pour ouvrir l'espace, d'après l'aide d'OpenAI ; Claude Team en demande deux, et les conditions européennes de Claude Pro excluent l'usage professionnel",
-          "Le nombre de sièges au moment de souscrire : une page de la documentation d'OpenAI indique encore « 2+ users », deux utilisateurs au moins"
+          "Vos données doivent être rangées dans l'Union",
+          "Mistral Vibe Team, ou Workspace réglé sur l'Europe",
+          "Le premier le fait d'origine, le second sur demande"
         ],
         [
-          "Votre exigence est un hébergement dans l'Union européenne",
-          "Un autre critère",
-          "Le critère change de nature : voir Mistral AI ou Claude",
-          "Le contrat de traitement et les sous-traitants"
+          "Vous êtes seul",
+          "ChatGPT Business, un siège",
+          "Claude Team en demande deux"
         ]
       ],
       "rows_en": [
@@ -729,13 +699,13 @@
       "kicker_en": "§ Decide on evidence",
       "h2_fr": "Comment trancher en quatre étapes",
       "h2_en": "How to decide in four steps",
-      "intro_fr": "La méthode que nous proposons quand un dirigeant hésite entre ces outils. Elle coûte une semaine de test, pas une étude.",
+      "intro_fr": "Une semaine d'essai suffit.",
       "intro_en": "The method we suggest when an owner is torn between these tools. It costs a week of testing, not a study.",
       "steps": [
         {
           "title_fr": "Lister cinq tâches réelles",
           "title_en": "List five real tasks",
-          "body_fr": "Rédiger, rechercher, analyser un fichier, connecter un logiciel : cinq tâches que l'équipe fait chaque semaine, avec les documents qui vont avec.",
+          "body_fr": "Des tâches de chaque semaine, avec leurs vrais documents : un devis, une recherche, un gros fichier, une réponse à un client.",
           "body_en": "Drafting, searching, analysing a file, connecting a tool: five tasks the team does every week, with the documents that go with them.",
           "meta_fr": "Jour 1",
           "meta_en": "Day 1"
@@ -743,7 +713,7 @@
         {
           "title_fr": "Écrire la contrainte de données",
           "title_en": "Write down the data constraint",
-          "body_fr": "Quelles données ne sortent pas, quel hébergement, quelle durée de conservation : une phrase écrite, validée par votre DPO.",
+          "body_fr": "Ce qui ne sort pas, où cela doit être stocké, combien de temps. Une phrase suffit, relue par la personne qui suit le RGPD chez vous.",
           "body_en": "Which data stays in, which hosting, which retention period: one written sentence, validated by your DPO.",
           "meta_fr": "Jours 1 et 2",
           "meta_en": "Days 1 and 2"
@@ -751,15 +721,15 @@
         {
           "title_fr": "Tester deux outils sur dix cas",
           "title_en": "Test two tools on ten cases",
-          "body_fr": "Mêmes documents, mêmes consignes, résultats notés à l'aveugle par la personne qui fait la tâche. Gardez vos trois pires documents pour le test de fichiers.",
+          "body_fr": "Mêmes documents, mêmes consignes. La personne qui fait la tâche note les résultats sans savoir quel outil les a produits.",
           "body_en": "Same documents, same instructions, results scored blind by the person who does the task. Keep your three worst documents for the file test.",
           "meta_fr": "Une semaine",
           "meta_en": "One week"
         },
         {
-          "title_fr": "Chiffrer les sièges et écrire la décision",
+          "title_fr": "Compter les sièges et décider",
           "title_en": "Price the seats and write the decision",
-          "body_fr": "Nombre de sièges, annuel ou mensuel, règle d'usage, personne qui relit : la décision tient sur une page.",
+          "body_fr": "Annuel ou mensuel, combien de personnes, quelle règle d'usage, qui relit. La décision tient sur une page.",
           "body_en": "Number of seats, annual or monthly, usage rule, person who reviews: the decision fits on one page.",
           "meta_fr": "Décision écrite",
           "meta_en": "Written decision"
@@ -769,24 +739,14 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Et la qualité des réponses ? Elle se juge sur vos documents</h2>\n<p>Aucun classement d'éditeur ne remplace dix cas réels, notés à l'aveugle par la personne qui fait la tâche. Je ne vous dirai pas lequel des quatre rédige le mieux vos devis : je ne l'ai mesuré sur aucun, et qui l'affirme sans test sur vos documents devine.</p>\n<p>Les chiffres de fichiers du tableau sont ceux des applications. Côté développeurs, les limites sont autres : voir <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform ou OpenAI Platform</a>. Si votre exigence est un hébergement dans l'Union, lisez <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI ou Claude</a>.</p>\n<p>Brancher l'assistant retenu à votre CRM, votre messagerie ou votre comptabilité, sans tout ouvrir d'un coup, c'est le travail de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> : connecteurs en lecture seule au départ, droits réglés par l'administrateur.</p>\n<p>Les engagements sur les données sont ceux des éditeurs : l'accord de traitement, les transferts et la conservation se lisent avec votre juriste ou votre DPO. Prix, limites et noms d'offres bougent plusieurs fois par an, donc relisez la page tarifs de l'éditeur avant de signer.</p>",
+      "html_fr": "<h2>Et la qualité des réponses ? Elle se juge sur vos documents</h2>\n<p>Je ne vous dirai pas laquelle rédige le mieux vos devis. Je n'en ai mesuré aucune de cette façon, et celui qui l'affirme sans l'essayer sur vos documents devine. C'est pour cela que l'essai compte plus que l'avis. Si vous hésitez surtout sur Claude, <a href=\"/ressources/guides/claude-ia\">le guide de Claude IA</a> dit à quoi il sert, et où il se trompe.</p>\n<p>Une fois l'assistant choisi, qui le relie à votre CRM (le logiciel qui suit vos clients), à votre messagerie ou à votre comptabilité, sans tout lui ouvrir d'un coup ? C'est notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> : la lecture d'abord, l'écriture après validation.</p>",
       "html_en": "<h2>What does this comparison not measure?</h2>\n<p><strong>Answer quality.</strong> We did not test any of the four on your tasks and we do not reuse the vendors' rankings. It is decided on ten real cases, scored blind by the person who does the task.</p>\n<p><strong>API limits.</strong> The file figures above are those of the apps. API limits differ: for Claude and OpenAI on the developer side, see <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform or OpenAI Platform</a>.</p>\n<p><strong>European models.</strong> If your constraint is hosting in the Union, see <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI or Claude</a>.</p>\n<p><strong>The law.</strong> The data commitments are the vendors'. The processing agreement, transfers and retention are read with your lawyer or your DPO. This comparison is not legal advice.</p>\n<p><strong>Time.</strong> Prices, limits and plan names move several times a year. The date at the top of the page says when they were last read.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"et-grok\">Et Grok ?</h2>\n<p>Grok est l'assistant de SpaceXSI, une société distincte de X. Il cherche en direct sur le web et sur les publications publiques de X : c'est ce qui le distingue des quatre outils ci-dessus, pour de la veille sur une marque ou un concurrent. L'offre gratuite est limitée ; Plus coûte 8 $ par mois, Premium 30 $, et Grok Business 30 $ par utilisateur et par mois, avec la mention « No training » sur sa page. Sur un compte personnel, l'entraînement sur vos contenus reste possible. Pour le service grand public, l'avenant Europe de SpaceXSI indique un traitement des informations personnelles aux États-Unis ; la documentation de l'API ne propose qu'un point d'accès mondial et un point d'accès américain, sans hébergement européen documenté.</p>\n<p>Mon avis : je ne ferais pas de Grok le premier assistant d'une PME française. Je le garde pour la veille sur X, en ouvrant la source avant de reprendre un chiffre dans un message client, et seulement avec des conditions écrites par SpaceXSI pour l'offre achetée.</p>\n<h2 id=\"et-deepseek\">Et DeepSeek ?</h2>\n<p>DeepSeek est édité par Hangzhou DeepSeek Artificial Intelligence, en Chine. Sa politique de confidentialité du 10 février 2026 dit que l'application et le site collectent, traitent et stockent les données directement en Chine continentale, et je n'y trouve ni contrat de sous-traitance ni clauses contractuelles types. Le Garante italien a ordonné le 30 janvier 2025 une limitation définitive du traitement des données des personnes situées en Italie, et la commissaire de Berlin a jugé le transfert vers la Chine illicite le 27 juin 2025. L'API est bon marché (0,15 $ en entrée et 0,60 $ en sortie par million de jetons pour Flash, en heures creuses), mais elle part vers la même destination que l'application.</p>\n<p>Les modèles V4 sont en revanche publiés sous licence MIT : exécutés sur un serveur que vous maîtrisez, ils ne renvoient rien à DeepSeek. Il faut compter 510 Go de poids pour Flash et environ 893 Go pour Pro. Mon avis : DeepSeek convient à des textes publics, jamais à des noms de clients, des CV ou du code interne. Pour une équipe sans informaticien, comparez d'abord les quatre assistants ci-dessus, qui proposent des conditions professionnelles.</p>",
+      "html_fr": "<h2 id=\"grok-deepseek\">Et Grok ou DeepSeek ?</h2>\n<p>Grok, l'assistant de SpaceXSI (xAI), cherche en direct dans les publications de X. Il sert à surveiller une marque ou un concurrent. Je n'en ferais pas le premier assistant d'une PME française : pour le service grand public, l'éditeur annonce un traitement des données aux États-Unis.</p>\n<p>DeepSeek stocke en Chine continentale ce que vous écrivez dans son application, sa politique de confidentialité le dit. Le Garante italien a limité ce traitement dès janvier 2025, et la commissaire de Berlin a jugé le transfert illicite en juin 2025. Jamais de nom de client, donc. Ses modèles ouverts, installés sur un serveur que vous maîtrisez, sont une autre affaire : là, rien ne repart vers l'éditeur.</p>",
       "html_en": "<h2 id=\"et-grok\">And Grok?</h2>\n<p>Grok is SpaceXSI's assistant, a company separate from X. It searches live on the web and on public posts on X, which sets it apart from the four tools above for monitoring a brand or a competitor. The free tier is limited; Plus costs $8 a month, Premium $30, and Grok Business $30 per user per month, with \"No training\" shown on its page. On a personal account, training on your content remains possible. For the consumer service, SpaceXSI's Europe addendum states that personal information is processed in the United States; the API documentation offers only a global endpoint and a US endpoint, with no documented European hosting.</p>\n<p>My view: I would not make Grok the first assistant of a French SMB. I keep it for monitoring X, opening the source before quoting a figure in a customer message, and only with terms SpaceXSI has written down for the plan you buy.</p>\n<h2 id=\"et-deepseek\">And DeepSeek?</h2>\n<p>DeepSeek is published by Hangzhou DeepSeek Artificial Intelligence, in China. Its privacy policy of 10 February 2026 says the app and the website collect, process and store data directly in mainland China, and I find no processing agreement or standard contractual clauses in it. The Italian Garante ordered a definitive limitation on processing the data of people located in Italy on 30 January 2025, and Berlin's commissioner judged the transfer to China unlawful on 27 June 2025. The API is cheap ($0.15 in and $0.60 out per million tokens for Flash, off-peak), but it goes to the same destination as the app.</p>\n<p>The V4 models, however, are published under the MIT licence: run on a server you control, they send nothing back to DeepSeek. Count 510 GB of weights for Flash and about 893 GB for Pro. My view: DeepSeek suits public texts, never customer names, CVs or internal code. For a team without an IT person, compare the four assistants above first: they offer business terms.</p>"
-    },
-    {
-      "type": "lead-capture-band",
-      "lead_magnet": "guide-achat-claude-pme",
-      "background": "ink",
-      "anchor_id": "recevoir-chatgpt-claude-gemini-perplexity-pme",
-      "kicker_fr": "§ Guide d'achat gratuit",
-      "kicker_en": "§ Free buying guide",
-      "h2_fr": "Claude est dans votre sélection ? Recevez le guide d'achat avec trois budgets calculés",
-      "h2_en": "Is Claude on your shortlist? Get the buying guide, with three worked budgets"
     },
     {
       "type": "related-cards-band",
@@ -830,46 +790,40 @@
       "h2_en": "Which AI to choose: your questions",
       "items": [
         {
-          "q_fr": "Quelle IA choisir en 2026 pour une PME ?",
-          "a_fr": "Celle dont le contrat encadre vos données et qui s'insère dans l'outil où vous travaillez déjà. Gemini est inclus dans Google Workspace, Perplexity est conçu pour la recherche citée, ChatGPT Business et Claude Team affichent le même tarif d'équipe. Testez deux outils sur dix cas réels avant de signer.",
-          "q_en": "Which AI should an SMB choose in 2026?",
-          "a_en": "The one whose contract protects your data and that fits the tool you already work in. Gemini is included in Google Workspace, Perplexity is built for cited search, ChatGPT Business and Claude Team show the same team price. Test two tools on ten real cases before signing. Checked on 16 October 2026."
+          "q_fr": "Claude Team ou ChatGPT Business : lequel est le moins cher ?",
+          "q_en": "Claude Team ou ChatGPT Business : lequel est le moins cher ?",
+          "a_fr": "Aucun : le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux, le siège Premium 100 $ ou 125 $. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul.",
+          "a_en": "Aucun : le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux, le siège Premium 100 $ ou 125 $. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul."
         },
         {
-          "q_fr": "Perplexity ou ChatGPT : lequel choisir ?",
-          "a_fr": "Ils ne jouent pas dans la même catégorie. Perplexity est un outil de réponses avec citations qui, selon sa page d'aide, orchestre des modèles de plusieurs éditeurs ; ChatGPT est un assistant généraliste. Je garderais l'un pour travailler et j'ajouterais quelques sièges Perplexity pour la veille.",
-          "q_en": "Perplexity or ChatGPT: which one?",
-          "a_en": "They do not play in the same category. Perplexity is an answer tool with citations that, according to its help page, orchestrates models from several vendors; ChatGPT is a general-purpose assistant. A team can keep one to work and add a few Perplexity seats for monitoring. Checked on 16 October 2026."
+          "q_fr": "Faut-il plusieurs abonnements ?",
+          "q_en": "Faut-il plusieurs abonnements ?",
+          "a_fr": "Un seul assistant pour toute l'équipe, dans presque tous les cas. Deux outils, c'est deux contrats sur vos données, deux règles d'usage et deux habitudes à prendre. L'exception courante est Perplexity, pour deux ou trois personnes qui font de la veille.",
+          "a_en": "Un seul assistant pour toute l'équipe, dans presque tous les cas. Deux outils, c'est deux contrats sur vos données, deux règles d'usage et deux habitudes à prendre. L'exception courante est Perplexity, pour deux ou trois personnes qui font de la veille."
         },
         {
-          "q_fr": "Quel est le prix des offres d'équipe de ChatGPT, Claude, Gemini et Perplexity ?",
-          "a_fr": "ChatGPT Business et Claude Team : 20 $ par utilisateur et par mois en annuel, 25 $ au mois. Google Workspace Business Standard, Gemini inclus : 13,60 € par utilisateur et par mois, selon la page en euros. Gemini Enterprise Business : dès 21 $. Perplexity Enterprise Pro : 40 $ au mois, 400 $ par an.",
-          "q_en": "How much do the ChatGPT, Claude, Gemini and Perplexity team plans cost?",
-          "a_en": "ChatGPT Business and Claude Team: $20 per user per month billed annually, $25 monthly. Google Workspace Business Standard, Gemini included: €13.60 per user per month, according to the page in euros. Gemini Enterprise Business: from $21. Perplexity Enterprise Pro: $40 monthly, $400 per year. Checked on 16 October 2026."
+          "q_fr": "Une IA gratuite suffit-elle à une PME ?",
+          "q_en": "Une IA gratuite suffit-elle à une PME ?",
+          "a_fr": "Pour essayer, avec des textes sans conséquence, oui. Pour travailler, non : un compte gratuit n'a pas d'administrateur, et ChatGPT, Claude et Mistral peuvent s'en servir pour l'entraînement tant que l'option n'est pas coupée. Dès qu'il y a un nom de client, prenez une offre d'équipe.",
+          "a_en": "Pour essayer, avec des textes sans conséquence, oui. Pour travailler, non : un compte gratuit n'a pas d'administrateur, et ChatGPT, Claude et Mistral peuvent s'en servir pour l'entraînement tant que l'option n'est pas coupée. Dès qu'il y a un nom de client, prenez une offre d'équipe."
         },
         {
-          "q_fr": "Ces outils entraînent-ils leurs modèles sur les données d'une entreprise ?",
-          "a_fr": "Les quatre éditeurs écrivent que non par défaut sur leurs offres professionnelles. Deux nuances : chez Anthropic, un retour envoyé avec le pouce haut ou bas peut servir, alors que chez OpenAI il n'autorise pas l'entraînement sur une offre professionnelle, sauf si l'organisation a accepté de partager ses données. Et ces engagements ne couvrent pas les comptes personnels de vos salariés. Ce n'est pas un avis juridique.",
-          "q_en": "Do these tools train their models on a company's data?",
-          "a_en": "All four vendors write that they do not by default on their business plans. Two nuances: at Anthropic, feedback sent with the thumbs up or down may be used, whereas at OpenAI it does not allow training on a business plan, unless the organization has agreed to share its data. And these commitments do not cover your employees' personal accounts. Checked on 16 October 2026. This is not legal advice."
+          "q_fr": "Laquelle héberge les données en Europe ?",
+          "q_en": "Laquelle héberge les données en Europe ?",
+          "a_fr": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Claude stocke aux États-Unis.",
+          "a_en": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Claude stocke aux États-Unis."
         },
         {
-          "q_fr": "Quel outil pour analyser des fichiers volumineux ?",
-          "a_fr": "Regardez la limite documentée de l'offre, pas la marque : 500 Mo par fichier et PDF jusqu'à 1 000 pages dans une conversation Claude, 512 Mo par fichier et 2 millions de tokens par document texte dans ChatGPT, jusqu'à 300 documents dans Gemini Notebook (édition Business). Testez vos trois pires documents.",
-          "q_en": "Which tool for analysing large files?",
-          "a_en": "Look at the plan's documented limit, not the brand: 500 MB per file and PDFs up to 1,000 pages in a Claude conversation, 512 MB per file and 2 million tokens per text document in ChatGPT, up to 300 documents in Gemini Notebook (Business edition). Test your three worst documents. Checked on 16 October 2026."
+          "q_fr": "Laquelle choisir pour analyser de gros fichiers ?",
+          "q_en": "Laquelle choisir pour analyser de gros fichiers ?",
+          "a_fr": "Regardez la limite de l'offre, puis essayez vos trois pires documents. Claude accepte des PDF de 1 000 pages, mais n'y lit les images que jusqu'à 100 pages. ChatGPT accepte 512 Mo par document. Pour un dossier entier, Gemini Notebook est fait pour cela.",
+          "a_en": "Regardez la limite de l'offre, puis essayez vos trois pires documents. Claude accepte des PDF de 1 000 pages, mais n'y lit les images que jusqu'à 100 pages. ChatGPT accepte 512 Mo par document. Pour un dossier entier, Gemini Notebook est fait pour cela."
         },
         {
-          "q_fr": "Peut-on classer ces quatre IA par qualité de réponse ?",
-          "a_fr": "Non. Je n'ai mesuré la qualité d'aucun des quatre : les faits sont ceux que les éditeurs publient (prix, limites, conditions sur les données, fonctions). Je déploie Claude par défaut, par choix d'outillage et non par classement : le bon outil se décide sur vos tâches et sur un test.",
-          "q_en": "Does this comparison rank the models by quality?",
-          "a_en": "No. We did not measure the quality of any of the four. The comparison collects facts published by the vendors: prices, limits, data conditions, features. We deploy Claude by default as a tooling choice, not a ranking: the right tool is decided on your tasks and on a test."
-        },
-        {
-          "q_fr": "Grok ou DeepSeek pour une PME ?",
-          "q_en": "Grok or DeepSeek for an SMB?",
-          "a_fr": "Aucun des deux n'est mon premier choix. Grok est utile pour la veille en direct sur X, mais ses données du service grand public sont traitées aux États-Unis et aucun hébergement européen n'est documenté pour l'API. DeepSeek stocke en Chine continentale les données de son application et de son site, et deux autorités européennes ont jugé ce schéma illicite ; ses modèles ouverts, sous licence MIT, peuvent tourner sur votre propre serveur.",
-          "a_en": "Neither is my first choice. Grok is useful for live monitoring of X, but its consumer-service data is processed in the United States and no European hosting is documented for the API. DeepSeek stores the data of its app and website in mainland China, and two European authorities judged that arrangement unlawful; its open models, under the MIT licence, can run on your own server."
+          "q_fr": "Quel outil de code est compris dans chaque offre ?",
+          "q_en": "Quel outil de code est compris dans chaque offre ?",
+          "a_fr": "Claude Code avec Claude Team, Codex avec ChatGPT Business, Vibe dans le terminal ou l'éditeur avec Mistral. Ne choisissez pas sur ce critère si personne chez vous ne développe.",
+          "a_en": "Claude Code avec Claude Team, Codex avec ChatGPT Business, Vibe dans le terminal ou l'éditeur avec Mistral. Ne choisissez pas sur ce critère si personne chez vous ne développe."
         }
       ]
     },
@@ -881,7 +835,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "L'outil compte moins que le cadre : tâches, données, test.",
       "h2_en": "The tool matters less than the framework: tasks, data, test.",
-      "subtitle_fr": "En 45 minutes, on liste vos tâches, on écrit votre contrainte de données et on choisit les deux outils à tester sur vos documents.",
+      "subtitle_fr": "En 45 minutes, nous listons vos tâches, nous écrivons votre contrainte de données et nous choisissons les deux outils à tester sur vos documents.",
       "subtitle_en": "In 45 minutes, we list your tasks, write down your data constraint and pick the two tools to test on your documents.",
       "buttons": [
         {

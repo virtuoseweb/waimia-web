@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/cas-usages.page.schema.json",
-  "title_fr": "Automatisation RH par l'IA : ce qu’on automatise · Waimia",
-  "seoTitle_fr": "Automatisation RH par l'IA : quoi automatiser, quoi éviter",
+  "title_fr": "Automatisation des processus RH par l'IA : ce qu'on confie, ce qu'on évite",
+  "seoTitle_fr": "Automatisation des processus RH en PME : paie, dossiers",
   "title_en": "HR automation with AI: what to automate · Waimia",
   "description_fr": "Automatisation RH en PME : arrivées, départs, rappels, paie, congés. Ce qui s’automatise, ce que le RGPD et l’AI Act encadrent, et par où commencer.",
   "description_en": "HR automation in SMBs: arrivals, departures, reminders, payroll, leave. What can be automated, what GDPR and the AI Act govern, and where to start.",
   "slug": "rh",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "rh",
@@ -18,58 +18,112 @@
   ],
   "sources": [
     {
-      "name": "Commission européenne, AI Act : cadre réglementaire de l'IA (mise à jour le 3 août 2026), relue le 16 octobre 2026",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
-      "type": "state",
-      "publishedAt": "2026-08-03"
+      "name": "Urssaf, Déclarer en DSN (mise à jour du 9 novembre 2026), lu le 25 décembre 2026",
+      "url": "https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html",
+      "type": "state"
     },
     {
-      "name": "CNIL, Les règles pour la gestion du personnel (17 août 2023), lue le 16 octobre 2026",
-      "url": "https://www.cnil.fr/fr/les-regles-pour-la-gestion-du-personnel",
-      "type": "state",
-      "publishedAt": "2023-08-17"
+      "name": "Urssaf, La déclaration préalable à l'embauche (mise à jour du 1er décembre 2026), lu le 25 décembre 2026",
+      "url": "https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html",
+      "type": "state"
     },
     {
-      "name": "CNIL, Gestion des ressources humaines : référentiel de durées de conservation (2 avril 2026), lu le 16 octobre 2026",
+      "name": "Service Public, La visite d'information et de prévention (vérifié le 20 octobre 2025), lu le 25 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34061",
+      "type": "state"
+    },
+    {
+      "name": "Service Public, L'entretien de parcours professionnel (vérifié le 1er octobre 2026), lu le 25 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32040",
+      "type": "state"
+    },
+    {
+      "name": "Service Public, Faut-il conserver l'original papier ou électronique d'un document ? (vérifié le 13 juin 2025), lu le 25 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31215",
+      "type": "state"
+    },
+    {
+      "name": "Service Public, Fiche de paie (vérifié le 1er décembre 2026), lu le 25 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F559",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, Gestion des ressources humaines : référentiel de durées de conservation (2 avril 2026, mis à jour le 20 mai 2026), lu le 25 décembre 2026",
       "url": "https://www.cnil.fr/fr/referentiel-durees-conservation-donnees-rh",
-      "type": "state",
-      "publishedAt": "2026-04-02"
+      "type": "state"
     },
     {
-      "name": "CNIL, Le contrôle de l'activité des personnes employées (9 juillet 2026), lu le 16 octobre 2026",
-      "url": "https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees",
-      "type": "state",
-      "publishedAt": "2026-07-09"
+      "name": "CNIL, L'évaluation annuelle des salariés : droits et obligations des employeurs, lu le 25 décembre 2026",
+      "url": "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs",
+      "type": "state"
     },
     {
-      "name": "CNIL, règlement général sur la protection des données, chapitre III, article 22, lu le 16 octobre 2026",
+      "name": "CNIL, L'anonymisation de données personnelles, lu le 10 décembre 2026",
+      "url": "https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, Liste des traitements pour lesquels une analyse d'impact est requise, lue le 10 décembre 2026",
+      "url": "https://www.cnil.fr/sites/default/files/atoms/files/liste-traitements-avec-aipd-requise-v2.pdf",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, règlement général sur la protection des données, article 22, lu le 16 octobre 2026",
       "url": "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3",
       "type": "state"
     },
     {
-      "name": "Urssaf, DPAE - Réaliser la déclaration préalable à l'embauche (mise à jour le 15 juillet 2026), lue le 16 octobre 2026",
-      "url": "https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html",
-      "type": "state",
-      "publishedAt": "2026-07-15"
-    },
-    {
-      "name": "AI Act Service Desk (Commission européenne), lignes directrices haut risque, emploi (annexe III, point 4), page sans date, lue le 7 décembre 2026",
-      "url": "https://ai-act-service-desk.ec.europa.eu/it/node/464",
+      "name": "Code du travail, article L. 1222-3 (Légifrance), lu le 25 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900860",
       "type": "state"
     },
     {
-      "name": "Service-Public Entreprendre, Choisir un candidat (vérifié le 2 octobre 2025), lu le 7 décembre 2026",
-      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F39155?lang=en",
-      "type": "state",
-      "publishedAt": "2025-10-02"
+      "name": "Code du travail, article R. 2312-6 (Code du travail numérique), lu le 25 décembre 2026",
+      "url": "https://code.travail.gouv.fr/code-du-travail/r2312-6",
+      "type": "state"
     },
     {
-      "name": "Éditions Tissot, Peut-on utiliser ChatGPT pour rédiger des documents RH ?, lu le 7 décembre 2026",
+      "name": "Cour de cassation, chambre sociale, 15 octobre 2025, n° 22-20.716 (Légifrance), lu le 10 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000052403871",
+      "type": "state"
+    },
+    {
+      "name": "CMS Francis Lefebvre, analyse de l'ordonnance du tribunal judiciaire de Nanterre du 29 janvier 2026 (13 avril 2026), lu le 25 décembre 2026",
+      "url": "https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie",
+      "type": "enterprise"
+    },
+    {
+      "name": "Commission européenne, AI Act Service Desk, article 5, lu le 10 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-5",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, AI Act Service Desk, article 50, lu le 25 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, AI Act Service Desk, article 113, lu le 25 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-113",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, AI Act Service Desk, annexe III, lu le 25 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, AI Omnibus enters into force (27 juillet 2026), lu le 25 décembre 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force",
+      "type": "state"
+    },
+    {
+      "name": "Éditions Tissot, Peut-on utiliser ChatGPT pour rédiger des documents RH ?, lu le 25 décembre 2026",
       "url": "https://www.editions-tissot.fr/guide/chatgpt-document-rh",
       "type": "journal"
     },
     {
-      "name": "Anthropic, Who owns and manages the data of my team?, lu le 7 décembre 2026",
+      "name": "Anthropic, Who owns and manages the data of my team? (30 octobre 2026), lu le 25 décembre 2026",
       "url": "https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team",
       "type": "enterprise"
     }
@@ -79,52 +133,24 @@
   },
   "faq_fr": [
     {
-      "q": "Qu’est-ce que l’automatisation RH ?",
-      "a": "C’est l’usage d’outils pour exécuter sans ressaisie les tâches administratives répétitives des ressources humaines : arrivées et départs, rappels d’échéances, collecte des éléments de paie, congés, réponses aux questions courantes. Elle prépare et transmet ; elle ne décide rien sur une personne. L’IA y ajoute la lecture de documents et les réponses en langage naturel, avec les garde-fous décrits plus haut."
+      "q": "Faut-il un logiciel RH avant d'automatiser ?",
+      "a": "Oui, si les congés et les dossiers vivent encore dans des tableurs. Un SIRH, le logiciel des ressources humaines, règle le gros du travail et s'achète au mois : Lucca, PayFit ou un autre. L'automatisation vient après, pour ce qui se recopie encore entre deux outils."
     },
     {
-      "q": "Peut-on utiliser l'IA pour trier des CV ?",
-      "a": "Ce n’est pas interdit, mais la Commission européenne classe cet usage à haut risque et cite en exemple les logiciels de tri de CV pour le recrutement. Les obligations propres à ces systèmes s’appliquent à partir du 2 décembre 2027. Nous ne mettons pas en place de tri automatisé de candidats sans le cadre renforcé décrit plus haut."
+      "q": "Peut-on trier des CV avec l'IA ?",
+      "a": "Ce n'est pas interdit, c'est un usage à haut risque. Nous ne l'installons pas sans un cadre de conformité écrit d'abord. Accuser réception, proposer un créneau, relancer : cela, oui. La page IA recrutement donne la frontière, tâche par tâche."
     },
     {
-      "q": "Quels outils d’IA pour le recrutement dans un cabinet ?",
-      "a": "Pour la logistique : accusés de réception, planification des entretiens et rappels, rangement des CV dans une base consultable, premier jet d’offre relu par un consultant. La Commission européenne classe les trois premières tâches dans l’exception de l’article 6, paragraphe 3 de l’AI Act. Un outil qui produit une liste restreinte ou classe des candidats est à haut risque (annexe III, point 4 a) : nous ne le mettons pas en place sans le cadre renforcé décrit plus haut."
+      "q": "Sous 50 salariés, que reste-t-il à faire ?",
+      "a": "Informer chaque salarié de la méthode d'évaluation, garder des critères précis, fournir un outil d'entreprise et inscrire le traitement au registre RGPD. La consultation du CSE sur un nouvel outil commence, elle, à 50 salariés."
     },
     {
-      "q": "Claude, ChatGPT ou Mistral pour rédiger des documents RH ?",
-      "a": "Les trois conviennent pour un premier jet : offre d’emploi, trame d’entretien, note de service, plan d’intégration. La différence tient aux données et à l’administration du compte : une offre d’équipe plutôt qu’un compte individuel, aucune donnée nominative, et une relecture par une personne avant tout envoi. Pour un document qui engage l’entreprise (avertissement, licenciement), partez d’un modèle vérifié et faites-le relire par un professionnel du droit du travail."
+      "q": "L'IA peut-elle écrire un avertissement ou une lettre de licenciement ?",
+      "a": "Pas seule. L'éditeur juridique Éditions Tissot cite une réponse de ChatGPT appuyée sur un article de loi qui n'existe pas. Partez d'un modèle vérifié et faites relire par un juriste en droit du travail. Pour une offre d'emploi ou une note de service, un premier jet relu suffit."
     },
     {
-      "q": "Que peut-on automatiser en RH sans risque particulier ?",
-      "a": "L’administratif qui ne décide rien sur une personne : préparer l’arrivée d’un salarié (comptes, matériel, documents à signer), rappeler les échéances (fin de période d’essai, visites médicales, formations obligatoires), collecter les éléments variables de paie, répondre aux questions sur les règles internes à partir des documents de l’entreprise. Ces tâches reviennent souvent, et leurs règles bougent peu."
-    },
-    {
-      "q": "Que faut-il déclarer à l’embauche, et peut-on l’automatiser ?",
-      "a": "La déclaration préalable à l’embauche (DPAE) est obligatoire pour chaque salarié recruté. L’Urssaf indique qu’elle s’adresse avant la prise de fonction ou le début de la période d’essai, au plus tôt dans les 8 jours précédant l’embauche. On peut préparer les champs et rappeler l’échéance ; une personne valide et dépose."
-    },
-    {
-      "q": "Un assistant IA peut-il répondre aux questions des salariés ?",
-      "a": "Oui, sur les règles générales (congés, mutuelle, notes de frais, télétravail), à partir de vos documents à jour et en citant sa source. Sur une situation individuelle (un arrêt, un litige, une rémunération), il transmet à une personne des RH. Et les salariés savent qu’ils interrogent un système automatisé."
-    },
-    {
-      "q": "Faut-il consulter le CSE avant de déployer un outil d'IA en RH ?",
-      "a": "Un outil qui modifie les conditions de travail ou contrôle l’activité des salariés relève, en France, du dialogue avec les représentants du personnel. Pour un contrôle d’activité, la CNIL rappelle trois conditions cumulatives, dont la soumission aux instances représentatives. Posez la question à votre conseil en droit social avant le pilote ; nous lui fournissons la description technique."
-    },
-    {
-      "q": "L'IA peut-elle évaluer la performance d'un salarié ?",
-      "a": "Nous ne le faisons pas. La gestion des travailleurs figure parmi les usages à haut risque listés par la Commission européenne, et la reconnaissance des émotions sur le lieu de travail fait partie des pratiques interdites, en vigueur depuis février 2025. On peut en revanche automatiser la logistique des entretiens : convocations, trames, relances, compte rendu rédigé par le manager."
-    },
-    {
-      "q": "Une décision RH peut-elle être prise par un automate ?",
-      "a": "Le RGPD (article 22) donne à chacun le droit de ne pas faire l’objet d’une décision fondée exclusivement sur un traitement automatisé qui produit des effets juridiques ou l’affecte de manière significative. Pour les exceptions du contrat et du consentement explicite, le responsable garantit au moins le droit d’obtenir une intervention humaine. Chez nous, les automatisations préparent et transmettent ; une personne décide."
-    },
-    {
-      "q": "Quelles données de salariés peut-on envoyer à un modèle d’IA ?",
-      "a": "Le moins possible : ce qui est nécessaire à la tâche, sans données de santé ni situation familiale. La CNIL rappelle que seules les personnes chargées de la gestion du personnel peuvent consulter les informations des salariés, et un outil automatisé n’élargit pas ce cercle. Avant tout envoi, nous contrôlons ce que l’éditeur du modèle conserve, réutilise et où il traite les données ; le traitement est inscrit au registre."
-    },
-    {
-      "q": "SIRH ou automatisation sur mesure ?",
-      "a": "Si vous gérez encore congés et dossiers dans des tableurs, un SIRH du marché est la première étape, et les cas du marché plus haut le montrent. L’automatisation sur mesure vient ensuite : relier le SIRH à la paie, à l’informatique et aux outils métier, ou bâtir un assistant qui répond depuis vos documents."
+      "q": "Qui peut lire les échanges dans un compte d'équipe ?",
+      "a": "Son propriétaire, au moins. Chez Claude, il peut demander un export des conversations (Anthropic, octobre 2026). Décidez donc qui tient ce compte avant d'y faire entrer les RH."
     }
   ],
   "faq_en": [
@@ -183,23 +209,23 @@
       "background": "paper",
       "kicker_fr": "§ Cas d'usage · ressources humaines",
       "kicker_en": "§ Use case · human resources",
-      "h1_fr": "Automatisation RH par l’IA : ce qu’on automatise en PME, ce qu’on évite",
+      "h1_fr": "Automatisation des processus RH par l'IA : ce qu'on confie, ce qu'on évite",
       "h1_en": "HR automation and AI: what SMBs can automate, and what to avoid",
       "definition_kicker_fr": "En une phrase",
       "definition_kicker_en": "In one sentence",
-      "lede_fr": "Une arrivée, c’est une série de petites tâches éparpillées entre les RH, le manager, l’informatique et la paie, et c’est le premier jour qu’on découvre laquelle a été oubliée. L’automatisation RH par l’IA retire cet administratif répétitif aux équipes : préparer une arrivée, rappeler une échéance, collecter les éléments de paie, répondre dix fois à la même question sur les congés. Elle ne trie pas de candidats et ne note pas de salariés, deux usages que l’AI Act classe à haut risque.",
+      "lede_fr": "Lundi, 9 h : la nouvelle recrue est là, son ordinateur non. Le 25, il manque encore trois relevés d'heures pour la paie. Nous automatisons ces papiers-là : les pièces à réclamer, les dates à rappeler, les chiffres à réunir. Ce qui touche une personne reste décidé par une personne.",
       "lede_en": "HR automation means taking repetitive admin off teams: preparing an arrival, reminding a deadline, collecting payroll items, answering the same leave question ten times. It does not mean having a machine screen candidates or grade employees, two uses the AI Act classes as high-risk.",
       "badges": [
         {
-          "label_fr": "Administratif RH",
+          "label_fr": "Contrats, paie, congés",
           "label_en": "HR admin"
         },
         {
-          "label_fr": "Onboarding",
+          "label_fr": "Une personne valide",
           "label_en": "Onboarding"
         },
         {
-          "label_fr": "Pas de tri de candidats",
+          "label_fr": "Aucune note de salarié",
           "label_en": "No candidate screening"
         }
       ],
@@ -228,304 +254,416 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Que peut-on automatiser en ressources humaines, et par où commencer ?",
-      "question_en": "What can be automated in human resources, and where to start?",
-      "term_fr": "La réponse courte",
-      "term_en": "The short answer",
-      "answer_fr": "On automatise l’administratif qui ne décide rien sur une personne : l’accueil d’un salarié, les rappels d’échéances, la collecte des éléments variables de paie, les réponses aux questions sur les règles internes. Je commence par l’arrivée, un processus identique à chaque fois. Le tri de candidats et l’évaluation de salariés sont des usages à haut risque selon l’AI Act ; la reconnaissance des émotions au travail est interdite.",
-      "answer_en": "You automate admin work that decides nothing about a person: onboarding, deadline reminders, collecting variable pay items, answering questions about internal rules. Start with arrivals, a process that is identical every time. Candidate screening and employee assessment are high-risk uses under the AI Act, and emotion recognition at work is prohibited."
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>AI Act : le recrutement et la gestion du personnel sont classés à haut risque</h2>\n<p>C’est le premier point à connaître avant tout projet d’IA en ressources humaines. Dans sa présentation de l’AI Act, la <a href=\"https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne</a> range parmi les usages à haut risque les outils d’IA pour l’emploi, la gestion des travailleurs et l’accès au travail indépendant, et cite en exemple les logiciels de tri de CV pour le recrutement. Formulation d’origine : « AI tools for employment, management of workers and access to self-employment (e.g. CV-sorting software for recruitment) ». Ce que l’IA prend en charge dans un recrutement, sans trier de candidats, est détaillé sur la page <a href=\"/secteurs/rh-recrutement\">IA recrutement en PME</a>.</p>\n<p>Selon la même page, les règles applicables aux systèmes à haut risque de ces domaines, dont l’emploi, s’appliquent à partir du 2 décembre 2027. Cette date résulte du règlement de simplification dit « AI Omnibus », entré en vigueur le 27 juillet 2026. Les obligations prévues : évaluation et réduction des risques, qualité des données pour limiter les résultats discriminatoires, journalisation, documentation, information de l’utilisateur, supervision humaine, robustesse.</p>\n<p>Une partie de l’AI Act s’applique déjà. La reconnaissance des émotions sur le lieu de travail figure parmi les pratiques interdites, en vigueur depuis février 2025, et les obligations de formation des personnes qui utilisent l’IA courent depuis le 2 février 2025. Le calendrier complet est dans notre guide <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act pour PME</a>. La qualification d’un système se fait au cas par cas : faites-la avec votre conseil, avant le pilote. Notre démarche d’ensemble est sur la page <a href=\"/conformite-ia\">conformité IA</a>.</p>",
-      "html_en": "<h2>AI Act: recruitment and workforce management are classed as high-risk</h2>\n<p>This is the point to know before any HR AI project. In its AI Act overview, the <a href=\"https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai\" rel=\"noopener noreferrer\" target=\"_blank\">European Commission</a> lists among high-risk uses 'AI tools for employment, management of workers and access to self-employment (e.g. CV-sorting software for recruitment)'. What AI can take on in recruitment, without sorting candidates, is detailed on the page <a href=\"/secteurs/rh-recrutement\">AI recruitment in SMEs</a>.</p>\n<p><strong>Current timeline.</strong> According to the same page, the rules for high-risk systems in these areas, including employment, apply from 2 December 2027. This date results from the simplification regulation known as the 'AI Omnibus', which entered into force on 27 July 2026.</p>\n<p><strong>Planned obligations.</strong> Risk assessment and mitigation, dataset quality to minimise discriminatory outcomes, logging, documentation, information to the deployer, human oversight, robustness.</p>\n<p><strong>Already applicable.</strong> Emotion recognition in workplaces is among the prohibited practices, effective since February 2025. AI literacy obligations have applied since 2 February 2025.</p>\n<p>Source: European Commission, 'AI Act' page, last updated 3 August 2026, read on 5 October 2026 and rechecked on 16 October 2026. This summary is not legal advice: a system is qualified case by case, with your adviser. Our overall approach is on the <a href=\"/conformite-ia\">AI compliance</a> page.</p>",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/rh-v3-entonnoir-paper.webp",
-          "alt_fr": "Un grand entonnoir de tri barré de planches ; la file le contourne vers une table où deux personnes se parlent",
-          "alt_en": "A large sorting funnel boarded up; the queue walks around it to a table where two people talk",
-          "side": "right"
-        }
-      ]
+      "question_fr": "Que peut-on automatiser dans les ressources humaines d'une PME ?",
+      "question_en": "Que peut-on automatiser dans les ressources humaines d'une PME ?",
+      "answer_fr": "Dans une PME, on automatise les papiers des ressources humaines : contrat à préparer, pièces à réclamer, éléments de paie à réunir, questions sur les congés. Les décisions sur les personnes restent humaines, et le comité social et économique (CSE) est consulté quand l'outil touche aux conditions de travail. Waimia commence par une tâche, dès {{prix.pilote}} € HT, sur devis.",
+      "answer_en": "Dans une PME, on automatise les papiers des ressources humaines : contrat à préparer, pièces à réclamer, éléments de paie à réunir, questions sur les congés. Les décisions sur les personnes restent humaines, et le comité social et économique (CSE) est consulté quand l'outil touche aux conditions de travail. Waimia commence par une tâche, dès {{prix.pilote}} € HT, sur devis."
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
-      "variant": "editorial",
-      "kicker_fr": "§ Tâches candidates",
-      "kicker_en": "§ Candidate tasks",
-      "heading_fr": "Les tâches RH, de la plus sûre à la plus risquée",
-      "heading_en": "HR tasks, ranked by likely return and by risk",
-      "caption_fr": "Classement indicatif. Le risque compte ici deux choses : le tort fait à la personne concernée et l’exposition réglementaire, pas seulement le coût d’une erreur.",
-      "caption_en": "Indicative ranking. Risk here includes the risk to the person concerned and regulatory risk, not just the cost of an error.",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Neuf tâches RH, de la plus sûre à celle que nous refusons",
+      "heading_en": "Neuf tâches RH, de la plus sûre à celle que nous refusons",
+      "caption_fr": "Le risque est notre appréciation. Quatre de ces neuf tâches se passent d'intelligence artificielle : une règle fixe coûte moins cher et se vérifie mieux.",
+      "caption_en": "Le risque est notre appréciation. Quatre de ces neuf tâches se passent d'intelligence artificielle : une règle fixe coûte moins cher et se vérifie mieux.",
       "columns_fr": [
-        "Tâche",
-        "Rentabilité probable",
+        "La tâche",
+        "Faut-il une IA ?",
         "Risque",
-        "Ce que nous conseillons"
+        "Qui a le dernier mot"
       ],
       "columns_en": [
-        "Task",
-        "Likely return",
-        "Risk",
-        "What we advise"
+        "La tâche",
+        "Faut-il une IA ?",
+        "Risque",
+        "Qui a le dernier mot"
       ],
       "rows_fr": [
         [
-          "Préparer l’arrivée d’un salarié (comptes, matériel, documents)",
-          "Forte dès quelques recrutements par an",
+          "Préparer une arrivée : comptes, matériel, badge",
+          "Non, un formulaire suffit",
           "Faible",
-          "Premier chantier : un formulaire déclenche toutes les tâches."
+          "Le manager"
         ],
         [
-          "Déclarer l’embauche (DPAE)",
-          "Moyenne : tâche récurrente à délai fixe",
-          "Moyen : obligation légale avec délai",
-          "On prépare les champs et on rappelle l’échéance ; une personne valide et dépose."
-        ],
-        [
-          "Rappeler les échéances (période d’essai, visites, formations)",
-          "Moyenne, mais un oubli coûte cher",
+          "Rappeler une date : fin d'essai, visite médicale, habilitation",
+          "Non, une règle fixe",
           "Faible",
-          "Simple à mettre en place : à faire tôt."
+          "Vous, à la réception du rappel"
         ],
         [
-          "Préparer un départ (accès à couper, matériel, documents de fin de contrat)",
-          "Moyenne : rare, mais un accès oublié est un risque de sécurité",
-          "Moyen : les documents de fin de contrat sont à valider",
-          "Même schéma que l’arrivée. La coupure des accès se déclenche seule, les RH valident les documents."
-        ],
-        [
-          "Collecter les éléments variables de paie",
-          "Forte chaque mois",
-          "Moyen : une erreur touche le salaire",
-          "Collecte et contrôle automatisés ; une personne valide la paie."
-        ],
-        [
-          "Suivre congés et absences (demandes, validation, décompte)",
-          "Forte si tout passe encore par un tableur",
-          "Moyen : le décompte alimente la paie",
-          "SIRH d’abord. On n’automatise que le lien avec la paie et les rappels."
-        ],
-        [
-          "Répondre aux questions sur les règles internes",
-          "Moyenne à forte selon l’effectif",
-          "Moyen : les documents doivent être à jour",
-          "Un assistant qui cite sa source et transmet les cas individuels."
-        ],
-        [
-          "Organiser les entretiens (convocations, trames, relances)",
-          "Moyenne",
-          "Faible tant que le contenu reste humain",
-          "On automatise la logistique, pas l’appréciation."
-        ],
-        [
-          "Trier ou classer des candidatures",
-          "Variable",
-          "Élevé : usage à haut risque selon l’AI Act",
-          "Pas sans cadre renforcé : voir plus bas."
-        ],
-        [
-          "Évaluer ou noter un salarié",
+          "Réclamer une pièce qui manque",
+          "Un peu, pour reconnaître la pièce reçue",
           "Faible",
-          "Élevé : usage à haut risque selon l’AI Act",
-          "Nous ne le faisons pas."
+          "Vous"
+        ],
+        [
+          "Préparer un départ : accès à couper, matériel à rendre",
+          "Non",
+          "Moyen : un accès oublié reste ouvert",
+          "Vous, avec l'informatique"
+        ],
+        [
+          "Réunir les éléments de paie",
+          "Non, une comparaison avec le mois d'avant",
+          "Moyen : une erreur touche un salaire",
+          "Votre gestionnaire de paie"
+        ],
+        [
+          "Répondre sur les congés ou la mutuelle",
+          "Oui",
+          "Moyen : un document périmé donne une réponse fausse",
+          "Vous, dès que le cas est personnel"
+        ],
+        [
+          "Mettre au propre un compte rendu d'entretien",
+          "Oui",
+          "Moyen : le salarié peut le lire",
+          "Le manager, qui signe"
+        ],
+        [
+          "Trier des candidatures",
+          "Pas sans un cadre écrit d'abord",
+          "Élevé : haut risque pour le règlement européen",
+          "Un recruteur"
+        ],
+        [
+          "Noter un salarié",
+          "Nous ne le faisons pas",
+          "Élevé : haut risque, lui aussi",
+          "Le manager"
         ]
       ],
       "rows_en": [
         [
-          "Prepare a new hire’s arrival (accounts, equipment, documents)",
-          "High from a few hires a year",
-          "Low",
-          "First project: one form triggers all the tasks."
+          "Préparer une arrivée : comptes, matériel, badge",
+          "Non, un formulaire suffit",
+          "Faible",
+          "Le manager"
         ],
         [
-          "Declare the hire (DPAE, the pre-hire declaration)",
-          "Medium: recurring task with a fixed deadline",
-          "Medium: legal obligation with a deadline",
-          "Fields are prepared and the deadline is reminded; a person approves and files."
+          "Rappeler une date : fin d'essai, visite médicale, habilitation",
+          "Non, une règle fixe",
+          "Faible",
+          "Vous, à la réception du rappel"
         ],
         [
-          "Remind deadlines (probation, medical visits, training)",
-          "Medium, but an omission is costly",
-          "Low",
-          "Simple to set up, do it early."
+          "Réclamer une pièce qui manque",
+          "Un peu, pour reconnaître la pièce reçue",
+          "Faible",
+          "Vous"
         ],
         [
-          "Prepare a departure (access to cut, equipment, end-of-contract documents)",
-          "Medium: rare, but a forgotten access is a security risk",
-          "Medium: end-of-contract documents must be approved",
-          "Same pattern as an arrival. Access removal is triggered, documents are approved by HR."
+          "Préparer un départ : accès à couper, matériel à rendre",
+          "Non",
+          "Moyen : un accès oublié reste ouvert",
+          "Vous, avec l'informatique"
         ],
         [
-          "Collect variable pay items",
-          "High every month",
-          "Medium: an error affects pay",
-          "Automated collection and checks; payroll stays approved by a person."
+          "Réunir les éléments de paie",
+          "Non, une comparaison avec le mois d'avant",
+          "Moyen : une erreur touche un salaire",
+          "Votre gestionnaire de paie"
         ],
         [
-          "Track leave and absences (requests, approval, balance)",
-          "High if everything still goes through a spreadsheet",
-          "Medium: the balance feeds payroll",
-          "HRIS first. Only the link to payroll and the reminders are automated."
+          "Répondre sur les congés ou la mutuelle",
+          "Oui",
+          "Moyen : un document périmé donne une réponse fausse",
+          "Vous, dès que le cas est personnel"
         ],
         [
-          "Answer questions about internal rules",
-          "Medium to high depending on headcount",
-          "Medium: documents must be current",
-          "Assistant that cites its source and hands over individual cases."
+          "Mettre au propre un compte rendu d'entretien",
+          "Oui",
+          "Moyen : le salarié peut le lire",
+          "Le manager, qui signe"
         ],
         [
-          "Organise reviews (invitations, templates, reminders)",
-          "Medium",
-          "Low as long as the content stays human",
-          "Automate the logistics, not the assessment."
+          "Trier des candidatures",
+          "Pas sans un cadre écrit d'abord",
+          "Élevé : haut risque pour le règlement européen",
+          "Un recruteur"
         ],
         [
-          "Screen or rank applications",
-          "Variable",
-          "High: high-risk use under the AI Act",
-          "Not without a reinforced framework. See below."
-        ],
-        [
-          "Assess or grade an employee",
-          "Low",
-          "High: high-risk use under the AI Act",
-          "We do not do it."
+          "Noter un salarié",
+          "Nous ne le faisons pas",
+          "Élevé : haut risque, lui aussi",
+          "Le manager"
         ]
-      ]
+      ],
+      "variant": "editorial"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-3",
+      "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Une arrivée de salarié, étape par étape</h2>\n<p>L’arrivée est le meilleur premier chantier : des tâches simples, toujours dans le même ordre, avec des délais. Voici le déroulé type, et ce qui reste à une personne à chaque étape.</p>\n<ol>\n<li>Contrat et pièces. Un modèle génère le contrat ; une personne le relit et le signe. L’automatisation relance les pièces manquantes, limitées à ce qui sert la gestion administrative.</li>\n<li>La déclaration préalable à l’embauche (DPAE) doit, selon l’<a href=\"https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>, partir avant la prise de fonction ou le début de la période d’essai. L’automatisation prépare les champs et rappelle l’échéance ; une personne valide.</li>\n<li>Comptes et matériel : une demande par outil part au service informatique, et un suivi vérifie les accusés de réception.</li>\n<li>Accueil : planning de la première semaine, rappel au manager, message de bienvenue. Le contenu reste écrit par des personnes.</li>\n<li>Période d’essai : les rappels d’échéance partent au manager. Renouveler ou rompre reste une décision humaine.</li>\n</ol>\n<p>Le même schéma sert au départ : couper les accès le dernier jour, récupérer le matériel, préparer les documents que les RH valident.</p>",
-      "html_en": "<h2>A new hire's arrival, step by step</h2>\n<p>An arrival is the best first project: simple tasks, in the same order, with deadlines. Here is the typical sequence and the part of each step that stays with a person.</p>\n<ol>\n<li><strong>Contract and documents.</strong> The contract is generated from a template, reviewed and signed by a person. Automation chases missing documents, limited to what administrative management needs.</li>\n<li><strong>Pre-hire declaration (DPAE).</strong> The Urssaf states it must be sent before the start of work or of the probation period, at the earliest within the 8 days before the hire date. Automation prepares the fields and reminds the deadline; a person approves.</li>\n<li><strong>Accounts and equipment.</strong> One request per tool goes to IT, with acknowledgement tracking.</li>\n<li><strong>Welcome.</strong> First-week schedule, reminder to the manager, welcome message. The content is still written by people.</li>\n<li><strong>Probation.</strong> Deadline reminders go to the manager. Renewing or ending remains a human decision.</li>\n</ol>\n<p>The same pattern serves departures: cut access on the last day, collect equipment, prepare the documents HR approves.</p>\n<p>Source: Urssaf, <a href=\"https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html\" rel=\"noopener noreferrer\" target=\"_blank\">'DPAE - Réaliser la déclaration préalable à l'embauche'</a>, page updated on 15 July 2026, read on 16 October 2026.</p>"
+      "html_fr": "<h2 id=\"paie\">Automatisation de la paie : réunir les chiffres, laisser le calcul au logiciel</h2>\n<p>Le 20 du mois, l'outil demande à chaque responsable ses heures supplémentaires, ses absences et ses primes, dans un formulaire de cinq lignes. Le 23, il relance celui qui n'a pas répondu. Le 25, il rend un tableau au format de votre logiciel de paie ou de votre cabinet.</p>\n<p>Il compare aussi avec le mois d'avant. Une prime qui double, un absent payé plein, un salarié parti qui figure encore : ces lignes remontent en haut. Une personne les vérifie, puis lance la paie.</p>\n<p>La date, elle, ne bouge pas. Sous 50 salariés, la déclaration sociale nominative (DSN) part au plus tard le 15 du mois suivant. À partir de 50, le 5, quand le salaire est versé dans le mois travaillé (<a href=\"https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>, novembre 2026). Côté logiciels, nous avons déjà relié PayFit ; les autres se regardent pendant l'audit.</p>",
+      "html_en": "<h2 id=\"paie\">Automatisation de la paie : réunir les chiffres, laisser le calcul au logiciel</h2>\n<p>Le 20 du mois, l'outil demande à chaque responsable ses heures supplémentaires, ses absences et ses primes, dans un formulaire de cinq lignes. Le 23, il relance celui qui n'a pas répondu. Le 25, il rend un tableau au format de votre logiciel de paie ou de votre cabinet.</p>\n<p>Il compare aussi avec le mois d'avant. Une prime qui double, un absent payé plein, un salarié parti qui figure encore : ces lignes remontent en haut. Une personne les vérifie, puis lance la paie.</p>\n<p>La date, elle, ne bouge pas. Sous 50 salariés, la déclaration sociale nominative (DSN) part au plus tard le 15 du mois suivant. À partir de 50, le 5, quand le salaire est versé dans le mois travaillé (<a href=\"https://www.urssaf.fr/accueil/employeur/gerer-entreprise/declaration-sociale-nominative.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>, novembre 2026). Côté logiciels, nous avons déjà relié PayFit ; les autres se regardent pendant l'audit.</p>"
     },
     {
       "type": "process-steps",
-      "background": "paper-2",
-      "kicker_fr": "§ Le pilote",
-      "kicker_en": "§ The pilot",
-      "h2_fr": "Comment se déroule un pilote RH",
-      "h2_en": "How an HR pilot runs",
-      "intro_fr": "Le pilote type porte sur l’arrivée d’un salarié : un processus court, répété, que tout le monde connaît mal.",
-      "intro_en": "The typical pilot covers a new hire's arrival: a short, repeated process that everyone knows poorly.",
+      "h2_fr": "Arrivée d'un salarié : sept dates, de la signature au dernier jour",
+      "h2_en": "Arrivée d'un salarié : sept dates, de la signature au dernier jour",
+      "background": "paper",
       "steps": [
         {
-          "title_fr": "Écrire le processus",
-          "title_en": "Write the process",
-          "body_fr": "On liste tout ce qui doit être fait entre la signature et la fin de la période d’essai, et qui le fait : RH, manager, informatique, paie.",
-          "body_en": "Everything to be done between signature and end of probation is listed, and who does it: HR, manager, IT, payroll.",
-          "meta_fr": "Une demi-journée, à plusieurs",
-          "meta_en": "Half a day, together"
+          "title_fr": "Le contrat",
+          "title_en": "Le contrat",
+          "body_fr": "Il sort de votre modèle, une personne le relit. Les pièces qui manquent sont réclamées au salarié.",
+          "body_en": "Il sort de votre modèle, une personne le relit. Les pièces qui manquent sont réclamées au salarié.",
+          "meta_fr": "À la signature",
+          "meta_en": "À la signature"
         },
         {
-          "title_fr": "Classer les données",
-          "title_en": "Classify the data",
-          "body_fr": "Pour chaque étape : quelles données personnelles, qui y accède, combien de temps on les garde. Les données sensibles (santé, situation familiale) restent hors des automatisations.",
-          "body_en": "For each step: which personal data, who accesses them, how long they are kept. Sensitive data (health, family situation) stay out of the automations.",
-          "meta_fr": "Avec votre référent RGPD",
-          "meta_en": "With your GDPR contact"
+          "title_fr": "La déclaration d'embauche",
+          "title_en": "La déclaration d'embauche",
+          "body_fr": "La déclaration préalable (DPAE) se dépose au plus tôt huit jours avant (<a href=\"https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>). L'outil remplit les champs, vous déposez.",
+          "body_en": "La déclaration préalable (DPAE) se dépose au plus tôt huit jours avant (<a href=\"https://www.urssaf.fr/accueil/employeur/embaucher-gerer-salaries/embaucher/declaration-prealable-embauche.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>). L'outil remplit les champs, vous déposez.",
+          "meta_fr": "La semaine d'avant",
+          "meta_en": "La semaine d'avant"
         },
         {
-          "title_fr": "Informer",
-          "title_en": "Inform",
-          "body_fr": "Les représentants du personnel et les salariés apprennent ce qui est automatisé et ce qui ne l’est pas. Votre conseil en droit social dit si une consultation est requise.",
-          "body_en": "Staff representatives and employees are told what is automated and what is not. Your employment law adviser says whether a consultation is required.",
-          "meta_fr": "Avant la mise en service",
-          "meta_en": "Before go-live"
+          "title_fr": "Les accès et le bureau",
+          "title_en": "Les accès et le bureau",
+          "body_fr": "L'informatique reçoit la liste des comptes, le manager le planning de la première semaine.",
+          "body_en": "L'informatique reçoit la liste des comptes, le manager le planning de la première semaine.",
+          "meta_fr": "Trois jours avant",
+          "meta_en": "Trois jours avant"
         },
         {
-          "title_fr": "Construire et tester",
-          "title_en": "Build and test",
-          "body_fr": "Un formulaire d’arrivée déclenche les tâches, les demandes de comptes, les documents à signer et les rappels. Le test se fait sur une arrivée réelle, avec l’ancienne liste de contrôle posée à côté.",
-          "body_en": "An arrival form triggers the tasks, account requests, documents to sign and reminders. It is tested on a real arrival, with the old checklist kept alongside.",
-          "meta_fr": "Sur un cas réel",
-          "meta_en": "On a real case"
+          "title_fr": "La visite de prévention",
+          "title_en": "La visite de prévention",
+          "body_fr": "Le service de santé au travail reçoit le salarié (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F34061\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>). L'outil demande le rendez-vous et relance tant qu'il n'est pas pris.",
+          "body_en": "Le service de santé au travail reçoit le salarié (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F34061\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>). L'outil demande le rendez-vous et relance tant qu'il n'est pas pris.",
+          "meta_fr": "Dans les trois mois",
+          "meta_en": "Dans les trois mois"
         },
         {
-          "title_fr": "Étendre ou corriger",
-          "title_en": "Measure and decide",
-          "body_fr": "Temps passé par arrivée, oublis constatés, retours du nouveau salarié et du manager. Selon le résultat, on étend aux départs et aux changements de poste, ou on corrige.",
-          "body_en": "Time spent per arrival, omissions found, feedback from the new hire and manager. Extend to departures and role changes, or fix.",
-          "meta_fr": "Après quelques arrivées",
-          "meta_en": "After a few arrivals"
+          "title_fr": "La fin de l'essai",
+          "title_en": "La fin de l'essai",
+          "body_fr": "Le manager reçoit la question assez tôt pour y réfléchir. La réponse est la sienne.",
+          "body_en": "Le manager reçoit la question assez tôt pour y réfléchir. La réponse est la sienne.",
+          "meta_fr": "Avant l'échéance",
+          "meta_en": "Avant l'échéance"
+        },
+        {
+          "title_fr": "L'entretien de parcours professionnel",
+          "title_en": "L'entretien de parcours professionnel",
+          "body_fr": "Il a remplacé l'entretien professionnel fin 2025, et revient ensuite tous les quatre ans (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F32040\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>).",
+          "body_en": "Il a remplacé l'entretien professionnel fin 2025, et revient ensuite tous les quatre ans (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F32040\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>).",
+          "meta_fr": "Dans l'année",
+          "meta_en": "Dans l'année"
+        },
+        {
+          "title_fr": "Le départ",
+          "title_en": "Le départ",
+          "body_fr": "Les accès se coupent, le matériel se pointe, les documents de fin de contrat attendent votre signature.",
+          "body_en": "Les accès se coupent, le matériel se pointe, les documents de fin de contrat attendent votre signature.",
+          "meta_fr": "Le dernier jour",
+          "meta_en": "Le dernier jour"
         }
       ]
     },
     {
-      "type": "tech-when-dual",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Périmètre",
-      "kicker_en": "§ Scope",
-      "title_fr": "Ce que Waimia automatise en RH, et ce que nous ne faisons pas sans cadre renforcé",
-      "title_en": "What Waimia automates in HR, and what we do not do without a reinforced framework",
-      "aside_fr": "Le cadre renforcé : analyse du système au regard de l’AI Act avec votre conseil, analyse d’impact sur la protection des données, information des représentants du personnel, décision finale prise par une personne, journalisation et revue régulière des résultats.",
-      "aside_en": "The reinforced framework: analysis of the system against the AI Act with your adviser, data protection impact assessment, information of staff representatives, final decision made by a person, logging and regular review of results.",
-      "use_title_fr": "Ce que nous automatisons",
-      "use_title_en": "What we automate",
-      "use_items_fr": [
-        "L’administratif RH : dossiers, documents, attestations, rappels d’échéances",
-        "L’arrivée et le départ : comptes, matériel, documents à signer",
-        "Les réponses aux questions internes sur les règles générales",
-        "La collecte et le contrôle des éléments variables de paie",
-        "La logistique des entretiens et des formations"
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"dossier-du-personnel\">Dématérialiser le dossier du personnel : trois listes avant le premier scan</h2>\n<p>Les pièces à garder, qui les ouvre, et la date où chacune disparaît. Sans ces trois listes, vous numérisez un désordre. Ensuite, chaque pièce se range à son arrivée, sous un nom fixe. La <a href=\"/services/agent-traitement-documents\">lecture de documents</a> évite de recopier une carte d'identité, un relevé bancaire ou un diplôme.</p>\n<ul>\n<li><strong>Le papier signé.</strong> Gardez l'original : sa numérisation n'est qu'une copie (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F31215\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>).</li>\n<li><strong>Le bulletin de paie électronique.</strong> Il reste accessible 50 ans, ou six ans après le départ en retraite (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F559\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>, décembre 2026).</li>\n<li><strong>Le registre du personnel.</strong> Ses mentions se gardent cinq ans après le départ du salarié (<a href=\"https://www.cnil.fr/fr/referentiel-durees-conservation-donnees-rh\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, avril 2026).</li>\n</ul>",
+      "html_en": "<h2 id=\"dossier-du-personnel\">Dématérialiser le dossier du personnel : trois listes avant le premier scan</h2>\n<p>Les pièces à garder, qui les ouvre, et la date où chacune disparaît. Sans ces trois listes, vous numérisez un désordre. Ensuite, chaque pièce se range à son arrivée, sous un nom fixe. La <a href=\"/services/agent-traitement-documents\">lecture de documents</a> évite de recopier une carte d'identité, un relevé bancaire ou un diplôme.</p>\n<ul>\n<li><strong>Le papier signé.</strong> Gardez l'original : sa numérisation n'est qu'une copie (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F31215\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>).</li>\n<li><strong>Le bulletin de paie électronique.</strong> Il reste accessible 50 ans, ou six ans après le départ en retraite (<a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F559\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>, décembre 2026).</li>\n<li><strong>Le registre du personnel.</strong> Ses mentions se gardent cinq ans après le départ du salarié (<a href=\"https://www.cnil.fr/fr/referentiel-durees-conservation-donnees-rh\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, avril 2026).</li>\n</ul>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Que mettre dans un tableau de bord RH ? Six lignes, relevées chaque mois",
+      "heading_en": "Que mettre dans un tableau de bord RH ? Six lignes, relevées chaque mois",
+      "caption_fr": "Au-delà de huit lignes, plus personne ne le lit : c'est notre avis. L'outil le remplit le 1er du mois, et vous écrivez les deux phrases de commentaire.",
+      "caption_en": "Au-delà de huit lignes, plus personne ne le lit : c'est notre avis. L'outil le remplit le 1er du mois, et vous écrivez les deux phrases de commentaire.",
+      "columns_fr": [
+        "L'indicateur",
+        "D'où il vient",
+        "Ce qu'il vous fait faire"
       ],
-      "use_items_en": [
-        "HR admin: files, documents, certificates, deadline reminders",
-        "Onboarding and offboarding: accounts, equipment, documents to sign",
-        "Answers to internal questions on general rules",
-        "Collecting and checking variable pay items",
-        "Logistics of reviews and training"
+      "columns_en": [
+        "L'indicateur",
+        "D'où il vient",
+        "Ce qu'il vous fait faire"
       ],
-      "avoid_title_fr": "Ce que nous ne faisons pas sans cadre renforcé",
-      "avoid_title_en": "What we do not do without a reinforced framework",
-      "avoid_items_fr": [
-        "Le tri, le classement ou la présélection automatisés de candidats",
-        "L’évaluation ou la notation de salariés",
-        "La surveillance de l’activité individuelle",
-        "Toute décision sur une promotion, une sanction ou une fin de contrat",
-        "La reconnaissance des émotions au travail : pratique interdite, nous ne la faisons dans aucun cadre"
+      "rows_fr": [
+        [
+          "Effectif, entrées, sorties",
+          "Le registre du personnel",
+          "Prévoir les postes et la paie"
+        ],
+        [
+          "Jours d'absence, par équipe",
+          "Le logiciel de congés",
+          "Parler à une équipe, sans viser une personne"
+        ],
+        [
+          "Heures supplémentaires",
+          "Les éléments de paie",
+          "Répartir, ou recruter"
+        ],
+        [
+          "Congés qui restent à poser",
+          "Le logiciel de congés",
+          "Demander les dates avant l'embouteillage"
+        ],
+        [
+          "Dates des 60 prochains jours",
+          "Les dossiers",
+          "Décider d'une fin d'essai ou d'un CDD à temps"
+        ],
+        [
+          "Masse salariale, face au budget",
+          "Le logiciel de paie",
+          "Corriger avant la fin de l'année"
+        ]
       ],
-      "avoid_items_en": [
-        "Automated screening, ranking or shortlisting of candidates",
-        "Assessing or grading employees",
-        "Monitoring individual activity",
-        "Any decision on a promotion, a sanction or the end of a contract",
-        "Emotion recognition at work: a prohibited practice, we do not do it under any framework"
-      ]
+      "rows_en": [
+        [
+          "Effectif, entrées, sorties",
+          "Le registre du personnel",
+          "Prévoir les postes et la paie"
+        ],
+        [
+          "Jours d'absence, par équipe",
+          "Le logiciel de congés",
+          "Parler à une équipe, sans viser une personne"
+        ],
+        [
+          "Heures supplémentaires",
+          "Les éléments de paie",
+          "Répartir, ou recruter"
+        ],
+        [
+          "Congés qui restent à poser",
+          "Le logiciel de congés",
+          "Demander les dates avant l'embouteillage"
+        ],
+        [
+          "Dates des 60 prochains jours",
+          "Les dossiers",
+          "Décider d'une fin d'essai ou d'un CDD à temps"
+        ],
+        [
+          "Masse salariale, face au budget",
+          "Le logiciel de paie",
+          "Corriger avant la fin de l'année"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"chatbot-rh\">Chatbot RH : les règles écrites, oui ; un cas personnel, jamais</h2>\n<p>« J'ai droit à combien de jours pour un déménagement ? » La réponse est dans votre accord ou dans la convention collective. Un chatbot RH la retrouve, cite le document et s'arrête là. Congés, télétravail, mutuelle, notes de frais : quatre familles de questions lui suffisent pour commencer.</p>\n<p>Une paie contestée, un conflit, un arrêt, une augmentation : il ne répond pas. Il transmet la question telle quelle à la personne que vous avez nommée, et le salarié n'a pas à la répéter. Derrière lui, il faut une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour.</p>\n<p>Relisez d'abord trois mois de questions reçues, et faites trois piles : réponse écrite quelque part, cas personnel, sujet sensible. Seule la première lui revient.</p>\n<h3 id=\"message-accueil\">Le message d'accueil, à copier</h3>\n<pre><code>Je suis un assistant IA, pas une personne des RH.\nJe réponds d'après les documents de l'entreprise, et je cite le document.\nPour une situation personnelle, je transmets votre question à [nom].</code></pre>\n<p>Le règlement européen sur l'IA demande de l'annoncer depuis le 2 août 2026 (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50</a>).</p>",
+      "html_en": "<h2 id=\"chatbot-rh\">Chatbot RH : les règles écrites, oui ; un cas personnel, jamais</h2>\n<p>« J'ai droit à combien de jours pour un déménagement ? » La réponse est dans votre accord ou dans la convention collective. Un chatbot RH la retrouve, cite le document et s'arrête là. Congés, télétravail, mutuelle, notes de frais : quatre familles de questions lui suffisent pour commencer.</p>\n<p>Une paie contestée, un conflit, un arrêt, une augmentation : il ne répond pas. Il transmet la question telle quelle à la personne que vous avez nommée, et le salarié n'a pas à la répéter. Derrière lui, il faut une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour.</p>\n<p>Relisez d'abord trois mois de questions reçues, et faites trois piles : réponse écrite quelque part, cas personnel, sujet sensible. Seule la première lui revient.</p>\n<h3 id=\"message-accueil\">Le message d'accueil, à copier</h3>\n<pre><code>Je suis un assistant IA, pas une personne des RH.\nJe réponds d'après les documents de l'entreprise, et je cite le document.\nPour une situation personnelle, je transmets votre question à [nom].</code></pre>\n<p>Le règlement européen sur l'IA demande de l'annoncer depuis le 2 août 2026 (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">article 50</a>).</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Entretiens annuels : l'IA met les notes au propre, le manager juge et signe",
+      "heading_en": "Entretiens annuels : l'IA met les notes au propre, le manager juge et signe",
+      "columns_fr": [
+        "Ce que le manager veut faire",
+        "Notre règle",
+        "Pourquoi"
+      ],
+      "columns_en": [
+        "Ce que le manager veut faire",
+        "Notre règle",
+        "Pourquoi"
+      ],
+      "rows_fr": [
+        [
+          "Écrire la grille d'un poste, sans nom",
+          "Oui",
+          "Aucune donnée de salarié. Chaque critère reste précis, objectif et pertinent, comme l'exige la <a href=\"https://www.legifrance.gouv.fr/juri/id/JURITEXT000052403871\" rel=\"noopener noreferrer\" target=\"_blank\">Cour de cassation</a> (15 octobre 2025)"
+        ],
+        [
+          "Mettre ses notes au propre",
+          "Oui, dans un compte d'entreprise",
+          "Retirer le nom ne suffit pas : la personne reste identifiable, et la loi s'applique (<a href=\"https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>)"
+        ],
+        [
+          "Enregistrer et transcrire l'entretien",
+          "Non",
+          "Le salarié y parle de sa carrière, parfois de sa santé"
+        ],
+        [
+          "Faire proposer une note ou un « potentiel »",
+          "Non",
+          "Haut risque pour le <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">règlement européen</a>, analyse d'impact exigée par la <a href=\"https://www.cnil.fr/sites/default/files/atoms/files/liste-traitements-avec-aipd-requise-v2.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>"
+        ],
+        [
+          "Analyser le ton ou le visage",
+          "Interdit",
+          "Par le <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-5\" rel=\"noopener noreferrer\" target=\"_blank\">règlement européen sur l'IA</a>, depuis le <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-113\" rel=\"noopener noreferrer\" target=\"_blank\">2 février 2025</a>"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Écrire la grille d'un poste, sans nom",
+          "Oui",
+          "Aucune donnée de salarié. Chaque critère reste précis, objectif et pertinent, comme l'exige la <a href=\"https://www.legifrance.gouv.fr/juri/id/JURITEXT000052403871\" rel=\"noopener noreferrer\" target=\"_blank\">Cour de cassation</a> (15 octobre 2025)"
+        ],
+        [
+          "Mettre ses notes au propre",
+          "Oui, dans un compte d'entreprise",
+          "Retirer le nom ne suffit pas : la personne reste identifiable, et la loi s'applique (<a href=\"https://www.cnil.fr/fr/technologies/lanonymisation-de-donnees-personnelles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>)"
+        ],
+        [
+          "Enregistrer et transcrire l'entretien",
+          "Non",
+          "Le salarié y parle de sa carrière, parfois de sa santé"
+        ],
+        [
+          "Faire proposer une note ou un « potentiel »",
+          "Non",
+          "Haut risque pour le <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">règlement européen</a>, analyse d'impact exigée par la <a href=\"https://www.cnil.fr/sites/default/files/atoms/files/liste-traitements-avec-aipd-requise-v2.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>"
+        ],
+        [
+          "Analyser le ton ou le visage",
+          "Interdit",
+          "Par le <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-5\" rel=\"noopener noreferrer\" target=\"_blank\">règlement européen sur l'IA</a>, depuis le <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-113\" rel=\"noopener noreferrer\" target=\"_blank\">2 février 2025</a>"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"entretiens-annuels\">Avant la première convocation : le CSE consulté, chaque salarié informé</h2>\n<ul>\n<li><strong>Le CSE, dès 50 salariés.</strong> Il est informé et consulté sur la méthode (<a href=\"https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>). Le 29 janvier 2026, le tribunal de Nanterre l'a exigé pour deux logiciels dont les données nourrissaient les entretiens, alors que l'ancien contenait déjà de l'IA (<a href=\"https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie\" rel=\"noopener noreferrer\" target=\"_blank\">analyse du cabinet CMS</a>).</li>\n<li><strong>Le délai.</strong> L'avis se rend en un mois, deux si le comité prend un <a href=\"/blog/expertise-cse-projet-ia\">expert habilité</a> (<a href=\"https://code.travail.gouv.fr/code-du-travail/r2312-6\" rel=\"noopener noreferrer\" target=\"_blank\">Code du travail, article R. 2312-6</a>). Pour une campagne en janvier, <a href=\"/blog/consultation-cse-ia\">la consultation du CSE</a> se prépare dès octobre.</li>\n<li><strong>Chaque salarié, même dans une petite entreprise.</strong> Il connaît la méthode d'évaluation avant qu'elle serve, outil d'IA compris (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900860\" rel=\"noopener noreferrer\" target=\"_blank\">article L. 1222-3</a>).</li>\n<li><strong>Le compte rendu.</strong> Le salarié peut le lire, commentaires compris. N'écrivez que ce que vous lui diriez en face.</li>\n</ul>\n<h3 id=\"consigne-managers\">La consigne à donner aux managers</h3>\n<pre><code>Aide-moi à écrire le compte rendu d'un entretien annuel.\nAppelle la personne « le salarié ». N'invente aucun fait, aucun chiffre.\nReprends seulement mes notes. S'il manque une information, écris [à compléter].\nAucun jugement sur la personnalité, la santé ou la vie privée. Aucune note, aucun niveau.\nPlan : objectifs et résultats, compétences avec un fait pour chacune, points à travailler, souhaits du salarié.\nMes notes : [texte, sans nom]</code></pre>\n<h3 id=\"phrase-convocation\">La phrase à joindre à la convocation</h3>\n<pre><code>Votre manager peut utiliser [outil, éditeur] pour mettre ses notes au propre.\nL'outil ne propose ni note ni classement. L'entretien n'est ni enregistré ni transcrit.\nVous pouvez lire votre compte rendu et le faire corriger, en écrivant à [contact].</code></pre>",
+      "html_en": "<h2 id=\"entretiens-annuels\">Avant la première convocation : le CSE consulté, chaque salarié informé</h2>\n<ul>\n<li><strong>Le CSE, dès 50 salariés.</strong> Il est informé et consulté sur la méthode (<a href=\"https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>). Le 29 janvier 2026, le tribunal de Nanterre l'a exigé pour deux logiciels dont les données nourrissaient les entretiens, alors que l'ancien contenait déjà de l'IA (<a href=\"https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie\" rel=\"noopener noreferrer\" target=\"_blank\">analyse du cabinet CMS</a>).</li>\n<li><strong>Le délai.</strong> L'avis se rend en un mois, deux si le comité prend un <a href=\"/blog/expertise-cse-projet-ia\">expert habilité</a> (<a href=\"https://code.travail.gouv.fr/code-du-travail/r2312-6\" rel=\"noopener noreferrer\" target=\"_blank\">Code du travail, article R. 2312-6</a>). Pour une campagne en janvier, <a href=\"/blog/consultation-cse-ia\">la consultation du CSE</a> se prépare dès octobre.</li>\n<li><strong>Chaque salarié, même dans une petite entreprise.</strong> Il connaît la méthode d'évaluation avant qu'elle serve, outil d'IA compris (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006900860\" rel=\"noopener noreferrer\" target=\"_blank\">article L. 1222-3</a>).</li>\n<li><strong>Le compte rendu.</strong> Le salarié peut le lire, commentaires compris. N'écrivez que ce que vous lui diriez en face.</li>\n</ul>\n<h3 id=\"consigne-managers\">La consigne à donner aux managers</h3>\n<pre><code>Aide-moi à écrire le compte rendu d'un entretien annuel.\nAppelle la personne « le salarié ». N'invente aucun fait, aucun chiffre.\nReprends seulement mes notes. S'il manque une information, écris [à compléter].\nAucun jugement sur la personnalité, la santé ou la vie privée. Aucune note, aucun niveau.\nPlan : objectifs et résultats, compétences avec un fait pour chacune, points à travailler, souhaits du salarié.\nMes notes : [texte, sans nom]</code></pre>\n<h3 id=\"phrase-convocation\">La phrase à joindre à la convocation</h3>\n<pre><code>Votre manager peut utiliser [outil, éditeur] pour mettre ses notes au propre.\nL'outil ne propose ni note ni classement. L'entretien n'est ni enregistré ni transcrit.\nVous pouvez lire votre compte rendu et le faire corriger, en écrivant à [contact].</code></pre>"
+    },
+    {
+      "type": "cta-final",
+      "h2_fr": "Quelle tâche RH refaites-vous chaque mois ?",
+      "h2_en": "Quelle tâche RH refaites-vous chaque mois ?",
+      "body_fr": "Montrez-la, sans le nom d'un salarié. Vous saurez, par écrit, si elle peut partir seule, et s'il lui faut une IA.",
+      "body_en": "Montrez-la, sans le nom d'un salarié. Vous saurez, par écrit, si elle peut partir seule, et s'il lui faut une IA.",
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "background": "ink"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>IA RH : ce qu’un assistant rédige, ce qu’il ne trie pas</h2>\n<p>Un assistant généraliste comme Claude, ChatGPT ou Mistral prépare bien un premier jet RH : une offre d’emploi, une trame d’entretien, une note de service, un plan d’intégration, la synthèse d’une enquête interne. Il ne connaît ni votre convention collective ni vos salariés. <a href=\"https://www.editions-tissot.fr/guide/chatgpt-document-rh\" rel=\"noopener noreferrer\" target=\"_blank\">Éditions Tissot</a> rapporte, à propos de ChatGPT, une réponse qui cite une référence légale fictive, et note que l’outil mobilise par défaut les seules dispositions du Code du travail, sans les dispositions conventionnelles parfois plus favorables. Rédiger, oui ; trier des personnes, non.</p>\n<p>Commencez par les données. Aucun dossier du personnel dans un compte individuel : prenez une offre d’équipe, et décidez qui l’administre avant d’y faire entrer les RH. Sur un compte d’équipe Claude, <a href=\"https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team\" rel=\"noopener noreferrer\" target=\"_blank\">l’aide d’Anthropic</a> indique que le propriétaire principal peut demander un export des conversations et des fichiers : un échange sur un salarié n’est donc pas privé vis-à-vis de l’administrateur. Les prix, l’entraînement sur vos contenus et l’hébergement des trois offres sont comparés dans <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">le comparatif des offres d’équipe</a>.</p>\n<table><thead><tr><th>Tâche</th><th>Ce qu’on demande à l’assistant</th><th>Garde-fou</th></tr></thead><tbody>\n<tr><td>Offre d’emploi</td><td>Un premier jet à partir de vos missions et de vos conditions</td><td>Aucun critère ni avantage absent de votre texte ; faire lister les formulations discriminatoires possibles</td></tr>\n<tr><td>Trame d’entretien annuel ou professionnel</td><td>La grille de questions ouvertes</td><td>Ni l’entretien de l’an dernier ni des remarques sur un salarié nommé ; le reste de la campagne est détaillé dans notre page sur l’IA et l’entretien annuel</td></tr>\n<tr><td>Note de service</td><td>Expliquer une règle à partir de l’accord d’entreprise et de la convention que vous fournissez</td><td>Le texte fourni seulement ; le reste est marqué « non couvert »</td></tr>\n<tr><td>Plan d’intégration sur quatre semaines</td><td>Accès, matériel, personnes à rencontrer, points de suivi</td><td>Aucune donnée nominative du nouvel arrivant</td></tr>\n<tr><td>Synthèse d’une enquête interne</td><td>Regrouper les commentaires libres en thèmes</td><td>Anonymiser d’abord, ne pas descendre sous l’échelle d’une équipe, lire soi-même les réponses qui décrivent un risque pour la santé ou la sécurité</td></tr>\n</tbody></table>\n<p>Deux consignes à copier, après avoir remplacé ce qui est entre crochets. Pour l’offre d’emploi :</p>\n<pre><code>Voici les missions du poste, les compétences attendues et les conditions : [texte].\n1. Rédige une offre d’emploi : intitulé, contexte de l’entreprise en 3 phrases, missions, profil, conditions.\n2. N’ajoute aucun avantage, aucune condition et aucun critère absent de mon texte.\n3. Relis l’offre et liste, sous le titre « À vérifier », chaque formulation qui pourrait être discriminatoire ou exclure sans raison liée au poste.</code></pre>\n<p>Pour la note de service :</p>\n<pre><code>Voici l’extrait de notre accord d’entreprise et de notre convention collective sur [le sujet] : [texte].\nRédige une note de service de 15 lignes au plus qui explique la règle aux salariés.\nN’utilise que le texte fourni et cite l’article pour chaque règle.\nSi une situation n’est pas couverte, écris [non couvert : à vérifier] au lieu de compléter avec le Code du travail.</code></pre>\n<p>Ce qui ne sort pas du service RH : le nom et les coordonnées d’un salarié ou d’un candidat (remplacez-les par « Salarié A » ou « Candidat 1 »), le numéro de sécurité sociale, la pièce d’identité, les coordonnées bancaires, l’arrêt de travail, le motif médical, le handicap, le salaire nominatif, le motif disciplinaire ou de licenciement, le CV complet d’un candidat. Notre <a href=\"/ressources/outils/charte-ia-entreprise\">modèle de charte IA</a> écrit cette règle pour toute l’entreprise. Un outil qui sert à évaluer, à affecter ou à surveiller se discute avec les représentants du personnel avant le pilote : <a href=\"/blog/consultation-cse-ia\">quand consulter le CSE avant de déployer l’IA</a>.</p>\n<h2>Chatbot RH : les questions du personnel, pas les décisions</h2>\n<p>Un chatbot RH est un assistant interne branché sur les documents de l’entreprise : règlement intérieur, politique de congés, notice de mutuelle, procédures. Il répond aux questions dont la réponse est déjà écrite, cite le document d’où elle vient et dit « je ne sais pas » quand rien ne correspond. Je déconseille d’en faire le premier chantier : commencez par l’arrivée, qui se mesure, et ouvrez l’assistant ensuite.</p>\n<h3>Ce qu’un chatbot RH traite bien</h3>\n<p>Il est fiable quand la réponse existe par écrit, dans un document tenu à jour, et ne change pas selon la personne qui demande. Six familles de questions remplissent ces deux conditions : poser des congés (procédure et délai), le télétravail (règle et démarche), ce que couvre la mutuelle d’entreprise, les notes de frais (étapes et justificatifs), qui prévenir en cas d’absence imprévue, qui contacter à l’arrivée. Pour chacune, l’assistant renvoie au document d’origine.</p>\n<h3>Ce qu’il ne tranche jamais</h3>\n<p>L’assistant informe à partir de règles écrites, une personne décide. Il ne tranche ni la paie individuelle, ni un litige, un harcèlement ou une sanction, ni une situation de santé, de handicap ou de famille, ni l’évaluation, la promotion ou l’augmentation d’une personne, ni le tri de candidats, ni l’interprétation de la convention collective. Dans tous ces cas, il donne la procédure générale quand elle est écrite et transmet la demande. Une réponse citée n’est pas une réponse vérifiée : avant une décision qui engage, la personne ouvre le document source.</p>\n<h3>L’escalade vers une personne</h3>\n<p>Un assistant qui refuse de trancher sans transmettre laisse le salarié sans réponse. On écrit les déclencheurs (un sujet de la liste ci-dessus, une demande explicite de parler à quelqu’un, une question sur « mon » dossier, un « je ne sais pas » faute de document), on nomme un destinataire précis, une personne ou une boîte de réception des RH, et la question part telle quelle pour que le salarié n’ait pas à la répéter. Le journal des questions, relu régulièrement, dit quels documents manquent.</p>\n<h3>L’annoncer, puis par où commencer</h3>\n<p>L’assistant s’annonce comme une IA dès le premier message : « Je suis un assistant IA, pas une personne des RH. Je réponds à partir des documents de l’entreprise et je cite mes sources. Pour une situation personnelle, je vous mets en relation avec l’équipe RH. » Pour démarrer, relisez trois mois de messages reçus par les RH et triez-les en trois piles : réponse écrite quelque part, cas individuel, sujet sensible. Seule la première pile revient à l’assistant, qu’on teste sur ces vraies questions avant de l’ouvrir. Il se construit sur une <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a>.</p>\n<h2>Garde-fous : qui décide, qui voit, qui est prévenu</h2>\n<h3>Qui décide</h3>\n<p>Aucune décision concernant une personne n’est prise par un automate. Les automatisations préparent, rappellent et transmettent. La paie, un contrat ou un courrier individuel sont relus et validés par une personne des RH avant de partir.</p>\n<h3>Quelles données circulent</h3>\n<p>Un dossier de salarié contient des données sensibles. Nous limitons ce qui circule dans les automatisations au strict nécessaire, nous gardons la santé et la situation familiale en dehors, nous fixons les durées de conservation et nous inscrivons les traitements au registre. Avant d’envoyer la moindre donnée de salarié à un modèle d’IA, nous contrôlons ce que son éditeur en fait.</p>\n<h3>Qui est prévenu</h3>\n<p>Les salariés savent ce qui est automatisé, sur quelles données, et qui contacter pour une question individuelle. Un assistant interne s’annonce comme tel et renvoie vers une personne dès que la question porte sur une situation particulière. Pour un chatbot, l’AI Act pose cette obligation d’information : le guide <a href=\"/ressources/guides/chatbot-transparence-article-50\">article 50</a> précise qui est visé et quoi afficher.</p>\n<h3>Qui voit quoi</h3>\n<p>Les automatisations tournent avec des comptes de service aux droits limités. Un manager ne voit pas, par le biais d’un outil automatisé, ce qu’il ne verrait pas dans le SIRH.</p>",
-      "html_en": "<h2>AI in HR: what an assistant drafts, what it does not screen</h2>\n<p>A general-purpose assistant such as Claude, ChatGPT or Mistral does a good first draft for HR: a job ad, an appraisal outline, a staff notice, an onboarding plan, the summary of an internal survey. It knows neither your collective agreement nor your employees. <a href=\"https://www.editions-tissot.fr/guide/chatgpt-document-rh\" rel=\"noopener noreferrer\" target=\"_blank\">Éditions Tissot</a> reports, about ChatGPT, an answer that cites a fictitious legal reference, and notes that the tool relies by default on the Labour Code alone, without the collective-agreement provisions that are sometimes more favourable. Drafting, yes; screening people, no.</p>\n<p>Start with the data. No personnel file in an individual account: take a team plan, and decide who administers it before bringing HR in. On a Claude team account, <a href=\"https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic’s help page</a> says the primary owner can request an export of conversations and files, so a conversation about an employee is not private from the administrator. Prices, training on your content and hosting for the three plans are compared in <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">the team plans comparison</a> (in French).</p>\n<table><thead><tr><th>Task</th><th>What you ask the assistant</th><th>Safeguard</th></tr></thead><tbody>\n<tr><td>Job ad</td><td>A first draft from your duties and conditions</td><td>No criterion or benefit missing from your text; have it list possibly discriminatory wording</td></tr>\n<tr><td>Annual or career appraisal outline</td><td>The grid of open questions</td><td>No last year’s appraisal, no remarks on a named employee</td></tr>\n<tr><td>Staff notice</td><td>Explain a rule from the company agreement and collective agreement you provide</td><td>Only the text provided; the rest is marked “not covered”</td></tr>\n<tr><td>Four-week onboarding plan</td><td>Access, equipment, people to meet, check-ins</td><td>No personal data about the new hire</td></tr>\n<tr><td>Internal survey summary</td><td>Group free-text comments into themes</td><td>Anonymise first, never go below team level, read yourself the answers that describe a health or safety risk</td></tr>\n</tbody></table>\n<p>Two prompts to copy, after replacing what is in brackets. For the job ad:</p>\n<pre><code>Here are the duties, the expected skills and the conditions: [text].\n1. Write a job ad: title, company context in 3 sentences, duties, profile, conditions.\n2. Add no benefit, condition or criterion that is absent from my text.\n3. Reread the ad and list, under the heading \"To check\", every wording that could be discriminatory or exclude without a reason related to the job.</code></pre>\n<p>For the staff notice:</p>\n<pre><code>Here is the extract of our company agreement and collective agreement on [topic]: [text].\nWrite a staff notice of 15 lines at most explaining the rule to employees.\nUse only the text provided and cite the article for each rule.\nIf a situation is not covered, write [not covered: to check] instead of filling in with the Labour Code.</code></pre>\n<p>What stays inside the HR team: the name and contact details of an employee or candidate (replace them with “Employee A” or “Candidate 1”), social security number, identity document, bank details, sick leave, medical reason, disability, named salary, disciplinary or dismissal grounds, a candidate’s full CV. Our <a href=\"/ressources/outils/charte-ia-entreprise\">AI policy template</a> writes this rule for the whole company. A tool used to assess, assign or monitor is discussed with staff representatives before the pilot: <a href=\"/blog/consultation-cse-ia\">when to consult the works council before deploying AI</a> (in French).</p>\n<h2>HR chatbot: staff questions, not decisions</h2>\n<p>An HR chatbot is an internal assistant connected to the company’s documents: internal rules, leave policy, health-insurance leaflet, procedures. It answers questions whose answer is already written, cites the document it comes from and says “I don’t know” when nothing matches. I advise against making it the first project: start with the arrival, which can be measured, and open the assistant afterwards.</p>\n<h3>What an HR chatbot handles well</h3>\n<p>It is reliable when the answer exists in writing, in a document kept up to date, and does not change with the person asking. Six families of questions meet both conditions: taking leave (procedure and notice), remote work (rule and steps), what the company health insurance covers, expense claims (steps and receipts), whom to tell about an unplanned absence, whom to contact on arrival. For each, the assistant points to the source document.</p>\n<h3>What it never decides</h3>\n<p>The assistant informs from written rules; a person decides. It decides none of the following: individual pay, a dispute, harassment or a sanction, a health, disability or family situation, the assessment, promotion or raise of a person, candidate screening, the interpretation of the collective agreement. In all these cases it gives the general procedure when one is written and hands the request over. A cited answer is not a verified answer: before a decision that commits the company, the person opens the source document.</p>\n<h3>Handing over to a person</h3>\n<p>An assistant that refuses to decide without handing over leaves the employee without an answer. You write the triggers (a subject from the list above, an explicit request to talk to someone, a question about “my” file, an “I don’t know” for lack of a document), you name a precise recipient, a person or an HR inbox, and the question goes as it is so the employee does not have to repeat it. The question log, reviewed regularly, shows which documents are missing.</p>\n<h3>Announcing it, then where to start</h3>\n<p>The assistant announces itself as an AI from the first message: “I am an AI assistant, not an HR person. I answer from the company’s documents and cite my sources. For a personal situation, I put you in touch with the HR team.” To start, reread three months of messages received by HR and sort them into three piles: answer written somewhere, individual case, sensitive subject. Only the first pile goes to the assistant, which is tested on those real questions before opening. It is built on a <a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a>.</p>\n<h2>The safeguards we set</h2>\n<h3>Human approval</h3>\n<p>No decision about a person is made by a bot. Automations prepare, remind and hand over. Payroll, a contract or an individual letter are reviewed and approved by an HR person before going out.</p>\n<h3>Personal data and GDPR</h3>\n<p>An employee file holds sensitive data. What flows through automations is limited to the strict minimum, health data and family situation stay outside, retention periods are set and processing is entered in the register. When an AI model is used, the vendor's terms are checked before any employee data is sent.</p>\n<h3>Transparency towards employees</h3>\n<p>Employees know what is automated, on which data, and whom to contact for an individual question. An internal assistant announces itself as such and refers to a person as soon as the question concerns a particular situation. For a chatbot, the AI Act sets this information duty: the <a href=\"/ressources/guides/chatbot-transparence-article-50\">article 50 guide</a> explains who is concerned and what to display.</p>\n<h3>Access</h3>\n<p>Automations run with service accounts with limited rights. A manager does not see, through an automated tool, what they would not see in the HRIS.</p>",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/rh-v3-boite-lettres-paper.webp",
-          "alt_fr": "Devant une grande boîte aux lettres, une personne relit une lettre ; à côté, une pile d'enveloppes attend",
-          "alt_en": "In front of a large mailbox, a person rereads a letter; beside her, a pile of envelopes waits",
-          "side": "left"
-        }
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Cabinets de recrutement : l’IA pour la logistique, pas pour la présélection</h2>\n<p>Pour un cabinet de recrutement, l’automatisation du recrutement se range en deux familles que le droit sépare. D’un côté la logistique : rédiger une offre, accuser réception des candidatures, planifier les entretiens et envoyer les rappels, relancer, ranger les CV reçus dans une base que les consultants interrogent. De l’autre la sélection : le tri de CV automatique, le classement, la liste restreinte. Un agent IA de recrutement, chez Waimia, fait la première famille. Il ne fait pas la seconde.</p>\n<h3>Ce que la Commission européenne classe à haut risque</h3>\n<p>Dans ses <a href=\"https://ai-act-service-desk.ec.europa.eu/it/node/464\" rel=\"noopener noreferrer\" target=\"_blank\">lignes directrices sur l’emploi</a>, la Commission donne l’exemple d’un cabinet dont les recruteurs utilisent un outil qui cherche sur les réseaux sociaux, les sites professionnels, les jobboards et la base de CV du cabinet. À partir de critères saisis par les recruteurs (années d’expérience, compétences, formation), l’outil produit une liste restreinte de profils : usage à haut risque (annexe III, point 4 a), et aucune exception de l’article 6, paragraphe 3 ne s’applique. Il en va de même d’un outil qui note les réponses des candidats et classe ceux qu’on invite à l’entretien.</p>\n<p>À l’inverse, restent dans le champ du point 4 mais sont exemptées au titre de l’article 6, paragraphe 3 (tâches procédurales étroites) : l’envoi d’accusés de réception personnalisés, la planification d’entretiens qui propose des créneaux et envoie des rappels, la reconnaissance des informations des CV reçus pour les ranger dans une base consultable par les recruteurs. L’outil qui se borne à repérer des formulations discriminatoires ou non inclusives dans une offre sort du point 4 a.</p>\n<h3>Les outils IA de recrutement : ce que nous faisons</h3>\n<p>Nous commençons par regarder l’outil de suivi des candidatures que le cabinet utilise déjà, et s’il couvre le besoin, nous vous le disons. L’automatisation vient ensuite relier les outils : accusés de réception, planification et rappels, mise à jour de la fiche candidat, premier jet d’offre relu par le consultant. Pour le tri de CV automatique, la réponse est celle du tableau plus haut : pas sans le cadre renforcé.</p>\n<h3>Le droit en vigueur s’applique déjà</h3>\n<p>Selon la fiche <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F39155?lang=en\" rel=\"noopener noreferrer\" target=\"_blank\">Choisir un candidat</a> de Service-Public Entreprendre, les méthodes d’aide au recrutement doivent être pertinentes au regard de l’objectif poursuivi et portées à la connaissance du candidat et, s’il existe, du CSE (articles L1221-6 à L1221-9 du Code du travail). Écarter un candidat pour un motif discriminatoire est interdit (article L1132-1). Un cabinet qui automatise doit donc pouvoir dire au candidat quel outil intervient et à quelle étape. Le référentiel de durées de conservation de la CNIL, cité plus bas, couvre le recrutement.</p>\n",
-      "html_en": "<h2>Recruitment agencies: AI for logistics, not for shortlisting</h2>\n<p>For a recruitment agency, automating recruitment falls into two families that the law keeps apart. On one side logistics: drafting a job ad, acknowledging applications, scheduling interviews and sending reminders, following up, filing received CVs in a database the consultants can search. On the other side selection: automatic CV screening, ranking, the shortlist. An AI recruitment agent, at Waimia, does the first family. It does not do the second.</p>\n<h3>What the European Commission classes as high-risk</h3>\n<p>In its <a href=\"https://ai-act-service-desk.ec.europa.eu/it/node/464\" rel=\"noopener noreferrer\" target=\"_blank\">guidelines on employment</a>, the Commission gives the example of an agency whose recruiters use a tool that searches social media, professional sites, job boards and the agency’s own CV database. From criteria entered by the recruiters (years of experience, skills, education), the tool produces a shortlist of profiles: a high-risk use (Annex III, point 4(a)), and none of the Article 6(3) exceptions applies. The same goes for a tool that scores candidates’ answers and ranks those invited to interview.</p>\n<p>Conversely, these remain within the scope of point 4 but are exempted under Article 6(3) (narrow procedural tasks): sending personalised acknowledgements of receipt, scheduling interviews by proposing slots and sending reminders, recognising information in received CVs to file it in a database recruiters can search. A tool that only flags discriminatory or non-inclusive wording in a job ad falls outside point 4(a).</p>\n<h3>AI recruitment tools: what we do</h3>\n<p>We start by looking at the applicant tracking tool the agency already uses, and if it covers the need, we tell you. Automation then links the tools: acknowledgements, scheduling and reminders, updating the candidate record, a first draft of the job ad reviewed by the consultant. For automatic CV screening, the answer is the one in the table above: not without the reinforced framework.</p>\n<h3>Current law already applies</h3>\n<p>According to the <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F39155?lang=en\" rel=\"noopener noreferrer\" target=\"_blank\">Choisir un candidat</a> page of Service-Public Entreprendre, recruitment support methods must be relevant to the aim pursued and brought to the attention of the candidate and, if there is one, the works council (Labour Code articles L1221-6 to L1221-9). Rejecting a candidate on discriminatory grounds is prohibited (article L1132-1). An agency that automates must therefore be able to tell the candidate which tool is involved and at which stage. The CNIL retention-period reference cited below covers recruitment.</p>\n"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-3",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Le cadre à respecter, avec les sources de la CNIL</h2>\n<h3>Informer les salariés et leurs représentants</h3>\n<p>Selon la <a href=\"https://www.cnil.fr/fr/les-regles-pour-la-gestion-du-personnel\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, l’employeur informe les instances représentatives du personnel avant d’utiliser des fichiers de gestion du personnel. Les salariés doivent connaître le responsable du fichier, l’objectif, la base légale, les destinataires, la durée de conservation et les conditions d’exercice de leurs droits. Un dispositif dont ils n’ont pas été informés ne peut collecter aucune information.</p>\n<h3>Limiter l’accès et tracer</h3>\n<p>Seules les personnes chargées de la gestion du personnel peuvent consulter les informations des salariés ; les supérieurs hiérarchiques accèdent à celles que leurs fonctions exigent. Les actions des personnes habilitées sont enregistrées. Une automatisation n’élargit donc pas le cercle des lecteurs, et elle laisse une trace.</p>\n<h3>Fixer les durées de conservation</h3>\n<p>Le 2 avril 2026, la CNIL a publié un <a href=\"https://www.cnil.fr/fr/referentiel-durees-conservation-donnees-rh\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de durées de conservation</a> pour la gestion du personnel : recrutement, gestion administrative, rémunérations, relations collectives de travail, accidents du travail, contentieux, alertes professionnelles, entre autres. Il relève du droit souple : le suivre n’est pas obligatoire, mais il donne des durées défendables.</p>\n<h3>Ne pas surveiller l’activité individuelle sans conditions</h3>\n<p>Pour être licite, un dispositif de <a href=\"https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees\" rel=\"noopener noreferrer\" target=\"_blank\">contrôle de l’activité du personnel</a> doit cumuler trois conditions : passer les tests de justification et de proportionnalité, être soumis aux instances représentatives du personnel selon les règles en vigueur, et être porté à la connaissance des salariés (CNIL, 9 juillet 2026). Nous ne surveillons pas l’activité individuelle sans cadre renforcé.</p>\n<h3>Aucune décision uniquement automatique</h3>\n<p>L’article 22 du RGPD (<a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">texte publié par la CNIL</a>) donne à la personne le droit de ne pas faire l’objet d’une décision fondée exclusivement sur un traitement automatisé, profilage compris, qui produit des effets juridiques la concernant ou l’affecte de manière significative. Il prévoit des exceptions ; pour celles du contrat et du consentement explicite, le responsable doit au moins garantir le droit d’obtenir une intervention humaine. Chez nous, chaque décision RH reste prise par une personne.</p>",
-      "html_en": "<h2>The framework to respect, with CNIL sources</h2>\n<h3>Inform employees and their representatives</h3>\n<p>The CNIL (French data protection authority) states that the employer must inform staff representative bodies before using personnel management files. Employees must know who is responsible for the file, the purpose, the legal basis, the recipients, the retention period and how to exercise their rights. No information may be collected by a system they have not been told about.</p>\n<h3>Limit access and keep a trace</h3>\n<p>According to the CNIL, only people in charge of personnel management may consult employees' information; line managers access what their duties require. The actions of authorised people must be logged. An automation must therefore not widen the circle of readers, and it must leave a trace.</p>\n<h3>Set retention periods</h3>\n<p>On 2 April 2026 the CNIL published a retention-period reference for personnel management: recruitment, administrative management, pay, collective labour relations, workplace accidents, disputes, whistleblowing, among others. It is soft law: following it is not mandatory.</p>\n<h3>No individual activity monitoring without conditions</h3>\n<p>To be lawful, a system monitoring staff activity must cumulatively pass the justification and proportionality tests, be submitted to staff representative bodies under the rules in force, and be made known to employees (CNIL, 9 July 2026). We do not set up individual activity monitoring without a reinforced framework.</p>\n<h3>No solely automated decision</h3>\n<p>Article 22 of the GDPR gives a person the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning them or similarly significantly affects them. It provides exceptions; for those of contract and explicit consent, the controller must at least guarantee the right to obtain human intervention. That is one reason every HR decision stays with a person.</p>\n<p>Sources, read on 16 October 2026: CNIL, <a href=\"https://www.cnil.fr/fr/les-regles-pour-la-gestion-du-personnel\" rel=\"noopener noreferrer\" target=\"_blank\">'Les règles pour la gestion du personnel'</a> (17 August 2023); CNIL, <a href=\"https://www.cnil.fr/fr/referentiel-durees-conservation-donnees-rh\" rel=\"noopener noreferrer\" target=\"_blank\">retention-period reference</a> (2 April 2026); CNIL, <a href=\"https://www.cnil.fr/fr/controle-de-lactivite-des-personnes-employees\" rel=\"noopener noreferrer\" target=\"_blank\">'Le contrôle de l'activité des personnes employées'</a> (9 July 2026); Regulation (EU) 2016/679, article 22, <a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">text published by the CNIL</a>. This summary is not legal advice.</p>"
+      "html_fr": "<h2 id=\"ce-que-l-ia-ne-decide-pas\">Ce que l'IA ne décide pas : embaucher, noter, sanctionner, licencier</h2>\n<p>L'AI Act, le règlement européen sur l'IA, range à haut risque les outils qui trient des candidatures, évaluent des salariés ou pèsent sur une promotion. Leurs obligations commencent le 2 décembre 2027 (<a href=\"https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne</a>, juillet 2026). Ce report ne vous dispense de rien : le Code du travail et le RGPD, qui protège les données personnelles, s'appliquent déjà.</p>\n<p>Le RGPD donne à chacun le droit de ne pas subir une décision prise par une machine seule, quand elle pèse sur sa vie (<a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">article 22</a>). Un refus d'embauche ou un licenciement en font partie, selon notre lecture.</p>\n<h3 id=\"ne-sort-pas\">Ce qui ne sort pas du service RH</h3>\n<p>Le numéro de sécurité sociale, les coordonnées bancaires, la pièce d'identité, un motif médical, un handicap, une sanction, le CV complet d'un candidat. Dans une consigne, écrivez « Salarié A ».</p>",
+      "html_en": "<h2 id=\"ce-que-l-ia-ne-decide-pas\">Ce que l'IA ne décide pas : embaucher, noter, sanctionner, licencier</h2>\n<p>L'AI Act, le règlement européen sur l'IA, range à haut risque les outils qui trient des candidatures, évaluent des salariés ou pèsent sur une promotion. Leurs obligations commencent le 2 décembre 2027 (<a href=\"https://digital-strategy.ec.europa.eu/en/news/ai-omnibus-enters-force\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne</a>, juillet 2026). Ce report ne vous dispense de rien : le Code du travail et le RGPD, qui protège les données personnelles, s'appliquent déjà.</p>\n<p>Le RGPD donne à chacun le droit de ne pas subir une décision prise par une machine seule, quand elle pèse sur sa vie (<a href=\"https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3\" rel=\"noopener noreferrer\" target=\"_blank\">article 22</a>). Un refus d'embauche ou un licenciement en font partie, selon notre lecture.</p>\n<h3 id=\"ne-sort-pas\">Ce qui ne sort pas du service RH</h3>\n<p>Le numéro de sécurité sociale, les coordonnées bancaires, la pièce d'identité, un motif médical, un handicap, une sanction, le CV complet d'un candidat. Dans une consigne, écrivez « Salarié A ».</p>"
     },
     {
       "type": "branded-callout",
@@ -533,11 +671,11 @@
       "bodyHtml": true,
       "kicker_fr": "§ Réalisations Waimia",
       "kicker_en": "§ Waimia work",
-      "h2_fr": "Aucun projet RH livré à ce jour : notre plan d’arrivée",
+      "h2_fr": "Aucun projet RH à montrer à ce jour : nous commençons donc petit",
       "h2_en": "No Waimia project on this function yet",
-      "body1_fr": "Les briques sont celles que nous utilisons ailleurs : un formulaire qui déclenche des tâches, des documents générés depuis un modèle, des rappels, une base de connaissance interrogeable.",
+      "body1_fr": "Les briques, elles, tournent chez d'autres clients. Chez Amploi, une demande reçue par le site se range seule dans HubSpot. Pour Les Carnets de Montpellier, un agent cherche dans les documents de l'auteur avant d'écrire.",
       "body1_en": "We have not delivered an HR project to date, and we prefer to say so. The building blocks needed are those we use elsewhere: a form that triggers tasks, documents generated from a template, reminders, a searchable knowledge base.",
-      "body2_fr": "<strong>1.</strong> Écrire le processus d’arrivée avec vous. <strong>2.</strong> Vérifier si votre SIRH le couvre déjà, et vous le dire. <strong>3.</strong> Automatiser l’arrivée et les rappels d’échéances avec <a href=\"/services/automatisation-n8n\">n8n</a> ou <a href=\"/services/automatisation-make\">Make</a>. <strong>4.</strong> Ajouter une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> pour les questions sur les règles internes. <strong>5.</strong> Collecter les éléments de paie. Le tri de candidats ne figure pas dans cette liste.",
+      "body2_fr": "Votre premier essai porte sur une arrivée réelle, avec votre ancienne liste posée à côté. Avant cela, nous ouvrons votre logiciel RH : s'il couvre déjà la tâche, nous vous le disons.",
       "body2_en": "What we would do, in this order: <strong>1.</strong> write the arrival process with you; <strong>2.</strong> check whether your HRIS already covers it, and tell you; <strong>3.</strong> automate arrivals and deadline reminders with <a href=\"/services/automatisation-n8n\">n8n</a> or <a href=\"/services/automatisation-make\">Make</a>; <strong>4.</strong> a <a href=\"/services/base-de-connaissance-ia\">knowledge base</a> for questions on internal rules; <strong>5.</strong> collecting payroll items. Candidate screening is not on this list. The figures below are not ours."
     },
     {
@@ -547,7 +685,7 @@
       "variant": "full",
       "kicker_fr": "§ Études de cas du marché",
       "kicker_en": "§ Market case studies",
-      "h2_fr": "Études de cas du marché : ressources humaines",
+      "h2_fr": "Études de cas du marché : des gains modestes, publiés avec leurs limites",
       "h2_en": "Market case studies: human resources",
       "intro_fr": "Quatre cas, dont trois entreprises françaises de 650 à 780 collaborateurs. Tous portent sur l’administratif, l’accueil des salariés ou les réponses aux questions internes ; aucun sur le tri de candidats. Les gains publiés sont modestes, quelques jours par an ou par mois, et c’est ce qui les rend crédibles.",
       "intro_en": "Four cases, including three French companies with 650 to 780 staff. All concern admin, onboarding or answering internal questions; none concerns candidate screening. The published gains are modest and honest for it: a few days a year or a month.",
@@ -558,168 +696,163 @@
       ]
     },
     {
-      "type": "author-byline",
+      "type": "editorial-table-block",
       "background": "paper",
-      "authorId": "simon-beros",
-      "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
-      "role_en": "Founder of Waimia · AI systems engineer",
-      "profileHref": "/equipe/simon-beros",
-      "publishedDate": "5 octobre 2026",
-      "updatedDate": "7 décembre 2026"
-    },
-    {
-      "type": "cta-final",
-      "background": "ink",
-      "h2_fr": "Quelle tâche RH répétez-vous le plus souvent ?",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Dix minutes avec la grille, et chaque tâche reçoit une priorité en heures par mois. Le résultat est immédiat et sans inscription ; l’envoi par e-mail reste facultatif.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Classer mes tâches",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper-2",
-      "kicker_fr": "§ Pour chiffrer avant de décider",
-      "kicker_en": "§ To size it before deciding",
-      "cards": [
-        {
-          "kicker_fr": "Outil gratuit",
-          "kicker_en": "Free tool",
-          "title_fr": "Grille des tâches à automatiser",
-          "title_en": "Task automation grid",
-          "lead_fr": "Classez vos tâches RH : à quelle fréquence, avec quelles règles, pour quel coût d’erreur.",
-          "lead_en": "Score each task on frequency, rule stability and cost of error.",
-          "href": "/ressources/outils/grille-taches-a-automatiser"
-        },
-        {
-          "kicker_fr": "Outil gratuit",
-          "kicker_en": "Free tool",
-          "title_fr": "Calculateur de ROI IA",
-          "title_en": "AI ROI calculator",
-          "lead_fr": "Vos heures et vos coûts : le calculateur montre ses hypothèses.",
-          "lead_en": "Enter your volumes and times: the calculation is shown, assumptions included.",
-          "href": "/ressources/outils/calculateur-roi-ia"
-        },
-        {
-          "kicker_fr": "Conformité",
-          "kicker_en": "Compliance",
-          "title_fr": "Conformité IA : RGPD et AI Act",
-          "title_en": "AI compliance: GDPR and AI Act",
-          "lead_fr": "Ce qui vous concerne en pratique, usage par usage.",
-          "lead_en": "What concerns you in practice, use by use.",
-          "href": "/conformite-ia"
-        }
-      ]
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Combien coûte une première tâche RH automatisée : dès {{prix.pilote}} € HT",
+      "heading_en": "Combien coûte une première tâche RH automatisée : dès {{prix.pilote}} € HT",
+      "caption_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis.",
+      "caption_en": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis.",
+      "columns_fr": [
+        "Ce que vous payez",
+        "Prix",
+        "Ce qui est compris"
+      ],
+      "columns_en": [
+        "Ce que vous payez",
+        "Prix",
+        "Ce qui est compris"
+      ],
+      "rows_fr": [
+        [
+          "L'audit",
+          "Gratuit",
+          "45 minutes en visio, puis vos tâches triées par écrit"
+        ],
+        [
+          "La première tâche, en service",
+          "Dès {{prix.pilote}} € HT, sur devis",
+          "La construction, l'essai sur un cas réel, la formation de la personne qui s'en sert"
+        ],
+        [
+          "Chaque mois, ensuite",
+          "Dès {{prix.maintenance.p1}} € HT",
+          "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris. Vous arrêtez quand vous voulez"
+        ],
+        [
+          "Le modèle d'IA, si la tâche en demande un",
+          "Au coût réel, sans marge",
+          "Rien à payer pour une règle fixe"
+        ]
+      ],
+      "rows_en": [
+        [
+          "L'audit",
+          "Gratuit",
+          "45 minutes en visio, puis vos tâches triées par écrit"
+        ],
+        [
+          "La première tâche, en service",
+          "Dès {{prix.pilote}} € HT, sur devis",
+          "La construction, l'essai sur un cas réel, la formation de la personne qui s'en sert"
+        ],
+        [
+          "Chaque mois, ensuite",
+          "Dès {{prix.maintenance.p1}} € HT",
+          "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris. Vous arrêtez quand vous voulez"
+        ],
+        [
+          "Le modèle d'IA, si la tâche en demande un",
+          "Au coût réel, sans marge",
+          "Rien à payer pour une règle fixe"
+        ]
+      ],
+      "variant": "editorial"
     },
     {
       "type": "faq-accordion",
       "background": "paper",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "IA et ressources humaines : vos questions",
-      "h2_en": "AI and human resources: your questions",
+      "h2_fr": "Logiciel RH, CV, lettres : vos questions",
+      "h2_en": "Logiciel RH, CV, lettres : vos questions",
       "items": [
         {
-          "q_fr": "Qu’est-ce que l’automatisation RH ?",
-          "a_fr": "C’est l’usage d’outils pour exécuter sans ressaisie les tâches administratives répétitives des ressources humaines : arrivées et départs, rappels d’échéances, collecte des éléments de paie, congés, réponses aux questions courantes. Elle prépare et transmet ; elle ne décide rien sur une personne. L’IA y ajoute la lecture de documents et les réponses en langage naturel, avec les garde-fous décrits plus haut.",
-          "q_en": "What is HR automation?",
-          "a_en": "It is the use of tools to run repetitive HR admin tasks without retyping: arrivals and departures, deadline reminders, collecting pay items, leave, answers to common questions. It prepares and passes on; it decides nothing about a person. AI adds document reading and natural-language answers, with the safeguards described on this page."
+          "q_fr": "Faut-il un logiciel RH avant d'automatiser ?",
+          "q_en": "Faut-il un logiciel RH avant d'automatiser ?",
+          "a_fr": "Oui, si les congés et les dossiers vivent encore dans des tableurs. Un SIRH, le logiciel des ressources humaines, règle le gros du travail et s'achète au mois : Lucca, PayFit ou un autre. L'automatisation vient après, pour ce qui se recopie encore entre deux outils.",
+          "a_en": "Oui, si les congés et les dossiers vivent encore dans des tableurs. Un SIRH, le logiciel des ressources humaines, règle le gros du travail et s'achète au mois : Lucca, PayFit ou un autre. L'automatisation vient après, pour ce qui se recopie encore entre deux outils."
         },
         {
-          "q_fr": "Peut-on utiliser l'IA pour trier des CV ?",
-          "a_fr": "Ce n’est pas interdit, mais la Commission européenne classe cet usage à haut risque et cite en exemple les logiciels de tri de CV pour le recrutement. Les obligations propres à ces systèmes s’appliquent à partir du 2 décembre 2027. Nous ne mettons pas en place de tri automatisé de candidats sans le cadre renforcé décrit plus haut.",
-          "q_en": "Can AI be used to screen CVs?",
-          "a_en": "It is not banned, but the European Commission classes this use as high-risk: it gives CV-sorting software for recruitment as an example. The obligations specific to these systems apply from 2 December 2027 (Commission page updated on 3 August 2026, read on 5 October and rechecked on 16 October 2026). Waimia does not set up automated candidate screening without a reinforced framework, described on this page."
+          "q_fr": "Peut-on trier des CV avec l'IA ?",
+          "q_en": "Peut-on trier des CV avec l'IA ?",
+          "a_fr": "Ce n'est pas interdit, c'est un usage à haut risque. Nous ne l'installons pas sans un cadre de conformité écrit d'abord. Accuser réception, proposer un créneau, relancer : cela, oui. La page <a href=\"/secteurs/rh-recrutement\">IA recrutement</a> donne la frontière, tâche par tâche.",
+          "a_en": "Ce n'est pas interdit, c'est un usage à haut risque. Nous ne l'installons pas sans un cadre de conformité écrit d'abord. Accuser réception, proposer un créneau, relancer : cela, oui. La page <a href=\"/secteurs/rh-recrutement\">IA recrutement</a> donne la frontière, tâche par tâche."
         },
         {
-          "q_fr": "Quels outils d’IA pour le recrutement dans un cabinet ?",
-          "a_fr": "Pour la logistique : accusés de réception, planification des entretiens et rappels, rangement des CV dans une base consultable, premier jet d’offre relu par un consultant. La Commission européenne classe les trois premières tâches dans l’exception de l’article 6, paragraphe 3 de l’AI Act. Un outil qui produit une liste restreinte ou classe des candidats est à haut risque (annexe III, point 4 a) : nous ne le mettons pas en place sans le cadre renforcé décrit plus haut.",
-          "q_en": "Which AI tools for recruitment in an agency?",
-          "a_en": "For logistics: acknowledgements, interview scheduling and reminders, filing CVs in a searchable database, a first draft of the job ad reviewed by a consultant. The European Commission places the first three tasks in the exception of Article 6(3) of the AI Act. A tool that produces a shortlist or ranks candidates is high-risk (Annex III, point 4(a)): we do not set it up without the reinforced framework described above."
+          "q_fr": "Sous 50 salariés, que reste-t-il à faire ?",
+          "q_en": "Sous 50 salariés, que reste-t-il à faire ?",
+          "a_fr": "Informer chaque salarié de la méthode d'évaluation, garder des critères précis, fournir un outil d'entreprise et inscrire le traitement au registre RGPD. La consultation du CSE sur un nouvel outil commence, elle, à 50 salariés.",
+          "a_en": "Informer chaque salarié de la méthode d'évaluation, garder des critères précis, fournir un outil d'entreprise et inscrire le traitement au registre RGPD. La consultation du CSE sur un nouvel outil commence, elle, à 50 salariés."
         },
         {
-          "q_fr": "Claude, ChatGPT ou Mistral pour rédiger des documents RH ?",
-          "a_fr": "Les trois conviennent pour un premier jet : offre d’emploi, trame d’entretien, note de service, plan d’intégration. La différence tient aux données et à l’administration du compte : une offre d’équipe plutôt qu’un compte individuel, aucune donnée nominative, et une relecture par une personne avant tout envoi. Pour un document qui engage l’entreprise (avertissement, licenciement), partez d’un modèle vérifié et faites-le relire par un professionnel du droit du travail.",
-          "q_en": "Claude, ChatGPT or Mistral to draft HR documents?",
-          "a_en": "All three work for a first draft: job ad, appraisal outline, staff notice, onboarding plan. The difference lies in the data and in how the account is administered: a team plan rather than an individual account, no personal data, and a review by a person before anything goes out. For a document that commits the company (warning, dismissal), start from a verified template and have an employment law professional review it."
+          "q_fr": "L'IA peut-elle écrire un avertissement ou une lettre de licenciement ?",
+          "q_en": "L'IA peut-elle écrire un avertissement ou une lettre de licenciement ?",
+          "a_fr": "Pas seule. L'éditeur juridique <a href=\"https://www.editions-tissot.fr/guide/chatgpt-document-rh\" rel=\"noopener noreferrer\" target=\"_blank\">Éditions Tissot</a> cite une réponse de ChatGPT appuyée sur un article de loi qui n'existe pas. Partez d'un modèle vérifié et faites relire par un juriste en droit du travail. Pour une offre d'emploi ou une note de service, un premier jet relu suffit.",
+          "a_en": "Pas seule. L'éditeur juridique <a href=\"https://www.editions-tissot.fr/guide/chatgpt-document-rh\" rel=\"noopener noreferrer\" target=\"_blank\">Éditions Tissot</a> cite une réponse de ChatGPT appuyée sur un article de loi qui n'existe pas. Partez d'un modèle vérifié et faites relire par un juriste en droit du travail. Pour une offre d'emploi ou une note de service, un premier jet relu suffit."
         },
         {
-          "q_fr": "Que peut-on automatiser en RH sans risque particulier ?",
-          "a_fr": "L’administratif qui ne décide rien sur une personne : préparer l’arrivée d’un salarié (comptes, matériel, documents à signer), rappeler les échéances (fin de période d’essai, visites médicales, formations obligatoires), collecter les éléments variables de paie, répondre aux questions sur les règles internes à partir des documents de l’entreprise. Ces tâches reviennent souvent, et leurs règles bougent peu.",
-          "q_en": "What can be automated in HR without particular risk?",
-          "a_en": "Admin work that decides nothing about a person: preparing a new hire's arrival (accounts, equipment, documents to sign), reminding deadlines (end of probation, medical visits, mandatory training), collecting variable pay items, answering questions about internal rules from company documents. These are frequent tasks with stable rules."
+          "q_fr": "Qui peut lire les échanges dans un compte d'équipe ?",
+          "q_en": "Qui peut lire les échanges dans un compte d'équipe ?",
+          "a_fr": "Son propriétaire, au moins. Chez Claude, il peut demander un export des conversations (<a href=\"https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, octobre 2026). Décidez donc qui tient ce compte avant d'y faire entrer les RH.",
+          "a_en": "Son propriétaire, au moins. Chez Claude, il peut demander un export des conversations (<a href=\"https://support.claude.com/en/articles/9265372-who-owns-and-manages-the-data-of-my-team\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, octobre 2026). Décidez donc qui tient ce compte avant d'y faire entrer les RH."
+        }
+      ]
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "5 octobre 2026",
+      "updatedDate": "25 décembre 2026"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "Pour aller plus loin",
+      "kicker_en": "Pour aller plus loin",
+      "cards": [
+        {
+          "kicker_fr": "Outil gratuit",
+          "kicker_en": "Outil gratuit",
+          "title_fr": "Grille des tâches à automatiser",
+          "title_en": "Grille des tâches à automatiser",
+          "lead_fr": "Fréquence, règles, coût d'une erreur : dix minutes pour classer vos tâches RH.",
+          "lead_en": "Fréquence, règles, coût d'une erreur : dix minutes pour classer vos tâches RH.",
+          "href": "/ressources/outils/grille-taches-a-automatiser"
         },
         {
-          "q_fr": "Que faut-il déclarer à l’embauche, et peut-on l’automatiser ?",
-          "a_fr": "La déclaration préalable à l’embauche (DPAE) est obligatoire pour chaque salarié recruté. L’Urssaf indique qu’elle s’adresse avant la prise de fonction ou le début de la période d’essai, au plus tôt dans les 8 jours précédant l’embauche. On peut préparer les champs et rappeler l’échéance ; une personne valide et dépose.",
-          "q_en": "What must be declared at hiring, and can it be automated?",
-          "a_en": "The pre-hire declaration (DPAE) is compulsory for every employee recruited. The Urssaf states it is sent before the start of work or of the probation period, at the earliest within the 8 days before the hire (page updated on 15 July 2026, read on 16 October 2026). The fields can be prepared and the deadline reminded; a person approves and files."
-        },
-        {
-          "q_fr": "Un assistant IA peut-il répondre aux questions des salariés ?",
-          "a_fr": "Oui, sur les règles générales (congés, mutuelle, notes de frais, télétravail), à partir de vos documents à jour et en citant sa source. Sur une situation individuelle (un arrêt, un litige, une rémunération), il transmet à une personne des RH. Et les salariés savent qu’ils interrogent un système automatisé.",
-          "q_en": "Can an AI assistant answer employees’ questions?",
-          "a_en": "Yes, on general rules: leave, health cover, expenses, remote work, from your up-to-date documents and citing its source. It must not answer on an individual situation (sick leave, a dispute, pay): it then hands over to the HR person. And employees know they are querying an automated system."
-        },
-        {
-          "q_fr": "Faut-il consulter le CSE avant de déployer un outil d'IA en RH ?",
-          "a_fr": "Un outil qui modifie les conditions de travail ou contrôle l’activité des salariés relève, en France, du dialogue avec les représentants du personnel. Pour un contrôle d’activité, la CNIL rappelle trois conditions cumulatives, dont la soumission aux instances représentatives. Posez la question à votre conseil en droit social avant le pilote ; nous lui fournissons la description technique.",
-          "q_en": "Must the works council be consulted before deploying an HR AI tool?",
-          "a_en": "Introducing a tool that changes working conditions or monitors employees' activity falls, in France, under dialogue with staff representatives. For activity monitoring, the CNIL recalls three cumulative conditions, including submission to the staff representative bodies (page of 9 July 2026, read on 16 October 2026). We are not lawyers: put the question to your employment law adviser before the pilot; we provide the technical description."
-        },
-        {
-          "q_fr": "L'IA peut-elle évaluer la performance d'un salarié ?",
-          "a_fr": "Nous ne le faisons pas. La gestion des travailleurs figure parmi les usages à haut risque listés par la Commission européenne, et la reconnaissance des émotions sur le lieu de travail fait partie des pratiques interdites, en vigueur depuis février 2025. On peut en revanche automatiser la logistique des entretiens : convocations, trames, relances, compte rendu rédigé par le manager.",
-          "q_en": "Can AI assess an employee’s performance?",
-          "a_en": "We do not do it. Management of workers is among the high-risk uses listed by the European Commission, and emotion recognition in the workplace is among the prohibited practices, effective since February 2025 according to the same page. What can be automated is the logistics of reviews: invitations, templates, reminders, with the write-up done by the manager."
-        },
-        {
-          "q_fr": "Une décision RH peut-elle être prise par un automate ?",
-          "a_fr": "Le RGPD (article 22) donne à chacun le droit de ne pas faire l’objet d’une décision fondée exclusivement sur un traitement automatisé qui produit des effets juridiques ou l’affecte de manière significative. Pour les exceptions du contrat et du consentement explicite, le responsable garantit au moins le droit d’obtenir une intervention humaine. Chez nous, les automatisations préparent et transmettent ; une personne décide.",
-          "q_en": "Can an HR decision be made by an automated system?",
-          "a_en": "The GDPR (article 22) gives everyone the right not to be subject to a decision based solely on automated processing that produces legal effects or similarly significantly affects them. For the contract and explicit-consent exceptions, the controller must at least guarantee the right to obtain human intervention. At Waimia, no decision about a person is made by an automated system: automations prepare and pass on."
-        },
-        {
-          "q_fr": "Quelles données de salariés peut-on envoyer à un modèle d’IA ?",
-          "a_fr": "Le moins possible : ce qui est nécessaire à la tâche, sans données de santé ni situation familiale. La CNIL rappelle que seules les personnes chargées de la gestion du personnel peuvent consulter les informations des salariés, et un outil automatisé n’élargit pas ce cercle. Avant tout envoi, nous contrôlons ce que l’éditeur du modèle conserve, réutilise et où il traite les données ; le traitement est inscrit au registre.",
-          "q_en": "Which employee data can be sent to an AI model?",
-          "a_en": "As little as possible: what the task needs, with no health data or family situation. The CNIL recalls that only people in charge of personnel management may consult employees' information: an automated tool must not widen that circle. The model vendor's terms are checked (retention, reuse, processing location) and the processing is entered in the register."
-        },
-        {
-          "q_fr": "SIRH ou automatisation sur mesure ?",
-          "a_fr": "Si vous gérez encore congés et dossiers dans des tableurs, un SIRH du marché est la première étape, et les cas du marché plus haut le montrent. L’automatisation sur mesure vient ensuite : relier le SIRH à la paie, à l’informatique et aux outils métier, ou bâtir un assistant qui répond depuis vos documents.",
-          "q_en": "HRIS or custom automation?",
-          "a_en": "If you still manage leave and files in spreadsheets, a market HRIS is the first step, and the published cases above show it. Custom automation comes next, to link the HRIS to payroll, IT and business tools, or for an assistant that answers from your documents."
+          "kicker_fr": "Conformité",
+          "kicker_en": "Conformité",
+          "title_fr": "Conformité IA : RGPD et AI Act",
+          "title_en": "Conformité IA : RGPD et AI Act",
+          "lead_fr": "Registre, information des salariés, consignes : ce que vous devez tenir à jour.",
+          "lead_en": "Registre, information des salariés, consignes : ce que vous devez tenir à jour.",
+          "href": "/conformite-ia"
         }
       ]
     },
     {
       "type": "footer-cta-band",
       "background": "ink",
-      "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
-      "kicker_en": "§ Free AI audit",
-      "h2_fr": "Que se passe-t-il entre la signature et le premier jour ?",
-      "h2_en": "What happens between signature and day one?",
-      "subtitle_fr": "En 45 minutes, nous déroulons l’arrivée d’un salarié chez vous et nous marquons ce qui peut partir en automatique, hors de toute décision sur une personne.",
-      "subtitle_en": "In 45 minutes, we walk through a new hire's arrival at your company and spot what can be automated without touching any decision about a person.",
+      "h2_fr": "Déroulons une arrivée, de la signature au premier jour",
+      "h2_en": "Déroulons une arrivée, de la signature au premier jour",
+      "subtitle_fr": "Qui fait quoi, dans quel outil, et ce qui s'oublie. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
+      "subtitle_en": "Qui fait quoi, dans quel outil, et ce qui s'oublie. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",
-          "label_en": "Book the free audit",
+          "label_en": "Réserver l'audit gratuit",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
-          "variant": "primary"
+          "variant": "accent"
         },
         {
-          "label_fr": "Conformité IA",
-          "label_en": "AI compliance",
-          "href": "/conformite-ia",
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "Comment se passe l'audit",
+          "href": "/audit-ia-pme",
           "variant": "ghost"
         }
       ]

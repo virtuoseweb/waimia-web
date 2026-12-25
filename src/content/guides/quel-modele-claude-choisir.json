@@ -7,7 +7,7 @@
   "description_en": "Claude Opus 5.6, Sonnet 5.6, Haiku 5.5 or Fable 5.2: which model for your SMB, at what price per million tokens, on which plan?",
   "slug": "quel-modele-claude-choisir",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
@@ -247,7 +247,7 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
@@ -487,7 +487,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Combien coûtent Opus, Sonnet et Haiku par million de jetons ?</h2>\n<p>Un jeton est un morceau de texte, souvent un mot ou un fragment de mot. Un million de jetons représente environ 555 000 mots sur le découpage actuel d'Anthropic. L'API facture séparément ce que vous envoyez (l'entrée) et ce que Claude écrit (la sortie), et la sortie coûte cinq fois l'entrée sur les quatre modèles.</p>\n<p>Les écarts sont grands : Sonnet 5.6 coûte 20 fois Haiku 5.5, en entrée comme en sortie, Opus 5.6 deux fois Sonnet, Fable 5.2 80 fois Haiku (calculs à partir des tarifs d'Anthropic).</p>\n<p>Deux remises existent. Le traitement par lots (Batch) retire 50 % sur l'entrée et la sortie, pour les travaux qui n'ont pas besoin de réponse immédiate. La relecture d'un contexte déjà mis en cache coûte 10 % du prix d'entrée de base, 5 % sur Opus 5.6 et Sonnet 5.6, 2,5 % sur Fable 5.2, d'après la page de <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarification d'Anthropic</a>.</p>\n<p>Même travail, quatre modèles : classer 1 000 e-mails. Pour un tri pur, sans texte à rédiger, comparez aussi un modèle de décision : <a href=\"/blog/gemini-decision-2-automatisation\">Gemini Decision 2 face à Haiku 5.5</a>. Pour lire des factures fournisseurs, voyez <a href=\"/secteurs/comptabilite\">Claude pour la finance d'une PME</a>.</p>",
+      "html_fr": "<h2>Combien coûtent Opus, Sonnet et Haiku par million de jetons ?</h2>\n<p>Un jeton est un morceau de texte, souvent un mot ou un fragment de mot. Un million de jetons représente environ 555 000 mots sur le découpage actuel d'Anthropic. L'API facture séparément ce que vous envoyez (l'entrée) et ce que Claude écrit (la sortie), et la sortie coûte cinq fois l'entrée sur les quatre modèles.</p>\n<p>Les écarts sont grands : Sonnet 5.6 coûte 20 fois Haiku 5.5, en entrée comme en sortie, Opus 5.6 deux fois Sonnet, Fable 5.2 80 fois Haiku (calculs à partir des tarifs d'Anthropic).</p>\n<p>Deux remises existent. Le traitement par lots (Batch) retire 50 % sur l'entrée et la sortie, pour les travaux qui n'ont pas besoin de réponse immédiate. La relecture d'un contexte déjà mis en cache coûte 10 % du prix d'entrée de base, 5 % sur Opus 5.6 et Sonnet 5.6, 2,5 % sur Fable 5.2, d'après la page de <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarification d'Anthropic</a>.</p>\n<p>Même travail, quatre modèles : classer 1 000 e-mails. Pour un tri pur, sans texte à rédiger, comparez aussi un modèle de décision : <a href=\"/blog/gemini-decision-2-automatisation\">Gemini Decision 2 face à Haiku 5.5</a>. Pour lire des factures, voyez <a href=\"/secteurs/comptabilite\">ce qu'un cabinet comptable délègue à l'IA</a>.</p>",
       "html_en": "<h2>How much do Opus, Sonnet and Haiku cost per million tokens?</h2>\n<p>A token is a piece of text, often a word or part of a word. One million tokens is about 555,000 words on Anthropic's current tokenizer. The API bills what you send (input) and what Claude writes (output) separately, and output costs five times input on all four models.</p>\n<p>The gaps are wide. Sonnet 5.6 costs 20 times Haiku 5.5, on input and output alike. Opus 5.6 costs twice Sonnet. Fable 5.2 costs 80 times Haiku. These are Waimia's calculations from Anthropic's prices.</p>\n<p>Two discounts exist. Batch processing takes 50% off input and output, for jobs that do not need an immediate answer. Re-reading an already cached context costs 10% of the base input price, 5% on Opus 5.6 and Sonnet 5.6, 2.5% on Fable 5.2. See <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's pricing page</a>.</p>\n<p>The next table applies those prices to the same job: classifying 1,000 emails. For reading supplier invoices, see <a href=\"/secteurs/comptabilite\">Claude for an SMB's finance function</a>.</p>"
     },
     {

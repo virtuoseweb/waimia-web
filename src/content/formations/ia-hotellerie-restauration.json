@@ -7,7 +7,7 @@
   "description_en": "AI training for restaurants and hotels, in-company: guest replies, reviews, job sheets, allergens. On your documents, via Akigora (Qualiopi).",
   "slug": "ia-hotellerie-restauration",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "tags": [
     "formation-ia-restaurant",
     "formation-ia-hotellerie",
@@ -123,11 +123,11 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "À qui s'adresse la formation IA pour l'hôtellerie et la restauration ?",
+      "question_fr": "À quoi sert une formation IA dans un restaurant ou un hôtel ?",
       "question_en": "Who is the AI training for hotels and restaurants for?",
-      "term_fr": "Public",
+      "term_fr": "Réponse courte",
       "term_en": "Audience",
-      "answer_fr": "Aux gérants et directeurs de restaurant ou d'hôtel, aux responsables de salle, de réception et de réservation, et aux équipes administratives qui écrivent, classent et répondent toute la journée. Aucun prérequis technique. La cuisine en plein service n'est pas visée : la session se tient hors service, chez vous ou à distance.",
+      "answer_fr": "Dans un restaurant ou un hôtel, une formation IA sert à répondre aux clients en plusieurs langues, à traiter les avis, à écrire une fiche de poste ou une procédure. Les allergènes restent l'affaire d'une personne. Waimia la donne hors service, sur vos documents : {{prix.formation.f1}} € HT la session de {{prix.formation.f1.heures}} heures, via Akigora, certifié Qualiopi.",
       "answer_en": "Owners and managers of restaurants or hotels, floor, front-desk and reservation leads, and the admin teams who write, file and reply all day. No technical prerequisite. The kitchen during live service is not the target: the session takes place outside service hours, at your venue or remotely."
     },
     {
@@ -229,7 +229,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Ce que l'IA fait pour un restaurant ou un hôtel, et ce qu'elle ne fait pas</h2>\n<p>Les tâches qui se prêtent à l'IA sont celles où l'on écrit beaucoup et où une personne relit : répondre à une demande en deux ou trois langues, résumer un avis, mettre une procédure au propre. Les tâches qui s'y prêtent mal sont celles où une erreur coûte cher et ne se voit pas : les allergènes, les prix, les disponibilités. Un modèle peut se tromper sur une chambre libre comme sur un plat sans gluten, avec la même assurance.</p>\n<p>La formation ne couvre ni le site web, ni les réseaux sociaux, ni la publicité. Elle porte sur le travail interne de l'établissement. Si vos tâches répétitives dépassent l'écriture (relances, exports, fiches à recopier d'un outil à l'autre), la <a href=\"/formations/automatisation\">formation automatisation</a> prend la suite. Et si vous utilisez déjà un assistant au quotidien, la <a href=\"/formations/chatgpt\">formation ChatGPT</a> et la <a href=\"/formations/claude\">formation Claude</a> vont plus loin sur l'outil.</p>",
+      "html_fr": "<h2>Ce que l'IA fait pour un restaurant ou un hôtel, et ce qu'elle ne fait pas</h2>\n<p>Les tâches qui se prêtent à l'IA sont celles où l'on écrit beaucoup et où une personne relit : répondre à une demande en deux ou trois langues, résumer un avis, mettre une procédure au propre. Les tâches qui s'y prêtent mal sont celles où une erreur coûte cher et ne se voit pas : les allergènes, les prix, les disponibilités. Un modèle peut se tromper sur une chambre libre comme sur un plat sans gluten, avec la même assurance.</p>\n<p>La formation ne couvre ni le site web, ni les réseaux sociaux, ni la publicité. Elle porte sur le travail interne de l'établissement. Le téléphone qui sonne en plein service ne se règle pas non plus en formation : pour la <a href=\"/services/agent-vocal-ia\">réservation par téléphone</a>, regardez plutôt un agent vocal. Si vos tâches répétitives dépassent l'écriture (relances, exports, fiches à recopier d'un outil à l'autre), la <a href=\"/formations/automatisation\">formation automatisation</a> prend la suite. Et si vous utilisez déjà un assistant au quotidien, la <a href=\"/formations/chatgpt\">formation ChatGPT</a> et la <a href=\"/formations/claude\">formation Claude</a> vont plus loin sur l'outil.</p>",
       "html_en": "<h2>What AI does for a restaurant or a hotel, and what it does not</h2>\n<p>The tasks that suit AI are those where you write a lot and a person reviews: answering a request in two or three languages, summarising a review, tidying up a procedure. The tasks that suit it badly are those where a mistake is costly and goes unseen: allergens, prices, availability. A model can be wrong about a free room as about a gluten-free dish, with the same confidence.</p>\n<p>The training covers neither the website, nor social media, nor advertising. It is about the venue's internal work. If your repetitive tasks go beyond writing (follow-ups, exports, sheets copied from one tool to another), the <a href=\"/formations/automatisation\">automation training</a> picks up from there. And if you already use an assistant daily, the <a href=\"/formations/chatgpt\">ChatGPT training</a> and the <a href=\"/formations/claude\">Claude training</a> go further on the tool.</p>"
     },
     {
@@ -273,7 +273,7 @@
         ],
         [
           "Formateur",
-          "Simon Beros, fondateur de Waimia. Il déploie des assistants et des automatisations chez des PME, et forme sur ce qu'il utilise en mission."
+          "Simon Beros, ingénieur en systèmes IA. Il déploie des assistants et des automatisations chez des PME, et forme sur ce qu'il utilise en mission."
         ],
         [
           "Organisme",

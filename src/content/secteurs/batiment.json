@@ -1,6 +1,6 @@
 {
   "title_fr": "IA pour artisans du bâtiment et du BTP : devis, relances, tri des demandes",
-  "seoTitle_fr": "IA artisan bâtiment et BTP : devis, relances, tri",
+  "seoTitle_fr": "IA BTP et artisans : devis, relances, suivi des demandes",
   "title_en": "AI for tradespeople and small construction firms: quotes, follow-ups, request sorting",
   "description_fr": "IA pour artisans du bâtiment et du BTP : tri des demandes, devis préparés, relances et avis clients. Vous validez les prix. Audit gratuit de 45 minutes.",
   "description_en": "AI for construction tradespeople and small firms: request sorting, prepared quotes, follow-ups and client reviews. You approve the prices. Free 45-minute audit.",
@@ -15,19 +15,15 @@
   "pains_fr": [
     {
       "title": "Le devis part trop tard",
-      "body": "Le client a demandé trois devis, et l'un d'eux arrive pendant qu'il y pense encore. Le vôtre part le dimanche soir, quand il part, entre une facture et le planning de la semaine."
+      "body": "Appel, photos, métré, devis : les trois premiers sont faits. Le dernier attendra dimanche soir."
     },
     {
-      "title": "Des appels manqués que personne ne rappelle",
-      "body": "Vous êtes sur un toit, les mains prises, le téléphone sonne dans la camionnette. Le message vocal attend, puis disparaît sous les suivants. Un chantier de plus que vous ne verrez jamais passer."
+      "title": "Des messages écoutés trop tard",
+      "body": "Un message vocal tombe : « Ça goutte dans la chambre, c'est urgent. » Vous l'écoutez à midi, dans la camionnette. Entre-temps, le client a appelé un autre couvreur."
     },
     {
-      "title": "Des devis envoyés, jamais relancés",
-      "body": "Un devis sans relance finit chez le concurrent qui a rappelé. Rappeler au troisième jour, puis au dixième : facile à dire, mais à 18 h, après le chantier, personne ne le fait."
-    },
-    {
-      "title": "Des chantiers réussis que personne ne voit",
-      "body": "Le travail est bon, les clients sont contents, et personne ne le sait au-delà de leur rue. Le prochain prospect tape votre nom sur Google, tombe sur trois lignes et appelle quelqu'un d'autre."
+      "title": "Une retenue de garantie oubliée",
+      "body": "Le client garde encore une part du prix, pour les réserves. Personne n'a noté le jour où vous pouvez la réclamer."
     }
   ],
   "pains_en": [
@@ -73,44 +69,28 @@
   },
   "faq_fr": [
     {
-      "q": "L'IA peut-elle faire mes devis à ma place ?",
-      "a": "Elle prépare, vous décidez. L'IA remplit le devis depuis votre grille de prix et la description de la demande ; vous relisez avant d'envoyer. Aucun prix hors grille : une ligne qu'elle ne sait pas chiffrer reste vide."
-    },
-    {
-      "q": "Combien coûte l'IA pour les devis et les relances d'un artisan ?",
-      "a": "L'audit est gratuit. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour les évolutions après la livraison. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, livre d'abord un prototype testé sur vos demandes et vos devis."
-    },
-    {
-      "q": "Faut-il changer de logiciel de devis ?",
-      "a": "Non. On part de votre outil actuel, logiciel de devis ou simple tableur, et on s'y branche quand il le permet. Si l'outil bloque vraiment, on vous le dit avant de commencer."
-    },
-    {
-      "q": "Mon logiciel du bâtiment propose déjà de l'IA : ai-je besoin d'autre chose ?",
-      "a": "Peut-être pas. Si votre logiciel prépare déjà le devis, gardez-le. Nous travaillons ce qu'il ne relie pas : les demandes qui arrivent par courriel, par formulaire ou par téléphone, la relance entre deux outils, la demande d'avis. L'audit dit si votre logiciel suffit."
-    },
-    {
-      "q": "Que devient la liste de mes clients ?",
-      "a": "Ce sont des données personnelles. Avant tout branchement, nous notons ce que l'IA lit, où le résultat part et ce qui est conservé, puis nous limitons l'accès à ce que la tâche exige."
-    },
-    {
-      "q": "Et si je n'ai pas de site ?",
-      "a": "On peut commencer sans : les demandes arrivent aussi par courriel et par téléphone. Si l'absence de site vous coûte des chantiers, l'audit le montre et nous pouvons en construire un."
-    },
-    {
-      "q": "Quelle IA pour un artisan du bâtiment ?",
-      "a": "Claude, ChatGPT et Mistral Vibe mettent tous les trois en forme des notes de chantier en devis, compte-rendu ou relance. Seul, le critère qui départage est la dictée sur téléphone, puis le prix ; à plusieurs, une offre d'équipe. Aucun des trois ne fixe vos prix."
-    },
-    {
       "q": "ChatGPT peut-il faire un devis de travaux ?",
-      "a": "Il peut ranger vos notes de visite en postes avec unités et quantités, pas fixer vos prix, qu'il ne connaît pas. Les mentions obligatoires du devis, dont l'assurance professionnelle quand elle est obligatoire, viennent de votre modèle ou de votre logiciel de devis. Relisez chaque quantité avant l'envoi."
+      "a": "Il range vos notes de visite en postes, avec les unités et les quantités que vous avez citées. Vos prix, il ne les connaît pas : ceux qu'il propose viennent d'ailleurs. Les mentions obligatoires se prennent dans votre modèle de devis, dont la DGCCRF (la répression des fraudes) donne la liste pour le dépannage, la réparation et l'entretien."
     },
     {
-      "q": "Peut-on dicter un compte-rendu de chantier à l'IA ?",
-      "a": "Oui. Claude documente la dictée sur iOS et Android, avec le français en bêta, sur toutes ses offres ; ChatGPT documente un mode vocal ; Mistral décrit un mode vocal qui transcrit un enregistrement audio. Testez sur votre vocabulaire de métier avant de payer."
+      "q": "Faut-il un CRM quand on est artisan ?",
+      "a": "Seul, non. Un CRM est le fichier qui suit chaque client, de l'appel à la signature. Une liste des demandes, relue chaque matin, fait le même travail. Il devient utile dans une entreprise du BTP où deux personnes rappellent les mêmes clients."
     },
     {
-      "q": "Faut-il mettre le nom et l'adresse du client dans ChatGPT ?",
-      "a": "Non. La CNIL recommande d'éviter autant que possible les données personnelles dans un outil d'IA générative. Écrivez « client à Auch, salle de bains » et ajoutez le nom et l'adresse vous-même dans le devis."
+      "q": "Peut-on dicter un compte rendu de chantier ?",
+      "a": "Oui, en quittant le chantier plutôt que le soir. Essayez la dictée sur vos mots à vous, BA13, ragréage, mètre linéaire : c'est là qu'elle se trompe. Et relisez avant que le client reçoive le texte."
+    },
+    {
+      "q": "Le client saura-t-il qu'il parle à une IA ?",
+      "a": "Oui. L'agent vocal l'annonce en décrochant, comme le règlement européen sur l'IA le demande depuis le 2 août 2026. Il prend le message ; c'est vous qui rappelez."
+    },
+    {
+      "q": "Que deviennent les coordonnées de mes clients ?",
+      "a": "Avant de brancher, nous écrivons ce que l'outil lit, ce qu'il garde et pendant combien de temps. Il ne lit que ce que la tâche demande. Pour une relance : un nom, un devis, une date d'envoi."
+    },
+    {
+      "q": "Et pour répondre à un appel d'offres ?",
+      "a": "L'IA lit le dossier, relève les pièces à fournir et les clauses à risque. Elle ne dit pas si votre solution respecte une norme. La méthode est dans IA et réponse aux appels d'offres."
     }
   ],
   "faq_en": [
@@ -155,174 +135,472 @@
       "a": "No. The CNIL recommends avoiding personal data in a generative AI tool as far as possible. Write a town and room type, such as \"client in Auch, bathroom\", and add the name and address yourself in the quote."
     }
   ],
-  "body_sections": [
+  "updatedAt": "2026-12-25",
+  "sections": [
     {
-      "type": "editorial-prose",
+      "type": "hero-sector",
       "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Ce que l'IA prend en charge dans une entreprise du bâtiment</h2>\n<p>Vous êtes sur un toit, le téléphone sonne dans la camionnette, le message vocal disparaît sous les suivants ; le soir, le devis attend entre une facture et le planning. L'IA dans le BTP, pour un artisan ou une TPE, prend en charge tout ce qui entoure le chantier sans en faire partie : lire les demandes, les trier, préparer le devis, relancer, réclamer l'avis. La visite, le métré, le prix et le bouton « envoyer » restent à vous.</p>\n<p>La Direction générale des Entreprises a publié le 9 octobre 2026 un guide pour les artisans qui retient des usages voisins : devis et factures, relances, tri des courriels, planification, stocks.</p>",
-      "html_en": "<h2>What AI takes on in a construction business</h2>\n<p>You are on a roof, the phone rings in the van, the voicemail disappears under the next ones; in the evening the quote waits between an invoice and the schedule. AI in construction, for a tradesperson or a small firm, takes on everything around the job without being part of it: reading requests, sorting them, preparing the quote, following up, asking for the review. The visit, the measurement, the price and the \"send\" button stay with you.</p>\n<p>The French Directorate-General for Enterprise published on 9 October 2026 a guide for tradespeople that covers neighbouring uses: quotes and invoices, follow-ups, email sorting, scheduling, stock.</p>"
+      "hero_variant": "editorial",
+      "dept_fr": "Métier",
+      "dept_en": "Métier",
+      "h1_fr": "IA pour artisans du bâtiment et du BTP : devis, relances, tri des demandes",
+      "h1_en": "IA pour artisans du bâtiment et du BTP : devis, relances, tri des demandes",
+      "lead_fr": "Vous êtes sur un toit, le téléphone sonne dans la camionnette. Le soir, il reste un devis à finir et trois messages à rappeler. Nous construisons l'outil qui trie la demande, prépare le devis et le relance. Le prix et l'envoi restent à vous.",
+      "lead_en": "Vous êtes sur un toit, le téléphone sonne dans la camionnette. Le soir, il reste un devis à finir et trois messages à rappeler. Nous construisons l'outil qui trie la demande, prépare le devis et le relance. Le prix et l'envoi restent à vous.",
+      "cta": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "Comment se passe l'audit",
+        "href": "/audit-ia-pme",
+        "variant": "ghost"
+      }
     },
     {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"agent-ia-batiment\">Agent IA pour le bâtiment : le rappel que vous n'avez pas pu passer</h2>\n<p>Un agent IA pour une entreprise du bâtiment est un assistant qui traite la demande à votre place pendant que vous êtes sur le chantier. Un exemple : à 10 h, un client laisse un message vocal « fuite sous l'évier, c'est urgent ». L'agent transcrit le message, crée une fiche avec les travaux demandés, la commune et l'urgence, envoie au client un SMS « bien reçu, on vous rappelle avant midi » et place la demande en haut de votre liste du jour. Une demande ambiguë ou pressante est signalée, jamais classée d'office, et aucun prix ne part sans votre accord.</p>\n<p>Il repose sur nos <a href=\"/services/agents-ia\">agents IA</a> et sur une <a href=\"/services/systemes-operationnels-ia\">automatisation</a> branchée sur votre téléphone, votre messagerie et votre logiciel de devis.</p>",
-      "html_en": "<h2 id=\"ai-agent-construction\">AI agent for construction: the callback you could not make</h2>\n<p>An AI agent for a construction business is an assistant that handles the request in your place while you are on site. An example: at 10 am a client leaves a voicemail \"leak under the sink, it's urgent\". The agent transcribes the message, creates a record with the work requested, the town and the urgency, sends the client a text \"received, we will call you back before noon\" and puts the request at the top of your list for the day. An ambiguous or pressing request is flagged, never filed away, and no price goes out without your approval.</p>\n<p>It rests on our <a href=\"/services/agents-ia\">AI agents</a> and on an <a href=\"/services/systemes-operationnels-ia\">automation</a> connected to your phone, your mailbox and your quoting software.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Cinq usages, dans l'ordre où je les lancerais</h2>\n<p>Je commence par la relance des devis. Elle ne demande aucune décision de prix et elle sauve des devis pour lesquels vous vous êtes déjà déplacé. Le rappel part tant que le client se tait, s'arrête à sa première réponse, et le message est celui que vous avez approuvé une fois. Le tutoriel sur la <a href=\"/blog/automatiser-relance-devis-n8n\">relance de devis avec n8n</a> montre les nœuds ; notre page sur les <a href=\"/services/sequences-de-suivi\">relances automatisées</a> dit ce qui casse en premier.</p>\n<p>Vient ensuite le tri des demandes. Formulaire, courriel, message vocal transcrit : chaque entrée devient une fiche avec les travaux demandés, la commune et l'urgence. Tout se joue sur l'urgence. Une fuite en toiture ne doit pas patienter derrière une salle de bains, alors une demande ambiguë ou pressante est signalée, jamais classée d'office.</p>\n<p>Le pré-chiffrage arrive en troisième, et je déconseille d'ouvrir par lui. Il ne vaut que par votre grille de prix : si elle tient dans votre tête, écrivez-la d'abord, l'IA n'a rien à lire dans un souvenir. Avec la grille, le devis se remplit depuis la description de la demande ; la méthode est dans notre guide <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>.</p>\n<p>La demande d'avis part à la réception du chantier, quand le client est content, et l'avis reste le sien. Reste la visibilité locale : une page par commune desservie, une fiche Google à jour, des contenus que Google et les assistants IA savent lire. Rien d'inventé dans ces pages, ni réalisation ni avis, et nous ne promettons aucune citation par une IA. Voir <a href=\"/services/seo-local\">SEO local</a> et <a href=\"/services/seo-geo-contenu\">SEO et GEO</a>. Pas encore de site ? Notre page sur la <a href=\"/services/site-internet-artisan\">création de site internet pour artisan</a> décrit les cinq pages à prévoir d'abord.</p>\n<p>Vos clients sont des personnes, et leurs coordonnées relèvent du RGPD : la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">liste de contrôle RGPD pour un agent IA</a> donne les points à vérifier avant de brancher quoi que ce soit.</p>",
-      "html_en": "<h2>Five uses, and the safeguard for each</h2>\n<ul>\n<li><strong>Sorting requests.</strong> Form, email, transcribed voicemail: each request becomes a record (work, town, urgency). Safeguard: an ambiguous or urgent request is flagged, never filed on its own.</li>\n<li><strong>Pre-pricing the quote.</strong> AI fills in the quote from your price list and the description of the request. Safeguard: no price outside the list, nothing sent without your approval; the visit, the measurements and special cases stay with you. The method is detailed in the <a href=\"/ressources/guides/devis-automatise\">automated quotes</a> guide.</li>\n<li><strong>Quote follow-up.</strong> A scheduled reminder as long as the client has not replied. Safeguard: the follow-up stops as soon as the client answers, and the message is the one you approved. See <a href=\"/services/sequences-de-suivi\">automated quotes and follow-ups</a>, or the tutorial on <a href=\"/blog/automatiser-relance-devis-n8n\">quote follow-up with n8n</a>.</li>\n<li><strong>Review request.</strong> A message sent after handover. Safeguard: the review is written by the client, never by AI.</li>\n<li><strong>Local visibility.</strong> City pages, Google listing, content readable by search engines and AI assistants. Safeguard: content reviewed, no invented project or review, no citation by an AI promised. See <a href=\"/services/seo-local\">local SEO</a> and <a href=\"/services/seo-geo-contenu\">SEO and GEO</a>. No website yet? Our page on <a href=\"/services/site-internet-artisan\">website design for tradespeople</a> describes the five pages to plan first.</li>\n</ul>\n<p>Everywhere: human approval before sending, an action log, GDPR points noted before anything is connected. For details, see the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for an AI agent</a>.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"quel-assistant-ia-artisan\">Quel assistant IA pour un artisan : Claude, ChatGPT ou Mistral ?</h2>\n<p>Claude, ChatGPT et Mistral font la même chose pour un artisan : transformer des notes dictées sur le chantier en brouillon de devis, en compte-rendu propre ou en SMS de relance. Ils ne connaissent ni vos prix, ni vos fournisseurs, ni votre chantier. Un <a href=\"/ressources/comparatifs/logiciel-gestion-chantier-btp\">logiciel de devis du bâtiment</a> tient votre bibliothèque d'ouvrages, vos tarifs et votre facturation : l'assistant prépare le texte, le logiciel produit le document chiffré.</p>\n<p>Trois critères départagent les offres : le prix de l'abonnement, la dictée sur téléphone et ce que l'éditeur fait de vos conversations. Pour ma part, je choisirais d'abord celui dont la dictée comprend votre vocabulaire (ml, BA13, ragréage) : testez-le une semaine sur vos propres notes, c'est là qu'une transcription se trompe. Avant d'y mettre quoi que ce soit, regardez le réglage qui autorise l'éditeur à entraîner ses modèles sur vos conversations. Dès que deux personnes y saisissent des données de clients, une offre d'équipe est plus sûre qu'un abonnement individuel ; les réglages de chaque offre d'équipe sont dans <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">le comparatif des offres d'équipe</a>. Le tableau suivant se limite à ce qui change sur un chantier.</p>\n<table><thead><tr><th>Critère</th><th>Claude (Anthropic)</th><th>ChatGPT (OpenAI)</th><th>Mistral Vibe</th></tr></thead><tbody>\n<tr><td>Offre individuelle, par mois</td><td>Pro : 20 $ en mensuel, 17 $ en annuel (200 $ payés d'avance)</td><td>Plus : 20 $</td><td>Pro : 14,99 $</td></tr>\n<tr><td>Offre d'équipe, par siège et par mois</td><td>Team : 25 $ en mensuel, 20 $ en annuel</td><td>Business : 25 $ en mensuel, 20 $ en annuel</td><td>Team : 24,99 $ par utilisateur</td></tr>\n<tr><td>Parler au lieu de taper</td><td><a href=\"https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile\" rel=\"noopener noreferrer\" target=\"_blank\">Dictée</a> sur iOS et Android, français en bêta, toutes offres</td><td>Mode vocal, avec un quota selon l'offre</td><td>Mode vocal : enregistrer ou téléverser un audio, obtenir la transcription ; application iOS et Android</td></tr>\n</tbody></table>\n<p>Prix affichés en dollars par <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, <a href=\"https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI</a> et <a href=\"https://mistral.ai/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral</a> ; votre facture peut être en euros et TTC. Le moins cher des trois est Vibe Pro, à 14,99 $ par mois contre 20 $ pour Claude Pro et ChatGPT Plus. Cinq dollars d'écart ne pèsent rien face à une dictée qui écorche votre vocabulaire. Les conditions européennes de Claude Pro excluent l'usage professionnel : une entreprise prend Claude Team, à partir de deux sièges.</p>\n<p>Exemple : une entreprise qui équipe 5 personnes (dirigeant, bureau, conducteurs de travaux) paie 125 $ par mois en mensuel chez Claude Team ou ChatGPT Business. Les compagnons n'ont pas besoin de siège tant que ce sont les chefs d'équipe qui dictent les comptes rendus.</p>",
-      "html_en": "<h2 id=\"which-ai-assistant-tradesperson\">Which AI assistant for a tradesperson: Claude, ChatGPT or Mistral?</h2>\n<p>Claude, ChatGPT and Mistral do the same thing for a tradesperson: turn notes dictated on site into a draft quote, a clean report or a follow-up text. None of them knows your prices, your suppliers or your job. <a href=\"/ressources/comparatifs/logiciel-gestion-chantier-btp\">Construction quoting software</a> holds your library of works, your rates and your invoicing: the assistant prepares the text, the software produces the priced document.</p>\n<p>Three criteria separate the offers: the subscription price, dictation on a phone and what the vendor does with your conversations. For my part, I would first pick the one whose dictation understands your vocabulary (linear metres, plasterboard, levelling screed): test it for a week on your own notes, that is where a transcription goes wrong. Before putting anything in, look at the setting that lets the vendor train its models on your conversations. As soon as two people enter client data in it, a team plan is safer than an individual subscription; the settings of each team plan are in <a href=\"/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme\">the comparison of team plans</a>. The table below sticks to what changes on a job site.</p>\n<table><thead><tr><th>Criterion</th><th>Claude (Anthropic)</th><th>ChatGPT (OpenAI)</th><th>Mistral Vibe</th></tr></thead><tbody>\n<tr><td>Individual plan, per month</td><td>Pro: $20 monthly, $17 annual ($200 paid up front)</td><td>Plus: $20</td><td>Pro: $14.99</td></tr>\n<tr><td>Team plan, per seat per month</td><td>Team: $25 monthly, $20 annual</td><td>Business: $25 monthly, $20 annual</td><td>Team: $24.99 per user</td></tr>\n<tr><td>Talking instead of typing</td><td><a href=\"https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile\" rel=\"noopener noreferrer\" target=\"_blank\">Dictation</a> on iOS and Android, French in beta, all plans</td><td>Voice mode, with a quota depending on the plan</td><td>Voice mode: record or upload audio and get the transcription; iOS and Android app</td></tr>\n</tbody></table>\n<p>Prices as displayed in dollars by <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, <a href=\"https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI</a> and <a href=\"https://mistral.ai/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral</a>; your invoice may be in euros and include VAT. The cheapest of the three is Vibe Pro, at $14.99 a month against $20 for Claude Pro and ChatGPT Plus. Five dollars of difference means nothing next to a dictation that mangles your vocabulary. The European terms of Claude Pro exclude business use: a company takes Claude Team, from two seats.</p>\n<p>Example: a firm equipping 5 people (owner, office, site managers) pays $125 a month, billed monthly, for Claude Team or ChatGPT Business. The crew do not need a seat as long as the site managers are the ones dictating the reports.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"consignes-chantier\">Les consignes à coller, de la visite au retour du chantier</h2>\n<p>Remplissez les crochets et collez. Chaque consigne interdit à l'assistant d'inventer un prix, une quantité ou une date, l'erreur qui coûte le plus cher dans un devis. Relisez la première réponse ligne à ligne : c'est là qu'on voit si la consigne tient sur vos chantiers.</p>\n<h3 id=\"consigne-devis\">Le brouillon de devis après une visite</h3>\n<p>Vous dictez ce que vous avez vu en sortant de chez le client, l'assistant le range en postes. Les prix, c'est vous qui les mettez, depuis votre logiciel de devis ou votre barème.</p>\n<pre><code>Voici mes notes de visite, dictées en vrac : [notes].\nRange-les en postes de devis : pour chaque poste, la désignation claire pour un particulier,\nl'unité (m², ml, u, forfait) et la quantité que j'ai citée.\nNe mets aucun prix. Si une quantité manque, écris « à mesurer ».\nTermine par la liste des questions à poser au client avant d'envoyer le devis.</code></pre>\n<p>Avant l'envoi, vérifiez les mentions : elles viennent de votre modèle de devis, jamais de l'assistant. Pour un dépannage, une réparation ou un entretien dans le bâtiment conclu dans votre établissement, la <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis\" rel=\"noopener noreferrer\" target=\"_blank\">fiche « Devis » de la DGCCRF</a> liste la date, le nom et l'adresse de l'entreprise, le nom du client, le lieu d'exécution, la nature des travaux, la durée de validité de l'offre, le détail de chaque prestation en quantité et en prix unitaire, la main-d'œuvre, les frais de déplacement, les totaux HT et TTC avec le taux de TVA, et le caractère gratuit ou payant du devis. Pour un contrat conclu chez le client, ce sont les informations précontractuelles de l'article L. 221-5 du Code de la consommation, à fournir par écrit avant la signature. Si votre assurance professionnelle est obligatoire, comme la décennale d'un plombier, devis et factures indiquent aussi l'assurance, les coordonnées de l'assureur et la couverture géographique, d'après la <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37371\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de service-public.fr sur les documents commerciaux</a>.</p>\n<h3 id=\"consigne-compte-rendu\">Le compte-rendu de fin de journée</h3>\n<p>Dictez-le en quittant le chantier, pas le soir sur un clavier. Le client reçoit un texte clair, et vous gardez une trace datée de ce qui a été fait.</p>\n<pre><code>Voici mes notes de fin de journée sur le chantier [nom court, sans adresse] : [notes dictées].\nRédige un compte-rendu pour le client en quatre parties : travaux faits aujourd'hui,\nce qui reste, ce qui bloque et qui doit agir, prochaine intervention.\nPhrases courtes, sans jargon. Si une date n'est pas dans mes notes, n'en invente pas.</code></pre>\n<h3 id=\"consigne-relance\">Le SMS de relance d'un devis resté sans réponse</h3>\n<p>Pour un SMS que vous envoyez vous-même, la consigne suffit. Si la relance doit partir seule à J+3 et J+10, ce n'est plus une conversation mais l'automatisation décrite plus haut.</p>\n<pre><code>Rédige un SMS de relance pour un devis de [type de travaux] envoyé il y a [N] jours.\nTon simple et poli, 300 caractères maximum. Rappelle la durée de validité du devis : [date].\nPropose deux créneaux pour en parler : [créneaux].</code></pre>\n<h3 id=\"consigne-reclamation\">La réponse à une réclamation</h3>\n<p>Face à un client mécontent, écrivez à froid. L'assistant tient le ton calme que vous n'avez pas à 19 heures, mais il ne doit rien reconnaître à votre place.</p>\n<pre><code>Un client m'écrit ceci : [message, sans son nom ni son adresse].\nPropose une réponse calme et précise. Ne reconnais aucune faute à ma place :\nreformule sa demande, dis ce que je vais vérifier et quand je le rappelle.\nDonne-moi aussi une version plus courte pour un SMS.</code></pre>\n<p>Pour lire un dossier de consultation, l'assistant repère les pièces exigées, les critères et les clauses à risque ; <a href=\"/blog/ia-reponse-appel-offres-pme\">IA et appel d'offres</a> détaille ce que la PME prépare et ce qu'elle garde. Ne lui demandez pas si une solution respecte une norme technique : la réponse se vérifie dans le texte de la norme, pas dans une conversation.</p>\n<p>Je déconseille l'abonnement dans trois cas. Vous espérez un devis chiffré tout seul : c'est le travail d'un logiciel de devis, avec votre bibliothèque de prix. Personne ne relit avant l'envoi : un devis signé par le client porte vos quantités et vos prix, erreurs comprises. Vos devis partent déjà le jour même et sont relancés : cherchez d'abord où se perd le temps chez vous, le <a href=\"/ressources/guides/accompagnement-ia-pme\">guide de l'accompagnement IA en PME</a> explique comment s'y prendre sans commencer par l'outil. Avec un assistant seul, je commence par le compte-rendu de fin de journée, la tâche la moins risquée puisque personne ne vous oppose un chiffre ; le devis vient quand vous avez pris l'habitude de relire.</p>",
-      "html_en": "<h2 id=\"prompts-site\">Prompts to paste, from the visit to the end of the day</h2>\n<p>Fill in the brackets and paste. Each prompt forbids the assistant from inventing a price, a quantity or a date, the mistake that costs the most in a quote. Read the first answer line by line: that is where you see whether the prompt holds up on your jobs.</p>\n<h3 id=\"prompt-quote\">The draft quote after a visit</h3>\n<p>You dictate what you saw as you leave the client's home, and the assistant sorts it into items. The prices are yours to add, from your quoting software or your price list.</p>\n<pre><code>Here are my visit notes, dictated in no particular order: [notes].\nSort them into quote items: for each item, a clear description for a private client,\nthe unit (m², linear metre, unit, lump sum) and the quantity I mentioned.\nDo not add any price. If a quantity is missing, write \"to be measured\".\nEnd with the list of questions to ask the client before sending the quote.</code></pre>\n<p>Before sending, check the statements: they come from your quote template, never from the assistant. For a repair, breakdown or maintenance job in the building trades concluded at your premises, the <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis\" rel=\"noopener noreferrer\" target=\"_blank\">DGCCRF \"Devis\" sheet</a> lists the date, the firm's name and address, the client's name, the place of work, the nature of the work, how long the offer is valid, each service itemised by quantity and unit price, labour, travel costs, totals excluding and including VAT with the VAT rate, and whether the quote is free or paid. For a contract concluded at the client's home, the pre-contractual information of Article L. 221-5 of the Consumer Code applies, to be provided in writing before signing. If professional insurance is compulsory for your trade, such as the ten-year warranty for a plumber, quotes and invoices must also state the insurance, the insurer's details and the geographical coverage, according to the <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37371\" rel=\"noopener noreferrer\" target=\"_blank\">service-public.fr sheet on commercial documents</a>.</p>\n<h3 id=\"prompt-report\">The end-of-day report</h3>\n<p>Dictate it as you leave the site, not in the evening at a keyboard. The client gets a clear text, and you keep a dated record of what was done.</p>\n<pre><code>Here are my end-of-day notes on the job [short name, no address]: [dictated notes].\nWrite a report for the client in four parts: work done today,\nwhat remains, what is blocked and who must act, next visit.\nShort sentences, no jargon. If a date is not in my notes, do not invent one.</code></pre>\n<h3 id=\"prompt-follow-up\">The text message chasing an unanswered quote</h3>\n<p>For a message you send yourself, the prompt is enough. If the follow-up must go out on its own on day 3 and day 10, it is no longer a conversation but the automation described above.</p>\n<pre><code>Write a follow-up text for a quote for [type of work] sent [N] days ago.\nSimple, polite tone, 300 characters maximum. Remind them of the quote's validity date: [date].\nOffer two time slots to talk about it: [slots].</code></pre>\n<h3 id=\"prompt-complaint\">The reply to a complaint</h3>\n<p>Facing an unhappy client, write when you have cooled down. The assistant keeps the calm tone you do not have at 7 pm, but it must admit nothing on your behalf.</p>\n<pre><code>A client writes me this: [message, without their name or address].\nSuggest a calm, precise reply. Admit no fault on my behalf:\nrestate their request, say what I will check and when I will call back.\nAlso give me a shorter version for a text message.</code></pre>\n<p>To read a tender file, the assistant picks out the required documents, the criteria and the risky clauses; <a href=\"/blog/ia-reponse-appel-offres-pme\">AI and tenders</a> details what a small firm prepares and what it keeps. Do not ask it whether a solution meets a technical standard: the answer is checked in the text of the standard, not in a conversation.</p>\n<p>I advise against the subscription in three cases. You hope for a priced quote on its own: that is the job of quoting software, with your price library. Nobody reads before sending: a quote signed by the client carries your quantities and your prices, mistakes included. Your quotes already go out the same day and get chased: first find where the time goes in your firm, the <a href=\"/ressources/guides/accompagnement-ia-pme\">guide to AI support for small businesses</a> explains how to go about it without starting from the tool. With an assistant alone, I start with the end-of-day report, the least risky task since nobody holds a figure against you; the quote comes once you have got into the habit of rereading.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"ne-pas-confier\">Ce qu'un assistant ne doit pas décider à votre place</h2>\n<p>Je déconseille de lui laisser fixer vos prix et vos marges : il ne connaît ni vos achats ni votre taux horaire, et un prix qu'il propose ne repose sur rien de chez vous. Un avis technique ou réglementaire (norme, DTU, réglementation thermique, aides à la rénovation) ne se donne pas au client comme une réponse sortie d'une conversation : l'assistant se trompe avec assurance, la source officielle tranche. Un engagement de délai ou de garantie ne s'écrit pas à votre place, c'est votre signature qui engage l'entreprise. Un changement de coordonnées bancaires demandé par un fournisseur ou un client se vérifie par téléphone, jamais par un outil.</p>\n<p>Côté données, la <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a> recommande de ne soumettre à ces outils que des informations qu'on est autorisé à partager et d'éviter autant que possible la saisie de données personnelles. Pour un artisan, cela tient en une ligne : le nom, l'adresse, le téléphone et les photos où l'on reconnaît la maison ou les personnes restent hors de l'assistant. Écrivez « client à Auch, salle de bains » plutôt que le nom et la rue, et ajoutez-les vous-même dans le devis.</p>",
-      "html_en": "<h2 id=\"not-to-delegate\">What an assistant must not decide for you</h2>\n<p>I advise against letting it set your prices and margins: it knows neither your purchases nor your hourly rate, and a price it proposes rests on nothing of yours. A technical or regulatory opinion (standard, DTU, thermal regulation, renovation aid) is not given to the client as an answer out of a conversation: the assistant is confidently wrong, the official source decides. A commitment on deadline or warranty is not written in your place, it is your signature that binds the company. A change of bank details requested by a supplier or a client is checked by phone, never by a tool.</p>\n<p>On data, the <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a> recommends submitting to these tools only information one is authorised to share and avoiding, as far as possible, entering personal data. For a tradesperson it comes down to one line: name, address, phone number and photos where the house or the people can be recognised stay out of the assistant. Write \"client in Auch, bathroom\" rather than the name and the street, and add them yourself in the quote.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"etudes-de-cas-du-marche\">Études de cas du marché : bâtiment</h2>\n<p>Trois cas d'entreprises du bâtiment publiés par France Num, le portail de l'État pour la transformation numérique des entreprises, avec la source de chacun. Ce sont des témoignages d'entreprises : aucun n'est un client de Waimia, et les gains sont des estimations de leurs dirigeants.</p>\n<h3>Jeannolin, charpente et couverture, 5 personnes (Savoie)</h3>\n<p><strong>Cas documenté, non réalisé par Waimia.</strong> La codirigeante, qui assure toute la gestion administrative, a changé de logiciel de devis après le programme Innovation de la Capeb pour un outil qui rédige, quantifie et envoie les devis, avec signature électronique et suivi de leur ouverture. Selon le <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/comment-0\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage publié par France Num</a>, l'entreprise estime gagner entre une heure et une heure trente par jour, et reprend plus facilement des demandes de devis restées en attente. Chaque devis est vérifié avant envoi : prix, quantités et choix techniques sont contrôlés par une personne. Limites : une estimation du dirigeant, et l'entreprise note que les outils demandent des ajustements réguliers et ne sont pas toujours adaptés aux très petites entreprises.</p>\n<h3>Établissements Cornec, plomberie, chauffage et photovoltaïque, 35 personnes (Pyrénées-Atlantiques)</h3>\n<p><strong>Cas documenté, non réalisé par Waimia.</strong> L'entreprise s'appuie sur les fonctions d'IA de ses logiciels métier et sur des outils d'IA générative pour analyser les cahiers des charges, assister le comptage sur plans et préparer une première structure de réponse aux appels d'offres. Selon le <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/recherche-intelligente-et-analyse-documentaire-3\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage publié par France Num</a>, des dossiers qui mobilisaient plusieurs heures se préparent beaucoup plus vite, et chaque proposition est relue avant envoi. L'investissement est de quelques licences logicielles. Limites : le témoignage ne donne aucun chiffre de temps gagné.</p>\n<h3>Tri-Énergie, couverture et photovoltaïque, Loire-Atlantique</h3>\n<p><strong>Cas documenté, non réalisé par Waimia.</strong> Le gérant a mis en place, avec n8n, une automatisation qui lit les courriels d'Outlook, analyse la pièce jointe PDF d'une commande, crée la commande dans le logiciel commercial puis marque le courriel « traité par IA ». Selon le <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/une\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage publié par France Num</a>, l'outil est en place depuis deux ans. Limites : la transcription de la vidéo annonce un gain « à peu près 23 heures par semaine » avec une note de la rédaction disant que le chiffre peut aussi s'entendre « 2 à 3 heures » : nous ne retenons aucun chiffre. C'est le même outil, n8n, que nous utilisons pour les automatisations de ce type.</p>",
-      "html_en": "<h2 id=\"market-case-studies\">Market case studies: construction</h2>\n<p>Three cases of construction firms published by France Num, the State portal for business digital transformation, with the source of each. They are company testimonials: none is a Waimia client, and the gains are estimates from their managers.</p>\n<h3>Jeannolin, framing and roofing, 5 people (Savoie)</h3>\n<p><strong>Documented case, not delivered by Waimia.</strong> The co-manager, who handles all administration, changed quoting software after the Capeb Innovation programme to a tool that writes, quantifies and sends quotes, with electronic signature and tracking of when they are opened. According to the <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/comment-0\" rel=\"noopener noreferrer\" target=\"_blank\">testimonial published by France Num</a>, the company estimates it saves one to one and a half hours a day, and picks up quote requests left pending more easily. Every quote is checked before sending: prices, quantities and technical choices are checked by a person. Limits: a manager's estimate, and the company notes the tools need regular adjustments and are not always suited to very small businesses.</p>\n<h3>Établissements Cornec, plumbing, heating and photovoltaics, 35 people (Pyrénées-Atlantiques)</h3>\n<p><strong>Documented case, not delivered by Waimia.</strong> The company relies on the AI functions of its business software and on generative AI tools to analyse specifications, assist with take-offs from plans and prepare a first structure for tender responses. According to the <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/recherche-intelligente-et-analyse-documentaire-3\" rel=\"noopener noreferrer\" target=\"_blank\">testimonial published by France Num</a>, files that took several hours are prepared much faster, and every proposal is reviewed before sending. The investment is a few software licences. Limits: the testimonial gives no figure for time saved.</p>\n<h3>Tri-Énergie, roofing and photovoltaics, Loire-Atlantique</h3>\n<p><strong>Documented case, not delivered by Waimia.</strong> The manager set up, with n8n, an automation that reads Outlook emails, analyses the PDF attachment of an order, creates the order in the commercial software, then marks the email \"processed by AI\". According to the <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/une\" rel=\"noopener noreferrer\" target=\"_blank\">testimonial published by France Num</a>, the tool has been in place for two years. Limits: the video transcript announces a saving of \"about 23 hours a week\" with an editor's note saying the figure could also be heard as \"2 to 3 hours\": we retain no figure. It is the same tool, n8n, that we use for automations of this type.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"erp-btp-sur-mesure\">ERP BTP sur mesure : quand le logiciel du marché ne suffit pas</h2>\n<p>Un logiciel de devis du bâtiment suffit à beaucoup d'artisans, et nous ne conseillons pas d'en sortir sans raison. Un ERP BTP sur mesure se justifie quand deux outils ne se parlent pas (devis, planning des équipes, facturation par situation) et que la ressaisie coûte plus cher que de la supprimer. L'<a href=\"/audit-ia-pme\">audit</a> mesure ce coût sur vos devis et vos chantiers avant toute proposition ; la réponse peut très bien être de garder votre logiciel et de le relier au reste. Le sur-mesure relève de nos <a href=\"/services/applications-internes\">applications internes</a>.</p>",
-      "html_en": "<h2 id=\"custom-construction-erp\">Custom construction ERP: when off-the-shelf software is not enough</h2>\n<p>Construction quoting software is enough for many tradespeople, and we do not advise leaving it without a reason. A custom construction ERP is justified when two tools do not talk to each other (quotes, crew scheduling, progress invoicing) and re-keying costs more than removing it. The <a href=\"/audit-ia-pme\">audit</a> measures that cost on your quotes and jobs before any proposal; the answer may well be to keep your software and connect it to the rest. Custom work falls under our <a href=\"/services/applications-internes\">internal applications</a>.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Desangles Peinture, le cas du secteur</h2>\n<p><a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a>, artisan peintre dans le Gers, était en page 6 de Google sur ses mots-clés. Après dix semaines de référencement local, le site est en page 1 sur de nombreux mots-clés locaux (relevé en 2026), et les demandes de devis montent. Le volet IA suit : un nouveau site généré par IA pour Eauze et une optimisation GEO visant les réponses de Google AI Overview. Côté devis et relances, tout commence par un prototype testé sur vos propres demandes.</p>",
-      "html_en": "<h2>What Waimia has already done in construction</h2>\n<p>One case: <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a>, a painting contractor in the Gers. The main site, built by VirtuoseWeb, moved from page 6 to page 1 of Google on many local keywords (checked in 2026), over a ten-week project. Quote requests are up; the volume has not been consolidated and is not published. Waimia's AI strand is in progress: a new AI-generated site for Eauze and a GEO optimisation aimed at Google AI Overview answers, with no published measurement.</p>\n<p>What we have not delivered yet: quote or follow-up automation for a tradesperson. The uses above are what we offer, not references. They start as a prototype tested on your own requests, before any move to production.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : nous passons vos demandes et vos devis au crible et nous vous disons ce qui s'automatise chez vous. Le déroulé et les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>. Pour un premier ordre de grandeur, le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur ROI</a> chiffre le temps récupérable.</p>",
-      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>, 45 minutes: your inbound requests, your quotes, what gets lost. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, as on the <a href=\"/tarifs\">pricing</a> page.</p>"
-    }
-  ],
-  "methodSteps": [
-    {
-      "num": "01",
-      "label_fr": "Audit gratuit de 45 minutes",
-      "label_en": "Free 45-minute audit",
-      "body_fr": "On regarde d'où viennent vos demandes, combien se perdent et combien de temps prend un devis. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés, même si nous ne travaillons pas ensemble.",
-      "body_en": "We look at where your requests come from, how many get lost and how long a quote takes. Within three business days, you receive a written task map and one or two ranked projects, even if we do not work together."
-    },
-    {
-      "num": "02",
-      "label_fr": "Sprint de cadrage, facultatif : un prototype testé sur vos demandes",
-      "label_en": "Optional scoping sprint: a prototype tested on your requests",
-      "body_fr": "Dix heures pour cadrer la première tâche, tri des demandes ou pré-chiffrage, et la faire tourner sur vos vrais messages et vos vrais devis. Vous repartez avec un prototype qui a tenu et un plan pour la suite.",
-      "body_en": "Ten hours to scope the first task (request sorting or pre-pricing) and test it on your real messages and quotes. You leave with a tested prototype and a plan for what follows, not yet with a tool in production."
-    },
-    {
-      "num": "03",
-      "label_fr": "Pilote : en production sur vos outils",
-      "label_en": "Pilot: in production on your tools",
-      "body_fr": "Tri des demandes, devis pré-remplis depuis votre grille, relances programmées, le tout relié à votre outil de devis. Vous démarrez par une seule tâche, les autres suivent. Le délai est écrit dans votre devis.",
-      "body_en": "Request sorting, quotes pre-filled from your price list and scheduled follow-ups, wired to your quoting tool. You approve every quote before it goes out. The pilot starts from {{prix.pilote.en}} € ex VAT. The timeline is written in your quote."
-    },
-    {
-      "num": "04",
-      "label_fr": "Avis et suivi",
-      "label_en": "Reviews and tracking",
-      "body_fr": "La demande d'avis part à la réception du chantier. Un tableau tient trois comptes : demandes reçues, devis envoyés, devis signés. Vous voyez ce que l'outil change sur vos propres chiffres.",
-      "body_en": "Review request after handover, and a simple dashboard: requests received, quotes sent, quotes signed. You see what the tool changes, with no figure promised in advance."
-    }
-  ],
-  "offer_sections": [
-    {
-      "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Du prototype à la production",
-      "kicker_en": "§ From prototype to production",
-      "h2_fr": "Prix de l'IA et de l'automatisation dans le bâtiment",
-      "h2_en": "Price of AI and automation in construction",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe vient d'abord, sur vos vraies demandes : le pilote ne s'engage que si le prototype tient.",
-      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint first delivers a prototype tested on your requests and quotes. Going into production is part of the pilot. You keep everything.",
-      "tiers": [
+      "type": "pain-severity-list",
+      "background": "ink",
+      "h2_fr": "Un chantier laisse toujours du travail pour le soir",
+      "h2_en": "Un chantier laisse toujours du travail pour le soir",
+      "items": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
-          "features_fr": [
-            "Cadrage de la première tâche : tri des demandes ou pré-chiffrage",
-            "Un prototype testé sur vos vrais messages et devis",
-            "Points RGPD notés dès le cadrage",
-            "Un plan qui chiffre la mise en production"
-          ],
-          "features_en": [
-            "Scoping of the first task: request sorting or pre-pricing",
-            "A prototype tested on your real messages and quotes",
-            "GDPR points noted at scoping",
-            "A plan that prices going into production"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
+          "severity": "critical",
+          "title_fr": "IA BTP : elle prépare le devis, vous fixez le prix",
+          "title_en": "IA BTP : elle prépare le devis, vous fixez le prix",
+          "desc_fr": "Dans le bâtiment, l'intelligence artificielle trie les demandes, prépare un devis à partir de votre bibliothèque de prix et relance les devis sans réponse. Vous validez chaque montant. Waimia la branche à votre logiciel de devis, dès {{prix.pilote}} € HT, sur devis. Si vos chantiers viennent mal, commencez plutôt par la fiche Google et un site.",
+          "desc_en": "Dans le bâtiment, l'intelligence artificielle trie les demandes, prépare un devis à partir de votre bibliothèque de prix et relance les devis sans réponse. Vous validez chaque montant. Waimia la branche à votre logiciel de devis, dès {{prix.pilote}} € HT, sur devis. Si vos chantiers viennent mal, commencez plutôt par la fiche Google et un site."
         },
         {
-          "name_fr": "Pilote",
-          "name_en": "Pilot",
+          "severity": "low",
+          "title_fr": "10 h, sur le toit",
+          "title_en": "10 h, sur le toit",
+          "desc_fr": "Un message vocal tombe : « Ça goutte dans la chambre, c'est urgent. » Vous l'écoutez à midi, dans la camionnette. Entre-temps, le client a appelé un autre couvreur.",
+          "desc_en": "Un message vocal tombe : « Ça goutte dans la chambre, c'est urgent. » Vous l'écoutez à midi, dans la camionnette. Entre-temps, le client a appelé un autre couvreur."
+        },
+        {
+          "severity": "low",
+          "title_fr": "19 h, sur la table de la cuisine",
+          "title_en": "19 h, sur la table de la cuisine",
+          "desc_fr": "Appel, photos, métré, devis : les trois premiers sont faits. Le dernier attendra dimanche soir.",
+          "desc_en": "Appel, photos, métré, devis : les trois premiers sont faits. Le dernier attendra dimanche soir."
+        },
+        {
+          "severity": "low",
+          "title_fr": "Un an après la réception",
+          "title_en": "Un an après la réception",
+          "desc_fr": "Le client garde encore une part du prix, pour les réserves. Personne n'a noté le jour où vous pouvez la réclamer.",
+          "desc_en": "Le client garde encore une part du prix, pour les réserves. Personne n'a noté le jour où vous pouvez la réclamer."
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Que peut faire l'IA dans le BTP : sept papiers, du plus sûr au plus risqué",
+      "heading_en": "Que peut faire l'IA dans le BTP : sept papiers, du plus sûr au plus risqué",
+      "caption_fr": "Les quatre premiers suivent une date ou une règle : ils n'ont besoin d'aucune intelligence artificielle. Le risque est notre appréciation. Pour les avis, <a href=\"https://support.google.com/contributionpolicy/answer/7400114?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google interdit</a> de ne solliciter que les clients contents.",
+      "caption_en": "Les quatre premiers suivent une date ou une règle : ils n'ont besoin d'aucune intelligence artificielle. Le risque est notre appréciation. Pour les avis, <a href=\"https://support.google.com/contributionpolicy/answer/7400114?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google interdit</a> de ne solliciter que les clients contents.",
+      "columns_fr": [
+        "Le papier",
+        "Ce que l'outil prépare",
+        "Ce qui reste à vous",
+        "Risque"
+      ],
+      "columns_en": [
+        "Le papier",
+        "Ce que l'outil prépare",
+        "Ce qui reste à vous",
+        "Risque"
+      ],
+      "rows_fr": [
+        [
+          "Devis sans réponse",
+          "Une relance à trois jours, une autre à sept, puis plus rien",
+          "Approuver le texte, une fois",
+          "Faible"
+        ],
+        [
+          "Demande d'avis",
+          "Le lien vers votre fiche Google, après la réception",
+          "Rien : il part à tous vos clients, contents ou non",
+          "Faible"
+        ],
+        [
+          "Attestation d'un sous-traitant",
+          "La demande, renouvelée tous les six mois",
+          "Vérifier le code sur le site de l'Urssaf",
+          "Faible"
+        ],
+        [
+          "Retenue de garantie",
+          "La date, un an après la réception, et la lettre prête",
+          "Lever les réserves, signer la lettre",
+          "Faible"
+        ],
+        [
+          "Message vocal",
+          "Une fiche : travaux, commune, urgence",
+          "Rappeler",
+          "Moyen : une fuite prise pour un simple devis attend trop"
+        ],
+        [
+          "Compte rendu de chantier",
+          "Fait, à faire, bloqué : vos notes dictées, remises en ordre",
+          "Relire avant l'envoi",
+          "Moyen : un mot du métier mal entendu"
+        ],
+        [
+          "Devis",
+          "Les lignes, depuis votre bibliothèque de prix",
+          "Le métré, la marge, l'envoi",
+          "Élevé : une quantité fausse part avec votre signature"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Devis sans réponse",
+          "Une relance à trois jours, une autre à sept, puis plus rien",
+          "Approuver le texte, une fois",
+          "Faible"
+        ],
+        [
+          "Demande d'avis",
+          "Le lien vers votre fiche Google, après la réception",
+          "Rien : il part à tous vos clients, contents ou non",
+          "Faible"
+        ],
+        [
+          "Attestation d'un sous-traitant",
+          "La demande, renouvelée tous les six mois",
+          "Vérifier le code sur le site de l'Urssaf",
+          "Faible"
+        ],
+        [
+          "Retenue de garantie",
+          "La date, un an après la réception, et la lettre prête",
+          "Lever les réserves, signer la lettre",
+          "Faible"
+        ],
+        [
+          "Message vocal",
+          "Une fiche : travaux, commune, urgence",
+          "Rappeler",
+          "Moyen : une fuite prise pour un simple devis attend trop"
+        ],
+        [
+          "Compte rendu de chantier",
+          "Fait, à faire, bloqué : vos notes dictées, remises en ordre",
+          "Relire avant l'envoi",
+          "Moyen : un mot du métier mal entendu"
+        ],
+        [
+          "Devis",
+          "Les lignes, depuis votre bibliothèque de prix",
+          "Le métré, la marge, l'envoi",
+          "Élevé : une quantité fausse part avec votre signature"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"relance\">Devis sans réponse : deux relances, puis vous appelez</h2>\n<p>Commencez par là. La relance ne touche à aucun prix, et pour ces devis vous vous êtes déjà déplacé.</p>\n<p>Le premier message part trois jours après l'envoi, le second au septième, avec un texte que vous avez approuvé. Si le client répond, tout s'arrête. Sinon, son nom remonte en haut de votre liste : à ce stade, un coup de fil vaut mieux qu'un troisième message.</p>\n<p>Vous préférez essayer seul ? <a href=\"/ressources/templates-n8n\">Notre modèle n8n de relance des devis</a> est gratuit, sans e-mail à laisser. Il lit une feuille Google et s'arrête au brouillon dans Gmail : rien ne part sans vous. n8n est l'outil qui enchaîne ces actions entre vos logiciels.</p>\n<p>Chez vous, c'est un autre papier qui prend les soirées ? Notez vos tâches dans la <a href=\"/ressources/outils/grille-taches-a-automatiser\">grille des tâches à automatiser</a>, gratuite et sans inscription : elle compte les heures par mois et dit laquelle traiter d'abord.</p>",
+      "html_en": "<h2 id=\"relance\">Devis sans réponse : deux relances, puis vous appelez</h2>\n<p>Commencez par là. La relance ne touche à aucun prix, et pour ces devis vous vous êtes déjà déplacé.</p>\n<p>Le premier message part trois jours après l'envoi, le second au septième, avec un texte que vous avez approuvé. Si le client répond, tout s'arrête. Sinon, son nom remonte en haut de votre liste : à ce stade, un coup de fil vaut mieux qu'un troisième message.</p>\n<p>Vous préférez essayer seul ? <a href=\"/ressources/templates-n8n\">Notre modèle n8n de relance des devis</a> est gratuit, sans e-mail à laisser. Il lit une feuille Google et s'arrête au brouillon dans Gmail : rien ne part sans vous. n8n est l'outil qui enchaîne ces actions entre vos logiciels.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"devis\">Le devis : l'outil remplit les lignes, le métré reste à vous</h2>\n<p>La demande arrive déjà triée. Un <a href=\"/services/agent-vocal-ia\">agent vocal</a> note le nom, l'adresse et l'urgence pendant que vous êtes sur l'échelle. Vous gardez votre répondeur ? Ses messages se transcrivent aussi, et chacun devient une fiche.</p>\n<p>Après la visite, vous dictez ce que vous avez vu. L'outil range vos notes en postes, cherche chaque ouvrage dans votre bibliothèque de prix et laisse vide la ligne qu'il ne sait pas chiffrer. Vous complétez, vous relisez, vous envoyez.</p>\n<p>Vos prix tiennent dans votre tête ? Écrivez d'abord ceux de vos travaux courants. Un outil n'a rien à lire dans un souvenir.</p>\n<h3 id=\"consigne-devis\">La consigne à coller ce soir, sans nous</h3>\n<p>Dans Claude ou ChatGPT, dictez vos notes de visite, puis collez ceci.</p>\n<pre><code>Range ces notes de visite en postes de devis.\nPour chaque poste : une désignation claire pour un particulier, l'unité (m², ml, u, forfait) et la quantité que j'ai citée.\nNe mets aucun prix. S'il manque une quantité, écris « à mesurer ».\nTermine par les questions à poser au client.</code></pre>\n<p>Laissez de côté le nom et l'adresse : « salle de bains, Auch » suffit. La <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL conseille</a> d'éviter autant que possible les données personnelles dans ces outils.</p>\n<h3 id=\"sept-jours\">Signé chez le client : aucun acompte avant sept jours</h3>\n<p>Un particulier qui signe chez lui a quatorze jours pour <a href=\"https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032226844/\" rel=\"noopener noreferrer\" target=\"_blank\">se rétracter</a>. Vous ne pouvez <a href=\"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032221339/\" rel=\"noopener noreferrer\" target=\"_blank\">rien encaisser avant sept jours</a>, sauf réparation urgente qu'il vous a demandée. Nous réglons donc la demande d'acompte pour qu'elle parte après ce délai.</p>",
+      "html_en": "<h2 id=\"devis\">Le devis : l'outil remplit les lignes, le métré reste à vous</h2>\n<p>La demande arrive déjà triée. Un <a href=\"/services/agent-vocal-ia\">agent vocal</a> note le nom, l'adresse et l'urgence pendant que vous êtes sur l'échelle. Vous gardez votre répondeur ? Ses messages se transcrivent aussi, et chacun devient une fiche.</p>\n<p>Après la visite, vous dictez ce que vous avez vu. L'outil range vos notes en postes, cherche chaque ouvrage dans votre bibliothèque de prix et laisse vide la ligne qu'il ne sait pas chiffrer. Vous complétez, vous relisez, vous envoyez.</p>\n<p>Vos prix tiennent dans votre tête ? Écrivez d'abord ceux de vos travaux courants. Un outil n'a rien à lire dans un souvenir.</p>\n<h3 id=\"consigne-devis\">La consigne à coller ce soir, sans nous</h3>\n<p>Dans Claude ou ChatGPT, dictez vos notes de visite, puis collez ceci.</p>\n<pre><code>Range ces notes de visite en postes de devis.\nPour chaque poste : une désignation claire pour un particulier, l'unité (m², ml, u, forfait) et la quantité que j'ai citée.\nNe mets aucun prix. S'il manque une quantité, écris « à mesurer ».\nTermine par les questions à poser au client.</code></pre>\n<p>Laissez de côté le nom et l'adresse : « salle de bains, Auch » suffit. La <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL conseille</a> d'éviter autant que possible les données personnelles dans ces outils.</p>\n<h3 id=\"sept-jours\">Signé chez le client : aucun acompte avant sept jours</h3>\n<p>Un particulier qui signe chez lui a quatorze jours pour <a href=\"https://www.legifrance.gouv.fr/codes/id/LEGISCTA000032226844/\" rel=\"noopener noreferrer\" target=\"_blank\">se rétracter</a>. Vous ne pouvez <a href=\"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006069565/LEGISCTA000032221339/\" rel=\"noopener noreferrer\" target=\"_blank\">rien encaisser avant sept jours</a>, sauf réparation urgente qu'il vous a demandée. Nous réglons donc la demande d'acompte pour qu'elle parte après ce délai.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"sous-traitance\">Sous-traitance, retenue de garantie : deux dates que l'outil retient</h2>\n<p>Vous confiez un lot à un confrère ? À partir de 5 000 € HT, vous devez lui demander son attestation de vigilance à la signature, puis tous les six mois (<a href=\"https://www.urssaf.fr/accueil/attestation-vigilance.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>, novembre 2026). Elle certifie qu'il est à jour de ses cotisations. Au plus tard le 27 décembre 2026, cette vérification s'étend à toute la chaîne des sous-traitants (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31422\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>). L'outil réclame chaque attestation à l'échéance et la range avec le chantier.</p>\n<p>À l'autre bout, votre client retient parfois jusqu'à 5 % du prix pour couvrir les réserves. Un an après la réception, la somme vous revient, sauf opposition motivée (<a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000687670/\" rel=\"noopener noreferrer\" target=\"_blank\">loi du 16 juillet 1971</a>). Encore faut-il la réclamer : la date se note le jour de la réception, la lettre est prête le jour venu.</p>\n<p>Ici, aucune IA. Une date et une règle suffisent : c'est moins cher à installer, et plus sûr.</p>",
+      "html_en": "<h2 id=\"sous-traitance\">Sous-traitance, retenue de garantie : deux dates que l'outil retient</h2>\n<p>Vous confiez un lot à un confrère ? À partir de 5 000 € HT, vous devez lui demander son attestation de vigilance à la signature, puis tous les six mois (<a href=\"https://www.urssaf.fr/accueil/attestation-vigilance.html\" rel=\"noopener noreferrer\" target=\"_blank\">Urssaf</a>, novembre 2026). Elle certifie qu'il est à jour de ses cotisations. Au plus tard le 27 décembre 2026, cette vérification s'étend à toute la chaîne des sous-traitants (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31422\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>). L'outil réclame chaque attestation à l'échéance et la range avec le chantier.</p>\n<p>À l'autre bout, votre client retient parfois jusqu'à 5 % du prix pour couvrir les réserves. Un an après la réception, la somme vous revient, sauf opposition motivée (<a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000687670/\" rel=\"noopener noreferrer\" target=\"_blank\">loi du 16 juillet 1971</a>). Encore faut-il la réclamer : la date se note le jour de la réception, la lettre est prête le jour venu.</p>\n<p>Ici, aucune IA. Une date et une règle suffisent : c'est moins cher à installer, et plus sûr.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Obat, Batigest, Graneet : gardez le vôtre, nous relions le reste",
+      "heading_en": "Obat, Batigest, Graneet : gardez le vôtre, nous relions le reste",
+      "columns_fr": [
+        "Votre outil",
+        "Ce qu'il fait déjà",
+        "Où nous intervenons"
+      ],
+      "columns_en": [
+        "Votre outil",
+        "Ce qu'il fait déjà",
+        "Où nous intervenons"
+      ],
+      "rows_fr": [
+        [
+          "Obat",
+          "Un devis dicté, chiffré avec vos prix : en option, 29 € HT par mois (<a href=\"https://www.obat.fr/tarifs/\" rel=\"noopener noreferrer\" target=\"_blank\">Obat</a>, décembre 2026)",
+          "La demande qui arrive par téléphone, par e-mail ou par votre site"
+        ],
+        [
+          "Sage Batigest Connect",
+          "Les relances de clients, les échéances de retenue de garantie (<a href=\"https://www.sage.com/fr-fr/-/media/files/sagedotcom/france/documents/pdf/documentation/fp_batigest_connect_062026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Sage</a>, juin 2026)",
+          "Les messages vocaux, les photos, les attestations"
+        ],
+        [
+          "Graneet",
+          "Les situations de travaux, la retenue, le planning des compagnons (<a href=\"https://www.graneet.com/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Graneet</a>, décembre 2026)",
+          "Simon l'a déjà relié à d'autres logiciels"
+        ],
+        [
+          "Un tableur",
+          "Rien tout seul, mais vos prix y sont écrits",
+          "Tout le reste : c'est souvent le plus simple à relier"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Obat",
+          "Un devis dicté, chiffré avec vos prix : en option, 29 € HT par mois (<a href=\"https://www.obat.fr/tarifs/\" rel=\"noopener noreferrer\" target=\"_blank\">Obat</a>, décembre 2026)",
+          "La demande qui arrive par téléphone, par e-mail ou par votre site"
+        ],
+        [
+          "Sage Batigest Connect",
+          "Les relances de clients, les échéances de retenue de garantie (<a href=\"https://www.sage.com/fr-fr/-/media/files/sagedotcom/france/documents/pdf/documentation/fp_batigest_connect_062026.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Sage</a>, juin 2026)",
+          "Les messages vocaux, les photos, les attestations"
+        ],
+        [
+          "Graneet",
+          "Les situations de travaux, la retenue, le planning des compagnons (<a href=\"https://www.graneet.com/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Graneet</a>, décembre 2026)",
+          "Simon l'a déjà relié à d'autres logiciels"
+        ],
+        [
+          "Un tableur",
+          "Rien tout seul, mais vos prix y sont écrits",
+          "Tout le reste : c'est souvent le plus simple à relier"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<p>Vous avez Obat et vous voulez seulement dicter vos devis ? Prenez leur option, vous n'avez pas besoin de nous. Pas encore de logiciel ? Le <a href=\"/ressources/comparatifs/logiciel-gestion-chantier-btp\">comparatif des logiciels BTP</a> donne les prix et un verdict par taille d'entreprise.</p>\n<p>Tous ne se laissent pas relier de la même façon. Quand l'éditeur ferme la porte, nous passons par les exports, et l'audit le vérifie avant tout devis.</p>\n<p>Il reste ce que vos équipes écrivent au feutre sur un carton. Photos, bons et heures se saisissent mieux dans une <a href=\"/services/application-mobile\">application sur le téléphone du chantier</a>, dès {{prix.web.app.mobile}} € HT. Attendez d'avoir réglé les devis.</p>",
+      "html_en": "<p>Vous avez Obat et vous voulez seulement dicter vos devis ? Prenez leur option, vous n'avez pas besoin de nous. Pas encore de logiciel ? Le <a href=\"/ressources/comparatifs/logiciel-gestion-chantier-btp\">comparatif des logiciels BTP</a> donne les prix et un verdict par taille d'entreprise.</p>\n<p>Tous ne se laissent pas relier de la même façon. Quand l'éditeur ferme la porte, nous passons par les exports, et l'audit le vérifie avant tout devis.</p>\n<p>Il reste ce que vos équipes écrivent au feutre sur un carton. Photos, bons et heures se saisissent mieux dans une <a href=\"/services/application-mobile\">application sur le téléphone du chantier</a>, dès {{prix.web.app.mobile}} € HT. Attendez d'avoir réglé les devis.</p>"
+    },
+    {
+      "type": "cta-final",
+      "h2_fr": "Quel devis avez-vous oublié de relancer ce mois-ci ?",
+      "h2_en": "Quel devis avez-vous oublié de relancer ce mois-ci ?",
+      "body_fr": "Racontez-le, sans nommer le client. Vous saurez, par écrit, à quel moment il s'est perdu.",
+      "body_en": "Racontez-le, sans nommer le client. Vous saurez, par écrit, à quel moment il s'est perdu.",
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "background": "ink"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"limites\">Métré, marge, norme : ce que l'IA ne doit pas chiffrer</h2>\n<ul>\n<li><strong>Le métré.</strong> Une photo ne donne pas une surface. La visite reste à faire.</li>\n<li><strong>La marge.</strong> L'outil ignore vos achats de la semaine et votre taux horaire. Hors de votre bibliothèque, il n'écrit aucun prix.</li>\n<li><strong>La norme.</strong> Un DTU (les règles de l'art, métier par métier) ou une aide à la rénovation se vérifie dans le texte officiel. Une IA se trompe avec aplomb.</li>\n<li><strong>Le RIB.</strong> Un fournisseur annonce un nouveau compte ? Appelez-le, au numéro que vous avez déjà.</li>\n</ul>",
+      "html_en": "<h2 id=\"limites\">Métré, marge, norme : ce que l'IA ne doit pas chiffrer</h2>\n<ul>\n<li><strong>Le métré.</strong> Une photo ne donne pas une surface. La visite reste à faire.</li>\n<li><strong>La marge.</strong> L'outil ignore vos achats de la semaine et votre taux horaire. Hors de votre bibliothèque, il n'écrit aucun prix.</li>\n<li><strong>La norme.</strong> Un DTU (les règles de l'art, métier par métier) ou une aide à la rénovation se vérifie dans le texte officiel. Une IA se trompe avec aplomb.</li>\n<li><strong>Le RIB.</strong> Un fournisseur annonce un nouveau compte ? Appelez-le, au numéro que vous avez déjà.</li>\n</ul>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"etudes-de-cas-du-marche\">Deux entreprises du bâtiment s'y sont mises, sans nous</h2>\n<p><strong>Cas documentés, non réalisés par Waimia.</strong></p>\n<h3 id=\"jeannolin\">Jeannolin, charpente et couverture, cinq personnes en Savoie</h3>\n<p>L'entreprise a changé de logiciel : le nouveau rédige le devis, le quantifie et signale quand le client l'ouvre. Gain estimé par l'entreprise : d'une heure à une heure trente par jour (<a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/comment-0\" rel=\"noopener noreferrer\" target=\"_blank\">France Num</a>, juin 2026). Prix et quantités sont contrôlés avant chaque envoi.</p>\n<h3 id=\"tri-energie\">Tri-Énergie, couverture et photovoltaïque, en Loire-Atlantique</h3>\n<p>Avec n8n, un outil lit les e-mails, ouvre le PDF d'une commande et la crée dans le logiciel commercial (<a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/une\" rel=\"noopener noreferrer\" target=\"_blank\">France Num</a>, janvier 2026). La transcription de la vidéo hésite entre 23 heures et « 2 à 3 heures » gagnées par semaine : nous ne retenons aucun des deux.</p>\n<p>De notre côté, nous n'avons pas encore de devis automatisé à vous montrer chez un artisan. Le vôtre commence donc par un essai sur vos anciens devis : l'outil dit lesquels il aurait relancés, et vous comparez avec ce qui s'est passé.</p>",
+      "html_en": "<h2 id=\"etudes-de-cas-du-marche\">Deux entreprises du bâtiment s'y sont mises, sans nous</h2>\n<p><strong>Cas documentés, non réalisés par Waimia.</strong></p>\n<h3 id=\"jeannolin\">Jeannolin, charpente et couverture, cinq personnes en Savoie</h3>\n<p>L'entreprise a changé de logiciel : le nouveau rédige le devis, le quantifie et signale quand le client l'ouvre. Gain estimé par l'entreprise : d'une heure à une heure trente par jour (<a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/comment-0\" rel=\"noopener noreferrer\" target=\"_blank\">France Num</a>, juin 2026). Prix et quantités sont contrôlés avant chaque envoi.</p>\n<h3 id=\"tri-energie\">Tri-Énergie, couverture et photovoltaïque, en Loire-Atlantique</h3>\n<p>Avec n8n, un outil lit les e-mails, ouvre le PDF d'une commande et la crée dans le logiciel commercial (<a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/une\" rel=\"noopener noreferrer\" target=\"_blank\">France Num</a>, janvier 2026). La transcription de la vidéo hésite entre 23 heures et « 2 à 3 heures » gagnées par semaine : nous ne retenons aucun des deux.</p>\n<p>De notre côté, nous n'avons pas encore de devis automatisé à vous montrer chez un artisan. Le vôtre commence donc par un essai sur vos anciens devis : l'outil dit lesquels il aurait relancés, et vous comparez avec ce qui s'est passé.</p>"
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "kicker_fr": "Prix",
+      "kicker_en": "Prix",
+      "h2_fr": "Combien coûte l'IA pour un artisan : dès {{prix.pilote}} € HT, une tâche en service",
+      "h2_en": "Combien coûte l'IA pour un artisan : dès {{prix.pilote}} € HT, une tâche en service",
+      "lede_fr": "Le devis monte avec le nombre de logiciels à relier. Il baisse quand vous commencez par une seule tâche et que vos prix sont déjà écrits.",
+      "lede_en": "Le devis monte avec le nombre de logiciels à relier. Il baisse quand vous commencez par une seule tâche et que vos prix sont déjà écrits.",
+      "tiers": [
+        {
+          "name_fr": "Une première tâche",
+          "name_en": "Une première tâche",
           "price": "dès {{prix.pilote}} €",
-          "period_fr": "mise en production · HT",
-          "period_en": "going into production · ex VAT",
+          "period_fr": "sur devis · HT",
+          "period_en": "sur devis · HT",
           "features_fr": [
-            "Tri, devis pré-remplis ou relances en production, branchés à vos outils",
-            "Validation humaine avant tout envoi, journal des actions",
-            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
-            "Vous gardez les workflows, les accès et les données"
+            "Une seule : la relance, le tri des demandes ou le devis préparé",
+            "Branchée à votre logiciel, ou à votre tableur",
+            "Essayée sur vos anciens devis avant le premier envoi",
+            "La personne qui s'en sert est formée"
           ],
           "features_en": [
-            "Sorting, pre-filled quotes or follow-ups in production, wired to your tools",
-            "Human approval before anything is sent, action log",
-            "Changes after delivery: {{prix.horaire}} € ex VAT an hour, no forced subscription",
-            "You keep the workflows, the access and the data"
+            "Une seule : la relance, le tri des demandes ou le devis préparé",
+            "Branchée à votre logiciel, ou à votre tableur",
+            "Essayée sur vos anciens devis avant le premier envoi",
+            "La personne qui s'en sert est formée"
+          ],
+          "featured": true,
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit",
+            "label_en": "Réserver l'audit gratuit",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          }
+        },
+        {
+          "name_fr": "Ensuite, chaque mois",
+          "name_en": "Ensuite, chaque mois",
+          "price": "dès {{prix.maintenance.p1}} €",
+          "period_fr": "par mois · HT",
+          "period_en": "par mois · HT",
+          "features_fr": [
+            "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
+            "Le modèle d'IA et n8n en plus, au coût réel, sans marge",
+            "Vous arrêtez quand vous voulez"
+          ],
+          "features_en": [
+            "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
+            "Le modèle d'IA et n8n en plus, au coût réel, sans marge",
+            "Vous arrêtez quand vous voulez"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=sequences-de-suivi&intent=suite",
+            "label_fr": "Réserver l'audit gratuit",
+            "label_en": "Réserver l'audit gratuit",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           }
         }
+      ],
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis. Vos prix ne sont écrits nulle part ? Un cadrage de dix heures, facultatif, à {{prix.sprint}} € HT, les met à plat et teste l'outil dessus. Il se déduit du projet signé sous 30 jours.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis. Vos prix ne sont écrits nulle part ? Un cadrage de dix heures, facultatif, à {{prix.sprint}} € HT, les met à plat et teste l'outil dessus. Il se déduit du projet signé sous 30 jours."
+    },
+    {
+      "type": "process-steps",
+      "h2_fr": "De dix vieux devis à la première relance",
+      "h2_en": "De dix vieux devis à la première relance",
+      "background": "paper",
+      "steps": [
+        {
+          "title_fr": "L'audit",
+          "title_en": "L'audit",
+          "body_fr": "Vous sortez dix devis récents. Nous regardons d'où venait chaque demande, combien de soirs elle a pris et comment elle a fini.",
+          "body_en": "Vous sortez dix devis récents. Nous regardons d'où venait chaque demande, combien de soirs elle a pris et comment elle a fini.",
+          "meta_fr": "45 minutes, en visio",
+          "meta_en": "45 minutes, en visio"
+        },
+        {
+          "title_fr": "La cartographie écrite",
+          "title_en": "La cartographie écrite",
+          "body_fr": "Vos tâches, avec un ou deux chantiers classés. Si votre logiciel suffit, c'est écrit aussi.",
+          "body_en": "Vos tâches, avec un ou deux chantiers classés. Si votre logiciel suffit, c'est écrit aussi.",
+          "meta_fr": "Sous trois jours ouvrés",
+          "meta_en": "Sous trois jours ouvrés"
+        },
+        {
+          "title_fr": "L'essai à blanc",
+          "title_en": "L'essai à blanc",
+          "body_fr": "L'outil relit vos anciens devis et liste ceux qu'il aurait relancés. Rien ne part chez vos clients.",
+          "body_en": "L'outil relit vos anciens devis et liste ceux qu'il aurait relancés. Rien ne part chez vos clients.",
+          "meta_fr": "Avant la mise en service",
+          "meta_en": "Avant la mise en service"
+        },
+        {
+          "title_fr": "La mise en service",
+          "title_en": "La mise en service",
+          "body_fr": "Vous comptez ensuite les devis envoyés, relancés et signés. Les chiffres sont les vôtres.",
+          "body_en": "Vous comptez ensuite les devis envoyés, relancés et signés. Les chiffres sont les vôtres.",
+          "meta_fr": "Une seule tâche d'abord",
+          "meta_en": "Une seule tâche d'abord"
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"site\">Pas assez de chantiers ? Commencez par la fiche Google et un site</h2>\n<p>Trier les demandes ne sert à rien quand personne n'appelle. <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a>, peintre dans le Gers, était en page 6 de Google. Dix semaines plus tard, il est en page 1 sur de nombreuses recherches locales (relevé en 2026). Tout s'est fait à distance.</p>\n<p>La fiche Google est gratuite : remplissez-la en premier. La <a href=\"/services/site-internet-artisan\">création d'un site internet pour artisan</a> vient ensuite, cinq pages pour {{prix.web.site.vitrine}} € HT, à prix fixe.</p>",
+      "html_en": "<h2 id=\"site\">Pas assez de chantiers ? Commencez par la fiche Google et un site</h2>\n<p>Trier les demandes ne sert à rien quand personne n'appelle. <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a>, peintre dans le Gers, était en page 6 de Google. Dix semaines plus tard, il est en page 1 sur de nombreuses recherches locales (relevé en 2026). Tout s'est fait à distance.</p>\n<p>La fiche Google est gratuite : remplissez-la en premier. La <a href=\"/services/site-internet-artisan\">création d'un site internet pour artisan</a> vient ensuite, cinq pages pour {{prix.web.site.vitrine}} € HT, à prix fixe.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Devis, CRM, dictée : ce que demandent les artisans",
+      "h2_en": "Devis, CRM, dictée : ce que demandent les artisans",
+      "items": [
+        {
+          "q_fr": "ChatGPT peut-il faire un devis de travaux ?",
+          "q_en": "ChatGPT peut-il faire un devis de travaux ?",
+          "a_fr": "Il range vos notes de visite en postes, avec les unités et les quantités que vous avez citées. Vos prix, il ne les connaît pas : ceux qu'il propose viennent d'ailleurs. Les mentions obligatoires se prennent dans votre modèle de devis, dont la <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis\" rel=\"noopener noreferrer\" target=\"_blank\">DGCCRF</a> (la répression des fraudes) donne la liste pour le dépannage, la réparation et l'entretien.",
+          "a_en": "Il range vos notes de visite en postes, avec les unités et les quantités que vous avez citées. Vos prix, il ne les connaît pas : ceux qu'il propose viennent d'ailleurs. Les mentions obligatoires se prennent dans votre modèle de devis, dont la <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/devis\" rel=\"noopener noreferrer\" target=\"_blank\">DGCCRF</a> (la répression des fraudes) donne la liste pour le dépannage, la réparation et l'entretien."
+        },
+        {
+          "q_fr": "Faut-il un CRM quand on est artisan ?",
+          "q_en": "Faut-il un CRM quand on est artisan ?",
+          "a_fr": "Seul, non. Un CRM est le fichier qui suit chaque client, de l'appel à la signature. Une liste des demandes, relue chaque matin, fait le même travail. Il devient utile dans une entreprise du BTP où deux personnes rappellent les mêmes clients.",
+          "a_en": "Seul, non. Un CRM est le fichier qui suit chaque client, de l'appel à la signature. Une liste des demandes, relue chaque matin, fait le même travail. Il devient utile dans une entreprise du BTP où deux personnes rappellent les mêmes clients."
+        },
+        {
+          "q_fr": "Peut-on dicter un compte rendu de chantier ?",
+          "q_en": "Peut-on dicter un compte rendu de chantier ?",
+          "a_fr": "Oui, en quittant le chantier plutôt que le soir. Essayez la dictée sur vos mots à vous, BA13, ragréage, mètre linéaire : c'est là qu'elle se trompe. Et relisez avant que le client reçoive le texte.",
+          "a_en": "Oui, en quittant le chantier plutôt que le soir. Essayez la dictée sur vos mots à vous, BA13, ragréage, mètre linéaire : c'est là qu'elle se trompe. Et relisez avant que le client reçoive le texte."
+        },
+        {
+          "q_fr": "Le client saura-t-il qu'il parle à une IA ?",
+          "q_en": "Le client saura-t-il qu'il parle à une IA ?",
+          "a_fr": "Oui. L'agent vocal l'annonce en décrochant, comme <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">le règlement européen sur l'IA</a> le demande depuis le 2 août 2026. Il prend le message ; c'est vous qui rappelez.",
+          "a_en": "Oui. L'agent vocal l'annonce en décrochant, comme <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">le règlement européen sur l'IA</a> le demande depuis le 2 août 2026. Il prend le message ; c'est vous qui rappelez."
+        },
+        {
+          "q_fr": "Que deviennent les coordonnées de mes clients ?",
+          "q_en": "Que deviennent les coordonnées de mes clients ?",
+          "a_fr": "Avant de brancher, nous écrivons ce que l'outil lit, ce qu'il garde et pendant combien de temps. Il ne lit que ce que la tâche demande. Pour une relance : un nom, un devis, une date d'envoi.",
+          "a_en": "Avant de brancher, nous écrivons ce que l'outil lit, ce qu'il garde et pendant combien de temps. Il ne lit que ce que la tâche demande. Pour une relance : un nom, un devis, une date d'envoi."
+        },
+        {
+          "q_fr": "Et pour répondre à un appel d'offres ?",
+          "q_en": "Et pour répondre à un appel d'offres ?",
+          "a_fr": "L'IA lit le dossier, relève les pièces à fournir et les clauses à risque. Elle ne dit pas si votre solution respecte une norme. La méthode est dans <a href=\"/blog/ia-reponse-appel-offres-pme\">IA et réponse aux appels d'offres</a>.",
+          "a_en": "L'IA lit le dossier, relève les pièces à fournir et les clauses à risque. Elle ne dit pas si votre solution respecte une norme. La méthode est dans <a href=\"/blog/ia-reponse-appel-offres-pme\">IA et réponse aux appels d'offres</a>."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "h2_fr": "Sortez vos dix derniers devis : combien ont été relancés ?",
+      "h2_en": "Sortez vos dix derniers devis : combien ont été relancés ?",
+      "subtitle_fr": "Gardez-les sous la main pour l'appel. Nous les relisons avec vous, puis nous vous écrivons laquelle de vos tâches du soir peut partir en premier.",
+      "subtitle_en": "Gardez-les sous la main pour l'appel. Nous les relisons avec vous, puis nous vous écrivons laquelle de vos tâches du soir peut partir en premier.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Réserver l'audit gratuit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "accent"
+        },
+        {
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "Comment se passe l'audit",
+          "href": "/audit-ia-pme",
+          "variant": "ghost"
+        }
       ]
     }
-  ],
-  "updatedAt": "2026-12-23"
+  ]
 }

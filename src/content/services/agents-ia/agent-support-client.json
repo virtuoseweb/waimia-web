@@ -1,13 +1,13 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Agence chatbot et agent IA de service client · Waimia",
-  "seoTitle_fr": "Chatbot service client et SAV : agent IA, relais humain",
+  "title_fr": "Chatbot et agent IA de service client pour PME · Waimia",
+  "seoTitle_fr": "Chatbot service client : agent IA et relais humain",
   "title_en": "Chatbot and AI customer service agent agency · Waimia",
-  "description_fr": "Chatbot SAV : un agent IA répond à vos clients depuis votre documentation et votre CRM, crée le ticket et passe la main à un humain. Audit gratuit.",
+  "description_fr": "Chatbot de service client pour PME : un agent IA répond depuis vos documents, ouvre le ticket et passe la main à une personne. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Customer service chatbot and AI agent: it answers from your knowledge base, creates the ticket, hands over to a human. Scoping €{{prix.sprint.en}} excl. VAT. Free audit.",
   "slug": "agent-support-client",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "agents",
   "tags": [
     "agent-support-client",
@@ -19,37 +19,37 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agent de support client et chatbot IA pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Combien coûte un chatbot de service client pour une PME ?",
-      "a": "Dès {{prix.pilote}} € HT pour le pilote, qui met l'agent en production ; le prix du devis dépend du nombre de sources et d'outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle dépend du volume de conversations : il est refacturé au coût réel, sans marge, et estimé avant le lancement."
+      "q": "Combien de temps pour le mettre en place ?",
+      "a": "Le délai est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment automatiser le service client."
     },
     {
-      "q": "Chatbot scripté ou agent IA : quelle différence ?",
-      "a": "Un chatbot scripté suit un arbre de décision écrit à l'avance et bloque dès qu'on en sort. Un agent IA comprend une demande formulée librement, cherche la réponse dans vos sources et agit dans vos outils. Il coûte plus cher à concevoir et exige une base de connaissance tenue à jour. Si vos questions sont peu nombreuses et toujours les mêmes, je vous conseille l'arbre."
+      "q": "Et s'il donne une mauvaise réponse à un client ?",
+      "a": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et un échantillon est relu chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une base de connaissance à jour, et quelqu'un pour la tenir."
     },
     {
-      "q": "Le chatbot peut-il donner une mauvaise réponse à un client ?",
-      "a": "Oui, et c'est le risque principal. Nous le réduisons en l'obligeant à répondre depuis vos seules sources et à escalader quand il n'en trouve pas. Chaque réponse est journalisée, et un échantillon est relu chaque semaine au démarrage."
+      "q": "Chatbot, agent conversationnel, agent IA : quelle différence ?",
+      "a": "Un agent conversationnel est un programme avec lequel on dialogue, par écrit ou de vive voix ; le chatbot en est la forme écrite. L'ancien modèle suit un arbre, « Livraison, tapez 1 », et bloque dès que le client sort des cases. Avec l'intelligence artificielle, il comprend une phrase tapée vite, fautes comprises. Il devient un agent IA quand il peut agir : ouvrir la commande, créer le ticket. Un chatbot de support informatique suit la même mécanique, pour vos salariés cette fois : un mot de passe, une imprimante, une demande de congé."
     },
     {
-      "q": "Chatbot service client : que prévoir pour le RGPD et l'AI Act ?",
-      "a": "Prévenir le client qu'il parle à un agent automatisé, limiter les données envoyées au modèle, fixer une durée de conservation des échanges et inscrire le traitement à votre registre. Nous fournissons la fiche descriptive du traitement. L'article 50 de l'AI Act s'applique depuis le 2 août 2026 : l'annonce se fait au plus tard au premier échange, et le mot « assistant » ne suffit pas."
+      "q": "Peut-on créer un chatbot soi-même, ou faut-il une agence ?",
+      "a": "Soi-même, si la réponse est la même pour tous : un logiciel de chat s'installe sur un site en y collant quelques lignes. Dès qu'il doit ouvrir une commande ou une facture, il faut le relier, l'essayer et le surveiller. C'est ce que fait une agence de chatbot : elle le relie à vos vraies sources, écrit avec vous les réponses et les cas à passer, puis relit ses échanges après l'ouverture. Avec un logiciel, ce travail revient à votre équipe."
     },
     {
-      "q": "Combien de temps pour automatiser un service client ?",
-      "a": "Le délai est écrit dans votre devis, pour un premier lot de questions récurrentes. Votre documentation en décide : si les réponses sont déjà écrites, c'est plus court ; s'il faut les rédiger, c'est là que le temps passe."
+      "q": "L'agent de Zendesk ou celui d'Intercom suffit-il ?",
+      "a": "Souvent, si vous êtes déjà chez l'un des deux et que vos articles d'aide sont à jour : allumez-le sur quelques sujets, vous n'avez pas besoin de nous. Lisez d'abord le mot « résolu ». Chez Intercom, un client qui lit la réponse et s'en va compte comme une demande réglée, même déçu (aide d'Intercom). Zendesk fait relire l'échange par une IA, et ne compte que les demandes vérifiées (aide de Zendesk). Posez un plafond de dépense le premier jour. Un agent sur mesure prend son sens quand la réponse est dans la commande, le stock ou un logiciel à vous."
     },
     {
-      "q": "Agence chatbot ou logiciel de chatbot : que choisir pour son service client ?",
-      "a": "Un logiciel de chatbot s'installe vite, mais il répond à partir de ce qu'on y a saisi, et vos équipes le configurent. Une agence branche l'agent sur vos vraies sources (documentation, CRM, suivi de commandes), règle l'escalade vers une personne et suit les réponses après la mise en ligne. Si vos demandes sont simples et peu nombreuses, prenez un logiciel. Si votre service client vit déjà dans HubSpot et que vos demandes sont courantes, essayez d'abord son agent. Dans les deux cas, nous vous le disons dès l'audit gratuit."
+      "q": "ChatGPT peut-il répondre à nos clients dans Zendesk ?",
+      "a": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (aide d'OpenAI) ; comptez 20 $ par personne et par mois à l'année (ChatGPT Business, décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent."
     },
     {
-      "q": "Quand déconseillez-vous un chatbot de service client ?",
-      "a": "Si vous recevez moins d'une dizaine de demandes par semaine : une FAQ à jour suffit. Si chaque demande est un cas particulier qui exige un expert, ou si vos procédures ne sont pas écrites et que personne n'a le temps de les écrire. Il prend le récurrent, pas les cas complexes : il ne remplace pas l'équipe."
+      "q": "Que demandent l'AI Act et le RGPD ?",
+      "a": "Depuis le 2 août 2026, l'AI Act, la loi européenne sur l'IA, veut que le client sache qu'il parle à une IA, au plus tard au premier échange. Voici des exemples d'annonce. Côté RGPD, le règlement sur les données personnelles : peu de données, une durée fixée, une ligne dans votre registre. Nous vous en donnons le texte."
     }
   ],
   "faq_en": [
@@ -86,83 +86,83 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Chatbot et agent de service client",
+      "media_src": "/images/line-art/livrable-agents-production.svg",
+      "media_alt_fr": "Pictogramme : un robot posé sur un socle",
+      "media_alt_en": "Icon: a robot on a stand",
+      "kicker_fr": "Chatbot et agent de service client",
       "kicker_en": "§ Customer service chatbot and agent",
-      "h1_fr": "<i class=\"acc\">Chatbot</i> SAV et agent IA pour votre service client",
+      "h1_fr": "Chatbot de service client : un agent IA qui sait passer la main",
       "h1_en": "<i class=\"acc\">Chatbot</i> and AI agent for your customer service",
-      "lede_fr": "Notre chatbot de service client, un agent IA, répond depuis votre documentation et votre CRM, crée un ticket quand il ne sait pas et passe la main à une personne.",
-      "lede_en": "Our customer service chatbot, an AI agent, answers from your documentation and your CRM, creates a ticket when it does not know, and hands over to a person.",
+      "lede_fr": "Vendredi, 19 h 40. Un client demande si la taille 42 est en stock, et tout le monde est parti. L'agent répond s'il sait ; sinon, une personne reprend lundi.",
+      "lede_en": "Vendredi, 19 h 40. Un client demande si la taille 42 est en stock, et tout le monde est parti. L'agent répond s'il sait ; sinon, une personne reprend lundi.",
       "badges": [
         {
-          "label_fr": "Répond depuis vos sources",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Answers from your sources"
         },
         {
-          "label_fr": "Email, formulaire, chat",
+          "label_fr": "Site, WhatsApp, e-mail",
           "label_en": "Email, form, chat"
         },
         {
-          "label_fr": "Escalade vers un humain",
+          "label_fr": "Dit qu'il est une IA",
           "label_en": "Escalation to a human"
         },
         {
-          "label_fr": "Taux d'escalade suivi",
+          "label_fr": "Un relais humain, toujours",
           "label_en": "Escalation rate tracked"
         }
       ],
-      "cta_sub_fr": "Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "cta_sub_fr": "Vous saurez aussi, par écrit, quels messages confier à un agent.",
       "cta_sub_en": "Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.",
       "cta_primary": {
-        "label_fr": "Réserver l'audit gratuit →",
+        "label_fr": "Réserver l'audit gratuit",
         "label_en": "Book the free audit →",
         "href": "/contact?offer=audit-ia-pme&intent=audit",
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Comparer avec Zendesk et Intercom",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme",
+        "href": "#zendesk-intercom",
         "variant": "ghost"
       },
-      "media_src": "/images/line-art/livrable-agents-production.svg",
-      "media_alt_fr": "Pictogramme : un robot posé sur un socle",
-      "media_alt_en": "Icon: a robot on a stand",
       "founder": {
         "photo": "/images/simon/simon-beros-avatar.webp",
         "alt_fr": "Photo de Simon Beros",
         "alt_en": "Photo of Simon Beros",
         "name": "Simon",
-        "line_fr": "Si vos demandes sont peu nombreuses et toujours les mêmes, je vous conseille un arbre de décision plutôt qu'un agent IA.",
+        "line_fr": "Moins de dix demandes par semaine ? Gardez votre argent : une page de questions bien écrite suffit.",
         "line_en": "If your requests are few and always the same, I recommend a decision tree rather than an AI agent."
       }
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "10 h",
-          "label_fr": "de sprint de cadrage facultatif, à prix fixe : vos demandes cartographiées, un premier agent testé",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "le premier agent, sur devis",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "Délai au devis",
-          "label_fr": "pour un premier agent testé sur vos vraies demandes",
+          "value": "Dès {{prix.maintenance.p1}} € HT",
+          "label_fr": "l'entretien, chaque mois, {{prix.hebergement}} € d'hébergement compris",
           "label_en": "for a first support agent, written in your quote",
           "emphasis": false
         },
         {
-          "value": "Vos sources",
-          "label_fr": "FAQ, documentation, CRM, suivi de commandes",
+          "value": "Vos réponses",
+          "label_fr": "approuvées par vous avant son ouverture",
           "label_en": "FAQ, documentation, CRM, order tracking",
           "emphasis": false
         },
         {
-          "value": "À vous",
-          "label_fr": "base de connaissance, règles et connecteurs",
+          "value": "Une personne",
+          "label_fr": "pour les remboursements, les litiges et les clients fâchés",
           "label_en": "knowledge base, rules and connectors",
           "emphasis": false
         }
@@ -171,298 +171,297 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Chatbot SAV, chatbot support client, relation client : quelle différence ?",
-      "question_en": "After-sales chatbot, customer support chatbot, customer relations: what is the difference?",
-      "term_fr": "Chatbot de support client",
-      "term_en": "Customer support chatbot",
-      "answer_fr": "Un même agent, trois noms selon la file qu'il décharge : chatbot SAV pour l'après-vente (suivi de commande, délais, factures), chatbot support client pour l'usage et le compte, relation client quand il déplace aussi un rendez-vous. Dans tous les cas, il répond depuis vos sources et passe la main à une personne quand elles se taisent.",
-      "answer_en": "One agent goes by several names, depending on the queue it takes off your team. The after-sales chatbot handles order tracking, lead times and invoices. The customer support chatbot answers usage and account questions. In customer relations, it also covers requests such as an appointment to move. In every case it answers from your sources and hands over to a human when it finds none."
+      "anchor": "reponse-courte",
+      "question_fr": "Que peut faire un chatbot de service client, et combien coûte-t-il ?",
+      "question_en": "Que peut faire un chatbot de service client, et combien coûte-t-il ?",
+      "answer_fr": "Un chatbot de service client répond aux questions qui reviennent, à partir de vos documents et du suivi de commande, puis passe le reste à une personne. Waimia le relie à votre site et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Il dit qu'il est une IA, et ne promet jamais seul un remboursement.",
+      "answer_en": "Un chatbot de service client répond aux questions qui reviennent, à partir de vos documents et du suivi de commande, puis passe le reste à une personne. Waimia le relie à votre site et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Il dit qu'il est une IA, et ne promet jamais seul un remboursement."
     },
     {
       "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que l'agent fait, ce qui vous reste",
-      "kicker_en": "§ What the agent does, what you keep",
-      "title_fr": "Ce que l'agent fait, et ce qui vous reste à la fin",
-      "title_en": "What the agent does, and what you keep at the end",
-      "lead_fr": "La base de connaissance est le livrable qui dure : elle sert l'agent comme vos équipes.",
-      "lead_en": "The knowledge base is the most lasting deliverable: it serves the agent and your teams alike.",
+      "background": "paper-2",
+      "anchor": "canaux",
+      "kicker_fr": "Ce que l'agent a le droit de faire",
+      "kicker_en": "Ce que l'agent a le droit de faire",
+      "title_fr": "Sur le site, il répond ; par e-mail, il prépare et vous envoyez",
+      "title_en": "Sur le site, il répond ; par e-mail, il prépare et vous envoyez",
+      "lead_fr": "Pour une question simple, le client n'attend presque plus. Les cas difficiles restent à votre équipe, qui retrouve du temps pour eux.",
+      "lead_en": "Pour une question simple, le client n'attend presque plus. Les cas difficiles restent à votre équipe, qui retrouve du temps pour eux.",
       "items": [
         {
-          "title_fr": "Ce qu'il traite seul",
-          "title_en": "What it handles alone",
-          "body_fr": "Suivi de commande, rendez-vous, facture : il répond sources à l'appui, crée un ticket, met à jour une fiche client.",
-          "body_en": "Order tracking, appointments, invoices: it answers with its sources, creates a ticket, updates a customer record.",
-          "format_fr": "AGENT",
-          "format_en": "AGENT"
+          "title_fr": "Sur le chat du site",
+          "title_en": "Sur le chat du site",
+          "body_fr": "Il répond aussitôt, avec les réponses que vous avez approuvées avant l'ouverture, et il dit qu'il est une IA.",
+          "body_en": "Il répond aussitôt, avec les réponses que vous avez approuvées avant l'ouverture, et il dit qu'il est une IA.",
+          "format_fr": "Il répond",
+          "format_en": "Il répond"
         },
         {
-          "title_fr": "Ce qu'il laisse à votre équipe",
-          "title_en": "What it leaves to your team",
-          "body_fr": "Remboursement, geste commercial, modification de contrat : il prépare le dossier, votre équipe tranche.",
-          "body_en": "Refund, goodwill gesture, contract change: it prepares the file, your team decides.",
-          "format_fr": "RELAIS HUMAIN",
-          "format_en": "HUMAN HANDOVER"
+          "title_fr": "Sur WhatsApp",
+          "title_en": "Sur WhatsApp",
+          "body_fr": "Il répond librement pendant les 24 heures qui suivent le message. Ensuite, Meta n'accepte que des messages types, approuvés d'avance (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">règles de WhatsApp Business</a>, septembre 2026).",
+          "body_en": "Il répond librement pendant les 24 heures qui suivent le message. Ensuite, Meta n'accepte que des messages types, approuvés d'avance (<a href=\"https://whatsappbusiness.com/fr/policy/\" rel=\"noopener noreferrer\" target=\"_blank\">règles de WhatsApp Business</a>, septembre 2026).",
+          "format_fr": "Il répond",
+          "format_en": "Il répond"
         },
         {
-          "title_fr": "La cartographie des demandes",
-          "title_en": "The request map",
-          "body_fr": "Les types de demandes, leur volume, et pour chacune : réponse automatique ou escalade.",
-          "body_en": "Request types, their volume, and for each: automatic answer or escalation.",
-          "format_fr": "CARTE",
-          "format_en": "CARTE"
+          "title_fr": "Par e-mail ou formulaire",
+          "title_en": "Par e-mail ou formulaire",
+          "body_fr": "Il ouvre la commande et rédige un brouillon. Chez <a href=\"/cas-clients/brow-x-professionnel\">Brow.X</a>, une boutique où notre agent est en test, l'équipe relit chaque réponse avant de l'envoyer.",
+          "body_en": "Il ouvre la commande et rédige un brouillon. Chez <a href=\"/cas-clients/brow-x-professionnel\">Brow.X</a>, une boutique où notre agent est en test, l'équipe relit chaque réponse avant de l'envoyer.",
+          "format_fr": "Il prépare",
+          "format_en": "Il prépare"
         },
         {
-          "title_fr": "La base de connaissance",
-          "title_en": "The knowledge base",
-          "body_fr": "Vos procédures et réponses mises au propre, structurées, avec un responsable de mise à jour.",
-          "body_en": "Your procedures and answers cleaned up, structured, with an owner for updates.",
-          "format_fr": "BASE",
-          "format_en": "BASE"
+          "title_fr": "Au téléphone",
+          "title_en": "Au téléphone",
+          "body_fr": "C'est le métier d'un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a>, qui répond de vive voix et note la demande.",
+          "body_en": "C'est le métier d'un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a>, qui répond de vive voix et note la demande.",
+          "format_fr": "Un autre agent",
+          "format_en": "Un autre agent"
         },
         {
-          "title_fr": "L'agent et ses règles",
-          "title_en": "The agent and its rules",
-          "body_fr": "Consignes, périmètre, règles d'escalade et connexions, remis avec leur documentation. Le modèle peut être Claude ou OpenAI.",
-          "body_en": "Instructions, scope, escalation rules and connections, handed over with their documentation. The model can be Claude or OpenAI.",
-          "format_fr": "AGENT",
-          "format_en": "AGENT"
+          "title_fr": "Quand il ne sait pas",
+          "title_en": "Quand il ne sait pas",
+          "body_fr": "Il le dit. Exemple inventé : « La notice s'arrête là, et moi aussi. Je passe votre message à Karim, avec votre commande. » La cliente ne répète rien.",
+          "body_en": "Il le dit. Exemple inventé : « La notice s'arrête là, et moi aussi. Je passe votre message à Karim, avec votre commande. » La cliente ne répète rien.",
+          "format_fr": "Il passe la main",
+          "format_en": "Il passe la main"
         },
         {
-          "title_fr": "Le tableau de suivi",
-          "title_en": "The tracking dashboard",
-          "body_fr": "Volume traité, taux d'escalade, questions sans réponse.",
-          "body_en": "Volume handled, escalation rate, unanswered questions.",
-          "format_fr": "SUIVI",
-          "format_en": "SUIVI"
+          "title_fr": "Ce qu'il ne fait jamais",
+          "title_en": "Ce qu'il ne fait jamais",
+          "body_fr": "Rembourser, accorder une remise, toucher à un contrat. Il prépare le dossier, une personne décide.",
+          "body_en": "Rembourser, accorder une remise, toucher à un contrat. Il prépare le dossier, une personne décide.",
+          "format_fr": "Une personne",
+          "format_en": "Une personne"
         }
-      ],
-      "layout": "rows-divided"
+      ]
     },
     {
       "type": "case-card-grid",
       "background": "ink",
       "fig_num": "Fig. 05",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Réalisations · cas en cours, aucun chiffre publié",
-      "spec_en": "Work · case in progress, no figure published",
-      "h2_fr": "Un cas en cours, sans chiffre publié, et le projet interne qui pose les garde-fous",
-      "h2_en": "A case in progress, no figure published, and the internal project that sets the safeguards",
       "case_label_fr": "CAS",
-      "case_label_en": "CASE",
+      "case_label_en": "CAS",
       "sector_label_fr": "Secteur · État",
-      "sector_label_en": "Sector · Status",
+      "sector_label_en": "Secteur · État",
       "impact_label_fr": "Ce que dit la fiche",
-      "impact_label_en": "What the case page says",
+      "impact_label_en": "Ce que dit la fiche",
+      "all_href": "/cas-clients",
+      "anchor": "realisations",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Réalisations",
+      "h2_fr": "Chez deux clients, l'agent attend un oui avant d'agir",
+      "h2_en": "Chez deux clients, l'agent attend un oui avant d'agir",
+      "spec_fr": "Celui de Brow.X est en test, et nous ne publions aucun chiffre tant que l'essai dure. Createca, un centre d'art-thérapie, se sert du sien depuis octobre 2026 : l'agent modifie le site, montre ce qu'il a fait et attend un oui pour publier.",
+      "spec_en": "Celui de Brow.X est en test, et nous ne publions aucun chiffre tant que l'essai dure. Createca, un centre d'art-thérapie, se sert du sien depuis octobre 2026 : l'agent modifie le site, montre ce qu'il a fait et attend un oui pour publier.",
       "cases": [
         {
           "ref": "cases/brow-x-professionnel"
         },
         {
-          "ref": "cases/waimia-os"
+          "ref": "cases/createca"
         }
       ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients",
-      "reveal_mode": "cursor"
+      "all_label_fr": "Voir toutes les réalisations",
+      "all_label_en": "Voir toutes les réalisations"
     },
     {
-      "type": "editorial-timeline",
-      "background": "paper-3",
-      "orientation": "vertical",
-      "numbered": true,
-      "eyebrow_fr": "§ Méthode et délais",
-      "eyebrow_en": "§ Method and lead times",
-      "title_fr": "Comment se déroule la mise en place",
-      "title_en": "How the rollout runs",
-      "events": [
+      "type": "process-steps",
+      "background": "paper",
+      "anchor": "trier",
+      "kicker_fr": "Par où commencer",
+      "kicker_en": "Par où commencer",
+      "h2_fr": "Triez vos 200 derniers messages : trois tas, trois solutions",
+      "h2_en": "Triez vos 200 derniers messages : trois tas, trois solutions",
+      "intro_fr": "Avant de choisir un outil, sortez-les et classez-les. Une fois les noms retirés, ChatGPT ou Claude peut même faire le premier tri.",
+      "intro_en": "Avant de choisir un outil, sortez-les et classez-les. Une fois les noms retirés, ChatGPT ou Claude peut même faire le premier tri.",
+      "steps": [
         {
-          "num": "01",
-          "title_fr": "Audit gratuit",
-          "title_en": "Free audit",
-          "meta_fr": "45 minutes",
-          "meta_en": "45 minutes",
-          "body_fr": "Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
-          "body_en": "Within three business days, you receive a written map and one or two ranked projects."
+          "title_fr": "La même réponse pour tout le monde",
+          "title_en": "La même réponse pour tout le monde",
+          "meta_fr": "Premier tas",
+          "meta_en": "Premier tas",
+          "body_fr": "« Vous livrez en Belgique ? » Un chatbot suffit, parfois celui du logiciel que vous payez déjà. C'est souvent le gros tas d'un <a href=\"/secteurs/startup-logiciel\">éditeur de logiciel</a>.",
+          "body_en": "« Vous livrez en Belgique ? » Un chatbot suffit, parfois celui du logiciel que vous payez déjà. C'est souvent le gros tas d'un <a href=\"/secteurs/startup-logiciel\">éditeur de logiciel</a>."
         },
         {
-          "num": "02",
-          "title_fr": "Sprint de cadrage",
-          "title_en": "Scoping sprint",
-          "meta_fr": "Facultatif · 10 h",
-          "meta_en": "Optional · 10 h",
-          "body_fr": "Vos demandes récurrentes sont cartographiées, le premier canal choisi et les règles d'escalade écrites avec vous.",
-          "body_en": "Your recurring requests are mapped, the first channel chosen and the escalation rules written with you."
+          "title_fr": "La réponse est dans la fiche du client",
+          "title_en": "La réponse est dans la fiche du client",
+          "meta_fr": "Deuxième tas",
+          "meta_en": "Deuxième tas",
+          "body_fr": "« Pourquoi deux factures ce mois-ci ? » Il faut un agent IA relié à vos commandes et à votre CRM, le fichier de vos clients. Une boutique vit surtout de ce tas.",
+          "body_en": "« Pourquoi deux factures ce mois-ci ? » Il faut un agent IA relié à vos commandes et à votre CRM, le fichier de vos clients. Une boutique vit surtout de ce tas."
         },
         {
-          "num": "03",
-          "title_fr": "Premier agent testé",
-          "title_en": "First agent tested",
-          "meta_fr": "Délai au devis",
-          "meta_en": "Timeline in your quote",
-          "body_fr": "L'agent est branché à vos outils via MCP et testé sur vos vraies questions, avant toute mise en ligne.",
-          "body_en": "The agent is wired to your tools through MCP and tested on your real questions before anything goes live."
+          "title_fr": "Il faut décider",
+          "title_en": "Il faut décider",
+          "meta_fr": "Troisième tas",
+          "meta_en": "Troisième tas",
+          "body_fr": "« La robe est tachée, et le mariage est samedi. » Une personne répond ; l'agent lui prépare le dossier.",
+          "body_en": "« La robe est tachée, et le mariage est samedi. » Une personne répond ; l'agent lui prépare le dossier."
         },
         {
-          "num": "04",
-          "title_fr": "Mise en production",
-          "title_en": "Going live",
-          "meta_fr": "Pilote",
-          "meta_en": "Pilot",
-          "body_fr": "Une mesure de départ précède le lancement. L'agent passe ensuite en production sur un premier lot de demandes.",
-          "body_en": "A baseline comes before launch. The agent then goes into production on a first batch of requests."
-        },
-        {
-          "num": "05",
-          "title_fr": "Élargissement par lots",
-          "title_en": "Widening in batches",
-          "meta_fr": "Deux chiffres suivis",
-          "meta_en": "Two figures tracked",
-          "body_fr": "On élargit par lots en suivant deux chiffres : le volume traité sans intervention et le taux d'escalade.",
-          "body_en": "We widen in batches, tracking two figures: the volume handled without intervention and the escalation rate."
+          "title_fr": "Ouvrez un seul tas d'abord",
+          "title_en": "Ouvrez un seul tas d'abord",
+          "meta_fr": "Délai écrit au devis",
+          "meta_en": "Délai écrit au devis",
+          "body_fr": "Un type de message, à un seul endroit, avec de vrais clients. Au début, un échantillon des échanges est relu chaque semaine ; ensuite, vous élargissez.",
+          "body_en": "Un type de message, à un seul endroit, avec de vrais clients. Au début, un échantillon des échanges est relu chaque semaine ; ensuite, vous élargissez."
         }
       ]
     },
     {
-      "type": "pricing-cards",
+      "type": "editorial-table-block",
       "background": "paper",
+      "anchor": "zendesk-intercom",
+      "variant": "editorial",
+      "kicker_fr": "Le même mois, dans trois cas",
+      "kicker_en": "Le même mois, dans trois cas",
+      "heading_fr": "Zendesk, Intercom ou agent sur mesure : le prix de 240 réponses",
+      "heading_en": "Zendesk, Intercom ou agent sur mesure : le prix de 240 réponses",
+      "caption_fr": "L'hypothèse : trois personnes au support, et quatre demandes sur dix réglées par l'IA ; votre chiffre sort de vos trois tas. Prix publics de décembre 2026, sièges payés à l'année : <a href=\"https://www.intercom.com/fr-fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Intercom</a> (29 $ le siège, moins 35 % pour un nouveau client) et <a href=\"https://www.zendesk.fr/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Zendesk</a> (55 € le siège). Pour un agent sur mesure, l'usage de l'IA coûte <a href=\"/services/agents-ia\">moins de 10 dollars</a> pour 300 messages, sans marge ; une conversation en compte souvent plusieurs.",
+      "caption_en": "L'hypothèse : trois personnes au support, et quatre demandes sur dix réglées par l'IA ; votre chiffre sort de vos trois tas. Prix publics de décembre 2026, sièges payés à l'année : <a href=\"https://www.intercom.com/fr-fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Intercom</a> (29 $ le siège, moins 35 % pour un nouveau client) et <a href=\"https://www.zendesk.fr/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Zendesk</a> (55 € le siège). Pour un agent sur mesure, l'usage de l'IA coûte <a href=\"/services/agents-ia\">moins de 10 dollars</a> pour 300 messages, sans marge ; une conversation en compte souvent plusieurs.",
+      "columns_fr": [
+        "Pour 600 conversations par mois",
+        "Intercom et son agent Fin",
+        "Zendesk Suite Team",
+        "Un agent construit par Waimia"
+      ],
+      "columns_en": [
+        "Pour 600 conversations par mois",
+        "Intercom et son agent Fin",
+        "Zendesk Suite Team",
+        "Un agent construit par Waimia"
+      ],
+      "rows_fr": [
+        [
+          "Trois sièges",
+          "87 $",
+          "165 €",
+          "Ceux de votre outil actuel, à payer en plus"
+        ],
+        [
+          "240 demandes réglées",
+          "237,60 $, soit 0,99 $ chacune",
+          "337,50 à 450 €, soit 1,50 à 2 € chacune après les 15 incluses",
+          "L'usage de l'IA, au coût réel, selon le nombre de messages"
+        ],
+        [
+          "L'IA et les sièges, par mois",
+          "324,60 $",
+          "502,50 à 615 €",
+          "Dès {{prix.maintenance.p1}} € HT, plus l'usage et votre outil actuel"
+        ],
+        [
+          "Au départ",
+          "Vous le réglez vous-même",
+          "Vous le réglez vous-même",
+          "Dès {{prix.pilote}} € HT, sur devis"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Trois sièges",
+          "87 $",
+          "165 €",
+          "Ceux de votre outil actuel, à payer en plus"
+        ],
+        [
+          "240 demandes réglées",
+          "237,60 $, soit 0,99 $ chacune",
+          "337,50 à 450 €, soit 1,50 à 2 € chacune après les 15 incluses",
+          "L'usage de l'IA, au coût réel, selon le nombre de messages"
+        ],
+        [
+          "L'IA et les sièges, par mois",
+          "324,60 $",
+          "502,50 à 615 €",
+          "Dès {{prix.maintenance.p1}} € HT, plus l'usage et votre outil actuel"
+        ],
+        [
+          "Au départ",
+          "Vous le réglez vous-même",
+          "Vous le réglez vous-même",
+          "Dès {{prix.pilote}} € HT, sur devis"
+        ]
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "anchor": "prix",
       "layout": "grid-asym",
       "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
-      "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix d'un chatbot de service client",
-      "h2_en": "Price of a customer service chatbot",
-      "lede_fr": "Le pilote met en production le premier agent, sur un premier lot de demandes. Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit d'abord.",
-      "lede_en": "The pilot puts the first agent into production, on a first batch of requests. If the scope is still unclear, a fixed-price scoping sprint writes it down first.",
+      "kicker_fr": "Prix",
+      "kicker_en": "Prix",
+      "h2_fr": "Un chatbot de service client coûte dès {{prix.pilote}} € HT, puis son entretien",
+      "h2_en": "Un chatbot de service client coûte dès {{prix.pilote}} € HT, puis son entretien",
+      "lede_fr": "Le prix suit le nombre de logiciels à relier et d'endroits où l'on vous écrit. Des réponses déjà écrites le font descendre.",
+      "lede_en": "Le prix suit le nombre de logiciels à relier et d'endroits où l'on vous écrit. Des réponses déjà écrites le font descendre.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
+          "name_fr": "Le premier agent",
+          "name_en": "Le premier agent",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "à partir de, sur devis · HT",
           "features_fr": [
-            "Cadrage des demandes récurrentes à traiter",
-            "Un premier agent de support branché à vos outils via MCP",
-            "Règles d'escalade posées et écrites avec vous",
-            "Test sur vos vraies demandes avant toute mise en ligne"
+            "Un type de message, à un seul endroit, avec de vrais clients",
+            "Vos réponses mises au propre, chacune avec sa source",
+            "Un journal de chaque échange",
+            "La personne qui le suivra, formée"
           ],
           "features_en": [
-            "Scoping of the recurring requests to handle",
-            "A first support agent wired via MCP",
-            "Escalation rules in place, first agent prototyped and tested",
-            "A first agent tested on your real requests"
+            "Un type de message, à un seul endroit, avec de vrais clients",
+            "Vos réponses mises au propre, chacune avec sa source",
+            "Un journal de chaque échange",
+            "La personne qui le suivra, formée"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
+            "label_fr": "Réserver l'audit gratuit",
+            "label_en": "Réserver l'audit gratuit",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "primary"
           },
           "featured": true
         },
         {
-          "name_fr": "Pilote, puis la suite",
-          "name_en": "Pilot, then the rest",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
+          "name_fr": "Chaque mois, ensuite",
+          "name_en": "Chaque mois, ensuite",
+          "price": "{{prix.maintenance.p1}} €",
+          "period_fr": "à partir de · HT par mois",
+          "period_en": "à partir de · HT par mois",
           "features_fr": [
-            "Pilote : mise en production du premier agent, dès {{prix.pilote}} € HT",
-            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
-            "Nouveaux types de demandes couverts sur preuve",
-            "Vous gardez l'agent, les accès et la documentation"
+            "Un passage de contrôle mensuel, avec {{prix.hebergement}} € d'hébergement",
+            "L'usage de l'IA en plus, au coût réel, estimé avant le lancement",
+            "Un nouveau type de message : nous estimons les heures, à {{prix.horaire}} € HT, et vous décidez",
+            "La maintenance s'arrête quand vous voulez"
           ],
           "features_en": [
-            "Pilot: the first agent goes into production, from €{{prix.pilote.en}} excl. VAT",
-            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
-            "New request types covered on proof",
-            "You keep the agent, access and documentation"
+            "Un passage de contrôle mensuel, avec {{prix.hebergement}} € d'hébergement",
+            "L'usage de l'IA en plus, au coût réel, estimé avant le lancement",
+            "Un nouveau type de message : nous estimons les heures, à {{prix.horaire}} € HT, et vous décidez",
+            "La maintenance s'arrête quand vous voulez"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=agent-support-client&intent=suite",
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "Voir tous les tarifs",
+            "href": "/tarifs",
             "variant": "ghost"
-          }
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "L'usage du modèle dépend du volume de conversations : il est refacturé au coût réel, sans marge, et nous estimons cette dépense avant le lancement. Pas d'abonnement, pas de captivité.",
-      "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. No subscription, no lock-in."
-    },
-    {
-      "type": "cost-already-paid",
-      "background": "paper-2",
-      "kicker_fr": "§ Le coût des questions répétées",
-      "kicker_en": "§ The cost of repeated questions",
-      "h2_fr": "Ce que vous coûtent les mêmes questions, année après année",
-      "h2_en": "What the same questions cost you, year after year",
-      "lede_fr": "Où en est ma commande, comment renvoyer un produit, quel délai : les mêmes réponses, écrites à la main des centaines de fois. Saisissez votre volume et le temps passé.",
-      "lede_en": "Where is my order, how do I return a product, how long will it take: the same answers, written by hand, hundreds of times. Enter your volume and the time spent per answer.",
-      "inputs": [
-        {
-          "key": "demandes",
-          "label_fr": "Demandes répétitives reçues par mois",
-          "label_en": "Repetitive requests received per month",
-          "unit_fr": "demandes",
-          "unit_en": "requests",
-          "min": 0,
-          "max": 3000,
-          "step": 10,
-          "value": 300,
-          "hypothesis": true
-        },
-        {
-          "key": "minutes",
-          "label_fr": "Minutes passées par demande",
-          "label_en": "Minutes spent per request",
-          "unit_fr": "min",
-          "unit_en": "min",
-          "min": 1,
-          "max": 30,
-          "step": 1,
-          "value": 6,
-          "hypothesis": true,
-          "note_fr": "Lire, chercher la commande, répondre.",
-          "note_en": "Reading, looking up the order, replying."
-        },
-        {
-          "key": "coutHeure",
-          "label_fr": "Coût chargé d'une heure de travail",
-          "label_en": "Loaded cost of one hour of work",
-          "kind": "eur",
-          "min": 20,
-          "max": 150,
-          "step": 5,
-          "value": 50,
-          "hypothesis": true,
-          "note_fr": "Salaire et charges ramenés à l'heure ; même valeur de départ que le calculateur de ROI.",
-          "note_en": "Salary and payroll charges per hour; same starting value as the ROI calculator."
-        }
-      ],
-      "terms": [
-        {
-          "label_fr": "Réponses écrites à la main",
-          "label_en": "Answers written by hand",
-          "factors": [
-            "demandes",
-            "minutes",
-            "coutHeure"
-          ],
-          "multiplier": 0.2
-        }
-      ],
-      "horizon_years": 5,
-      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT si le périmètre reste flou, puis le pilote qui met l'agent en production, dès {{prix.pilote}} € HT. Ce que l'agent ne sait pas traiter passe à une personne de votre équipe, avec l'historique.",
-      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT if the scope is still unclear, then the pilot that puts the agent into production, from €{{prix.pilote.en}} excl. VAT. What the agent cannot handle goes to a person on your team, with the history."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Vos sujets sont encore flous ? Un cadrage de 10 heures, à {{prix.sprint}} € HT, les écrit avec vous et se déduit du projet signé sous 30 jours.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Vos sujets sont encore flous ? Un cadrage de 10 heures, à {{prix.sprint}} € HT, les écrit avec vous et se déduit du projet signé sous 30 jours."
     },
     {
       "type": "logo-marquee",
-      "background": "paper",
-      "kicker_fr": "Outils nommés : le modèle (Claude ou OpenAI), Gmail dans le cas Brow.X, HubSpot comme alternative. Ce ne sont pas des références clients.",
-      "kicker_en": "Tools named: the model (Claude or OpenAI), Gmail in the Brow.X case, HubSpot as an alternative. These are not client references.",
+      "background": "paper-3",
+      "kicker_fr": "Modèle, messagerie, CRM : des outils que l'agent sait utiliser",
+      "kicker_en": "Modèle, messagerie, CRM : des outils que l'agent sait utiliser",
       "logos": [
         {
           "ref": "logos/claude"
@@ -471,10 +470,16 @@
           "ref": "logos/openai"
         },
         {
+          "ref": "logos/google"
+        },
+        {
+          "ref": "logos/microsoft"
+        },
+        {
           "ref": "logos/hubspot"
         },
         {
-          "ref": "logos/google"
+          "ref": "logos/slack"
         }
       ],
       "speed": "base",
@@ -482,65 +487,64 @@
     },
     {
       "type": "faq-accordion",
-      "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Chatbot et agent de service client : vos questions",
-      "h2_en": "Customer service chatbot and agent: your questions",
+      "background": "paper",
+      "anchor": "questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Délai, erreurs, Zendesk, loi : vos autres questions",
+      "h2_en": "Délai, erreurs, Zendesk, loi : vos autres questions",
       "items": [
         {
-          "q_fr": "Combien coûte un chatbot de service client pour une PME ?",
-          "q_en": "How much does a customer service chatbot cost for an SMB?",
-          "a_fr": "Dès {{prix.pilote}} € HT pour le pilote, qui met l'agent en production ; le prix du devis dépend du nombre de sources et d'outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle dépend du volume de conversations : il est refacturé au coût réel, sans marge, et estimé avant le lancement.",
-          "a_en": "From €{{prix.pilote.en}} excl. VAT for the pilot, which puts the agent into production; the price on the quote depends on the number of sources and tools to connect. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Add model usage, which depends on conversation volume: it is passed on at actual cost, with no margin, and estimated before launch."
+          "q_fr": "Combien de temps pour le mettre en place ?",
+          "q_en": "Combien de temps pour le mettre en place ?",
+          "a_fr": "Le délai est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment <a href=\"/cas-usages/support-sav\">automatiser le service client</a>.",
+          "a_en": "Le délai est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment <a href=\"/cas-usages/support-sav\">automatiser le service client</a>."
         },
         {
-          "q_fr": "Chatbot scripté ou agent IA : quelle différence ?",
-          "q_en": "Scripted chatbot or AI agent: what is the difference?",
-          "a_fr": "Un chatbot scripté suit un arbre de décision écrit à l'avance et bloque dès qu'on en sort. Un agent IA comprend une demande formulée librement, cherche la réponse dans vos sources et agit dans vos outils. Il coûte plus cher à concevoir et exige une base de connaissance tenue à jour. Si vos questions sont peu nombreuses et toujours les mêmes, je vous conseille l'arbre.",
-          "a_en": "A scripted chatbot follows a pre-set decision tree and gets stuck as soon as you leave it. An AI agent understands a freely worded request, looks up the answer in your sources and can act in your tools. It costs more to design and needs a maintained knowledge base."
+          "q_fr": "Et s'il donne une mauvaise réponse à un client ?",
+          "q_en": "Et s'il donne une mauvaise réponse à un client ?",
+          "a_fr": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et un échantillon est relu chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour, et quelqu'un pour la tenir.",
+          "a_en": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et un échantillon est relu chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour, et quelqu'un pour la tenir."
         },
         {
-          "q_fr": "Le chatbot peut-il donner une mauvaise réponse à un client ?",
-          "q_en": "Can the chatbot give a customer a wrong answer?",
-          "a_fr": "Oui, et c'est le risque principal. Nous le réduisons en l'obligeant à répondre depuis vos seules sources et à escalader quand il n'en trouve pas. Chaque réponse est journalisée, et un échantillon est relu chaque semaine au démarrage.",
-          "a_en": "Yes, that is the main risk. We reduce it by forcing it to answer only from your sources and to escalate when it finds none. Answers are logged and a sample is reviewed every week at the start."
+          "q_fr": "Chatbot, agent conversationnel, agent IA : quelle différence ?",
+          "q_en": "Chatbot, agent conversationnel, agent IA : quelle différence ?",
+          "a_fr": "Un agent conversationnel est un programme avec lequel on dialogue, par écrit ou de vive voix ; le chatbot en est la forme écrite. L'ancien modèle suit un arbre, « Livraison, tapez 1 », et bloque dès que le client sort des cases. Avec l'intelligence artificielle, il comprend une phrase tapée vite, fautes comprises. Il devient un agent IA quand il peut agir : ouvrir la commande, créer le ticket. Un chatbot de support informatique suit la même mécanique, pour vos salariés cette fois : un mot de passe, une imprimante, une demande de congé.",
+          "a_en": "Un agent conversationnel est un programme avec lequel on dialogue, par écrit ou de vive voix ; le chatbot en est la forme écrite. L'ancien modèle suit un arbre, « Livraison, tapez 1 », et bloque dès que le client sort des cases. Avec l'intelligence artificielle, il comprend une phrase tapée vite, fautes comprises. Il devient un agent IA quand il peut agir : ouvrir la commande, créer le ticket. Un chatbot de support informatique suit la même mécanique, pour vos salariés cette fois : un mot de passe, une imprimante, une demande de congé."
         },
         {
-          "q_fr": "Chatbot service client : que prévoir pour le RGPD et l'AI Act ?",
-          "q_en": "Customer service chatbot: what to plan for GDPR and the AI Act?",
-          "a_fr": "Prévenir le client qu'il parle à un agent automatisé, limiter les données envoyées au modèle, fixer une durée de conservation des échanges et inscrire le traitement à votre registre. Nous fournissons la fiche descriptive du traitement. L'article 50 de l'AI Act s'applique depuis le 2 août 2026 : l'annonce se fait au plus tard au premier échange, et le mot « assistant » ne suffit pas.",
-          "a_en": "Tell the customer they are talking to an automated agent, limit the data sent to the model, set a retention period for exchanges and record the processing in your register. We provide the processing description sheet. Article 50 of the AI Act has applied since 2 August 2026: the notice is given at the latest at the first exchange, and the word \"assistant\" is not enough."
+          "q_fr": "Peut-on créer un chatbot soi-même, ou faut-il une agence ?",
+          "q_en": "Peut-on créer un chatbot soi-même, ou faut-il une agence ?",
+          "a_fr": "Soi-même, si la réponse est la même pour tous : un logiciel de chat s'installe sur un site en y collant quelques lignes. Dès qu'il doit ouvrir une commande ou une facture, il faut le relier, l'essayer et le surveiller. C'est ce que fait une agence de chatbot : elle le relie à vos vraies sources, écrit avec vous les réponses et les cas à passer, puis relit ses échanges après l'ouverture. Avec un logiciel, ce travail revient à votre équipe.",
+          "a_en": "Soi-même, si la réponse est la même pour tous : un logiciel de chat s'installe sur un site en y collant quelques lignes. Dès qu'il doit ouvrir une commande ou une facture, il faut le relier, l'essayer et le surveiller. C'est ce que fait une agence de chatbot : elle le relie à vos vraies sources, écrit avec vous les réponses et les cas à passer, puis relit ses échanges après l'ouverture. Avec un logiciel, ce travail revient à votre équipe."
         },
         {
-          "q_fr": "Combien de temps pour automatiser un service client ?",
-          "q_en": "How long does it take to automate customer service?",
-          "a_fr": "Le délai est écrit dans votre devis, pour un premier lot de questions récurrentes. Votre documentation en décide : si les réponses sont déjà écrites, c'est plus court ; s'il faut les rédiger, c'est là que le temps passe.",
-          "a_en": "The timeline is written in your quote, for a first batch of recurring questions. It depends on the state of your documentation: if answers are already written, it is shorter; if they need writing, that is most of the work."
+          "q_fr": "L'agent de Zendesk ou celui d'Intercom suffit-il ?",
+          "q_en": "L'agent de Zendesk ou celui d'Intercom suffit-il ?",
+          "a_fr": "Souvent, si vous êtes déjà chez l'un des deux et que vos articles d'aide sont à jour : allumez-le sur quelques sujets, vous n'avez pas besoin de nous. Lisez d'abord le mot « résolu ». Chez Intercom, un client qui lit la réponse et s'en va compte comme une demande réglée, même déçu (<a href=\"https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Intercom</a>). Zendesk fait relire l'échange par une IA, et ne compte que les demandes vérifiées (<a href=\"https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Zendesk</a>). Posez un plafond de dépense le premier jour. Un agent sur mesure prend son sens quand la réponse est dans la commande, le stock ou un logiciel à vous.",
+          "a_en": "Souvent, si vous êtes déjà chez l'un des deux et que vos articles d'aide sont à jour : allumez-le sur quelques sujets, vous n'avez pas besoin de nous. Lisez d'abord le mot « résolu ». Chez Intercom, un client qui lit la réponse et s'en va compte comme une demande réglée, même déçu (<a href=\"https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Intercom</a>). Zendesk fait relire l'échange par une IA, et ne compte que les demandes vérifiées (<a href=\"https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Zendesk</a>). Posez un plafond de dépense le premier jour. Un agent sur mesure prend son sens quand la réponse est dans la commande, le stock ou un logiciel à vous."
         },
         {
-          "q_fr": "Agence chatbot ou logiciel de chatbot : que choisir pour son service client ?",
-          "q_en": "Chatbot agency or chatbot software: which to pick for customer service?",
-          "a_fr": "Un logiciel de chatbot s'installe vite, mais il répond à partir de ce qu'on y a saisi, et vos équipes le configurent. Une agence branche l'agent sur vos vraies sources (documentation, CRM, suivi de commandes), règle l'escalade vers une personne et suit les réponses après la mise en ligne. Si vos demandes sont simples et peu nombreuses, prenez un logiciel. Si votre service client vit déjà dans HubSpot et que vos demandes sont courantes, essayez d'abord son agent. Dans les deux cas, nous vous le disons dès l'audit gratuit.",
-          "a_en": "Chatbot software installs quickly, but it answers from what was typed into it and your teams still have to configure it. A chatbot agency wires the agent to your real sources (documentation, CRM, order tracking), sets the handover to a human and monitors the answers after launch. If your requests are simple and few, software is enough. If your customer service already lives in HubSpot and your requests are routine, try its agent first. In both cases, we tell you at the free audit."
+          "q_fr": "ChatGPT peut-il répondre à nos clients dans Zendesk ?",
+          "q_en": "ChatGPT peut-il répondre à nos clients dans Zendesk ?",
+          "a_fr": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (<a href=\"https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>) ; comptez 20 $ par personne et par mois à l'année (ChatGPT Business, décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent.",
+          "a_en": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (<a href=\"https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>) ; comptez 20 $ par personne et par mois à l'année (ChatGPT Business, décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent."
         },
         {
-          "q_fr": "Quand déconseillez-vous un chatbot de service client ?",
-          "q_en": "When do you advise against a customer service chatbot?",
-          "a_fr": "Si vous recevez moins d'une dizaine de demandes par semaine : une FAQ à jour suffit. Si chaque demande est un cas particulier qui exige un expert, ou si vos procédures ne sont pas écrites et que personne n'a le temps de les écrire. Il prend le récurrent, pas les cas complexes : il ne remplace pas l'équipe.",
-          "a_en": "If you receive fewer than ten requests a week: an up-to-date FAQ is enough. If every request is a special case that needs an expert, or if your procedures are not written down and nobody has time to write them. It takes the recurring requests, not the complex cases: it does not replace the team."
+          "q_fr": "Que demandent l'AI Act et le RGPD ?",
+          "q_en": "Que demandent l'AI Act et le RGPD ?",
+          "a_fr": "Depuis le 2 août 2026, l'AI Act, la loi européenne sur l'IA, veut que le client sache qu'il parle à une IA, au plus tard au premier échange. Voici <a href=\"/ressources/guides/chatbot-transparence-article-50\">des exemples d'annonce</a>. Côté RGPD, le règlement sur les données personnelles : peu de données, une durée fixée, une ligne dans votre registre. Nous vous en donnons le texte.",
+          "a_en": "Depuis le 2 août 2026, l'AI Act, la loi européenne sur l'IA, veut que le client sache qu'il parle à une IA, au plus tard au premier échange. Voici <a href=\"/ressources/guides/chatbot-transparence-article-50\">des exemples d'annonce</a>. Côté RGPD, le règlement sur les données personnelles : peu de données, une durée fixée, une ligne dans votre registre. Nous vous en donnons le texte."
         }
       ]
     },
     {
       "type": "cta-final",
       "background": "ink",
-      "h2_fr": "Combien de demandes identiques recevez-vous chaque semaine ?",
+      "h2_fr": "Apportez les messages de la semaine dernière",
       "h2_en": "How many identical requests do you receive each week?",
-      "body_fr": "On regarde vos demandes entrantes et vos sources, puis on vous dit si un agent de support est justifié à votre volume.",
-      "body_en": "We look at your incoming requests and your sources, then tell you whether a support agent is justified at your volume.",
-      "reassurance_fr": "45 minutes en visio, sans engagement, cartographie écrite.",
-      "reassurance_en": "45 minutes by video call, no commitment, a written map.",
+      "body_fr": "Nous faisons les trois tas ensemble, en 45 minutes de visio. Notre avis arrive par écrit, sous trois jours ouvrés : un agent, l'option de votre logiciel, ou rien à changer.",
+      "body_en": "Nous faisons les trois tas ensemble, en 45 minutes de visio. Notre avis arrive par écrit, sous trois jours ouvrés : un agent, l'option de votre logiciel, ou rien à changer.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit",
         "label_en": "Book the free audit",
@@ -548,9 +552,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Guide : canaux, WhatsApp, HubSpot et cas e-commerce",
+        "label_fr": "Comment se passe l'audit",
         "label_en": "Guide: channels, WhatsApp, HubSpot and e-commerce case",
-        "href": "/ressources/guides/agent-sav-architecture#canaux-service-client",
+        "href": "/audit-ia-pme",
         "variant": "ghost"
       }
     }

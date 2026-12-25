@@ -2,13 +2,13 @@
   "$schema": "../../schemas/generated/comparatifs.page.schema.json",
   "title_fr": "Meilleur CRM pour PME : HubSpot, Pipedrive ou Salesforce",
   "title_en": "Best CRM for SMBs: HubSpot, Pipedrive or Salesforce",
-  "seoTitle_fr": "Meilleur CRM pour PME : HubSpot, Pipedrive, Salesforce",
+  "seoTitle_fr": "CRM pour PME : lequel choisir, prix et limites",
   "seoTitle_en": "Best CRM for SMBs: HubSpot, Pipedrive, Salesforce",
-  "description_fr": "CRM pour PME : HubSpot, Pipedrive et Salesforce comparés sur leurs prix publics de décembre 2026, avec un verdict par profil d'entreprise.",
+  "description_fr": "CRM pour PME : HubSpot, Pipedrive, Salesforce et quatre CRM français comparés sur le prix réel, la prise en main et la reprise de vos données.",
   "description_en": "CRM for SMBs: HubSpot, Pipedrive and Salesforce compared on their public prices of December 2026, with a verdict for each type of business.",
   "slug": "meilleurs-crm-pme",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "commercial",
   "lead_magnet": "checklist-systeme-commercial-automatise",
   "tags": [
@@ -23,58 +23,98 @@
   ],
   "sources": [
     {
-      "name": "Pipedrive, page tarifs : offres Lite, Growth, Premium, Ultimate, prix par siège en euros, essai de 14 jours, fonctions par offre, lu le 7 décembre 2026",
+      "name": "Pipedrive, plans et tarifs en euros, lus le 25 décembre 2026",
       "url": "https://www.pipedrive.com/fr/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Pipedrive, sous-traitants et lieux d'hébergement des données (état au 16 novembre 2026), lu le 7 décembre 2026",
+      "name": "Pipedrive, sous-traitants et lieux d'hébergement (état au 16 novembre 2026), lu le 25 décembre 2026",
       "url": "https://www.pipedrive.com/en/subprocessors",
-      "type": "enterprise"
+      "type": "enterprise",
+      "publishedAt": "2026-11-16"
     },
     {
-      "name": "Pipedrive, documentation de l'API publique, lue le 7 décembre 2026",
-      "url": "https://developers.pipedrive.com/docs/api/v1",
-      "type": "enterprise"
-    },
-    {
-      "name": "HubSpot, tarifs du Sales Hub (prix en dollars américains) : offres Free, Starter, Professional, Enterprise, mise en route obligatoire, workflows, scores, lu le 7 décembre 2026",
+      "name": "HubSpot, tarifs du Sales Hub en dollars : licences, mise en route obligatoire, lus le 25 décembre 2026",
       "url": "https://www.hubspot.fr/pricing/sales",
       "type": "enterprise"
     },
     {
-      "name": "HubSpot, tarifs du Sales Hub en version anglaise, lu le 7 décembre 2026",
-      "url": "https://www.hubspot.com/pricing/sales/starter",
-      "type": "enterprise"
-    },
-    {
-      "name": "HubSpot, centres de données : attribution du lieu d'hébergement et comptes gratuits, lu le 7 décembre 2026",
+      "name": "HubSpot, centres de données : comptes gratuits et changement de région, lu le 25 décembre 2026",
       "url": "https://www.hubspot.com/data-centers",
       "type": "enterprise"
     },
     {
-      "name": "HubSpot, base de connaissances : infrastructure cloud et hébergement des données (mise à jour du 24 juillet 2026), lu le 7 décembre 2026",
-      "url": "https://knowledge.hubspot.com/account-security/hubspot-cloud-infrastructure-and-data-hosting-frequently-asked-questions",
+      "name": "HubSpot, connecteur pour Claude, lu le 25 décembre 2026",
+      "url": "https://www.hubspot.com/ai-tools/claude-connector",
       "type": "enterprise"
     },
     {
-      "name": "HubSpot, documentation de l'API (version 2026-09), lue le 7 décembre 2026",
-      "url": "https://developers.hubspot.com/docs/api-reference/latest/overview",
-      "type": "enterprise"
+      "name": "HubSpot, connecteur pour ChatGPT (mise à jour du 15 décembre 2026), lu le 25 décembre 2026",
+      "url": "https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt",
+      "type": "enterprise",
+      "publishedAt": "2026-12-15"
     },
     {
-      "name": "Salesforce, tarifs de Sales Cloud en euros : éditions, essai gratuit de 30 jours, API de services Web, lu le 7 décembre 2026",
+      "name": "Salesforce, tarifs de Sales Cloud en euros, essai de 30 jours, lus le 25 décembre 2026",
       "url": "https://www.salesforce.com/fr/sales/pricing/",
       "type": "enterprise"
     },
     {
-      "name": "Salesforce, tarifs de Sales Cloud en version anglaise (FAQ sur Core et les API), lu le 7 décembre 2026",
-      "url": "https://www.salesforce.com/sales/pricing/",
+      "name": "Odoo, tarifs Standard et Personnalisé, hors remise de la première année, lus le 25 décembre 2026",
+      "url": "https://www.odoo.com/fr_FR/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Salesforce, Hyperforce : régions et résidence des données, lu le 7 décembre 2026",
-      "url": "https://www.salesforce.com/fr/platform/public-cloud-infrastructure/",
+      "name": "Odoo 19, documentation de l'API externe : offres qui y donnent accès, lue le 25 décembre 2026",
+      "url": "https://www.odoo.com/documentation/19.0/developer/reference/external_api.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Sellsy, offres et prix hors promotion, lus le 25 décembre 2026",
+      "url": "https://go.sellsy.com/offres",
+      "type": "enterprise"
+    },
+    {
+      "name": "Sellsy, rapprochement avec TeamSystem, groupe installé à Pesaro en Italie (24 septembre 2025), lu le 25 décembre 2026",
+      "url": "https://go.sellsy.com/blog/sellsy-teamsystem-rapprochement-strategique",
+      "type": "enterprise",
+      "publishedAt": "2025-09-24"
+    },
+    {
+      "name": "Sellsy, ce que change le groupe TeamSystem : outil conçu et hébergé en France, lu le 25 décembre 2026",
+      "url": "https://go.sellsy.com/teamsystem",
+      "type": "enterprise"
+    },
+    {
+      "name": "Axonaut, tarifs (page mise à jour le 2 décembre 2026), lus le 25 décembre 2026",
+      "url": "https://axonaut.com/tarifs",
+      "type": "enterprise",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Koban, tarifs avec engagement annuel, lus le 25 décembre 2026",
+      "url": "https://koban.cloud/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Koban, page d'accueil : équipe près de Lyon, hébergement annoncé en France, lue le 25 décembre 2026",
+      "url": "https://www.koban.cloud/",
+      "type": "enterprise"
+    },
+    {
+      "name": "noCRM, offres, essai et hébergement, lus le 25 décembre 2026",
+      "url": "https://www.nocrm.io/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "noCRM, prix Starter, Expert et Dream à l'année (24 février 2026), lus le 25 décembre 2026",
+      "url": "https://www.nocrm.io/fr/blog/nocrm-vs-hubspot-crm",
+      "type": "enterprise",
+      "publishedAt": "2026-02-24"
+    },
+    {
+      "name": "Dolibarr, ERP et CRM libre : installation chez soi ou en ligne, lu le 25 décembre 2026",
+      "url": "https://www.dolibarr.fr/",
       "type": "enterprise"
     }
   ],
@@ -83,28 +123,24 @@
   },
   "faq_fr": [
     {
-      "q": "Quel est le meilleur CRM pour une PME ?",
-      "a": "Cela dépend de votre équipe, pas d'un classement. Pour une petite équipe commerciale qui veut démarrer vite, je regarde Pipedrive. Si le site, les formulaires et les e-mails doivent partager la donnée du pipeline, HubSpot. Pour une équipe nombreuse aux droits d'accès compliqués, Salesforce. Aucun des trois ne répare un processus commercial que vous ne savez pas écrire en une page."
+      "q": "Le HubSpot gratuit suffit-il à une PME ?",
+      "a": "Pour essayer à deux, oui, et sans carte bancaire. Avant d'y mettre de vrais clients, regardez l'hébergement : les comptes gratuits sont aux États-Unis. Et dès que vous voulez des e-mails automatiques ou une note par demande, vous changez d'offre."
     },
     {
-      "q": "Combien coûte un CRM pour une PME ?",
-      "a": "Aux prix publics de décembre 2026, les offres d'entrée vont de la gratuité (HubSpot Free, jusqu'à 2 utilisateurs) à 14 € par siège et par mois (Pipedrive Lite, facturation annuelle) ou 25 € (Salesforce Starter Suite). Les offres hautes vont jusqu'à 79 € chez Pipedrive, 150 $ chez HubSpot et 550 € chez Salesforce. Ce qui fait vraiment varier la facture, c'est l'offre qui contient le scoring et les automatisations, et les frais annexes : HubSpot facture une mise en route obligatoire de 1 500 $ pour Professional."
+      "q": "Quel CRM se relie à ChatGPT ou à Claude ?",
+      "a": "HubSpot a deux connecteurs officiels : Claude lit les fiches, ChatGPT peut aussi en créer et en modifier. Axonaut et noCRM annoncent aussi une intégration des assistants. Demandez toujours ce que l'assistant a le droit d'écrire, et qui relit."
     },
     {
-      "q": "Le HubSpot gratuit suffit-il pour une PME ?",
-      "a": "Pour tester avec deux utilisateurs, oui : l'offre gratuite ne demande pas de carte bancaire. Pour y mettre des données clients, regardez d'abord où elles sont hébergées : selon HubSpot, un compte qui n'utilise que des outils gratuits est hébergé aux États-Unis, et le passage à un centre de données de l'Union européenne suppose un abonnement payant."
+      "q": "Qu'est-ce qu'un CRM SaaS ?",
+      "a": "Un CRM que vous louez au mois et qui tourne chez l'éditeur. Vous n'installez rien, il s'en occupe, et vous payez tant que vous l'utilisez. Les huit CRM cités plus haut se prennent ainsi. Dolibarr, un logiciel libre, peut s'installer chez vous : vous gardez tout sous la main, y compris les mises à jour et les sauvegardes."
     },
     {
-      "q": "Un CRM peut-il héberger mes données en Europe ?",
-      "a": "Les trois le déclarent, avec des nuances. HubSpot héberge en Allemagne un compte payant qui le demande. Pipedrive héberge à Francfort et à Dublin les clients de l'Union européenne, mais précise que des comptes peuvent être placés ailleurs : demandez à son support où est le vôtre. Salesforce propose des régions Hyperforce, dont l'Allemagne. Faites écrire le lieu d'hébergement dans le contrat."
+      "q": "Peut-on noter ses demandes sans payer l'offre du dessus ?",
+      "a": "Oui. Une automatisation placée à côté du CRM lit la demande, calcule la note et l'écrit dans la fiche. Comptez cinq utilisateurs sur un an avant de choisir : c'est là que l'écart de prix se voit."
     },
     {
-      "q": "Peut-on noter et affecter les leads sans changer de CRM ?",
-      "a": "Oui. Si votre offre n'inclut pas le scoring, une automatisation (n8n, Make) peut lire la demande, la noter et l'affecter au bon commercial dans le CRM existant. C'est ce que nous construisons dans l'automatisation CRM, sans que vous payiez l'offre du dessus pour une seule fonction."
-    },
-    {
-      "q": "Pourquoi ne pas comparer Sellsy, Axonaut ou Zoho ?",
-      "a": "Parce que je m'en tiens à trois CRM : HubSpot et Pipedrive, que nous avons déjà reliés, et Salesforce, qui se relie par son API. Pour un autre CRM, posez la question à l'audit gratuit. Un CRM français ou plus petit peut très bien être le bon choix pour vous ; c'est une raison de demander l'audit, pas de choisir au hasard."
+      "q": "Que vérifier avant de signer un CRM ?",
+      "a": "Quatre lignes du contrat. Le nombre d'utilisateurs obligatoire, la durée d'engagement, les frais de mise en route et la façon de récupérer vos fiches. Demandez aussi si l'offre permet de relier vos autres logiciels : chez Odoo, l'offre Standard ne le permet pas."
     }
   ],
   "faq_en": [
@@ -141,7 +177,7 @@
       "kicker_en": "§ CRM comparison for SMBs",
       "h1_fr": "Meilleur CRM pour PME : <i class=\"acc\">HubSpot</i>, Pipedrive ou Salesforce",
       "h1_en": "Best CRM for SMBs: <i class=\"acc\">HubSpot</i>, Pipedrive or Salesforce",
-      "lede_fr": "Le meilleur CRM pour une PME dépend de trois choses : le nombre de commerciaux, ce que vous voulez automatiser, et l'endroit où vos données sont hébergées. Je compare HubSpot, Pipedrive et Salesforce sur leurs prix publics de décembre 2026, puis je donne un verdict par profil. Le choix du CRM n'est qu'un maillon : la suite, c'est le <a href=\"/ressources/guides/devis-automatise\">devis à automatiser</a>.",
+      "lede_fr": "Vous avez ouvert trois essais gratuits le même après-midi. Le soir, trois tableaux vides vous demandent d'inventer vos étapes de vente. Un CRM est le logiciel qui garde vos clients, vos échanges et vos affaires en cours. Le meilleur est celui que votre équipe remplira encore dans six mois.",
       "lede_en": "The best CRM for an SMB depends on three things: the number of salespeople, what you want to automate, and where your data is hosted. I compare HubSpot, Pipedrive and Salesforce on their public prices of December 2026, then give a verdict by profile. Choosing the CRM is only one link: what follows is the <a href=\"/ressources/guides/devis-automatise\">quote you can automate</a>.",
       "badges": [
         {
@@ -149,11 +185,11 @@
           "label_en": "Public prices, December 2026"
         },
         {
-          "label_fr": "Trois CRM comparés",
+          "label_fr": "Huit CRM, dont quatre français",
           "label_en": "Three CRMs compared"
         },
         {
-          "label_fr": "Verdict par profil de PME",
+          "label_fr": "Une méthode pour trancher en une semaine",
           "label_en": "Verdict by SMB profile"
         }
       ],
@@ -164,9 +200,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir l'automatisation CRM",
-        "label_en": "See CRM automation",
-        "href": "/services/crm-scoring-routing",
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme",
         "variant": "ghost"
       },
       "illustration": {
@@ -179,506 +215,280 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Quel est le meilleur CRM pour une PME ?",
+      "question_fr": "Quel CRM pour une PME ?",
       "question_en": "What is the best CRM for an SMB?",
       "term_fr": "La réponse courte",
       "term_en": "The short answer",
-      "answer_fr": "Pipedrive pour une petite équipe qui veut démarrer vite, HubSpot quand le marketing et la vente partagent la même donnée, Salesforce quand l'équipe est nombreuse et les droits d'accès compliqués. Un CRM sur mesure n'est utile que si votre objet central n'est pas une affaire. Aucun des trois ne répare un processus que vous ne savez pas écrire en une page.",
+      "answer_fr": "Pipedrive si vous suivez des affaires une par une. HubSpot si le site, les formulaires et les e-mails doivent remplir les fiches. Salesforce pour une équipe nombreuse, avec quelqu'un pour l'administrer. Un CRM français, comme Sellsy ou Axonaut, quand la facture doit partir du même outil. Vous recevez trois demandes par mois ? Gardez votre tableur.",
       "answer_en": "Pipedrive for a small team that wants to start fast, HubSpot when marketing and sales share the same data, Salesforce when the team is large and access rights are complicated. A custom CRM is only useful if your central object is not a deal. None of the three fixes a process you cannot write on one page."
     },
     {
       "type": "decision-list",
       "background": "paper",
-      "kicker_fr": "§ Quand choisir lequel",
-      "kicker_en": "§ When to choose which",
-      "heading_fr": "Mon verdict, profil de PME par profil",
-      "heading_en": "My verdict, one SMB profile at a time",
+      "kicker_fr": "§ Mon avis",
+      "kicker_en": "§ Mon avis",
+      "heading_fr": "Quel CRM selon votre façon de vendre ?",
+      "heading_en": "Quel CRM selon votre façon de vendre ?",
       "items": [
         {
-          "label_fr": "Une à cinq personnes qui vendent, un pipeline lisible, besoin d'être opérationnel cette semaine : Pipedrive, Lite ou Growth. L'essai dure 14 jours, sans carte bancaire.",
-          "label_en": "One to five people selling, a readable pipeline, and a need to be up and running this week: Pipedrive, Lite or Growth. The trial lasts 14 days, with no credit card."
+          "label_fr": "Une à cinq personnes vendent, et chaque affaire se suit à la main : Pipedrive, Lite ou Growth. Un écran, des colonnes, une prochaine action par affaire.",
+          "label_en": "Une à cinq personnes vendent, et chaque affaire se suit à la main : Pipedrive, Lite ou Growth. Un écran, des colonnes, une prochaine action par affaire."
         },
         {
-          "label_fr": "Vous voulez noter et affecter les leads sans rien développer : Pipedrive Premium affiche le scoring personnalisé et le routage dans une seule offre, à 59 € par siège et par mois. Chez HubSpot, le scoring démarre à l'offre Professional, avec 1 500 $ de mise en route obligatoire.",
-          "label_en": "You want to score and assign leads without building anything: Pipedrive Premium lists custom scoring and routing in a single plan, at €59 per seat per month. At HubSpot, scoring starts at the Professional plan, with a mandatory $1,500 onboarding."
+          "label_fr": "Vous voulez savoir qui rappeler en premier, sans rien construire : Pipedrive Premium. La notation et la répartition des demandes sont dans la même offre.",
+          "label_en": "Vous voulez savoir qui rappeler en premier, sans rien construire : Pipedrive Premium. La notation et la répartition des demandes sont dans la même offre."
         },
         {
-          "label_fr": "Le site, les formulaires, les e-mails et le pipeline doivent partager la même donnée : HubSpot. Commencez par l'offre gratuite pour tester, mais n'y mettez pas de données clients avant d'avoir vérifié l'hébergement.",
-          "label_en": "The website, forms, emails and pipeline must share the same data: HubSpot. Start with the free plan to test, but do not put customer data in it before checking the hosting."
+          "label_fr": "Vos demandes viennent du site et des e-mails : HubSpot. Chaque formulaire devient une fiche, sans recopie.",
+          "label_en": "Vos demandes viennent du site et des e-mails : HubSpot. Chaque formulaire devient une fiche, sans recopie."
         },
         {
-          "label_fr": "Vos données clients doivent rester dans l'Union européenne : exigez le lieu d'hébergement par écrit, quel que soit l'éditeur. HubSpot l'attribue d'après votre adresse IP à l'inscription, et un compte gratuit est hébergé aux États-Unis.",
-          "label_en": "Your customer data must stay in the European Union: require the hosting location in writing, whichever vendor you pick. HubSpot assigns it from your IP address at sign-up, and a free account is hosted in the United States."
+          "label_fr": "Vingt commerciaux, plusieurs équipes, des droits d'accès précis : Salesforce, si quelqu'un est payé pour le régler. Sans cette personne, je le déconseille.",
+          "label_en": "Vingt commerciaux, plusieurs équipes, des droits d'accès précis : Salesforce, si quelqu'un est payé pour le régler. Sans cette personne, je le déconseille."
         },
         {
-          "label_fr": "Vingt commerciaux ou plus, plusieurs équipes, des droits d'accès fins et quelqu'un pour administrer l'outil : Salesforce. Sans administrateur, je le déconseille : vous paieriez la puissance d'une plateforme que personne ne règle.",
-          "label_en": "Twenty or more salespeople, several teams, fine-grained access rights and someone to administer the tool: Salesforce. Without an administrator, I advise against it: you would pay for the power of a platform nobody configures."
+          "label_fr": "Vous vendez, vous achetez et vous stockez : Odoo. Un même outil, du devis au bon de livraison.",
+          "label_en": "Vous vendez, vous achetez et vous stockez : Odoo. Un même outil, du devis au bon de livraison."
         },
         {
-          "label_fr": "Vous avez déjà un CRM à moitié rempli : ne changez pas d'outil. Nettoyez les données et automatisez la saisie, c'est le travail de notre automatisation CRM.",
-          "label_en": "You already have a half-filled CRM: do not change tools. Clean the data and automate data entry, which is the job of our CRM automation."
+          "label_fr": "Vous avez moins de dix salariés, et la facture compte autant que la vente : Axonaut ou Sellsy.",
+          "label_en": "Vous avez moins de dix salariés, et la facture compte autant que la vente : Axonaut ou Sellsy."
         },
         {
-          "label_fr": "Votre objet central est un dossier, un contrat ou un bien, pas une affaire : aucun des trois ne colle bien. Lisez le comparatif du CRM sur mesure avant de signer un abonnement.",
-          "label_en": "Your central object is a case, a contract or a property, not a deal: none of the three fits well. Read the custom CRM comparison before signing a subscription."
+          "label_fr": "Vous avez déjà un CRM à moitié vide : gardez-le. Le suivant se videra de la même façon.",
+          "label_en": "Vous avez déjà un CRM à moitié vide : gardez-le. Le suivant se videra de la même façon."
         }
       ]
     },
     {
       "type": "editorial-table-block",
-      "anchor": "comparatif",
       "background": "paper-2",
-      "kicker_fr": "§ Tableau",
-      "kicker_en": "§ Table",
-      "heading_fr": "HubSpot, Pipedrive, Salesforce : critère par critère",
-      "heading_en": "HubSpot, Pipedrive, Salesforce: criterion by criterion",
-      "caption_fr": "Prix publics de décembre 2026, hors taxes. HubSpot affiche ses prix en dollars américains, même sur sa page française ; Pipedrive et Salesforce en euros. Les deux devises ne se totalisent pas.",
-      "caption_en": "Public prices of December 2026, excluding tax. HubSpot shows its prices in US dollars, even on its French page; Pipedrive and Salesforce in euros. The two currencies are not added together.",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Prix",
+      "heading_fr": "Combien coûte un CRM, vraiment ?",
+      "heading_en": "Combien coûte un CRM, vraiment ?",
+      "caption_fr": "Par utilisateur et par mois, hors taxes, avec un paiement à l'année sauf mention contraire. Prix publics de décembre 2026. HubSpot les affiche en dollars.",
+      "caption_en": "Par utilisateur et par mois, hors taxes, avec un paiement à l'année sauf mention contraire. Prix publics de décembre 2026. HubSpot les affiche en dollars.",
       "columns_fr": [
-        "Critère",
-        "HubSpot",
-        "Pipedrive",
-        "Salesforce Sales Cloud"
+        "CRM",
+        "La première offre payante",
+        "L'offre que l'on finit par prendre",
+        "Ce qui s'ajoute"
       ],
       "columns_en": [
-        "Criterion",
-        "HubSpot",
-        "Pipedrive",
-        "Salesforce Sales Cloud"
+        "CRM",
+        "La première offre payante",
+        "L'offre que l'on finit par prendre",
+        "Ce qui s'ajoute"
       ],
       "rows_fr": [
         [
-          "Prix d'entrée payant",
-          "Starter, entre 7 $ et 20 $ par siège et par mois selon la période de facturation et une remise réservée aux nouveaux clients, voir la page tarifs",
-          "Lite, 14 € par siège et par mois, facturation annuelle",
-          "Starter Suite, 25 € par utilisateur et par mois, facturation mensuelle ou annuelle"
+          "Pipedrive",
+          "Lite, 14 €",
+          "Growth, 39 €, pour les automatisations. Premium, 59 €, pour la notation",
+          "Rien d'obligatoire. Essai de 14 jours sans carte"
         ],
         [
-          "Offre gratuite ou essai",
-          "Offre gratuite jusqu'à 2 utilisateurs, sans carte bancaire",
-          "Pas d'offre gratuite sur la page tarifs ; essai de 14 jours, sans carte bancaire",
-          "Essai gratuit de 30 jours sur toutes les éditions ; une « Suite gratuite » à 0 € figure au tableau comparatif"
+          "HubSpot Sales Hub",
+          "Starter, de 7 à 20 $",
+          "Professional, de 90 à 100 $",
+          "Une mise en route obligatoire de 1 500 $, une fois"
         ],
         [
-          "Scoring des leads",
-          "À partir de Professional, jusqu'à 5 scores ; jusqu'à 10 en Enterprise",
-          "Scoring personnalisé à partir de Premium (59 €)",
-          "Scoring des opportunités à partir de Core (195 €), d'après la FAQ de la page en anglais"
+          "Salesforce",
+          "Starter Suite, 25 €",
+          "Pro Suite, 100 €",
+          "Quelqu'un pour l'administrer"
         ],
         [
-          "Routage des leads",
-          "Voir la page tarifs, ligne « transfert de formulaire de lead »",
-          "Génération et routage de leads à partir de Premium (59 €)",
-          "Flux de vente et acheminement des leads dès Starter Suite (25 €)"
+          "Odoo",
+          "Standard, 24,90 €, toutes les applications",
+          "Personnalisé, 44,90 €, dès qu'il faut le relier à un autre logiciel",
+          "Un prix réduit la première année, qui remonte ensuite"
         ],
         [
-          "Automatisations",
-          "50 workflows aux déclencheurs limités en Starter, 300 en Professional, 1 000 en Enterprise",
-          "Automatisations et séquences à partir de Growth (39 €)",
-          "Flow Builder, détail par édition : voir la page tarifs"
+          "Sellsy",
+          "Vente, 29 €",
+          "Vente et Facturation, de 49 à 119 €",
+          "Deux utilisateurs au moins, douze mois d'engagement"
         ],
         [
-          "Intégrations",
-          "Plus de 2 000 annoncées sur la page tarifs",
-          "Plus de 500 annoncées sur la page tarifs",
-          "AppExchange, place de marché de l'éditeur"
+          "Axonaut",
+          "97 € sans engagement, 77,60 € sur un an",
+          "La même : tout est compris",
+          "À partir de dix salariés, un devis"
         ],
         [
-          "API",
-          "API publique documentée sur developers.hubspot.com",
-          "API publique documentée sur developers.pipedrive.com",
-          "API de services Web affichée en supplément de 25 € par utilisateur et par mois sur une édition ; la FAQ en anglais écrit que Core inclut des API"
+          "Koban",
+          "Starter, 39 €, deux utilisateurs au plus",
+          "Pro, 49 €, avec les automatismes",
+          "Ce prix suppose un engagement d'un an"
         ],
         [
-          "Hébergement des données dans l'UE",
-          "Centre de données en Allemagne, attribué d'après votre adresse IP à l'inscription ; un compte gratuit est hébergé aux États-Unis ; modifiable avec un abonnement payant",
-          "Francfort et Dublin pour les clients de l'UE ; des comptes peuvent être placés ailleurs, à vérifier auprès du support",
-          "Régions Hyperforce dont l'Allemagne, sans coût supplémentaire pour la résidence des données ; Hyperforce EU OZ, payante, ajoute un support situé dans l'UE"
-        ],
-        [
-          "Frais à connaître",
-          "Mise en route obligatoire : 1 500 $ en Professional, 3 500 $ en Enterprise, une seule fois",
-          "Aucun frais de mise en route affiché sur la page tarifs",
-          "Agentforce for Sales vendu à part, à partir de 150 $ par utilisateur et par mois selon la page en anglais"
+          "noCRM",
+          "Starter, 11 €",
+          "Expert, 22 €. Dream, 33 €, pour les automatisations",
+          "Prix donnés par l'éditeur en février 2026. Essai de 15 jours sans carte"
         ]
       ],
       "rows_en": [
         [
-          "Entry price (paid)",
-          "Starter, between $7 and $20 per seat per month depending on the billing period and a new-customer discount, see the pricing page",
-          "Lite, €14 per seat per month, billed annually",
-          "Starter Suite, €25 per user per month, billed monthly or annually"
+          "Pipedrive",
+          "Lite, 14 €",
+          "Growth, 39 €, pour les automatisations. Premium, 59 €, pour la notation",
+          "Rien d'obligatoire. Essai de 14 jours sans carte"
         ],
         [
-          "Free plan or trial",
-          "Free plan for up to 2 users, no credit card",
-          "No free plan on the pricing page; 14-day trial, no credit card",
-          "30-day free trial on every edition; a €0 \"Free Suite\" appears in the comparison table"
+          "HubSpot Sales Hub",
+          "Starter, de 7 à 20 $",
+          "Professional, de 90 à 100 $",
+          "Une mise en route obligatoire de 1 500 $, une fois"
         ],
         [
-          "Lead scoring",
-          "From Professional, up to 5 scores; up to 10 in Enterprise",
-          "Custom scoring from Premium (€59)",
-          "Opportunity scoring from Core (€195), according to the English page FAQ"
+          "Salesforce",
+          "Starter Suite, 25 €",
+          "Pro Suite, 100 €",
+          "Quelqu'un pour l'administrer"
         ],
         [
-          "Lead routing",
-          "See the pricing page, \"lead form routing\" row",
-          "Lead generation and routing from Premium (€59)",
-          "Sales flow and lead routing from Starter Suite (€25)"
+          "Odoo",
+          "Standard, 24,90 €, toutes les applications",
+          "Personnalisé, 44,90 €, dès qu'il faut le relier à un autre logiciel",
+          "Un prix réduit la première année, qui remonte ensuite"
         ],
         [
-          "Automations",
-          "50 workflows with limited triggers in Starter, 300 in Professional, 1,000 in Enterprise",
-          "Automations and sequences from Growth (€39)",
-          "Flow Builder, detail by edition: see the pricing page"
+          "Sellsy",
+          "Vente, 29 €",
+          "Vente et Facturation, de 49 à 119 €",
+          "Deux utilisateurs au moins, douze mois d'engagement"
         ],
         [
-          "Integrations",
-          "More than 2,000 listed on the pricing page",
-          "More than 500 listed on the pricing page",
-          "AppExchange, the vendor's marketplace"
+          "Axonaut",
+          "97 € sans engagement, 77,60 € sur un an",
+          "La même : tout est compris",
+          "À partir de dix salariés, un devis"
         ],
         [
-          "API",
-          "Public API documented at developers.hubspot.com",
-          "Public API documented at developers.pipedrive.com",
-          "Web Services API shown as a €25 per user per month add-on on one edition; the English FAQ says Core includes APIs"
+          "Koban",
+          "Starter, 39 €, deux utilisateurs au plus",
+          "Pro, 49 €, avec les automatismes",
+          "Ce prix suppose un engagement d'un an"
         ],
         [
-          "Data hosting in the EU",
-          "Data centre in Germany, assigned from your IP address at sign-up; a free account is hosted in the United States; changeable with a paid subscription",
-          "Frankfurt and Dublin for EU customers; some accounts can be placed elsewhere, to check with support",
-          "Hyperforce regions including Germany, at no extra cost for data residency; Hyperforce EU OZ, paid, adds support located in the EU"
-        ],
-        [
-          "Costs to know about",
-          "Mandatory onboarding: $1,500 for Professional, $3,500 for Enterprise, one time",
-          "No onboarding fee shown on the pricing page",
-          "Agentforce for Sales sold separately, from $150 per user per month according to the English page"
+          "noCRM",
+          "Starter, 11 €",
+          "Expert, 22 €. Dream, 33 €, pour les automatisations",
+          "Prix donnés par l'éditeur en février 2026. Essai de 15 jours sans carte"
         ]
-      ],
-      "variant": "editorial"
+      ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Les trois CRM, un par un</h2>\n<h3>HubSpot : le marketing et la vente sur la même donnée</h3>\n<p>HubSpot est le CRM à choisir quand le site, les formulaires et les e-mails doivent alimenter le pipeline sans ressaisie. Chez <a href=\"/cas-clients/amploi\">Amploi</a>, chaque demande envoyée depuis le site arrive dans HubSpot par la Forms API. L'offre gratuite couvre deux utilisateurs.</p>\n<p>Le scoring natif des leads n'arrive qu'avec l'offre Professional, jusqu'à 5 scores ; en dessous, <a href=\"/services/crm-scoring-routing\">nous calculons le score dans n8n ou Make</a>. Et Professional s'accompagne d'une mise en route obligatoire, facturée 1 500 $ une fois.</p>\n<p>L'hébergement mérite une vérification : d'après HubSpot, un compte qui n'utilise que des outils gratuits est hébergé aux États-Unis. Pour un centre de données en Allemagne, il faut un abonnement payant.</p>\n<h3>Pipedrive : le pipeline d'abord</h3>\n<p>Pipedrive convient quand le pipeline commercial prime et que la simplicité compte. Les quatre offres vont de Lite (14 €) à Ultimate (79 €) par siège et par mois en facturation annuelle. Les automatisations et les séquences commencent à Growth, à 39 €. Le routage des leads et le scoring personnalisé n'arrivent qu'avec Premium, à 59 € : c'est le palier que je regarde en premier pour une PME qui veut <a href=\"/services/crm-scoring-routing\">noter et affecter ses leads</a>.</p>\n<p>Côté données, Pipedrive héberge à Francfort et à Dublin les clients de l'Union européenne. Il précise que des comptes peuvent être placés dans un autre centre à cause des adresses IP : posez la question au support avant d'y importer vos clients.</p>\n<h3>Salesforce : la puissance, et son prix d'administration</h3>\n<p>Salesforce s'adresse à des équipes plus nombreuses. Starter Suite démarre à 25 € par utilisateur et par mois, avec le flux de vente et l'acheminement des leads. Pro Suite coûte 100 € en facturation annuelle, Core 195 €, Advanced 395 €, Max 550 €. L'essai gratuit dure 30 jours.</p>\n<p>L'API de services Web apparaît en supplément de 25 € par utilisateur et par mois sur l'une des éditions : si vous branchez le CRM à d'autres outils, faites écrire sur le devis l'édition qui l'inclut. Et la puissance se paie en réglages : sans administrateur, vous garderez une plateforme que personne ne configure. Salesforce déclare des régions d'hébergement Hyperforce, dont l'Allemagne, sans coût supplémentaire pour la résidence des données.</p>\n<p>Notre page <a href=\"/services/crm-scoring-routing\">automatisation CRM</a> cite les CRM que nous avons déjà reliés, HubSpot, Pipedrive et Odoo ; Salesforce se relie par son API. Pour un autre CRM, Sellsy, Axonaut ou Zoho par exemple, posez la question à l'audit gratuit.</p>",
-      "html_en": "<h2>The three CRMs, one by one</h2>\n<h3>HubSpot: marketing and sales on the same data</h3>\n<p>HubSpot is the CRM to pick when the website, forms and emails must feed the pipeline without retyping. At <a href=\"/cas-clients/amploi\">Amploi</a>, every request sent from the site lands in HubSpot through the Forms API. The free plan covers two users.</p>\n<p>Native lead scoring only arrives with the Professional plan, up to 5 scores; below that, <a href=\"/services/crm-scoring-routing\">we compute the score in n8n or Make</a>. And Professional comes with a mandatory onboarding, billed $1,500 once.</p>\n<p>Hosting deserves a check: according to HubSpot, an account that only uses free tools is hosted in the United States. A data centre in Germany requires a paid subscription.</p>\n<h3>Pipedrive: pipeline first</h3>\n<p>Pipedrive fits when the sales pipeline comes first and simplicity matters. The four plans run from Lite (€14) to Ultimate (€79) per seat per month, billed annually. Automations and sequences start at Growth, at €39. Lead routing and custom scoring only arrive with Premium, at €59: it is the tier I look at first for an SMB that wants to <a href=\"/services/crm-scoring-routing\">score and assign its leads</a>.</p>\n<p>On data, Pipedrive hosts customers from the European Union in Frankfurt and Dublin. It states that some accounts can be placed in another data centre because of IP addresses: ask support before importing your customers.</p>\n<h3>Salesforce: power, and the price of administering it</h3>\n<p>Salesforce is aimed at larger teams. Starter Suite starts at €25 per user per month, with the sales flow and lead routing. Pro Suite costs €100 billed annually, Core €195, Advanced €395, Max €550. The free trial lasts 30 days.</p>\n<p>The Web Services API appears as a €25 per user per month add-on on one of the editions: if you connect the CRM to other tools, have the edition that includes it written on the quote. And the power is paid for in configuration: without an administrator, you will keep a platform nobody sets up. Salesforce states Hyperforce hosting regions, including Germany, at no extra cost for data residency.</p>\n<p>Our <a href=\"/services/crm-scoring-routing\">CRM automation</a> page names the CRMs we have already connected, HubSpot, Pipedrive and Odoo; Salesforce connects through its API. For another CRM, Sellsy, Axonaut or Zoho for example, ask at the free audit.</p>"
-    },
-    {
-      "type": "data-table",
-      "background": "paper-2",
-      "kicker_fr": "§ Prix publics, décembre 2026",
-      "kicker_en": "§ Public prices, December 2026",
-      "h2_fr": "Ce que coûte chaque offre, par siège et par mois",
-      "h2_en": "What each plan costs, per seat per month",
-      "caption_fr": "Pipedrive et Salesforce en euros, HubSpot en dollars américains. Hors taxes. Les prix des éditeurs changent souvent : relisez-les le jour de la décision.",
-      "caption_en": "Pipedrive and Salesforce in euros, HubSpot in US dollars. Excluding tax. Vendors change prices often: reread them on the day you decide.",
-      "columns": [
-        {
-          "label_fr": "Offre",
-          "label_en": "Plan",
-          "align": "start"
-        },
-        {
-          "label_fr": "Prix par siège et par mois",
-          "label_en": "Price per seat per month",
-          "align": "start"
-        },
-        {
-          "label_fr": "Ce qui change dans l'offre",
-          "label_en": "What the plan adds",
-          "align": "start"
-        }
-      ],
-      "rows": [
-        {
-          "cells": [
-            {
-              "text_fr": "HubSpot Free",
-              "text_en": "HubSpot Free",
-              "emphasis": true
-            },
-            {
-              "text_fr": "0 $, jusqu'à 2 utilisateurs",
-              "text_en": "$0, up to 2 users",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Outils gratuits, sans carte bancaire",
-              "text_en": "Free tools, no credit card",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "HubSpot Starter",
-              "text_en": "HubSpot Starter",
-              "emphasis": true
-            },
-            {
-              "text_fr": "Entre 7 $ et 20 $ par mois, selon la période de facturation et une remise réservée aux nouveaux clients",
-              "text_en": "Between $7 and $20 a month, depending on the billing period and a new-customer discount",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Jusqu'à 50 workflows aux déclencheurs limités ; remise réservée aux nouveaux clients",
-              "text_en": "Up to 50 workflows with limited triggers; discount for new customers only",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "HubSpot Professional",
-              "text_en": "HubSpot Professional",
-              "emphasis": true
-            },
-            {
-              "text_fr": "Entre 90 $ et 100 $ par mois, selon la période de facturation",
-              "text_en": "Between $90 and $100 a month, depending on the billing period",
-              "emphasis": false
-            },
-            {
-              "text_fr": "300 workflows, jusqu'à 5 scores, séquences ; mise en route obligatoire de 1 500 $, une fois",
-              "text_en": "300 workflows, up to 5 scores, sequences; mandatory onboarding of $1,500, one time",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "HubSpot Enterprise",
-              "text_en": "HubSpot Enterprise",
-              "emphasis": true
-            },
-            {
-              "text_fr": "À partir de 150 $",
-              "text_en": "From $150",
-              "emphasis": false
-            },
-            {
-              "text_fr": "1 000 workflows, jusqu'à 10 scores ; mise en route obligatoire de 3 500 $, une fois",
-              "text_en": "1,000 workflows, up to 10 scores; mandatory onboarding of $3,500, one time",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Pipedrive Lite",
-              "text_en": "Pipedrive Lite",
-              "emphasis": true
-            },
-            {
-              "text_fr": "14 €, facturation annuelle",
-              "text_en": "€14, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Pipelines, agenda, rapports avec IA, plus de 500 intégrations",
-              "text_en": "Pipelines, calendar, AI reports, more than 500 integrations",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Pipedrive Growth",
-              "text_en": "Pipedrive Growth",
-              "emphasis": true
-            },
-            {
-              "text_fr": "39 €, facturation annuelle",
-              "text_en": "€39, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Synchronisation des e-mails, automatisations et séquences, prévisions",
-              "text_en": "Email sync, automations and sequences, forecasts",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Pipedrive Premium",
-              "text_en": "Pipedrive Premium",
-              "emphasis": true
-            },
-            {
-              "text_fr": "59 €, facturation annuelle",
-              "text_en": "€59, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Routage des leads, scoring personnalisé, contrats et e-signatures, champs obligatoires",
-              "text_en": "Lead routing, custom scoring, contracts and e-signatures, required fields",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Pipedrive Ultimate",
-              "text_en": "Pipedrive Ultimate",
-              "emphasis": true
-            },
-            {
-              "text_fr": "79 €, facturation annuelle",
-              "text_en": "€79, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Sécurité renforcée, compte bac à sable, enrichissement e-mail et téléphone, assistance téléphonique étendue",
-              "text_en": "Enhanced security, sandbox account, email and phone enrichment, extended phone support",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Salesforce Starter Suite",
-              "text_en": "Salesforce Starter Suite",
-              "emphasis": true
-            },
-            {
-              "text_fr": "25 €, facturation mensuelle ou annuelle",
-              "text_en": "€25, billed monthly or annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Leads, comptes, contacts, opportunités ; flux de vente et acheminement des leads",
-              "text_en": "Leads, accounts, contacts, opportunities; sales flow and lead routing",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Salesforce Pro Suite",
-              "text_en": "Salesforce Pro Suite",
-              "emphasis": true
-            },
-            {
-              "text_fr": "100 €, facturation annuelle",
-              "text_en": "€100, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Personnalisation et automatisation accrues, devis et prévisions de ventes",
-              "text_en": "More customisation and automation, quotes and sales forecasts",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Salesforce Core",
-              "text_en": "Salesforce Core",
-              "emphasis": true
-            },
-            {
-              "text_fr": "195 €, facturation annuelle",
-              "text_en": "€195, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "IA intégrée, Slack, Tableau, Agentforce",
-              "text_en": "Built-in AI, Slack, Tableau, Agentforce",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Salesforce Advanced",
-              "text_en": "Salesforce Advanced",
-              "emphasis": true
-            },
-            {
-              "text_fr": "395 €, facturation annuelle",
-              "text_en": "€395, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Sécurité renforcée, sauvegarde et récupération, capacité de données étendue",
-              "text_en": "Enhanced security, backup and recovery, extended data capacity",
-              "emphasis": false
-            }
-          ]
-        },
-        {
-          "cells": [
-            {
-              "text_fr": "Salesforce Max",
-              "text_en": "Salesforce Max",
-              "emphasis": true
-            },
-            {
-              "text_fr": "550 €, facturation annuelle",
-              "text_en": "€550, billed annually",
-              "emphasis": false
-            },
-            {
-              "text_fr": "Agentforce pour la vente, crédits flexibles ; tarification détaillée : nous contacter",
-              "text_en": "Agentforce for sales, flex credits; detailed pricing: contact sales",
-              "emphasis": false
-            }
-          ]
-        }
-      ]
+      "html_fr": "<h2 id=\"cinq-commerciaux\">Cinq commerciaux pendant un an : la facture, offre par offre</h2>\n<p>Le prix par utilisateur trompe, parce qu'il se multiplie. Voici un an d'abonnement, hors remises de bienvenue et sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>L'offre</th><th>Le calcul</th><th>Un an, hors taxes</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.nocrm.io/fr/blog/nocrm-vs-hubspot-crm\" rel=\"noopener noreferrer\" target=\"_blank\">noCRM Dream</a></td><td>33 € × 5 × 12</td><td>1 980 €</td></tr>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Growth</a></td><td>39 € × 5 × 12</td><td>2 340 €</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo Personnalisé</a></td><td>44,90 € × 5 × 12</td><td>2 694 €</td></tr>\n<tr><td><a href=\"https://go.sellsy.com/offres\" rel=\"noopener noreferrer\" target=\"_blank\">Sellsy Vente et Facturation</a></td><td>49 € × 5 × 12</td><td>2 940 €</td></tr>\n<tr><td>Pipedrive Premium</td><td>59 € × 5 × 12</td><td>3 540 €</td></tr>\n<tr><td><a href=\"https://axonaut.com/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Axonaut, engagé un an, sous dix salariés</a></td><td>77,60 € × 5 × 12</td><td>4 656 €</td></tr>\n<tr><td><a href=\"https://www.salesforce.com/fr/sales/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Salesforce Pro Suite</a></td><td>100 € × 5 × 12</td><td>6 000 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Professional</a></td><td>90 à 100 $ × 5 × 12, plus 1 500 $</td><td>6 900 à 7 500 $</td></tr>\n</tbody></table>\n<p>Ces offres ne font pas le même travail. Axonaut facture et suit la banque ; Pipedrive s'arrête à la vente. Cherchez donc la fonction dont vous avez besoin, puis l'offre la moins chère qui la contient. C'est souvent une seule fonction, la notation ou l'envoi automatique, qui vous fait passer à l'étage du dessus.</p>\n<h2 id=\"trois-crm\">HubSpot, Pipedrive, Salesforce : où chacun est bon, où il coince</h2>\n<h3>HubSpot : le site et la vente dans la même fiche</h3>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, chaque demande du site devient une fiche HubSpot, sans recopie. C'est là qu'il est le meilleur. Il coince sur le prix de l'étage suivant : la notation des demandes commence à l'offre Professional. Il coince aussi sur l'hébergement, si vous restez en gratuit : <a href=\"https://www.hubspot.com/data-centers\" rel=\"noopener noreferrer\" target=\"_blank\">ces comptes sont aux États-Unis</a>. Avec un abonnement, vous pouvez demander l'Allemagne, sans frais.</p>\n<h3>Pipedrive : une affaire, une carte</h3>\n<p>C'est un CRM commercial au sens strict : il suit la vente, du premier appel à la signature. Tout tient sur un écran, et l'on voit ce qui dort. Il coince quand on lui demande autre chose. Vos données sont <a href=\"https://www.pipedrive.com/en/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">à Francfort ou à Dublin</a> si vous êtes dans l'Union européenne, avec des exceptions possibles : faites-le confirmer par le support.</p>\n<h3>Salesforce : il sait tout faire, si quelqu'un le règle</h3>\n<p>Le flux de vente et la répartition des demandes sont déjà dans l'offre à 25 €, avec un essai de 30 jours. Mais sa force est dans les réglages, et les réglages demandent une personne. Sans elle, vous payez une plateforme dont vous n'ouvrez que le carnet d'adresses.</p>",
+      "html_en": "<h2 id=\"cinq-commerciaux\">Cinq commerciaux pendant un an : la facture, offre par offre</h2>\n<p>Le prix par utilisateur trompe, parce qu'il se multiplie. Voici un an d'abonnement, hors remises de bienvenue et sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>L'offre</th><th>Le calcul</th><th>Un an, hors taxes</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.nocrm.io/fr/blog/nocrm-vs-hubspot-crm\" rel=\"noopener noreferrer\" target=\"_blank\">noCRM Dream</a></td><td>33 € × 5 × 12</td><td>1 980 €</td></tr>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Growth</a></td><td>39 € × 5 × 12</td><td>2 340 €</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo Personnalisé</a></td><td>44,90 € × 5 × 12</td><td>2 694 €</td></tr>\n<tr><td><a href=\"https://go.sellsy.com/offres\" rel=\"noopener noreferrer\" target=\"_blank\">Sellsy Vente et Facturation</a></td><td>49 € × 5 × 12</td><td>2 940 €</td></tr>\n<tr><td>Pipedrive Premium</td><td>59 € × 5 × 12</td><td>3 540 €</td></tr>\n<tr><td><a href=\"https://axonaut.com/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Axonaut, engagé un an, sous dix salariés</a></td><td>77,60 € × 5 × 12</td><td>4 656 €</td></tr>\n<tr><td><a href=\"https://www.salesforce.com/fr/sales/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Salesforce Pro Suite</a></td><td>100 € × 5 × 12</td><td>6 000 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Professional</a></td><td>90 à 100 $ × 5 × 12, plus 1 500 $</td><td>6 900 à 7 500 $</td></tr>\n</tbody></table>\n<p>Ces offres ne font pas le même travail. Axonaut facture et suit la banque ; Pipedrive s'arrête à la vente. Cherchez donc la fonction dont vous avez besoin, puis l'offre la moins chère qui la contient. C'est souvent une seule fonction, la notation ou l'envoi automatique, qui vous fait passer à l'étage du dessus.</p>\n<h2 id=\"trois-crm\">HubSpot, Pipedrive, Salesforce : où chacun est bon, où il coince</h2>\n<h3>HubSpot : le site et la vente dans la même fiche</h3>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, chaque demande du site devient une fiche HubSpot, sans recopie. C'est là qu'il est le meilleur. Il coince sur le prix de l'étage suivant : la notation des demandes commence à l'offre Professional. Il coince aussi sur l'hébergement, si vous restez en gratuit : <a href=\"https://www.hubspot.com/data-centers\" rel=\"noopener noreferrer\" target=\"_blank\">ces comptes sont aux États-Unis</a>. Avec un abonnement, vous pouvez demander l'Allemagne, sans frais.</p>\n<h3>Pipedrive : une affaire, une carte</h3>\n<p>C'est un CRM commercial au sens strict : il suit la vente, du premier appel à la signature. Tout tient sur un écran, et l'on voit ce qui dort. Il coince quand on lui demande autre chose. Vos données sont <a href=\"https://www.pipedrive.com/en/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">à Francfort ou à Dublin</a> si vous êtes dans l'Union européenne, avec des exceptions possibles : faites-le confirmer par le support.</p>\n<h3>Salesforce : il sait tout faire, si quelqu'un le règle</h3>\n<p>Le flux de vente et la répartition des demandes sont déjà dans l'offre à 25 €, avec un essai de 30 jours. Mais sa force est dans les réglages, et les réglages demandent une personne. Sans elle, vous payez une plateforme dont vous n'ouvrez que le carnet d'adresses.</p>"
     },
     {
       "type": "editorial-callout",
       "background": "paper",
       "variant": "warn",
       "size": "md",
-      "body_fr": "Le prix affiché n'est pas le prix payé. HubSpot ajoute 1 500 $ de mise en route obligatoire à l'offre Professional, et Salesforce affiche son API en supplément sur au moins une édition. Demandez le devis complet, ligne par ligne, avant de comparer.",
+      "body_fr": "J'ai déjà relié HubSpot, Pipedrive et Odoo. Je les connais mieux que les autres, et mon avis s'en ressent. Les autres sont comparés sur ce que leurs éditeurs publient.",
       "body_en": "The displayed price is not the price you pay. HubSpot adds a mandatory $1,500 onboarding to the Professional plan, and Salesforce shows its API as an add-on on at least one edition. Ask for the full quote, line by line, before you compare."
     },
     {
       "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"crm-francais\">Un CRM français : lequel choisir ?</h2>\n<table><thead><tr><th>Le CRM</th><th>D'où il vient</th><th>Il vous va bien si</th><th>À savoir</th></tr></thead><tbody>\n<tr><td>Sellsy</td><td>La Rochelle. Dans le groupe italien <a href=\"https://go.sellsy.com/blog/sellsy-teamsystem-rapprochement-strategique\" rel=\"noopener noreferrer\" target=\"_blank\">TeamSystem</a> depuis 2025</td><td>Le devis, la facture et le suivi des ventes doivent vivre ensemble</td><td><a href=\"https://go.sellsy.com/teamsystem\" rel=\"noopener noreferrer\" target=\"_blank\">Conçu et hébergé en France</a></td></tr>\n<tr><td>Axonaut</td><td>Éditeur français</td><td>Vous avez moins de dix salariés et vous voulez un seul outil</td><td>Plateforme agréée pour la facture électronique depuis janvier 2026</td></tr>\n<tr><td><a href=\"https://www.koban.cloud/\" rel=\"noopener noreferrer\" target=\"_blank\">Koban</a></td><td>Près de Lyon</td><td>La vente et les campagnes d'e-mails partent du même fichier</td><td>Données annoncées en France, à faire confirmer dans le contrat</td></tr>\n<tr><td><a href=\"https://www.nocrm.io/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">noCRM</a></td><td>Hem, près de Lille</td><td>Vos commerciaux détestent remplir des fiches</td><td>Hébergé dans l'Union européenne</td></tr>\n</tbody></table>\n<p>Odoo, lui, est belge. Et « français » veut dire trois choses : où travaille l'éditeur, à qui il appartient, où dorment vos données. Sellsy montre que les trois réponses peuvent être différentes. Demandez-les par écrit, puis choisissez celle qui compte pour vous.</p>\n<h2 id=\"excel\">Un tableau Excel peut-il servir de CRM ?</h2>\n<p>Oui, tant qu'une seule personne écrit dedans. Six colonnes suffisent : le nom, le besoin, le montant, la prochaine action, sa date, et qui s'en charge. Triez par date chaque matin.</p>\n<p>Trois signes disent qu'il est temps d'en sortir :</p>\n<ul><li>deux versions du fichier circulent, et personne ne sait laquelle est à jour ;</li><li>un client vous relance avant que vous l'ayez fait ;</li><li>quelqu'un recopie à la main les demandes du site.</li></ul>\n<p>Aucun des trois ? Un logiciel de gestion client ne vous fera rien gagner pour l'instant.</p>",
+      "html_en": "<h2 id=\"crm-francais\">Un CRM français : lequel choisir ?</h2>\n<table><thead><tr><th>Le CRM</th><th>D'où il vient</th><th>Il vous va bien si</th><th>À savoir</th></tr></thead><tbody>\n<tr><td>Sellsy</td><td>La Rochelle. Dans le groupe italien <a href=\"https://go.sellsy.com/blog/sellsy-teamsystem-rapprochement-strategique\" rel=\"noopener noreferrer\" target=\"_blank\">TeamSystem</a> depuis 2025</td><td>Le devis, la facture et le suivi des ventes doivent vivre ensemble</td><td><a href=\"https://go.sellsy.com/teamsystem\" rel=\"noopener noreferrer\" target=\"_blank\">Conçu et hébergé en France</a></td></tr>\n<tr><td>Axonaut</td><td>Éditeur français</td><td>Vous avez moins de dix salariés et vous voulez un seul outil</td><td>Plateforme agréée pour la facture électronique depuis janvier 2026</td></tr>\n<tr><td><a href=\"https://www.koban.cloud/\" rel=\"noopener noreferrer\" target=\"_blank\">Koban</a></td><td>Près de Lyon</td><td>La vente et les campagnes d'e-mails partent du même fichier</td><td>Données annoncées en France, à faire confirmer dans le contrat</td></tr>\n<tr><td><a href=\"https://www.nocrm.io/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">noCRM</a></td><td>Hem, près de Lille</td><td>Vos commerciaux détestent remplir des fiches</td><td>Hébergé dans l'Union européenne</td></tr>\n</tbody></table>\n<p>Odoo, lui, est belge. Et « français » veut dire trois choses : où travaille l'éditeur, à qui il appartient, où dorment vos données. Sellsy montre que les trois réponses peuvent être différentes. Demandez-les par écrit, puis choisissez celle qui compte pour vous.</p>\n<h2 id=\"excel\">Un tableau Excel peut-il servir de CRM ?</h2>\n<p>Oui, tant qu'une seule personne écrit dedans. Six colonnes suffisent : le nom, le besoin, le montant, la prochaine action, sa date, et qui s'en charge. Triez par date chaque matin.</p>\n<p>Trois signes disent qu'il est temps d'en sortir :</p>\n<ul><li>deux versions du fichier circulent, et personne ne sait laquelle est à jour ;</li><li>un client vous relance avant que vous l'ayez fait ;</li><li>quelqu'un recopie à la main les demandes du site.</li></ul>\n<p>Aucun des trois ? Un logiciel de gestion client ne vous fera rien gagner pour l'instant.</p>"
+    },
+    {
+      "type": "process-steps",
       "background": "paper",
-      "html_fr": "<h2>Exemple : cinq commerciaux pendant un an</h2>\n<p><em>Exemple aux prix publics de décembre 2026, hors taxes, un an de facturation annuelle, sans temps de paramétrage. Chaque ligne reste dans sa devise.</em></p>\n<ul>\n<li>Pipedrive Premium, l'offre qui affiche scoring et routage ensemble : 59 € × 5 × 12 mois = 3 540 €.</li>\n<li>Salesforce Pro Suite : 100 € × 5 × 12 mois = 6 000 €. Starter Suite, sans les devis ni les prévisions de Pro Suite : 25 € × 5 × 12 mois = 1 500 €.</li>\n<li>HubSpot Professional : pas de total ici, car le prix par siège affiché (entre 90 $ et 100 $ par mois) dépend de la période de facturation, que la page tarifs ne permet pas de rattacher à chaque montant. S'y ajoute la première année la mise en route obligatoire de 1 500 $.</li>\n</ul>\n<p>L'écart ne vient pas seulement du prix du siège. Il vient de la fonction que vous cherchez : si vous n'avez besoin que de noter et d'affecter les leads, demandez-vous si une automatisation placée à côté d'une offre d'entrée ne suffit pas, avant de payer l'offre du dessus pour cinq personnes.</p>\n<h2>Et le CRM sur mesure ?</h2>\n<p>C'est la quatrième option, pas la meilleure par défaut. Un CRM du marché suffit tant que vos ventes suivent le schéma contact, entreprise, affaire. Le sur mesure se défend dans trois cas : votre objet central n'est pas une affaire, le CRM doit vivre dans votre produit, ou beaucoup d'utilisateurs occasionnels rendent le prix par siège absurde. Le calcul sur trois ans, les prix publics et la troisième voie (garder le CRM et construire autour) sont dans le <a href=\"/services/erp-crm-sur-mesure\">comparatif CRM sur mesure ou CRM du marché</a>.</p>\n<h2>Après le choix : brancher, nettoyer, automatiser</h2>\n<p>Le CRM n'est que la base de données commerciale. Ce qui coûte du temps, c'est la reprise des données : doublons, champs à moitié remplis, étapes de pipeline abandonnées. Notre <a href=\"/services/crm-scoring-routing\">automatisation CRM</a> est au prix du devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : audit du CRM, nettoyage, premières règles de notation et d'affectation. La licence du CRM reste à votre charge, auprès de son éditeur. Pour la méthode jour par jour, lisez câbler son CRM en 10 jours.</p>",
-      "html_en": "<h2>Example: five salespeople for a year</h2>\n<p><em>Example at the public prices of December 2026, excluding tax, one year of annual billing, with no setup time. Each line stays in its own currency.</em></p>\n<ul>\n<li>Pipedrive Premium, the plan that lists scoring and routing together: €59 × 5 × 12 months = €3,540.</li>\n<li>Salesforce Pro Suite: €100 × 5 × 12 months = €6,000. Starter Suite, without the quotes and forecasts of Pro Suite: €25 × 5 × 12 months = €1,500.</li>\n<li>HubSpot Professional: no total here, because the displayed per-seat price (between $90 and $100 a month) depends on the billing period, and the pricing page does not tie each amount to a period. In the first year, add the mandatory $1,500 onboarding.</li>\n</ul>\n<p>The gap does not come only from the seat price. It comes from the function you are after: if you only need to score and assign leads, ask yourself whether an automation placed next to an entry plan is enough, before paying for the plan above for five people.</p>\n<h2>And the custom CRM?</h2>\n<p>It is the fourth option, not the best by default. An off-the-shelf CRM is enough as long as your sales follow the contact, company, deal pattern. Custom is justified in three cases: your central object is not a deal, the CRM must live inside your product, or many occasional users make the per-seat price absurd. The three-year calculation, the public prices and the third way (keep the CRM and build around it) are in the <a href=\"/services/erp-crm-sur-mesure\">custom CRM or off-the-shelf CRM comparison</a>.</p>\n<h2>After the choice: wire, clean, automate</h2>\n<p>The CRM is only the sales database. What costs time is data migration: duplicates, half-filled fields, abandoned pipeline stages. Our <a href=\"/services/crm-scoring-routing\">CRM automation</a> is at the price on the quote, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: CRM audit, cleaning, first scoring and assignment rules. The CRM licence stays with you, paid to its vendor. For the day-by-day method, read wire your CRM in 10 days.</p>"
+      "kicker_fr": "§ L'essai",
+      "kicker_en": "§ L'essai",
+      "h2_fr": "Comment tester un CRM en une semaine ?",
+      "h2_en": "Comment tester un CRM en une semaine ?",
+      "intro_fr": "Les comparatifs, le mien compris, ne disent pas si votre équipe s'en servira. Cinq jours suffisent pour le savoir.",
+      "intro_en": "Les comparatifs, le mien compris, ne disent pas si votre équipe s'en servira. Cinq jours suffisent pour le savoir.",
+      "steps": [
+        {
+          "title_fr": "Lundi : gardez-en deux",
+          "title_en": "Lundi : gardez-en deux",
+          "body_fr": "Au-delà, on ne compare plus, on collectionne.",
+          "body_en": "Au-delà, on ne compare plus, on collectionne."
+        },
+        {
+          "title_fr": "Mardi : saisissez dix vraies affaires",
+          "title_en": "Mardi : saisissez dix vraies affaires",
+          "body_fr": "Vos clients, vos montants, dans les deux outils. Les exemples fournis par l'éditeur marchent toujours.",
+          "body_en": "Vos clients, vos montants, dans les deux outils. Les exemples fournis par l'éditeur marchent toujours."
+        },
+        {
+          "title_fr": "Mercredi : confiez-le à la personne la moins à l'aise",
+          "title_en": "Mercredi : confiez-le à la personne la moins à l'aise",
+          "body_fr": "Regardez où elle hésite, sans l'aider. C'est elle qui décidera si l'outil sera rempli.",
+          "body_en": "Regardez où elle hésite, sans l'aider. C'est elle qui décidera si l'outil sera rempli."
+        },
+        {
+          "title_fr": "Jeudi : branchez une chose",
+          "title_en": "Jeudi : branchez une chose",
+          "body_fr": "Votre formulaire, ou votre messagerie. Un CRM que l'on remplit entièrement à la main finit vide.",
+          "body_en": "Votre formulaire, ou votre messagerie. Un CRM que l'on remplit entièrement à la main finit vide."
+        },
+        {
+          "title_fr": "Vendredi : comptez les fiches à jour",
+          "title_en": "Vendredi : comptez les fiches à jour",
+          "body_fr": "L'outil qui en a le plus gagne, même s'il est moins beau que l'autre.",
+          "body_en": "L'outil qui en a le plus gagne, même s'il est moins beau que l'autre."
+        }
+      ]
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "checklist-systeme-commercial-automatise",
+      "background": "paper-2",
+      "h2_fr": "Avant de choisir : la liste à cocher de votre suivi commercial",
+      "h2_en": "Avant de choisir : la liste à cocher de votre suivi commercial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"reprise\">Comment reprendre vos données sans reprendre le désordre ?</h2>\n<ul><li>Avant de signer, demandez comment on sort : un export complet, dans un format que vous savez ouvrir.</li><li>Triez avant d'importer. Un contact sans échange depuis trois ans reste dehors.</li><li>Commencez par cinquante fiches, relues par quelqu'un qui connaît ces clients.</li><li>Gardez l'ancien outil en lecture, le temps de vérifier les montants.</li></ul>\n<h2 id=\"qui-installe\">Qui installe le CRM ?</h2>\n<table><thead><tr><th>Qui</th><th>Le bon choix si</th><th>Ce que cela coûte</th></tr></thead><tbody>\n<tr><td>Vous</td><td>Votre équipe est petite, l'offre simple, et rien n'est à relier</td><td>Vos heures</td></tr>\n<tr><td>L'éditeur</td><td>Vous restez dans ses réglages habituels</td><td>1 500 $ chez HubSpot en Professional. Compris dans l'offre sur devis d'Axonaut</td></tr>\n<tr><td>Un intégrateur</td><td>Il y a des fiches à nettoyer, un site ou une facturation à relier, une équipe à former</td><td>Chez Waimia, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Pour le faire vous-même, suivez les huit étapes de la page <a href=\"/services/crm-scoring-routing\">intégrateur CRM</a> : elles valent pour tous les outils. Ensuite vient le <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>, qui part de la fiche du client.</p>\n<h2 id=\"aucun\">Et si aucun ne convient ?</h2>\n<p>Vérifiez d'abord que l'outil est bien en cause. Si vos ventes suivent un contrat, un dossier ou une tournée, aucun CRM standard ne collera tout à fait. Gardez-en un, et faites construire l'étape qui manque. Le tout sur mesure est rare : le calcul sur trois ans est sur la page <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a>.</p>",
+      "html_en": "<h2 id=\"reprise\">Comment reprendre vos données sans reprendre le désordre ?</h2>\n<ul><li>Avant de signer, demandez comment on sort : un export complet, dans un format que vous savez ouvrir.</li><li>Triez avant d'importer. Un contact sans échange depuis trois ans reste dehors.</li><li>Commencez par cinquante fiches, relues par quelqu'un qui connaît ces clients.</li><li>Gardez l'ancien outil en lecture, le temps de vérifier les montants.</li></ul>\n<h2 id=\"qui-installe\">Qui installe le CRM ?</h2>\n<table><thead><tr><th>Qui</th><th>Le bon choix si</th><th>Ce que cela coûte</th></tr></thead><tbody>\n<tr><td>Vous</td><td>Votre équipe est petite, l'offre simple, et rien n'est à relier</td><td>Vos heures</td></tr>\n<tr><td>L'éditeur</td><td>Vous restez dans ses réglages habituels</td><td>1 500 $ chez HubSpot en Professional. Compris dans l'offre sur devis d'Axonaut</td></tr>\n<tr><td>Un intégrateur</td><td>Il y a des fiches à nettoyer, un site ou une facturation à relier, une équipe à former</td><td>Chez Waimia, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Pour le faire vous-même, suivez les huit étapes de la page <a href=\"/services/crm-scoring-routing\">intégrateur CRM</a> : elles valent pour tous les outils. Ensuite vient le <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>, qui part de la fiche du client.</p>\n<h2 id=\"aucun\">Et si aucun ne convient ?</h2>\n<p>Vérifiez d'abord que l'outil est bien en cause. Si vos ventes suivent un contrat, un dossier ou une tournée, aucun CRM standard ne collera tout à fait. Gardez-en un, et faites construire l'étape qui manque. Le tout sur mesure est rare : le calcul sur trois ans est sur la page <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a>.</p>"
     },
     {
       "type": "related-cards-band",
       "background": "paper-2",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Going further",
+      "kicker_fr": "§ Pour continuer",
+      "kicker_en": "§ Pour continuer",
       "cards": [
         {
           "kicker_fr": "Service",
           "kicker_en": "Service",
-          "title_fr": "Automatisation CRM",
-          "title_en": "CRM automation",
-          "lead_fr": "Fiches sans ressaisie, leads notés et affectés, dans le CRM que vous avez.",
-          "lead_en": "Records with no retyping, leads scored and assigned, in the CRM you already have.",
+          "title_fr": "Intégrateur CRM pour PME",
+          "title_en": "Intégrateur CRM pour PME",
+          "lead_fr": "Des fiches propres, le site relié, une équipe formée.",
+          "lead_en": "Des fiches propres, le site relié, une équipe formée.",
           "href": "/services/crm-scoring-routing"
         },
         {
           "kicker_fr": "Service",
           "kicker_en": "Service",
-          "title_fr": "ERP et CRM sur mesure, selon votre process",
-          "title_en": "Custom ERP and CRM",
-          "lead_fr": "Contacts, devis, commandes et stock au même endroit, construits module par module.",
-          "lead_en": "Custom ERP and CRM for SMEs: when configuring a tool is enough, when to build. From €{{prix.pilote.en}} excl. VAT, quoted after a free audit.",
+          "title_fr": "CRM et ERP sur mesure",
+          "title_en": "CRM et ERP sur mesure",
+          "lead_fr": "Quand l'outil du marché ne suit plus votre façon de faire.",
+          "lead_en": "Quand l'outil du marché ne suit plus votre façon de faire.",
           "href": "/services/erp-crm-sur-mesure"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Automatiser ses devis, pas à pas",
+          "title_en": "Automatiser ses devis, pas à pas",
+          "lead_fr": "La suite logique, une fois les fiches à jour.",
+          "lead_en": "La suite logique, une fois les fiches à jour.",
+          "href": "/ressources/guides/devis-automatise"
         }
       ]
     },
@@ -686,45 +496,39 @@
       "type": "faq-accordion",
       "background": "paper",
       "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Ce que vous nous demandez sur les CRM",
-      "h2_en": "What you ask us about CRMs",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "Gratuit, IA, SaaS, contrat : vos autres questions",
+      "h2_en": "Gratuit, IA, SaaS, contrat : vos autres questions",
       "items": [
         {
-          "q_fr": "Quel est le meilleur CRM pour une PME ?",
-          "a_fr": "Cela dépend de votre équipe, pas d'un classement. Pour une petite équipe commerciale qui veut démarrer vite, je regarde Pipedrive. Si le site, les formulaires et les e-mails doivent partager la donnée du pipeline, HubSpot. Pour une équipe nombreuse aux droits d'accès compliqués, Salesforce. Aucun des trois ne répare un processus commercial que vous ne savez pas écrire en une page.",
-          "q_en": "What is the best CRM for an SMB?",
-          "a_en": "It depends on your team, not on a ranking. For a small sales team that wants to start fast, I look at Pipedrive. If the website, forms and emails must share the pipeline data, HubSpot. For a large team with complicated access rights, Salesforce. None of the three fixes a sales process you cannot write on one page."
+          "q_fr": "Le HubSpot gratuit suffit-il à une PME ?",
+          "a_fr": "Pour essayer à deux, oui, et sans carte bancaire. Avant d'y mettre de vrais clients, regardez l'hébergement : <a href=\"https://www.hubspot.com/data-centers\" rel=\"noopener noreferrer\" target=\"_blank\">les comptes gratuits sont aux États-Unis</a>. Et dès que vous voulez des e-mails automatiques ou une note par demande, vous changez d'offre.",
+          "q_en": "Le HubSpot gratuit suffit-il à une PME ?",
+          "a_en": "Pour essayer à deux, oui, et sans carte bancaire. Avant d'y mettre de vrais clients, regardez l'hébergement : <a href=\"https://www.hubspot.com/data-centers\" rel=\"noopener noreferrer\" target=\"_blank\">les comptes gratuits sont aux États-Unis</a>. Et dès que vous voulez des e-mails automatiques ou une note par demande, vous changez d'offre."
         },
         {
-          "q_fr": "Combien coûte un CRM pour une PME ?",
-          "a_fr": "Aux prix publics de décembre 2026, les offres d'entrée vont de la gratuité (HubSpot Free, jusqu'à 2 utilisateurs) à 14 € par siège et par mois (Pipedrive Lite, facturation annuelle) ou 25 € (Salesforce Starter Suite). Les offres hautes vont jusqu'à 79 € chez Pipedrive, 150 $ chez HubSpot et 550 € chez Salesforce. Ce qui fait vraiment varier la facture, c'est l'offre qui contient le scoring et les automatisations, et les frais annexes : HubSpot facture une mise en route obligatoire de 1 500 $ pour Professional.",
-          "q_en": "How much does a CRM cost for an SMB?",
-          "a_en": "At the public prices of December 2026, entry plans run from free (HubSpot Free, up to 2 users) to €14 per seat per month (Pipedrive Lite, billed annually) or €25 (Salesforce Starter Suite). Top plans go up to €79 at Pipedrive, $150 at HubSpot and €550 at Salesforce. What really moves the bill is the plan that contains scoring and automations, and the side costs: HubSpot charges a mandatory $1,500 onboarding for Professional."
+          "q_fr": "Quel CRM se relie à ChatGPT ou à Claude ?",
+          "a_fr": "HubSpot a deux connecteurs officiels : <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">Claude lit les fiches</a>, <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT peut aussi en créer et en modifier</a>. Axonaut et noCRM annoncent aussi une intégration des assistants. Demandez toujours ce que l'assistant a le droit d'écrire, et qui relit.",
+          "q_en": "Quel CRM se relie à ChatGPT ou à Claude ?",
+          "a_en": "HubSpot a deux connecteurs officiels : <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">Claude lit les fiches</a>, <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT peut aussi en créer et en modifier</a>. Axonaut et noCRM annoncent aussi une intégration des assistants. Demandez toujours ce que l'assistant a le droit d'écrire, et qui relit."
         },
         {
-          "q_fr": "Le HubSpot gratuit suffit-il pour une PME ?",
-          "a_fr": "Pour tester avec deux utilisateurs, oui : l'offre gratuite ne demande pas de carte bancaire. Pour y mettre des données clients, regardez d'abord où elles sont hébergées : selon HubSpot, un compte qui n'utilise que des outils gratuits est hébergé aux États-Unis, et le passage à un centre de données de l'Union européenne suppose un abonnement payant.",
-          "q_en": "Is the free HubSpot enough for an SMB?",
-          "a_en": "To test with two users, yes: the free plan needs no credit card. Before you put customer data in it, check where it is hosted: according to HubSpot, an account that only uses free tools is hosted in the United States, and moving to a data centre in the European Union requires a paid subscription."
+          "q_fr": "Qu'est-ce qu'un CRM SaaS ?",
+          "a_fr": "Un CRM que vous louez au mois et qui tourne chez l'éditeur. Vous n'installez rien, il s'en occupe, et vous payez tant que vous l'utilisez. Les huit CRM cités plus haut se prennent ainsi. <a href=\"https://www.dolibarr.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a>, un logiciel libre, peut s'installer chez vous : vous gardez tout sous la main, y compris les mises à jour et les sauvegardes.",
+          "q_en": "Qu'est-ce qu'un CRM SaaS ?",
+          "a_en": "Un CRM que vous louez au mois et qui tourne chez l'éditeur. Vous n'installez rien, il s'en occupe, et vous payez tant que vous l'utilisez. Les huit CRM cités plus haut se prennent ainsi. <a href=\"https://www.dolibarr.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a>, un logiciel libre, peut s'installer chez vous : vous gardez tout sous la main, y compris les mises à jour et les sauvegardes."
         },
         {
-          "q_fr": "Un CRM peut-il héberger mes données en Europe ?",
-          "a_fr": "Les trois le déclarent, avec des nuances. HubSpot héberge en Allemagne un compte payant qui le demande. Pipedrive héberge à Francfort et à Dublin les clients de l'Union européenne, mais précise que des comptes peuvent être placés ailleurs : demandez à son support où est le vôtre. Salesforce propose des régions Hyperforce, dont l'Allemagne. Faites écrire le lieu d'hébergement dans le contrat.",
-          "q_en": "Can a CRM host my data in Europe?",
-          "a_en": "All three say so, with nuances. HubSpot hosts a paid account that asks for it in Germany. Pipedrive hosts customers from the European Union in Frankfurt and Dublin, but states that some accounts can be placed elsewhere: ask its support where yours is. Salesforce offers Hyperforce regions, including Germany. Get the hosting location written into the contract."
+          "q_fr": "Peut-on noter ses demandes sans payer l'offre du dessus ?",
+          "a_fr": "Oui. Une automatisation placée à côté du CRM lit la demande, calcule la note et l'écrit dans la fiche. Comptez cinq utilisateurs sur un an avant de choisir : c'est là que l'écart de prix se voit.",
+          "q_en": "Peut-on noter ses demandes sans payer l'offre du dessus ?",
+          "a_en": "Oui. Une automatisation placée à côté du CRM lit la demande, calcule la note et l'écrit dans la fiche. Comptez cinq utilisateurs sur un an avant de choisir : c'est là que l'écart de prix se voit."
         },
         {
-          "q_fr": "Peut-on noter et affecter les leads sans changer de CRM ?",
-          "a_fr": "Oui. Si votre offre n'inclut pas le scoring, une automatisation (n8n, Make) peut lire la demande, la noter et l'affecter au bon commercial dans le CRM existant. C'est ce que nous construisons dans l'automatisation CRM, sans que vous payiez l'offre du dessus pour une seule fonction.",
-          "q_en": "Can you score and assign leads without changing CRM?",
-          "a_en": "Yes. If your plan does not include scoring, an automation (n8n, Make) can read the request, score it and assign it to the right salesperson in the existing CRM. That is what we build in CRM automation, without paying for the next plan up for a single feature."
-        },
-        {
-          "q_fr": "Pourquoi ne pas comparer Sellsy, Axonaut ou Zoho ?",
-          "a_fr": "Parce que je m'en tiens à trois CRM : HubSpot et Pipedrive, que nous avons déjà reliés, et Salesforce, qui se relie par son API. Pour un autre CRM, posez la question à l'audit gratuit. Un CRM français ou plus petit peut très bien être le bon choix pour vous ; c'est une raison de demander l'audit, pas de choisir au hasard.",
-          "q_en": "Why not compare Sellsy, Axonaut or Zoho?",
-          "a_en": "Because I keep to three CRMs: HubSpot and Pipedrive, which we have already connected, and Salesforce, which connects through its API. For another CRM, ask at the free audit. A French or smaller CRM may well be the right choice for you; that is a reason to ask for the audit, not to pick at random."
+          "q_fr": "Que vérifier avant de signer un CRM ?",
+          "a_fr": "Quatre lignes du contrat. Le nombre d'utilisateurs obligatoire, la durée d'engagement, les frais de mise en route et la façon de récupérer vos fiches. Demandez aussi si l'offre permet de relier vos autres logiciels : chez Odoo, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">l'offre Standard ne le permet pas</a>.",
+          "q_en": "Que vérifier avant de signer un CRM ?",
+          "a_en": "Quatre lignes du contrat. Le nombre d'utilisateurs obligatoire, la durée d'engagement, les frais de mise en route et la façon de récupérer vos fiches. Demandez aussi si l'offre permet de relier vos autres logiciels : chez Odoo, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">l'offre Standard ne le permet pas</a>."
         }
       ]
     },
@@ -733,11 +537,11 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA, Waimia",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "7 décembre 2026",
-      "updatedDate": "7 décembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "footer-cta-band",
@@ -745,9 +549,9 @@
       "rounded": true,
       "kicker_fr": "§ Choisir son CRM",
       "kicker_en": "§ Choosing your CRM",
-      "h2_fr": "Le bon CRM se choisit sur votre processus, pas sur une grille de prix.",
+      "h2_fr": "Vous hésitez entre deux CRM ? Dites-moi lesquels.",
       "h2_en": "The right CRM is chosen on your process, not on a price grid.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. On passe votre processus commercial en revue et on vous dit si votre CRM actuel suffit, s'il faut en changer ou ce qu'il faut construire autour. Vous repartez avec un ou deux chantiers classés.",
+      "subtitle_fr": "Pour choisir entre les deux, un appel gratuit de 15 minutes suffit. Si votre CRM actuel reste vide, prenez plutôt l'audit, gratuit lui aussi : en 45 minutes nous regardons vos fiches, et vous recevez un avis écrit.",
       "subtitle_en": "The 45-minute audit is free. We review your sales process and tell you whether your current CRM is enough, whether to change, or what to build around it. You leave with one or two ranked projects.",
       "buttons": [
         {
@@ -757,9 +561,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Voir l'automatisation CRM",
-          "label_en": "See CRM automation",
-          "href": "/services/crm-scoring-routing",
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "How the audit works",
+          "href": "/audit-ia-pme",
           "variant": "ghost"
         }
       ]

@@ -4,11 +4,11 @@
   "seoTitle_fr": "Hermes Agent en entreprise : intégration et installation",
   "title_en": "Hermes Agent integration for business · Waimia",
   "seoTitle_en": "Hermes Agent for business: integration and installation",
-  "description_fr": "Intégration Hermes Agent en entreprise : serveur dédié, bac à sable, secrets, validation humaine, mises à jour testées. Cadrage à {{prix.sprint}} € HT, audit gratuit.",
+  "description_fr": "Intégration Hermes Agent en entreprise : serveur dédié, bac à sable, secrets, validation humaine, mises à jour testées. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Hermes Agent integration for business: dedicated server, sandbox, secrets, human approval, tested updates. Scoping at €{{prix.sprint.en}} excl. VAT, free audit.",
   "slug": "integration-hermes-agent",
   "publishedAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "agents",
   "tags": [
     "integration-hermes-agent",
@@ -20,26 +20,26 @@
   ],
   "sources": [
     {
-      "name": "Nous Research, dépôt GitHub hermes-agent (README), lu le 24 octobre 2026",
+      "name": "Nous Research, dépôt GitHub hermes-agent (README), lu le 25 décembre 2026",
       "url": "https://github.com/NousResearch/hermes-agent",
       "type": "enterprise"
     },
     {
-      "name": "Nous Research, hermes-agent, page des versions, lue le 24 octobre 2026",
+      "name": "Nous Research, hermes-agent, page des versions, lue le 25 décembre 2026",
       "url": "https://github.com/NousResearch/hermes-agent/releases",
       "type": "enterprise"
     },
     {
-      "name": "Nous Research, Hermes Agent v0.22.5 (notes du 22 octobre 2026)",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5",
+      "name": "Nous Research, Hermes Agent v1.1.1 (24 décembre 2026)",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1",
       "type": "enterprise",
-      "publishedAt": "2026-10-22"
+      "publishedAt": "2026-12-24"
     },
     {
-      "name": "Nous Research, Hermes Agent v0.22.4 (21 octobre 2026)",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.4",
+      "name": "Nous Research, Hermes Agent v1.0.0, The Olympus Release (8 décembre 2026)",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.0",
       "type": "enterprise",
-      "publishedAt": "2026-10-21"
+      "publishedAt": "2026-12-08"
     },
     {
       "name": "Nous Research, Hermes Agent v0.22.0, The Threshold Release (13 octobre 2026)",
@@ -54,22 +54,31 @@
       "publishedAt": "2026-10-08"
     },
     {
-      "name": "Nous Research, Hermes Agent : README du dépôt, lu le 11 novembre 2026",
-      "url": "https://github.com/NousResearch/hermes-agent",
+      "name": "Hermes Agent, documentation : sécurité, approbations et isolation, lue le 25 décembre 2026",
+      "url": "https://hermesagent.com/docs/user-guide/security",
       "type": "enterprise"
     },
     {
-      "name": "Nous Research, Hermes Agent v0.23.1 (10 novembre 2026), lu le 11 novembre 2026",
-      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.1",
-      "type": "enterprise",
-      "publishedAt": "2026-11-10"
+      "name": "Hermes Agent, documentation : conversations et effacement automatique, lue le 25 décembre 2026",
+      "url": "https://hermesagent.com/docs/user-guide/sessions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Hermes Agent, documentation : messageries, lue le 25 décembre 2026",
+      "url": "https://hermesagent.com/docs/user-guide/messaging",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nous Research, Hermes Cloud et abonnements : prix et facturation, lus le 25 décembre 2026",
+      "url": "https://hermesagent.com/cloud",
+      "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
     "serviceType": "Intégration, sécurisation et exploitation de Hermes Agent pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -78,7 +87,7 @@
     },
     {
       "q": "Sur quel serveur installer Hermes Agent ?",
-      "a": "Sur une machine ou un serveur dédié à l'agent, jamais sur le poste d'un salarié. Nous recommandons un serveur Linux avec un backend isolé : Docker sur ce serveur, ou SSH vers une machine séparée. Pour un modèle local, il faut une carte graphique et de la mémoire en rapport : le catalogue de la v0.22.0 indique quels modèles tiennent sur votre matériel."
+      "a": "Sur une machine ou un serveur dédié à l'agent, jamais sur le poste d'un salarié. Nous recommandons un serveur Linux avec un backend isolé : Docker sur ce serveur, ou SSH vers une machine séparée. Pour un modèle local, il faut une carte graphique et de la mémoire en rapport : Hermes indique lui-même quels modèles tiennent sur votre matériel."
     },
     {
       "q": "Pouvez-vous installer Hermes Agent pour nous ?",
@@ -86,11 +95,11 @@
     },
     {
       "q": "Hermes Agent est-il prêt pour la production ?",
-      "a": "Pour un usage interne et encadré, oui ; comme produit clé en main, non. Le projet n'a pas atteint sa v1.0 et publie régulièrement de nouvelles versions. Nous le réservons donc à des missions internes, avec validation humaine sur ce qui engage l'entreprise, et nous déconseillons de l'ouvrir à vos clients."
+      "a": "Pour un usage interne et encadré, oui ; comme produit clé en main, non. La version 1.0 est sortie le 8 décembre 2026, mais rien n'est isolé à l'installation et les versions s'enchaînent, onze du 8 au 24 décembre. Nous le réservons donc à des missions internes, avec validation humaine sur ce qui engage l'entreprise, et nous déconseillons de l'ouvrir à vos clients."
     },
     {
       "q": "Quelles données Hermes Agent garde-t-il, et combien de temps ?",
-      "a": "Il garde une mémoire sur vous et votre travail, l'historique de ses sessions, consultable par recherche plein texte, et les skills qu'il écrit. Par défaut, les sessions terminées depuis plus de 90 jours sont supprimées. Avant la mise en service, nous fixons la durée qui convient à votre registre, nous exportons le journal des actions hors de la machine si vous devez garder une trace, et nous prévoyons une relecture régulière de la mémoire et des skills."
+      "a": "Il garde une mémoire sur vous et votre travail, l'historique de ses sessions, consultable par recherche plein texte, et les skills qu'il écrit. Tout reste sans limite de durée tant que l'effacement automatique n'est pas activé. Avant la mise en service, nous fixons la durée qui convient à votre registre, nous exportons le journal des actions hors de la machine si vous devez garder une trace, et nous prévoyons une relecture régulière de la mémoire et des skills."
     },
     {
       "q": "Peut-on brancher Hermes Agent sur nos outils, via MCP ou n8n ?",
@@ -193,14 +202,14 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "10 h",
-          "label_fr": "de sprint de cadrage facultatif, à prix fixe : mission écrite, moteur confirmé, première installation durcie",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "la mise en service d'un premier agent, sur devis ; cadrage facultatif à {{prix.sprint}} € HT",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "v0.23.1",
-          "label_fr": "version du 10 novembre 2026, épinglée puis testée à chaque mise à jour",
+          "value": "v1.1.1",
+          "label_fr": "version du 24 décembre 2026, épinglée puis testée à chaque mise à jour",
           "label_en": "stable version read on 24 October 2026, pinned then tested at every update",
           "emphasis": false
         },
@@ -223,7 +232,7 @@
       "background": "paper",
       "kicker_fr": "§ En quoi consiste l'intégration de Hermes Agent ?",
       "kicker_en": "§ What does Hermes Agent integration involve?",
-      "statement_fr": "L'<i class=\"acc\">intégration de Hermes Agent</i> fait passer ce moteur d'agent open source d'une installation d'essai à un outil d'entreprise : machine dédiée, exécution isolée, droits minimaux, secrets protégés, outils connectés, validation humaine, journal des actions, mises à jour testées, documentation remise.",
+      "statement_fr": "Hermes Agent est un moteur d'agent IA gratuit, que l'on installe sur son propre serveur. En entreprise, il lui faut un environnement isolé, des accès limités, une validation humaine et des mises à jour testées. Waimia s'en charge dès {{prix.pilote}} € HT, sur devis, et vous dit quand un agent sur mesure serait plus simple.",
       "statement_en": "<i class=\"acc\">Hermes Agent integration</i> is the service that turns this open source agent engine from a trial installation into a business tool: dedicated machine, isolated execution, minimal rights, protected secrets, connection to your tools, human approval, an action log, tested updates and handed-over documentation.",
       "pills": [
         {
@@ -249,11 +258,11 @@
           "label_en": "MIT licence, Nous Research"
         },
         {
-          "label_fr": "Pas encore de version 1.0",
+          "label_fr": "Version 1.0 le 8 décembre 2026",
           "label_en": "Stable: v0.22.5 (24 October 2026)"
         },
         {
-          "label_fr": "Telegram, Discord, Slack, WhatsApp, Signal, CLI",
+          "label_fr": "Slack, Teams, WhatsApp, Telegram, Signal, e-mail",
           "label_en": "Telegram, Discord, Slack, WhatsApp, Signal, CLI"
         },
         {
@@ -274,8 +283,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que Hermes Agent fait, et ce qu'il laisse à votre charge</h2>\n<p>Hermes Agent est un moteur d'agent publié en open source par Nous Research. Un <strong>agent</strong> est un programme qui laisse un modèle de langage choisir la prochaine action : lire un fichier, lancer une commande, envoyer un message (<a href=\"/ressources/guides/agent-ia-definition\">ce qu'est un agent IA</a>). D'après son dépôt et ses notes de version, quatre choses distinguent Hermes d'un script ou d'un simple assistant de conversation.</p>\n<ul>\n<li>Il retient ce qu'il apprend sur vous et sur votre travail, et retrouve ce qui a été dit ou décidé dans ses sessions passées.</li>\n<li>Il écrit lui-même des <em>skills</em>, des fiches de méthode réutilisables (étapes, outils, pièges d'une tâche), après une tâche complexe, puis les améliore.</li>\n<li>Il parle sur six canaux (Telegram, Discord, Slack, WhatsApp, Signal, ligne de commande), et son planificateur y dépose le résultat des tâches récurrentes.</li>\n<li>Il s'exécute où vous le décidez, dans un <em>backend</em> : local, Docker, SSH, Modal, Daytona ou Vercel Sandbox. Depuis la v0.22.0, il fait aussi tourner des modèles locaux via llama.cpp.</li>\n</ul>\n<p>Le projet fournit aussi des garde-fous : approbation des commandes, appairage par message privé, isolation par conteneur, secrets mieux cloisonnés depuis les versions v0.21.6 et v0.22. Ce sont des outils. Les régler pour une entreprise et vérifier qu'ils tiennent, c'est notre travail.</p>\n<h3>Ce qui reste à votre charge sans prestataire</h3>\n<ul>\n<li>Un agent installé sur le poste d'un salarié, en backend local, agit avec les droits de cette personne sur tous ses fichiers.</li>\n<li>Chaque outil branché ouvre un accès, chaque clé d'API ouvre une dépense. Sans droits minimaux ni plafond, la facture arrive avant l'alerte.</li>\n<li>Mémoire, historique et skills accumulent de l'information sur l'entreprise. Par défaut, les sessions terminées depuis plus de 90 jours sont supprimées : utile pour limiter ce qui est gardé, gênant si vous devez conserver une trace.</li>\n<li>Le projet publie régulièrement de nouvelles versions et n'a pas atteint sa v1.0. C'est un logiciel jeune, qui s'exploite au lieu de s'installer une fois pour toutes.</li>\n</ul>\n<p>Le fonctionnement détaillé, version par version, est dans notre <a href=\"/ressources/guides/hermes-agent\">guide Hermes Agent</a>.</p>\n<p>Cette offre est la déclinaison Hermes de nos <a href=\"/services/agents-ia-open-source\">agents IA open source</a>, eux-mêmes rattachés à nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>. Pour voir le moteur de près avant de vous engager : <a href=\"/ressources/guides/hermes-agent\">Installer Hermes Agent : un premier agent prudent</a>, Hermes Agent v0.22 : modèles locaux et connecteurs.</p>",
-      "html_en": "<h2>What Hermes Agent does, and what it leaves to you</h2>\n<p>Hermes Agent is an agent engine published as open source by Nous Research, under the MIT licence. An <strong>agent</strong> is a program that lets a language model choose the next action: read a file, run a command, send a message. According to the repository and release notes read on 24 October 2026, Hermes brings four things a script or a plain chat assistant does not.</p>\n<ul>\n<li><strong>A memory that is used.</strong> It retains what it learns about you and your work, and finds what was said or decided in its past sessions.</li>\n<li><strong>Skills it writes itself.</strong> A <em>skill</em> is a reusable method sheet: steps, tools and pitfalls of a task. Hermes creates them after a complex task, then improves them.</li>\n<li><strong>A gateway to six channels</strong>: Telegram, Discord, Slack, WhatsApp, Signal and the command line, with a scheduler that drops the results of recurring tasks there.</li>\n<li><strong>A choice of execution environment</strong>, called a <em>backend</em>: local, Docker, SSH, Modal, Daytona or Vercel Sandbox. Since v0.22.0 it also runs local models through llama.cpp.</li>\n</ul>\n<p>The project also provides safeguards: command approval, private-message pairing, container isolation, and secrets better partitioned since versions v0.21.6 and v0.22. These are tools. Setting them up for a company, and checking that they hold, remains to be done: that is what this service is for.</p>\n<h3>What is left to you without a provider</h3>\n<ul>\n<li><strong>The machine and the backend.</strong> An agent installed on an employee's workstation, with the local backend, acts with that person's rights over their files.</li>\n<li><strong>Rights and secrets.</strong> Each connected tool opens an access; each API key opens a spending line.</li>\n<li><strong>Data.</strong> Memory, history and skills accumulate information about the company. By default, sessions that ended more than 90 days ago are deleted (<code>sessions.auto_prune</code>): useful to limit what is kept, awkward if you must keep a trace.</li>\n<li><strong>The release pace.</strong> Several versions a week in October 2026, and no v1.0 yet: young software that has to be run, not installed once and forgotten.</li>\n</ul>\n<p><strong>Dated note, 24 October 2026.</strong> Stable version: v0.22.5, notes dated 22 October. It adds the <code>hermes import-agent</code> command and a migration from OpenClaw. According to Wikipedia, a third-party source not confirmed on the repository, the first release dates from February 2026. These markers change fast: we reread the releases page at scoping. The detailed workings, version by version, are in our <a href=\"/ressources/guides/hermes-agent\">Hermes Agent guide</a>; this page describes the service.</p>\n<p>This offer is the Hermes version of our <a href=\"/services/agents-ia-open-source\">open source AI agents</a>, itself part of our <a href=\"/services/agents-ia\">AI agents for business</a>.</p>\n<p>To see the engine up close before committing: <a href=\"/ressources/guides/hermes-agent\">Installing Hermes Agent: a careful first agent</a>, Hermes Agent v0.22: local models and connectors.</p>"
+      "html_fr": "<h2>Ce que Hermes Agent fait, et ce qu'il laisse à votre charge</h2>\n<p>Hermes Agent est un moteur d'agent publié en open source par Nous Research. Un <strong>agent</strong> est un programme qui laisse un modèle de langage choisir la prochaine action : lire un fichier, lancer une commande, envoyer un message. D'après son dépôt et ses notes de version, quatre choses distinguent Hermes d'un script ou d'un simple assistant de conversation.</p>\n<ul>\n<li>Il retient ce qu'il apprend sur vous et sur votre travail, et retrouve ce qui a été dit ou décidé dans ses sessions passées.</li>\n<li>Il écrit lui-même des <em>skills</em>, des fiches de méthode réutilisables (étapes, outils, pièges d'une tâche), après une tâche complexe, puis les améliore.</li>\n<li>Il vous répond dans Slack, Teams, WhatsApp, Telegram, Signal, Discord ou par e-mail, et son planificateur y dépose le résultat des tâches récurrentes.</li>\n<li>Il s'exécute où vous le décidez, dans un <em>backend</em> : local, Docker, SSH, Modal, Daytona ou Vercel Sandbox. À l'installation, c'est « local », la machine elle-même. Depuis la v0.22.0, il fait aussi tourner des modèles locaux via llama.cpp.</li>\n</ul>\n<p>Le projet fournit aussi des garde-fous : approbation des commandes, appairage par message privé, isolation par conteneur, secrets mieux cloisonnés depuis les versions v0.21.6 et v0.22. Ce sont des outils. Les régler pour une entreprise et vérifier qu'ils tiennent, c'est notre travail.</p>\n<h3>Ce qui reste à votre charge sans prestataire</h3>\n<ul>\n<li>Un agent installé sur le poste d'un salarié, en backend local, agit avec les droits de cette personne sur tous ses fichiers.</li>\n<li>Chaque outil branché ouvre un accès, chaque clé d'API ouvre une dépense. Sans droits minimaux ni plafond, la facture arrive avant l'alerte.</li>\n<li>Mémoire, historique et skills accumulent de l'information sur l'entreprise. Les conversations restent sans limite tant que l'effacement n'est pas activé : il faut choisir une durée, et l'écrire au registre.</li>\n<li>Le projet est passé en version 1.0 le 8 décembre 2026, et dix autres versions ont suivi avant le 25. C'est un logiciel qui s'entretient, au lieu de s'installer une fois pour toutes.</li>\n</ul>\n<p>Le fonctionnement détaillé, version par version, est dans notre <a href=\"/ressources/guides/hermes-agent\">guide Hermes Agent</a>.</p>\n<p>Cette offre est la déclinaison Hermes de nos <a href=\"/services/agents-ia-open-source\">agents IA open source</a>, eux-mêmes rattachés à nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>.</p>",
+      "html_en": "<h2>What Hermes Agent does, and what it leaves to you</h2>\n<p>Hermes Agent is an agent engine published as open source by Nous Research, under the MIT licence. An <strong>agent</strong> is a program that lets a language model choose the next action: read a file, run a command, send a message. According to the repository and release notes read on 24 October 2026, Hermes brings four things a script or a plain chat assistant does not.</p>\n<ul>\n<li><strong>A memory that is used.</strong> It retains what it learns about you and your work, and finds what was said or decided in its past sessions.</li>\n<li><strong>Skills it writes itself.</strong> A <em>skill</em> is a reusable method sheet: steps, tools and pitfalls of a task. Hermes creates them after a complex task, then improves them.</li>\n<li><strong>A gateway to six channels</strong>: Telegram, Discord, Slack, WhatsApp, Signal and the command line, with a scheduler that drops the results of recurring tasks there.</li>\n<li><strong>A choice of execution environment</strong>, called a <em>backend</em>: local, Docker, SSH, Modal, Daytona or Vercel Sandbox. Since v0.22.0 it also runs local models through llama.cpp.</li>\n</ul>\n<p>The project also provides safeguards: command approval, private-message pairing, container isolation, and secrets better partitioned since versions v0.21.6 and v0.22. These are tools. Setting them up for a company, and checking that they hold, remains to be done: that is what this service is for.</p>\n<h3>What is left to you without a provider</h3>\n<ul>\n<li><strong>The machine and the backend.</strong> An agent installed on an employee's workstation, with the local backend, acts with that person's rights over their files.</li>\n<li><strong>Rights and secrets.</strong> Each connected tool opens an access; each API key opens a spending line.</li>\n<li><strong>Data.</strong> Memory, history and skills accumulate information about the company. By default, sessions that ended more than 90 days ago are deleted (<code>sessions.auto_prune</code>): useful to limit what is kept, awkward if you must keep a trace.</li>\n<li><strong>The release pace.</strong> Several versions a week in October 2026, and no v1.0 yet: young software that has to be run, not installed once and forgotten.</li>\n</ul>\n<p><strong>Dated note, 24 October 2026.</strong> Stable version: v0.22.5, notes dated 22 October. It adds the <code>hermes import-agent</code> command and a migration from OpenClaw. According to Wikipedia, a third-party source not confirmed on the repository, the first release dates from February 2026. These markers change fast: we reread the releases page at scoping. The detailed workings, version by version, are in our <a href=\"/ressources/guides/hermes-agent\">Hermes Agent guide</a>; this page describes the service.</p>\n<p>This offer is the Hermes version of our <a href=\"/services/agents-ia-open-source\">open source AI agents</a>, itself part of our <a href=\"/services/agents-ia\">AI agents for business</a>.</p>\n<p>To see the engine up close before committing: <a href=\"/ressources/guides/hermes-agent#installer\">Installing Hermes Agent: a careful first agent</a>, Hermes Agent v0.22: local models and connectors.</p>"
     },
     {
       "type": "comparison-duo",
@@ -302,7 +311,7 @@
           "text_en": "Connectors opened with write access from day one, with a personal account."
         },
         {
-          "text_fr": "Mémoire et skills accumulés sans relecture ; sessions purgées par défaut, sans copie du journal.",
+          "text_fr": "Mémoire, conversations et skills accumulés sans relecture, sans durée choisie, sans copie du journal.",
           "text_en": "Memory and skills accumulated without review; sessions purged after 90 days with no copy of the log."
         },
         {
@@ -376,7 +385,7 @@
           "title_en": "Set memory, skills and log",
           "meta_fr": "Données",
           "meta_en": "Data",
-          "body_fr": "Une durée de conservation décidée face au réglage par défaut, un journal des actions exporté hors de la machine, et une relecture des skills créés par l'agent avant qu'ils servent sur des tâches qui engagent l'entreprise.",
+          "body_fr": "Une durée de conservation décidée avec vous, puisque rien ne s'efface à l'installation, un journal des actions exporté hors de la machine, et une relecture des skills créés par l'agent avant qu'ils servent sur des tâches qui engagent l'entreprise.",
           "body_en": "A retention period decided against the 90-day default, an action log exported off the machine, and a review of the skills the agent creates before they are used on tasks that commit the company."
         },
         {
@@ -453,7 +462,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que coûte un Hermes Agent exploité proprement</h2>\n<p>Le logiciel ne coûte rien. L'agent, si. Cinq postes à poser avant de signer quoi que ce soit.</p>\n<ul>\n<li>Le modèle se paie à l'usage si vous passez par une API (Nous Portal, OpenRouter, OpenAI ou un point d'accès personnalisé), en matériel si vous faites tourner un modèle local. Nous posons un plafond de dépense chez le fournisseur dès le premier jour.</li>\n<li>La machine : un serveur chez vous, une machine louée, ou un service d'exécution distant (Modal, Daytona, Vercel Sandbox) facturé par son éditeur.</li>\n<li>Les services connectés, en général déjà payés. Vérifiez que l'accès par API est inclus dans votre abonnement.</li>\n<li>L'exploitation : lire les notes, tester, mettre à jour, relire le journal. C'est le poste qu'on oublie, et celui que la régie couvre si vous n'avez personne en interne.</li>\n<li>Notre prestation : la mise en production au prix du devis, précédée d'un sprint de cadrage à prix fixe si le périmètre reste flou (détail plus bas).</li>\n</ul>\n<p>Nous Research vend aussi Nous Portal, un abonnement qui regroupe l'accès aux modèles et à des outils (recherche web, navigateur cloud). Comparez ses conditions à celles d'une API directe avant d'arbitrer entre hébergement chez vous et offre hébergée. Pour situer ces postes face à un agent sur mesure, lisez <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA pour une PME</a>.</p>\n<h2>Vos données : ce qui reste chez vous, ce qui sort</h2>\n<p>Hermes Agent vous laisse choisir par où passent vos données : c'est une force, et une décision à prendre. Restent chez vous la mémoire, l'historique et les skills, sur l'installation que vous gérez ; l'exécution, si le backend est local ou Docker sur votre serveur ; le calcul, avec un modèle local. Sortent le texte des demandes, avec une API de modèle ; l'exécution, avec un backend distant ; les messages, qui transitent par Telegram, Slack ou la messagerie choisie.</p>\n<p>Deux réglages du projet aident votre dossier : la télémétrie partagée est désactivée par défaut, et les clés Anthropic et OpenAI ne partent jamais vers des hôtes tiers, d'après les notes des versions v0.21.6 et v0.22. Le reste (base légale, registre, contrats, transferts hors de l'Union) se traite comme pour tout agent : notre <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a> en donne les points. Ce n'est pas un avis juridique.</p>\n<h2>Combien de temps</h2>\n<p>S'il a lieu, le sprint de cadrage pose déjà l'installation isolée, un canal, un connecteur en lecture seule, le journal et le plafond de dépense. Vient ensuite le pilote, la mise en production du premier agent, chiffrée plus bas. Son délai est écrit dans votre devis : il dépend du nombre d'outils et de l'état de vos sources. Le premier périmètre reste étroit : un canal, une mission, un mois de journal relu avant d'ouvrir l'écriture.</p>\n<h2>Hermes Agent, OpenClaw ou un agent sur mesure</h2>\n<p>Hermes Agent n'est pas toujours la bonne réponse. Vos équipes vivent dans Teams ou iMessage, ou vous voulez un assistant présent sur tous les appareils d'un dirigeant ? Regardez notre <a href=\"/services/integration-openclaw\">intégration OpenClaw</a> : ce second moteur ouvert couvre plus de vingt messageries, au prix d'un bac à sable à activer soi-même. Le <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">comparatif Hermes Agent ou OpenClaw</a> les départage critère par critère. Si la mission est étroite et ne demande pas de mémoire, je préfère un agent sur mesure construit sur l'API de Claude, avec notre <a href=\"/services/integration-claude\">intégration Claude</a> : il s'exploite plus simplement. Et si la règle s'écrit « si ceci, alors cela », une <a href=\"/services/automatisation-n8n\">automatisation n8n</a> coûte moins cher qu'un agent. Le point de départ reste l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_fr": "<h2>Ce que coûte un Hermes Agent exploité proprement</h2>\n<p>Le logiciel ne coûte rien. L'agent, si. Cinq postes à poser avant de signer quoi que ce soit.</p>\n<ul>\n<li>Le modèle se paie à l'usage si vous passez par une API (Nous Portal, OpenRouter, OpenAI ou un point d'accès personnalisé), en matériel si vous faites tourner un modèle local. Nous posons un plafond de dépense chez le fournisseur dès le premier jour.</li>\n<li>La machine : un serveur chez vous, une machine louée, ou un service d'exécution distant (Modal, Daytona, Vercel Sandbox) facturé par son éditeur.</li>\n<li>Les services connectés, en général déjà payés. Vérifiez que l'accès par API est inclus dans votre abonnement.</li>\n<li>L'exploitation : lire les notes, tester, mettre à jour, relire le journal. C'est le poste qu'on oublie, et celui que la régie couvre si vous n'avez personne en interne.</li>\n<li>Notre prestation : la mise en production au prix du devis, précédée d'un sprint de cadrage à prix fixe si le périmètre reste flou (détail plus bas).</li>\n</ul>\n<p>Nous Research vend aussi Nous Portal, un abonnement à 20, 100 ou 200 $ par mois qui regroupe l'accès aux modèles et à des outils (recherche web, navigateur cloud), et un hébergement facturé à la journée, Hermes Cloud. Comparez leurs conditions à celles d'une API directe avant d'arbitrer entre hébergement chez vous et offre hébergée.</p>\n<h2>Vos données : ce qui reste chez vous, ce qui sort</h2>\n<p>Hermes Agent vous laisse choisir par où passent vos données : c'est une force, et une décision à prendre. Restent chez vous la mémoire, l'historique et les skills, sur l'installation que vous gérez ; l'exécution, si le backend est local ou Docker sur votre serveur ; le calcul, avec un modèle local. Sortent le texte des demandes, avec une API de modèle ; l'exécution, avec un backend distant ; les messages, qui transitent par Telegram, Slack ou la messagerie choisie.</p>\n<p>Deux réglages du projet aident votre dossier : la télémétrie partagée est désactivée par défaut, et les clés Anthropic et OpenAI ne partent jamais vers des hôtes tiers, d'après les notes des versions v0.21.6 et v0.22. Le reste (base légale, registre, contrats, transferts hors de l'Union) se traite comme pour tout agent. Ce n'est pas un avis juridique.</p>\n<h2>Combien de temps</h2>\n<p>S'il a lieu, le sprint de cadrage pose déjà l'installation isolée, un canal, un connecteur en lecture seule, le journal et le plafond de dépense. Vient ensuite le pilote, la mise en production du premier agent, chiffrée plus bas. Son délai est écrit dans votre devis : il dépend du nombre d'outils et de l'état de vos sources. Le premier périmètre reste étroit : un canal, une mission, un mois de journal relu avant d'ouvrir l'écriture.</p>\n<h2>Hermes Agent, OpenClaw ou un agent sur mesure</h2>\n<p>Hermes Agent n'est pas toujours la bonne réponse. Vous cherchez plutôt l'assistant personnel d'un dirigeant, dans sa propre messagerie ? Regardez notre <a href=\"/services/integration-openclaw\">intégration OpenClaw</a> : ce second moteur ouvert couvre plus de vingt messageries, et son isolation est aussi à activer soi-même. Le <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">comparatif Hermes Agent ou OpenClaw</a> les départage critère par critère. Si la mission est étroite et ne demande pas de mémoire, je préfère un agent sur mesure construit sur l'API de Claude : il s'exploite plus simplement. Et si la règle s'écrit « si ceci, alors cela », une <a href=\"/services/automatisation-n8n\">automatisation n8n</a> coûte moins cher qu'un agent. Le point de départ reste l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
       "html_en": "<h2>What a properly run Hermes Agent costs</h2>\n<p>The software costs nothing. The agent does. Five items to set out before signing anything.</p>\n<ul>\n<li><strong>The model.</strong> Pay-as-you-go through an API (Nous Portal, OpenRouter, OpenAI or a custom endpoint); hardware if you run a local model. We set a spending cap at the provider from day one.</li>\n<li><strong>The machine.</strong> A server on your premises, a rented machine, or a remote execution service such as Modal, Daytona or Vercel Sandbox, billed by its vendor.</li>\n<li><strong>Connected services.</strong> Usually already paid for; check that API access is included in your plan.</li>\n<li><strong>Operations.</strong> The time to read notes, test, update and review the log. It is the forgotten item, and the one time and materials work covers if you have nobody in-house.</li>\n<li><strong>Our service.</strong> Going into production at the price on the quote, preceded by a fixed-price scoping sprint if the scope is still unclear (details below).</li>\n</ul>\n<p>According to third-party sources, Nous Research also offers paid hosted options, Nous Portal and Hermes Cloud. We have not read their terms at the source: ask the vendor for prices before choosing between self-hosting and a hosted offer. To compare these items with a custom agent, read <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>.</p>\n<h2>Your data: what stays with you, what leaves</h2>\n<p>Hermes Agent lets you choose where data goes, which is both a strength and a decision to make. Staying with you: memory, history and skills, on the installation you manage; execution, if the backend is local or Docker on your server; computation, with a local model. Leaving: the text of requests, with a model API; execution, with a remote backend; messages, which pass through Telegram, Slack or the chosen messaging app.</p>\n<p>Two project settings help your file: shared telemetry is off by default, and Anthropic and OpenAI keys are never sent to third-party hosts according to the v0.21.6 and v0.22 release notes. The rest (legal basis, register, contracts, transfers outside the EU) is handled as for any agent: our <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a> lists the points. This is not legal advice.</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: it depends on how many tools must be connected and the state of your sources. The first scope is deliberately narrow: one channel, one mission, read-only connectors, a month of log reviewed before write access opens.</p>\n<h2>Hermes Agent, OpenClaw or a custom agent</h2>\n<p>Hermes Agent is not always the right answer. If your teams live in Teams or iMessage, or if you want an assistant on all of an executive's devices, look at our <a href=\"/services/integration-openclaw\">OpenClaw integration</a>: this second open engine covers more than twenty messaging apps, at the cost of a sandbox you must switch on yourself. The <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent vs OpenClaw comparison</a> weighs them criterion by criterion. If the mission is narrow and needs no memory, a custom agent built on the Claude API, through our <a href=\"/services/integration-claude\">Claude integration</a>, will often be simpler to run. And if the rule reads \"if this, then that\", an <a href=\"/services/automatisation-n8n\">n8n automation</a> costs less than an agent. The starting point remains the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
@@ -465,11 +474,11 @@
       "heading_en": "Hermes Agent is not the right engine if",
       "items": [
         {
-          "label_fr": "Vos équipes travaillent dans Teams ou iMessage : la passerelle de Hermes ne les liste pas, OpenClaw si. Voir l'intégration OpenClaw et le comparatif des deux moteurs.",
+          "label_fr": "Vous voulez l'assistant personnel d'un dirigeant, dans sa messagerie, sans tâche qui revient : c'est le terrain d'OpenClaw. Voir l'intégration OpenClaw et le comparatif des deux moteurs.",
           "label_en": "Your teams work in Teams or iMessage: the Hermes gateway does not list them on 24 October 2026, OpenClaw does. See the OpenClaw integration and the comparison of the two engines."
         },
         {
-          "label_fr": "Vous exigez un logiciel en version 1.0 avec un support d'éditeur : le projet n'a pas atteint la v1.0, et sans contrat avec l'éditeur, le support vient de vous ou d'un prestataire.",
+          "label_fr": "Vous exigez un contrat de support avec l'éditeur : ici, le support vient de vous ou d'un prestataire.",
           "label_en": "You require version 1.0 software with vendor support: the project is at v0.22.5, and without a contract with the vendor, support comes from you or a provider."
         },
         {
@@ -499,9 +508,35 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix de l'intégration de Hermes Agent",
       "h2_en": "Price of a Hermes Agent integration",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : la mission, le choix du moteur confirmé, et Hermes Agent installé, isolé et sous contrôle pour un premier usage. Vient ensuite le pilote.",
+      "lede_fr": "Le premier pas est un pilote, au prix du devis. Si le périmètre reste flou, un cadrage facultatif l'écrit d'abord : la mission, le choix du moteur confirmé, et Hermes Agent installé, isolé et sous contrôle pour un premier usage.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: the mission, the engine choice confirmed, and Hermes Agent installed for a first use, isolated and under control. The project is quoted: we work out the price with you, you approve it, then we work in sprints. Your agent, your access and the documentation stay yours.",
       "tiers": [
+        {
+          "name_fr": "Pilote, puis la suite",
+          "name_en": "Pilot, then the rest",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Pilote : mise en production du premier agent",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
+            "Connecteurs ajoutés et mises à jour testées sur preuve",
+            "Vous gardez l'agent, les accès et la documentation"
+          ],
+          "features_en": [
+            "Pilot: the first agent goes into production, from €{{prix.pilote.en}} excl. VAT",
+            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
+            "Connectors added and updates tested on proof",
+            "You keep the agent, access and documentation"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=integration-hermes-agent&intent=suite",
+            "variant": "primary"
+          },
+          "featured": true
+        },
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
@@ -524,32 +559,6 @@
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Pilote, puis la suite",
-          "name_en": "Pilot, then the rest",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Pilote : mise en production du premier agent, dès {{prix.pilote}} € HT",
-            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
-            "Connecteurs ajoutés et mises à jour testées sur preuve",
-            "Vous gardez l'agent, les accès et la documentation"
-          ],
-          "features_en": [
-            "Pilot: the first agent goes into production, from €{{prix.pilote.en}} excl. VAT",
-            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
-            "Connectors added and updates tested on proof",
-            "You keep the agent, access and documentation"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=integration-hermes-agent&intent=suite",
             "variant": "ghost"
           }
         }
@@ -592,7 +601,7 @@
         },
         {
           "q_fr": "Sur quel serveur installer Hermes Agent ?",
-          "a_fr": "Sur une machine ou un serveur dédié à l'agent, jamais sur le poste d'un salarié. Nous recommandons un serveur Linux avec un backend isolé : Docker sur ce serveur, ou SSH vers une machine séparée. Pour un modèle local, il faut une carte graphique et de la mémoire en rapport : le catalogue de la v0.22.0 indique quels modèles tiennent sur votre matériel.",
+          "a_fr": "Sur une machine ou un serveur dédié à l'agent, jamais sur le poste d'un salarié. Nous recommandons un serveur Linux avec un backend isolé : Docker sur ce serveur, ou SSH vers une machine séparée. Pour un modèle local, il faut une carte graphique et de la mémoire en rapport : Hermes indique lui-même quels modèles tiennent sur votre matériel.",
           "q_en": "On which server should Hermes Agent be installed?",
           "a_en": "On a machine or server dedicated to the agent, never on an employee's workstation. Hermes Agent runs on Linux, macOS, Windows (WSL2 or PowerShell) and Termux. We recommend a Linux server with an isolated backend: Docker on that server, or SSH to a separate machine. A local model needs a graphics card and matching memory: the v0.22.0 catalogue shows which models fit your hardware."
         },
@@ -604,13 +613,13 @@
         },
         {
           "q_fr": "Hermes Agent est-il prêt pour la production ?",
-          "a_fr": "Pour un usage interne et encadré, oui ; comme produit clé en main, non. Le projet n'a pas atteint sa v1.0 et publie régulièrement de nouvelles versions. Nous le réservons donc à des missions internes, avec validation humaine sur ce qui engage l'entreprise, et nous déconseillons de l'ouvrir à vos clients.",
+          "a_fr": "Pour un usage interne et encadré, oui ; comme produit clé en main, non. La version 1.0 est sortie le 8 décembre 2026, mais rien n'est isolé à l'installation et les versions s'enchaînent, onze du 8 au 24 décembre. Nous le réservons donc à des missions internes, avec validation humaine sur ce qui engage l'entreprise, et nous déconseillons de l'ouvrir à vos clients.",
           "q_en": "Is Hermes Agent ready for production?",
           "a_en": "For internal, supervised use, yes; as a turnkey product, no. On 24 October 2026, the stable version is v0.22.5 and the project has not reached v1.0. It ships several versions a week and is still moving features into plugins. We therefore keep it for internal missions, with human approval on anything that commits the company, and we advise against opening it to your customers."
         },
         {
           "q_fr": "Quelles données Hermes Agent garde-t-il, et combien de temps ?",
-          "a_fr": "Il garde une mémoire sur vous et votre travail, l'historique de ses sessions, consultable par recherche plein texte, et les skills qu'il écrit. Par défaut, les sessions terminées depuis plus de 90 jours sont supprimées. Avant la mise en service, nous fixons la durée qui convient à votre registre, nous exportons le journal des actions hors de la machine si vous devez garder une trace, et nous prévoyons une relecture régulière de la mémoire et des skills.",
+          "a_fr": "Il garde une mémoire sur vous et votre travail, l'historique de ses sessions, consultable par recherche plein texte, et les skills qu'il écrit. Tout reste sans limite de durée tant que l'effacement automatique n'est pas activé. Avant la mise en service, nous fixons la durée qui convient à votre registre, nous exportons le journal des actions hors de la machine si vous devez garder une trace, et nous prévoyons une relecture régulière de la mémoire et des skills.",
           "q_en": "What data does Hermes Agent keep, and for how long?",
           "a_en": "It keeps a memory about you and your work, the history of its sessions, searchable in full text, and the skills it writes. By default, sessions that ended more than 90 days ago are deleted (sessions.auto_prune). Before going live, we set the retention that fits your register, we export the action log off the machine if you must keep a trace, and we plan a regular review of the memory and the skills."
         },
@@ -688,12 +697,6 @@
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
-        },
-        {
-          "label_fr": "Agents IA open source",
-          "label_en": "Open source AI agents",
-          "href": "/services/agents-ia-open-source",
-          "variant": "ghost"
         }
       ]
     }

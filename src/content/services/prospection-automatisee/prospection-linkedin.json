@@ -1,13 +1,13 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Prospection LinkedIn B2B automatisée · Waimia",
-  "seoTitle_fr": "Prospection LinkedIn : préparée par l'IA, envoyée par vous",
+  "title_fr": "Prospection LinkedIn B2B pour PME · Waimia",
+  "seoTitle_fr": "Prospection LinkedIn B2B : préparée par l'IA, à valider",
   "title_en": "Automated B2B LinkedIn prospecting · Waimia",
-  "description_fr": "Prospection LinkedIn B2B : ciblage, enrichissement et brouillons préparés par l'IA, chaque message envoyé par vous. L'audit gratuit juge si le canal convient.",
+  "description_fr": "Prospection LinkedIn B2B : liste, recherches et brouillons préparés par l'IA, chaque message envoyé par vous. Un audit gratuit dit si ce réseau vous convient.",
   "description_en": "B2B LinkedIn prospecting: targeting, enrichment and drafts prepared by AI, every message sent by you. The free audit tells whether the channel fits.",
   "slug": "prospection-linkedin",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "prospection-linkedin",
@@ -18,34 +18,30 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Prospection LinkedIn B2B préparée par IA et validée par un humain",
-    "priceRange": "{{prix.commercial}}€/mois",
+    "serviceType": "Prospection LinkedIn B2B préparée par l'IA, envoyée par le client",
+    "priceRange": "{{prix.commercial}} € HT par mois",
     "priceMin": 790
   },
   "faq_fr": [
     {
-      "q": "Peut-on automatiser LinkedIn sans risquer son compte ?",
-      "a": "Pas sans risque, et nous ne prétendons pas le contraire. LinkedIn interdit dans ses conditions d'utilisation les robots et les outils qui envoient des messages, ajoutent des contacts ou copient des profils à votre place, et il indique qu'un compte qui les utilise peut être restreint ou fermé. Nous automatisons donc ce qui précède l'envoi (ciblage, enrichissement, brouillons, rappels), et l'envoi reste un geste humain. Le risque diminue, il ne disparaît pas : LinkedIn applique ses propres limites à tout compte."
+      "q": "Combien d'invitations peut-on envoyer par semaine ?",
+      "a": "L'aide de LinkedIn ne donne pas de chiffre. Le réseau bloque les comptes qui en envoient beaucoup en peu de temps, ou dont les invitations restent sans réponse. Notre repère : ce qu'une personne peut relire, envoyer et suivre dans la semaine."
     },
     {
-      "q": "D'où vient la liste des contacts, si LinkedIn n'est pas aspiré ?",
-      "a": "De sources que vous maîtrisez : votre CRM, vos clients et prospects existants, vos contacts de salons, le registre Sirene, les sites des entreprises, et une base B2B dont la source est documentée. La personne qui prépare la liste peut aussi chercher à la main dans LinkedIn, avec les outils que vous avez déjà. Chaque contact garde sa source."
+      "q": "Un outil autorisé par LinkedIn peut-il envoyer pour moi ?",
+      "a": "LinkedIn accepte les logiciels qui passent par ses accès officiels. Demandez à l'éditeur de vous le prouver. Même HubSpot, très répandu, se contente d'un rappel : à l'étape LinkedIn d'une séquence, il crée une tâche et vous envoyez l'invitation vous-même."
     },
     {
-      "q": "Les messages sont-ils écrits par l'IA ?",
-      "a": "Les brouillons, oui : Claude les écrit à partir d'un fait public sur l'entreprise et de vos règles de ton. La personne qui envoie les relit et reste responsable du texte. Un brouillon qui ne sonne pas comme vous ne part pas."
+      "q": "Je n'ai pas le temps : qui peut envoyer ?",
+      "a": "Un collègue, depuis son propre compte. Il ne peut pas se servir du vôtre, et nous non plus : LinkedIn l'interdit. Si personne n'est disponible, commencez par l'e-mail, qui part sans vous."
     },
     {
-      "q": "Prospection LinkedIn et RGPD : que faut-il prévoir ?",
-      "a": "Un message qui touche la fonction de la personne, une information claire sur qui vous êtes et pourquoi vous écrivez, un refus respecté sur tous les canaux, des données limitées à ce qui sert le message, avec leur source. La CNIL décrit ces principes pour la prospection par e-mail entre professionnels ; nous les appliquons aussi aux messages LinkedIn."
+      "q": "Peut-on citer ce qu'un prospect a publié ?",
+      "a": "Oui, à notre avis, quand il s'agit d'une publication professionnelle qu'il a rendue publique, liée à son métier. Nous ne copions pas les publications en masse. Devant un cas limite, demandez à un juriste."
     },
     {
-      "q": "Combien de messages par semaine ?",
-      "a": "Pas de volume universel : celui qu'une personne peut relire, envoyer et suivre avec soin. Il est plus bas que celui d'un robot, et c'est voulu. Peu de messages bien ciblés valent mieux que beaucoup de messages génériques, pour vos résultats comme pour votre compte."
-    },
-    {
-      "q": "Quelle différence avec le cold email et le social selling ?",
-      "a": "Le cold email part d'un système, depuis des domaines dédiés, sur une liste large. Ici chaque envoi est manuel et la liste se travaille compte par compte. Le social selling s'occupe des signaux qui décident quand écrire et de la préparation du premier message. Voir les pages cold email B2B et social selling assisté par l'IA."
+      "q": "Comment savoir si cela marche ?",
+      "a": "Regardez quatre choses : les brouillons que vous avez envoyés, les réponses, les échanges devenus rendez-vous, et les raisons d'écrire qui n'ont rien donné. Nous ne promettons pas de taux de réponse. Il dépend de votre offre et de la cible."
     }
   ],
   "faq_en": [
@@ -84,27 +80,27 @@
         "alt_en": "Printer's proofs hang from a cord, a person checks one with a pencil before printing",
         "side": "right"
       },
-      "kicker_fr": "§ Prospection LinkedIn B2B",
+      "kicker_fr": "§ Prospection LinkedIn",
       "kicker_en": "§ B2B LinkedIn prospecting",
-      "h1_fr": "Prospection <i class=\"acc\">LinkedIn</i> B2B automatisée",
+      "h1_fr": "Prospection LinkedIn B2B : l'IA prépare, vous envoyez",
       "h1_en": "Automated B2B <i class=\"acc\">LinkedIn</i> prospecting",
-      "lede_fr": "Sur LinkedIn, le temps part dans ce qui précède l'envoi. Le système prépare tout cela : ciblage, enrichissement hors de LinkedIn, brouillons de Claude, rappels datés, réponses reportées au CRM. Chaque invitation et chaque message reste un geste humain, depuis votre compte.",
+      "lede_fr": "Un dimanche soir, vous avez envoyé la même invitation à tout le monde. Quelques-uns ont accepté, personne n'a répondu. Nous préparons ce qui manquait : à qui écrire, pour quelle raison, et avec quels mots. Vous relisez, puis vous envoyez depuis votre compte.",
       "lede_en": "Automated LinkedIn prospecting prepares everything before sending: targeting, enrichment outside LinkedIn, Claude drafts, dated reminders, replies logged in the CRM. Every invitation and message stays a human act, from your own account.",
       "badges": [
         {
-          "label_fr": "Ciblage par critères",
+          "label_fr": "Une liste choisie, un nom à la fois",
           "label_en": "Criteria-based targeting"
         },
         {
-          "label_fr": "Brouillons relus",
+          "label_fr": "Un brouillon par personne",
           "label_en": "Reviewed drafts"
         },
         {
-          "label_fr": "Envoi par une personne",
+          "label_fr": "Aucun robot sur votre compte",
           "label_en": "Sent by a person"
         },
         {
-          "label_fr": "Réponses dans le CRM",
+          "label_fr": "Compris dans l'abonnement à {{prix.commercial}} €",
           "label_en": "Replies in the CRM"
         }
       ],
@@ -115,9 +111,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Le cadre : LinkedIn et RGPD",
+        "label_fr": "Pourquoi pas un robot",
         "label_en": "The framework: LinkedIn and GDPR",
-        "href": "#cadre",
+        "href": "#robot",
         "variant": "ghost"
       }
     },
@@ -128,453 +124,201 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Hors LinkedIn",
-          "label_fr": "ciblage et enrichissement, sans aspirer un seul profil",
+          "value": "{{prix.commercial}} € HT par mois",
+          "label_fr": "L'abonnement, LinkedIn et e-mail compris",
           "label_en": "targeting and enrichment, without scraping a single profile",
           "emphasis": true
         },
         {
-          "value": "5 étapes",
-          "label_fr": "de la liste au rendez-vous, dont deux gestes humains",
+          "value": "{{prix.commercial.essai}} contacts",
+          "label_fr": "Offerts, pour juger la cible",
           "label_en": "from list to meeting, two of them human actions",
           "emphasis": false
         },
         {
-          "value": "Audit gratuit",
-          "label_fr": "45 minutes pour juger si le canal vaut le coup chez vous",
+          "value": "Aucun mot de passe",
+          "label_fr": "Vos messages partent de votre main",
           "label_en": "45 minutes to judge whether the channel is worth it for you",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Comment prospecter sur LinkedIn sans risquer son compte ?",
+      "question_en": "Comment prospecter sur LinkedIn sans risquer son compte ?",
+      "answer_fr": "Gardez une personne derrière chaque envoi : LinkedIn interdit les robots. Waimia prépare la liste, les recherches et le brouillon avec l'intelligence artificielle ; vous relisez et vous envoyez. Cette préparation est comprise dans l'abonnement de prospection, {{prix.commercial}} € HT par mois, après un essai gratuit de {{prix.commercial.essai}} contacts.",
+      "answer_en": "Gardez une personne derrière chaque envoi : LinkedIn interdit les robots. Waimia prépare la liste, les recherches et le brouillon avec l'intelligence artificielle ; vous relisez et vous envoyez. Cette préparation est comprise dans l'abonnement de prospection, {{prix.commercial}} € HT par mois, après un essai gratuit de {{prix.commercial.essai}} contacts."
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Qu'est-ce que la prospection LinkedIn automatisée ?",
-      "kicker_en": "§ What is automated LinkedIn prospecting?",
-      "statement_fr": "La <i class=\"acc\">prospection LinkedIn automatisée</i> désigne ici une prospection B2B dont la préparation est outillée (ciblage, enrichissement, rédaction, planification) et dont l'envoi reste humain. Le système produit une file de tâches : qui contacter, avec quel message, quand relancer. La personne qui détient le compte décide et envoie.",
-      "statement_en": "<i class=\"acc\">Automated LinkedIn prospecting</i> here means B2B prospecting whose preparation is tooled (targeting, enrichment, drafting, scheduling) and whose sending stays human. The system produces a task queue: who to contact, with which message, when to follow up. The person who holds the account decides and sends."
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"robot\">Pourquoi nous refusons le robot qui envoie à votre place</h2>\n<p>Un logiciel se branche sur votre compte, envoie des invitations toute la semaine, et vous n'y pensez plus. C'est tentant. C'est aussi <a href=\"https://www.linkedin.com/legal/user-agreement\" rel=\"noopener noreferrer\" target=\"_blank\">interdit par LinkedIn</a>, qui n'admet ni robot pour ajouter des contacts ou écrire à votre place, ni extension qui copie des profils.</p>\n<table><thead><tr><th>Ce qui arrive</th><th>Ce que LinkedIn fait</th></tr></thead><tbody>\n<tr><td>Trop d'invitations en peu de temps, ou beaucoup d'invitations ignorées</td><td>Il bloque vos invitations, <a href=\"https://www.linkedin.com/help/linkedin/answer/a551012\" rel=\"noopener noreferrer\" target=\"_blank\">une semaine au plus en général</a></td></tr>\n<tr><td>Un outil d'automatisation repéré</td><td>Il suspend le compte. À force de récidives, la limite peut devenir définitive</td></tr>\n<tr><td>Un mot de passe confié à un prestataire</td><td>Interdit aussi : personne ne se sert du compte d'un autre</td></tr>\n</tbody></table>\n<p>Voilà pourquoi nous ne vous demanderons jamais votre mot de passe. Un compte LinkedIn, c'est parfois dix ans de relations. Le perdre pour quelques clics serait cher payé. À la main, le risque baisse sans disparaître : LinkedIn garde ses propres limites, pour tout le monde.</p>",
+      "html_en": "<h2 id=\"robot\">Pourquoi nous refusons le robot qui envoie à votre place</h2>\n<p>Un logiciel se branche sur votre compte, envoie des invitations toute la semaine, et vous n'y pensez plus. C'est tentant. C'est aussi <a href=\"https://www.linkedin.com/legal/user-agreement\" rel=\"noopener noreferrer\" target=\"_blank\">interdit par LinkedIn</a>, qui n'admet ni robot pour ajouter des contacts ou écrire à votre place, ni extension qui copie des profils.</p>\n<table><thead><tr><th>Ce qui arrive</th><th>Ce que LinkedIn fait</th></tr></thead><tbody>\n<tr><td>Trop d'invitations en peu de temps, ou beaucoup d'invitations ignorées</td><td>Il bloque vos invitations, <a href=\"https://www.linkedin.com/help/linkedin/answer/a551012\" rel=\"noopener noreferrer\" target=\"_blank\">une semaine au plus en général</a></td></tr>\n<tr><td>Un outil d'automatisation repéré</td><td>Il suspend le compte. À force de récidives, la limite peut devenir définitive</td></tr>\n<tr><td>Un mot de passe confié à un prestataire</td><td>Interdit aussi : personne ne se sert du compte d'un autre</td></tr>\n</tbody></table>\n<p>Voilà pourquoi nous ne vous demanderons jamais votre mot de passe. Un compte LinkedIn, c'est parfois dix ans de relations. Le perdre pour quelques clics serait cher payé. À la main, le risque baisse sans disparaître : LinkedIn garde ses propres limites, pour tout le monde.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Qui fait quoi",
+      "kicker_en": "§ Qui fait quoi",
+      "h2_fr": "De la liste à la conversation : notre part, et la vôtre",
+      "h2_en": "De la liste à la conversation : notre part, et la vôtre",
+      "steps": [
+        {
+          "title_fr": "Choisir les personnes",
+          "title_en": "Choisir les personnes",
+          "meta_fr": "Nous",
+          "meta_en": "Nous",
+          "body_fr": "Une liste courte, d'après vos critères. Elle vient de votre CRM, le logiciel qui garde vos clients, du registre Sirene, des sites d'entreprises et de bases professionnelles. Chaque nom garde sa source.",
+          "body_en": "Une liste courte, d'après vos critères. Elle vient de votre CRM, le logiciel qui garde vos clients, du registre Sirene, des sites d'entreprises et de bases professionnelles. Chaque nom garde sa source."
+        },
+        {
+          "title_fr": "Trouver une raison d'écrire",
+          "title_en": "Trouver une raison d'écrire",
+          "meta_fr": "Nous",
+          "meta_en": "Nous",
+          "body_fr": "Un recrutement, un nouveau site, un article signé. Sans raison, la personne attend son tour.",
+          "body_en": "Un recrutement, un nouveau site, un article signé. Sans raison, la personne attend son tour."
+        },
+        {
+          "title_fr": "Rédiger le brouillon",
+          "title_en": "Rédiger le brouillon",
+          "meta_fr": "Nous",
+          "meta_en": "Nous",
+          "body_fr": "Claude part de ce fait et de vos règles de ton. Un brouillon qui ne vous ressemble pas ne part pas.",
+          "body_en": "Claude part de ce fait et de vos règles de ton. Un brouillon qui ne vous ressemble pas ne part pas."
+        },
+        {
+          "title_fr": "Relire et envoyer",
+          "title_en": "Relire et envoyer",
+          "meta_fr": "Vous",
+          "meta_en": "Vous",
+          "body_fr": "Depuis votre compte, au rythme que vous pouvez suivre.",
+          "body_en": "Depuis votre compte, au rythme que vous pouvez suivre."
+        },
+        {
+          "title_fr": "Répondre",
+          "title_en": "Répondre",
+          "meta_fr": "Vous",
+          "meta_en": "Vous",
+          "body_fr": "L'échange est noté dans votre CRM, avec la date du prochain message. Un refus l'est aussi, et cette personne n'est plus contactée, par aucun canal.",
+          "body_en": "L'échange est noté dans votre CRM, avec la date du prochain message. Un refus l'est aussi, et cette personne n'est plus contactée, par aucun canal."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"quel-message\">Quel message écrire : une raison, une question, et rien à vendre</h2>\n<p>La prise de contact se joue sur une phrase. Celle-ci doit montrer que vous savez pourquoi vous écrivez à cette personne, et pourquoi maintenant.</p>\n<table><thead><tr><th>Vous avez remarqué</th><th>Ce que cela peut vouloir dire</th><th>Ce que vous écrivez</th></tr></thead><tbody>\n<tr><td>Une offre d'emploi : responsable des opérations</td><td>L'entreprise grandit, ou elle remplace quelqu'un</td><td>« Vous cherchez un responsable des opérations. C'est pour ouvrir un site, ou pour reprendre l'existant ? »</td></tr>\n<tr><td>Un nouveau directeur</td><td>Il regarde ce qu'il garde et ce qu'il change</td><td>Un mot d'accueil, sans rien proposer. La question viendra au message suivant</td></tr>\n<tr><td>Un article, une conférence</td><td>Un sujet qu'il connaît, et qu'il défend</td><td>Le passage exact auquel vous répondez, et votre avis</td></tr>\n<tr><td>Une annonce au BODACC, le journal officiel des entreprises</td><td>Une vente, un déménagement, parfois une difficulté</td><td>Rien avant d'avoir vérifié : ces annonces se lisent mal</td></tr>\n</tbody></table>\n<p>Comptez vos mots. Avec un compte gratuit, LinkedIn vous laisse joindre un texte à <a href=\"https://www.linkedin.com/help/linkedin/answer/a563153\" rel=\"noopener noreferrer\" target=\"_blank\">trois invitations par mois</a>, 200 signes au plus. Gardez-les pour ceux qui ont une bonne raison de vous répondre.</p>\n<p>Et tenez-vous à des faits professionnels et publics. La vie privée ne se cite pas, même affichée.</p>\n<h2 id=\"social-selling\">Social selling : écrivez d'abord, publiez ensuite</h2>\n<p>Le social selling consiste à se faire connaître sur un réseau avant de proposer quoi que ce soit. Une agence de social selling vous vendra souvent des publications. Nous commençons par l'autre bout : les personnes qui ont déjà une raison de vous lire.</p>\n<p>Si écrire vous plaît, publiez une fois par semaine une réponse que vous donnez souvent à vos clients. Sinon, ne vous forcez pas. Nous ne publions rien et nous ne commentons rien à votre place, parce que c'est votre nom.</p>\n<p>Tenir le calendrier de vos publications est un autre travail : voyez ce qu'une <a href=\"/services/ia-marketing\">agence marketing IA</a> peut en préparer.</p>\n<h2 id=\"sales-navigator\">Sales Navigator aide, sans être obligatoire</h2>\n<p>C'est l'abonnement de LinkedIn pour les commerciaux : plus de 50 filtres de recherche, et 50 messages par mois à des gens qui ne sont pas dans votre réseau. La version pour une personne coûte <a href=\"https://business.linkedin.com/sales-solutions/compare-plans\" rel=\"noopener noreferrer\" target=\"_blank\">120,99 € par mois, ou 1 088,88 € par an</a>, taxes en plus selon les cas.</p>\n<p>Prenez-le si LinkedIn est votre premier canal et que quelqu'un s'en sert chaque jour. Autrement, notre liste suffit. Vous l'avez déjà ? Ses alertes arrivent par e-mail, et elles nous donnent des raisons d'écrire en plus.</p>",
+      "html_en": "<h2 id=\"quel-message\">Quel message écrire : une raison, une question, et rien à vendre</h2>\n<p>La prise de contact se joue sur une phrase. Celle-ci doit montrer que vous savez pourquoi vous écrivez à cette personne, et pourquoi maintenant.</p>\n<table><thead><tr><th>Vous avez remarqué</th><th>Ce que cela peut vouloir dire</th><th>Ce que vous écrivez</th></tr></thead><tbody>\n<tr><td>Une offre d'emploi : responsable des opérations</td><td>L'entreprise grandit, ou elle remplace quelqu'un</td><td>« Vous cherchez un responsable des opérations. C'est pour ouvrir un site, ou pour reprendre l'existant ? »</td></tr>\n<tr><td>Un nouveau directeur</td><td>Il regarde ce qu'il garde et ce qu'il change</td><td>Un mot d'accueil, sans rien proposer. La question viendra au message suivant</td></tr>\n<tr><td>Un article, une conférence</td><td>Un sujet qu'il connaît, et qu'il défend</td><td>Le passage exact auquel vous répondez, et votre avis</td></tr>\n<tr><td>Une annonce au BODACC, le journal officiel des entreprises</td><td>Une vente, un déménagement, parfois une difficulté</td><td>Rien avant d'avoir vérifié : ces annonces se lisent mal</td></tr>\n</tbody></table>\n<p>Comptez vos mots. Avec un compte gratuit, LinkedIn vous laisse joindre un texte à <a href=\"https://www.linkedin.com/help/linkedin/answer/a563153\" rel=\"noopener noreferrer\" target=\"_blank\">trois invitations par mois</a>, 200 signes au plus. Gardez-les pour ceux qui ont une bonne raison de vous répondre.</p>\n<p>Et tenez-vous à des faits professionnels et publics. La vie privée ne se cite pas, même affichée.</p>\n<h2 id=\"social-selling\">Social selling : écrivez d'abord, publiez ensuite</h2>\n<p>Le social selling consiste à se faire connaître sur un réseau avant de proposer quoi que ce soit. Une agence de social selling vous vendra souvent des publications. Nous commençons par l'autre bout : les personnes qui ont déjà une raison de vous lire.</p>\n<p>Si écrire vous plaît, publiez une fois par semaine une réponse que vous donnez souvent à vos clients. Sinon, ne vous forcez pas. Nous ne publions rien et nous ne commentons rien à votre place, parce que c'est votre nom.</p>\n<p>Tenir le calendrier de vos publications est un autre travail : voyez ce qu'une <a href=\"/services/ia-marketing\">agence marketing IA</a> peut en préparer.</p>\n<h2 id=\"sales-navigator\">Sales Navigator aide, sans être obligatoire</h2>\n<p>C'est l'abonnement de LinkedIn pour les commerciaux : plus de 50 filtres de recherche, et 50 messages par mois à des gens qui ne sont pas dans votre réseau. La version pour une personne coûte <a href=\"https://business.linkedin.com/sales-solutions/compare-plans\" rel=\"noopener noreferrer\" target=\"_blank\">120,99 € par mois, ou 1 088,88 € par an</a>, taxes en plus selon les cas.</p>\n<p>Prenez-le si LinkedIn est votre premier canal et que quelqu'un s'en sert chaque jour. Autrement, notre liste suffit. Vous l'avez déjà ? Ses alertes arrivent par e-mail, et elles nous donnent des raisons d'écrire en plus.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/prospection-linkedin-cible-paper.webp",
-          "alt_fr": "Une silhouette tend son arc vers une grande cible à anneaux bleus, une flèche plantée près du centre",
-          "alt_en": "A figure draws a bow toward a large target with blue rings, an arrow planted near the centre",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Ce que le système prépare, ce qu'il laisse à une personne</h2>\n<p>Le système prépare tout ce qui précède l'envoi : la liste des comptes et des interlocuteurs selon vos critères, son enrichissement à partir de sources hors LinkedIn (votre CRM, vos clients existants, le registre Sirene, les sites des entreprises, une base B2B dont la source est documentée), un brouillon d'invitation et de premiers messages rédigé par Claude à partir d'un fait public, et un calendrier de relances. C'est le volet LinkedIn de votre système commercial, que la <a href=\"/services/prospection-automatisee\">prospection automatisée</a> complète côté e-mail.</p>\n<p>La personne qui détient le compte relit, corrige, envoie, puis note la réponse. Le système n'ouvre pas LinkedIn à sa place : il n'envoie pas d'invitations, ne like pas, ne commente pas. Deux gestes restent manuels, l'envoi et la conversation.</p>\n<h2>Pourquoi pas un robot d'envoi</h2>\n<p>Les <a href=\"https://www.linkedin.com/legal/user-agreement\" rel=\"noopener\" target=\"_blank\">conditions d'utilisation de LinkedIn</a> (en vigueur depuis le 3 novembre 2025) interdisent les robots et autres méthodes automatisées non autorisées pour accéder au service, ajouter des contacts ou envoyer des messages, ainsi que les logiciels, scripts et extensions qui copient des profils. Dans <a href=\"https://www.linkedin.com/help/linkedin/answer/a1341387\" rel=\"noopener\" target=\"_blank\">son centre d'aide</a>, LinkedIn précise qu'un membre qui utilise de tels outils risque la restriction ou la fermeture de son compte, et que ces outils peuvent cesser de fonctionner sans préavis.</p>\n<p>Je déconseille donc tout outil d'envoi automatique, même présenté comme discret. Pour une PME, le compte du dirigeant ou du commercial est un actif : on ne le met pas en jeu pour gagner quelques minutes de clic. Le temps se perd ailleurs, dans la recherche, la rédaction et le suivi, et c'est là que le système travaille.</p>",
-      "html_en": "<h2>What the system prepares, what it leaves to a person</h2>\n<p>The system prepares what comes before sending: the list of accounts and contacts from your criteria, its enrichment from sources outside LinkedIn (your CRM, existing clients, the Sirene register, company websites, a B2B database whose source is documented), a draft invitation and first messages written by Claude from a public fact, and a follow-up calendar.</p>\n<p>The person who holds the account reviews, edits, sends, then notes the reply. The system does not open LinkedIn for them: it does not send invitations, like or comment. Two acts stay manual, sending and the conversation.</p>\n<h2>Why not a sending bot</h2>\n<p><a href=\"https://www.linkedin.com/legal/user-agreement\" rel=\"noopener\" target=\"_blank\">LinkedIn's User Agreement</a> (effective since 3 November 2025) prohibits bots and other unauthorized automated methods to access the service, add contacts or send messages, as well as software, scripts and extensions that copy profiles. LinkedIn states in <a href=\"https://www.linkedin.com/help/linkedin/answer/a1341387\" rel=\"noopener\" target=\"_blank\">its help centre</a> that a member using such tools risks having their account restricted or shut down, and that these tools may stop working without notice. For an SME, the owner's or salesperson's account is an asset: we do not put it at stake to save a few minutes of sending.</p>\n<p>The gain is elsewhere: research, writing and follow-up take far more time than the send click.</p>\n<h2>One channel among others</h2>\n<p>The same account list can also be worked by B2B cold email, from dedicated domains. The signals that say when to write come with AI-assisted social selling. Replies go into a <a href=\"/services/crm-scoring-routing\">scored and routed CRM</a>, and <a href=\"/services/sequences-de-suivi\">follow-up sequences</a> keep accounts open. The full setup is described on the <a href=\"/services/prospection-automatisee\">automated prospecting</a> page, within the <a href=\"/services/ia-marketing\">acquisition system</a>.</p>"
-    },
-    {
-      "type": "method-stepline",
-      "background": "paper-3",
-      "kicker_fr": "§ La méthode",
-      "kicker_en": "§ The method",
-      "h2_fr": "De la liste au rendez-vous, en cinq étapes",
-      "h2_en": "From list to meeting, in five steps",
-      "lede_fr": "Les trois premières sont préparées par le système, les deux dernières sont des gestes humains.",
-      "lede_en": "The first three are prepared by the system, the last two are human acts.",
-      "steps": [
-        {
-          "title_fr": "Cibler",
-          "title_en": "Target",
-          "sub_fr": "Critères écrits : secteur, taille, fonction, signal",
-          "sub_en": "Written criteria: sector, size, role, signal"
-        },
-        {
-          "title_fr": "Enrichir",
-          "title_en": "Enrich",
-          "sub_fr": "Sources hors LinkedIn, avec la source de chaque donnée",
-          "sub_en": "Sources outside LinkedIn, with each datum's source"
-        },
-        {
-          "title_fr": "Rédiger",
-          "title_en": "Draft",
-          "sub_fr": "Brouillons personnalisés, une variante par segment",
-          "sub_en": "Personalised drafts, one variant per segment"
-        },
-        {
-          "title_fr": "Valider et envoyer",
-          "title_en": "Approve and send",
-          "sub_fr": "Relecture, puis envoi par la personne, depuis son compte",
-          "sub_en": "Review, then sending by the person, from their account"
-        },
-        {
-          "title_fr": "Suivre",
-          "title_en": "Follow up",
-          "sub_fr": "Réponse notée dans le CRM, relance datée ou arrêt",
-          "sub_en": "Reply logged in the CRM, dated follow-up or stop"
-        }
-      ]
-    },
-    {
-      "type": "feature-grid",
-      "background": "paper",
-      "columns": "4",
-      "kicker_fr": "§ Le cadre",
-      "kicker_en": "§ The framework",
-      "h2_fr": "Conditions de LinkedIn et RGPD : ce qu'on applique",
-      "h2_en": "LinkedIn terms and GDPR: what we apply",
-      "lede_fr": "Deux cadres s'appliquent : les règles de la plateforme et le droit des données personnelles.",
-      "lede_en": "Two frameworks apply: the platform's rules and personal data law. What follows describes our practice, not legal advice.",
-      "features": [
-        {
-          "icon": "qualif",
-          "title_fr": "Les règles de la plateforme",
-          "title_en": "The platform's rules",
-          "body_fr": "Pas de robot d'envoi, pas d'extension qui agit sur LinkedIn, pas d'aspiration de profils. Le système travaille hors de la plateforme.",
-          "body_en": "No sending bot, no extension acting on LinkedIn, no profile scraping. The system works outside the platform."
-        },
-        {
-          "icon": "contenu",
-          "title_fr": "L'intérêt légitime",
-          "title_en": "Legitimate interest",
-          "body_fr": "En B2B, la prospection peut reposer sur l'intérêt légitime quand le message touche la profession de la personne. Chaque brouillon s'écrit pour une fonction, pas pour une liste.",
-          "body_en": "In B2B, prospecting can rest on legitimate interest if the message relates to the person's profession. Each draft is written for a role, not for a list."
-        },
-        {
-          "icon": "tracking",
-          "title_fr": "Information et opposition",
-          "title_en": "Information and objection",
-          "body_fr": "Le premier message dit qui vous êtes et pourquoi vous écrivez. Une personne qui refuse est notée dans le CRM et n'est plus contactée, sur aucun canal.",
-          "body_en": "The first message says who you are and why you are writing. A person who refuses is logged in the CRM and no longer contacted, on any channel."
-        },
-        {
-          "icon": "pilotage",
-          "title_fr": "Des données minimisées",
-          "title_en": "Minimised data",
-          "body_fr": "Nom, fonction, société, source, historique des échanges : rien de plus. Les contacts sans suite sont purgés.",
-          "body_en": "Name, role, company, source, exchange history: nothing more. Contacts with no follow-up are purged."
-        }
-      ],
-      "anchor": "cadre"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper-2",
-      "kicker_fr": "§ Deux façons d'automatiser",
-      "kicker_en": "§ Two ways to automate",
-      "h2_fr": "Un robot d'envoi ou une file de tâches <i class=\"acc\">validée</i>",
-      "h2_en": "A sending bot or an <i class=\"acc\">approved</i> task queue",
-      "without_label_fr": "Robot d'envoi",
-      "without_label_en": "Sending bot",
-      "without_title_fr": "Ce qu'on ne fait pas",
-      "without_title_en": "What we don't do",
-      "without_items": [
-        {
-          "text_fr": "Des invitations envoyées en masse par un outil branché à votre compte.",
-          "text_en": "Invitations sent in bulk by a tool plugged into your account."
-        },
-        {
-          "text_fr": "Des profils aspirés pour constituer la liste.",
-          "text_en": "Profiles scraped to build the list."
-        },
-        {
-          "text_fr": "Le même message pour tout le monde, sans relecture.",
-          "text_en": "The same message for everyone, with no review."
-        },
-        {
-          "text_fr": "Un compte exposé à la restriction : le canal perdu, et avec lui vos relations.",
-          "text_en": "An account exposed to restriction, hence a lost channel."
-        }
-      ],
-      "with_label_fr": "File validée",
-      "with_label_en": "Approved queue",
-      "with_title_fr": "Ce qu'on met en place",
-      "with_title_en": "What we set up",
-      "with_items": [
-        {
-          "text_fr": "Une liste de comptes issue de vos critères et de sources documentées.",
-          "text_en": "An account list from your criteria and documented sources."
-        },
-        {
-          "text_fr": "Un brouillon par personne, appuyé sur un fait public et relu.",
-          "text_en": "A draft per person, based on a public fact and reviewed."
-        },
-        {
-          "text_fr": "Une file de tâches datée : qui contacter aujourd'hui, qui relancer.",
-          "text_en": "A dated task queue: who to contact today, who to follow up."
-        },
-        {
-          "text_fr": "Chaque envoi fait par la personne, depuis son compte.",
-          "text_en": "Each send done by the person, from their account."
-        },
-        {
-          "text_fr": "Chaque réponse reportée dans le CRM, chaque refus respecté.",
-          "text_en": "Each reply logged in the CRM, each refusal honoured."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste si vous arrêtez",
-      "title_en": "What remains if you stop",
-      "lead_fr": "Le travail de préparation vous appartient. Il ne dépend d'aucun outil que nous gardons.",
-      "lead_en": "The preparation work belongs to you: it does not depend on a tool we keep.",
-      "items": [
-        {
-          "title_fr": "Les critères et la liste de comptes",
-          "title_en": "Criteria and account list",
-          "body_fr": "Le ciblage écrit, la liste des comptes et des interlocuteurs, avec la source de chaque donnée.",
-          "body_en": "The written targeting, the list of accounts and contacts, with each datum's source.",
-          "format_fr": "CIBLAGE",
-          "format_en": "CIBLAGE"
-        },
-        {
-          "title_fr": "Les modèles de messages",
-          "title_en": "Message templates",
-          "body_fr": "Invitation, premier message, relances : une variante par segment, avec les règles de personnalisation.",
-          "body_en": "Invitation, first message, follow-ups: one variant per segment, with personalisation rules.",
-          "format_fr": "MESSAGES",
-          "format_en": "MESSAGES"
-        },
-        {
-          "title_fr": "La file de travail",
-          "title_en": "The work queue",
-          "body_fr": "Les envois à valider et les relances à faire, dans votre CRM ou un tableau partagé.",
-          "body_en": "The list of sends to approve and follow-ups to do, in your CRM or a shared sheet.",
-          "format_fr": "FILE",
-          "format_en": "FILE"
-        },
-        {
-          "title_fr": "Le suivi dans le CRM",
-          "title_en": "CRM tracking",
-          "body_fr": "Chaque contact, chaque réponse et chaque refus, rattachés à la fiche du compte.",
-          "body_en": "Every contact, reply and refusal, attached to the account record.",
-          "format_fr": "CRM",
-          "format_en": "CRM"
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"prix\">Prospection LinkedIn : {{prix.commercial}} € HT par mois, e-mail compris</h2>\n<table><thead><tr><th>Ce que vous prenez</th><th>Prix</th><th>Ce que vous avez</th></tr></thead><tbody>\n<tr><td>L'essai</td><td>0 €</td><td>Une visio, et {{prix.commercial.essai}} contacts pour juger la cible</td></tr>\n<tr><td>L'abonnement</td><td>{{prix.commercial}} € HT par mois, trois mois au moins</td><td>La liste, les recherches et les brouillons, avec les e-mails en plus. Le détail est sur la page <a href=\"/services/prospection-automatisee\">agence de prospection B2B</a></td></tr>\n<tr><td>Une veille en plus, facultative</td><td>Sur devis, dès {{prix.pilote}} € HT</td><td>Un système qui surveille vos entreprises cibles, résume chaque changement en trois lignes et prépare une page avant vos appels</td></tr>\n<tr><td>Sales Navigator, facultatif</td><td>120,99 € par mois</td><td>Payé à LinkedIn, à votre nom</td></tr>\n</tbody></table>\n<p>Si vous arrêtez, la liste, les brouillons et le suivi restent chez vous.</p>\n<h2 id=\"rgpd\">Le RGPD s'applique aussi à un message LinkedIn</h2>\n<p>Un profil est public. Il ne devient pas un fichier libre pour autant, et quatre règles tiennent toujours.</p>\n<ul><li>Le message touche le métier de la personne.</li><li>Elle sait qui vous êtes et pourquoi vous écrivez.</li><li>Un refus vaut partout, e-mail compris.</li><li>Vous gardez le nom, le poste, l'entreprise, la source et vos échanges. Rien d'autre.</li></ul>\n<p>La CNIL <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique\" rel=\"noopener noreferrer\" target=\"_blank\">a écrit ces règles</a> pour l'e-mail et le SMS ; nous les suivons aussi sur LinkedIn. Quelqu'un ne répond pas, et vous pensez à deviner son adresse ? Lisez d'abord ce qu'en dit la <a href=\"/blog/cnil-email-professionnel-devine-prospection\">CNIL</a>.</p>",
+      "html_en": "<h2 id=\"prix\">Prospection LinkedIn : {{prix.commercial}} € HT par mois, e-mail compris</h2>\n<table><thead><tr><th>Ce que vous prenez</th><th>Prix</th><th>Ce que vous avez</th></tr></thead><tbody>\n<tr><td>L'essai</td><td>0 €</td><td>Une visio, et {{prix.commercial.essai}} contacts pour juger la cible</td></tr>\n<tr><td>L'abonnement</td><td>{{prix.commercial}} € HT par mois, trois mois au moins</td><td>La liste, les recherches et les brouillons, avec les e-mails en plus. Le détail est sur la page <a href=\"/services/prospection-automatisee\">agence de prospection B2B</a></td></tr>\n<tr><td>Une veille en plus, facultative</td><td>Sur devis, dès {{prix.pilote}} € HT</td><td>Un système qui surveille vos entreprises cibles, résume chaque changement en trois lignes et prépare une page avant vos appels</td></tr>\n<tr><td>Sales Navigator, facultatif</td><td>120,99 € par mois</td><td>Payé à LinkedIn, à votre nom</td></tr>\n</tbody></table>\n<p>Si vous arrêtez, la liste, les brouillons et le suivi restent chez vous.</p>\n<h2 id=\"rgpd\">Le RGPD s'applique aussi à un message LinkedIn</h2>\n<p>Un profil est public. Il ne devient pas un fichier libre pour autant, et quatre règles tiennent toujours.</p>\n<ul><li>Le message touche le métier de la personne.</li><li>Elle sait qui vous êtes et pourquoi vous écrivez.</li><li>Un refus vaut partout, e-mail compris.</li><li>Vous gardez le nom, le poste, l'entreprise, la source et vos échanges. Rien d'autre.</li></ul>\n<p>La CNIL <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique\" rel=\"noopener noreferrer\" target=\"_blank\">a écrit ces règles</a> pour l'e-mail et le SMS ; nous les suivons aussi sur LinkedIn. Quelqu'un ne répond pas, et vous pensez à deviner son adresse ? Lisez d'abord ce qu'en dit la <a href=\"/blog/cnil-email-professionnel-devine-prospection\">CNIL</a>.</p>"
     },
     {
       "type": "decision-list",
-      "background": "paper-2",
+      "background": "paper",
       "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Quand je déconseille la prospection LinkedIn préparée",
-      "heading_en": "Prepared LinkedIn prospecting is not a fit if",
+      "kicker_en": "§ Quand ne pas le faire",
+      "heading_fr": "Ne prospectez pas sur LinkedIn si",
+      "heading_en": "Ne prospectez pas sur LinkedIn si",
       "items": [
         {
-          "label_fr": "Vous attendez des invitations envoyées en masse sans intervention : nous ne le montons pas.",
-          "label_en": "You expect invitations sent in bulk without intervention: that is not what we set up."
+          "label_fr": "Vos clients n'y viennent pas. Un coup de téléphone ira plus vite.",
+          "label_en": "Vos clients n'y viennent pas. Un coup de téléphone ira plus vite."
         },
         {
-          "label_fr": "Personne n'a le temps de valider et d'envoyer chaque semaine les messages préparés.",
-          "label_en": "Nobody has time to approve and send the prepared messages each week."
+          "label_fr": "Personne chez vous n'a le temps de relire et d'envoyer chaque semaine.",
+          "label_en": "Personne chez vous n'a le temps de relire et d'envoyer chaque semaine."
         },
         {
-          "label_fr": "Votre cible n'est pas sur LinkedIn : le canal n'a alors aucune raison d'être.",
-          "label_en": "Your target is not on LinkedIn: the channel then has no reason to exist."
+          "label_fr": "Vous voulez des envois en masse sans vous en occuper : nous ne le faisons pas.",
+          "label_en": "Vous voulez des envois en masse sans vous en occuper : nous ne le faisons pas."
         },
         {
-          "label_fr": "Vous ne tolérez aucun risque sur le compte : LinkedIn applique ses propres limites et peut restreindre un compte même quand le volume reste humain.",
-          "label_en": "You tolerate no risk on the account: LinkedIn applies its own limits and can restrict an account, even when the volume stays human."
+          "label_fr": "Vous n'acceptez aucun risque pour votre compte. LinkedIn peut en limiter un, même quand tout part à la main.",
+          "label_en": "Vous n'acceptez aucun risque pour votre compte. LinkedIn peut en limiter un, même quand tout part à la main."
         }
       ]
-    },
-    {
-      "type": "hover-reveal-list",
-      "anchor": "declinaisons",
-      "background": "paper-3",
-      "reveal_mode": "cursor",
-      "kicker_fr": "§ Le reste de la prospection",
-      "kicker_en": "§ The rest of prospecting",
-      "h2_fr": "LinkedIn travaille avec les autres <i>canaux</i>",
-      "h2_en": "LinkedIn fits together with the other <i>channels</i>",
-      "lede_fr": "Une même liste de comptes se prospecte par plusieurs voies, chacune avec ses règles.",
-      "lede_en": "Each page covers one channel or step, with its rules. Open the one that applies to you.",
-      "items": [
-        {
-          "label_fr": "IA marketing",
-          "label_en": "AI marketing agency",
-          "meta_fr": "L'IA prépare contenus, relances et rapports, une personne valide. Six chantiers possibles",
-          "meta_en": "AI marketing agency for small businesses: website, SEO, ads, email, marketing automation. Where to start, from €{{prix.web.site.vitrine.en}} once or €{{prix.web.pack.visibilite.en}} a month",
-          "media_src": "/images/illustrations/ds/automatisation-reseaux-sociaux-tronc-planches-paper.webp",
-          "media_alt_fr": "Un tronc posé sur un établi est débité en planches de largeurs différentes",
-          "media_alt_en": "A log on a workbench is sawn into planks of different widths",
-          "link_href": "/services/ia-marketing"
-        },
-        {
-          "label_fr": "Prospection automatisée",
-          "label_en": "Automated prospecting",
-          "meta_fr": "Le dispositif complet, en abonnement",
-          "meta_en": "The full setup, as a subscription",
-          "media_src": "/images/illustrations/ds/prospection-automatisee-v3-semeur-paper.webp",
-          "media_alt_fr": "Une personne pousse un semoir le long de sillons réguliers, des pousses lèvent derrière elle",
-          "media_alt_en": "A person pushes a seeder along even furrows, sprouts coming up behind",
-          "link_href": "/services/prospection-automatisee"
-        },
-        {
-          "label_fr": "CRM, scoring et routing",
-          "label_en": "CRM, scoring and routing",
-          "meta_fr": "Le CRM qui reçoit, note et distribue les réponses",
-          "meta_en": "The CRM that receives, scores and routes replies",
-          "media_src": "/images/illustrations/ds/logiciel-demandes-routees-paper.webp",
-          "media_alt_fr": "Des avions en papier volent vers un panneau indicateur à trois bras",
-          "media_alt_en": "Paper planes fly toward a three-armed signpost",
-          "link_href": "/services/crm-scoring-routing"
-        },
-        {
-          "label_fr": "Séquences de suivi",
-          "label_en": "Follow-up sequences",
-          "meta_fr": "Les relances qui gardent les comptes ouverts",
-          "meta_en": "The follow-ups that keep accounts open",
-          "media_src": "/images/illustrations/ds/sequences-de-suivi-v3-horloge-paper.webp",
-          "media_alt_fr": "À côté d'une grande horloge, une personne glisse une lettre dans une haute boîte aux lettres",
-          "media_alt_en": "Next to a large clock, a person slips a letter into a tall mailbox",
-          "link_href": "/services/sequences-de-suivi"
-        }
-      ]
-    },
-    {
-      "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Un essai, une formule",
-      "kicker_en": "§ One trial, one plan",
-      "h2_fr": "Prix de la prospection LinkedIn préparée",
-      "h2_en": "Price of prepared LinkedIn prospecting",
-      "lede_fr": "La préparation LinkedIn fait partie de l'abonnement Prospection, à {{prix.commercial}} € HT par mois, engagé 3 mois puis résiliable à tout moment. Le système cible, enrichit et prépare les brouillons ; les invitations et les messages partent à la main, par vous ou sur votre validation, car LinkedIn interdit les robots. Elle se prend seule ou s'ajoute à un pack marketing digital.",
-      "lede_en": "LinkedIn preparation is part of the Prospecting subscription, at €{{prix.commercial}} excl. VAT per month, with a 3-month minimum term, then cancel at any time. The system targets, enriches and prepares drafts; invitations and messages are sent by hand, by you or on your approval, because LinkedIn forbids bots. Take it on its own or add it to a digital marketing pack.",
-      "tiers": [
-        {
-          "name_fr": "Essai gratuit",
-          "name_en": "Free trial",
-          "price": "{{prix.commercial.essai}} leads",
-          "period_fr": "offerts · 0 € · un essai, pas une formule",
-          "period_en": "on us · 0 € · a trial, not a plan",
-          "features_fr": [
-            "Une visio pour cadrer votre cible et le temps dont vous disposez",
-            "Une liste de {{prix.commercial.essai}} leads offerts, pour tester le ciblage",
-            "Des conseils concrets sur vos premiers messages"
-          ],
-          "features_en": [
-            "A video call to frame your target and the time you have",
-            "A list of {{prix.commercial.essai}} leads on us, to test the targeting",
-            "Concrete advice on your first messages"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Prospection",
-          "name_en": "Prospecting",
-          "price": "{{prix.commercial}} €",
-          "period_fr": "HT / mois · 3 mois minimum",
-          "period_en": "ex VAT / month · 3-month minimum",
-          "features_fr": [
-            "Environ 10 recherches de prospects par jour ouvré, avec Apollo et Pharow",
-            "Jusqu'à 400 contacts qualifiés par mois",
-            "4 séquences d'e-mails de prospection B2B, rédigées et suivies",
-            "Personnalisation IA, relue avant le départ",
-            "Noms de domaine et adresses e-mail dédiés",
-            "SPF, DKIM, DMARC et mise en chauffe progressive",
-            "Mentions d'information et désinscription conformes aux règles de la CNIL",
-            "LinkedIn : invitations et messages envoyés à la main, par vous ou sur votre validation",
-            "Reporting, 1 RDV / mois sur demande, hotline Slack",
-            "Crédits supplémentaires et envois au-delà du forfait refacturés au coût réel",
-            "Engagement de 3 mois, puis résiliation à tout moment"
-          ],
-          "features_en": [
-            "About 10 prospect searches per working day, with Apollo and Pharow",
-            "Up to 400 qualified contacts per month",
-            "4 B2B prospecting email sequences, written and monitored",
-            "AI personalisation, reviewed before sending",
-            "Dedicated domain names and email addresses",
-            "SPF, DKIM, DMARC and gradual warm-up",
-            "Information notices and opt-out compliant with CNIL rules",
-            "LinkedIn: invitations and messages sent by hand, by you or on your approval",
-            "Reporting, 1 call / month on request, Slack hotline",
-            "Extra credits and sends beyond the plan rebilled at actual cost",
-            "3-month minimum term, then cancel at any time"
-          ],
-          "cta": {
-            "label_fr": "Démarrer aujourd'hui →",
-            "label_en": "Start today →",
-            "href": "/contact?offer=prospection-linkedin&intent=prospection",
-            "variant": "primary"
-          },
-          "featured": true
-        }
-      ],
-      "footnote_fr": "Abonnement mensuel HT, engagé 3 mois puis résiliable à tout moment. Crédits supplémentaires et envois au-delà du forfait refacturés au coût réel. À la fin, les listes, les modèles et les accès sont à vous.",
-      "footnote_en": "Monthly ex-VAT subscription, with a 3-month minimum term, then cancel at any time. Extra credits and sends beyond the plan rebilled at actual cost. At the end, the lists, templates and access are yours."
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "commercial"
-    },
-    {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Chiffrez le gain avant de vous engager",
-      "h2_en": "Chiffrez le gain avant de vous engager",
-      "body_fr": "Entrez vos heures et vos coûts : le calculateur donne le temps récupérable tout de suite, sans inscription. Vous pouvez ensuite recevoir le détail par e-mail.",
-      "body_en": "Entrez vos heures et vos coûts : le calculateur donne le temps récupérable tout de suite, sans inscription. Vous pouvez ensuite recevoir le détail par e-mail.",
-      "cta_primary": {
-        "label_fr": "Calculer mon gain",
-        "label_en": "Calculer mon gain",
-        "href": "/ressources/outils/calculateur-roi-ia",
-        "variant": "primary"
-      }
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
       "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Ce que vous nous demandez",
-      "h2_en": "What you ask us",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "Rythme, outils, temps : vos autres questions",
+      "h2_en": "Rythme, outils, temps : vos autres questions",
       "items": [
         {
-          "q_fr": "Peut-on automatiser LinkedIn sans risquer son compte ?",
-          "q_en": "Can you automate LinkedIn without risking your account?",
-          "a_fr": "Pas sans risque, et nous ne prétendons pas le contraire. LinkedIn interdit dans ses conditions d'utilisation les robots et les outils qui envoient des messages, ajoutent des contacts ou copient des profils à votre place, et il indique qu'un compte qui les utilise peut être restreint ou fermé. Nous automatisons donc ce qui précède l'envoi (ciblage, enrichissement, brouillons, rappels), et l'envoi reste un geste humain. Le risque diminue, il ne disparaît pas : LinkedIn applique ses propres limites à tout compte.",
-          "a_en": "Not without risk, and we do not claim otherwise. LinkedIn's terms prohibit bots and tools that send messages, add contacts or copy profiles on your behalf, and LinkedIn says an account using them may be restricted or closed. So we automate what comes before sending (targeting, enrichment, drafts, reminders) and sending stays a human act. The risk goes down, it does not disappear: LinkedIn applies its own limits to every account."
+          "q_fr": "Combien d'invitations peut-on envoyer par semaine ?",
+          "a_fr": "L'aide de LinkedIn ne donne pas de chiffre. Le réseau bloque les comptes qui en envoient beaucoup en peu de temps, ou dont les invitations restent sans réponse. Notre repère : ce qu'une personne peut relire, envoyer et suivre dans la semaine.",
+          "q_en": "Combien d'invitations peut-on envoyer par semaine ?",
+          "a_en": "L'aide de LinkedIn ne donne pas de chiffre. Le réseau bloque les comptes qui en envoient beaucoup en peu de temps, ou dont les invitations restent sans réponse. Notre repère : ce qu'une personne peut relire, envoyer et suivre dans la semaine."
         },
         {
-          "q_fr": "D'où vient la liste des contacts, si LinkedIn n'est pas aspiré ?",
-          "q_en": "Where does the contact list come from if LinkedIn is not scraped?",
-          "a_fr": "De sources que vous maîtrisez : votre CRM, vos clients et prospects existants, vos contacts de salons, le registre Sirene, les sites des entreprises, et une base B2B dont la source est documentée. La personne qui prépare la liste peut aussi chercher à la main dans LinkedIn, avec les outils que vous avez déjà. Chaque contact garde sa source.",
-          "a_en": "From sources you control: your CRM, existing clients and prospects, trade-show contacts, the Sirene register, company websites, and a B2B database whose source is documented. The person preparing the list can also search LinkedIn by hand, with the LinkedIn tools you already have. Each contact keeps its source."
+          "q_fr": "Un outil autorisé par LinkedIn peut-il envoyer pour moi ?",
+          "a_fr": "LinkedIn accepte <a href=\"https://www.linkedin.com/help/linkedin/answer/a1341387\" rel=\"noopener noreferrer\" target=\"_blank\">les logiciels qui passent par ses accès officiels</a>. Demandez à l'éditeur de vous le prouver. Même HubSpot, très répandu, se contente d'un rappel : à l'étape LinkedIn d'une séquence, il <a href=\"https://knowledge.hubspot.com/sequences/create-and-edit-sequences\" rel=\"noopener noreferrer\" target=\"_blank\">crée une tâche</a> et vous envoyez l'invitation vous-même.",
+          "q_en": "Un outil autorisé par LinkedIn peut-il envoyer pour moi ?",
+          "a_en": "LinkedIn accepte <a href=\"https://www.linkedin.com/help/linkedin/answer/a1341387\" rel=\"noopener noreferrer\" target=\"_blank\">les logiciels qui passent par ses accès officiels</a>. Demandez à l'éditeur de vous le prouver. Même HubSpot, très répandu, se contente d'un rappel : à l'étape LinkedIn d'une séquence, il <a href=\"https://knowledge.hubspot.com/sequences/create-and-edit-sequences\" rel=\"noopener noreferrer\" target=\"_blank\">crée une tâche</a> et vous envoyez l'invitation vous-même."
         },
         {
-          "q_fr": "Les messages sont-ils écrits par l'IA ?",
-          "q_en": "Are the messages written by AI?",
-          "a_fr": "Les brouillons, oui : Claude les écrit à partir d'un fait public sur l'entreprise et de vos règles de ton. La personne qui envoie les relit et reste responsable du texte. Un brouillon qui ne sonne pas comme vous ne part pas.",
-          "a_en": "The drafts are, by Claude, from a public fact about the company and your tone rules. They are reviewed by the person who sends, who remains responsible for the text. A draft that does not sound like you is not sent."
+          "q_fr": "Je n'ai pas le temps : qui peut envoyer ?",
+          "a_fr": "Un collègue, depuis son propre compte. Il ne peut pas se servir du vôtre, et nous non plus : LinkedIn l'interdit. Si personne n'est disponible, commencez par l'e-mail, qui part sans vous.",
+          "q_en": "Je n'ai pas le temps : qui peut envoyer ?",
+          "a_en": "Un collègue, depuis son propre compte. Il ne peut pas se servir du vôtre, et nous non plus : LinkedIn l'interdit. Si personne n'est disponible, commencez par l'e-mail, qui part sans vous."
         },
         {
-          "q_fr": "Prospection LinkedIn et RGPD : que faut-il prévoir ?",
-          "q_en": "LinkedIn prospecting and GDPR: what to plan for?",
-          "a_fr": "Un message qui touche la fonction de la personne, une information claire sur qui vous êtes et pourquoi vous écrivez, un refus respecté sur tous les canaux, des données limitées à ce qui sert le message, avec leur source. La CNIL décrit ces principes pour la prospection par e-mail entre professionnels ; nous les appliquons aussi aux messages LinkedIn.",
-          "a_en": "A message about the person's role, clear information on who you are and why you are writing, a refusal honoured on every channel, and data limited to what the message needs, with its source. The CNIL describes these principles for email prospecting between professionals; we apply them to LinkedIn messages too. This is not legal advice."
+          "q_fr": "Peut-on citer ce qu'un prospect a publié ?",
+          "a_fr": "Oui, à notre avis, quand il s'agit d'une publication professionnelle qu'il a rendue publique, liée à son métier. Nous ne copions pas les publications en masse. Devant un cas limite, demandez à un juriste.",
+          "q_en": "Peut-on citer ce qu'un prospect a publié ?",
+          "a_en": "Oui, à notre avis, quand il s'agit d'une publication professionnelle qu'il a rendue publique, liée à son métier. Nous ne copions pas les publications en masse. Devant un cas limite, demandez à un juriste."
         },
         {
-          "q_fr": "Combien de messages par semaine ?",
-          "q_en": "How many messages a week?",
-          "a_fr": "Pas de volume universel : celui qu'une personne peut relire, envoyer et suivre avec soin. Il est plus bas que celui d'un robot, et c'est voulu. Peu de messages bien ciblés valent mieux que beaucoup de messages génériques, pour vos résultats comme pour votre compte.",
-          "a_en": "No universal volume: it is what a person can review, send and follow up with care. It is lower than what a bot would send, and that is intended: a few well-targeted messages beat many generic ones, for your results and for your account."
+          "q_fr": "Comment savoir si cela marche ?",
+          "a_fr": "Regardez quatre choses : les brouillons que vous avez envoyés, les réponses, les échanges devenus rendez-vous, et les raisons d'écrire qui n'ont rien donné. Nous ne promettons pas de taux de réponse. Il dépend de votre offre et de la cible.",
+          "q_en": "Comment savoir si cela marche ?",
+          "a_en": "Regardez quatre choses : les brouillons que vous avez envoyés, les réponses, les échanges devenus rendez-vous, et les raisons d'écrire qui n'ont rien donné. Nous ne promettons pas de taux de réponse. Il dépend de votre offre et de la cible."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "kicker_fr": "§ Juste à côté",
+      "kicker_en": "§ Juste à côté",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Agence de prospection B2B",
+          "title_en": "Agence de prospection B2B",
+          "lead_fr": "L'abonnement en entier : l'e-mail, LinkedIn, l'essai.",
+          "lead_en": "L'abonnement en entier : l'e-mail, LinkedIn, l'essai.",
+          "href": "/services/prospection-automatisee"
         },
         {
-          "q_fr": "Quelle différence avec le cold email et le social selling ?",
-          "q_en": "How does this differ from cold email and social selling?",
-          "a_fr": "Le cold email part d'un système, depuis des domaines dédiés, sur une liste large. Ici chaque envoi est manuel et la liste se travaille compte par compte. Le social selling s'occupe des signaux qui décident quand écrire et de la préparation du premier message. Voir les pages cold email B2B et social selling assisté par l'IA.",
-          "a_en": "Cold email comes from a system, from dedicated domains, over a wide list. Here every send is manual and the list is worked account by account. Social selling deals with the signals that decide when to write and with preparing the first message: see the B2B cold email and AI-assisted social selling pages."
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Intégrateur CRM pour PME",
+          "title_en": "Intégrateur CRM pour PME",
+          "lead_fr": "Pour que chaque réponse trouve sa fiche, et quelqu'un.",
+          "lead_en": "Pour que chaque réponse trouve sa fiche, et quelqu'un.",
+          "href": "/services/crm-scoring-routing"
+        },
+        {
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "E-mail pro deviné : ce que dit la CNIL",
+          "title_en": "E-mail pro deviné : ce que dit la CNIL",
+          "lead_fr": "Avant d'écrire à une adresse que vous avez reconstituée.",
+          "lead_en": "Avant d'écrire à une adresse que vous avez reconstituée.",
+          "href": "/blog/cnil-email-professionnel-devine-prospection"
         }
       ]
     },
@@ -589,7 +333,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Votre cible répond-elle sur LinkedIn ?",
       "h2_en": "Does your target answer on LinkedIn?",
-      "subtitle_fr": "Nous regardons votre cible, vos comptes et le temps disponible pour envoyer, et nous vous disons si ce canal vaut l'abonnement avant que vous y investissiez.",
+      "subtitle_fr": "Venez avec dix entreprises que vous aimeriez avoir comme clientes. Pendant 45 minutes, nous regardons qui y décide et si ces personnes sont actives sur LinkedIn. Vous recevez par écrit notre avis : ce réseau vaut l'abonnement, ou non.",
       "subtitle_en": "In 45 minutes, we look at your target, your accounts and the time available to send, and tell you whether this channel is worth the subscription before you invest in it.",
       "buttons": [
         {
@@ -599,9 +343,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Prospection automatisée",
-          "label_en": "Automated prospecting",
-          "href": "/services/prospection-automatisee",
+          "label_fr": "Voir tous les tarifs",
+          "label_en": "Voir tous les tarifs",
+          "href": "/tarifs",
           "variant": "ghost"
         }
       ]
@@ -609,18 +353,40 @@
   ],
   "sources": [
     {
-      "name": "LinkedIn, Contrat d'utilisation (User Agreement), section 8.2 « Don'ts » (en vigueur le 3 novembre 2025, lu le 11 novembre 2026)",
+      "name": "LinkedIn, Conditions générales d'utilisation, articles 2.2 et 8.2 (en vigueur depuis le 3 novembre 2025), lues le 25 décembre 2026",
       "url": "https://www.linkedin.com/legal/user-agreement",
       "type": "enterprise",
       "publishedAt": "2025-11-03"
     },
     {
-      "name": "LinkedIn, Centre d'aide : logiciels et extensions tiers interdits (lu le 11 novembre 2026)",
+      "name": "LinkedIn, centre d'aide : logiciels et extensions interdits, lu le 25 décembre 2026",
       "url": "https://www.linkedin.com/help/linkedin/answer/a1341387",
       "type": "enterprise"
     },
     {
-      "name": "CNIL, La prospection commerciale par courrier électronique (mise à jour le 10 juin 2026, lue le 11 novembre 2026)",
+      "name": "LinkedIn, centre d'aide : limites sur l'envoi d'invitations, lu le 25 décembre 2026",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a551012",
+      "type": "enterprise"
+    },
+    {
+      "name": "LinkedIn, centre d'aide : personnaliser une invitation (trois par mois, 200 signes), lu le 25 décembre 2026",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a563153",
+      "type": "enterprise"
+    },
+    {
+      "name": "LinkedIn Sales Navigator, offres et prix (page mise à jour le 12 mars 2026), lue le 25 décembre 2026",
+      "url": "https://business.linkedin.com/sales-solutions/compare-plans",
+      "type": "enterprise",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "name": "HubSpot, base de connaissances : étapes LinkedIn d'une séquence (mise à jour du 2 décembre 2026), lue le 25 décembre 2026",
+      "url": "https://knowledge.hubspot.com/sequences/create-and-edit-sequences",
+      "type": "enterprise",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "CNIL, La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10 juin 2026), lue le 25 décembre 2026",
       "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
       "type": "state",
       "publishedAt": "2026-06-10"

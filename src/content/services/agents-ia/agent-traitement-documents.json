@@ -1,13 +1,13 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Agent IA de traitement de documents · Waimia",
-  "seoTitle_fr": "Automatisation des factures par agent IA : devis, contrats",
+  "title_fr": "Automatisation des documents pour PME · Waimia",
+  "seoTitle_fr": "Automatisation des documents par IA : factures, contrats",
   "title_en": "AI document processing agent · Waimia",
-  "description_fr": "Automatisation des factures : un agent IA lit factures, devis, contrats, extrait les champs, crée l'écriture. Relecture humaine sous le seuil. Cadrage {{prix.sprint}} € HT.",
+  "description_fr": "Automatisation des documents pour PME : un agent IA lit factures, contrats et bons de commande, extrait les champs et signale ses doutes. Dès {{prix.pilote}} € HT.",
   "description_en": "Invoice automation: an AI agent reads invoices, quotes, contracts, extracts fields, creates the entry. Human review below a threshold. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "agent-traitement-documents",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "agents",
   "tags": [
     "agent-traitement-documents",
@@ -18,38 +18,70 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Agent IA d'extraction et de traitement de documents (factures, devis, contrats) pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "serviceType": "Automatisation des documents par un agent IA (factures, devis, contrats) pour PME",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
+  "sources": [
+    {
+      "name": "Claude, documentation : lecture des PDF, limites et coût par page (lue le 25 décembre 2026)",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+      "type": "enterprise"
+    },
+    {
+      "name": "Claude, grille des prix (lue le 25 décembre 2026)",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Claude, documentation : lieu de traitement des données (lue le 25 décembre 2026)",
+      "url": "https://platform.claude.com/docs/en/manage-claude/data-residency",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, durée de conservation des données des clients professionnels (lue le 25 décembre 2026)",
+      "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : traitement en Europe (lue le 25 décembre 2026)",
+      "url": "https://docs.mistral.ai/inference/regional-inference",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : aucune conservation, sur demande (lue le 25 décembre 2026)",
+      "url": "https://docs.mistral.ai/admin/monitor-comply/zero-data-retention/",
+      "type": "enterprise"
+    }
+  ],
   "faq_fr": [
     {
-      "q": "Combien coûte un agent de traitement de documents ?",
-      "a": "La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; le prix du devis dépend du nombre de types de documents et d'outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle dépend du volume de pages : il est refacturé au coût réel, sans marge, et estimé sur vos documents avant le lancement."
+      "q": "Quelle IA pour analyser un document ou un PDF ?",
+      "a": "Pour un document de temps en temps, Claude, ChatGPT, Gemini ou Mistral conviennent : déposez le fichier, posez votre question, relisez la réponse. Appelé par un logiciel, Claude accepte jusqu'à 600 pages par envoi. Pour trente documents par jour, le modèle ne suffit plus : il faut des contrôles, une relecture et un lien avec votre logiciel. C'est le travail d'un agent."
     },
     {
-      "q": "Quelle fiabilité d'extraction attendre ?",
-      "a": "Elle dépend de vos documents : un PDF numérique propre se lit mieux qu'un scan de travers. Nous ne donnons aucun taux avant de l'avoir mesuré. Au cadrage, nous passons un échantillon de vos documents, nous comparons à la saisie humaine et nous fixons les seuils d'après cette mesure."
+      "q": "Peut-il lire un contrat et en tirer les clauses ?",
+      "a": "Oui : durée, préavis, reconduction, indexation, pénalités. Il compare avec votre contrat type et signale ce qui s'en écarte. Il ne dit pas si la clause est bonne pour vous. Cette réponse-là reste à votre avocat."
     },
     {
-      "q": "Que se passe-t-il quand l'agent n'est pas sûr ?",
-      "a": "Le document part dans une file de relecture, champs douteux surlignés et raison à l'appui. Une personne corrige en quelques secondes, valide, et l'écriture se crée. Rien ne se crée en silence sous le seuil, et chaque correction affine le réglage des seuils."
+      "q": "Quel taux d'erreur faut-il attendre ?",
+      "a": "Aucun chiffre sérieux ne se donne avant d'avoir lu vos pièces. Un PDF net se lit mieux qu'une photo prise sur un quai. Nous comptons les erreurs sur vos trente pièces, et vous avez le tableau sous les yeux avant de décider."
     },
     {
-      "q": "OCR classique ou agent IA : quelle différence ?",
-      "a": "Une reconnaissance de caractères classique transforme une image en texte, et une extraction à règles tient tant que le gabarit ne change pas. Un agent lit des documents de formes variées, repère où se trouvent le montant ou l'échéance et contrôle la cohérence. Si tous vos documents ont le même gabarit, la règle suffit et coûte moins cher : nous vous le dirons."
+      "q": "Avez-vous déjà livré ce type d'agent ?",
+      "a": "Sur des pièces comptables, pas encore, et nous préférons le dire. Chez Les Carnets de Montpellier, un agent cherche dans les documents d'un historien et prépare ses textes. Pour vous, l'essai sur trente pièces vaut mieux qu'une référence : il porte sur votre courrier, et vous en jugez le résultat."
     },
     {
-      "q": "Peut-il créer l'écriture dans mon logiciel de comptabilité ?",
-      "a": "Si votre logiciel a une API ou un import de fichier, oui : l'agent dépose l'écriture ou prépare le fichier d'import. Sinon, il remplit une feuille partagée que votre équipe importe. Nous le vérifions au cadrage. L'agent ne remplace ni votre expert-comptable ni votre outil : il alimente la saisie, il ne la certifie pas."
+      "q": "Combien coûte la lecture par l'IA, une fois l'agent en service ?",
+      "a": "Moins de 10 dollars par mois pour 300 documents de deux pages, avec Claude Sonnet 5.6 (notre estimation, décembre 2026). Une page lue compte au plus 4 600 jetons environ, ces petits morceaux de texte que l'éditeur facture. Nous refaisons ce calcul sur vos pièces avant le lancement."
     },
     {
-      "q": "Documents financiers et RGPD : que prévoir ?",
-      "a": "Limiter ce qui est envoyé au modèle, passer par une offre professionnelle, fixer la durée de conservation des originaux et des extractions, journaliser et inscrire le traitement à votre registre. Les factures et contrats contiennent des noms et des coordonnées : nous le documentons dans la fiche du traitement."
+      "q": "L'agent peut-il payer une facture ou signer un contrat ?",
+      "a": "Non. Il prépare, une personne déclenche. Il n'a aucun droit de paiement, ne signe rien et n'envoie rien à un tiers sans accord. Le journal garde ce qu'il a lu, ce qu'il a proposé et qui a validé."
     },
     {
-      "q": "Combien de temps pour traiter ses documents avec un agent ?",
-      "a": "Le délai est écrit dans votre devis. Il raccourcit si vous avez déjà un échantillon de documents et des règles de contrôle écrites ; il s'allonge si vos formats varient ou si votre logiciel est difficile à connecter. Nous commençons par un seul type de document : celui qui revient le plus souvent et dont la saisie coûte le plus de temps."
+      "q": "Combien de temps avant la mise en service ?",
+      "a": "Le délai est écrit dans votre devis. Il raccourcit si vos trente pièces et leurs bonnes réponses sont déjà prêtes. Il s'allonge si les formes varient beaucoup, ou si votre logiciel n'accepte ni connexion ni import."
     }
   ],
   "faq_en": [
@@ -86,31 +118,31 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Agent de traitement de documents",
+      "kicker_fr": "Automatisation des documents",
       "kicker_en": "§ Document processing agent",
-      "h1_fr": "Automatisation des factures par un agent IA de <i class=\"acc\">traitement de documents</i>",
+      "h1_fr": "Automatisation des documents : <i class=\"acc\">l'IA lit, une personne valide</i>",
       "h1_en": "Invoice automation with an AI <i class=\"acc\">document processing</i> agent",
-      "lede_fr": "Chaque semaine, quelqu'un ressaisit des factures, des devis, des contrats. L'automatisation des factures passe par notre agent de traitement de documents : il les lit à sa place, extrait les champs, les contrôle et crée l'écriture dans votre outil. Sous le seuil de confiance, une personne relit.",
+      "lede_fr": "Un bon de commande arrive en PDF, quarante lignes. Quelqu'un les recopie une à une, et une référence fausse part en livraison. Un agent IA lit le document à sa place, vérifie chaque ligne et vous montre celles dont il doute.",
       "lede_en": "A document processing agent reads your invoices, quotes and contracts, extracts the fields, checks them and creates the entry in your tool; below the confidence threshold, human review. For SMBs that re-key these documents every week.",
       "badges": [
         {
-          "label_fr": "Lit PDF, scans et pièces jointes",
-          "label_en": "Reads PDFs, scans and attachments"
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
+          "label_en": "Dès {{prix.pilote}} € HT, sur devis"
         },
         {
-          "label_fr": "Contrôles avant création",
-          "label_en": "Checks before creation"
+          "label_fr": "Essayé d'abord sur vos pièces",
+          "label_en": "Essayé d'abord sur vos pièces"
         },
         {
-          "label_fr": "Seuil de confiance",
-          "label_en": "Confidence threshold"
+          "label_fr": "PDF, scans et photos",
+          "label_en": "PDF, scans et photos"
         },
         {
-          "label_fr": "File de relecture humaine",
-          "label_en": "Human review queue"
+          "label_fr": "Aucun droit de paiement",
+          "label_en": "Aucun droit de paiement"
         }
       ],
-      "cta_sub_fr": "Audit gratuit de 45 minutes en visio : vos documents entrants passés en revue, ce qui relève d'un agent et ce qu'une règle simple suffit à traiter.",
+      "cta_sub_fr": "45 minutes en visio, gratuites. Gardez sous la main dix documents de la semaine, même mal scannés.",
       "cta_sub_en": "Free 45-minute audit by video call: your incoming documents reviewed, what calls for an agent and what a simple rule can handle.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -119,9 +151,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Voir les prix",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme",
+        "href": "#prix",
         "variant": "ghost"
       },
       "media_src": "/images/line-art/probleme-donnees-eparpillees.svg",
@@ -131,76 +163,95 @@
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "10 h",
-          "label_fr": "de sprint de cadrage facultatif, à prix fixe, sur un échantillon de vos documents",
-          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
-          "emphasis": true
+          "value": "Un seul type de document",
+          "emphasis": false,
+          "label_fr": "Pour commencer",
+          "label_en": "Pour commencer"
         },
         {
-          "value": "Un seul type",
-          "label_fr": "de document d'abord, celui qui coûte le plus de saisie",
-          "label_en": "of document first, the one that costs the most re-keying",
-          "emphasis": false
+          "value": "Dès {{prix.pilote}} € HT",
+          "emphasis": true,
+          "label_fr": "Ce premier traitement, en service",
+          "label_en": "Ce premier traitement, en service"
         },
         {
-          "value": "Sous le seuil",
-          "label_fr": "relecture humaine, jamais de création en silence",
-          "label_en": "human review, never a silent creation",
-          "emphasis": false
+          "value": "Moins de 10 $ par mois",
+          "emphasis": false,
+          "label_fr": "L'IA, pour 300 documents de deux pages (notre estimation, décembre 2026)",
+          "label_en": "L'IA, pour 300 documents de deux pages (notre estimation, décembre 2026)"
         },
         {
-          "value": "À vous",
-          "label_fr": "règles de contrôle, seuils et connecteurs remis",
-          "label_en": "control rules, thresholds and connectors handed over",
-          "emphasis": false
+          "value": "Dès {{prix.maintenance.p1}} € HT par mois",
+          "emphasis": false,
+          "label_fr": "Le suivi, sans engagement",
+          "label_en": "Le suivi, sans engagement"
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "direct-answer",
       "background": "paper",
-      "kicker_fr": "§ Que fait un agent de traitement de documents ?",
-      "kicker_en": "§ What does a document processing agent do?",
-      "statement_fr": "Un <i class=\"acc\">agent de traitement de documents</i> lit un fichier (PDF, scan, e-mail avec pièce jointe), en extrait les champs utiles (émetteur, date, montant, lignes, échéance), contrôle leur cohérence, puis crée l'écriture ou la fiche. Quand il doute, il ne décide pas : le document part en relecture.",
-      "statement_en": "A <i class=\"acc\">document processing agent</i> reads a file (PDF, scan, email with attachment), extracts the useful fields (issuer, date, amount, lines, due date), checks their consistency, then creates the entry or record. It does not decide alone when in doubt: the document goes to review.",
-      "pills": [
+      "question_fr": "Que fait un agent IA de lecture de documents ?",
+      "question_en": "Que fait un agent IA de lecture de documents ?",
+      "answer_fr": "L'automatisation des documents confie à une intelligence artificielle (IA) la lecture de vos factures, contrats ou bons de commande : elle en extrait les informations clés, les range dans votre logiciel et signale ce dont elle doute. Une personne valide avant toute écriture. Chez Waimia, le premier traitement coûte dès {{prix.pilote}} € HT, sur devis, essayé d'abord sur vos propres pièces.",
+      "answer_en": "L'automatisation des documents confie à une intelligence artificielle (IA) la lecture de vos factures, contrats ou bons de commande : elle en extrait les informations clés, les range dans votre logiciel et signale ce dont elle doute. Une personne valide avant toute écriture. Chez Waimia, le premier traitement coûte dès {{prix.pilote}} € HT, sur devis, essayé d'abord sur vos propres pièces."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"documents\">Quels documents confier à l'IA : ceux qui se vérifient</h2>\n<p>Commencez par la pièce que vous recopiez le plus. Elle revient chaque semaine, vous y cherchez toujours les mêmes informations, et un contrôle simple dit si la lecture est juste.</p>\n<table><thead><tr><th>Le document</th><th>L'agent en extrait</th><th>Le contrôle</th><th>Vous gardez</th></tr></thead><tbody>\n<tr><td>Bon de commande d'un client</td><td>Références, quantités, adresse, date voulue</td><td>La référence existe au catalogue, au bon prix</td><td>Les références inconnues, les prix négociés</td></tr>\n<tr><td>Contrat, bail, conditions d'achat</td><td>Parties, durée, préavis, indexation, pénalités</td><td>L'écart avec votre modèle ressort</td><td>Comprendre la clause, signer</td></tr>\n<tr><td>Facture d'un fournisseur</td><td>Numéro, date, montants, TVA, IBAN</td><td>Les totaux tombent juste, le numéro est nouveau</td><td>L'accord et le paiement</td></tr>\n<tr><td>Bon de livraison signé</td><td>Quantités reçues, présence d'une réserve</td><td>Le rapprochement avec la commande</td><td>Lire la réserve, réclamer le manquant</td></tr>\n<tr><td>Pièces d'un dossier client</td><td>Type de pièce, nom, date de validité</td><td>La liste des pièces attendues est complète</td><td>L'accord sur le dossier</td></tr>\n</tbody></table>\n<p>Vous fabriquez ou vous expédiez ? Les <a href=\"/secteurs/industrie-logistique\">bons de commande</a> sont souvent le meilleur départ. Pour les pièces de la compta, l'ordre compte : voyez notre guide de l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>\n<p>Et la <a href=\"/blog/facture-electronique-reception-pme\">facture électronique</a> ? Elle arrive déjà rangée en champs, il n'y a plus rien à lire. Vos contrats, vos commandes et vos bons de livraison, eux, continueront d'arriver en PDF.</p>",
+      "html_en": "<h2 id=\"documents\">Quels documents confier à l'IA : ceux qui se vérifient</h2>\n<p>Commencez par la pièce que vous recopiez le plus. Elle revient chaque semaine, vous y cherchez toujours les mêmes informations, et un contrôle simple dit si la lecture est juste.</p>\n<table><thead><tr><th>Le document</th><th>L'agent en extrait</th><th>Le contrôle</th><th>Vous gardez</th></tr></thead><tbody>\n<tr><td>Bon de commande d'un client</td><td>Références, quantités, adresse, date voulue</td><td>La référence existe au catalogue, au bon prix</td><td>Les références inconnues, les prix négociés</td></tr>\n<tr><td>Contrat, bail, conditions d'achat</td><td>Parties, durée, préavis, indexation, pénalités</td><td>L'écart avec votre modèle ressort</td><td>Comprendre la clause, signer</td></tr>\n<tr><td>Facture d'un fournisseur</td><td>Numéro, date, montants, TVA, IBAN</td><td>Les totaux tombent juste, le numéro est nouveau</td><td>L'accord et le paiement</td></tr>\n<tr><td>Bon de livraison signé</td><td>Quantités reçues, présence d'une réserve</td><td>Le rapprochement avec la commande</td><td>Lire la réserve, réclamer le manquant</td></tr>\n<tr><td>Pièces d'un dossier client</td><td>Type de pièce, nom, date de validité</td><td>La liste des pièces attendues est complète</td><td>L'accord sur le dossier</td></tr>\n</tbody></table>\n<p>Vous fabriquez ou vous expédiez ? Les <a href=\"/secteurs/industrie-logistique\">bons de commande</a> sont souvent le meilleur départ. Pour les pièces de la compta, l'ordre compte : voyez notre guide de l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>\n<p>Et la <a href=\"/blog/facture-electronique-reception-pme\">facture électronique</a> ? Elle arrive déjà rangée en champs, il n'y a plus rien à lire. Vos contrats, vos commandes et vos bons de livraison, eux, continueront d'arriver en PDF.</p>"
+    },
+    {
+      "type": "comparison-duo",
+      "background": "paper",
+      "kicker_fr": "Exemple",
+      "kicker_en": "§ Typical example · not a client case",
+      "h2_fr": "Exemple : une commande de quarante lignes, reçue en PDF",
+      "h2_en": "Typical example: supplier invoices at a services SMB",
+      "without_label_fr": "Aujourd'hui",
+      "without_label_en": "Before",
+      "without_title_fr": "Quarante lignes à recopier",
+      "without_title_en": "One person re-keys, another checks",
+      "without_items": [
         {
-          "label_fr": "Extraction de champs",
-          "label_en": "Field extraction"
+          "text_fr": "Le PDF arrive à 16 h 40. La saisie attend le lendemain.",
+          "text_en": "Le PDF arrive à 16 h 40. La saisie attend le lendemain."
         },
         {
-          "label_fr": "Contrôles de cohérence",
-          "label_en": "Consistency checks"
+          "text_fr": "Une référence a changé, et la personne qui le sait est en congé.",
+          "text_en": "Une référence a changé, et la personne qui le sait est en congé."
         },
         {
-          "label_fr": "Seuil de confiance",
-          "label_en": "Confidence threshold"
-        },
-        {
-          "label_fr": "Relecture humaine",
-          "label_en": "Human review"
+          "text_fr": "Un zéro en trop passe inaperçu jusqu'au quai de livraison.",
+          "text_en": "Un zéro en trop passe inaperçu jusqu'au quai de livraison."
         }
       ],
-      "specs": [
+      "with_label_fr": "Avec l'agent",
+      "with_label_en": "After",
+      "with_title_fr": "Trois lignes à regarder",
+      "with_title_en": "The agent reads, a person reviews what is doubtful",
+      "with_items": [
         {
-          "label_fr": "Modèle choisi selon la tâche",
-          "label_en": "Model chosen for the task"
+          "text_fr": "L'agent ouvre la pièce jointe et prépare la commande en brouillon.",
+          "text_en": "L'agent ouvre la pièce jointe et prépare la commande en brouillon."
         },
         {
-          "label_fr": "Reconnaissance de caractères",
-          "label_en": "Character recognition"
+          "text_fr": "Trente-sept lignes correspondent à votre catalogue.",
+          "text_en": "Trente-sept lignes correspondent à votre catalogue."
         },
         {
-          "label_fr": "API ou import de fichier",
-          "label_en": "API or file import"
+          "text_fr": "Trois sont surlignées : une référence inconnue, un prix, une quantité inhabituelle.",
+          "text_en": "Trois sont surlignées : une référence inconnue, un prix, une quantité inhabituelle."
         },
         {
-          "label_fr": "Journal de chaque document",
-          "label_en": "Log of every document"
+          "text_fr": "Vous corrigez, vous validez, la commande entre dans votre logiciel de gestion.",
+          "text_en": "Vous corrigez, vous validez, la commande entre dans votre logiciel de gestion."
         }
       ]
     },
@@ -216,222 +267,94 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce qu'il fait, et ce qu'il ne fait pas</h2>\n<p>Contrôler, ici, veut dire : le total égale la somme des lignes, la TVA tient, le fournisseur est connu, le numéro de commande existe, le document n'a pas déjà été traité. L'écriture ne se crée qu'après. L'agent ne valide pas un paiement, ne signe rien, ne rend aucun avis juridique : sur un contrat, il repère les clauses et les écarts à votre modèle, et une personne les interprète. Pour un cabinet d'avocats ou une étude notariale, la page <a href=\"/secteurs/juridique\">IA pour avocats et notaires</a> détaille ce que l'agent prépare et ce qui reste au juriste.</p>\n<p>C'est une application directe de l'<a href=\"/services/agents-ia\">agent IA</a> : une mission, un périmètre écrit, un journal. Pour poser les termes, lisez notre <a href=\"/ressources/guides/agent-ia-definition\">guide sur ce qu'est un agent IA</a>. Il se distingue d'une <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a>, qui répond à des questions à partir de vos documents : ici, le document est une entrée à traiter, pas une source à interroger.</p>\n<h2>Les seuils de confiance et la file de relecture</h2>\n<p>Chaque document prend l'une de trois voies. Confiance haute et contrôles réussis : l'écriture est créée, ou préparée en brouillon si vous préférez tout voir. Confiance moyenne : relecture rapide, champs douteux surlignés. Confiance basse ou contrôle échoué : file à traiter, avec la raison. Nous réglons les seuils avec vous sur un échantillon, puis nous les révisons à partir des corrections.</p>\n<p>Les démonstrations taisent un point : la confiance qu'affiche un modèle n'est pas une probabilité calibrée. Nous la combinons donc à des contrôles qui ne dépendent pas du modèle (totaux, doublons, formats, référentiels), et nous mesurons l'erreur réelle sur vos documents.</p>\n<h2>Avec quels outils</h2>\n<p>Un PDF numérique se lit directement. Un scan passe d'abord par une reconnaissance de caractères, et sa qualité pèse plus lourd que le choix du modèle. Les écritures partent vers votre logiciel de comptabilité, votre ERP, votre CRM ou une feuille partagée, par API ou par un workflow <a href=\"/services/automatisation-n8n\">n8n</a>. Le cas d'usage <a href=\"/secteurs/comptabilite\">automatiser la finance et la comptabilité</a> dit par quelles pièces commencer.</p>\n<p>Par défaut, le modèle qui lit les pièces est Claude ou OpenAI. Pour des documents qui ne doivent pas sortir de chez vous (contrats, données de salariés), l'agent peut tourner sur un moteur ouvert hébergé sur votre serveur, Hermes Agent ou OpenClaw, avec un modèle local : les demandes ne partent plus chez un fournisseur de modèle. Nous mesurons d'abord la qualité d'extraction sur votre échantillon, puis nous tranchons. Voir <a href=\"/services/agents-ia-open-source\">agents IA open source</a>.</p>\n<h2>Combien de temps</h2>\n<p>Le délai est écrit dans votre devis. D'abord l'échantillon et les règles de contrôle, puis un premier type de document branché à votre outil et testé. La mise en production vient ensuite, puis on élargit type par type en suivant deux chiffres : la part traitée sans relecture et le taux de corrections par champ.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Un chiffre mal lu et créé avec aplomb : les contrôles et le seuil existent pour cela, et nous mesurons l'erreur sur vos documents avant la mise en production. Un doublon : numéro et montant sont contrôlés avant toute création. Un format qui change : un fournisseur modifie sa facture, les corrections montent, le seuil réagit. Les données : les pièces contiennent des noms et des coordonnées, nous limitons ce qui part vers le modèle et nous le documentons.</p>\n<p>Votre sujet est plutôt de recevoir et qualifier des demandes que de traiter des pièces ? Voyez l'<a href=\"/services/agent-qualification-leads\">agent de qualification de leads</a> et le <a href=\"/services/ia-marketing\">système d'acquisition</a>. Pour chiffrer le temps en jeu, le guide <a href=\"/ressources/guides/roi-automatisation\">mesurer le ROI d'une automatisation</a> donne la méthode ; pour savoir si vos documents le justifient, passez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_fr": "<h2 id=\"doute\">Quand il doute, il s'arrête et vous montre la ligne</h2>\n<p>Une IA écrit un chiffre faux avec le même aplomb qu'un chiffre juste. La note de confiance qu'elle se donne ne suffit donc pas. Nous ajoutons des contrôles qui ne dépendent pas d'elle : un total recalculé, une référence cherchée au catalogue, un numéro déjà vu.</p>\n<p>Chaque document prend alors l'une de ces trois voies :</p>\n<ul>\n<li><strong>Tout concorde.</strong> Il attend en brouillon, un clic suffit.</li>\n<li><strong>Un champ est douteux.</strong> Il s'affiche à côté de l'image d'origine, et vous tranchez.</li>\n<li><strong>Un contrôle échoue.</strong> Le document est mis de côté, avec la raison écrite.</li>\n</ul>\n<p>Voyez-le avant de nous appeler. Parmi nos <a href=\"/ressources/templates-n8n\">modèles n8n gratuits</a>, celui des factures refuse une pièce en disant pourquoi : « HT plus TVA ne donne pas le TTC », « SIREN absent ou faux », « aucun texte dans le PDF (scan, photo ou fichier protégé) ».</p>",
       "html_en": "<h2>What it does, and what it does not</h2>\n<p>It reads, extracts, checks, creates. Checking means: the total equals the sum of the lines, VAT is consistent, the supplier is known, the order number exists, the document has not already been processed. It does not approve a payment, sign anything or give legal advice: on a contract, it spots clauses and deviations from your template, a person interprets them. For a law firm or a notary office, the page <a href=\"/secteurs/juridique\">AI for lawyers and notaries</a> details what the agent prepares and what stays with the lawyer.</p>\n<p>It is a specific kind of <a href=\"/services/agents-ia\">AI agent</a>: one mission, a written scope, a log. It differs from an <a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a>, which answers questions from your documents: here, the document is an input to process, not a source to query.</p>\n<h2>Confidence thresholds and the review queue</h2>\n<p>Each document takes one of three routes. High confidence and checks passed: the entry is created, or prepared as a draft if you prefer to see everything. Medium confidence: the document goes to quick review, doubtful fields highlighted. Low confidence or a failed check: it goes to a to-do queue, with the reason. Thresholds are set with you on a sample, then revised from the corrections.</p>\n<p>One point demos leave out: the confidence a model reports is not a calibrated probability. So we combine it with checks that do not depend on the model (totals, duplicates, formats, reference data) and measure the real error on your documents.</p>\n<h2>With which tools</h2>\n<p>A digital PDF is read directly; a scan first goes through character recognition, and its quality weighs more than the choice of model. Entries go to your accounting software, ERP, CRM or a shared sheet, through an API or an <a href=\"/services/automatisation-n8n\">n8n</a> workflow. The use case <a href=\"/secteurs/comptabilite\">automating finance and accounting</a> says which documents to start with.</p>\n<p><strong>Which engine.</strong> The model that reads the documents is Claude or OpenAI by default. For documents that must not leave your premises (contracts, employee data), the agent can run on an open engine hosted on your server, Hermes Agent or OpenClaw, with a local model: requests no longer go to a model provider, but extraction quality is measured on your sample before deciding. See <a href=\"/services/agents-ia-open-source\">open source AI agents</a>.</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: first the sample and the control rules, then a first document type in production. We then widen type by type, watching two figures: the share processed without review and the correction rate per field.</p>\n<h2>What can go wrong</h2>\n<p>A misread figure created with confidence: checks and the threshold are there for that, and the error is measured on your documents before going live. A duplicate: we check number and amount before creating. A changing format: a supplier changes its invoice, corrections rise, the threshold reacts. Data: documents contain names and contact details, we limit what is sent to the model and document it.</p>\n<p>If your subject is receiving and qualifying requests rather than processing documents, see the <a href=\"/services/agent-qualification-leads\">lead qualification agent</a> and the <a href=\"/services/ia-marketing\">acquisition system</a>. To cost the time at stake, the guide <a href=\"/ressources/guides/roi-automatisation\">measuring the ROI of an automation</a> gives the method; to find out whether your documents justify it, go through the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
-      "type": "comparison-duo",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple : les factures fournisseurs d'une PME de services",
-      "h2_en": "Typical example: supplier invoices at a services SMB",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Une personne ressaisit, une autre vérifie",
-      "without_title_en": "One person re-keys, another checks",
-      "without_items": [
-        {
-          "text_fr": "Les factures arrivent par e-mail, en PDF, sous des formes toutes différentes.",
-          "text_en": "Invoices arrive by email, as PDFs, in all different layouts."
-        },
-        {
-          "text_fr": "Chaque montant, chaque échéance est ressaisi à la main dans le logiciel.",
-          "text_en": "Each amount and due date is re-keyed by hand in the software."
-        },
-        {
-          "text_fr": "Un doublon ou une erreur de TVA se découvre à la clôture.",
-          "text_en": "A duplicate or a VAT error is found at closing."
-        },
-        {
-          "text_fr": "En période chargée, les pièces s'empilent et les échéances glissent.",
-          "text_en": "In busy periods, documents pile up and due dates slip."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "L'agent lit, une personne relit ce qui doute",
-      "with_title_en": "The agent reads, a person reviews what is doubtful",
-      "with_items": [
-        {
-          "text_fr": "L'agent récupère la pièce jointe et en extrait émetteur, date, montant et échéance.",
-          "text_en": "The agent picks up the attachment and extracts issuer, date, amount and due date."
-        },
-        {
-          "text_fr": "Il contrôle les totaux, la TVA, le fournisseur connu et l'absence de doublon.",
-          "text_en": "It checks totals, VAT, the known supplier and the absence of duplicates."
-        },
-        {
-          "text_fr": "Facture claire : l'écriture est créée, ou préparée en brouillon.",
-          "text_en": "Clear invoice: the entry is created, or prepared as a draft."
-        },
-        {
-          "text_fr": "Champ douteux ou contrôle échoué : file de relecture, avec la raison.",
-          "text_en": "Doubtful field or failed check: review queue, with the reason."
-        },
-        {
-          "text_fr": "Chaque semaine, les corrections humaines règlent les seuils.",
-          "text_en": "Every week, human corrections tune the thresholds."
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"ocr-ou-agent\">OCR, logiciel du marché ou agent : prenez le moins cher qui suffit</h2>\n<p>L'OCR, la reconnaissance de caractères, transforme une image en texte sans savoir ce qu'elle lit. Un agent, lui, comprend que « livraison sous huitaine » est un délai.</p>\n<table><thead><tr><th>Votre cas</th><th>Ce qui suffit</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>Tous vos documents ont la même forme</td><td>L'OCR et une règle fixe</td><td>Moins cher, et presque rien à surveiller</td></tr>\n<tr><td>Vous ne recevez que des factures</td><td>Votre logiciel de comptabilité, ou un outil du marché</td><td>Il les lit peut-être déjà : notre guide des <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a> en compare quatre</td></tr>\n<tr><td>Les formes varient, et une règle n'appartient qu'à votre métier</td><td>Un agent</td><td>Il cherche le sens, pas l'emplacement</td></tr>\n<tr><td>Quelques dizaines de pièces par mois</td><td>La saisie à la main</td><td>Régler l'agent prendrait plus de temps que la tâche</td></tr>\n<tr><td>Des pages manuscrites ou illisibles</td><td>Une personne</td><td>Tout finirait en relecture</td></tr>\n</tbody></table>",
+      "html_en": "<h2 id=\"ocr-ou-agent\">OCR, logiciel du marché ou agent : prenez le moins cher qui suffit</h2>\n<p>L'OCR, la reconnaissance de caractères, transforme une image en texte sans savoir ce qu'elle lit. Un agent, lui, comprend que « livraison sous huitaine » est un délai.</p>\n<table><thead><tr><th>Votre cas</th><th>Ce qui suffit</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>Tous vos documents ont la même forme</td><td>L'OCR et une règle fixe</td><td>Moins cher, et presque rien à surveiller</td></tr>\n<tr><td>Vous ne recevez que des factures</td><td>Votre logiciel de comptabilité, ou un outil du marché</td><td>Il les lit peut-être déjà : notre guide des <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a> en compare quatre</td></tr>\n<tr><td>Les formes varient, et une règle n'appartient qu'à votre métier</td><td>Un agent</td><td>Il cherche le sens, pas l'emplacement</td></tr>\n<tr><td>Quelques dizaines de pièces par mois</td><td>La saisie à la main</td><td>Régler l'agent prendrait plus de temps que la tâche</td></tr>\n<tr><td>Des pages manuscrites ou illisibles</td><td>Une personne</td><td>Tout finirait en relecture</td></tr>\n</tbody></table>"
     },
     {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Les règles de contrôle sont le livrable qui dure : elles valent aussi pour une saisie manuelle.",
-      "lead_en": "The control rules are the most lasting deliverable: they also apply to manual entry.",
-      "items": [
-        {
-          "title_fr": "Les règles d'extraction et de contrôle",
-          "title_en": "Extraction and control rules",
-          "body_fr": "Quels champs, quels contrôles de cohérence, quels référentiels, écrits et validés avec vous.",
-          "body_en": "Which fields, which consistency checks, which reference data, written and approved with you.",
-          "format_fr": "RÈGLES",
-          "format_en": "RULES"
-        },
-        {
-          "title_fr": "L'agent et ses seuils",
-          "title_en": "The agent and its thresholds",
-          "body_fr": "Consignes, seuils de confiance et connexions, réglés sur vos documents, puis remis.",
-          "body_en": "Instructions, confidence thresholds and connections, tuned on your documents, then handed over.",
-          "format_fr": "AGENT",
-          "format_en": "AGENT"
-        },
-        {
-          "title_fr": "La file de relecture",
-          "title_en": "The review queue",
-          "body_fr": "Une vue partagée où l'équipe corrige les documents douteux, avec les champs surlignés et la raison.",
-          "body_en": "A shared view where the team corrects doubtful documents, with highlighted fields and the reason.",
-          "format_fr": "FILE",
-          "format_en": "QUEUE"
-        },
-        {
-          "title_fr": "Le journal et les mesures",
-          "title_en": "The log and metrics",
-          "body_fr": "Documents traités, part relue, corrections par champ, doublons évités.",
-          "body_en": "Documents processed, share reviewed, corrections per field, duplicates avoided.",
-          "format_fr": "SUIVI",
-          "format_en": "TRACKING"
-        }
-      ]
-    },
-    {
-      "type": "decision-list",
+      "type": "process-steps",
       "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Je déconseille un agent de traitement de documents si",
-      "heading_en": "A document processing agent is not useful if",
-      "items": [
+      "kicker_fr": "Méthode",
+      "kicker_en": "Méthode",
+      "h2_fr": "Avant la mise en service, trente de vos pièces servent d'examen",
+      "h2_en": "Avant la mise en service, trente de vos pièces servent d'examen",
+      "intro_fr": "Une démonstration se prépare. Votre courrier de la semaine, non. C'est lui que nous faisons lire à l'agent.",
+      "intro_en": "Une démonstration se prépare. Votre courrier de la semaine, non. C'est lui que nous faisons lire à l'agent.",
+      "steps": [
         {
-          "label_fr": "Vous traitez quelques dizaines de documents par mois : les saisir coûte moins cher que concevoir l'agent.",
-          "label_en": "You process a few dozen documents a month: keying them costs less than designing the agent."
+          "title_fr": "Vous sortez trente pièces",
+          "title_en": "Vous sortez trente pièces",
+          "body_fr": "Telles qu'elles arrivent : scans de travers, photos, pièces jointes de six pages. Commencez par celles qui posent déjà problème.",
+          "body_en": "Telles qu'elles arrivent : scans de travers, photos, pièces jointes de six pages. Commencez par celles qui posent déjà problème."
         },
         {
-          "label_fr": "Vos documents ont tous le même gabarit : une extraction à règles ou un connecteur du fournisseur suffit.",
-          "label_en": "Your documents all share one template: rule-based extraction or a supplier connector is enough."
+          "title_fr": "Vous notez les bonnes réponses",
+          "title_en": "Vous notez les bonnes réponses",
+          "body_fr": "La personne qui saisit écrit les valeurs justes et se chronomètre. Vous avez votre mesure de départ.",
+          "body_en": "La personne qui saisit écrit les valeurs justes et se chronomètre. Vous avez votre mesure de départ."
         },
         {
-          "label_fr": "Une erreur a des conséquences que personne ne relira (paiement, engagement juridique).",
-          "label_en": "A mistake has consequences nobody will review (payment, legal commitment)."
+          "title_fr": "L'agent lit, nous comptons",
+          "title_en": "L'agent lit, nous comptons",
+          "body_fr": "Champ par champ : juste, faux ou absent. Vous recevez le tableau, erreurs comprises.",
+          "body_en": "Champ par champ : juste, faux ou absent. Vous recevez le tableau, erreurs comprises."
         },
         {
-          "label_fr": "Les originaux sont illisibles ou manuscrits : la relecture humaine deviendrait la règle.",
-          "label_en": "The originals are unreadable or handwritten: human review would become the rule."
+          "title_fr": "Vous fixez les seuils",
+          "title_en": "Vous fixez les seuils",
+          "body_fr": "Quel champ se relit toujours ? À partir de quel montant faut-il deux accords ? Ces réponses sont écrites, et se changent.",
+          "body_en": "Quel champ se relit toujours ? À partir de quel montant faut-il deux accords ? Ces réponses sont écrites, et se changent."
         },
         {
-          "label_fr": "Vous attendez un avis juridique sur vos contrats : l'agent repère, il n'interprète pas.",
-          "label_en": "You expect legal advice on your contracts: the agent spots, it does not interpret."
+          "title_fr": "L'agent entre en service",
+          "title_en": "L'agent entre en service",
+          "body_fr": "Un seul type de document, branché à votre logiciel. Deux semaines plus tard, la même personne se chronomètre à nouveau.",
+          "body_en": "Un seul type de document, branché à votre logiciel. Deux semaines plus tard, la même personne se chronomètre à nouveau."
         }
       ]
     },
     {
-      "type": "case-card-grid",
-      "background": "ink",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Réalisations",
-      "spec_en": "Work · data taken from the published pages",
-      "h2_fr": "Deux projets voisins : un agent qui prépare, une personne qui valide",
-      "h2_en": "No published invoicing case: two projects where the agent reads, extracts then hands over",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · État",
-      "sector_label_en": "Sector · Status",
-      "impact_label_fr": "En deux lignes",
-      "impact_label_en": "What the page says",
-      "cases": [
-        {
-          "ref": "cases/brow-x-professionnel"
-        },
-        {
-          "ref": "cases/waimia-os"
-        }
-      ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"logiciels\">Le résultat arrive dans le logiciel que vous avez déjà</h2>\n<p>Il y entre par une API, la porte prévue pour les programmes, ou par un import de fichier. Simon Beros, ingénieur en systèmes IA, a déjà relié Odoo côté gestion, HubSpot et Pipedrive côté clients. Pour un autre logiciel, nous vérifions avant le devis qu'il accepte l'un ou l'autre.</p>\n<p>Ni l'un ni l'autre ? L'agent remplit un tableau partagé, et quelqu'un l'importe. C'est moins élégant, et cela suffit pour commencer.</p>\n<h2 id=\"donnees\">Où vont vos documents ? Trois montages, du plus simple au plus fermé</h2>\n<table><thead><tr><th>Le modèle qui lit</th><th>Où se fait la lecture</th><th>Ce qui est gardé</th><th>À choisir si</th></tr></thead><tbody>\n<tr><td>Claude, d'Anthropic</td><td>Chez l'éditeur, sans garantie de rester en Europe</td><td>Effacé sous 30 jours, sauf exceptions du contrat</td><td>Vos pièces sont courantes</td></tr>\n<tr><td>Mistral, éditeur français</td><td>En Europe, par son adresse européenne</td><td>30 jours, ou rien, sur demande</td><td>Un client ou votre juriste exige l'Europe</td></tr>\n<tr><td>Un modèle ouvert, installé pour vous</td><td>Sur votre serveur, ou chez un hébergeur en France</td><td>Ce que vous décidez</td><td>Rien ne doit partir chez un éditeur d'IA</td></tr>\n</tbody></table>\n<p>Le troisième montage demande une machine et quelqu'un pour la tenir : gardez-le pour les pièces qui le méritent. Dans les trois cas, une fiche dit quelles données partent, où, et qui peut les relire. Elle va dans le registre que le RGPD, la règle européenne sur les données personnelles, vous demande de tenir.</p>",
+      "html_en": "<h2 id=\"logiciels\">Le résultat arrive dans le logiciel que vous avez déjà</h2>\n<p>Il y entre par une API, la porte prévue pour les programmes, ou par un import de fichier. Simon Beros, ingénieur en systèmes IA, a déjà relié Odoo côté gestion, HubSpot et Pipedrive côté clients. Pour un autre logiciel, nous vérifions avant le devis qu'il accepte l'un ou l'autre.</p>\n<p>Ni l'un ni l'autre ? L'agent remplit un tableau partagé, et quelqu'un l'importe. C'est moins élégant, et cela suffit pour commencer.</p>\n<h2 id=\"donnees\">Où vont vos documents ? Trois montages, du plus simple au plus fermé</h2>\n<table><thead><tr><th>Le modèle qui lit</th><th>Où se fait la lecture</th><th>Ce qui est gardé</th><th>À choisir si</th></tr></thead><tbody>\n<tr><td>Claude, d'Anthropic</td><td>Chez l'éditeur, sans garantie de rester en Europe</td><td>Effacé sous 30 jours, sauf exceptions du contrat</td><td>Vos pièces sont courantes</td></tr>\n<tr><td>Mistral, éditeur français</td><td>En Europe, par son adresse européenne</td><td>30 jours, ou rien, sur demande</td><td>Un client ou votre juriste exige l'Europe</td></tr>\n<tr><td>Un modèle ouvert, installé pour vous</td><td>Sur votre serveur, ou chez un hébergeur en France</td><td>Ce que vous décidez</td><td>Rien ne doit partir chez un éditeur d'IA</td></tr>\n</tbody></table>\n<p>Le troisième montage demande une machine et quelqu'un pour la tenir : gardez-le pour les pièces qui le méritent. Dans les trois cas, une fiche dit quelles données partent, où, et qui peut les relire. Elle va dans le registre que le RGPD, la règle européenne sur les données personnelles, vous demande de tenir.</p>"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
       "layout": "grid-asym",
       "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
+      "kicker_fr": "Prix",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix d'un agent de traitement de documents",
+      "h2_fr": "Un premier type de document traité dès {{prix.pilote}} € HT",
       "h2_en": "Price of a document processing agent",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : règles de contrôle posées sur un échantillon de vos documents, un premier type de document traité. Vient ensuite le pilote, la mise en production de ce premier type de document.",
+      "lede_fr": "Le prix dépend de la variété des pièces et du logiciel à relier. Le délai est écrit dans votre devis.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: control rules set on a sample of your documents and a first document type processed. Then comes the pilot, which puts this first document type into production.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
+          "name_fr": "Un premier type de document",
+          "name_en": "Un premier type de document",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
           "features_fr": [
-            "Échantillon de vos documents lu et mesuré par rapport à la saisie humaine",
-            "Règles de contrôle et seuils de confiance posés",
-            "Un premier type de document, branché à votre outil",
-            "File de relecture humaine en place"
+            "L'essai sur trente de vos pièces, erreurs comptées",
+            "Les contrôles et les seuils écrits avec vous",
+            "L'écran de relecture, relié à votre logiciel",
+            "Une personne de chez vous formée à régler l'agent"
           ],
           "features_en": [
-            "A sample of your documents read and measured against human entry",
-            "Control rules and confidence thresholds in place",
-            "A first document type, connected to your tool",
-            "Human review queue in place"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Pilote, puis la suite",
-          "name_en": "Pilot, then the rest",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Pilote : mise en production du premier type de document, dès {{prix.pilote}} € HT",
-            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
-            "Nouveaux types de documents ajoutés sur preuve",
-            "Vous gardez l'agent, les accès et la documentation"
-          ],
-          "features_en": [
-            "Pilot: the first document type goes into production, from €{{prix.pilote.en}} excl. VAT",
-            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
-            "New document types added on proof",
-            "You keep the agent, access and documentation"
+            "L'essai sur trente de vos pièces, erreurs comptées",
+            "Les contrôles et les seuils écrits avec vous",
+            "L'écran de relecture, relié à votre logiciel",
+            "Une personne de chez vous formée à régler l'agent"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -439,79 +362,107 @@
             "href": "/contact?offer=agent-traitement-documents&intent=suite",
             "variant": "ghost"
           }
+        },
+        {
+          "name_fr": "Un type de plus",
+          "name_en": "Un type de plus",
+          "price": "{{prix.horaire}} €",
+          "period_fr": "HT de l'heure, après la livraison",
+          "period_en": "HT de l'heure, après la livraison",
+          "features_fr": [
+            "Contrat, bon de livraison, devis : un à la fois",
+            "Le temps est estimé, et vous le validez avant",
+            "Les contrôles déjà écrits resservent"
+          ],
+          "features_en": [
+            "Contrat, bon de livraison, devis : un à la fois",
+            "Le temps est estimé, et vous le validez avant",
+            "Les contrôles déjà écrits resservent"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs →",
+            "label_en": "Book the free audit →",
+            "href": "/tarifs",
+            "variant": "primary"
+          }
+        },
+        {
+          "name_fr": "Le suivi",
+          "name_en": "Le suivi",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
+          "features_fr": [
+            "Les corrections relues chaque mois, les seuils ajustés",
+            "{{prix.hebergement}} € d'hébergement compris",
+            "Sans engagement de durée"
+          ],
+          "features_en": [
+            "Les corrections relues chaque mois, les seuils ajustés",
+            "{{prix.hebergement}} € d'hébergement compris",
+            "Sans engagement de durée"
+          ],
+          "cta": {
+            "label_fr": "Voir les forfaits d'entretien →",
+            "label_en": "Book the free audit →",
+            "href": "/services/maintenance-growth",
+            "variant": "primary"
+          }
         }
       ],
-      "footnote_fr": "L'usage du modèle dépend du volume de pages : il est refacturé au coût réel, sans marge, et nous estimons cette dépense avant le lancement. Pas d'abonnement, pas de captivité : à la fin, votre agent, vos accès et la documentation sont à vous.",
-      "footnote_en": "Model usage depends on page volume: it is passed on at actual cost, with no margin, and we estimate this spend before launch. No subscription, no lock-in: at the end, your agent, your access and the documentation are yours."
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "ops"
-    },
-    {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Où en est votre entreprise avec l'intelligence artificielle ?",
-      "h2_en": "Où en est votre entreprise avec l'IA ?",
-      "body_fr": "Le diagnostic de maturité prend quelques minutes et donne un niveau et une première piste. Le résultat s'affiche tout de suite ; vous pouvez le recevoir par e-mail.",
-      "body_en": "Le diagnostic de maturité prend quelques minutes et donne un niveau et une première piste. Le résultat s'affiche tout de suite ; vous pouvez le recevoir par e-mail.",
-      "cta_primary": {
-        "label_fr": "Faire le diagnostic",
-        "label_en": "Faire le diagnostic",
-        "href": "/ressources/diagnostics/maturite-ia",
-        "variant": "primary"
-      }
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. L'usage du modèle d'IA est refacturé au coût réel, sans marge. Vos règles de contrôle ne sont écrites nulle part ? Un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, les pose sur un échantillon. Il se déduit du projet signé sous 30 jours.",
+      "footnote_en": "Model usage depends on page volume: it is passed on at actual cost, with no margin, and we estimate this spend before launch. No subscription, no lock-in: at the end, your agent, your access and the documentation are yours.",
+      "anchor": "prix"
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Agent de traitement de documents : vos questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "PDF, contrats, erreurs, délais : vos questions",
       "h2_en": "Document processing agent: your questions",
       "items": [
         {
-          "q_fr": "Combien coûte un agent de traitement de documents ?",
-          "a_fr": "La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; le prix du devis dépend du nombre de types de documents et d'outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle dépend du volume de pages : il est refacturé au coût réel, sans marge, et estimé sur vos documents avant le lancement.",
-          "q_en": "How much does a document processing agent cost?",
-          "a_en": "Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; the price on the quote depends on the number of document types and tools to connect. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Add model usage, which depends on page volume: it is passed on at actual cost, with no margin, and estimated on your documents before launch."
+          "q_fr": "Quelle IA pour analyser un document ou un PDF ?",
+          "q_en": "Quelle IA pour analyser un document ou un PDF ?",
+          "a_fr": "Pour un document de temps en temps, Claude, ChatGPT, Gemini ou Mistral conviennent : déposez le fichier, posez votre question, relisez la réponse. Appelé par un logiciel, Claude accepte jusqu'à 600 pages par envoi. Pour trente documents par jour, le modèle ne suffit plus : il faut des contrôles, une relecture et un lien avec votre logiciel. C'est le travail d'un agent.",
+          "a_en": "Pour un document de temps en temps, Claude, ChatGPT, Gemini ou Mistral conviennent : déposez le fichier, posez votre question, relisez la réponse. Appelé par un logiciel, Claude accepte jusqu'à 600 pages par envoi. Pour trente documents par jour, le modèle ne suffit plus : il faut des contrôles, une relecture et un lien avec votre logiciel. C'est le travail d'un agent."
         },
         {
-          "q_fr": "Quelle fiabilité d'extraction attendre ?",
-          "a_fr": "Elle dépend de vos documents : un PDF numérique propre se lit mieux qu'un scan de travers. Nous ne donnons aucun taux avant de l'avoir mesuré. Au cadrage, nous passons un échantillon de vos documents, nous comparons à la saisie humaine et nous fixons les seuils d'après cette mesure.",
-          "q_en": "What extraction reliability should I expect?",
-          "a_en": "It depends on your documents: a clean digital PDF reads better than a crooked scan. We give no rate before measuring it: at scoping, we run a sample of your documents, compare with human entry and set the thresholds from that measurement."
+          "q_fr": "Peut-il lire un contrat et en tirer les clauses ?",
+          "q_en": "Peut-il lire un contrat et en tirer les clauses ?",
+          "a_fr": "Oui : durée, préavis, reconduction, indexation, pénalités. Il compare avec votre contrat type et signale ce qui s'en écarte. Il ne dit pas si la clause est bonne pour vous. Cette réponse-là reste à votre avocat.",
+          "a_en": "Oui : durée, préavis, reconduction, indexation, pénalités. Il compare avec votre contrat type et signale ce qui s'en écarte. Il ne dit pas si la clause est bonne pour vous. Cette réponse-là reste à votre avocat."
         },
         {
-          "q_fr": "Que se passe-t-il quand l'agent n'est pas sûr ?",
-          "a_fr": "Le document part dans une file de relecture, champs douteux surlignés et raison à l'appui. Une personne corrige en quelques secondes, valide, et l'écriture se crée. Rien ne se crée en silence sous le seuil, et chaque correction affine le réglage des seuils.",
-          "q_en": "What happens when the agent is not sure?",
-          "a_en": "The document goes to a review queue, with the doubtful fields highlighted and the reason. A person corrects it in seconds, approves, and the entry is created. Nothing is created silently below the threshold, and each correction feeds the threshold tuning."
+          "q_fr": "Quel taux d'erreur faut-il attendre ?",
+          "q_en": "Quel taux d'erreur faut-il attendre ?",
+          "a_fr": "Aucun chiffre sérieux ne se donne avant d'avoir lu vos pièces. Un PDF net se lit mieux qu'une photo prise sur un quai. Nous comptons les erreurs sur vos trente pièces, et vous avez le tableau sous les yeux avant de décider.",
+          "a_en": "Aucun chiffre sérieux ne se donne avant d'avoir lu vos pièces. Un PDF net se lit mieux qu'une photo prise sur un quai. Nous comptons les erreurs sur vos trente pièces, et vous avez le tableau sous les yeux avant de décider."
         },
         {
-          "q_fr": "OCR classique ou agent IA : quelle différence ?",
-          "a_fr": "Une reconnaissance de caractères classique transforme une image en texte, et une extraction à règles tient tant que le gabarit ne change pas. Un agent lit des documents de formes variées, repère où se trouvent le montant ou l'échéance et contrôle la cohérence. Si tous vos documents ont le même gabarit, la règle suffit et coûte moins cher : nous vous le dirons.",
-          "q_en": "Classic OCR or AI agent: what is the difference?",
-          "a_en": "Classic character recognition turns an image into text, and rule-based extraction works as long as the template does not change. An agent reads documents of varied layouts, understands where the amount or due date is and checks consistency. If all your documents share one template, the rule is enough and costs less."
+          "q_fr": "Avez-vous déjà livré ce type d'agent ?",
+          "q_en": "Avez-vous déjà livré ce type d'agent ?",
+          "a_fr": "Sur des pièces comptables, pas encore, et nous préférons le dire. Chez <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, un agent cherche dans les documents d'un historien et prépare ses textes. Pour vous, l'essai sur trente pièces vaut mieux qu'une référence : il porte sur votre courrier, et vous en jugez le résultat.",
+          "a_en": "Sur des pièces comptables, pas encore, et nous préférons le dire. Chez <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, un agent cherche dans les documents d'un historien et prépare ses textes. Pour vous, l'essai sur trente pièces vaut mieux qu'une référence : il porte sur votre courrier, et vous en jugez le résultat."
         },
         {
-          "q_fr": "Peut-il créer l'écriture dans mon logiciel de comptabilité ?",
-          "a_fr": "Si votre logiciel a une API ou un import de fichier, oui : l'agent dépose l'écriture ou prépare le fichier d'import. Sinon, il remplit une feuille partagée que votre équipe importe. Nous le vérifions au cadrage. L'agent ne remplace ni votre expert-comptable ni votre outil : il alimente la saisie, il ne la certifie pas.",
-          "q_en": "Can it create the entry in my accounting software?",
-          "a_en": "If your software has an API or a file import, yes: the agent posts the entry or prepares the import file. Otherwise, it fills a shared sheet your team imports. This is checked at scoping. It replaces neither your accountant nor your tool: it feeds entry, it does not certify it."
+          "q_fr": "Combien coûte la lecture par l'IA, une fois l'agent en service ?",
+          "q_en": "Combien coûte la lecture par l'IA, une fois l'agent en service ?",
+          "a_fr": "Moins de 10 dollars par mois pour 300 documents de deux pages, avec Claude Sonnet 5.6 (notre estimation, décembre 2026). Une page lue compte au plus 4 600 jetons environ, ces petits morceaux de texte que l'éditeur facture. Nous refaisons ce calcul sur vos pièces avant le lancement.",
+          "a_en": "Moins de 10 dollars par mois pour 300 documents de deux pages, avec Claude Sonnet 5.6 (notre estimation, décembre 2026). Une page lue compte au plus 4 600 jetons environ, ces petits morceaux de texte que l'éditeur facture. Nous refaisons ce calcul sur vos pièces avant le lancement."
         },
         {
-          "q_fr": "Documents financiers et RGPD : que prévoir ?",
-          "a_fr": "Limiter ce qui est envoyé au modèle, passer par une offre professionnelle, fixer la durée de conservation des originaux et des extractions, journaliser et inscrire le traitement à votre registre. Les factures et contrats contiennent des noms et des coordonnées : nous le documentons dans la fiche du traitement.",
-          "q_en": "Financial documents and GDPR: what should be planned?",
-          "a_en": "Limit what is sent to the model, use a business plan, set the retention period for originals and extractions, log and record the processing in your register. Invoices and contracts contain names and contact details: we document it in the processing sheet."
+          "q_fr": "L'agent peut-il payer une facture ou signer un contrat ?",
+          "q_en": "L'agent peut-il payer une facture ou signer un contrat ?",
+          "a_fr": "Non. Il prépare, une personne déclenche. Il n'a aucun droit de paiement, ne signe rien et n'envoie rien à un tiers sans accord. Le journal garde ce qu'il a lu, ce qu'il a proposé et qui a validé.",
+          "a_en": "Non. Il prépare, une personne déclenche. Il n'a aucun droit de paiement, ne signe rien et n'envoie rien à un tiers sans accord. Le journal garde ce qu'il a lu, ce qu'il a proposé et qui a validé."
         },
         {
-          "q_fr": "Combien de temps pour traiter ses documents avec un agent ?",
-          "a_fr": "Le délai est écrit dans votre devis. Il raccourcit si vous avez déjà un échantillon de documents et des règles de contrôle écrites ; il s'allonge si vos formats varient ou si votre logiciel est difficile à connecter. Nous commençons par un seul type de document : celui qui revient le plus souvent et dont la saisie coûte le plus de temps.",
-          "q_en": "How long does it take to process documents with an agent?",
-          "a_en": "The timeline is written in your quote. It shortens if you already have a sample of documents and written control rules; it lengthens if your formats vary or your software is hard to connect. We start with one document type: the one that comes up most often and whose entry costs the most time."
+          "q_fr": "Combien de temps avant la mise en service ?",
+          "q_en": "Combien de temps avant la mise en service ?",
+          "a_fr": "Le délai est écrit dans votre devis. Il raccourcit si vos trente pièces et leurs bonnes réponses sont déjà prêtes. Il s'allonge si les formes varient beaucoup, ou si votre logiciel n'accepte ni connexion ni import.",
+          "a_en": "Le délai est écrit dans votre devis. Il raccourcit si vos trente pièces et leurs bonnes réponses sont déjà prêtes. Il s'allonge si les formes varient beaucoup, ou si votre logiciel n'accepte ni connexion ni import."
         }
       ]
     },
@@ -522,11 +473,11 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Free AI audit",
-      "h2_fr": "Combien de pièces ressaisissez-vous chaque semaine ?",
+      "h2_fr": "Sortez la pile : par quel document commencer ?",
       "h2_en": "How many documents do you re-key every week?",
-      "subtitle_fr": "On regarde vos documents entrants et vos outils, puis on vous dit si un agent est justifié à votre volume, ou si une règle simple suffit.",
+      "subtitle_fr": "Montrez-nous ce qui arrive en une semaine. Vous saurez ce qu'un agent peut lire, ce qu'une règle simple suffit à traiter, et ce qu'il vaut mieux garder à la main.",
       "subtitle_en": "In 45 minutes, we look at your incoming documents and your tools, and tell you whether an agent is justified at your volume, or whether a simple rule is enough.",
       "buttons": [
         {
@@ -536,7 +487,7 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Agents IA pour entreprise",
+          "label_fr": "Les autres agents IA",
           "label_en": "AI agents for business",
           "href": "/services/agents-ia",
           "variant": "ghost"

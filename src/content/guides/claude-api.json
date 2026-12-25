@@ -8,7 +8,7 @@
   "description_en": "Claude API: get a key, make a first curl call, per-token pricing, how it differs from a subscription and when to use an integrator.",
   "slug": "claude-api",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
@@ -180,7 +180,7 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 décembre 2026",
@@ -189,11 +189,11 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "L'API Claude est-elle comprise dans l'abonnement Claude ?",
+      "question_fr": "Combien coûte l'API Claude, et comment obtenir une clé ?",
       "question_en": "Is the Claude API included in a Claude subscription?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Non. L'abonnement ouvre l'application ; l'API passe par un compte Console distinct, facturé à part. Seuls Max, Ultra et Team incluent des crédits mensuels d'API.",
+      "answer_fr": "L'API Claude se paie au jeton, avec des crédits prépayés : au 23 décembre 2026, Sonnet 5.6 coûte 2 $ par million de jetons lus et 10 $ par million de jetons écrits. La clé se crée dans la Claude Console, sur un compte distinct de votre abonnement. Seuls Max, Ultra et Team incluent des crédits mensuels d'API.",
       "answer_en": "No. The subscription opens the app; the API goes through a separate Console account, billed separately. Only Max, Ultra and Team include monthly API credits."
     },
     {
@@ -388,7 +388,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Combien coûte l'API Claude, et comment éviter la mauvaise surprise ?</h2><p>Vous payez des jetons, des fragments de mots, en entrée (ce que vous envoyez) et en sortie (ce que Claude écrit), cette dernière coûtant cinq fois plus. Exemple illustratif : 1 000 requêtes de 2 000 jetons en entrée et 500 en sortie sur Sonnet 5.6, réflexion comprise, soit 2 M de jetons à 2 $ et 0,5 M à 10 $ : 9 $, ou 4,50 $ par l'API de lots, asynchrone.</p>\n<p>Anthropic a publié Claude Opus 5.6 et Sonnet 5.6 le 21 décembre 2026, au même prix que les versions 5.5. Avant de changer d'identifiant, lisez <a href=\"/blog/claude-opus-5-6-sonnet-5-6\">ce que les modèles 5.6 cassent dans une intégration existante</a>.</p><p>La documentation d'Anthropic conseille de partir d'Opus 5.6. Je commence plutôt par Sonnet 5.6, deux fois moins cher, et je ne monte que si mon jeu de test échoue ; <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide du choix de modèle</a> détaille la méthode. Depuis Claude 4.7, le même texte donne environ 30 % de jetons en plus : un devis fait sur un ancien modèle ne se compare pas tel quel.</p><p>Seules les requêtes réussies sont facturées. Chaque palier a un plafond de dépense mensuel, 500 $ pour Start ; une organisation neuve peut démarrer avec des limites de débit plus basses. Le plafond atteint, l'API répond en erreur jusqu'au mois suivant. Posez votre propre plafond dans la Console.</p>",
+      "html_fr": "<h2>Combien coûte l'API Claude, et comment éviter la mauvaise surprise ?</h2><p>Vous payez des jetons, des fragments de mots, en entrée (ce que vous envoyez) et en sortie (ce que Claude écrit), cette dernière coûtant cinq fois plus. Exemple illustratif : 1 000 requêtes de 2 000 jetons en entrée et 500 en sortie sur Sonnet 5.6, réflexion comprise, soit 2 M de jetons à 2 $ et 0,5 M à 10 $ : 9 $, ou 4,50 $ par l'API de lots, asynchrone.</p>\n<p>Anthropic a publié Claude Opus 5.6 et Sonnet 5.6 le 21 décembre 2026, au même prix que les versions 5.5. Avant de changer d'identifiant, rejouez vos cas de test : avec les modèles 5.6, une réponse au format imposé peut s'arrêter en route, ce qu'un code écrit pour les 5.5 ne prévoit pas.</p><p>La documentation d'Anthropic conseille de partir d'Opus 5.6. Je commence plutôt par Sonnet 5.6, deux fois moins cher, et je ne monte que si mon jeu de test échoue ; <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide du choix de modèle</a> détaille la méthode. Depuis Claude 4.7, le même texte donne environ 30 % de jetons en plus : un devis fait sur un ancien modèle ne se compare pas tel quel.</p><p>Seules les requêtes réussies sont facturées. Chaque palier a un plafond de dépense mensuel, 500 $ pour Start ; une organisation neuve peut démarrer avec des limites de débit plus basses. Le plafond atteint, l'API répond en erreur jusqu'au mois suivant. Posez votre propre plafond dans la Console.</p>",
       "html_en": "<h2>How much does the Claude API cost, and how to avoid a bad surprise?</h2><p>You pay for tokens, word fragments, on input (what you send) and on output (what Claude writes), the latter costing five times more. Illustrative example: 1,000 requests of 2,000 input tokens and 500 output tokens on Sonnet 5.6, thinking included, that is 2M tokens at $2 and 0.5M at $10: $9. Or $4.50 through the asynchronous batch API.</p>\n<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026, at the same price as the 5.5 versions. Before changing the identifier, read <a href=\"/blog/claude-opus-5-6-sonnet-5-6\">what the 5.6 models break in an existing integration</a>.</p><p>Anthropic's documentation suggests starting with Opus 5.6. I start with Sonnet 5.6 instead, half the price, and only move up if my test set fails; <a href=\"/ressources/guides/quel-modele-claude-choisir\">the model choice guide</a> details the method. Since Claude 4.7, the same text gives about 30% more tokens: a quote made on an older model is not directly comparable.</p><p>Only successful requests are billed. Each tier has a monthly spend cap, $500 for Start; a new organization may start with lower rate limits. Once the cap is reached, the API returns errors until the next month. Set your own limit in the Console.</p>"
     },
     {
@@ -459,7 +459,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Que deviennent vos données quand vous passez par l'API ?</h2><p>Par défaut, Anthropic n'entraîne pas ses modèles sur les entrées et sorties de ses produits commerciaux, dont l'API, sauf retour explicite de votre part. Son centre de confidentialité annonce leur suppression sous 30 jours, sauf accord contraire, et jusqu'à 2 ans pour un contenu signalé.</p><p>La rétention zéro se demande aux équipes commerciales d'Anthropic, organisation par organisation. Elle ne couvre ni la Console ni le playground. Opus 5.6 et Fable 5.2 en sont exclus sauf autorisation d'Anthropic : ils imposent 30 jours de rétention.</p><p>L'inférence se règle sur « global » (par défaut) ou « us », ce dernier coûtant 10 % de plus ; le stockage au repos n'existe qu'en « us ». La page de résidence des données ne propose pas de zone européenne : si vos données doivent y rester, voyez <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">le comparatif des plateformes</a>. Pour les données personnelles, lisez d'abord <a href=\"/ressources/guides/claude-rgpd-pme\">notre guide RGPD de Claude</a>.</p>",
+      "html_fr": "<h2>Que deviennent vos données quand vous passez par l'API ?</h2><p>Par défaut, Anthropic n'entraîne pas ses modèles sur les entrées et sorties de ses produits commerciaux, dont l'API, sauf retour explicite de votre part. Son centre de confidentialité annonce leur suppression sous 30 jours, sauf accord contraire, et jusqu'à 2 ans pour un contenu signalé.</p><p>La rétention zéro se demande aux équipes commerciales d'Anthropic, organisation par organisation. Elle ne couvre ni la Console ni le playground. Opus 5.6 et Fable 5.2 en sont exclus sauf autorisation d'Anthropic : ils imposent 30 jours de rétention.</p><p>L'inférence se règle sur « global » (par défaut) ou « us », ce dernier coûtant 10 % de plus ; le stockage au repos n'existe qu'en « us ». La page de résidence des données ne propose pas de zone européenne : si vos données doivent y rester, voyez <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">le comparatif des plateformes</a>.</p>",
       "html_en": "<h2>What happens to your data when you go through the API?</h2><p>By default, Anthropic does not train its models on the inputs and outputs of its commercial products, the API included, unless you explicitly send feedback. Its privacy center states they are deleted within 30 days, unless otherwise agreed, and kept up to 2 years for flagged content.</p><p>Zero retention is requested from Anthropic's sales team, organization by organization. It covers neither the Console nor the playground. Opus 5.6 and Fable 5.2 are excluded unless Anthropic authorizes it: they require 30-day retention.</p><p>Inference is set to \"global\" (default) or \"us\", the latter costing 10% more; storage at rest exists only in \"us\". The data residency page offers no European region: if your data must stay there, see <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">the platform comparison</a>. For personal data, first read <a href=\"/ressources/guides/claude-rgpd-pme\">our Claude GDPR guide</a>.</p>"
     },
     {
@@ -501,7 +501,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Par où commencer en PME</h2><p>Une tâche, un modèle, un plafond de dépense, une personne qui relit. Avant d'ouvrir un compte Console, vérifiez que l'application ne fait pas déjà le travail : <a href=\"/ressources/guides/claude-fonctionnalites-pme\">les fonctionnalités de Claude pour une PME</a> couvrent beaucoup de cas sans code. Pour relier Claude à vos outils, <a href=\"/ressources/guides/mcp-claude\">le guide MCP</a> explique le protocole.</p><p>Pour ne pas porter la clé, le suivi des coûts et la maintenance, <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a> cadre la tâche, la teste sur vos cas et vous laisse la clé.</p>",
+      "html_fr": "<h2>Par où commencer en PME</h2><p>Une tâche, un modèle, un plafond de dépense, une personne qui relit. Avant d'ouvrir un compte Console, vérifiez que l'application ne fait pas déjà le travail : <a href=\"/ressources/guides/claude-fonctionnalites-pme\">les fonctionnalités de Claude pour une PME</a> couvrent beaucoup de cas sans code. Pour relier Claude à vos outils, <a href=\"/ressources/guides/mcp-claude\">le guide MCP</a> explique le protocole.</p><p>Vous vendez un logiciel en ligne et voulez y <a href=\"/secteurs/startup-logiciel\">intégrer l'IA</a> ? Commencez par le support : les mêmes questions y reviennent chaque jour, et une mauvaise réponse se rattrape.</p><p>Pour ne pas porter la clé, le suivi des coûts et la maintenance, <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a> cadre la tâche, la teste sur vos cas et vous laisse la clé.</p>",
       "html_en": "<h2>Where to start in an SMB</h2><p>One task, one model, one spend cap, one person who reviews. Before opening a Console account, check that the app does not already do the job: <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude's features for an SMB</a> cover many cases without code. To connect Claude to your tools, <a href=\"/ressources/guides/mcp-claude\">the MCP guide</a> explains the protocol.</p><p>To avoid carrying the key, cost tracking and maintenance, <a href=\"/services/integration-claude\">our Claude integration service</a> scopes the task, tests it on your cases and leaves you the key.</p>"
     },
     {
@@ -528,11 +528,11 @@
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Ce que coûte un projet Claude de bout en bout",
+          "title_fr": "Combien coûte un projet IA en PME ?",
           "title_en": "What a Claude project costs end to end",
-          "lead_fr": "Licences, API, intégration, maintenance.",
+          "lead_fr": "Licences, API, intégration et maintenance, poste par poste.",
           "lead_en": "Licences, API, integration, maintenance.",
-          "href": "/ressources/guides/cout-integration-claude-pme"
+          "href": "/ressources/guides/cout-projet-ia-pme"
         },
         {
           "kicker_fr": "Guide",

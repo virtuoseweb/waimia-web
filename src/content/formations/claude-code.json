@@ -7,7 +7,7 @@
   "description_en": "Claude Code training: develop with AI, with or without a developer background. Claude Code, Codex, Agent SDK, Managed Agents. Priced per session.",
   "slug": "claude-code",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "tags": [
     "formation-claude-code",
     "formation-developpeur-ia",
@@ -33,7 +33,7 @@
     },
     {
       "q": "Quels outils sont couverts, et lesquels ont changé récemment ?",
-      "a": "Claude Code, Claude Design, Claude Platform, le Claude Agent SDK et Claude Managed Agents ; Codex et son harnais, l'OpenAI Agents SDK, l'Agents API d'OpenAI, AgentKit et les dots ; chez Mistral AI, l'Agents API et l'outil d'exécution de code. OpenAI annonce l'arrêt d'Agent Builder et d'Evals, deux éléments d'AgentKit, pour le 30 novembre 2026 : le programme est relu avant chaque session."
+      "a": "Claude Code, Claude Design, Claude Platform, le Claude Agent SDK et Claude Managed Agents ; Codex et son harnais, l'OpenAI Agents SDK, l'Agents API d'OpenAI, AgentKit et les dots ; chez Mistral AI, l'Agents API et l'outil d'exécution de code. OpenAI a arrêté Agent Builder et Evals, deux éléments d'AgentKit, le 30 novembre 2026 : le programme est relu avant chaque session."
     },
     {
       "q": "Combien coûte la formation et combien de temps dure-t-elle ?",
@@ -117,11 +117,11 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "À qui s'adresse cette formation ?",
+      "question_fr": "Que contient la formation Claude Code, et combien coûte-t-elle ?",
       "question_en": "Who is this training for?",
-      "term_fr": "Public",
+      "term_fr": "Réponse courte",
       "term_en": "Audience",
-      "answer_fr": "À toute personne qui veut développer avec l'IA et en garder la maîtrise, avec ou sans formation de développeur : un parcours tout public pour mener un projet réel, de la spécification aux tests. Et aux développeurs qui passent de l'autocomplétion à l'orchestration d'agents. Le cadrage décide du parcours.",
+      "answer_fr": "Une formation Claude Code apprend à décrire ce qu'on veut, à relire ce que l'outil a écrit, à tester, à fixer les droits et la dépense. Waimia la donne sur votre projet, que vous soyez développeur ou non. Une session de {{prix.formation.f1.heures}} heures coûte {{prix.formation.f1}} € HT, une de {{prix.formation.f2.heures}} heures {{prix.formation.f2}} € HT, pour huit personnes au plus.",
       "answer_en": "Two tracks. The first: anyone who wants to learn to develop with AI, with or without a developer background, and wants to do things properly rather than let a tool in automatic mode produce what they cannot judge. The second: developers who want to move from autocomplete to agent orchestration and model use. Scoping decides the track."
     },
     {
@@ -291,7 +291,7 @@
           "AgentKit : Agent Builder, ChatKit, Evals",
           "Ensemble d'outils lancé par OpenAI en octobre 2025 : éditeur visuel de workflows (Agent Builder), interface de chat intégrable (ChatKit), évaluations (Evals).",
           "Savoir quand un éditeur visuel suffit, et quand on repasse au code.",
-          "OpenAI arrête Agent Builder et Evals le 30 novembre 2026 ; ChatKit reste disponible."
+          "OpenAI a arrêté Agent Builder et Evals le 30 novembre 2026 ; ChatKit reste disponible."
         ],
         [
           "Dots (OpenAI)",
@@ -428,7 +428,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Pourquoi plusieurs outils et pas un seul</h2>\n<p>Aucun éditeur n'a le meilleur outil pour tout, et les offres bougent : Anthropic a rendu Claude Design disponible dans toutes les conversations, OpenAI a annoncé la fin d'Agent Builder. Se former à un seul produit, c'est se former à une date. Je préfère enseigner les gestes qui restent (spécifier, découper, vérifier, borner ce que l'agent peut faire) et me servir des outils pour les pratiquer.</p>\n<p>Pas de diplôme à la clé, pas de fournisseur imposé. Pour utiliser Claude au quotidien sans développer, démarrez par la formation <a href=\"/formations/claude\">Claude et agents IA</a>. Pour le coût, la sécurité et le déploiement de Claude Code côté entreprise, lisez le guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Pour choisir entre deux plateformes, le comparatif <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform et OpenAI Platform</a> tranche. Pour construire un agent sur un cas précis, avec une voie sans code, la <a href=\"/formations/agents-ia\">formation agents IA</a> prend la suite. La prise en charge dépend de votre OPCO ; le circuit est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>.</p>",
+      "html_fr": "<h2>Pourquoi plusieurs outils et pas un seul</h2>\n<p>Aucun éditeur n'a le meilleur outil pour tout, et les offres bougent : Anthropic a rendu Claude Design disponible dans toutes les conversations, OpenAI a arrêté Agent Builder. Se former à un seul produit, c'est se former à une date. Je préfère enseigner les gestes qui restent (spécifier, découper, vérifier, borner ce que l'agent peut faire) et me servir des outils pour les pratiquer.</p>\n<p>Pas de diplôme à la clé, pas de fournisseur imposé. Pour utiliser Claude au quotidien sans développer, démarrez par la formation <a href=\"/formations/claude\">Claude et agents IA</a>. Pour le coût, la sécurité et le déploiement de Claude Code côté entreprise, lisez le guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Pour choisir entre deux plateformes, le comparatif en bas de page tranche. Pour construire un agent sur un cas précis, avec une voie sans code, la <a href=\"/formations/agents-ia\">formation agents IA</a> prend la suite.</p>\n<p>Trois lectures préparent ou prolongent les séances : <a href=\"/ressources/guides/installer-claude-code\">installer Claude Code</a> avant la première, écrire des <a href=\"/blog/claude-code-skills\">skills de Claude Code</a> une fois la méthode prise, puis le laisser travailler seul dans <a href=\"/blog/agent-de-code-ci-github-actions\">GitHub Actions</a> quand vos tests tiennent la route.</p>",
       "html_en": "<h2>Why several tools and not just one</h2>\n<p>No vendor has the best tool for everything, and the offers move: Anthropic has made Claude Design available in every conversation, and OpenAI announced the end of Agent Builder. Training on a single product is training to a date. The training teaches the gestures that last: specifying, breaking down, checking, bounding what the agent may do. The tools are there to practise them.</p>\n<p>It promises no diploma and no dependence on a vendor. For a team that does not write code, the <a href=\"/formations/claude\">Claude and AI agents</a> training remains the right starting point; for the cost, security and company-side rollout of Claude Code, see the guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code in business</a>. To choose between two platforms, see the comparison <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform and OpenAI Platform</a>. To build an agent on a precise case, with a no-code track, the <a href=\"/formations/agents-ia\">AI agents training</a> comes next. Funding depends on your OPCO; the route is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>.</p>"
     },
     {
@@ -465,7 +465,7 @@
         ],
         [
           "Formateur",
-          "Simon Beros, fondateur de Waimia. Il déploie Claude, ses skills et ses agents chez des PME, et forme sur ce qu'il utilise en mission."
+          "Simon Beros, ingénieur en systèmes IA. Il déploie Claude, ses skills et ses agents chez des PME, et forme sur ce qu'il utilise en mission."
         ],
         [
           "Organisme",
@@ -584,7 +584,7 @@
         {
           "q_fr": "Quels outils sont couverts, et lesquels ont changé récemment ?",
           "q_en": "Which tools are covered, and which changed recently?",
-          "a_fr": "Claude Code, Claude Design, Claude Platform, le Claude Agent SDK et Claude Managed Agents ; Codex et son harnais, l'OpenAI Agents SDK, l'Agents API d'OpenAI, AgentKit et les dots ; chez Mistral AI, l'Agents API et l'outil d'exécution de code. OpenAI annonce l'arrêt d'Agent Builder et d'Evals, deux éléments d'AgentKit, pour le 30 novembre 2026 : le programme est relu avant chaque session.",
+          "a_fr": "Claude Code, Claude Design, Claude Platform, le Claude Agent SDK et Claude Managed Agents ; Codex et son harnais, l'OpenAI Agents SDK, l'Agents API d'OpenAI, AgentKit et les dots ; chez Mistral AI, l'Agents API et l'outil d'exécution de code. OpenAI a arrêté Agent Builder et Evals, deux éléments d'AgentKit, le 30 novembre 2026 : le programme est relu avant chaque session.",
           "a_en": "Claude Code, Claude Design, Claude Platform, the Claude Agent SDK and Claude Managed Agents; Codex and its harness, the OpenAI Agents SDK, OpenAI's Agents API, AgentKit and dots; at Mistral AI, the Agents API and the code execution tool. As of 12 October 2026, OpenAI announces that Agent Builder and Evals, two AgentKit components, shut down on 30 November 2026: the programme is re-read before each session."
         },
         {

@@ -8,7 +8,7 @@
   "description_en": "Claude AI: what it is, where to open it, how to talk to it, what not to hand it. The complete guide to using Claude well.",
   "slug": "claude-ia",
   "publishedAt": "2026-11-11",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
@@ -27,7 +27,7 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, page tarifs de Claude, lue le 11 novembre 2026",
+      "name": "Anthropic, page tarifs de Claude, lue le 25 décembre 2026",
       "url": "https://claude.com/pricing",
       "type": "enterprise"
     },
@@ -82,6 +82,56 @@
       "name": "Centre d'aide Claude, How to use Claude in your preferred language, lu le 7 décembre 2026",
       "url": "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language",
       "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, page d'état des services et journal des incidents, lus le 25 décembre 2026",
+      "url": "https://status.claude.com",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Troubleshoot Claude error messages, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, How do usage and length limits work?, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Get started with Claude Cowork (modes Auto et Manual), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, unified Claude experience for your Team organization, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/18342806",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, What are projects?, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Turn on the new version of projects for your Team or Enterprise organization, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/18672918",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Get started with Claude Sheets, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Artifacts admin guide for Team and Enterprise plans, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Can Claude produce images?, lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/9002504",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -93,12 +143,8 @@
       "a": "Non. Claude tourne dans le navigateur et sur iOS et Android. L'application de bureau (macOS et Windows) ajoute l'accès aux dossiers et aux applications de votre ordinateur : installez-la si votre travail vit là, sinon le web suffit."
     },
     {
-      "q": "Comment utiliser Claude ?",
-      "a": "Pour un essai personnel, créez un compte gratuit sur claude.ai : rien à installer. Pour l'entreprise, prenez une offre Team : en Europe, les conditions de Free, Pro et Max excluent l'usage professionnel. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue."
-    },
-    {
       "q": "Pourquoi Claude m'annonce-t-il une limite alors que j'ai peu écrit ?",
-      "a": "Claude ne compte pas les messages. Il pèse la longueur de vos échanges, la version choisie et les fonctions lancées, sur un cycle de 5 heures qui glisse et sur la semaine. Ouvrez un fil par sujet et gardez Sonnet ou Haiku pour le courant : Opus et Fable vident la jauge plus vite."
+      "a": "Claude ne compte pas les messages. Il pèse la longueur de vos échanges, le modèle choisi et les fonctions lancées. Une limite court sur cinq heures à partir de votre premier message, une autre sur la semaine. Ouvrez un fil par sujet et gardez Sonnet ou Haiku pour le courant : Opus et Fable vident la jauge plus vite."
     },
     {
       "q": "Claude se souvient-il de ce que je lui ai dit hier ?",
@@ -106,19 +152,19 @@
     },
     {
       "q": "Claude peut-il agir sur mon ordinateur sans me demander ?",
-      "a": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Payez et signez vous-même. Pour envoyer ou supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes."
+      "a": "En partie, oui. Il ne touche que les dossiers et les outils que vous lui ouvrez, mais il travaille en mode Auto par défaut sur Pro, Max, Ultra et Team : il enchaîne les étapes sans vous interroger, sous un contrôle automatique. Passez en mode Manual dès qu'il s'agit d'envoyer ou de supprimer. Payez et signez vous-même."
     },
     {
       "q": "Quelle différence entre Claude et Claude Code ?",
       "a": "Claude est l'assistant où l'on écrit, où l'on dépose des documents et d'où sortent des fichiers. Claude Code se branche sur un projet de développement : il explore le code, le modifie et contrôle le résultat par les tests. Pour rédiger, analyser ou résumer, vous n'avez pas besoin du second."
     },
     {
-      "q": "Claude est-il français ?",
-      "a": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco, aux États-Unis. Il parle en revanche français : la version web et l'application de bureau acceptent le français dans leurs réglages, et il répond dans la langue de votre message."
+      "q": "Comment créer un agent IA avec Claude ?",
+      "a": "Commencez sans coder : décrivez une tâche complète dans Claude, relisez le résultat, puis planifiez-la. Si elle revient toujours de la même façon, écrivez-la dans un skill. Un agent qui répond à vos clients ou écrit dans vos logiciels demande un développement, des droits limités et une personne qui valide."
     },
     {
-      "q": "Qui fabrique Claude, et faut-il l'héberger en Europe ?",
-      "a": "Claude est fabriqué par Anthropic PBC. L'application range vos données aux États-Unis et n'offre pas d'option européenne. Une exigence d'hébergement européen oblige à contourner l'application, par l'API de Bedrock ou de Vertex : le guide Claude et RGPD déroule les conséquences."
+      "q": "Claude est-il français, et où vont mes données ?",
+      "a": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. L'application range vos données aux États-Unis, sans option européenne : un hébergement en Europe passe par l'API, chez Amazon Bedrock ou Google, donc par un projet technique."
     }
   ],
   "faq_en": [
@@ -171,20 +217,24 @@
       "h1_en": "Claude AI: <i class=\"acc\">the complete guide</i> to using it well",
       "definition_kicker_fr": "Avant de commencer",
       "definition_kicker_en": "Before you start",
-      "lede_fr": "Vous avez ouvert Claude IA, l'assistant d'Anthropic, posé une question, reçu une réponse correcte et sans relief. L'écart entre cette réponse et un vrai gain de temps tient à trois habitudes : le contexte donné, le fichier déposé, la relecture. On les prend dans l'ordre, après la définition.",
+      "lede_fr": "Vous avez ouvert Claude IA, l'assistant d'Anthropic, posé une question, reçu une réponse correcte et sans relief. L'écart entre cette réponse et un vrai gain de temps tient à trois habitudes : le contexte donné, le fichier déposé, la relecture. Je les prends dans l'ordre, après la définition.",
       "lede_en": "You opened Claude, asked a question and got an answer that was correct and flat. The gap between that answer and real time saved comes down to three habits: the context you give, the file you drop in, the review. We take them in order, after the definition.",
       "badges": [
         {
           "label_fr": "Où l'ouvrir, comment lui parler",
-          "label_en": "Where to open it, how to talk to it"
+          "label_en": "Où l'ouvrir, comment lui parler"
         },
         {
-          "label_fr": "Ce qu'il ne faut pas lui confier",
-          "label_en": "What not to hand it"
+          "label_fr": "Claude en panne : que vérifier",
+          "label_en": "Claude en panne : que vérifier"
         },
         {
-          "label_fr": "Un guide détaillé par sujet",
-          "label_en": "A detailed guide per topic"
+          "label_fr": "Nouveaux projets et Sheets sur Team",
+          "label_en": "Nouveaux projets et Sheets sur Team"
+        },
+        {
+          "label_fr": "Mon avis, et ce que je ne lui confie pas",
+          "label_en": "Mon avis, et ce que je ne lui confie pas"
         }
       ],
       "cta_primary": {
@@ -205,11 +255,11 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "11 novembre 2026",
-      "updatedDate": "23 décembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -218,14 +268,14 @@
       "question_en": "What is Claude AI?",
       "term_fr": "Claude IA",
       "term_en": "Claude AI",
-      "answer_fr": "Claude IA désigne Claude, l'assistant d'intelligence artificielle d'Anthropic. Vous lui écrivez, ou vous lui parlez à voix haute : il lit vos documents, rédige, analyse, produit des fichiers et, selon l'outil, agit sur votre ordinateur ou dans votre code. Il s'ouvre dans le navigateur, sur téléphone et sur ordinateur, avec une offre gratuite pour l'essayer.",
+      "answer_fr": "Claude est l'assistant d'intelligence artificielle d'Anthropic. Il lit vos documents, écrit, calcule, code et prépare des fichiers, dans le navigateur, sur ordinateur ou sur téléphone. Il existe en version gratuite et en offres payantes. Au travail, prenez un compte Team : sauf réglage contraire, vos échanges n'y servent pas à entraîner les modèles.",
       "answer_en": "Claude AI means Claude, the artificial intelligence assistant made by Anthropic. You write to it, or talk to it aloud: it reads your documents, drafts, analyses, produces files and, depending on the tool, acts on your computer or in your code. It opens in the browser, on your phone and on your computer, with a free plan to try it."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"definition\">Ce que Claude vous rend : un document, un tableur, une présentation</h2>\n<p>Anthropic Claude, c'est l'assistant que fabrique Anthropic PBC. Sur sa <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">page produit</a>, Anthropic le décrit comme un assistant de travail qu'on charge de tâches en plusieurs étapes.</p>\n<p>Vous décrivez le résultat voulu et vous pointez les fichiers et les outils à utiliser ; Claude rend un document, un tableur ou une présentation que vous modifiez ensuite. Un moteur de recherche vous renvoie des pages. Claude vous renvoie du travail fait, à relire.</p>\n<p>Côté entreprise, ma position tient en une ligne : un assistant se déploie à partir d'une tâche, pas d'un abonnement. Comptes, règles d'usage, plan sur 90 jours : la méthode d'entreprise vit dans le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>. Ici, on reste du côté de l'utilisateur.</p>",
+      "html_fr": "<h2 id=\"definition\">Ce que Claude vous rend : un document, un tableur, une présentation</h2>\n<p>Anthropic Claude, c'est l'assistant que fabrique Anthropic PBC. Sur sa <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">page produit</a>, Anthropic le décrit comme un assistant de travail qu'on charge de tâches en plusieurs étapes.</p>\n<p>Vous décrivez le résultat voulu et vous pointez les fichiers et les outils à utiliser ; Claude rend un document, un tableur ou une présentation que vous modifiez ensuite. Un moteur de recherche vous renvoie des pages. Claude vous renvoie du travail fait, à relire.</p>\n<p>Côté entreprise, ma position tient en une ligne : un assistant se déploie à partir d'une tâche. L'abonnement vient après. Comptes, règles d'usage, plan sur 90 jours : la méthode d'entreprise vit dans le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>. Ici, je reste du côté de l'utilisateur.</p>",
       "html_en": "<h2 id=\"definition\">What Claude hands back: a document, a spreadsheet, a presentation</h2>\n<p>Anthropic Claude is the assistant made by Anthropic PBC. On its <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">product page</a>, Anthropic describes it as a work assistant you can task with multi-step jobs.</p>\n<p>You describe the result you want and point to the files and tools to use; Claude returns a document, a spreadsheet or a presentation that you then edit. A search engine returns pages. Claude returns finished work, to be reviewed.</p>\n<p>For a business, my position fits on one line: an assistant is rolled out from a task, not from a subscription. Accounts, usage rules, 90-day plan: the business method lives in the <a href=\"/ressources/guides/claude-pme\">guide to Claude for SMBs</a>. Here, we stay on the user's side.</p>"
     },
     {
@@ -286,7 +336,7 @@
         [
           "Claude Tag",
           "Claude dans Slack : on le mentionne, il traite la demande",
-          "En bêta sur Team et Enterprise"
+          "Sur Team et Enterprise"
         ]
       ],
       "rows_en": [
@@ -336,7 +386,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<p>Deux de ces portes méritent une phrase de plus. <a href=\"/ressources/guides/claude-cowork\">Cowork</a>, qui menait les tâches longues sur vos fichiers, n'existe plus comme mode à part depuis la fusion du 16 septembre 2026. <a href=\"/ressources/guides/claude-duet\">Duet</a> n'est pas encore ouvert à tout le monde, et je n'organise rien autour d'un outil sur liste d'attente.</p>\n<h2>Comment utiliser Claude ?</h2>\n<p>Ouvrez claude.ai dans un navigateur, créez un compte avec une adresse e-mail, puis écrivez à Claude comme à un collègue : ce que vous voulez, pour qui, sous quelle forme. Joignez le document utile à la tâche. Les applications de bureau et mobiles sont facultatives, et il faut avoir 18 ans.</p>",
+      "html_fr": "<p>Deux de ces portes méritent une phrase de plus. Cowork, qui menait les tâches longues sur vos fichiers, s'est fondu dans Claude à l'automne 2026. Sur l'offre Team, la bascule s'est faite d'office le 1er décembre, sauf refus du propriétaire du compte. Duet ne marche pas avec un abonnement payé depuis la France, et je n'organise rien autour d'un outil sur liste d'attente.</p>\n<h2>Comment utiliser Claude ?</h2>\n<p>Ouvrez claude.ai dans un navigateur, créez un compte avec une adresse e-mail, puis écrivez à Claude comme à un collègue : ce que vous voulez, pour qui, sous quelle forme. Joignez le document utile à la tâche. Les applications de bureau et mobiles sont facultatives, et il faut avoir 18 ans.</p>",
       "html_en": "<p>Two of these doors deserve one more sentence. <a href=\"/ressources/guides/claude-cowork\">Cowork</a>, which ran long tasks on your files, has not been a separate mode since the merger of 16 September 2026. <a href=\"/ressources/guides/claude-duet\">Duet</a> is not open to everyone yet, and I do not organise anything around a tool on a waitlist.</p>\n<h2>How do you use Claude?</h2>\n<p>Open claude.ai in a browser, create an account with an email address, then write to Claude as you would to a colleague: what you want, for whom, in what form. Attach the document the task needs. The desktop and mobile apps are optional, and you must be 18 or older.</p>"
     },
     {
@@ -352,7 +402,7 @@
         {
           "title_fr": "Ouvrez le compte gratuit",
           "title_en": "Open the free account",
-          "body_fr": "Rendez-vous sur claude.ai et inscrivez-vous avec une adresse e-mail. Free suffit pour cet essai personnel : Sonnet et Haiku y sont accessibles, dans la limite d'un usage mesuré par tranches de 5 heures. En Europe, ses conditions excluent l'usage professionnel : pour l'entreprise, faites le même essai sur une offre Team.",
+          "body_fr": "Rendez-vous sur claude.ai et inscrivez-vous avec une adresse e-mail. Free suffit pour cet essai personnel : Sonnet et Haiku y sont accessibles, avec une limite par tranche de cinq heures et par semaine. En Europe, ses conditions excluent l'usage professionnel : pour l'entreprise, faites le même essai sur une offre Team.",
           "body_en": "Go to claude.ai and sign up with an email address. Free is enough for this personal trial: Sonnet and Haiku are available, within usage measured in 5-hour slices. In Europe, its terms exclude business use: for the company, run the same trial on a Team plan."
         },
         {
@@ -428,22 +478,36 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<p>Pour une consigne longue qui mêle instructions, documents et exemples, Anthropic conseille d'enfermer chaque bloc dans sa propre balise, par exemple <code>&lt;instructions&gt;</code>, <code>&lt;context&gt;</code> et <code>&lt;input&gt;</code>. Claude ne confond alors plus la consigne et le texte à traiter. Les gabarits par métier sont dans <a href=\"/ressources/guides/prompt-engineering-pme\">le guide du prompt engineering en PME</a>.</p>\n<h2 id=\"memoire-projets\">Projets, mémoire, instructions : ne plus répéter le même contexte</h2>\n<p>Un projet garde ensemble le contexte, les instructions et les fichiers d'un sujet. La mémoire retient le contexte de vos conversations passées. Les instructions personnelles s'appliquent à toutes. Je range un projet par client ou par dossier, jamais un projet « divers » : un tiroir fourre-tout noie le contexte utile.</p>\n<p>Quand la même consigne revient à l'identique chaque semaine, elle devient un <a href=\"/ressources/guides/claude-skills\">skill</a>. Quand Claude doit lire un outil de l'entreprise, on passe par un connecteur ; le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a> explique le protocole qui les relie. Notre <a href=\"/formations/claude\">formation Claude</a> fait prendre ces habitudes à toute une équipe.</p>",
+      "html_fr": "<p>Pour une consigne longue qui mêle instructions, documents et exemples, Anthropic conseille d'enfermer chaque bloc dans sa propre balise, par exemple <code>&lt;instructions&gt;</code>, <code>&lt;context&gt;</code> et <code>&lt;input&gt;</code>. Claude ne confond alors plus la consigne et le texte à traiter. Les gabarits par métier sont dans <a href=\"/ressources/guides/prompt-engineering-pme\">le guide du prompt engineering en PME</a>.</p>\n<h2 id=\"memoire-projets\">Projets, mémoire, instructions : ne plus répéter le même contexte</h2>\n<p>Un projet garde ensemble le contexte, les instructions et les fichiers d'un sujet. La mémoire retient le contexte de vos conversations passées. Les instructions personnelles s'appliquent à toutes. Je range un projet par client ou par dossier, jamais un projet « divers » : un tiroir fourre-tout noie le contexte utile.</p>\n<p>Quand la même consigne revient à l'identique chaque semaine, elle devient un <a href=\"/ressources/guides/claude-skills\">skill</a>. Quand Claude doit lire un outil de l'entreprise, on passe par un connecteur ; le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a> explique le protocole qui les relie.</p>",
       "html_en": "<p>For a long prompt that mixes instructions, documents and examples, Anthropic advises putting each block in its own tag, for example <code>&lt;instructions&gt;</code>, <code>&lt;context&gt;</code> and <code>&lt;input&gt;</code>. Claude then stops confusing the instruction with the text to process. Templates by job are in <a href=\"/ressources/guides/prompt-engineering-pme\">the guide to prompt engineering for SMBs</a>.</p>\n<h2 id=\"memoire-projets\">Projects, memory, instructions: stop repeating the same context</h2>\n<p>A project keeps a topic's context, instructions and files together. Memory retains the context of your past conversations. Personal instructions apply to all of them. I set up one project per client or per file, never a catch-all \"misc\" project: a junk drawer drowns the useful context.</p>\n<p>When the same prompt comes back unchanged every week, it becomes a <a href=\"/ressources/guides/claude-skills\">skill</a>. When Claude has to read a company tool, you go through a connector; the <a href=\"/ressources/guides/mcp-claude\">MCP guide</a> explains the protocol that links them. Our <a href=\"/formations/claude\">Claude training</a> gets a whole team into these habits.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"nouveautes-team\">Nouveaux projets, Claude Sheets : ce qui s'est activé sur Team en décembre 2026</h2>\n<p>Votre équipe est sur l'offre Team ? Deux nouveautés s'y sont allumées d'office en décembre 2026. Le propriétaire du compte peut couper l'une et l'autre.</p>\n<h3>Le nouveau projet travaille seul, mais ne se partage pas</h3>\n<p>Un projet était un dossier de conversations. Le nouveau, encore en bêta, est une seule conversation où vous déposez le travail. Claude le découpe en fils qui avancent en parallèle, même ordinateur fermé. Il rend service à une personne qui revient souvent sur le même lot de contrats ou de réclamations.</p>\n<p>Pour une équipe, il a des limites. Chaque nouveau projet reste privé, il manque encore dans les exports de données de l'entreprise, et il use le forfait plus vite. Vos anciens projets n'ont pas bougé et se partagent toujours : laissez-y la grille de prix, les devis types et la charte.</p>\n<p>Je couperais « Project coordinator » dans Organization settings, Projects, le temps d'écrire ce qu'un fil a le droit de faire avec votre messagerie ou votre CRM, le logiciel qui suit vos clients. Prévenez d'abord ceux qui s'en servent : leurs nouveaux projets passeront en lecture seule, et leurs tâches planifiées s'arrêteront.</p>\n<h3>Claude Sheets pour un fichier léger, Excel pour le classeur métier</h3>\n<p>Claude Sheets est le tableur de Claude, sorti de bêta le 17 décembre 2026 sur toutes les offres, gratuite comprise. Demandez un suivi de recrutement ou le budget d'un chantier : Claude écrit les formules dans les cellules et entoure ce qu'il modifie, donc vous vérifiez d'où vient chaque total. Il ne lit ni macros, ni VBA, ni Power Query. La feuille ressort en .xlsx ou en CSV.</p>\n<p>Le point à surveiller est le partage. Sur Team, un lien reste dans l'entreprise tant qu'un propriétaire n'active pas « External sharing » dans Organization settings, Artifacts. Depuis un compte individuel, toute personne connectée à Claude ouvre la feuille avec le lien. Whiteboards, le tableau blanc, et Claude Data, les tableaux de bord branchés sur un CRM ou un entrepôt de données, se règlent au même endroit.</p>\n<p>Sur Enterprise, Sheets et Whiteboards s'allument le 6 janvier 2027 dans la plupart des organisations, sauf si un propriétaire choisit « Keep disabled » avant.</p>",
+      "html_en": "<h2 id=\"nouveautes-team\">Nouveaux projets, Claude Sheets : ce qui s'est activé sur Team en décembre 2026</h2>\n<p>Votre équipe est sur l'offre Team ? Deux nouveautés s'y sont allumées d'office en décembre 2026. Le propriétaire du compte peut couper l'une et l'autre.</p>\n<h3>Le nouveau projet travaille seul, mais ne se partage pas</h3>\n<p>Un projet était un dossier de conversations. Le nouveau, encore en bêta, est une seule conversation où vous déposez le travail. Claude le découpe en fils qui avancent en parallèle, même ordinateur fermé. Il rend service à une personne qui revient souvent sur le même lot de contrats ou de réclamations.</p>\n<p>Pour une équipe, il a des limites. Chaque nouveau projet reste privé, il manque encore dans les exports de données de l'entreprise, et il use le forfait plus vite. Vos anciens projets n'ont pas bougé et se partagent toujours : laissez-y la grille de prix, les devis types et la charte.</p>\n<p>Je couperais « Project coordinator » dans Organization settings, Projects, le temps d'écrire ce qu'un fil a le droit de faire avec votre messagerie ou votre CRM, le logiciel qui suit vos clients. Prévenez d'abord ceux qui s'en servent : leurs nouveaux projets passeront en lecture seule, et leurs tâches planifiées s'arrêteront.</p>\n<h3>Claude Sheets pour un fichier léger, Excel pour le classeur métier</h3>\n<p>Claude Sheets est le tableur de Claude, sorti de bêta le 17 décembre 2026 sur toutes les offres, gratuite comprise. Demandez un suivi de recrutement ou le budget d'un chantier : Claude écrit les formules dans les cellules et entoure ce qu'il modifie, donc vous vérifiez d'où vient chaque total. Il ne lit ni macros, ni VBA, ni Power Query. La feuille ressort en .xlsx ou en CSV.</p>\n<p>Le point à surveiller est le partage. Sur Team, un lien reste dans l'entreprise tant qu'un propriétaire n'active pas « External sharing » dans Organization settings, Artifacts. Depuis un compte individuel, toute personne connectée à Claude ouvre la feuille avec le lien. Whiteboards, le tableau blanc, et Claude Data, les tableaux de bord branchés sur un CRM ou un entrepôt de données, se règlent au même endroit.</p>\n<p>Sur Enterprise, Sheets et Whiteboards s'allument le 6 janvier 2027 dans la plupart des organisations, sauf si un propriétaire choisit « Keep disabled » avant.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable : lire les noms de la liste déroulante</h2>\n<p>Quatre noms, quatre allures. Haiku file le plus vite, Sonnet abat le travail courant, Opus encaisse les dossiers longs et touffus, Fable est gardé pour les cas les plus durs. Au catalogue : Haiku 5.5, Sonnet 5.6, Opus 5.6 et Fable 5.2. Mythos 5.2 reste hors de portée d'une PME, réservé à des organisations vérifiées.</p>\n<p>Quelle version pour quelle tâche, et à quel tarif par l'API : une page entière y est consacrée, <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide des versions de Claude</a>.</p>",
+      "html_fr": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable : lire les noms de la liste déroulante</h2>\n<p>Quatre noms, quatre allures. Haiku file le plus vite, Sonnet abat le travail courant, Opus encaisse les dossiers longs et touffus, Fable est gardé pour les cas les plus durs. Au catalogue : Haiku 5.5, Sonnet 5.6, Opus 5.6 et Fable 5.2. Mythos 5.2 reste hors de portée d'une PME, réservé à des organisations vérifiées.</p>\n<p>Ces numéros changent vite : Opus en est à sa sixième version de l'année 2026. Quand un article en cite un que vous ne trouvez plus dans la liste, regardez le <a href=\"/ressources/outils/calendrier-sorties-claude\">calendrier des sorties de Claude</a>.</p>",
       "html_en": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable: reading the names in the drop-down list</h2>\n<p>Four names, four paces. Haiku runs fastest, Sonnet gets the everyday work done, Opus handles long, tangled files, Fable is kept for the hardest cases. In the catalogue: Haiku 5.5, Sonnet 5.6, Opus 5.6 and Fable 5.2. Mythos 5.2 is out of reach for an SMB, reserved for vetted organisations.</p>\n<p>Which version for which task, and at what API rate: a whole page covers it, <a href=\"/ressources/guides/quel-modele-claude-choisir\">the guide to Claude versions</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"du-gratuit-a-l-equipe\">Du compte gratuit à l'abonnement d'équipe : où poser la limite</h2>\n<p>Free sert à juger. Pro, première marche payante, coûte 20 $ par mois et ajoute Claude Code ; Max et Ultra visent celui qui y passe ses journées. Tous trois sont des comptes individuels, et leurs conditions européennes excluent l'usage professionnel. Pour des documents de l'entreprise, la bonne marche s'appelle Team, dès deux personnes, et Enterprise commence quand il faut tracer les accès.</p>\n<p>Pour la grille complète, le quota partagé et le coût par siège, lisez <a href=\"/ressources/guides/claude-fonctionnalites-pme\">le guide des offres et des prix de Claude</a>. Deux cas ont leur page : <a href=\"/ressources/guides/claude-gratuit\">ce que l'offre gratuite permet</a> et <a href=\"/ressources/guides/claude-pme\">Claude dans une très petite structure</a>.</p>",
+      "html_fr": "<h2 id=\"du-gratuit-a-l-equipe\">Du compte gratuit à l'abonnement d'équipe : où poser la limite</h2>\n<p>Free sert à juger. Pro, première marche payante, coûte 20 $ par mois et ajoute Claude Code ; Max et Ultra visent celui qui y passe ses journées. Tous trois sont des comptes individuels, et leurs conditions européennes excluent l'usage professionnel. Pour des documents de l'entreprise, la bonne marche s'appelle Team, dès deux personnes, et Enterprise commence quand il faut tracer les accès.</p>\n<p>Pour la grille complète, le quota partagé et le coût par siège, lisez <a href=\"/ressources/guides/claude-fonctionnalites-pme\">le guide des offres et des prix de Claude</a>.</p>",
       "html_en": "<h2 id=\"du-gratuit-a-l-equipe\">From the free account to the team plan: where to draw the line</h2>\n<p>Free is for judging. Pro, the first paid step, costs $20 a month and adds Claude Code; Max and Ultra aim at people who live in it. All three are individual accounts, and their European terms exclude business use. For company documents, the right step is called Team, from two people, and Enterprise starts when access has to be traced.</p>\n<p>For the full grid, the shared quota and the cost per seat, read the <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide to Claude plans and pricing</a>. Two cases have their own page: <a href=\"/ressources/guides/claude-gratuit\">what the free plan allows</a> and <a href=\"/ressources/guides/claude-pme\">Claude in a very small business</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"claude-en-panne\">Claude en panne : que vérifier, et que faire en attendant ?</h2>\n<p>Ouvrez <a href=\"https://status.claude.com/\" target=\"_blank\" rel=\"noopener noreferrer\">status.claude.com</a>, la page d'état d'Anthropic. Elle suit à part claude.ai, Claude Code, Cowork et l'API, la porte par laquelle un logiciel appelle Claude. Un incident y nomme votre outil ? Claude est en panne : attendez, ou travaillez autrement. Tout est au vert ? Lisez le message affiché, il dit souvent ce qui bloque.</p>\n<table>\n<thead><tr><th>Ce que vous voyez</th><th>Ce que c'est</th><th>Ce que vous faites</th></tr></thead>\n<tbody>\n<tr><td>Un incident en cours sur status.claude.com</td><td>Une panne : service coupé ou très dégradé pour presque tout le monde</td><td>Lire quels outils et quels modèles sont nommés ; si un seul modèle est touché, en choisir un autre</td></tr>\n<tr><td>« Due to unexpected capacity constraints… »</td><td>Trop de demandes au même moment ; pour Anthropic ce n'est pas une panne, sa page d'état ne le montre pas</td><td>Réessayer dans quelques minutes</td></tr>\n<tr><td>« 5-hour limit reached » ou « You've reached your weekly limit »</td><td>La limite de votre abonnement ; sur certains comptes Team, il en existe une pour toute l'équipe</td><td>Attendre l'heure indiquée, ou activer les crédits d'usage d'une offre payante</td></tr>\n<tr><td>Une erreur à la connexion</td><td>Souvent le navigateur ou le réseau</td><td>Couper le VPN et les extensions, vider le cache et les cookies</td></tr>\n</tbody></table>\n<h3>Combien de temps dure une panne de Claude ?</h3>\n<p>Anthropic ne promet aucun délai. Du 1er au 24 décembre 2026, sa page d'état compte trois incidents où Claude renvoyait des erreurs : 53 minutes sur claude.ai, l'API, Claude Code et Cowork le 7, puis 22 et 19 minutes sur Fable et Mythos, ses modèles les plus puissants, le 11 et le 18.</p>\n<p>La page prend parfois du retard. Le 18, l'incident n'y est apparu qu'au moment où il se terminait. Si un collègue a la même erreur que vous, rechargez-la un peu plus tard, ou abonnez-vous à ses alertes par e-mail, Slack ou Teams.</p>\n<h3>Et si un devis ou une relance en dépend ?</h3>\n<p>Écrivez une page avant la prochaine panne : les trois ou quatre tâches qui ne peuvent pas attendre, leur version à la main, et vos consignes recopiées ailleurs que dans Claude. Un logiciel qui appelle Claude, lui, doit mettre la demande de côté, réessayer, puis prévenir quelqu'un ; sinon la tâche ratée disparaît sans bruit. C'est un des points que règle une <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>",
+      "html_en": "<h2 id=\"claude-en-panne\">Claude en panne : que vérifier, et que faire en attendant ?</h2>\n<p>Ouvrez <a href=\"https://status.claude.com/\" target=\"_blank\" rel=\"noopener noreferrer\">status.claude.com</a>, la page d'état d'Anthropic. Elle suit à part claude.ai, Claude Code, Cowork et l'API, la porte par laquelle un logiciel appelle Claude. Un incident y nomme votre outil ? Claude est en panne : attendez, ou travaillez autrement. Tout est au vert ? Lisez le message affiché, il dit souvent ce qui bloque.</p>\n<table>\n<thead><tr><th>Ce que vous voyez</th><th>Ce que c'est</th><th>Ce que vous faites</th></tr></thead>\n<tbody>\n<tr><td>Un incident en cours sur status.claude.com</td><td>Une panne : service coupé ou très dégradé pour presque tout le monde</td><td>Lire quels outils et quels modèles sont nommés ; si un seul modèle est touché, en choisir un autre</td></tr>\n<tr><td>« Due to unexpected capacity constraints… »</td><td>Trop de demandes au même moment ; pour Anthropic ce n'est pas une panne, sa page d'état ne le montre pas</td><td>Réessayer dans quelques minutes</td></tr>\n<tr><td>« 5-hour limit reached » ou « You've reached your weekly limit »</td><td>La limite de votre abonnement ; sur certains comptes Team, il en existe une pour toute l'équipe</td><td>Attendre l'heure indiquée, ou activer les crédits d'usage d'une offre payante</td></tr>\n<tr><td>Une erreur à la connexion</td><td>Souvent le navigateur ou le réseau</td><td>Couper le VPN et les extensions, vider le cache et les cookies</td></tr>\n</tbody></table>\n<h3>Combien de temps dure une panne de Claude ?</h3>\n<p>Anthropic ne promet aucun délai. Du 1er au 24 décembre 2026, sa page d'état compte trois incidents où Claude renvoyait des erreurs : 53 minutes sur claude.ai, l'API, Claude Code et Cowork le 7, puis 22 et 19 minutes sur Fable et Mythos, ses modèles les plus puissants, le 11 et le 18.</p>\n<p>La page prend parfois du retard. Le 18, l'incident n'y est apparu qu'au moment où il se terminait. Si un collègue a la même erreur que vous, rechargez-la un peu plus tard, ou abonnez-vous à ses alertes par e-mail, Slack ou Teams.</p>\n<h3>Et si un devis ou une relance en dépend ?</h3>\n<p>Écrivez une page avant la prochaine panne : les trois ou quatre tâches qui ne peuvent pas attendre, leur version à la main, et vos consignes recopiées ailleurs que dans Claude. Un logiciel qui appelle Claude, lui, doit mettre la demande de côté, réessayer, puis prévenir quelqu'un ; sinon la tâche ratée disparaît sans bruit. C'est un des points que règle une <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>"
     },
     {
       "type": "decision-list",
@@ -479,235 +543,28 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"vos-conversations\">Free, Pro, Team : qui décide de l'entraînement sur vos échanges</h2>\n<p>Sur un abonnement individuel (Free, Pro, Max), le réglage vous revient : vos échanges peuvent ou non alimenter l'entraînement des modèles. Sur Team, Enterprise et l'API, il est éteint d'origine. Ce réglage seul justifie de ne pas mélanger documents personnels et documents clients dans le même compte.</p>\n<p>Avant de coller le moindre document client, je regarde dans quel compte je suis. Le cadre RGPD est dans le <a href=\"/ressources/guides/claude-rgpd-pme\">guide Claude et RGPD</a>, les huit risques et leurs réglages dans l'article <a href=\"/blog/risques-claude-pme\">risques de Claude en PME</a>.</p>",
+      "html_fr": "<h2 id=\"vos-conversations\">Free, Pro, Team : qui décide de l'entraînement sur vos échanges</h2>\n<p>Sur un abonnement individuel (Free, Pro, Max), le réglage vous revient : vos échanges peuvent ou non alimenter l'entraînement des modèles. Sur Team, Enterprise et l'API, il est éteint d'origine. Ce réglage seul justifie de ne pas mélanger documents personnels et documents clients dans le même compte.</p>\n<p>Avant de coller le moindre document client, je regarde dans quel compte je suis. Données personnelles comprises, huit risques se règlent un par un : ils sont dans l'article <a href=\"/blog/risques-claude-pme\">risques de Claude en PME</a>.</p>",
       "html_en": "<h2 id=\"vos-conversations\">Free, Pro, Team: who decides on training with your exchanges</h2>\n<p>On an individual plan (Free, Pro, Max), the setting is yours: your exchanges may or may not feed model training. On Team, Enterprise and the API, it is off from the start. That setting alone is reason enough not to mix personal and customer documents in one account.</p>\n<p>Before pasting any customer document, I check which account I am in. The GDPR framework is in the <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR guide</a>, the eight risks and their settings in the article <a href=\"/blog/risques-claude-pme\">risks of Claude in an SMB</a>.</p>"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
+      "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"autres-assistants\">Claude face aux autres assistants</h2>\n<p>Je ne prétends pas que Claude gagne partout. Le détail, avec les tarifs d'équipe et les règles de données, se lit dans <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">le comparatif Claude et ChatGPT</a> ; celui qui l'oppose à un éditeur européen se lit dans <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">le comparatif avec Mistral</a>.</p>",
-      "html_en": "<h2 id=\"autres-assistants\">Claude next to the other assistants</h2>\n<p>I do not claim Claude wins everywhere. The detail, with team pricing and data rules, is in <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">the Claude and ChatGPT comparison</a>; the one that pits it against a European publisher is in <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">the Mistral comparison</a>.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2 id=\"formation-claude-programme\">Formation Claude : objectifs et programme, niveau par niveau</h2>\n<p>Ce que les participants de la <a href=\"/formations/claude\">formation Claude de Waimia</a> savent faire à l'issue de chaque niveau, puis le programme de la session.</p>\n<h3 id=\"formation-claude-niveau-1\">Niveau 1 : utiliser Claude</h3>\n<p><strong>Niveau 1 : à l'issue, vous savez utiliser Claude</strong></p>\n<ul>\n<li>Rédiger une consigne qui produit un résultat utilisable du premier coup.</li>\n<li>Organiser votre travail dans des projets, avec les bons documents de référence.</li>\n<li>Faire produire et corriger un document, un tableau ou une synthèse à partir de vos fichiers.</li>\n<li>Choisir entre une réponse directe et une recherche web selon la question, et lire les sources citées.</li>\n<li>Reconnaître une réponse inventée et la vérifier avant de vous en servir.</li>\n<li>Dire quelles données ne pas partager, et pourquoi.</li>\n</ul>\n<p><strong>Programme du niveau 1 : utiliser l'application Claude</strong></p>\n<ol>\n<li><strong>Ce qu'un modèle fait bien, et mal</strong> : forces, limites, réponses inventées, données : les bases pour ne pas se faire piéger.</li>\n<li><strong>Écrire une consigne</strong> : contexte, exemple, format attendu, puis corriger en deux ou trois échanges. Chaque participant travaille sur une de ses tâches.</li>\n<li><strong>Projets et documents de référence</strong> : un projet par sujet, avec ses consignes et ses fichiers, pour ne pas tout réexpliquer à chaque conversation.</li>\n<li><strong>Fichiers et artefacts</strong> : analyser un document ou un tableau, produire un livrable (note, tableau, présentation) et le reprendre. On s'appuie sur Claude Docs, Claude Slides et Claude Design.</li>\n<li><strong>Recherche web</strong> : quand s'en servir, comment lire les sources citées, ce qu'il reste à vérifier soi-même.</li>\n<li><strong>Règles d'usage</strong> : données interdites, relecture obligatoire, ce qui ne se délègue pas : une fiche d'une page pour l'équipe.</li>\n</ol>\n<p>Au niveau 1, on apprend à demander. Au niveau 2, on apprend à déléguer.</p>\n<h3 id=\"formation-claude-niveau-2\">Niveau 2 : brancher Claude à vos outils</h3>\n<p><strong>Niveau 2 : à l'issue, vous savez étendre Claude</strong></p>\n<ul>\n<li>Brancher Claude aux outils de l'entreprise par des connecteurs, et dire ce que chaque connecteur expose.</li>\n<li>Écrire une compétence (skill) pour qu'une tâche récurrente soit refaite de la même façon.</li>\n<li>Installer un plugin et juger s'il est utile à l'équipe.</li>\n<li>Confier une tâche en plusieurs étapes à Claude et relire le résultat avec méthode.</li>\n<li>Planifier une tâche récurrente et contrôler ce qu'elle produit.</li>\n<li>Rédiger les règles d'usage de l'équipe, base de votre charte IA.</li>\n</ul>\n<p><strong>Programme du niveau 2 : brancher Claude à vos outils et diffuser vos consignes</strong></p>\n<ol>\n<li><strong>Connecteurs</strong> : connecteurs prêts à l'emploi et connecteurs personnalisés : ce qu'ils permettent, ce qu'ils exposent, qui les active.</li>\n<li><strong>Compétences (skills)</strong> : décrire une façon de faire une fois, pour que Claude la reprenne. Chaque participant écrit une compétence sur une tâche réelle.</li>\n<li><strong>Plugins</strong> : ce qu'un plugin regroupe (skills, connecteurs, sous-agents), comment en installer un depuis une marketplace, comment décider s'il a sa place dans l'équipe.</li>\n<li><strong>Confier une tâche complète</strong> : avec Cowork, on travaille les dossiers autorisés, le mode d'autonomie, les validations et les tâches planifiées, sur l'interface de vos équipes le jour de la session.</li>\n<li><strong>Travailler à plusieurs</strong> : projets partagés, bibliothèque commune de consignes et de compétences, qui maintient quoi.</li>\n<li><strong>Règles d'usage et charte</strong> : données interdites, qui valide quoi, RGPD et AI Act : la base de votre charte IA.</li>\n</ol>\n<p>Ce qui compte, c'est de garder un code que l'équipe comprend encore, pas de gagner du temps sur une démonstration.</p>\n<h3 id=\"formation-claude-niveau-3\">Niveau 3 : développer des systèmes IA</h3>\n<p><strong>Niveau 3 : à l'issue, vous savez construire un système IA avec Claude</strong></p>\n<ul>\n<li>Écrire le cadrage d'un agent : périmètre, outils accessibles, actions soumises à une validation humaine.</li>\n<li>Parcours plateforme : appeler l'API Messages et obtenir une réponse au format attendu par votre code.</li>\n<li>Parcours plateforme : donner des outils au modèle (tool use) et gérer la boucle d'appels.</li>\n<li>Parcours application et CLI : utiliser Claude Code sur un dépôt réel, lui donner le contexte du projet et relire ce qu'il modifie.</li>\n<li>Parcours application et CLI : étendre Claude Code (compétences, hooks, serveurs MCP, sous-agents) et le lancer dans un script.</li>\n<li>Construire un jeu de cas de test et mesurer la qualité avant et après un changement.</li>\n<li>Lister ce qui manque à votre prototype avant une mise en production.</li>\n</ul>\n<p><strong>Programme du niveau 3 : deux parcours, un tronc commun</strong></p>\n<ol>\n<li><strong>Cadrer un agent</strong> (Tronc commun) : périmètre, outils accessibles, validation humaine, critères de qualité. On écrit le cadrage du prototype avant de coder.</li>\n<li><strong>Premiers appels à l'API</strong> (Parcours plateforme) : API Messages, console développeur, clés, choix du modèle, coût d'un appel.</li>\n<li><strong>Outils et boucle d'agent</strong> (Parcours plateforme) : définir un outil, traiter les appels d'outils, brancher un serveur MCP. Le modèle décide des étapes, votre code garde la main.</li>\n<li><strong>Claude Code sur votre dépôt</strong> (Parcours application et CLI) : le contexte du projet (CLAUDE.md), le découpage d'une demande, les permissions, la relecture des modifications.</li>\n<li><strong>Étendre et automatiser Claude Code</strong> (Parcours application et CLI) : compétences, hooks, serveurs MCP, sous-agents. Lancer Claude Code sans interface dans un script ou en intégration continue.</li>\n<li><strong>Cadres d'exécution (harness)</strong> (Tronc commun) : ce qu'un cadre d'exécution prend en charge : boucle, outils, permissions, contexte. Agent SDK, Managed Agents, ou sa propre boucle : comment choisir.</li>\n<li><strong>Tester et mesurer</strong> (Tronc commun) : un jeu de cas réels, des critères écrits, une mesure avant et après chaque changement de consigne ou de modèle.</li>\n<li><strong>Avant la production</strong> (Tronc commun) : validation humaine, journalisation, coûts, RGPD et AI Act. Ce qui relève encore de la formation, et ce qui relève d'une mission.</li>\n</ol>",
-      "html_en": "<h2 id=\"formation-claude-programme\">Claude training: objectives and programme, level by level</h2>\n<p>What participants in <a href=\"/formations/claude\">Waimia's Claude training</a> can do at the end of each level, then the session programme.</p>\n<h3 id=\"formation-claude-niveau-1\">Level 1: use Claude</h3>\n<p><strong>Level 1: by the end, you can use Claude</strong></p>\n<ul>\n<li>Write an instruction that yields a usable result first time.</li>\n<li>Organise your work in projects, with the right reference documents.</li>\n<li>Have Claude produce and correct a document, a table or a summary from your files.</li>\n<li>Choose between a direct answer and a web search depending on the question, and read the cited sources.</li>\n<li>Recognise a made-up answer and check it before using it.</li>\n<li>Say which data not to share, and why.</li>\n</ul>\n<p><strong>Level 1 programme: using the Claude app</strong></p>\n<ol>\n<li><strong>What a model does well, and badly</strong>: strengths, limits, made-up answers, data: the basics to avoid being caught out.</li>\n<li><strong>Writing an instruction</strong>: context, example, expected format, then correcting in two or three turns. Each participant works on one of their own tasks.</li>\n<li><strong>Projects and reference documents</strong>: one project per topic, with its instructions and files, so you do not re-explain everything in each conversation.</li>\n<li><strong>Files and artifacts</strong>: analysing a document or a spreadsheet, producing a deliverable (memo, table, presentation) and revising it. The work relies on Claude Docs, Claude Slides and Claude Design, included in every plan, Free included.</li>\n<li><strong>Web search</strong>: when to use it, how to read the cited sources, what still needs checking yourself.</li>\n<li><strong>Usage rules</strong>: off-limits data, mandatory review, what is not delegated: a one-page sheet for the team.</li>\n</ol>\n<p>At level 1, you learn to ask. At level 2, you learn to delegate.</p>\n<h3 id=\"formation-claude-niveau-2\">Level 2: connect Claude to your tools</h3>\n<p><strong>Level 2: by the end, you can extend Claude</strong></p>\n<ul>\n<li>Connect Claude to the company's tools through connectors, and say what each connector exposes.</li>\n<li>Write a skill so that a recurring task is done the same way each time.</li>\n<li>Install a plugin and judge whether it is useful to the team.</li>\n<li>Hand a multi-step task to Claude and review the result methodically.</li>\n<li>Schedule a recurring task and check what it produces.</li>\n<li>Write the team's usage rules, the basis of your AI policy.</li>\n</ul>\n<p><strong>Level 2 programme: connecting Claude to your tools and sharing your instructions</strong></p>\n<ol>\n<li><strong>Connectors</strong>: pre-built and custom connectors: what they enable, what they expose, who enables them.</li>\n<li><strong>Skills</strong>: describing a way of working once, so that Claude reuses it. Each participant writes a skill for a real task.</li>\n<li><strong>Plugins</strong>: what a plugin bundles (skills, connectors, sub-agents), how to install one from a marketplace, how to decide whether it belongs in the team.</li>\n<li><strong>Handing over a whole task</strong>: with Cowork, we work on trusted folders, the autonomy mode, approvals and scheduled tasks, on the interface your teams have on the day.</li>\n<li><strong>Working as a team</strong>: shared projects, a common library of instructions and skills, who maintains what.</li>\n<li><strong>Usage rules and policy</strong>: off-limits data, who approves what, GDPR and AI Act: the basis of your AI policy.</li>\n</ol>\n<p>What matters is keeping code the team can still understand, not saving time on a demo.</p>\n<h3 id=\"formation-claude-niveau-3\">Level 3: develop AI systems</h3>\n<p><strong>Level 3: by the end, you can build an AI system with Claude</strong></p>\n<ul>\n<li>Write the scope of an agent: perimeter, accessible tools, actions that need human approval.</li>\n<li>Platform track: call the Messages API and get a response in the format your code expects.</li>\n<li>Platform track: give the model tools (tool use) and handle the call loop.</li>\n<li>App and CLI track: use Claude Code on a real repository, give it the project context and review what it changes.</li>\n<li>App and CLI track: extend Claude Code (skills, hooks, MCP servers, subagents) and run it from a script.</li>\n<li>Build a set of test cases and measure quality before and after a change.</li>\n<li>List what your prototype still lacks before going to production.</li>\n</ul>\n<p><strong>Level 3 programme: two tracks, one common core</strong></p>\n<ol>\n<li><strong>Scoping an agent</strong> (Common core): perimeter, accessible tools, human approval, quality criteria. We write the prototype's scope before coding.</li>\n<li><strong>First API calls</strong> (Platform track): messages API, developer console, keys, model choice, cost of a call.</li>\n<li><strong>Tools and the agent loop</strong> (Platform track): defining a tool, handling tool calls, connecting an MCP server. The model decides the steps, your code stays in control.</li>\n<li><strong>Claude Code on your repository</strong> (App and CLI track): project context (CLAUDE.md), breaking down a request, permissions, reviewing changes.</li>\n<li><strong>Extending and automating Claude Code</strong> (App and CLI track): skills, hooks, MCP servers, subagents. Running Claude Code without an interface in a script or in continuous integration.</li>\n<li><strong>Harnesses</strong> (Common core): what a harness takes care of: loop, tools, permissions, context. Agent SDK, Managed Agents, or your own loop: how to choose.</li>\n<li><strong>Testing and measuring</strong> (Common core): A set of real cases, written criteria, a measurement before and after each change of instruction or model.</li>\n<li><strong>Before production</strong> (Common core): human approval, logging, costs, GDPR and AI Act. What still belongs to training, and what belongs to an engagement.</li>\n</ol>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2 id=\"formation-claude-code\">Claude Code : le parcours technique du niveau 3</h2>\n<p>Claude Code est l'outil d'Anthropic pour travailler avec Claude dans un dépôt de code : terminal, éditeur, application de bureau ou navigateur. Le parcours application et CLI du niveau 3 se fait sur votre propre code : donner le contexte du projet, découper une demande, relire les modifications, décider de ce qui passe en revue humaine. Pour le coût, la sécurité et le déploiement côté entreprise, voir le guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Et si vous voulez apprendre à développer un projet avec l'IA sans être développeur, la <a href=\"/formations/claude-code\">formation Claude Code</a> a son propre parcours tout public.</p>\n<h2 id=\"formation-claude-platform\">Claude Platform : le parcours API du niveau 3</h2>\n<p>Le parcours plateforme vise les équipes qui appellent Claude depuis leur produit ou leurs automatisations. On y travaille l'API Messages, les outils donnés au modèle et la boucle qui les exécute, puis on compare deux façons de faire tourner un agent : écrire sa boucle, ou s'appuyer sur un cadre d'exécution (harness) qui la fournit.</p>\n<h2 id=\"formation-agent-ia\">Agent IA : savoir cadrer avant de construire</h2>\n<p>Un agent IA est un modèle à qui l'on donne des outils et une tâche, et qui décide lui-même des étapes. Le plus dur n'est pas le code : il faut décider ce qu'il a le droit de faire seul, ce qui demande une validation, et comment on mesure qu'il fait bien son travail. Le niveau 3 commence par ce cadrage, puis construit un prototype. Pour un parcours centré sur l'agent, avec une voie sans code, voyez la <a href=\"/formations/agents-ia\">formation agents IA</a>. Pour la mise en production, voir le service <a href=\"/services/agents-ia\">agents IA</a> ; pour le cadre de déploiement complet, le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>.</p>\n<p>Pour automatiser des flux entre vos outils, voir la <a href=\"/formations/automatisation\">formation automatisation et IA</a>.</p>\n<p>Sources : <a href=\"https://claude.com/product/overview\" rel=\"noopener\">claude.com</a>, <a href=\"https://support.claude.com\" rel=\"noopener\">support.claude.com</a>, <a href=\"https://platform.claude.com/docs/en/intro\" rel=\"noopener\">platform.claude.com</a> et <a href=\"https://code.claude.com/docs/en/overview\" rel=\"noopener\">code.claude.com</a>, dont la page sur les <a href=\"https://code.claude.com/docs/en/permission-modes\" rel=\"noopener\">modes de permission</a>. Le programme est remis à jour au cadrage.</p>",
-      "html_en": "<h2 id=\"formation-claude-code\">Claude Code: the technical track of level 3</h2>\n<p>Claude Code is Anthropic's tool for working with Claude in a code repository. It runs in the terminal, in the code editor, in the desktop app and in the browser. The app and CLI track of level 3 runs on your own code: giving the project context, breaking down a request, reviewing changes, deciding what goes to human review. What matters is keeping code the team still understands, not saving time on a demo. For cost, security and company-wide rollout, see the guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code in business</a>.</p>\n<h2 id=\"formation-claude-platform\">Claude Platform: the API track of level 3</h2>\n<p>The platform track is for teams that call Claude from their product or their automations. It covers the Messages API, the tools you give the model and the loop that runs them. It also compares two ways of running an agent: writing your own loop, or relying on a harness that provides it.</p>\n<h2 id=\"formation-agent-ia\">AI agent: scoping before building</h2>\n<p>An AI agent is a model given tools and a task, which decides the steps itself. The hard part is not the code. You have to decide what it may do alone, what needs approval, and how you measure that it does its job well. Level 3 starts with that scope, then builds a prototype. For a path centred on the agent, with a no-code track, see the <a href=\"/formations/agents-ia\">AI agents training</a>. For shipping to production, see our <a href=\"/services/agents-ia\">AI agents</a> service. For the full rollout framework, see the <a href=\"/ressources/guides/claude-pme\">Claude guide for SMBs</a>.</p>\n<p>Other topics: <a href=\"/formations/automatisation\">automation training</a> and AI.</p>\n<p>Sources re-read on 5 October 2026, in Anthropic's documentation: <a href=\"https://claude.com/product/overview\" rel=\"noopener\">claude.com</a>, <a href=\"https://support.claude.com\" rel=\"noopener\">support.claude.com</a>, <a href=\"https://platform.claude.com/docs/en/intro\" rel=\"noopener\">platform.claude.com</a> and <a href=\"https://code.claude.com/docs/en/overview\" rel=\"noopener\">code.claude.com</a>. These products change quickly: the programme is updated during scoping.</p>"
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Les autres options",
-      "kicker_en": "§ The other options",
-      "heading_fr": "Formation Waimia, ressources gratuites ou session inter-entreprises : comment choisir",
-      "heading_en": "Waimia training, free resources or long course: how to choose",
-      "caption_fr": "Claude Academy est l'offre de formation gratuite d'Anthropic.",
-      "caption_en": "Waimia's reading as of 5 October 2026. Claude Academy is Anthropic's free training offer (Claude Code documentation, read on 5 October 2026).",
-      "columns_fr": [
-        "Option",
-        "Pour qui",
-        "Ce que vous obtenez",
-        "Limite"
-      ],
-      "columns_en": [
-        "Option",
-        "For whom",
-        "What you get",
-        "Limit"
-      ],
-      "rows_fr": [
-        [
-          "Claude Academy (Anthropic, gratuit)",
-          "Un développeur autonome qui veut les bases de Claude Code",
-          "Des modules officiels, dont Claude Code 101 et Claude Code in Action",
-          "Rien sur vos processus, vos données ni vos règles d'usage"
-        ],
-        [
-          "Session inter-entreprises à date fixe",
-          "Une personne seule qui veut se former sans attendre son équipe",
-          "Un programme commun à plusieurs entreprises, sur des cas d'exemple",
-          "Vos documents, vos outils et vos règles d'usage n'y figurent pas"
-        ],
-        [
-          "Formation Waimia intra-entreprise",
-          "Une équipe qui doit s'en servir lundi sur ses propres tâches",
-          "Consignes, projets, skills et règles écrits sur vos cas, référent formé",
-          "Pas de session catalogue : un programme par entreprise"
-        ],
-        [
-          "Pas de formation",
-          "Une équipe de deux ou trois personnes déjà à l'aise",
-          "La checklist des 90 jours et un référent qui avance seul",
-          "Les mauvaises habitudes s'installent vite et se corrigent lentement"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Claude Academy (Anthropic, free)",
-          "A self-directed developer who wants Claude Code basics",
-          "Official modules, including Claude Code 101 and Claude Code in Action",
-          "Nothing on your processes, data or usage rules"
-        ],
-        [
-          "Long multi-company course",
-          "A developer deeply changing their practice",
-          "Several days of supervised practice, often code-oriented",
-          "A poor fit for business teams; generic examples"
-        ],
-        [
-          "Waimia in-company training",
-          "A team that must use it on Monday for its own tasks",
-          "Instructions, projects, skills and rules written on your cases, trained lead",
-          "No catalogue session: one programme per company"
-        ],
-        [
-          "No training",
-          "A team of two or three already comfortable",
-          "The 90-day checklist and a lead who moves forward alone",
-          "Bad habits set in fast and are slow to fix"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2 id=\"questions-formation-claude\">Formation Claude : questions qui reviennent</h2>\n<h3>Pourquoi une formation Claude et pas une formation IA générale ?</h3>\n<p>Parce qu'on forme sur l'outil que l'équipe va réellement utiliser, avec ses fonctions propres. Les principes (consigne, relecture, données) se transposent à d'autres assistants. Si votre entreprise utilise ChatGPT, la formation ChatGPT suit les trois mêmes niveaux.</p>\n<h3>Proposez-vous une formation agent IA ?</h3>\n<p>Oui, au niveau 3. On écrit d'abord le cadrage de l'agent : périmètre, outils accessibles, actions soumises à une validation humaine. Puis on construit un prototype sur un cas de votre entreprise, avec Claude Platform ou avec Claude Code. Les niveaux 1 et 2 s'adressent aux utilisateurs : pas de développement, mais un usage encadré de Claude et de Cowork.</p>\n<h3>La formation couvre-t-elle Claude Cowork ?</h3>\n<p>Oui, au niveau 2 : confier une tâche complète à Claude, avec dossiers autorisés, mode d'autonomie, validations et tâches planifiées. L'intégration de Cowork à Claude se déploie offre par offre, donc on forme sur l'interface que vos équipes ont réellement le jour de la session, et on le cale au cadrage.</p>\n<h3>Au niveau 3, faut-il choisir entre la plateforme et Claude Code ?</h3>\n<p>Dans le format de {{prix.formation.f1.heures}} heures, oui : on choisit un parcours. Dans le format de {{prix.formation.f2.heures}} heures, on peut suivre un parcours jusqu'au prototype, ou voir les deux plus rapidement. C'est une recommandation : le découpage se décide au cadrage, selon ce que l'équipe doit construire.</p>\n<h2 id=\"mission-ou-formation\">Quand il vaut mieux une mission qu'une formation</h2>\n<p>La mise en production d'un agent, ses tests de charge et sa supervision : c'est une mission d'<a href=\"/services/agents-ia\">agents IA</a>. Le paramétrage complet de votre organisation Claude, des connecteurs et des droits : c'est une mission d'<a href=\"/services/integration-claude\">intégration de Claude</a>. La formation peut précéder ces missions ou les suivre ; elle ne les remplace pas. Pour former toute l'entreprise, direction, équipes et référent, sur l'assistant de votre choix, voyez la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a>.</p>\n<p>Pour le financement, le guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA</a> décrit le circuit avec ses sources officielles.</p>",
-      "html_en": "<h2 id=\"questions-formation-claude\">Claude training: recurring questions</h2>\n<h3>Why Claude training rather than general AI training?</h3>\n<p>Because we train on the tool the team will actually use, with its own features. The principles (instruction, review, data) carry over to other assistants. If your company uses ChatGPT, the ChatGPT training follows the same three levels.</p>\n<h3>Do you offer AI agent training?</h3>\n<p>Yes, at level 3. We first write the agent's scope: boundaries, accessible tools, actions that need human approval. Then we build a prototype on one of your company cases, with Claude Platform or with Claude Code. Levels 1 and 2 are for users: no development, but supervised use of Claude and Cowork.</p>\n<h3>Does the training cover Claude Cowork?</h3>\n<p>Yes, at level 2: handing a whole task to Claude, with trusted folders, autonomy mode, approvals and scheduled tasks. Cowork's integration into Claude is rolling out plan by plan, so we train on the interface your teams actually have on the day, and we lock that in at scoping.</p>\n<h3>At level 3, do we have to choose between the platform and Claude Code?</h3>\n<p>In the {{prix.formation.f1.heures}}-hour format, yes: you pick one track. In the {{prix.formation.f2.heures}}-hour format, you can follow one track through to a prototype, or cover both more quickly. This is a recommendation: the split is decided during scoping, based on what the team needs to build.</p>\n<h2 id=\"mission-ou-formation\">What the training does not cover</h2>\n<p>Putting an agent into production, load testing and supervising it: that is an <a href=\"/services/agents-ia\">AI agents</a> engagement, not training. Fully configuring your Claude organisation, connectors and rights: that is a <a href=\"/services/integration-claude\">Claude integration</a> engagement. Training can come before or after these engagements; it does not replace them. To train the whole company, leadership, teams and an AI lead, on the assistant of your choice, see the <a href=\"/formations/ia-entreprise\">in-company AI training</a>.</p>\n<p>The funding circuit for AI training, with its dated official sources, is described in the guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training</a>.</p>"
-    },
-    {
-      "type": "resource-card-grid",
-      "background": "paper",
-      "columns": "3",
-      "kicker_fr": "§ Aller plus loin",
-      "kicker_en": "§ Go further",
-      "h2_fr": "Un guide pour chaque porte que vous voudrez ouvrir",
-      "h2_en": "One guide for every door you may want to open",
-      "intro_fr": "Quand un sujet demande plus de dix lignes, il a sa propre page.",
-      "intro_en": "When a topic needs more than ten lines, it has its own page.",
-      "resources": [
-        {
-          "kind_fr": "Offres",
-          "kind_en": "Plans",
-          "title_fr": "Offres et prix de Claude",
-          "title_en": "Claude plans and pricing",
-          "desc_fr": "Ce que chaque abonnement débloque, le quota partagé, les données.",
-          "desc_en": "What each plan unlocks, the shared quota, your data.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-fonctionnalites-pme",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Versions",
-          "kind_en": "Versions",
-          "title_fr": "Quel modèle Claude choisir",
-          "title_en": "Which Claude model to choose",
-          "desc_fr": "Haiku, Sonnet, Opus ou Fable selon la tâche, avec les tarifs à l'API.",
-          "desc_en": "Haiku, Sonnet, Opus or Fable by task, and what it costs through the API.",
-          "format": "Guide",
-          "href": "/ressources/guides/quel-modele-claude-choisir",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Tâches longues",
-          "kind_en": "Long tasks",
-          "title_fr": "Claude Cowork",
-          "title_en": "Claude Cowork",
-          "desc_fr": "Où retrouver chaque fonction depuis la fusion, la version Windows, l'administration.",
-          "desc_en": "Where to find each feature since the merger, the Windows version, administration.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-cowork",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Procédures",
-          "kind_en": "Procedures",
-          "title_fr": "Skills Claude",
-          "title_en": "Claude skills",
-          "desc_fr": "Fixer une méthode de travail dans un dossier que toute l'équipe réutilise.",
-          "desc_en": "Fix a working method in a folder the whole team reuses.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-skills",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Code",
-          "kind_en": "Code",
-          "title_fr": "Claude Code en entreprise",
-          "title_en": "Claude Code for business",
-          "desc_fr": "Où l'installer, comment le cadrer, ce qu'un poste coûte.",
-          "desc_en": "Where to install it, how to frame it, what one seat costs.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-code-entreprise",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Connexions",
-          "kind_en": "Connections",
-          "title_fr": "MCP Claude",
-          "title_en": "Claude MCP",
-          "desc_fr": "Relier Claude à vos applications, et les droits à fixer avant.",
-          "desc_en": "Connecting Claude to your tools, and the rights to set first.",
-          "format": "Guide",
-          "href": "/ressources/guides/mcp-claude",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Navigateur",
-          "kind_en": "Browser",
-          "title_fr": "Claude in Chrome",
-          "title_en": "Claude in Chrome",
-          "desc_fr": "Installer l'extension, limiter les sites, garder la main.",
-          "desc_en": "Install the extension, limit the sites, stay in control.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-in-chrome-entreprise",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Agent proactif",
-          "kind_en": "Proactive agent",
-          "title_fr": "Claude Duet",
-          "title_en": "Claude Duet",
-          "desc_fr": "Ce qu'il fait seul, ce qui exige votre accord, et qui peut l'essayer.",
-          "desc_en": "What it does alone, what needs your consent, and who can try it.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-duet",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        },
-        {
-          "kind_fr": "Données",
-          "kind_en": "Data",
-          "title_fr": "Claude et RGPD",
-          "title_en": "Claude and GDPR",
-          "desc_fr": "Compte professionnel, DPA, stockage, registre.",
-          "desc_en": "Business account, DPA, storage, register.",
-          "format": "Guide",
-          "href": "/ressources/guides/claude-rgpd-pme",
-          "cta_label_fr": "Lire le guide",
-          "cta_label_en": "Read the guide"
-        }
-      ]
+      "html_fr": "<h2 id=\"avis-claude\">Mon avis sur Claude IA, après l'avoir installé chez des clients</h2>\n<p>Je déploie Claude par défaut chez mes clients. C'est un choix d'outillage : je n'ai mesuré nulle part qu'il écrit mieux que les autres. Je vends aussi son installation, lisez donc mon avis en le sachant.</p>\n<p><strong>Ce qui me le fait choisir.</strong> Une consigne écrite une fois devient un skill que toute l'équipe réutilise, et l'administrateur décide quels logiciels sont branchés. Chez Createca, un centre d'art-thérapie de Bordeaux, l'équipe demande une modification de son site en français. L'agent la prépare, la vérifie, la résume, et attend l'accord avant de publier.</p>\n<p><strong>Ce qui m'agace.</strong> Les données de l'application sont stockées aux États-Unis, sans option européenne. La limite d'usage peut tomber au milieu d'un dossier. Il ne crée ni photo ni illustration. Et, comme les autres assistants, il peut se tromper avec aplomb.</p>\n<p>Vous hésitez entre plusieurs outils ? Donnez les cinq mêmes tâches à deux d'entre eux pendant une semaine, et gardez celui que vous corrigez le moins.</p>",
+      "html_en": "<h2 id=\"avis-claude\">Mon avis sur Claude IA, après l'avoir installé chez des clients</h2>\n<p>Je déploie Claude par défaut chez mes clients. C'est un choix d'outillage : je n'ai mesuré nulle part qu'il écrit mieux que les autres. Je vends aussi son installation, lisez donc mon avis en le sachant.</p>\n<p><strong>Ce qui me le fait choisir.</strong> Une consigne écrite une fois devient un skill que toute l'équipe réutilise, et l'administrateur décide quels logiciels sont branchés. Chez Createca, un centre d'art-thérapie de Bordeaux, l'équipe demande une modification de son site en français. L'agent la prépare, la vérifie, la résume, et attend l'accord avant de publier.</p>\n<p><strong>Ce qui m'agace.</strong> Les données de l'application sont stockées aux États-Unis, sans option européenne. La limite d'usage peut tomber au milieu d'un dossier. Il ne crée ni photo ni illustration. Et, comme les autres assistants, il peut se tromper avec aplomb.</p>\n<p>Vous hésitez entre plusieurs outils ? Donnez les cinq mêmes tâches à deux d'entre eux pendant une semaine, et gardez celui que vous corrigez le moins.</p>"
     },
     {
       "type": "lead-capture-band",
       "lead_magnet": "guide-achat-claude-pme",
       "background": "paper-2",
       "anchor_id": "guide-achat"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"formation-claude-programme\">Formation Claude : objectifs et programme, niveau par niveau</h2>\n<p>Lire un guide ne suffit pas à changer les habitudes d'une équipe. Notre <a href=\"/formations/claude\">formation Claude</a> a trois niveaux, et ses exercices partent de vos tâches.</p>\n<h3 id=\"formation-claude-niveau-1\">Niveau 1 : utiliser Claude</h3>\n<p>À l'issue, chacun écrit une consigne qui donne un résultat utilisable, range son travail dans des projets, repère une réponse inventée et sait quelles données garder pour lui. Au programme : ce qu'un modèle fait bien et mal, la consigne et sa correction, les projets, les fichiers et les tableaux, la recherche web avec lecture des sources, les règles d'usage sur une page.</p>\n<h3 id=\"formation-claude-niveau-2\">Niveau 2 : brancher Claude à vos outils</h3>\n<p>À l'issue, l'équipe relie Claude à ses logiciels, écrit un skill pour une tâche récurrente et confie une tâche entière, qu'elle relit avec méthode. Au programme : les connecteurs et leurs droits, les skills, les plugins, les dossiers autorisés et les tâches planifiées, les consignes partagées, la base de la charte IA.</p>\n<h3 id=\"formation-claude-niveau-3\">Niveau 3 : développer des systèmes IA</h3>\n<p>À l'issue, un développeur cadre un agent, construit un prototype et mesure sa qualité. Il choisit son parcours : l'API, avec les outils donnés au modèle et la boucle qui les exécute, ou Claude Code sur votre dépôt, avec ses permissions, ses extensions et la relecture des changements. Les deux finissent par des cas de test et la liste de ce qui manque avant la mise en service.</p>",
+      "html_en": "<h2 id=\"formation-claude-programme\">Formation Claude : objectifs et programme, niveau par niveau</h2>\n<p>Lire un guide ne suffit pas à changer les habitudes d'une équipe. Notre <a href=\"/formations/claude\">formation Claude</a> a trois niveaux, et ses exercices partent de vos tâches.</p>\n<h3 id=\"formation-claude-niveau-1\">Niveau 1 : utiliser Claude</h3>\n<p>À l'issue, chacun écrit une consigne qui donne un résultat utilisable, range son travail dans des projets, repère une réponse inventée et sait quelles données garder pour lui. Au programme : ce qu'un modèle fait bien et mal, la consigne et sa correction, les projets, les fichiers et les tableaux, la recherche web avec lecture des sources, les règles d'usage sur une page.</p>\n<h3 id=\"formation-claude-niveau-2\">Niveau 2 : brancher Claude à vos outils</h3>\n<p>À l'issue, l'équipe relie Claude à ses logiciels, écrit un skill pour une tâche récurrente et confie une tâche entière, qu'elle relit avec méthode. Au programme : les connecteurs et leurs droits, les skills, les plugins, les dossiers autorisés et les tâches planifiées, les consignes partagées, la base de la charte IA.</p>\n<h3 id=\"formation-claude-niveau-3\">Niveau 3 : développer des systèmes IA</h3>\n<p>À l'issue, un développeur cadre un agent, construit un prototype et mesure sa qualité. Il choisit son parcours : l'API, avec les outils donnés au modèle et la boucle qui les exécute, ou Claude Code sur votre dépôt, avec ses permissions, ses extensions et la relecture des changements. Les deux finissent par des cas de test et la liste de ce qui manque avant la mise en service.</p>"
     },
     {
       "type": "faq-accordion",
@@ -725,15 +582,9 @@
           "a_en": "No. Claude runs in the browser and on iOS and Android. The desktop app (macOS and Windows) adds access to the folders and applications on your computer: install it if your work lives there, otherwise the web is enough."
         },
         {
-          "q_fr": "Comment utiliser Claude ?",
-          "q_en": "How do you use Claude?",
-          "a_fr": "Pour un essai personnel, créez un compte gratuit sur claude.ai : rien à installer. Pour l'entreprise, prenez une offre Team : en Europe, les conditions de Free, Pro et Max excluent l'usage professionnel. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue.",
-          "a_en": "For a personal trial, create a free account on claude.ai: nothing to install. For the company, take a Team plan: in Europe, the terms of Free, Pro and Max exclude business use. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
-        },
-        {
           "q_fr": "Pourquoi Claude m'annonce-t-il une limite alors que j'ai peu écrit ?",
           "q_en": "Why does Claude announce a limit when I have hardly written anything?",
-          "a_fr": "Claude ne compte pas les messages. Il pèse la longueur de vos échanges, la version choisie et les fonctions lancées, sur un cycle de 5 heures qui glisse et sur la semaine. Ouvrez un fil par sujet et gardez Sonnet ou Haiku pour le courant : Opus et Fable vident la jauge plus vite.",
+          "a_fr": "Claude ne compte pas les messages. Il pèse la longueur de vos échanges, le modèle choisi et les fonctions lancées. Une limite court sur cinq heures à partir de votre premier message, une autre sur la semaine. Ouvrez un fil par sujet et gardez Sonnet ou Haiku pour le courant : Opus et Fable vident la jauge plus vite.",
           "a_en": "Claude does not count messages. It weighs the length of your exchanges, the version chosen and the features launched, over a sliding 5-hour cycle and over the week. Open one thread per topic and keep Sonnet or Haiku for everyday work: Opus and Fable drain the gauge faster."
         },
         {
@@ -745,7 +596,7 @@
         {
           "q_fr": "Claude peut-il agir sur mon ordinateur sans me demander ?",
           "q_en": "Can Claude act on my computer without asking me?",
-          "a_fr": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Payez et signez vous-même. Pour envoyer ou supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes.",
+          "a_fr": "En partie, oui. Il ne touche que les dossiers et les outils que vous lui ouvrez, mais il travaille en mode Auto par défaut sur Pro, Max, Ultra et Team : il enchaîne les étapes sans vous interroger, sous un contrôle automatique. Passez en mode Manual dès qu'il s'agit d'envoyer ou de supprimer. Payez et signez vous-même.",
           "a_en": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. Pay and sign yourself. For sending or deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
         },
         {
@@ -755,16 +606,16 @@
           "a_en": "Claude is the assistant where you write, drop documents and get files back. Claude Code plugs into a development project: it explores the code, changes it and checks the result with tests. To write, analyse or summarise, you do not need the second."
         },
         {
-          "q_fr": "Claude est-il français ?",
-          "q_en": "Is Claude French?",
-          "a_fr": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco, aux États-Unis. Il parle en revanche français : la version web et l'application de bureau acceptent le français dans leurs réglages, et il répond dans la langue de votre message.",
-          "a_en": "No. Claude is made by Anthropic PBC, whose registered address is in San Francisco, in the United States. It does speak French, though: the web version and the desktop app accept French in their settings, and it answers in the language of your message."
+          "q_fr": "Comment créer un agent IA avec Claude ?",
+          "q_en": "Comment créer un agent IA avec Claude ?",
+          "a_fr": "Commencez sans coder : décrivez une tâche complète dans Claude, relisez le résultat, puis planifiez-la. Si elle revient toujours de la même façon, écrivez-la dans un skill. Un agent qui répond à vos clients ou écrit dans vos logiciels demande un développement, des droits limités et une personne qui valide.",
+          "a_en": "Commencez sans coder : décrivez une tâche complète dans Claude, relisez le résultat, puis planifiez-la. Si elle revient toujours de la même façon, écrivez-la dans un skill. Un agent qui répond à vos clients ou écrit dans vos logiciels demande un développement, des droits limités et une personne qui valide."
         },
         {
-          "q_fr": "Qui fabrique Claude, et faut-il l'héberger en Europe ?",
-          "q_en": "Who makes Claude, and does it have to be hosted in Europe?",
-          "a_fr": "Claude est fabriqué par Anthropic PBC. L'application range vos données aux États-Unis et n'offre pas d'option européenne. Une exigence d'hébergement européen oblige à contourner l'application, par l'API de Bedrock ou de Vertex : le guide Claude et RGPD déroule les conséquences.",
-          "a_en": "Claude is made by Anthropic PBC. The app keeps your data in the United States and offers no European option. A European hosting requirement means going around the app, through the API of Bedrock or Vertex: the Claude and GDPR guide spells out the consequences."
+          "q_fr": "Claude est-il français, et où vont mes données ?",
+          "q_en": "Claude est-il français, et où vont mes données ?",
+          "a_fr": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. L'application range vos données aux États-Unis, sans option européenne : un hébergement en Europe passe par l'API, chez Amazon Bedrock ou Google, donc par un projet technique.",
+          "a_en": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. L'application range vos données aux États-Unis, sans option européenne : un hébergement en Europe passe par l'API, chez Amazon Bedrock ou Google, donc par un projet technique."
         }
       ]
     },

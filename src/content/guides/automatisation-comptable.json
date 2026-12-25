@@ -28,24 +28,28 @@
   ],
   "faq_fr": [
     {
-      "q": "Ma PME doit-elle déjà agir sur la facture électronique ?",
-      "a": "Oui, pour la réception : depuis le 1er septembre 2026, vous devez avoir choisi une plateforme agréée pour recevoir les factures de vos fournisseurs. L'émission ne vous oblige qu'au 1er septembre 2027 au plus tard (DGFiP, fiche 3)."
+      "q": "Comment automatiser la comptabilité d'une petite entreprise ?",
+      "a": "En trois gestes. Une seule adresse et une plateforme agréée pour recevoir les factures. Puis la lecture automatique de votre logiciel, que vous relisez en entier le premier mois. Enfin le rapprochement bancaire, une fois que chaque dépense a sa pièce. Le reste peut attendre."
     },
     {
-      "q": "Un PDF reçu par e-mail est-il encore recevable ?",
-      "a": "Oui. Selon le guide pratique de la DGFiP, une facture reçue par e-mail, en PDF ou sur papier ne doit pas être écartée pour cette seule raison, si elle correspond à une opération réelle. Vous pouvez la payer et déduire la TVA, sans payer deux fois une même facture reçue par deux canaux."
+      "q": "L'IA va-t-elle remplacer mon expert-comptable ?",
+      "a": "Non. En comptabilité, l'IA lit des pièces, propose un compte et rédige une relance. Elle écrit aussi un chiffre faux avec assurance. Les écritures, les déclarations et les paiements restent validés par une personne, et votre expert-comptable garde son rôle de conseil."
     },
     {
-      "q": "L'automatisation comptable remplace-t-elle l'expert-comptable ?",
-      "a": "Non. L'outil lit, rapproche et propose ; l'approbation, le paiement, la validation des écritures et les déclarations restent à une personne. Votre expert-comptable peut d'ailleurs être l'intermédiaire par lequel vous recevez vos factures."
+      "q": "Peut-on saisir ses factures avec ChatGPT ou Claude ?",
+      "a": "Pour un essai, oui, avec un compte professionnel dont les données ne servent pas à l'entraînement, et la consigne de recopier sans calculer. Vérifiez les totaux ensuite. Pour un usage régulier, un logiciel qui crée l'écriture vous évite le copier-coller."
     },
     {
-      "q": "Par quelle tâche commencer ?",
-      "a": "Par la réception et le dédoublonnage des factures, puis la saisie. Je garde les relances clients pour la suite, une fois la facturation propre. Si vous hésitez, l'audit gratuit de 45 minutes classe vos tâches."
+      "q": "Un PDF reçu par e-mail est-il une facture électronique ?",
+      "a": "Non. La DGFiP le rappelle : un simple PDF envoyé par e-mail n'en est pas une au sens de la réforme. Il se traite quand même, si l'achat est réel. Vos fournisseurs PME peuvent en envoyer jusqu'au 1er septembre 2027."
     },
     {
-      "q": "Peut-on envoyer ses factures à un outil d'IA ?",
-      "a": "Cela se décide donnée par donnée. La CNIL recommande une charte interne des usages autorisés et interdits : si l'éditeur peut réutiliser les données, certaines données personnelles ou confidentielles doivent rester dehors. Testez d'abord sur des factures sans donnée sensible."
+      "q": "Rapprochement et lettrage : quelle différence ?",
+      "a": "Le rapprochement compare votre relevé de banque à votre comptabilité. Le lettrage relie un paiement à la facture qu'il solde, dans le compte d'un client ou d'un fournisseur. Le premier dit si tout est enregistré, le second qui vous doit encore quelque chose."
+    },
+    {
+      "q": "Combien de temps faut-il pour s'y mettre ?",
+      "a": "Pour une première automatisation simple, France Num compte une demi-journée à deux jours de travail. Ajoutez un mois de double contrôle, pendant lequel vous relisez tout : c'est lui qui dira si l'outil lit juste chez vous."
     }
   ],
   "publishedAt": "2026-12-06",
@@ -53,11 +57,11 @@
     {
       "type": "hero-split-media",
       "background": "paper",
-      "kicker_fr": "§ Guide · automatisation",
+      "kicker_fr": "Guide",
       "kicker_en": "§ Guide · automation",
       "h1_fr": "<i class=\"acc\">Automatisation comptable</i> en PME : quoi déléguer, et dans quel ordre",
       "h1_en": "<i class=\"acc\">Accounting automation</i> for SMBs: what to delegate, and in what order",
-      "lede_fr": "L'automatisation comptable d'une PME consiste à faire lire, rapprocher et relancer par un outil, pendant qu'une personne valide les écritures, approuve et paie. Je commence par la réception des factures, puis la saisie, le contrôle contre la commande et enfin les relances clients, parce que la facture électronique impose déjà la première étape.",
+      "lede_fr": "Le 28 du mois, il manque trois factures. L'une est dans une boîte mail, l'autre dans un camion, la dernière dans un tiroir. Voilà pourquoi je commence par l'arrivée des pièces, bien avant de parler d'intelligence artificielle.",
       "lede_en": "Accounting automation in an SMB means a tool reads, matches and chases, while a person validates the entries, approves and pays. I start with receiving invoices, then data entry, checking against the order and finally customer reminders, because e-invoicing already makes the first step mandatory.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit",
@@ -66,9 +70,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir le service",
+        "label_fr": "Dans quel ordre s'y prendre",
         "label_en": "See the service",
-        "href": "/services/systemes-operationnels-ia",
+        "href": "#ordre",
         "variant": "ghost"
       },
       "illustration": {
@@ -83,41 +87,39 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 décembre 2026",
-      "updatedDate": "23 décembre 2026"
+      "updatedDate": "25 décembre 2026"
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
       "question_fr": "Qu'est-ce que l'automatisation comptable ?",
-      "question_en": "What is accounting automation?",
-      "term_fr": "Définition",
-      "term_en": "Definition",
-      "answer_fr": "L'automatisation comptable est l'ensemble des tâches de comptabilité qu'un outil exécute sans ressaisie : réception et lecture des pièces, rapprochement avec la commande, proposition d'imputation, relance des clients en retard. Elle prépare, elle ne certifie pas : l'écriture, l'approbation, le paiement et la déclaration restent à une personne. Quand la forme des pièces varie, c'est l'intelligence artificielle qui lit ; pour le reste, une règle dans votre logiciel suffit.",
-      "answer_en": "Accounting automation is the set of bookkeeping tasks a tool performs without re-keying: receiving and reading documents, matching them with the order, proposing an allocation, chasing late customers. It prepares, it does not certify: the entry, the approval, the payment and the tax return stay with a person. When documents vary in form, artificial intelligence does the reading; for the rest, a rule in your software is enough."
+      "question_en": "Qu'est-ce que l'automatisation comptable ?",
+      "answer_fr": "L'automatisation comptable confie à un logiciel la collecte des pièces, la lecture des factures, le rapprochement bancaire et les relances. Commencez par les pièces : tant qu'elles arrivent en désordre, rien d'autre ne tient. Votre logiciel a peut-être déjà la fonction ; un montage sur mesure coûte dès {{prix.pilote}} € HT. Valider les écritures, approuver et payer restent à des personnes.",
+      "answer_en": "L'automatisation comptable confie à un logiciel la collecte des pièces, la lecture des factures, le rapprochement bancaire et les relances. Commencez par les pièces : tant qu'elles arrivent en désordre, rien d'autre ne tient. Votre logiciel a peut-être déjà la fonction ; un montage sur mesure coûte dès {{prix.pilote}} € HT. Valider les écritures, approuver et payer restent à des personnes."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Dans quel ordre automatiser sa comptabilité ?</h2>\n<p>Je commence par la réception, parce que le calendrier ne vous laisse pas le choix. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques : sans plateforme choisie, il n'y a rien à automatiser en aval. Le détail est dans notre billet sur <a href=\"/blog/facture-electronique-reception-pme\">la réception des factures électroniques</a>.</p>\n<p>La saisie vient ensuite. Un PDF, un scan et une facture structurée ne se lisent pas pareil, et les contrôles sans IA (totaux recalculés, doublon, changement d'IBAN) se posent avant de chercher un meilleur modèle. Tout est dans la saisie automatique des factures.</p>\n<p>Troisième chantier, le contrôle contre la commande et l'imputation. C'est le cœur du <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">guide sur l'automatisation des factures fournisseurs</a>, avec le test à faire sur vos propres factures avant tout devis. Pour cadrer l'ensemble comme un projet, nous pouvons <a href=\"/services/systemes-operationnels-ia\">automatiser vos processus</a> dans cet ordre.</p>\n<p>Les relances clients ferment la marche, parce qu'elles dépendent d'une facturation propre. Une règle calée sur l'échéance suffit pour démarrer, et l'IA sert surtout à lire les réponses des clients : voir <a href=\"/blog/relance-factures-impayees-automatique-pme\">la relance automatique des factures impayées</a>. Entre professionnels, Service-Public Entreprendre indique que les pénalités de retard s'appliquent sans rappel ni mise en demeure, et que l'indemnité forfaitaire de 40 € figure dans vos conditions générales de vente et sur vos factures.</p>\n<p>La clôture et la trésorerie viennent après, quand ces quatre flux tiennent : <a href=\"/secteurs/comptabilite\">Claude pour la finance d'une PME</a> dit qui prépare et qui valide. Pour classer vos autres chantiers, voyez <a href=\"/ressources/guides/taches-a-automatiser-pme\">quelles tâches automatiser d'abord</a>.</p>",
+      "html_fr": "<h2 id=\"ordre\">Dans quel ordre automatiser sa comptabilité ?</h2>\n<p>Dans l'ordre où voyage une facture : elle arrive, elle est saisie, elle est rapprochée de la banque, puis quelqu'un est payé ou relancé. Automatiser la troisième étape quand la première est en désordre, c'est produire des erreurs plus vite.</p>\n<p><strong>La réception d'abord.</strong> Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques, par une plateforme agréée. Pour tout le reste, ouvrez une seule adresse, du genre factures@, et fermez les autres chemins : la photo par SMS, le PDF envoyé au commercial, l'enveloppe sur le bureau.</p>\n<p><strong>La saisie ensuite.</strong> Elle se répète, et elle se vérifie : les totaux tombent juste, ou non.</p>\n<p><strong>Le rapprochement bancaire et les notes de frais</strong> viennent quand chaque dépense a sa pièce. Les relances clients ferment la marche. Réclamer une facture déjà payée abîme une relation : il faut donc que vos encaissements soient à jour.</p>\n<p>Vous hésitez entre la compta et un autre service ? Mon guide de l'<a href=\"/ressources/guides/taches-a-automatiser-pme\">automatisation des tâches et des processus</a> les note avec la même règle.</p>",
       "html_en": "<h2>In what order should you automate your accounting?</h2>\n<p>I start with receiving invoices, because the calendar leaves you no choice. Since 1 September 2026, every company must be able to receive electronic invoices: with no platform chosen, there is nothing to automate downstream. The detail is in our article on <a href=\"/blog/facture-electronique-reception-pme\">receiving electronic invoices</a>.</p>\n<p>Data entry comes next. A PDF, a scan and a structured invoice are not read the same way, and the checks that need no AI (recomputed totals, duplicates, IBAN changes) go in before you look for a better model. It is all in automatic invoice data entry.</p>\n<p>Third, checking against the order and allocating the cost. That is the core of the <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">guide to supplier invoice automation</a>, with the test to run on your own invoices before any quote. To scope it all as a project, we can <a href=\"/services/systemes-operationnels-ia\">automate your processes</a> in that order.</p>\n<p>Customer reminders come last, because they depend on clean invoicing. A rule set on the due date is enough to start, and AI mostly reads customers' replies: see <a href=\"/blog/relance-factures-impayees-automatique-pme\">automatic reminders for unpaid invoices</a>. Between businesses, Service-Public Entreprendre states that late-payment penalties apply without a reminder or formal notice, and that the 40 € flat recovery fee appears in your general terms of sale and on your invoices.</p>\n<p>Closing and cash come after, once these four flows hold: <a href=\"/secteurs/comptabilite\">Claude for an SMB's finance function</a> says who prepares and who approves. To rank your other projects, see <a href=\"/ressources/guides/taches-a-automatiser-pme\">which tasks to automate first</a>.</p>"
     },
     {
       "type": "editorial-table-block",
       "background": "paper-2",
-      "kicker_fr": "§ Les quatre chantiers",
+      "kicker_fr": "Les six chantiers",
       "kicker_en": "§ The four workstreams",
-      "heading_fr": "Ce que l'outil fait, ce qui reste à une personne",
+      "heading_fr": "Six chantiers : ce que fait l'outil, ce que garde une personne",
       "heading_en": "What the tool does, what stays with a person",
-      "caption_fr": "Ordre que je recommande à une PME : ce n'est pas une norme.",
+      "caption_fr": "L'ordre que je recommande à une PME ; ce n'est pas une norme.",
       "caption_en": "The order I recommend to an SMB: it is not a standard.",
       "columns_fr": [
         "Chantier",
-        "Ce que l'outil fait",
-        "Ce qui reste à une personne"
+        "Ce que fait l'outil",
+        "Ce que garde une personne"
       ],
       "columns_en": [
         "Workstream",
@@ -127,23 +129,33 @@
       "rows_fr": [
         [
           "1. Réception",
-          "Collecte par la plateforme agréée et par une adresse dédiée, détection des doublons",
-          "Choisir la plateforme, décider qui peut envoyer une facture"
+          "Rassemble ce qui arrive par la plateforme agréée et par e-mail, repère les doublons",
+          "Choisir la plateforme, dire qui peut envoyer une facture"
         ],
         [
-          "2. Saisie",
-          "Lit fournisseur, numéro, dates, montants et TVA, prépare l'écriture",
-          "Relire les champs douteux, valider l'écriture"
+          "2. Saisie comptable",
+          "Lit le fournisseur, le numéro, les dates, les montants et la TVA, puis prépare l'écriture",
+          "Relire les champs douteux, valider"
         ],
         [
-          "3. Contrôle et imputation",
-          "Compare à la commande, signale écarts et doublons, propose le compte",
+          "3. Rapprochement bancaire",
+          "Associe chaque ligne du relevé à sa pièce",
+          "Les lignes sans pièce, les paiements groupés"
+        ],
+        [
+          "4. Notes de frais",
+          "Lit la photo du reçu, propose la catégorie et la TVA",
+          "Fixer les plafonds, approuver ou refuser"
+        ],
+        [
+          "5. Contrôle des achats",
+          "Compare la facture à la commande, propose le compte",
           "Trancher l'écart, approuver, payer"
         ],
         [
-          "4. Relances clients",
-          "Envoie la séquence calée sur l'échéance",
-          "Litiges, gros comptes, mise en demeure"
+          "6. Relances clients",
+          "Envoie les rappels calés sur l'échéance, s'arrête au paiement",
+          "Les litiges, les gros comptes, la mise en demeure"
         ]
       ],
       "rows_en": [
@@ -173,25 +185,32 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Ce que change la facture électronique, au 23 décembre 2026</h2>\n<p>Selon les fiches de la DGFiP mises à jour en juin et en octobre 2026, toute entreprise doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026. Les grandes entreprises et les entreprises de taille intermédiaire émettent depuis cette date ; les PME et les microentreprises le feront au plus tard le 1er septembre 2027. Jusque-là, vous recevrez un mélange de factures électroniques et de PDF : un PDF simple n'est pas une facture électronique.</p>\n<p>La réception passe par une plateforme agréée, choisie directement ou par votre logiciel de gestion, votre logiciel de comptabilité, votre expert-comptable ou votre banque. impots.gouv.fr publie la liste des plateformes agréées. Une facture électronique respecte une forme normée : la lecture pèse moins, le contrôle pèse plus.</p>\n<p>Le piège de la période, c'est le doublon : la même facture peut arriver par la plateforme et par e-mail. La DGFiP demande de comparer le numéro, le fournisseur, le client, la date et les montants, de retenir une facture de référence et de marquer les autres comme doublons. Ce contrôle se programme, et je le pose avant tout le reste.</p>\n<p>Deux points touchent la comptabilité de près. Pour les prestations de services dont la TVA est exigible à l'encaissement, le fournisseur transmet la date et le montant encaissés par le statut « Encaissée » de la facture : votre suivi des paiements, qui arrête aussi vos relances, doit donc être exact. Ensuite, les ventes à des particuliers ou à l'étranger restent hors facture électronique, mais leurs données partent par e-reporting, sur le même calendrier que l'émission.</p>\n<p>Sur les sanctions, les deux messages officiels disent maintenant la même chose. Le 1er septembre 2026, le ministre de l'Action et des Comptes publics a déclaré qu'« aucune sanction ne sera appliquée en 2026 ». Le guide pratique de la DGFiP, mis à jour en décembre 2026, l'écrit à son tour pour les manquements de 2026, même constatés plus tard. À partir du 1er janvier 2027, l'administration distinguera les entreprises qui agissent pour se mettre en conformité de celles qui n'ont engagé aucune démarche. Pour la réception, une mise en demeure de trois mois précède toute amende. Gardez donc la trace de vos démarches.</p>",
-      "html_en": "<h2>What e-invoicing changes, as of 23 December 2026</h2>\n<p>According to the DGFiP factsheets updated in June and October 2026, every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps issue them from that date; SMBs and micro-enterprises will do so by 1 September 2027 at the latest. Until then you will receive a mix of electronic invoices and PDFs: a plain PDF is not an electronic invoice.</p>\n<p>Receiving goes through an approved platform, chosen directly or through your management software, your accounting software, your chartered accountant or your bank. impots.gouv.fr publishes the list of approved platforms. An electronic invoice follows a standardised form: reading matters less, checking matters more.</p>\n<p>The trap of the period is the duplicate: the same invoice can arrive through the platform and by email. The DGFiP asks you to compare the number, supplier, customer, date and amounts, to keep one reference invoice and to mark the others as duplicates. This check can be programmed, and I put it before everything else.</p>\n<p>Two points touch accounting closely. For services whose VAT is due on receipt of payment, the supplier sends the date and amount collected through the invoice's \"Collected\" status: your payment tracking, which also stops your reminders, must therefore be exact. Then, sales to individuals or abroad stay outside e-invoicing, but their data goes out through e-reporting, on the same calendar as issuing.</p>\n<p>On penalties, the two official messages now say the same thing. On 1 September 2026, the minister for Action and Public Accounts stated that \"no penalty will be applied in 2026\". The DGFiP practical guide, updated in December 2026, says so too for breaches that occurred in 2026, even if they are found later. From 1 January 2027, the administration will distinguish companies that act to comply from those that have taken no step. For receiving, a three-month formal notice comes before any fine. So keep a record of your steps.</p>"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"saisie\">Automatiser la saisie comptable : trois pièces, trois façons de se tromper</h2>\n<p>La saisie automatique remplit les champs d'une facture à votre place, puis prépare l'écriture. Selon ce qui arrive, l'outil ne lit pas de la même façon, et il ne se trompe pas au même endroit.</p>\n<table><thead><tr><th>Ce qui arrive</th><th>Comment l'outil le lit</th><th>L'erreur à chercher</th></tr></thead><tbody>\n<tr><td>Une facture électronique, par la plateforme agréée</td><td>Il n'y a rien à lire, les champs sont déjà remplis</td><td>Elle vient du fournisseur, ou du compte proposé</td></tr>\n<tr><td>Un PDF reçu par e-mail</td><td>Le texte est extrait, puis interprété</td><td>Un avoir pris pour une facture, une seule TVA retenue sur deux, l'échéance prise pour la date d'émission</td></tr>\n<tr><td>Un scan ou une photo</td><td>L'image devient du texte : c'est l'OCR, la reconnaissance de caractères</td><td>Un 1 lu comme un 7, une ligne coupée, un montant plausible qui n'est pas sur la page</td></tr>\n</tbody></table>\n<p>Avant de demander à un éditeur son taux de réussite, demandez-lui s'il importe les champs d'une facture électronique ou s'il relit le PDF joint. S'il relit, il réintroduit des erreurs que la réforme supprime.</p>\n<p>Quant aux taux, Dext annonce par exemple <a href=\"https://dext.com/fr/tarifs/entreprise-tpe-pme\" rel=\"noopener noreferrer\" target=\"_blank\">plus de 99 %</a>, sans dire sur quelles factures. Passez plutôt trente des vôtres : je décris ce test dans le guide de l'<a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">automatisation des factures fournisseurs</a>.</p>\n<h3>Quatre contrôles à poser avant de chercher une meilleure IA</h3>\n<ul>\n<li><strong>Les totaux.</strong> Hors taxes plus TVA doit donner le toutes taxes comprises, taux par taux.</li>\n<li><strong>Le doublon.</strong> Même fournisseur, même numéro : la pièce s'arrête avant l'écriture.</li>\n<li><strong>Le SIREN,</strong> le numéro d'une entreprise. Celui du fournisseur est dans votre fichier, ou la facture attend.</li>\n<li><strong>L'IBAN.</strong> S'il a changé, rien ne se paie avant un appel au fournisseur, sur un numéro que vous aviez déjà.</li>\n</ul>\n<p>Aucun ne demande d'IA. Et si une IA lit vos pièces, écrivez-lui trois règles : recopier sans calculer, laisser vide ce qui manque, donner la ligne d'où vient chaque valeur. Mon <a href=\"/ressources/templates-n8n\">modèle n8n de saisie des factures</a>, gratuit, part d'une consigne de ce genre et vérifie les totaux.</p>\n<p>Il arrive que le logiciel bute toujours sur les mêmes documents, ou sur une règle qui n'appartient qu'à votre métier. La <a href=\"/services/agent-traitement-documents\">lecture des pièces</a> par un agent se discute alors. Pour une facture ordinaire, c'est rarement utile.</p>",
+      "html_en": "<h2 id=\"saisie\">Automatiser la saisie comptable : trois pièces, trois façons de se tromper</h2>\n<p>La saisie automatique remplit les champs d'une facture à votre place, puis prépare l'écriture. Selon ce qui arrive, l'outil ne lit pas de la même façon, et il ne se trompe pas au même endroit.</p>\n<table><thead><tr><th>Ce qui arrive</th><th>Comment l'outil le lit</th><th>L'erreur à chercher</th></tr></thead><tbody>\n<tr><td>Une facture électronique, par la plateforme agréée</td><td>Il n'y a rien à lire, les champs sont déjà remplis</td><td>Elle vient du fournisseur, ou du compte proposé</td></tr>\n<tr><td>Un PDF reçu par e-mail</td><td>Le texte est extrait, puis interprété</td><td>Un avoir pris pour une facture, une seule TVA retenue sur deux, l'échéance prise pour la date d'émission</td></tr>\n<tr><td>Un scan ou une photo</td><td>L'image devient du texte : c'est l'OCR, la reconnaissance de caractères</td><td>Un 1 lu comme un 7, une ligne coupée, un montant plausible qui n'est pas sur la page</td></tr>\n</tbody></table>\n<p>Avant de demander à un éditeur son taux de réussite, demandez-lui s'il importe les champs d'une facture électronique ou s'il relit le PDF joint. S'il relit, il réintroduit des erreurs que la réforme supprime.</p>\n<p>Quant aux taux, Dext annonce par exemple <a href=\"https://dext.com/fr/tarifs/entreprise-tpe-pme\" rel=\"noopener noreferrer\" target=\"_blank\">plus de 99 %</a>, sans dire sur quelles factures. Passez plutôt trente des vôtres : je décris ce test dans le guide de l'<a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">automatisation des factures fournisseurs</a>.</p>\n<h3>Quatre contrôles à poser avant de chercher une meilleure IA</h3>\n<ul>\n<li><strong>Les totaux.</strong> Hors taxes plus TVA doit donner le toutes taxes comprises, taux par taux.</li>\n<li><strong>Le doublon.</strong> Même fournisseur, même numéro : la pièce s'arrête avant l'écriture.</li>\n<li><strong>Le SIREN,</strong> le numéro d'une entreprise. Celui du fournisseur est dans votre fichier, ou la facture attend.</li>\n<li><strong>L'IBAN.</strong> S'il a changé, rien ne se paie avant un appel au fournisseur, sur un numéro que vous aviez déjà.</li>\n</ul>\n<p>Aucun ne demande d'IA. Et si une IA lit vos pièces, écrivez-lui trois règles : recopier sans calculer, laisser vide ce qui manque, donner la ligne d'où vient chaque valeur. Mon <a href=\"/ressources/templates-n8n\">modèle n8n de saisie des factures</a>, gratuit, part d'une consigne de ce genre et vérifie les totaux.</p>\n<p>Il arrive que le logiciel bute toujours sur les mêmes documents, ou sur une règle qui n'appartient qu'à votre métier. La <a href=\"/services/agent-traitement-documents\">lecture des pièces</a> par un agent se discute alors. Pour une facture ordinaire, c'est rarement utile.</p>"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Ce que l'automatisation comptable ne fait pas</h2>\n<p>Elle ne remplace ni votre logiciel comptable ni votre expert-comptable : elle alimente la saisie, elle ne la certifie pas. Ce que fait un cabinet et ce qui reste à l'expert est dans le cas d'usage finance et comptabilité ; l'article sur l'IA pour cabinet comptable compare les offres aux cabinets. Pour un cabinet, la page <a href=\"/secteurs/comptabilite\">automatisation comptable et IA pour cabinets d'expertise</a> détaille la collecte des pièces, la relance et la saisie relue.</p>\n<p>Je garde trois contrôles, quel que soit l'outil. Celui qui saisit, celui qui approuve et celui qui paie ne sont pas la même entité, même quand l'une d'elles est une IA. Tout changement d'IBAN se vérifie par un rappel au fournisseur, sur un numéro déjà dans votre fichier. Un échantillon de pièces se relit chaque mois, champ par champ.</p>\n<p>Côté données, la CNIL recommande une charte interne qui fixe les usages autorisés et interdits d'une IA générative, avec l'exclusion de certaines données confidentielles ou personnelles selon le mode de déploiement. Une facture d'indépendant contient un nom, une adresse, parfois un IBAN : décidez ce qui part chez un éditeur avant le premier essai.</p>\n<p>Ne l'automatisez pas si vos factures sont rares et toutes au même gabarit : une règle dans votre logiciel, ou la saisie à la main, coûte moins cher qu'un projet. Pas davantage tant que personne ne sait décrire le circuit d'une facture ; Service-Public Entreprendre demande d'ailleurs aux entreprises de cartographier leurs flux de facturation. Je n'avance aucun gain chiffré : mesurez sur vos pièces avant de promettre quoi que ce soit.</p>",
-      "html_en": "<h2>What accounting automation does not do</h2>\n<p>It replaces neither your accounting software nor your chartered accountant: it feeds data entry, it does not certify it. What a firm does and what stays with the accountant is in the finance and accounting use case; the article on AI for accounting firms compares the offers for firms. For a firm, the page <a href=\"/secteurs/comptabilite\">accounting automation and AI for accounting firms</a> details document collection, reminders and reviewed entries.</p>\n<p>I keep three checks, whatever the tool. The person who enters, the one who approves and the one who pays are not the same entity, even when one of them is an AI. Every IBAN change is checked by calling the supplier back, on a number already in your file. A sample of documents is reread every month, field by field.</p>\n<p>On data, the CNIL recommends an internal charter that sets permitted and forbidden uses of generative AI, excluding some confidential or personal data depending on the deployment mode. A sole trader's invoice holds a name, an address, sometimes an IBAN: decide what goes to a vendor before the first trial.</p>\n<p>Do not automate if your invoices are rare and all share one layout: a rule in your software, or typing by hand, costs less than a project. Nor while nobody can describe an invoice's path; Service-Public Entreprendre also asks companies to map their invoicing flows. I give no figure for gains: measure on your documents before promising anything."
+      "background": "paper",
+      "html_fr": "<h2 id=\"rapprochement\">Rapprochement bancaire, notes de frais, relances : une règle suffit souvent</h2>\n<h3>Le rapprochement bancaire</h3>\n<p>Il s'agit de relier chaque ligne du relevé à sa pièce : ce débit de 312 €, c'est la facture du transporteur. Le logiciel y arrive seul quand le montant et le nom concordent. Il s'arrête devant un virement qui règle quatre factures, un paiement partiel, une commission prélevée au passage. Ces cas-là, voyez-les chaque semaine plutôt que la veille du bilan.</p>\n<h3>Les notes de frais</h3>\n<p>Le salarié photographie son reçu, l'outil en tire la date, le montant et la TVA, un responsable approuve. Fixez les plafonds avant d'ouvrir l'accès, et surveillez un classique : le même repas déclaré par deux collègues.</p>\n<h3>Les relances clients</h3>\n<p>Un rappel avant l'échéance, un autre après, et l'arrêt dès que l'argent arrive : c'est un calendrier, aucune IA n'est nécessaire. J'ai détaillé la séquence et ses limites dans l'article sur la <a href=\"/blog/relance-factures-impayees-automatique-pme\">relance des factures impayées</a>. Pour un litige ou un gros client, quelqu'un décroche son téléphone.</p>",
+      "html_en": "<h2 id=\"rapprochement\">Rapprochement bancaire, notes de frais, relances : une règle suffit souvent</h2>\n<h3>Le rapprochement bancaire</h3>\n<p>Il s'agit de relier chaque ligne du relevé à sa pièce : ce débit de 312 €, c'est la facture du transporteur. Le logiciel y arrive seul quand le montant et le nom concordent. Il s'arrête devant un virement qui règle quatre factures, un paiement partiel, une commission prélevée au passage. Ces cas-là, voyez-les chaque semaine plutôt que la veille du bilan.</p>\n<h3>Les notes de frais</h3>\n<p>Le salarié photographie son reçu, l'outil en tire la date, le montant et la TVA, un responsable approuve. Fixez les plafonds avant d'ouvrir l'accès, et surveillez un classique : le même repas déclaré par deux collègues.</p>\n<h3>Les relances clients</h3>\n<p>Un rappel avant l'échéance, un autre après, et l'arrêt dès que l'argent arrive : c'est un calendrier, aucune IA n'est nécessaire. J'ai détaillé la séquence et ses limites dans l'article sur la <a href=\"/blog/relance-factures-impayees-automatique-pme\">relance des factures impayées</a>. Pour un litige ou un gros client, quelqu'un décroche son téléphone.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"facture-electronique\">Que change la facture électronique pour votre comptabilité ?</h2>\n<p>Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques. Les grandes entreprises et celles de taille intermédiaire en émettent déjà. Les PME et les microentreprises suivront au plus tard le 1er septembre 2027, d'après la DGFiP, l'administration fiscale. D'ici là, vous recevrez les deux : des factures en champs, et des PDF. Vos fournisseurs étrangers, eux, resteront au PDF.</p>\n<p>La réception passe par une plateforme agréée. Vous la choisissez seul, ou avec votre logiciel, votre banque ou votre expert-comptable, dans la <a href=\"https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees\" rel=\"noopener noreferrer\" target=\"_blank\">liste publiée par impots.gouv.fr</a>. Pour celui qui saisit, quatre choses changent :</p>\n<ul>\n<li><strong>Le doublon devient courant.</strong> La même facture peut arriver par la plateforme et par e-mail. Comparez le numéro, le fournisseur, la date et les montants, gardez un exemplaire de référence, marquez l'autre comme copie (<a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">guide pratique de la DGFiP</a>, décembre 2026).</li>\n<li><strong>Un PDF reste recevable.</strong> Il ne s'écarte pas pour cette seule raison : si l'achat est réel, vous pouvez le payer et déduire la TVA.</li>\n<li><strong>Une erreur se signale sur la plateforme.</strong> Un refus est motivé et définitif. Pour un simple litige, il existe des statuts provisoires.</li>\n<li><strong>Quatre mentions s'ajoutent :</strong> le SIREN du client, la nature de l'opération, l'adresse de livraison si elle diffère, l'option pour la TVA d'après les débits. Les entreprises qui émettent déjà en électronique les doivent depuis septembre 2026, les PME en septembre 2027 seulement (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F31808\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public Entreprendre</a>, août 2026). N'écartez donc pas la facture d'un petit fournisseur parce que votre SIREN y manque.</li>\n</ul>\n<p>Vous vendez des services et payez la TVA à l'encaissement ? La date et le montant encaissés seront transmis eux aussi : votre suivi des paiements devra être exact.</p>\n<p>En retard sur la réception ? Aucune sanction ne vise les manquements de 2026. Dès 2027, l'administration regardera si vous avez engagé la démarche : gardez-en la trace. La marche à suivre est dans l'article sur la <a href=\"/blog/facture-electronique-reception-pme\">réception des factures électroniques</a>.</p>",
+      "html_en": "<h2>What e-invoicing changes, as of 23 December 2026</h2>\n<p>According to the DGFiP factsheets updated in June and October 2026, every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps issue them from that date; SMBs and micro-enterprises will do so by 1 September 2027 at the latest. Until then you will receive a mix of electronic invoices and PDFs: a plain PDF is not an electronic invoice.</p>\n<p>Receiving goes through an approved platform, chosen directly or through your management software, your accounting software, your chartered accountant or your bank. impots.gouv.fr publishes the list of approved platforms. An electronic invoice follows a standardised form: reading matters less, checking matters more.</p>\n<p>The trap of the period is the duplicate: the same invoice can arrive through the platform and by email. The DGFiP asks you to compare the number, supplier, customer, date and amounts, to keep one reference invoice and to mark the others as duplicates. This check can be programmed, and I put it before everything else.</p>\n<p>Two points touch accounting closely. For services whose VAT is due on receipt of payment, the supplier sends the date and amount collected through the invoice's \"Collected\" status: your payment tracking, which also stops your reminders, must therefore be exact. Then, sales to individuals or abroad stay outside e-invoicing, but their data goes out through e-reporting, on the same calendar as issuing.</p>\n<p>On penalties, the two official messages now say the same thing. On 1 September 2026, the minister for Action and Public Accounts stated that \"no penalty will be applied in 2026\". The DGFiP practical guide, updated in December 2026, says so too for breaches that occurred in 2026, even if they are found later. From 1 January 2027, the administration will distinguish companies that act to comply from those that have taken no step. For receiving, a three-month formal notice comes before any fine. So keep a record of your steps.</p>"
     },
     {
       "type": "lead-capture-band",
       "lead_magnet": "grille-taches-a-automatiser",
       "background": "ink",
       "anchor_id": "recevoir-grille-taches",
-      "kicker_fr": "§ Grille gratuite",
+      "kicker_fr": "Grille gratuite",
       "kicker_en": "§ Free worksheet",
       "h2_fr": "Classez vos tâches avant d'en automatiser une",
       "h2_en": "Rank your tasks before automating one",
-      "body_fr": "La grille se remplit en ligne, en dix minutes pour cinq tâches. L'e-mail vous en garde le lien, pour la remplir à tête reposée ou avec votre comptable.",
+      "body_fr": "Dix minutes en ligne pour cinq tâches, comptables ou non. L'e-mail vous garde le lien, pour la finir à tête reposée ou avec votre comptable.",
       "body_en": "The grid is filled in online, in ten minutes for five tasks. The email keeps the link for you, to fill it in later or with your accountant.",
       "benefits_fr": [
         "Le lien vers la grille, qui calcule les heures par mois et classe vos tâches par priorité",
@@ -205,9 +224,109 @@
       "submit_label_en": "Get the link"
     },
     {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "variant": "editorial",
+      "kicker_fr": "Logiciels",
+      "kicker_en": "Logiciels",
+      "heading_fr": "Quels logiciels automatisent déjà la comptabilité d'une PME ?",
+      "heading_en": "Quels logiciels automatisent déjà la comptabilité d'une PME ?",
+      "caption_fr": "Pages de prix de décembre 2026, hors taxes et par mois. Le vôtre n'y est pas ? Posez les quatre premières questions à son éditeur.",
+      "caption_en": "Pages de prix de décembre 2026, hors taxes et par mois. Le vôtre n'y est pas ? Posez les quatre premières questions à son éditeur.",
+      "columns_fr": [
+        "Ce que vous cherchez",
+        "Pennylane",
+        "Qonto",
+        "Dext"
+      ],
+      "columns_en": [
+        "Ce que vous cherchez",
+        "Pennylane",
+        "Qonto",
+        "Dext"
+      ],
+      "rows_fr": [
+        [
+          "Lire une facture en PDF",
+          "Oui ; écritures par règles dans l'offre à 79 €",
+          "Oui, pour préparer le paiement et l'écriture",
+          "Oui, 250 documents par mois"
+        ],
+        [
+          "Rapprocher la banque",
+          "Oui, dès l'offre à 7 €",
+          "Oui : reçus et factures reliés aux opérations du compte",
+          "Il récupère vos opérations bancaires"
+        ],
+        [
+          "Gérer les notes de frais",
+          "Dès l'offre à 24 €",
+          "Oui, selon l'offre, remboursement compris",
+          "Oui, d'après la photo du reçu"
+        ],
+        [
+          "Relancer les clients",
+          "Dès l'offre à 24 €",
+          "Avec un module à 12 € de plus",
+          "Rien d'annoncé"
+        ],
+        [
+          "Entrer dans l'outil",
+          "7 €, pour un utilisateur",
+          "49 € pour une TPE ou une PME, compte bancaire compris",
+          "25 €, payés à l'année"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Lire une facture en PDF",
+          "Oui ; écritures par règles dans l'offre à 79 €",
+          "Oui, pour préparer le paiement et l'écriture",
+          "Oui, 250 documents par mois"
+        ],
+        [
+          "Rapprocher la banque",
+          "Oui, dès l'offre à 7 €",
+          "Oui : reçus et factures reliés aux opérations du compte",
+          "Il récupère vos opérations bancaires"
+        ],
+        [
+          "Gérer les notes de frais",
+          "Dès l'offre à 24 €",
+          "Oui, selon l'offre, remboursement compris",
+          "Oui, d'après la photo du reçu"
+        ],
+        [
+          "Relancer les clients",
+          "Dès l'offre à 24 €",
+          "Avec un module à 12 € de plus",
+          "Rien d'annoncé"
+        ],
+        [
+          "Entrer dans l'outil",
+          "7 €, pour un utilisateur",
+          "49 € pour une TPE ou une PME, compte bancaire compris",
+          "25 €, payés à l'année"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"cout\">Combien coûte l'automatisation comptable d'une PME ?</h2>\n<p>De rien du tout à quelques milliers d'euros, selon le niveau où vous vous arrêtez. Prenez-les dans l'ordre.</p>\n<table><thead><tr><th>Niveau</th><th>Ce que vous payez</th><th>Arrêtez-vous là si</th></tr></thead><tbody>\n<tr><td>1. Une fonction de votre logiciel</td><td>Rien, ou l'offre du dessus : 7 à 79 € HT par mois chez Pennylane, 25 € chez Dext</td><td>Vos pièces sont courantes et vos règles simples</td></tr>\n<tr><td>2. Un lien monté par vous entre deux logiciels</td><td>20 € par mois pour n8n en ligne, et une demi-journée à deux jours de travail pour une première automatisation simple (<a href=\"https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution\" rel=\"noopener noreferrer\" target=\"_blank\">France Num</a>, juillet 2026)</td><td>Il manque un seul lien, et quelqu'un chez vous aime ce genre de réglage</td></tr>\n<tr><td>3. Un montage sur mesure</td><td>Dès {{prix.pilote}} € HT chez Waimia, sur devis, puis dès {{prix.maintenance.p1}} € HT par mois</td><td>Une règle n'appartient qu'à vous, ou vos pièces ne ressemblent à aucune autre</td></tr>\n</tbody></table>\n<p>Le coût qu'on oublie est celui de la relecture. Prenez 120 pièces par mois, à 5 minutes chacune : 10 heures. L'outil en met une sur cinq de côté, et vous les reprenez à la main ; les autres se relisent en une minute. Il vous reste 3 h 36. C'est un exemple, pas une mesure : refaites-le avec vos pièces et une montre.</p>\n<p>Le troisième niveau est le métier d'une <a href=\"/services/systemes-operationnels-ia\">agence d'automatisation IA</a>. Passez d'abord par les deux premiers.</p>",
+      "html_en": "<h2 id=\"cout\">Combien coûte l'automatisation comptable d'une PME ?</h2>\n<p>De rien du tout à quelques milliers d'euros, selon le niveau où vous vous arrêtez. Prenez-les dans l'ordre.</p>\n<table><thead><tr><th>Niveau</th><th>Ce que vous payez</th><th>Arrêtez-vous là si</th></tr></thead><tbody>\n<tr><td>1. Une fonction de votre logiciel</td><td>Rien, ou l'offre du dessus : 7 à 79 € HT par mois chez Pennylane, 25 € chez Dext</td><td>Vos pièces sont courantes et vos règles simples</td></tr>\n<tr><td>2. Un lien monté par vous entre deux logiciels</td><td>20 € par mois pour n8n en ligne, et une demi-journée à deux jours de travail pour une première automatisation simple (<a href=\"https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution\" rel=\"noopener noreferrer\" target=\"_blank\">France Num</a>, juillet 2026)</td><td>Il manque un seul lien, et quelqu'un chez vous aime ce genre de réglage</td></tr>\n<tr><td>3. Un montage sur mesure</td><td>Dès {{prix.pilote}} € HT chez Waimia, sur devis, puis dès {{prix.maintenance.p1}} € HT par mois</td><td>Une règle n'appartient qu'à vous, ou vos pièces ne ressemblent à aucune autre</td></tr>\n</tbody></table>\n<p>Le coût qu'on oublie est celui de la relecture. Prenez 120 pièces par mois, à 5 minutes chacune : 10 heures. L'outil en met une sur cinq de côté, et vous les reprenez à la main ; les autres se relisent en une minute. Il vous reste 3 h 36. C'est un exemple, pas une mesure : refaites-le avec vos pièces et une montre.</p>\n<p>Le troisième niveau est le métier d'une <a href=\"/services/systemes-operationnels-ia\">agence d'automatisation IA</a>. Passez d'abord par les deux premiers.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"limites\">Que garder pour vous, et pour votre expert-comptable ?</h2>\n<p>L'outil prépare, il ne certifie pas. La validation des écritures, les déclarations et les choix de clôture restent à une personne. Parlez-en à votre cabinet avant de choisir : il reprendra les écritures, et il a peut-être déjà un outil à vous ouvrir.</p>\n<p>Trois garde-fous, quel que soit le logiciel. Saisir, approuver, payer : trois personnes, ou au moins trois étapes séparées. Un échantillon de pièces se relit chaque mois, champ par champ. Et l'outil n'a aucun droit de paiement.</p>\n<h3>Cinq erreurs à éviter</h3>\n<ul>\n<li>Acheter un outil avant d'avoir une seule adresse pour les factures.</li>\n<li>Juger la lecture sur une facture de démonstration.</li>\n<li>Relancer les clients quand les encaissements ont deux semaines de retard.</li>\n<li>Envoyer des pièces à une IA sans avoir écrit ce qui peut sortir : elles portent des noms, des adresses, parfois un IBAN. La CNIL recommande une charte interne.</li>\n<li>Lancer le projet sans nommer celui qui relit ce que l'outil met de côté.</li>\n</ul>\n<p>Et n'automatisez rien si vos factures sont rares et se ressemblent toutes : la saisie à la main coûte moins cher.</p>\n<p>Vous êtes le cabinet, et non l'entreprise ? Lisez plutôt la page <a href=\"/secteurs/comptabilite\">IA et automatisation pour cabinets comptables</a>. Le <a href=\"/services/site-internet-expert-comptable\">site d'un cabinet comptable</a> a aussi la sienne.</p>",
+      "html_en": "<h2>What accounting automation does not do</h2>\n<p>It replaces neither your accounting software nor your chartered accountant: it feeds data entry, it does not certify it. What a firm does and what stays with the accountant is in the finance and accounting use case; the article on AI for accounting firms compares the offers for firms. For a firm, the page <a href=\"/secteurs/comptabilite\">accounting automation and AI for accounting firms</a> details document collection, reminders and reviewed entries.</p>\n<p>I keep three checks, whatever the tool. The person who enters, the one who approves and the one who pays are not the same entity, even when one of them is an AI. Every IBAN change is checked by calling the supplier back, on a number already in your file. A sample of documents is reread every month, field by field.</p>\n<p>On data, the CNIL recommends an internal charter that sets permitted and forbidden uses of generative AI, excluding some confidential or personal data depending on the deployment mode. A sole trader's invoice holds a name, an address, sometimes an IBAN: decide what goes to a vendor before the first trial.</p>\n<p>Do not automate if your invoices are rare and all share one layout: a rule in your software, or typing by hand, costs less than a project. Nor while nobody can describe an invoice's path; Service-Public Entreprendre also asks companies to map their invoicing flows. I give no figure for gains: measure on your documents before promising anything."
+    },
+    {
       "type": "related-cards-band",
       "background": "paper",
-      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_fr": "Pour aller plus loin",
       "kicker_en": "§ Go further",
       "cards": [
         {
@@ -221,11 +340,11 @@
         },
         {
           "kicker_fr": "Secteur",
-          "kicker_en": "Sector",
-          "title_fr": "L'IA dans un cabinet d'expertise comptable",
-          "title_en": "AI in accounting firms",
-          "lead_fr": "De la pièce réclamée à la révision : sept tâches, avec leur outil et leur risque.",
-          "lead_en": "Accounting automation for accounting firms: data entry, supplier invoices, document reminders, an AI agent, Sage and Pennylane. Free 45-minute audit.",
+          "kicker_en": "Use case",
+          "title_fr": "Automatiser dans un cabinet comptable",
+          "title_en": "What stays with the accountant",
+          "lead_fr": "Collecte des pièces, relances et saisie relue, côté cabinet.",
+          "lead_en": "What AI handles, what stays human.",
           "href": "/secteurs/comptabilite"
         },
         {
@@ -242,50 +361,58 @@
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "h2_fr": "Automatisation comptable : questions fréquentes",
+      "h2_fr": "Automatisation comptable : vos questions",
       "h2_en": "Accounting automation: frequently asked questions",
       "items": [
         {
-          "q_fr": "Ma PME doit-elle déjà agir sur la facture électronique ?",
-          "a_fr": "Oui, pour la réception : depuis le 1er septembre 2026, vous devez avoir choisi une plateforme agréée pour recevoir les factures de vos fournisseurs. L'émission ne vous oblige qu'au 1er septembre 2027 au plus tard (DGFiP, fiche 3).",
-          "q_en": "Does my SMB already have to act on e-invoicing?",
-          "a_en": "Yes, for receiving: since 1 September 2026 you must have chosen an approved platform to receive your suppliers' invoices. Issuing only binds you by 1 September 2027 at the latest (DGFiP, factsheet 3)."
+          "q_fr": "Comment automatiser la comptabilité d'une petite entreprise ?",
+          "q_en": "Comment automatiser la comptabilité d'une petite entreprise ?",
+          "a_fr": "En trois gestes. Une seule adresse et une plateforme agréée pour recevoir les factures. Puis la lecture automatique de votre logiciel, que vous relisez en entier le premier mois. Enfin le rapprochement bancaire, une fois que chaque dépense a sa pièce. Le reste peut attendre.",
+          "a_en": "En trois gestes. Une seule adresse et une plateforme agréée pour recevoir les factures. Puis la lecture automatique de votre logiciel, que vous relisez en entier le premier mois. Enfin le rapprochement bancaire, une fois que chaque dépense a sa pièce. Le reste peut attendre."
         },
         {
-          "q_fr": "Un PDF reçu par e-mail est-il encore recevable ?",
-          "a_fr": "Oui. Selon le guide pratique de la DGFiP, une facture reçue par e-mail, en PDF ou sur papier ne doit pas être écartée pour cette seule raison, si elle correspond à une opération réelle. Vous pouvez la payer et déduire la TVA, sans payer deux fois une même facture reçue par deux canaux.",
-          "q_en": "Is a PDF received by email still acceptable?",
-          "a_en": "Yes. According to the DGFiP practical guide, an invoice received by email, as a PDF or on paper must not be set aside for that reason alone, if it matches a real transaction. You can pay it and deduct the VAT, without paying twice an invoice received through two channels."
+          "q_fr": "L'IA va-t-elle remplacer mon expert-comptable ?",
+          "q_en": "L'IA va-t-elle remplacer mon expert-comptable ?",
+          "a_fr": "Non. En comptabilité, l'IA lit des pièces, propose un compte et rédige une relance. Elle écrit aussi un chiffre faux avec assurance. Les écritures, les déclarations et les paiements restent validés par une personne, et votre expert-comptable garde son rôle de conseil.",
+          "a_en": "Non. En comptabilité, l'IA lit des pièces, propose un compte et rédige une relance. Elle écrit aussi un chiffre faux avec assurance. Les écritures, les déclarations et les paiements restent validés par une personne, et votre expert-comptable garde son rôle de conseil."
         },
         {
-          "q_fr": "L'automatisation comptable remplace-t-elle l'expert-comptable ?",
-          "a_fr": "Non. L'outil lit, rapproche et propose ; l'approbation, le paiement, la validation des écritures et les déclarations restent à une personne. Votre expert-comptable peut d'ailleurs être l'intermédiaire par lequel vous recevez vos factures.",
-          "q_en": "Does accounting automation replace the chartered accountant?",
-          "a_en": "No. The tool reads, matches and proposes; approval, payment, validation of entries and tax returns stay with a person. Your chartered accountant can even be the intermediary through which you receive your invoices."
+          "q_fr": "Peut-on saisir ses factures avec ChatGPT ou Claude ?",
+          "q_en": "Peut-on saisir ses factures avec ChatGPT ou Claude ?",
+          "a_fr": "Pour un essai, oui, avec un compte professionnel dont les données ne servent pas à l'entraînement, et la consigne de recopier sans calculer. Vérifiez les totaux ensuite. Pour un usage régulier, un logiciel qui crée l'écriture vous évite le copier-coller.",
+          "a_en": "Pour un essai, oui, avec un compte professionnel dont les données ne servent pas à l'entraînement, et la consigne de recopier sans calculer. Vérifiez les totaux ensuite. Pour un usage régulier, un logiciel qui crée l'écriture vous évite le copier-coller."
         },
         {
-          "q_fr": "Par quelle tâche commencer ?",
-          "a_fr": "Par la réception et le dédoublonnage des factures, puis la saisie. Je garde les relances clients pour la suite, une fois la facturation propre. Si vous hésitez, l'audit gratuit de 45 minutes classe vos tâches.",
-          "q_en": "Which task should I start with?",
-          "a_en": "With receiving and de-duplicating invoices, then data entry. I keep customer reminders for later, once invoicing is clean. If you hesitate, the free 45-minute audit ranks your tasks."
+          "q_fr": "Un PDF reçu par e-mail est-il une facture électronique ?",
+          "q_en": "Un PDF reçu par e-mail est-il une facture électronique ?",
+          "a_fr": "Non. La DGFiP le rappelle : un simple PDF envoyé par e-mail n'en est pas une au sens de la réforme. Il se traite quand même, si l'achat est réel. Vos fournisseurs PME peuvent en envoyer jusqu'au 1er septembre 2027.",
+          "a_en": "Non. La DGFiP le rappelle : un simple PDF envoyé par e-mail n'en est pas une au sens de la réforme. Il se traite quand même, si l'achat est réel. Vos fournisseurs PME peuvent en envoyer jusqu'au 1er septembre 2027."
         },
         {
-          "q_fr": "Peut-on envoyer ses factures à un outil d'IA ?",
-          "a_fr": "Cela se décide donnée par donnée. La CNIL recommande une charte interne des usages autorisés et interdits : si l'éditeur peut réutiliser les données, certaines données personnelles ou confidentielles doivent rester dehors. Testez d'abord sur des factures sans donnée sensible.",
-          "q_en": "Can you send your invoices to an AI tool?",
-          "a_en": "It is decided data item by data item. The CNIL recommends an internal charter of permitted and forbidden uses: if the vendor may reuse the data, some personal or confidential data must stay out. Test first on invoices with no sensitive data."
+          "q_fr": "Rapprochement et lettrage : quelle différence ?",
+          "q_en": "Rapprochement et lettrage : quelle différence ?",
+          "a_fr": "Le rapprochement compare votre relevé de banque à votre comptabilité. Le lettrage relie un paiement à la facture qu'il solde, dans le compte d'un client ou d'un fournisseur. Le premier dit si tout est enregistré, le second qui vous doit encore quelque chose.",
+          "a_en": "Le rapprochement compare votre relevé de banque à votre comptabilité. Le lettrage relie un paiement à la facture qu'il solde, dans le compte d'un client ou d'un fournisseur. Le premier dit si tout est enregistré, le second qui vous doit encore quelque chose."
+        },
+        {
+          "q_fr": "Combien de temps faut-il pour s'y mettre ?",
+          "q_en": "Combien de temps faut-il pour s'y mettre ?",
+          "a_fr": "Pour une première automatisation simple, France Num compte une demi-journée à deux jours de travail. Ajoutez un mois de double contrôle, pendant lequel vous relisez tout : c'est lui qui dira si l'outil lit juste chez vous.",
+          "a_en": "Pour une première automatisation simple, France Num compte une demi-journée à deux jours de travail. Ajoutez un mois de double contrôle, pendant lequel vous relisez tout : c'est lui qui dira si l'outil lit juste chez vous."
         }
-      ]
+      ],
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes"
     },
     {
       "type": "footer-cta-band",
       "background": "ink",
       "rounded": true,
-      "kicker_fr": "§ Avant de choisir un outil",
+      "kicker_fr": "Avant de choisir un outil",
       "kicker_en": "§ Before choosing a tool",
-      "h2_fr": "Vos pièces, vos flux, un ordre de marche.",
+      "h2_fr": "Vos pièces arrivent par combien de chemins ?",
       "h2_en": "Your documents, your flows, an order of march.",
-      "subtitle_fr": "Quarante-cinq minutes en visio, gratuites et sans engagement. On cartographie vos flux de pièces, on repère ce qu'un logiciel du marché couvre déjà, et vous repartez avec un premier chantier classé.",
+      "subtitle_fr": "Comptez-les avant d'acheter quoi que ce soit. Pour une question précise, quinze minutes d'appel avec moi suffisent. L'audit, lui, dure 45 minutes et regarde toute l'entreprise. Les deux sont gratuits.",
       "subtitle_en": "Forty-five minutes on a call, free and with no commitment. We map your document flows, spot what off-the-shelf software already covers, and you leave with a first ranked project.",
       "buttons": [
         {
@@ -295,9 +422,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Voir le service",
+          "label_fr": "Recevoir la grille des tâches",
           "label_en": "See the service",
-          "href": "/services/systemes-operationnels-ia",
+          "href": "#recevoir-grille-taches",
           "variant": "ghost"
         }
       ]
@@ -339,26 +466,39 @@
       "type": "state"
     },
     {
-      "name": "Ministère de l'Action et des Comptes publics, communiqué n° 980 « La facturation électronique démarre aujourd'hui : priorité à l'accompagnement des entreprises » (1er septembre 2026), lu le 6 décembre 2026",
-      "url": "https://presse.economie.gouv.fr/la-facturation-demarre-aujourdhui-priorite-a-laccompagnement-des-entreprises/",
-      "type": "state",
-      "publishedAt": "2026-09-01"
-    },
-    {
-      "name": "Service-Public Entreprendre, La facturation électronique est effective depuis le 1er septembre 2026 (publié le 2 septembre 2026), lu le 6 décembre 2026",
-      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18953",
-      "type": "state",
-      "publishedAt": "2026-09-02"
-    },
-    {
-      "name": "Service-Public Entreprendre, Délais de paiement entre professionnels et pénalités de retard (vérifié le 7 août 2026), lu le 6 décembre 2026",
-      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
-      "type": "state"
-    },
-    {
       "name": "CNIL, Les questions-réponses de la CNIL sur l'utilisation d'un système d'IA générative, lu le 6 décembre 2026",
       "url": "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
       "type": "state"
+    },
+    {
+      "name": "Service-Public Entreprendre, Mentions obligatoires sur une facture (vérifié le 11 août 2026), lu le 25 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F31808",
+      "type": "state"
+    },
+    {
+      "name": "France Num, L'automatisation : une solution indispensable pour gagner du temps et mieux gérer sa TPE PME (mis à jour le 9 juillet 2026), lu le 25 décembre 2026",
+      "url": "https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution",
+      "type": "state"
+    },
+    {
+      "name": "Pennylane, page des tarifs (lue le 25 décembre 2026)",
+      "url": "https://www.pennylane.com/fr/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Qonto, page des tarifs (lue le 25 décembre 2026)",
+      "url": "https://qonto.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Qonto, préparation comptable : rapprochement des opérations et des pièces (lue le 25 décembre 2026)",
+      "url": "https://qonto.com/fr/pre-accounting",
+      "type": "enterprise"
+    },
+    {
+      "name": "Dext, page des tarifs (lue le 25 décembre 2026)",
+      "url": "https://dext.com/fr/tarifs/entreprise-tpe-pme",
+      "type": "enterprise"
     }
   ],
   "tags": [
@@ -372,5 +512,5 @@
   ],
   "title_en": "Accounting automation: what to delegate, and in what order",
   "title_fr": "Automatisation comptable : quoi déléguer, dans quel ordre",
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-25"
 }

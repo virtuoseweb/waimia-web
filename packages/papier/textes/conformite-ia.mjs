@@ -36,7 +36,7 @@ const chez = (id) => sections.find((s) => s.id === id), sources = [...new Set((c
 Object.assign(sections[0], {
   regles: ['AI Act', 'RGPD'],
   reperes: [['calendrier', page.maj ? `Mis à jour le ${jour(page.maj)}` : '', '#calendrier'], ['sources', sources.join(', '), '#sources']].filter(([, , a]) => chez(a.slice(1))),
-  sommaire: [['Calendrier', 'calendrier'], ['Vos usages', 'categories'], ['Six questions', 'six-questions'], ['Nos mesures', 'mesures'], ['Questions', sections.find((s) => s.bloc === 'questions')?.id]].filter(([, a]) => chez(a)).map(([t, a]) => [t, `#${a}`]),
+  sommaire: [['À écrire', 'documents'], ['Calendrier', 'calendrier'], ['Vos usages', 'categories'], ['Six questions', 'six-questions'], ['Nos mesures', 'mesures'], ['Questions', sections.find((s) => s.bloc === 'questions')?.id]].filter(([, a]) => chez(a)).map(([t, a]) => [t, `#${a}`]),
 });
 sections.splice(sections.findIndex((s) => s.bloc === 'cloture'), 0, { id: 'meme-sujet', bloc: 'bibliotheque', h2: 'Sur le même sujet', groupes });
 

@@ -73,6 +73,14 @@
       "a": "Le guide du CNB demande de ne jamais communiquer à une IA générative des données relatives aux dossiers ou aux clients, et de pseudonymiser ou d'anonymiser avant tout usage. Nous commençons donc par les tâches sans donnée de dossier : veille, modèles de courriers, planning. Pour les pièces d'un dossier, l'hébergement et le fournisseur du modèle se tranchent avant tout prototype."
     },
     {
+      "q": "Comment automatiser les documents juridiques d'un cabinet ?",
+      "a": "Partez d'un modèle d'acte ou de courrier que vous réutilisez déjà. On relève ce qui change d'une fois à l'autre (noms, dates, montants), l'outil remplit ces champs depuis votre logiciel ou un formulaire, et un juriste relit avant l'envoi. Cette partie se fait sans IA, par des règles. L'IA ne vient qu'ensuite, pour proposer une formulation sur un texte pseudonymisé. Commencez par une lettre que le cabinet envoie chaque semaine : convocation ou relance d'honoraires."
+    },
+    {
+      "q": "Quelle IA juridique gratuite, et que peut-on lui confier ?",
+      "a": "Des textes publics seulement : résumer une loi, reformuler un courrier sans nom ni fait reconnaissable. Une IA gratuite peut aussi inventer une référence, chaque citation se vérifie donc à la source. Pour chercher sans rien payer, Légifrance et Judilibre, le moteur de la Cour de cassation, sont publics : ils ne rédigent pas, mais la source est officielle."
+    },
+    {
       "q": "ChatGPT ou Claude suffisent-ils pour un cabinet ?",
       "a": "Le guide du CNB recommande la plus grande prudence avec les IA génératives gratuites, qui ne garantissent pas la protection du secret professionnel. Un abonnement payant ne règle pas tout : il faut encore savoir ce que le fournisseur conserve, où il traite les données et si elles servent à l'entraînement. Nous le notons avant tout branchement."
     },
@@ -83,10 +91,6 @@
     {
       "q": "L'IA peut-elle rédiger un acte notarié ?",
       "a": "Elle peut préparer un projet à partir de vos modèles ; le notaire relit, corrige et valide. Le guide de l'IEJ du Conseil supérieur du notariat rappelle que le notaire est seul responsable de l'acte et reste tenu au secret professionnel, qui s'étend à ses collaborateurs et à ses prestataires. Un projet préparé par l'IA ne change rien à cette responsabilité."
-    },
-    {
-      "q": "Faut-il remplacer votre outil de recherche juridique ?",
-      "a": "Non. Pour la recherche juridique, les éditeurs spécialisés ont leurs bases et leurs équipes. Nous travaillons ce qui les entoure : vos courriers type, vos courriels, vos rappels, votre facturation. L'audit dit si votre outil actuel suffit."
     },
     {
       "q": "Combien coûte l'IA pour un cabinet ou une étude ?",
@@ -124,7 +128,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Avocat IA : ce que l'IA prépare dans un cabinet, et ce qu'elle ne touche pas</h2>\n<p>Un collaborateur cherche la clause qu'un associé a rédigée l'an dernier : elle est dans un dossier, dans une boîte mail ou dans une tête. Les pièces se recopient d'un dossier à l'autre, tout se règle en urgence la veille d'une audience ou d'une signature, et chaque tâche manuelle touche des documents couverts par le secret professionnel. C'est ce travail de recherche et de recopie que l'avocat IA prépare en premier, sans toucher aux dossiers des clients.</p>\n<p>Avocat IA désigne les outils qui préparent le travail du cabinet : veille sur les textes publics, premiers jets de courriers, tri des pièces. Une IA ne reçoit pas les dossiers de vos clients tant que le secret professionnel n'est pas tenu, et ne signe rien : le juriste décide. L'IA notaire suit la même ligne : l'acte reste celui du notaire.</p>\n<p>Je classe les données en trois niveaux. Les textes et décisions publics ne posent aucun problème de secret. Vos propres modèles de documents en posent peu. Les pièces d'un dossier sont tout le sujet, traité plus bas. Nous ouvrons donc par le premier niveau, et je déconseille de commencer par la rédaction d'actes ou la relecture des contrats de vos clients : le résultat est difficile à vérifier et le risque est maximal.</p>",
+      "html_fr": "<h2>Avocat IA : ce que l'IA prépare dans un cabinet, et ce qu'elle ne touche pas</h2>\n<p>Un avocat peut confier à l'IA la veille sur les textes publics, la recherche dans ses propres modèles et une première version de courrier, relue avant l'envoi. Les pièces d'un dossier, couvertes par le secret, attendent que l'outil et son hébergement soient choisis. Waimia installe la première tâche dès {{prix.pilote}} € HT, sur devis.</p>\n<p>Un collaborateur cherche la clause qu'un associé a rédigée l'an dernier : elle est dans un dossier, dans une boîte mail ou dans une tête. Les pièces se recopient d'un dossier à l'autre, tout se règle en urgence la veille d'une audience ou d'une signature, et chaque tâche manuelle touche des documents couverts par le secret professionnel. C'est ce travail de recherche et de recopie que l'avocat IA prépare en premier, sans toucher aux dossiers des clients.</p>\n<p>« Avocat IA » désigne donc un outil qui prépare le travail du cabinet, jamais quelqu'un qui conseille à votre place. Une IA ne signe rien : le juriste décide. L'IA notaire suit la même ligne : l'acte reste celui du notaire.</p>\n<p>Je classe les données en trois niveaux. Les textes et décisions publics ne posent aucun problème de secret. Vos propres modèles de documents en posent peu. Les pièces d'un dossier sont tout le sujet, traité plus bas. Nous ouvrons donc par le premier niveau, et je déconseille de commencer par la rédaction d'actes ou la relecture des contrats de vos clients : le résultat est difficile à vérifier et le risque est maximal.</p>",
       "html_en": "<h2>AI for lawyers: what AI prepares in a firm, and what it does not touch</h2>\n<p>A colleague looks for the clause a partner drafted last year: it is in a file, in a mailbox or in someone's head. Documents are copied from one file to another, everything is settled in a rush the day before a hearing or a signing, and every manual task touches documents covered by professional secrecy. That search and copying work is what AI for lawyers (avocat IA) prepares first, without touching clients' files.</p>\n<p>AI for lawyers (avocat IA) means the tools that prepare the firm's work: monitoring public texts, first drafts of letters, sorting documents. An AI does not receive your clients' files unless professional secrecy is upheld, and it signs nothing: the lawyer decides. AI for notaries follows the same line: the deed stays the notary's.</p>\n<p>I sort data into three levels. Public texts and decisions raise no secrecy issue. Your own document templates raise little. The documents in a client file are the whole subject, covered below. So we start with the first level, and I advise against starting with drafting deeds or reviewing your clients' contracts: the result is hard to check and the risk is highest.</p>"
     },
     {
@@ -138,7 +142,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2>Huit tâches, l'outil, ce qui change, le risque</h2>\n<p>L'automatisation de documents juridiques part des modèles du cabinet : l'outil remplit, le juriste valide. Le niveau de risque est notre appréciation, pas une classification du règlement. Les trois outils sont ceux que nous utilisons : Claude, n8n et l'agent sur mesure.</p>\n<table><thead><tr><th>Tâche</th><th>Outil</th><th>Ce que ça change</th><th>Risque</th></tr></thead><tbody><tr><td>Veille sur les textes et décisions publics</td><td>n8n et Claude</td><td>Un relevé trié par matière, que le juriste lit au lieu de le chercher</td><td>Faible : données publiques</td></tr><tr><td>Recherche et synthèse sur sources publiques, avec les références</td><td>Agent sur mesure, comme LegiCheck</td><td>Une première note sourcée ; chaque citation reste à vérifier</td><td>Faible à moyen : une référence erronée se glisse vite</td></tr><tr><td>Premier jet d'un courrier type depuis un modèle du cabinet</td><td>Claude</td><td>Le modèle est rempli, le juriste corrige</td><td>Moyen : à faire sur des données pseudonymisées</td></tr><tr><td>Relances d'honoraires, confirmations de rendez-vous, planning</td><td>n8n</td><td>Moins de relances à la main</td><td>Faible</td></tr><tr><td>Réponses aux questions pratiques du site (horaires, pièces à fournir, déroulé)</td><td>Agent et base de connaissance</td><td>Moins d'appels pour des questions déjà tranchées, sans réponse juridique individuelle</td><td>Moyen</td></tr><tr><td>Tri, nommage et liste des pièces manquantes avant un rendez-vous</td><td>n8n et Claude</td><td>Le dossier est prêt quand le client arrive</td><td>Élevé : ce sont les pièces du dossier</td></tr><tr><td>Relecture d'un contrat contre la liste de clauses du cabinet</td><td>Agent sur mesure</td><td>Les écarts sont signalés, le juriste tranche</td><td>Élevé : texte du client, couvert par le secret</td></tr><tr><td>Étude notariale : liste des pièces à fournir avant la signature, rappels au client</td><td>n8n</td><td>Le client arrive avec les bonnes pièces ; le notaire rédige et valide l'acte</td><td>Moyen</td></tr></tbody></table>\n<p>Les lignes à risque élevé ne partent pas en pilote avant trois réponses : où l'outil tourne, ce que le fournisseur du modèle conserve, et qui relit. Elles se tranchent avec le cadre qui suit.</p>",
+      "html_fr": "<h2>Huit tâches, l'outil, ce qui change, le risque</h2>\n<p>L'automatisation de documents juridiques part des modèles du cabinet : l'outil remplit, le juriste valide. Le niveau de risque est notre appréciation, pas une classification du règlement. Les trois outils sont ceux que nous utilisons : Claude, n8n et l'agent sur mesure.</p>\n<table><thead><tr><th>Tâche</th><th>Outil</th><th>Ce que ça change</th><th>Risque</th></tr></thead><tbody><tr><td>Veille sur les textes et décisions publics</td><td>n8n et Claude</td><td>Un relevé trié par matière, que le juriste lit au lieu de le chercher</td><td>Faible : données publiques</td></tr><tr><td>Recherche et synthèse sur sources publiques, avec les références</td><td>Agent sur mesure, comme LegiCheck</td><td>Une première note sourcée ; chaque citation reste à vérifier</td><td>Faible à moyen : une référence erronée se glisse vite</td></tr><tr><td>Premier jet d'un courrier type depuis un modèle du cabinet</td><td>Claude</td><td>Le modèle est rempli, le juriste corrige</td><td>Moyen : à faire sur des données pseudonymisées</td></tr><tr><td>Relances d'honoraires, confirmations de rendez-vous, planning</td><td>n8n</td><td>Moins de relances à la main</td><td>Faible</td></tr><tr><td>Réponses aux questions pratiques du site (horaires, pièces à fournir, déroulé)</td><td>Agent et base de connaissance</td><td>Moins d'appels pour des questions déjà tranchées, sans réponse juridique individuelle</td><td>Moyen</td></tr><tr><td>Tri, nommage et liste des pièces manquantes avant un rendez-vous</td><td>n8n et Claude</td><td>Le dossier est prêt quand le client arrive</td><td>Élevé : ce sont les pièces du dossier</td></tr><tr><td>Relecture d'un contrat contre la liste de clauses du cabinet</td><td>Agent sur mesure</td><td>Les écarts sont signalés, le juriste tranche</td><td>Élevé : texte du client, couvert par le secret</td></tr><tr><td>Étude notariale : liste des pièces à fournir avant la signature, rappels au client</td><td>n8n</td><td>Le client arrive avec les bonnes pièces ; le notaire rédige et valide l'acte</td><td>Moyen</td></tr></tbody></table>\n<p>Trier et nommer des pièces, c'est de la <a href=\"/services/agent-traitement-documents\">lecture de documents</a> par une IA. Les lignes à risque élevé ne partent pas en pilote avant trois réponses : où l'outil tourne, ce que le fournisseur du modèle conserve, et qui relit. Elles se tranchent avec le cadre qui suit.</p>",
       "html_en": "<h2>Eight tasks, the tool, what changes, the risk</h2>\n<p>Legal document automation starts from the firm's templates: the tool fills in, the lawyer validates. The risk level is our own judgement, not a classification from the regulation. The three tools are the ones we use: Claude, n8n and the custom agent.</p>\n<table><thead><tr><th>Task</th><th>Tool</th><th>What changes</th><th>Risk</th></tr></thead><tbody><tr><td>Monitoring public texts and decisions</td><td>n8n and Claude</td><td>A digest sorted by area, which the lawyer reads instead of searching for</td><td>Low: public data</td></tr><tr><td>Research and summary on public sources, with references</td><td>Custom agent, like LegiCheck</td><td>A first sourced note; every citation still has to be checked</td><td>Low to medium: a wrong reference slips in easily</td></tr><tr><td>First draft of a standard letter from a firm template</td><td>Claude</td><td>The template is filled in, the lawyer corrects</td><td>Medium: do it on pseudonymised data</td></tr><tr><td>Fee reminders, appointment confirmations, scheduling</td><td>n8n</td><td>Fewer manual reminders</td><td>Low</td></tr><tr><td>Answers to practical questions on the website (hours, documents to bring, process)</td><td>Agent and knowledge base</td><td>Fewer calls for questions already settled, with no individual legal answer</td><td>Medium</td></tr><tr><td>Sorting, naming and listing missing documents before a meeting</td><td>n8n and Claude</td><td>The file is ready when the client arrives</td><td>High: these are the documents in the client file</td></tr><tr><td>Reviewing a contract against the firm's list of clauses</td><td>Custom agent</td><td>Deviations are flagged, the lawyer decides</td><td>High: the client's text, covered by secrecy</td></tr><tr><td>Notary office: list of documents to provide before signing, reminders to the client</td><td>n8n</td><td>The client arrives with the right documents; the notary drafts and validates the deed</td><td>Medium</td></tr></tbody></table>\n<p>High-risk lines do not go into a pilot before three answers: where the tool runs, what the model provider keeps, and who reviews. They are settled with the framework below.</p>"
     },
     {
@@ -173,14 +177,14 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>LegiCheck, un prototype interne et non un cas client</h2>\n<p><a href=\"/cas-clients/waimia-os\">LegiCheck</a> est une plateforme d'analyse juridique que nous avons construite en interne. Elle croise Légifrance, Judilibre, Sirene et BODACC pour vérifier des textes, des contrats et des documents. La vérification repose sur un moteur de règles (clauses abusives, délais, montants légaux, statut des articles) ; l'IA n'y rédige qu'un briefing de synthèse, avec pour consigne de n'inventer ni citation ni article, de signaler toute information manquante et de rappeler que le résultat est indicatif, sans valeur juridique. Le dépôt contient des tests automatisés.</p>\n<p>C'est un prototype : aucun cabinet n'apparaît dans nos cas clients publiés, et aucun chiffre d'impact n'est avancé. Ce qu'il montre, c'est la méthode : des règles d'abord, des données publiques, une IA cantonnée à la synthèse et un résultat présenté comme indicatif.</p>",
-      "html_en": "<h2>LegiCheck, an internal prototype and not a client case</h2>\n<p><a href=\"/cas-clients/waimia-os\">LegiCheck</a> is a legal analysis platform we built in-house. It cross-checks Légifrance, Judilibre, Sirene and BODACC to verify texts, contracts and documents. Verification rests on a rules engine (unfair clauses, deadlines, legal amounts, article status); the AI only writes a summary briefing, instructed to invent no quotation and no article, to flag any missing information and to state that the result is indicative, with no legal value. The repository contains automated tests.</p>\n<p>It is a prototype: no law firm appears in our published case studies, and no impact figure is given. What it shows is the method: rules first, public data, an AI confined to summarising, and a result presented as indicative.</p>"
+      "html_fr": "<h2>LegiCheck, un prototype interne et non un cas client</h2>\n<p>LegiCheck est une plateforme d'analyse juridique, l'un des trois <a href=\"/cas-clients/waimia-os#prototypes\">prototypes internes de Waimia</a>. Elle croise Légifrance, Judilibre, Sirene et BODACC pour vérifier des textes, des contrats et des documents. La vérification repose sur un moteur de règles (clauses abusives, délais, montants légaux, statut des articles) ; l'IA n'y rédige qu'un briefing de synthèse, avec pour consigne de n'inventer ni citation ni article, de signaler toute information manquante et de rappeler que le résultat est indicatif, sans valeur juridique. Le dépôt contient des tests automatisés.</p>\n<p>C'est un prototype : aucun cabinet n'apparaît dans nos cas clients publiés, et aucun chiffre d'impact n'est avancé. Ce qu'il montre, c'est la méthode : des règles d'abord, des données publiques, une IA cantonnée à la synthèse et un résultat présenté comme indicatif.</p>",
+      "html_en": "<h2>LegiCheck, an internal prototype and not a client case</h2>\n<p><a href=\"/cas-clients/waimia-os#prototypes\">LegiCheck</a> is a legal analysis platform we built in-house. It cross-checks Légifrance, Judilibre, Sirene and BODACC to verify texts, contracts and documents. Verification rests on a rules engine (unfair clauses, deadlines, legal amounts, article status); the AI only writes a summary briefing, instructed to invent no quotation and no article, to flag any missing information and to state that the result is indicative, with no legal value. The repository contains automated tests.</p>\n<p>It is a prototype: no law firm appears in our published case studies, and no impact figure is given. What it shows is the method: rules first, public data, an AI confined to summarising, and a result presented as indicative.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : 45 minutes sur vos tâches répétitives, avec pour chacune la nature des données qu'elle touche. Nous vous disons ce qui peut partir en prototype et ce qui reste hors de l'IA. Selon la tâche, la suite passe par un <a href=\"/services/agents-ia\">agent IA</a>, une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> ou une <a href=\"/services/systemes-operationnels-ia\">automatisation</a>. Les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>. Avant de brancher quoi que ce soit, la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">liste de contrôle RGPD pour un agent IA</a> donne les points à vérifier ; le billet sur <a href=\"/blog/ai-act-pme-utilisatrice-ia\">les obligations d'une PME qui utilise l'IA</a> détaille l'AI Act côté utilisateur.</p>\n<p>Le site du cabinet obéit, lui, à l'article 10 du RIN, le règlement de la profession. Notre page sur la <a href=\"/services/site-internet-avocat\">création de site internet pour avocat</a> dit ce qu'il peut écrire, et ce qui lui est interdit.</p>",
+      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : 45 minutes sur vos tâches répétitives, avec pour chacune la nature des données qu'elle touche. Nous vous disons ce qui peut partir en prototype et ce qui reste hors de l'IA. Selon la tâche, la suite passe par un <a href=\"/services/agents-ia\">agent IA</a>, une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> ou une <a href=\"/services/systemes-operationnels-ia\">automatisation IA</a>. Les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>.</p>\n<p>Le site du cabinet obéit, lui, à l'article 10 du RIN, le règlement de la profession. Notre page sur la <a href=\"/services/site-internet-avocat\">création de site internet pour avocat</a> dit ce qu'il peut écrire, et ce qui lui est interdit.</p>",
       "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>: 45 minutes on your repetitive tasks, with the kind of data each one touches. We tell you what can go into a prototype and what stays outside AI. Depending on the task, what follows is an <a href=\"/services/agents-ia\">AI agent</a>, a <a href=\"/services/base-de-connaissance-ia\">knowledge base</a> or an <a href=\"/services/systemes-operationnels-ia\">automation</a>. Prices are above and on the <a href=\"/tarifs\">pricing</a> page. Before connecting anything, the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for an AI agent</a> gives the points to check; the post on <a href=\"/blog/ai-act-pme-utilisatrice-ia\">the obligations of an SME that uses AI</a> covers the AI Act from the user's side.</p>\n<p>The firm's website follows article 10 of the RIN, the profession's own rules. Our page on <a href=\"/services/site-internet-avocat\">website design for lawyers</a> says what it may state, and what it may not.</p>"
     }
   ],
@@ -224,35 +228,9 @@
       "kicker_en": "§ From prototype to production",
       "h2_fr": "Prix de l'IA pour un cabinet d'avocats ou une étude notariale",
       "h2_en": "Price of AI for a law firm or a notary office",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe vient d'abord, sur la tâche la moins sensible : le pilote ne s'engage que si le prototype tient.",
+      "lede_fr": "Le pilote met la première tâche en service, relue par un juriste. Vous hésitez encore sur le périmètre ? Un cadrage facultatif, à prix fixe, permet d'essayer d'abord la tâche la moins sensible.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint comes first, on the least sensitive task. Going into production is part of the pilot. You keep everything.",
       "tiers": [
-        {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
-          "features_fr": [
-            "Cadrage de la première tâche : veille, courriers type ou relances",
-            "Un prototype testé sur des données publiques ou pseudonymisées",
-            "Ce que l'outil lit, où le résultat part, ce qui est conservé : notés dès le cadrage",
-            "Un plan qui chiffre la mise en production"
-          ],
-          "features_en": [
-            "Scoping of the first task: monitoring, standard letters or reminders",
-            "A prototype tested on public or pseudonymised data",
-            "What the tool reads, where the result goes, what is kept: noted at scoping",
-            "A plan that prices going into production"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
         {
           "name_fr": "Pilote",
           "name_en": "Pilot",
@@ -275,11 +253,37 @@
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=agents-ia&intent=suite",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
+          "features_fr": [
+            "Cadrage de la première tâche : veille, courriers type ou relances",
+            "Un prototype testé sur des données publiques ou pseudonymisées",
+            "Ce que l'outil lit, où le résultat part, ce qui est conservé : notés dès le cadrage",
+            "Un plan qui chiffre la mise en production"
+          ],
+          "features_en": [
+            "Scoping of the first task: monitoring, standard letters or reminders",
+            "A prototype tested on public or pseudonymised data",
+            "What the tool reads, where the result goes, what is kept: noted at scoping",
+            "A plan that prices going into production"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-07"
+  "updatedAt": "2026-12-25"
 }

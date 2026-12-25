@@ -8,7 +8,7 @@
   "description_en": "SEO agency for SMEs: technical audit, reviewed content, local SEO, every visit tracked through to the request. Organic search from €{{prix.web.pack.visibilite.en}} excl. VAT a month.",
   "slug": "seo-geo-contenu",
   "publishedAt": "2026-06-13T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "acquisition",
   "tags": [
     "seo-geo-contenu",
@@ -20,15 +20,11 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agence SEO et référencement naturel : audit technique, rédaction de contenus et SEO local, avec suivi des demandes dans le CRM",
-    "priceRange": "649-3290€",
+    "priceRange": "de 649 à 3 290 € HT par mois",
     "priceMin": 649,
     "priceMax": 3290
   },
   "faq_fr": [
-    {
-      "q": "Que fait une agence SEO et référencement naturel pour une PME ?",
-      "a": "Quatre choses, chacune sur sa page : l'audit technique (vos pages sont-elles explorées et indexées ?), la rédaction de contenus relus et signés, le référencement IA, pour être cité par les assistants, et le SEO local (fiche Google, pages par ville). Chaque page vise une requête précise, et chaque visite se suit jusqu'à la demande dans votre CRM."
-    },
     {
       "q": "SEO, GEO, contenu ou SEO local : par où commencer ?",
       "a": "Par l'audit technique si vous ignorez combien de vos pages sont indexées, par la rédaction si le site est sain mais peu fourni, par le SEO local si vos clients sont dans une zone. Le référencement IA vient ensuite, une fois les bases posées. L'audit gratuit de 45 minutes tranche sur votre cas."
@@ -44,6 +40,10 @@
     {
       "q": "Combien de temps avant d'être visible sur Google ?",
       "a": "Plusieurs mois en général : cela dépend de l'autorité de votre site et de la concurrence sur la requête. Nous ne nous engageons ni sur une position ni sur une date, et un prestataire qui le fait vous vend autre chose."
+    },
+    {
+      "q": "Google Discover : comment y apparaître ?",
+      "a": "Discover est le fil de contenus que Google propose à chacun selon ses centres d'intérêt, sans qu'il ait rien cherché. Aucune balise n'y donne droit : une page indexée et conforme aux règles peut y paraître, rien ne le garantit. Google conseille des titres sans exagération et des images d'au moins 1 200 pixels de large. N'en faites pas un objectif : il décrit lui-même ces visites comme moins prévisibles que celles de la recherche."
     },
     {
       "q": "En quoi Waimia diffère-t-elle d'une agence SEO classique ?",
@@ -173,9 +173,9 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Qu'est-ce que le référencement naturel ?",
+      "kicker_fr": "§ Que fait une agence SEO pour une PME, et à quel prix ?",
       "kicker_en": "§ What is organic search?",
-      "statement_fr": "Le <i class=\"acc\">référencement naturel</i> (SEO) rend vos pages trouvables, et pertinentes, sur les requêtes de vos clients, sans payer le clic. Associé à un contenu utile et au suivi des demandes, il fait de l'inbound marketing : le client vous trouve, au lieu que vous le sollicitiez.",
+      "statement_fr": "Une agence SEO pour PME corrige votre site, écrit les pages que vos clients cherchent sur Google, puis suit les demandes qui en viennent. Chez Waimia, ce référencement naturel coûte {{prix.web.pack.visibilite}} € HT par mois, avec trois mois d'engagement : trois pages optimisées et deux articles par mois. Comptez plusieurs mois avant un effet ; aucune place n'est promise.",
       "statement_en": "Organic search (<i class=\"acc\">SEO</i>) means making your pages findable and relevant for your customers' queries, without paying for the click. Combined with useful content and request tracking, it forms inbound marketing: the customer finds you, instead of you soliciting them.",
       "pills": [
         {
@@ -228,8 +228,8 @@
         {
           "title_fr": "L'audit technique et sémantique",
           "title_en": "The technical and semantic audit",
-          "body_fr": "Indexation, structure, vitesse et maillage contrôlés, puis une liste d'actions classées.",
-          "body_en": "Indexing, structure, speed and internal linking checked, then a ranked action list.",
+          "body_fr": "Indexation, structure, vitesse et maillage contrôlés, puis une liste d'actions classées : c'est l'<a href=\"/services/audit-seo-technique\">audit SEO technique</a>.",
+          "body_en": "Indexation, structure, vitesse et maillage contrôlés, puis une liste d'actions classées : c'est l'<a href=\"/services/audit-seo-technique\">audit SEO technique</a>.",
           "format_fr": "AUDIT",
           "format_en": "AUDIT"
         },
@@ -244,8 +244,8 @@
         {
           "title_fr": "Les pages réécrites",
           "title_en": "The rewritten pages",
-          "body_fr": "Publiées sur votre site, avec leur balisage.",
-          "body_en": "Published on your site, with their markup.",
+          "body_fr": "Notre <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a> les écrit ; elles sont publiées sur votre site, avec leur balisage.",
+          "body_en": "Écrites avec notre <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a>, puis publiées sur votre site avec leur balisage.",
           "format_fr": "CONTENU",
           "format_en": "CONTENT"
         },
@@ -268,8 +268,8 @@
         {
           "title_fr": "Le SEO local et les citations IA",
           "title_en": "Local SEO and AI citations",
-          "body_fr": "Si vos clients sont dans une zone : fiche Google, pages par ville, avis. Si vos prospects interrogent les IA : citabilité de vos pages.",
-          "body_en": "If your customers are in an area: Google profile, per-town pages, reviews. If your prospects ask AIs: how citable your pages are.",
+          "body_fr": "Si vos clients sont dans une zone, le <a href=\"/services/seo-local\">SEO local</a> : fiche Google, pages par ville, avis. Si vos prospects interrogent les IA, le <a href=\"/services/referencement-ia\">référencement IA</a>.",
+          "body_en": "Si vos clients sont dans une zone, le <a href=\"/services/seo-local\">SEO local</a> : fiche Google, pages par ville, avis. Si vos prospects interrogent les IA, le <a href=\"/services/referencement-ia\">référencement IA</a>.",
           "format_fr": "LOCAL ET IA",
           "format_en": "LOCAL AND AI"
         }
@@ -365,13 +365,20 @@
       ]
     },
     {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"kpi-seo\">Quels KPI SEO suivre ? Quatre chiffres suffisent à une PME</h2>\n<p>Être bien placé ne suffit pas, encore faut-il qu'on vous écrive. Chaque mois, nous lisons ces indicateurs dans cet ordre :</p>\n<ul>\n<li>les demandes reçues, et la page par laquelle chacune est arrivée : le seul des quatre qui parle de vos ventes ;</li>\n<li>les clics, dans Search Console, l'outil gratuit de Google : qui a choisi votre page, et en tapant quoi ;</li>\n<li>les impressions, le nombre de fois où une page a été montrée : elles bougent avant les clics ;</li>\n<li>les pages indexées : une page que Google ignore ne sortira nulle part.</li>\n</ul>\n<p>Les positions se lisent requête par requête. Un <a href=\"/services/site-internet-expert-comptable\">cabinet comptable</a> gagne ses clients sur des recherches locales et précises : une dizaine bien choisies lui suffisent.</p>\n<p>Quant aux notes d'autorité des outils, elles ne viennent pas de Google : elles servent à comparer deux sites, pas à juger un mois de travail.</p>\n<p>Tout cela prend des mois. S'il vous faut des rendez-vous plus tôt, la <a href=\"/services/prospection-automatisee\">prospection B2B</a> va chercher les clients au lieu de les attendre.</p>\n<h2 id=\"backlink\">Un backlink, c'est le lien d'un autre site vers le vôtre</h2>\n<p>Google s'en sert pour <a href=\"https://developers.google.com/search/docs/appearance/ranking-systems-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">savoir de quoi parle une page et si elle est utile</a>.</p>\n<p>Les premiers à obtenir sont déjà autour de vous : la page partenaires d'un fournisseur, l'annuaire de votre fédération, un ancien client, un article du journal local.</p>\n<p>Un guide que vos confrères citent en amène d'autres.</p>\n<p>Acheter des liens pour monter dans les résultats est <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">contraire aux règles de Google</a>.</p>\n<p>Un lien payé se déclare, avec la mention « sponsored » dans son code : c'est ainsi que nous posons ceux du pack Acquisition.</p>",
+      "html_en": "<h2 id=\"kpi-seo\">Quels KPI SEO suivre ? Quatre chiffres suffisent à une PME</h2>\n<p>Être bien placé ne suffit pas, encore faut-il qu'on vous écrive. Au point mensuel, nous lisons ces indicateurs dans cet ordre :</p>\n<ul>\n<li>les demandes reçues, et la page par laquelle chacune est arrivée : le seul des quatre qui parle de vos ventes ;</li>\n<li>les clics, dans Search Console, l'outil gratuit de Google : qui a choisi votre page, et en tapant quoi ;</li>\n<li>les impressions, le nombre de fois où une page a été montrée : elles bougent avant les clics ;</li>\n<li>les pages indexées : une page que Google ignore ne sortira nulle part.</li>\n</ul>\n<p>Les positions se lisent requête par requête. Un <a href=\"/services/site-internet-expert-comptable\">cabinet comptable</a> gagne ses clients sur des recherches locales et précises : une dizaine bien choisies lui suffisent. Quant aux notes d'autorité des outils, elles ne viennent pas de Google : elles servent à comparer deux sites, pas à juger un mois de travail.</p>\n<p>Tout cela prend des mois. S'il vous faut des rendez-vous plus tôt, la <a href=\"/services/prospection-automatisee\">prospection B2B</a> va chercher les clients au lieu de les attendre.</p>\n<h2 id=\"backlink\">Un backlink, c'est le lien d'un autre site vers le vôtre</h2>\n<p>Google s'en sert pour <a href=\"https://developers.google.com/search/docs/appearance/ranking-systems-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">savoir de quoi parle une page et si elle est utile</a>. Les premiers à obtenir sont déjà autour de vous : la page partenaires d'un fournisseur, l'annuaire de votre fédération, un client chez qui vous avez travaillé, un article du journal local. Un guide que vos confrères citent en amène d'autres.</p>\n<p>Acheter des liens pour monter dans les résultats est <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">contraire aux règles de Google</a>. Un lien payé se déclare, avec la mention « sponsored » dans son code : c'est ainsi que nous posons ceux du pack Acquisition.</p>"
+    },
+    {
       "type": "pricing-cards",
       "background": "paper",
       "kicker_fr": "§ Trois packs, prix fixes",
       "kicker_en": "§ Three packs, fixed prices",
       "h2_fr": "Prix du référencement naturel",
       "h2_en": "Price of organic search",
-      "lede_fr": "Le référencement continu se vend en pack mensuel, à prix fixe et sans devis. Engagement de 3 mois, puis résiliable. Semrush et Ahrefs sont inclus.",
+      "lede_fr": "Le référencement continu se vend en pack mensuel, à <a href=\"/tarifs/marketing-digital\">prix fixe</a> et sans devis. Engagement de 3 mois, puis résiliable. Semrush et Ahrefs sont inclus.",
       "lede_en": "Ongoing SEO is sold as a monthly pack, at a fixed price with no quote. 3-month commitment, then cancellable. Semrush and Ahrefs are included.",
       "tiers": [
         {
@@ -478,8 +485,7 @@
           "quote_en": "People finally find me on Google when they look for a painter nearby. The site brings me inquiries, which it never did before.",
           "author": "Desangles Peinture",
           "role_fr": "Artisan peintre, Gers",
-          "role_en": "Painter, Gers",
-          "company": "Desangles Peinture"
+          "role_en": "Painter, Gers"
         }
       ]
     },
@@ -491,12 +497,6 @@
       "h2_fr": "Agence SEO et référencement naturel : vos questions",
       "h2_en": "SEO and organic search agency: your questions",
       "items": [
-        {
-          "q_fr": "Que fait une agence SEO et référencement naturel pour une PME ?",
-          "q_en": "What does an SEO and organic search agency do for an SME?",
-          "a_fr": "Quatre choses, chacune sur sa page : l'audit technique (vos pages sont-elles explorées et indexées ?), la rédaction de contenus relus et signés, le référencement IA, pour être cité par les assistants, et le SEO local (fiche Google, pages par ville). Chaque page vise une requête précise, et chaque visite se suit jusqu'à la demande dans votre CRM.",
-          "a_en": "Four things, each on its own page: the technical audit (are your pages crawled and indexed?), writing reviewed and signed content, AI SEO (being cited by assistants) and local SEO (Google profile, pages per town). Each page targets one precise query, and each visit is tracked through to the request in your CRM."
-        },
         {
           "q_fr": "SEO, GEO, contenu ou SEO local : par où commencer ?",
           "q_en": "SEO, GEO, content or local SEO: where to start?",
@@ -522,6 +522,12 @@
           "a_en": "Several months in general, and it depends on your site's authority and competition on the query. We do not commit to a position or a date."
         },
         {
+          "q_fr": "Google Discover : comment y apparaître ?",
+          "q_en": "Google Discover : comment y apparaître ?",
+          "a_fr": "Discover est le fil de contenus que Google propose à chacun selon ses centres d'intérêt, sans qu'il ait rien cherché. Aucune balise n'y donne droit : une page indexée et conforme aux règles peut y paraître, rien ne le garantit. Google conseille des titres sans exagération et des images d'au moins 1 200 pixels de large. N'en faites pas un objectif : il décrit lui-même ces visites comme moins prévisibles que celles de la recherche.",
+          "a_en": "Discover est le fil de contenus que Google propose à chacun selon ses centres d'intérêt, sans qu'il ait rien cherché. Aucune balise n'y donne droit : une page indexée et conforme aux règles peut y paraître, rien ne le garantit. Google conseille des titres sans exagération et des images d'au moins 1 200 pixels de large. N'en faites pas un objectif : il décrit lui-même ces visites comme moins prévisibles que celles de la recherche."
+        },
+        {
           "q_fr": "En quoi Waimia diffère-t-elle d'une agence SEO classique ?",
           "q_en": "How does Waimia differ from a classic SEO agency?",
           "a_fr": "Waimia est un studio d'automatisation et d'IA, ancré sur Claude : le référencement y est branché au CRM et à l'automatisation, et les contenus comme les accès vous restent. Les prix sont fixes et publiés, l'engagement est de 3 mois puis résiliable, et nous ne promettons aucune position précise. Les campagnes payantes forment un autre volet, la publicité en ligne.",
@@ -532,41 +538,6 @@
           "q_en": "Is SEO the right investment for my business?",
           "a_fr": "Pas si vos clients ne vous cherchent pas en ligne et viennent par appels d'offres ou par recommandation. Pas non plus si vous attendez des résultats en quelques semaines, ou si personne chez vous ne peut relire et valider les contenus.",
           "a_en": "Not if your customers do not look for you online and come through tenders or referrals. Not if you expect results within a few weeks, or if nobody on your side can review and approve content."
-        }
-      ]
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper-2",
-      "kicker_fr": "§ Les prestations de ce volet",
-      "kicker_en": "§ The services in this strand",
-      "cards": [
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Audit SEO technique",
-          "title_en": "Technical SEO audit",
-          "lead_fr": "Indexation, structure, vitesse, maillage : une liste d'actions classées.",
-          "lead_en": "Indexing, structure, speed, internal linking: a ranked action list.",
-          "href": "/services/audit-seo-technique"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "SEO local",
-          "title_en": "Local SEO",
-          "lead_fr": "La fiche Google, les pages par ville et les avis.",
-          "lead_en": "The Google profile, per-town pages and reviews.",
-          "href": "/services/seo-local"
-        },
-        {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Rédaction SEO et contenu",
-          "title_en": "SEO writing and content",
-          "lead_fr": "Des contenus relus et signés, un calendrier éditorial par requête.",
-          "lead_en": "Reviewed, signed content and an editorial calendar by query.",
-          "href": "/services/redaction-seo-contenu"
         }
       ]
     },

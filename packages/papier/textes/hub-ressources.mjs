@@ -45,8 +45,8 @@ export default {
       intro: "Ce sont les conseils d'une agence, lisez-les comme tels. Voici trois phrases que nous avons publiées et qui ne nous rapportent rien.",
       citations: [
         { sur: 'Les logiciels sur mesure', q: '« Si un logiciel du marché fait le travail sans contournement, achetez-le. »', ou: '[Combien coûte un logiciel métier sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure)' },
-        { sur: 'Les agents IA', q: "« Mais si vos étapes sont toujours les mêmes, je déconseille l'agent : un workflow est plus fiable et moins cher. »", ou: '[Claude Managed Agents, prix et limites](/ressources/guides/claude-managed-agents)' },
-        { sur: "L'automatisation", q: "« Je déconseille d'automatiser quand vous faites moins d'un devis par semaine, quand chaque devis demande une visite ou une étude, ou quand vos prix ne sont écrits nulle part. »", ou: '[Automatiser ses devis](/ressources/guides/devis-automatise)' },
+        { sur: 'Les agents IA', q: "« Et si les étapes sont toujours les mêmes, je déconseille l'agent : une automatisation classique coûte moins cher et se vérifie mieux. »", ou: '[Claude Managed Agents, prix et limites](/ressources/guides/claude-managed-agents)' },
+        { sur: "L'automatisation", q: "« Mon repère : en dessous d'un devis par semaine, un bon modèle suffit. »", ou: '[Automatiser ses devis](/ressources/guides/devis-automatise)' },
       ],
       signature: 'Chaque contenu est daté et relu. Les articles sont signés [Simon Beros](/equipe/simon-beros).' },
 
@@ -97,7 +97,7 @@ export default {
       lignes: [
         { t: 'Claude et ChatGPT', q: 'Quel compte ?', p: "Dès que deux personnes y déposent des documents de l'entreprise, prenez un compte d'équipe. [Claude IA, le guide complet](/ressources/guides/claude-ia) dit où poser la limite. Pour le relier à vos logiciels, nous pouvons [intégrer Claude](/services/integration-claude)." },
         { t: 'Les agents IA', q: 'Que fera-t-il sans vous demander ?', p: "Lisez d'abord ce qui sépare [un agent IA d'un chatbot](/ressources/guides/agent-ia-definition). Une tâche s'y prête ? Voyez nos [agents IA pour PME](/services/agents-ia)." },
-        { t: "L'automatisation", q: 'Quelle tâche, avant quel outil ?', p: "Le guide des [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme) la fait choisir avec une grille. Pas le temps ? Nous pouvons [automatiser vos processus](/services/systemes-operationnels-ia)." },
+        { t: "L'automatisation", q: 'Quelle tâche, avant quel outil ?', p: "Le guide des [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme) la fait choisir avec une grille. Pas le temps ? Notre [agence d'automatisation IA](/services/systemes-operationnels-ia) s'en charge." },
         { t: 'La loi', q: 'Qui utilise quoi, et pour quoi faire ?', p: "Vos obligations changent avec l'usage. L'article sur [l'AI Act pour une PME](/blog/ai-act-pme-utilisatrice-ia) donne une grille à remplir." },
         { t: 'Le budget', q: "De quelle aide avez-vous besoin ?", p: "Audit, cadrage, formation, travail payé à l'heure : [choisir un accompagnement IA](/ressources/guides/accompagnement-ia-pme) les compare, et dit où s'arrêter." },
       ] },

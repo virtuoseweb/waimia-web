@@ -1,14 +1,14 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Agence IA marketing pour TPE et PME · Waimia",
+  "title_fr": "Agence marketing IA pour TPE et PME · Waimia",
   "title_en": "AI marketing agency for small businesses · Waimia",
-  "seoTitle_fr": "Agence IA marketing : par où commencer, et à quel prix",
+  "seoTitle_fr": "Agence marketing IA pour TPE et PME : prix par besoin",
   "seoTitle_en": "AI marketing agency: where to start, and at what price",
   "description_fr": "Agence IA marketing pour TPE et PME : site, SEO, publicité, e-mails, marketing automation. Par quoi commencer, dès {{prix.web.site.vitrine}} € HT une fois ou {{prix.web.pack.visibilite}} € par mois.",
   "description_en": "AI marketing agency for small businesses: website, SEO, ads, email, marketing automation. Where to start, from €{{prix.web.site.vitrine.en}} once or €{{prix.web.pack.visibilite.en}} a month.",
   "slug": "ia-marketing",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "category": "acquisition",
   "tags": [
     "agence-ia-marketing",
@@ -35,15 +35,25 @@
       "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel",
       "type": "state",
       "publishedAt": "2026-06-10"
+    },
+    {
+      "name": "LinkedIn, contrat d'utilisation, section 8.2 (en vigueur depuis le 3 novembre 2025)",
+      "url": "https://www.linkedin.com/legal/user-agreement",
+      "type": "enterprise",
+      "publishedAt": "2025-11-03"
     }
   ],
   "seo": {
     "noindex": false,
     "serviceType": "Marketing digital mené avec l'IA pour TPE et PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
+    {
+      "q": "Par quoi commencer avec un petit budget ?",
+      "a": "Par ce qui existe déjà. Relancer vos devis ou relier votre formulaire ne demande aucun visiteur de plus. Vient ensuite le site, s'il est dépassé : sans lui, les articles et la publicité n'ont nulle part où mener. Ajoutez un mensuel seulement quand la première dépense a payé."
+    },
     {
       "q": "Quand arrivent les premières demandes ?",
       "a": "Un formulaire relié ou des devis relancés agissent sur des demandes que vous avez déjà. La publicité peut en amener dès que les annonces sont en ligne. Le référencement demande plusieurs mois. Nous ne promettons ni volume ni position."
@@ -54,11 +64,11 @@
     },
     {
       "q": "C'est quoi, le webmarketing ?",
-      "a": "Le webmarketing, ou marketing digital, réunit tout ce qui amène des clients par internet : le site, le référencement, la publicité, les e-mails et les réseaux sociaux."
+      "a": "Le webmarketing, ou marketing digital, réunit tout ce qui amène des clients par internet : le site, le référencement, la publicité, les e-mails et les réseaux sociaux. Une PME n'a pas besoin de tout : un canal bien suivi vaut mieux que cinq commencés."
     },
     {
-      "q": "IA marketing, agence ou consultant en marketing digital : quelle différence ?",
-      "a": "L'IA marketing est une méthode, et nous ne faisons pas de marketing digital sans IA : elle prépare les textes, trie les contacts et relance, puis une personne décide. Un consultant en marketing digital, ou consultant webmarketing, vous remet un plan. Une agence de marketing digital le met en œuvre. Chez Waimia, vous parlez à celui qui construit. S'il faut un autre savoir-faire, Simon fait appel à un partenaire."
+      "q": "Agence ou consultant en marketing digital : quelle différence ?",
+      "a": "Un consultant marketing digital, ou consultant webmarketing, vous remet un plan. Une agence le met en œuvre. Chez Waimia, la même personne fait les deux : Simon écrit le plan, puis le réalise. S'il faut un autre savoir-faire, il fait appel à un partenaire."
     },
     {
       "q": "Puis-je envoyer des e-mails automatiques à mes contacts ?",
@@ -66,7 +76,7 @@
     },
     {
       "q": "À qui appartiennent le site, les textes et les comptes ?",
-      "a": "Les comptes publicitaires sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
+      "a": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
     }
   ],
   "faq_en": [
@@ -105,7 +115,7 @@
         "alt_en": "A small figure from which an immense arching wave springs",
         "side": "right"
       },
-      "kicker_fr": "§ Site, référencement, publicité, e-mails",
+      "kicker_fr": "Site, référencement, publicité, e-mails, réseaux",
       "kicker_en": "§ Website, search, ads, email",
       "h1_fr": "Agence IA marketing : commencez là où vous <i class=\"acc\">perdez des demandes</i>",
       "h1_en": "AI marketing agency: start where you are <i class=\"acc\">losing leads</i>",
@@ -121,7 +131,7 @@
           "label_en": "45-minute video audit"
         },
         {
-          "label_fr": "Compte rendu écrit sous trois jours ouvrés",
+          "label_fr": "Un compte rendu écrit, à garder",
           "label_en": "Written report within three business days"
         }
       ],
@@ -142,7 +152,7 @@
         "alt_fr": "Photo de Simon Beros",
         "alt_en": "Photo of Simon Beros",
         "name": "Simon Beros, ingénieur en systèmes IA",
-        "line_fr": "Appel direct avec Simon, sans commercial.",
+        "line_fr": "Vous parlez à celui qui construit.",
         "line_en": "A direct call with Simon, no salesperson."
       }
     },
@@ -157,30 +167,30 @@
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ Votre budget, votre point de départ",
+      "kicker_fr": "Votre budget, votre point de départ",
       "kicker_en": "§ Your budget, your starting point",
       "metrics": [
         {
-          "value": "{{prix.web.extra.outil}} €",
-          "label_fr": "HT, une fois, en plus d'un site : formulaire relié à votre fichier clients (CRM)",
+          "value": "{{prix.web.extra.outil}} € HT",
+          "label_fr": "un formulaire relié à votre fichier clients (CRM), une fois, en plus d'un site",
           "label_en": "excl. VAT, once, on top of a website: form connected to your customer records (CRM)",
           "emphasis": true
         },
         {
-          "value": "{{prix.web.site.vitrine}} €",
-          "label_fr": "HT, une fois : un site de cinq pages, le premier prix",
+          "value": "{{prix.web.site.vitrine}} € HT",
+          "label_fr": "un site de cinq pages, une fois : le premier prix",
           "label_en": "excl. VAT, once: a five-page website, the entry price",
           "emphasis": false
         },
         {
-          "value": "{{prix.web.pack.visibilite}} €",
-          "label_fr": "HT par mois : votre référencement, dans Google et dans les réponses des IA",
+          "value": "{{prix.web.pack.visibilite}} € HT",
+          "label_fr": "votre référencement, dans Google et dans les réponses des IA, chaque mois",
           "label_en": "excl. VAT per month: your visibility, in Google and in AI answers",
           "emphasis": false
         },
         {
-          "value": "{{prix.web.ads.essentiel}} €",
-          "label_fr": "HT par mois : votre publicité, hors budget des annonces",
+          "value": "{{prix.web.ads.essentiel}} € HT",
+          "label_fr": "votre publicité, chaque mois, hors budget des annonces",
           "label_en": "excl. VAT per month: your advertising, ad budget not included",
           "emphasis": false
         }
@@ -191,23 +201,23 @@
       "background": "paper",
       "maxWidth": "wide",
       "anchor": "par-quoi-commencer",
-      "html_fr": "<h2>Trouvez votre ligne : elle dit par quoi commencer, et à quel prix</h2>\n<p>Arrêtez-vous à la première ligne qui vous ressemble.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous faisons d'abord</th><th>Ce que ça coûte, hors taxes</th></tr></thead><tbody><tr><td>Des demandes arrivent, puis se perdent dans une boîte mail</td><td><a href=\"/services/landing-pages-tunnels\">Un formulaire relié à votre fichier clients</a> : une fiche par demande, avec son origine</td><td>{{prix.web.extra.outil}} €, une fois, en plus d'un site</td></tr><tr><td>Vous envoyez au moins cinq devis par mois, sans les relancer</td><td><a href=\"/services/sequences-de-suivi\">La relance des devis</a> : des messages que vous validez, arrêtés dès la réponse</td><td>Dès {{prix.pilote}} €, sur devis</td></tr><tr><td>Vous n'avez pas de site, ou le vôtre est dépassé</td><td><a href=\"/services/site-web-ia\">Un site</a>, avec formulaire et mesure d'audience</td><td>Une fois : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique en ligne, {{prix.web.site.complet}} € le site complet</td></tr><tr><td>Votre site est à jour, mais Google ne le montre pas</td><td><a href=\"/services/seo-geo-contenu\">Le référencement</a> : trois pages améliorées et deux articles par mois</td><td>{{prix.web.pack.visibilite}} € par mois, trois mois au moins</td></tr><tr><td>Il vous faut des demandes sans attendre</td><td><a href=\"/services/publicite-en-ligne\">La publicité en ligne</a> sur deux canaux, pages comprises</td><td>{{prix.web.ads.essentiel}} € par mois, budget des annonces en plus</td></tr><tr><td>Vous savez nommer les entreprises que vous visez</td><td><a href=\"/services/prospection-automatisee\">La prospection automatisée</a> : des e-mails partent pour vous, une personne envoie les messages LinkedIn</td><td>{{prix.commercial}} € par mois, trois mois au moins ; essai gratuit sur {{prix.commercial.essai}} contacts</td></tr><tr><td>Vous voulez confier l'ensemble</td><td><a href=\"/tarifs/marketing-digital\">Un pack</a> : référencement, publicité et contenus</td><td>{{prix.web.pack.acquisition}} € ou {{prix.web.pack.toutenun}} € par mois, trois mois au moins</td></tr><tr><td>Vous hésitez entre deux lignes</td><td><a href=\"/audit-ia-pme\">L'audit</a> en visio, qui classe vos chantiers par écrit</td><td>Gratuit</td></tr></tbody></table>",
+      "html_fr": "<h2>Trouvez votre ligne : elle dit par quoi commencer, et à quel prix</h2>\n<p>Arrêtez-vous à la première ligne qui vous ressemble.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous faisons d'abord</th><th>Ce que ça coûte, hors taxes</th></tr></thead><tbody>\n<tr><td>Des demandes arrivent, puis se perdent dans une boîte mail</td><td>Un formulaire relié à votre fichier clients : une fiche par demande, avec son origine</td><td>{{prix.web.extra.outil}} €, une fois, en plus d'un site</td></tr>\n<tr><td>Vous envoyez au moins cinq devis par mois, sans les relancer</td><td>La relance des devis : des messages que vous validez, arrêtés dès la réponse</td><td>Dès {{prix.pilote}} €, sur devis</td></tr>\n<tr><td>Vous n'avez pas de site, ou le vôtre est dépassé</td><td>Un site, avec formulaire et mesure d'audience</td><td>Une fois : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique en ligne, {{prix.web.site.complet}} € le site complet</td></tr>\n<tr><td>Votre site est à jour, mais Google ne le montre pas</td><td>Le référencement : trois pages améliorées et deux articles par mois</td><td>{{prix.web.pack.visibilite}} € par mois, trois mois au moins</td></tr>\n<tr><td>Il vous faut des demandes sans attendre</td><td><a href=\"/services/publicite-en-ligne\">La publicité en ligne</a> sur deux canaux, pages comprises</td><td>{{prix.web.ads.essentiel}} € par mois, budget des annonces en plus</td></tr>\n<tr><td>Vous savez nommer les entreprises que vous visez</td><td><a href=\"/services/prospection-automatisee\">La prospection automatisée</a> : des e-mails partent pour vous, une personne envoie les messages LinkedIn</td><td>{{prix.commercial}} € par mois, trois mois au moins ; essai gratuit sur {{prix.commercial.essai}} contacts</td></tr>\n<tr><td>Vous voulez confier l'ensemble</td><td><a href=\"/tarifs/marketing-digital\">Un pack</a> : référencement, publicité et contenus</td><td>{{prix.web.pack.acquisition}} € ou {{prix.web.pack.toutenun}} € par mois, trois mois au moins</td></tr>\n<tr><td>Vous hésitez entre deux lignes</td><td><a href=\"/audit-ia-pme\">L'audit</a> en visio, qui classe vos chantiers par écrit</td><td>Gratuit</td></tr>\n</tbody></table>",
       "html_en": "<h2>Find your row: it tells you where to start, and at what price</h2>\n<p>Stop at the first row that sounds like you.</p>\n<table><thead><tr><th>Your situation</th><th>What we do first</th><th>What it costs, excl. VAT</th></tr></thead><tbody><tr><td>Leads come in, then get lost in an inbox</td><td><a href=\"/services/landing-pages-tunnels\">A form connected to your customer records</a>: one record per lead, with its source</td><td>€{{prix.web.extra.outil.en}}, once, on top of a website</td></tr><tr><td>You send at least five quotes a month and never follow them up</td><td><a href=\"/services/sequences-de-suivi\">Quote follow-ups</a>: messages you approve, stopped as soon as the client replies</td><td>From €{{prix.pilote.en}}, on quote</td></tr><tr><td>You have no website, or yours is out of date</td><td><a href=\"/services/site-web-ia\">A website</a>, with a form and audience measurement</td><td>Once: €{{prix.web.site.vitrine.en}} for a showcase website, €{{prix.web.site.boutique.en}} for an online shop, €{{prix.web.site.complet.en}} for a complete website</td></tr><tr><td>Your website is up to date, but Google does not show it</td><td><a href=\"/services/seo-geo-contenu\">Search visibility</a>: three pages improved and two articles a month</td><td>€{{prix.web.pack.visibilite.en}} a month, for at least three months</td></tr><tr><td>You need leads without waiting</td><td><a href=\"/services/publicite-en-ligne\">Online advertising</a> on two channels, landing pages included</td><td>€{{prix.web.ads.essentiel.en}} a month, ad budget on top</td></tr><tr><td>You can name the companies you are targeting</td><td><a href=\"/services/prospection-automatisee\">Automated prospecting</a>: emails go out for you, a person sends the LinkedIn messages</td><td>€{{prix.commercial}} a month, for at least three months; free trial on {{prix.commercial.essai}} contacts</td></tr><tr><td>You want to hand over the whole thing</td><td><a href=\"/tarifs/marketing-digital\">A pack</a>: search, advertising and content</td><td>€{{prix.web.pack.acquisition.en}} or €{{prix.web.pack.toutenun.en}} a month, for at least three months</td></tr><tr><td>You are torn between two rows</td><td><a href=\"/audit-ia-pme\">The audit</a> by video call, which ranks your projects in writing</td><td>Free</td></tr></tbody></table>"
     },
     {
       "type": "deliverables-grid",
       "background": "paper-3",
-      "kicker_fr": "§ Ce que nous faisons",
+      "kicker_fr": "Ce que nous faisons",
       "kicker_en": "§ What we do",
       "title_fr": "Agence marketing digital : huit sujets, un prix pour chacun",
       "title_en": "Digital marketing agency: eight subjects, one price for each",
-      "lead_fr": "Nous ne faisons pas de marketing digital sans IA : elle prépare, une personne valide. Prenez un seul sujet, ou réunissez site, référencement et publicité dans notre système d'acquisition.",
+      "lead_fr": "Nous ne faisons pas de marketing digital sans IA : elle prépare, une personne valide. Prenez un seul sujet, ou réunissez-les dans un <a href=\"#prix\">pack mensuel</a>.",
       "lead_en": "We do not do digital marketing without AI: it prepares, a person approves. Take just one subject, or bring website, search and advertising together in our acquisition system.",
       "items": [
         {
-          "title_fr": "Site et pages d'atterrissage",
+          "title_fr": "Site et pages de campagne",
           "title_en": "Website and landing pages",
-          "body_fr": "Vous partez de zéro : <a href=\"/services/site-web-ia\">la création du site</a>, hors textes, photos, nom de domaine et entretien. Sinon, <a href=\"/services/landing-pages-tunnels\">une page d'atterrissage</a>, celle où mène une annonce, coûte {{prix.web.extra.page}} € HT.",
+          "body_fr": "Vous partez de zéro : nous créons le site, hors textes, photos, nom de domaine et entretien. Vous en avez un : une <a href=\"/services/landing-pages-tunnels\">landing page</a>, celle où mène une annonce, coûte {{prix.web.extra.page}} € HT.",
           "body_en": "Starting from scratch: <a href=\"/services/site-web-ia\">website creation</a>, without copy, photos, domain name and upkeep. Otherwise, <a href=\"/services/landing-pages-tunnels\">a landing page</a>, the one an ad leads to, costs €{{prix.web.extra.page.en}} excl. VAT.",
           "format_fr": "Dès {{prix.web.site.vitrine}} € HT, une fois",
           "format_en": "From €{{prix.web.site.vitrine.en}} excl. VAT, once"
@@ -215,7 +225,7 @@
         {
           "title_fr": "Référencement dans Google (SEO)",
           "title_en": "Visibility in Google (SEO)",
-          "body_fr": "Vos clients vous cherchent, et Google montre vos concurrents. Nous améliorons vos pages, écrivons les articles et suivons trente mots-clés. C'est notre offre <a href=\"/services/seo-geo-contenu\">SEO et contenu</a>.",
+          "body_fr": "Vos clients vous cherchent, et Google montre vos concurrents. Nous améliorons vos pages, écrivons les articles et suivons trente mots-clés.",
           "body_en": "Your clients search, and Google shows your competitors. We improve your pages, write the articles and track thirty keywords. That is our <a href=\"/services/seo-geo-contenu\">SEO and content</a> offer.",
           "format_fr": "{{prix.web.pack.visibilite}} € HT par mois",
           "format_en": "€{{prix.web.pack.visibilite.en}} excl. VAT per month"
@@ -223,7 +233,7 @@
         {
           "title_fr": "Référencement dans les réponses des IA (GEO)",
           "title_en": "Visibility in AI answers (GEO)",
-          "body_fr": "Vos clients interrogent aussi ChatGPT ou Gemini. Le <a href=\"/services/referencement-ia\">référencement IA</a> met vos pages en état d'être citées. Une <a href=\"/ressources/outils/grille-audit-visibilite-ia-geo\">grille d'audit</a> vous laisse vérifier seul.",
+          "body_fr": "Vos clients interrogent aussi ChatGPT ou Gemini. Nous mettons vos pages en état d'être citées. Une <a href=\"/ressources/outils/grille-audit-visibilite-ia-geo\">grille d'audit de visibilité</a> vous laisse vérifier seul.",
           "body_en": "Your clients also ask ChatGPT or Gemini. <a href=\"/services/referencement-ia\">AI search optimisation</a> gets your pages ready to be quoted. An <a href=\"/ressources/outils/grille-audit-visibilite-ia-geo\">audit grid</a> lets you check on your own.",
           "format_fr": "Compris dans les {{prix.web.pack.visibilite}} € par mois",
           "format_en": "Included in the €{{prix.web.pack.visibilite.en}} per month"
@@ -239,7 +249,7 @@
         {
           "title_fr": "E-mails et relances",
           "title_en": "Emails and follow-ups",
-          "body_fr": "Vos devis et vos factures attendent une réponse. La <a href=\"/services/sequences-de-suivi\">relance automatisée</a> envoie trois messages au plus et s'arrête dès que le client répond ou paie.",
+          "body_fr": "Vos devis et vos factures attendent une réponse. Trois messages au plus partent pour vous, et tout s'arrête dès que le client répond ou paie.",
           "body_en": "Your quotes and invoices are waiting for an answer. The <a href=\"/services/sequences-de-suivi\">automated follow-up</a> sends three messages at most and stops as soon as the client replies or pays.",
           "format_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "format_en": "From €{{prix.pilote.en}} excl. VAT, on quote"
@@ -255,7 +265,7 @@
         {
           "title_fr": "Contenus et réseaux sociaux",
           "title_en": "Content and social media",
-          "body_fr": "L'IA prépare posts, <a href=\"/ressources/guides/ia-image-entreprise\">images</a> et <a href=\"/ressources/guides/ia-video-entreprise\">vidéos</a> ; une personne relit avant l'envoi sur vos réseaux sociaux.",
+          "body_fr": "Vous donnez la matière. L'IA prépare les posts, les images et les vidéos, une personne relit : <a href=\"#reseaux-sociaux\">voici dans quel ordre</a>.",
           "body_en": "AI prepares posts, <a href=\"/ressources/guides/ia-image-entreprise\">images</a> and <a href=\"/ressources/guides/ia-video-entreprise\">videos</a>; a person proofreads before anything goes out on your social media.",
           "format_fr": "Pack à {{prix.web.pack.acquisition}} € HT par mois",
           "format_en": "€{{prix.web.pack.acquisition.en}} pack, excl. VAT per month"
@@ -263,7 +273,7 @@
         {
           "title_fr": "Mesure des demandes",
           "title_en": "Lead tracking",
-          "body_fr": "Vous suivez un seul chiffre : les demandes qui arrivent, et leur origine. Un <a href=\"/services/donnees-reporting\">tableau de bord automatisé</a> est un chantier à part.",
+          "body_fr": "Vous suivez un seul chiffre : les demandes qui arrivent, et leur origine. Un tableau de bord complet est un chantier à part.",
           "body_en": "You follow a single number: the leads that come in, and their source. An <a href=\"/services/donnees-reporting\">automated dashboard</a> is a separate project.",
           "format_fr": "Comprise avec la publicité",
           "format_en": "Included with advertising"
@@ -299,20 +309,29 @@
       ],
       "all_label_fr": "Voir toutes les réalisations →",
       "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
+      "all_href": "/cas-clients",
+      "kicker_fr": "Cas clients"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "anchor": "reseaux-sociaux",
+      "html_fr": "<h2>Réseaux sociaux : vous donnez la matière, l'IA décline, une personne relit</h2>\n<p>Recopier le même contenu sur trois réseaux est un travail de machine. Avoir quelque chose à dire reste le vôtre. L'intelligence artificielle part donc toujours d'un contenu que vous avez validé.</p>\n<table><thead><tr><th>Étape</th><th>Qui s'en charge</th><th>Ce qui se passe</th></tr></thead><tbody>\n<tr><td>Le sujet</td><td>Vous</td><td>Un chantier terminé, une question de client, une nouveauté</td></tr>\n<tr><td>Les versions</td><td>L'IA</td><td>Un post LinkedIn qui argumente, une légende Instagram plus courte, une publication Facebook, avec leurs <a href=\"/ressources/guides/ia-image-entreprise\">images</a> et leurs <a href=\"/ressources/guides/ia-video-entreprise\">vidéos</a></td></tr>\n<tr><td>La relecture</td><td>Une personne</td><td>Elle corrige, ou elle jette</td></tr>\n<tr><td>La publication</td><td>L'outil</td><td>À la date choisie, par les accès officiels de chaque réseau</td></tr>\n<tr><td>Les commentaires</td><td>L'IA trie, vous répondez</td><td>À traiter, à remercier, à signaler</td></tr>\n</tbody></table>\n<p>Nous refusons les « j'aime », les commentaires et les abonnements automatiques. LinkedIn les <a href=\"https://www.linkedin.com/legal/user-agreement\" rel=\"noopener noreferrer\" target=\"_blank\">interdit dans son contrat</a>, et un commentaire écrit sans lire se remarque. <a href=\"/services/prospection-linkedin\">LinkedIn</a> sert aussi à parler à des entreprises, une par une : c'est de la prospection, un autre travail.</p>\n<p>La page Facebook des Carnets de Montpellier a grandi de 425 % en trois mois (relevé du 10 juillet 2026). Nous avons fait le site et le circuit des contenus ; la matière vient de l'historien qui les signe.</p>\n<p>Le pack à {{prix.web.pack.acquisition}} € HT par mois comprend deux posts LinkedIn par semaine, quatre visuels et une vidéo. Vous préférez garder la main, ou tenir trois réseaux ? Nous installons chez vous le calendrier, les modèles et le circuit de relecture, dès {{prix.pilote}} € HT, sur devis.</p>",
+      "html_en": "<h2>Réseaux sociaux : vous donnez la matière, l'IA décline, une personne relit</h2>\n<p>Recopier le même contenu sur trois réseaux est un travail de machine. Avoir quelque chose à dire reste le vôtre. L'intelligence artificielle part donc toujours d'un contenu que vous avez validé.</p>\n<table><thead><tr><th>Étape</th><th>Qui s'en charge</th><th>Ce qui se passe</th></tr></thead><tbody>\n<tr><td>Le sujet</td><td>Vous</td><td>Un chantier terminé, une question de client, une nouveauté</td></tr>\n<tr><td>Les versions</td><td>L'IA</td><td>Un post LinkedIn qui argumente, une légende Instagram plus courte, une publication Facebook, avec leurs <a href=\"/ressources/guides/ia-image-entreprise\">images</a> et leurs <a href=\"/ressources/guides/ia-video-entreprise\">vidéos</a></td></tr>\n<tr><td>La relecture</td><td>Une personne</td><td>Elle corrige, ou elle jette</td></tr>\n<tr><td>La publication</td><td>L'outil</td><td>À la date choisie, par les accès officiels de chaque réseau</td></tr>\n<tr><td>Les commentaires</td><td>L'IA trie, vous répondez</td><td>À traiter, à remercier, à signaler</td></tr>\n</tbody></table>\n<p>Nous refusons les « j'aime », les commentaires et les abonnements automatiques. LinkedIn les <a href=\"https://www.linkedin.com/legal/user-agreement\" rel=\"noopener noreferrer\" target=\"_blank\">interdit dans son contrat</a>, et un commentaire écrit sans lire se remarque. <a href=\"/services/prospection-linkedin\">LinkedIn</a> sert aussi à parler à des entreprises, une par une : c'est de la prospection, un autre travail.</p>\n<p>La page Facebook des Carnets de Montpellier a grandi de 425 % en trois mois (relevé du 10 juillet 2026). Nous avons fait le site et le circuit des contenus ; la matière vient de l'historien qui les signe.</p>\n<p>Le pack à {{prix.web.pack.acquisition}} € HT par mois comprend deux posts LinkedIn par semaine, quatre visuels et une vidéo. Vous préférez garder la main, ou tenir trois réseaux ? Nous installons chez vous le calendrier, les modèles et le circuit de relecture, dès {{prix.pilote}} € HT, sur devis.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
       "anchor": "marketing-automation",
-      "html_fr": "<h2>Agence marketing automation : un seul scénario pour commencer</h2>\n<p>Le marketing automation envoie un message après un geste précis d'un contact : une demande, un rendez-vous, un devis reçu.</p>\n<p>Le premier scénario dépend de votre métier : trier les demandes des portails <a href=\"/secteurs/immobilier\">en immobilier</a>, réclamer les pièces manquantes <a href=\"/secteurs/comptabilite\">en comptabilité</a>.</p>\n<p>Il <a href=\"/services/crm-scoring-routing\">note et répartit vos contacts</a> selon des critères écrits avec vous. Au début, vous validez chaque envoi ; ensuite, vous choisissez ceux qui partent seuls.</p>\n<h3>Attendez d'avoir trop de contacts à rappeler</h3>\n<p>En dessous de cinq devis par mois, un rappel dans l'agenda suffit.</p>\n<h3>Dès {{prix.pilote}} € HT sur devis, formation comprise</h3>\n<p>Le scénario se construit dans votre CRM, dont l'abonnement reste à votre charge. Nous avons déjà relié HubSpot, Pipedrive et Odoo.</p>\n<p>Nous n'avons pas encore publié de cas client en marketing automation ni en publicité. Demandez donc un <a href=\"#conseil-strategie-digitale\">cadrage</a> : vous verrez le scénario tourner sur vos contacts.</p>\n<h3>Ne suivez pas l'ouverture des e-mails sans accord</h3>\n<p>La loi exige cet accord avant d'adapter vos messages aux ouvertures. La CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels\">l'a rappelé en mars 2026</a>.</p>",
+      "html_fr": "<h2>Agence marketing automation : un seul scénario pour commencer</h2>\n<p>Le marketing automation envoie un message après un geste précis d'un contact : une demande, un rendez-vous, un devis reçu.</p>\n<p>Le premier scénario dépend de votre métier : trier les demandes des portails dans l'immobilier, réclamer les pièces manquantes en comptabilité.</p>\n<p>Il note et répartit vos contacts selon des critères écrits avec vous. Au début, vous validez chaque envoi ; ensuite, vous choisissez ceux qui partent seuls.</p>\n<h3>Attendez d'avoir trop de contacts à rappeler</h3>\n<p>En dessous de cinq devis par mois, un rappel dans l'agenda suffit.</p>\n<h3>Dès {{prix.pilote}} € HT sur devis, formation comprise</h3>\n<p>Le scénario se construit dans votre CRM, dont l'abonnement reste à votre charge. Nous avons déjà relié HubSpot, Pipedrive et Odoo.</p>\n<p>Nous n'avons pas encore publié de cas client en marketing automation ni en publicité. Demandez donc un <a href=\"#conseil-strategie-digitale\">cadrage</a> : vous verrez le scénario tourner sur vos contacts.</p>\n<h3>Ne suivez pas l'ouverture des e-mails sans accord</h3>\n<p>La loi exige cet accord avant d'adapter vos messages aux ouvertures. La CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels\" rel=\"noopener noreferrer\" target=\"_blank\">l'a rappelé en mars 2026</a>.</p>",
       "html_en": "<h2>Marketing automation agency: a single scenario to begin with</h2>\n<p>Marketing automation sends a message after a specific action by a contact: a request, an appointment, a quote received.</p>\n<p>The first scenario depends on your trade: sorting the leads from property portals <a href=\"/secteurs/immobilier\">in real estate</a>, chasing missing documents <a href=\"/secteurs/comptabilite\">in accounting</a>.</p>\n<p>It <a href=\"/services/crm-scoring-routing\">scores and assigns your contacts</a> using criteria written with you. At first you approve every message; then you choose the ones that go out on their own.</p>\n<h3>Wait until you have too many contacts to call back</h3>\n<p>Below five quotes a month, a calendar reminder is enough.</p>\n<h3>From €{{prix.pilote.en}} excl. VAT on quote, training included</h3>\n<p>The scenario is built in your CRM, whose subscription stays at your expense. We have already connected HubSpot, Pipedrive and Odoo.</p>\n<p>We have not yet published a client case in marketing automation or in advertising. So ask for a <a href=\"#conseil-strategie-digitale\">scoping sprint</a>: you will see the scenario run on your contacts.</p>\n<h3>Do not track email opens without consent</h3>\n<p>French law requires that consent before you adapt your messages to opens. The CNIL, the French data protection authority, <a href=\"https://www.cnil.fr/fr/recommandation-pixel-suivi-courriels\">said so again in March 2026</a>.</p>"
     },
     {
       "type": "process-steps",
       "background": "paper-2",
-      "kicker_fr": "§ Un scénario, de bout en bout",
+      "kicker_fr": "Un scénario, de bout en bout",
       "kicker_en": "§ One scenario, end to end",
       "h2_fr": "Du formulaire au rendez-vous, en cinq étapes",
       "h2_en": "From the form to the appointment, in five steps",
@@ -364,13 +383,13 @@
       "background": "paper",
       "maxWidth": "prose",
       "anchor": "conseil-strategie-digitale",
-      "html_fr": "<h2>Conseil en stratégie digitale : quoi faire, et dans quel ordre</h2>\n<p>Une stratégie digitale dit quel canal travailler d'abord, avec quel budget, et comment compter les demandes qu'il amène.</p>\n<p>Un conseil en stratégie digitale l'écrit avec vous, en une page, avant la première dépense. Le nôtre se fait en quatre temps.</p>\n<ol>\n<li><strong>Un audit digital, gratuit.</strong> En visio, nous cherchons d'où viennent vos demandes et où elles se perdent.</li>\n<li><strong>Un seul chantier d'abord.</strong> Celui que le compte rendu place en tête.</li>\n<li><strong>Un cadrage, si le périmètre reste flou.</strong> Dix heures pour {{prix.sprint}} € HT, déduits du projet signé sous trente jours : un essai sur vos données et le prix de la suite.</li>\n<li><strong>Une mesure, avant et après.</strong> Ce qui n'amène aucune demande s'arrête.</li>\n</ol>\n<p>Vous cherchez une agence marketing B2B ? Nous partons de la liste des sociétés que vous visez : c'est la <a href=\"/services/prospection-automatisee\">prospection automatisée</a>.</p>\n<p>La <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a> se teste après le reste. Votre équipe préfère faire seule ? Voyez la <a href=\"/formations/ia-entreprise\">formation IA marketing</a>.</p>",
-      "html_en": "<h2>Digital strategy consulting: what to do, and in what order</h2>\n<p>A digital strategy says which channel to work on first, with what budget, and how to count the leads it brings in.</p>\n<p>Digital strategy consulting writes it with you, on one page, before the first euro is spent. Ours takes four steps.</p>\n<ol>\n<li><strong>A digital audit, free of charge.</strong> By video call, we look for where your leads come from and where they get lost.</li>\n<li><strong>A single project first.</strong> The one the report puts first.</li>\n<li><strong>A scoping sprint, if the scope is still unclear.</strong> Ten hours for €{{prix.sprint.en}} excl. VAT, deducted from a project signed within thirty days: a trial on your data and the price of what follows.</li>\n<li><strong>A measurement, before and after.</strong> What brings in no leads is stopped.</li>\n</ol>\n<p>Looking for a B2B marketing agency? We start from the list of companies you are targeting: that is <a href=\"/services/prospection-automatisee\">automated prospecting</a>.</p>\n<p><a href=\"/ressources/guides/publicite-chatgpt\">Advertising in ChatGPT</a> is worth testing after the rest. Would your team rather do it alone? See the <a href=\"/formations/ia-entreprise\">AI marketing training</a>.</p>"
+      "html_fr": "<h2>Conseil en stratégie digitale : quoi faire, et dans quel ordre</h2>\n<p>Une stratégie digitale dit quel canal travailler d'abord, avec quel budget, et comment compter les demandes qu'il amène. Pour une PME, elle tient en une page. L'ordre compte plus que la longueur : d'abord les demandes que vous recevez déjà, puis le site, le référencement, et la publicité quand la page sait recevoir.</p>\n<p>Un consultant en marketing digital l'écrit avec vous avant la première dépense. Chez nous, cela se fait en quatre temps.</p>\n<ol>\n<li><strong>Un audit digital, gratuit.</strong> En visio, nous cherchons d'où viennent vos demandes et où elles se perdent.</li>\n<li><strong>Un seul chantier d'abord.</strong> Celui que le compte rendu place en tête.</li>\n<li><strong>Un cadrage, si le périmètre reste flou.</strong> Dix heures pour {{prix.sprint}} € HT, déduits du projet signé sous trente jours : un essai sur vos données et le prix de la suite.</li>\n<li><strong>Une mesure, avant et après.</strong> Ce qui n'amène aucune demande s'arrête.</li>\n</ol>\n<p>Vous vendez à d'autres entreprises ? L'acquisition de clients B2B part de la liste des sociétés que vous visez : c'est la <a href=\"/services/prospection-automatisee\">prospection automatisée</a>. La <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>, elle, se teste après le reste.</p>",
+      "html_en": "<h2>Digital strategy consulting: what to do, and in what order</h2>\n<p>A digital strategy says which channel to work on first, with what budget, and how to count the leads it brings in.</p>\n<p>Digital strategy consulting writes it with you, on one page, before the first euro is spent. Ours takes four steps.</p>\n<ol>\n<li><strong>A digital audit, free of charge.</strong> By video call, we look for where your leads come from and where they get lost.</li>\n<li><strong>A single project first.</strong> The one the report puts first.</li>\n<li><strong>A scoping sprint, if the scope is still unclear.</strong> Ten hours for €{{prix.sprint.en}} excl. VAT, deducted from a project signed within thirty days: a trial on your data and the price of what follows.</li>\n<li><strong>A measurement, before and after.</strong> What brings in no leads is stopped.</li>\n</ol>\n<p>Looking for a B2B marketing agency? We start from the list of companies you are targeting: that is <a href=\"/services/prospection-automatisee\">automated prospecting</a>.</p>\n<p><a href=\"/ressources/guides/publicite-chatgpt\">Advertising in ChatGPT</a> is worth testing after the rest. Would your team rather do it alone? See the <a href=\"/formations/ia-entreprise#marketing\">AI marketing training</a>.</p>"
     },
     {
       "type": "decision-list",
       "background": "paper-3",
-      "kicker_fr": "§ Quand ne pas le faire",
+      "kicker_fr": "Avant de vous lancer",
       "kicker_en": "§ When not to do it",
       "heading_fr": "Nous déconseillons l'IA marketing si",
       "heading_en": "We advise against AI marketing if",
@@ -380,7 +399,7 @@
           "label_en": "Your offer is not clear: AI would only repeat a muddled message."
         },
         {
-          "label_fr": "Personne chez vous n'a quelques minutes pour relire un texte ou une relance.",
+          "label_fr": "Personne chez vous n'a quelques minutes pour relire un texte ou répondre à un commentaire.",
           "label_en": "Nobody on your side has a few minutes to proofread a text or a follow-up."
         },
         {
@@ -393,7 +412,7 @@
       "type": "pricing-cards",
       "background": "paper",
       "anchor": "prix",
-      "kicker_fr": "§ Packs",
+      "kicker_fr": "Les packs",
       "kicker_en": "§ Packs",
       "h2_fr": "Tout confier : trois packs, sans la création du site",
       "h2_en": "Handing it all over: three packs, website creation not included",
@@ -408,8 +427,8 @@
           "period_en": "per month · excl. VAT",
           "features_fr": [
             "Trois pages améliorées et deux articles par mois",
-            "Trente mots-clés suivis",
-            "Maintenance de votre site",
+            "Trente mots-clés suivis, huit inscriptions dans des annuaires",
+            "Maintenance de votre site, {{prix.hebergement}} € d'hébergement compris",
             "Ni publicité ni réseaux sociaux"
           ],
           "features_en": [
@@ -436,7 +455,7 @@
             "Tout le pack Visibilité",
             "Publicité sur deux canaux, pages et tests compris",
             "Deux posts LinkedIn par semaine, quatre visuels et une vidéo par mois",
-            "Trois liens sponsorisés par mois"
+            "Trois liens sponsorisés par mois, signalés comme tels"
           ],
           "features_en": [
             "Everything in the Visibility pack",
@@ -479,52 +498,58 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Trois mois d'engagement, puis vous arrêtez quand vous voulez. Le budget des annonces s'ajoute.",
+      "footnote_fr": "Trois mois d'engagement, puis vous arrêtez quand vous voulez. Chaque pack coûte 14 à 18 % de moins que ses éléments pris un par un. Le budget des annonces s'ajoute, payé aux plateformes.",
       "footnote_en": "Three-month commitment, then you stop whenever you want. The ad budget is paid on top."
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
+      "kicker_fr": "Questions fréquentes",
       "kicker_en": "§ Frequently asked questions",
       "h2_fr": "Vos questions avant de choisir",
       "h2_en": "Your questions before choosing",
       "items": [
         {
+          "q_fr": "Par quoi commencer avec un petit budget ?",
+          "q_en": "Par quoi commencer avec un petit budget ?",
+          "a_fr": "Par ce qui existe déjà. Relancer vos devis ou relier votre formulaire ne demande aucun visiteur de plus. Vient ensuite le site, s'il est dépassé : sans lui, les articles et la publicité n'ont nulle part où mener. Ajoutez un mensuel seulement quand la première dépense a payé.",
+          "a_en": "Par ce qui existe déjà. Relancer vos devis ou relier votre formulaire ne demande aucun visiteur de plus. Vient ensuite le site, s'il est dépassé : sans lui, les articles et la publicité n'ont nulle part où mener. Ajoutez un mensuel seulement quand la première dépense a payé."
+        },
+        {
           "q_fr": "Quand arrivent les premières demandes ?",
-          "q_en": "When do the first leads come in?",
+          "q_en": "Quand arrivent les premières demandes ?",
           "a_fr": "Un formulaire relié ou des devis relancés agissent sur des demandes que vous avez déjà. La publicité peut en amener dès que les annonces sont en ligne. Le référencement demande plusieurs mois. Nous ne promettons ni volume ni position.",
-          "a_en": "A connected form or quotes followed up act on leads you already have. Advertising can bring some in as soon as the ads are live. Search visibility takes several months. We promise neither volume nor position."
+          "a_en": "Un formulaire relié ou des devis relancés agissent sur des demandes que vous avez déjà. La publicité peut en amener dès que les annonces sont en ligne. Le référencement demande plusieurs mois. Nous ne promettons ni volume ni position."
         },
         {
           "q_fr": "Quel budget prévoir en plus pour les annonces ?",
-          "q_en": "What budget should you plan on top for the ads?",
+          "q_en": "Quel budget prévoir en plus pour les annonces ?",
           "a_fr": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Vous payez Google ou Meta directement, et nous ne prenons aucune commission.",
-          "a_en": "It depends on the price of a click in your trade and your area. We estimate it on your real keywords before the first euro is spent. You pay Google or Meta directly, and we take no commission."
+          "a_en": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Vous payez Google ou Meta directement, et nous ne prenons aucune commission."
         },
         {
           "q_fr": "C'est quoi, le webmarketing ?",
-          "q_en": "What is web marketing?",
-          "a_fr": "Le webmarketing, ou marketing digital, réunit tout ce qui amène des clients par internet : le site, le référencement, la publicité, les e-mails et les réseaux sociaux.",
-          "a_en": "Web marketing, or digital marketing, covers everything that brings clients in through the internet: the website, search visibility, advertising, email and social media."
+          "q_en": "C'est quoi, le webmarketing ?",
+          "a_fr": "Le webmarketing, ou marketing digital, réunit tout ce qui amène des clients par internet : le site, le référencement, la publicité, les e-mails et les réseaux sociaux. Une PME n'a pas besoin de tout : un canal bien suivi vaut mieux que cinq commencés.",
+          "a_en": "Le webmarketing, ou marketing digital, réunit tout ce qui amène des clients par internet : le site, le référencement, la publicité, les e-mails et les réseaux sociaux. Une PME n'a pas besoin de tout : un canal bien suivi vaut mieux que cinq commencés."
         },
         {
-          "q_fr": "IA marketing, agence ou consultant en marketing digital : quelle différence ?",
-          "q_en": "AI marketing, agency or digital marketing consultant: what is the difference?",
-          "a_fr": "L'IA marketing est une méthode, et nous ne faisons pas de marketing digital sans IA : elle prépare les textes, trie les contacts et relance, puis une personne décide. Un consultant en marketing digital, ou consultant webmarketing, vous remet un plan. Une agence de marketing digital le met en œuvre. Chez Waimia, vous parlez à celui qui construit. S'il faut un autre savoir-faire, Simon fait appel à un partenaire.",
-          "a_en": "AI marketing is a method, and we do not do digital marketing without AI: it prepares the texts, sorts the contacts and follows up, then a person decides. A digital marketing consultant hands you a plan. A digital marketing agency carries it out. At Waimia, you talk to the person who builds. If another skill is needed, Simon calls on a partner."
+          "q_fr": "Agence ou consultant en marketing digital : quelle différence ?",
+          "q_en": "Agence ou consultant en marketing digital : quelle différence ?",
+          "a_fr": "Un consultant marketing digital, ou consultant webmarketing, vous remet un plan. Une agence le met en œuvre. Chez Waimia, la même personne fait les deux : Simon écrit le plan, puis le réalise. S'il faut un autre savoir-faire, il fait appel à un partenaire.",
+          "a_en": "Un consultant marketing digital, ou consultant webmarketing, vous remet un plan. Une agence le met en œuvre. Chez Waimia, la même personne fait les deux : Simon écrit le plan, puis le réalise. S'il faut un autre savoir-faire, il fait appel à un partenaire."
         },
         {
           "q_fr": "Puis-je envoyer des e-mails automatiques à mes contacts ?",
-          "q_en": "Can I send automatic emails to my contacts?",
+          "q_en": "Puis-je envoyer des e-mails automatiques à mes contacts ?",
           "a_fr": "Oui, sous conditions. Un particulier doit avoir donné son accord avant l'envoi. Seule exception : il est déjà client et vous lui proposez un produit ou un service similaire. Un professionnel, lui, doit être prévenu et pouvoir refuser. Le message doit aussi concerner son métier.\n\nDans tous les cas, chaque e-mail dit qui l'envoie et permet de se désinscrire simplement (règles de la CNIL, 10 juin 2026).",
-          "a_en": "Yes, under conditions. In France, a private individual must have given consent before you send. The only exception: they are already a client and you offer them a similar product or service. A professional must be told and be able to refuse. The message must also relate to their job.\n\nIn every case, each email says who sends it and makes it simple to unsubscribe (rules of the CNIL, the French data protection authority, 10 June 2026)."
+          "a_en": "Oui, sous conditions. Un particulier doit avoir donné son accord avant l'envoi. Seule exception : il est déjà client et vous lui proposez un produit ou un service similaire. Un professionnel, lui, doit être prévenu et pouvoir refuser. Le message doit aussi concerner son métier.\n\nDans tous les cas, chaque e-mail dit qui l'envoie et permet de se désinscrire simplement (règles de la CNIL, 10 juin 2026)."
         },
         {
           "q_fr": "À qui appartiennent le site, les textes et les comptes ?",
-          "q_en": "Who owns the website, the texts and the accounts?",
-          "a_fr": "Les comptes publicitaires sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre.",
-          "a_en": "The advertising accounts are in your name, and the texts are yours. The website and the scenarios run on our accounts, under a single upkeep plan: the one for the scenarios, from €{{prix.maintenance.p1}} excl. VAT a month, with no commitment. Would you rather have accounts in your own name? We manage them at the same price, and we remain responsible for them. You can take back the code and hand it to someone else."
+          "q_en": "À qui appartiennent le site, les textes et les comptes ?",
+          "a_fr": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre.",
+          "a_en": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
         }
       ]
     },
@@ -535,7 +560,7 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit gratuit",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Free audit",
       "h2_fr": "D'où viennent vos demandes, et où se perdent-elles ?",
       "h2_en": "Where do your leads come from, and where do they get lost?",

@@ -2,13 +2,13 @@
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Licences Claude Team et Enterprise : configuration et gouvernance · Waimia",
   "title_en": "Claude Team and Enterprise licences: configuration and governance · Waimia",
-  "seoTitle_fr": "Licences Claude Team et Enterprise : configuration PME",
+  "seoTitle_fr": "Claude Enterprise ou Team : choix, prix, configuration",
   "seoTitle_en": "Claude Team and Enterprise licences: SMB configuration",
-  "description_fr": "Licences Claude Team et Enterprise : vous les achetez chez Anthropic, nous configurons l'organisation, les rôles et les plafonds. Cadrage {{prix.sprint}} € HT.",
+  "description_fr": "Claude Enterprise ou Team : vous achetez les licences chez Anthropic, nous réglons l'organisation, les rôles et les plafonds de dépense. Audit gratuit.",
   "description_en": "Claude Team and Enterprise licences: you buy from Anthropic, we configure the organisation, roles and limits. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "licences-claude-team-enterprise",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "tags": [
     "licences-claude",
@@ -94,7 +94,7 @@
       "kicker_en": "§ Claude in business",
       "h1_fr": "Licences <i class=\"acc\">Claude Team et Enterprise</i> : configuration et gouvernance",
       "h1_en": "<i class=\"acc\">Claude Team and Enterprise</i> licences: configuration and governance",
-      "lede_fr": "Vous achetez vos licences Claude directement chez Anthropic, à votre nom. Nous ne les revendons pas : nous configurons l'organisation, les accès et les règles pour que le déploiement tienne. Cadrage facultatif à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
+      "lede_fr": "Vous achetez vos licences Claude directement chez Anthropic, à votre nom. Nous ne les revendons pas : nous configurons l'organisation, les accès et les règles pour que le déploiement tienne. Notre part se chiffre sur devis, après un audit gratuit.",
       "lede_en": "You buy your Claude licences directly from Anthropic, in your name. We do not resell them: we configure the organisation, access and rules so that the rollout holds. Optional scoping at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
       "badges": [
         {
@@ -166,7 +166,7 @@
       "question_en": "Team or Enterprise, and who configures Claude licences?",
       "term_fr": "Licences Claude Team et Enterprise",
       "term_en": "Claude Team and Enterprise licences",
-      "answer_fr": "Claude Team convient de 2 à 150 sièges ; Enterprise ajoute SCIM, journaux d'audit et rétention personnalisée, avec 20 sièges au minimum. Vous payez Anthropic directement : Waimia ne revend aucune licence. Nous ouvrons l'organisation, réglons l'authentification, les rôles et les plafonds de dépense, puis nous formons l'administrateur.",
+      "answer_fr": "Claude Team convient de 2 à 150 sièges. Enterprise, à partir de 20 sièges, ajoute les journaux d'audit, la rétention personnalisée, la création et la fermeture automatiques des comptes (SCIM). Vous payez Anthropic directement : Waimia ne revend aucune licence. Nous réglons l'organisation, la connexion, les rôles et les plafonds de dépense, puis nous formons l'administrateur.",
       "answer_en": "Claude Team suits 2 to 150 seats; Enterprise adds SCIM, audit logs and custom retention, with a 20-seat minimum. You pay Anthropic directly: Waimia resells no licence. We open the organisation, set up authentication, roles and spending limits, then train the administrator."
     },
     {
@@ -388,32 +388,6 @@
       "lede_en": "Licences are billed by Anthropic. Our part, configuration and training, is quoted. If the scope is still unclear, a fixed-price scoping sprint writes it down; it is deducted from the project if signed within 30 days.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
-          "features_fr": [
-            "Inventaire des usages et des comptes existants",
-            "Offre et nombre de sièges retenus",
-            "Budget des licences écrit avant l'achat",
-            "Plan de configuration de l'organisation"
-          ],
-          "features_en": [
-            "Inventory of existing uses and accounts",
-            "Plan and seat count chosen",
-            "Licence budget written before purchase",
-            "Organisation configuration plan"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
           "name_fr": "Configuration et formation",
           "name_en": "Configuration and training",
           "price": "Sur devis",
@@ -435,6 +409,32 @@
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=licences-claude-team-enterprise&intent=suite",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
+          "features_fr": [
+            "Inventaire des usages et des comptes existants",
+            "Offre et nombre de sièges retenus",
+            "Budget des licences écrit avant l'achat",
+            "Plan de configuration de l'organisation"
+          ],
+          "features_en": [
+            "Inventory of existing uses and accounts",
+            "Plan and seat count chosen",
+            "Licence budget written before purchase",
+            "Organisation configuration plan"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           }
         }
@@ -493,15 +493,6 @@
       "kicker_fr": "§ Pour aller plus loin",
       "kicker_en": "§ Go further",
       "cards": [
-        {
-          "kicker_fr": "Guide",
-          "kicker_en": "Guide",
-          "title_fr": "Prix de Claude en 2026",
-          "title_en": "Claude prices in 2026",
-          "lead_fr": "Pro, Max, Team et Enterprise en euros, pour une PME.",
-          "lead_en": "Pro, Max, Team and Enterprise in euros, for an SMB.",
-          "href": "/ressources/guides/claude-fonctionnalites-pme"
-        },
         {
           "kicker_fr": "Service",
           "kicker_en": "Service",

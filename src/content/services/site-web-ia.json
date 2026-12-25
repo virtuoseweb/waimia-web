@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Agence site web pour PME : création et refonte · Waimia",
-  "seoTitle_fr": "Création de site internet pour PME : prix fixes, sans devis",
+  "seoTitle_fr": "Création de site internet pour PME : dès {{prix.web.site.vitrine}} € HT",
   "title_en": "Web agency for SMEs: website creation and redesign · Waimia",
   "description_fr": "Agence web : création de site internet pour PME et refonte sur Webflow, WordPress, Shopify ou sur mesure, à prix fixe, sans devis. Dès {{prix.web.site.vitrine}} € HT.",
   "description_en": "Web agency for SMBs: website creation and redesign on Webflow, WordPress, Shopify or bespoke, at a fixed price, with no quote. From €{{prix.web.site.vitrine.en}} excl. VAT.",
   "slug": "site-web-ia",
   "publishedAt": "2026-06-13T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "web",
   "tags": [
     "site-web-intelligent",
@@ -18,7 +18,7 @@
   ],
   "sources": [
     {
-      "name": "CNIL, Questions-réponses sur les lignes directrices et la recommandation cookies et autres traceurs (mise à jour le 29 avril 2026, lue le 6 octobre 2026)",
+      "name": "CNIL, questions-réponses sur les cookies et autres traceurs, mise à jour du 29 avril 2026",
       "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ",
       "type": "state",
       "publishedAt": "2026-04-29"
@@ -33,28 +33,32 @@
   },
   "faq_fr": [
     {
-      "q": "Combien coûte la création d'un site internet pour une PME ?",
-      "a": "Trois prix fixes, sans devis : {{prix.web.site.vitrine}} € HT pour un site vitrine de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, avec la stratégie, les illustrations, le motion design et un kit design. Vous ajoutez ensuite vos options, chacune à prix fixe. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + 3 pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.vitrine}} € HT par mois, hébergement et maintenance compris, engagement 24 mois."
+      "q": "Peut-on créer son site internet soi-même ?",
+      "a": "Oui, pour quelques pages et si vous avez du temps. Réservez le nom de domaine à votre nom. Écrivez vos textes avant de choisir un modèle, montez les pages dans un outil en ligne comme Wix ou Framer, testez le formulaire depuis un téléphone, puis publiez. Nous devenons utiles quand il faut vendre en ligne, relier un logiciel ou reprendre un site existant."
     },
     {
-      "q": "Combien coûte la maintenance d'un site ?",
-      "a": "Trois abonnements, sans engagement. Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois et support par e-mail. Boutique à {{prix.web.maintenance.boutique}} € HT : en plus, suivi SEO mensuel, contrôle des paiements, commandes et formulaires, quatre modifications par mois et WhatsApp. Sérénité à {{prix.web.maintenance.serenite}} € HT : en plus, deux heures d'intervention incluses par mois, demandes revues sous 48 heures ouvrées et support prioritaire."
+      "q": "Combien de temps faut-il pour créer un site ?",
+      "a": "Le délai est écrit dans votre bon de commande. Un repère : le site d'Amploi, formulaires et fichier clients reliés, a été livré en six semaines. Ce qui rallonge un projet, ce sont presque toujours les textes et les photos. Plus tôt ils arrivent, plus tôt le site sort."
+    },
+    {
+      "q": "Quel est le prix d'un site e-commerce ?",
+      "a": "{{prix.web.site.boutique}} € HT jusqu'à 200 produits, paiement en ligne et livraison réglés. Cent produits de plus coûtent {{prix.web.extra.produits}} € HT. Avec cinq illustrations, un écran animé et le référencement, la même boutique revient à {{prix.web.exemple.boutique}} € HT. Refaire une boutique existante coûte le même prix, catalogue et anciennes adresses repris."
+    },
+    {
+      "q": "Acheter son site ou le prendre en abonnement : que choisir ?",
+      "a": "Comptez en mois. Acheté, un site de cinq pages coûte {{prix.web.site.vitrine}} € HT, puis {{prix.web.maintenance.essentielle}} € par mois si vous prenez l'entretien. En abonnement, c'est {{prix.web.waas.vitrine}} € par mois, rien au départ, pendant 24 mois au moins. L'abonnement revient moins cher les deux premières années. Au-delà de deux ans et demi, l'achat l'emporte."
+    },
+    {
+      "q": "Mon site sera-t-il visible sur Google dès sa mise en ligne ?",
+      "a": "Google pourra le trouver ; passer devant vos concurrents est un autre travail. Chaque page livrée a son titre, sa description et une structure que les moteurs savent lire. Pour sortir sur un métier ou une ville, il faut des pages écrites pour ces recherches : c'est l'option SEO et GEO, à {{prix.web.extra.seo}} € HT. Nous ne promettons aucune position."
+    },
+    {
+      "q": "Le site respecte-t-il les règles sur les cookies ?",
+      "a": "Oui. Refuser y est aussi simple qu'accepter, comme le demande la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Des statistiques de visite anonymes, gardées pour vous seul, se passent même d'accord. Nous réglons le bandeau et la mesure d'audience selon ces règles, et vous recevez la liste des données collectées. Votre politique de confidentialité reste sous votre responsabilité."
     },
     {
       "q": "Waimia est-elle une agence web ?",
-      "a": "Oui. Nous créons, refondons et reprenons des sites sur Webflow, WordPress, Shopify ou en code, et nous livrons des sites sur mesure. Nous sommes aussi un studio d'automatisation et d'IA : le site est conçu avec ce qui suit le formulaire (CRM, relances, mesure). Vous recevez le code et les accès."
-    },
-    {
-      "q": "Combien de temps pour créer un site ?",
-      "a": "Le délai suit le périmètre, que nous fixons à l'audit gratuit de 45 minutes en visio. Ce qui le fait varier, ce sont surtout vos contenus : textes, photos, références. Plus ils arrivent tôt, plus le site sort tôt."
-    },
-    {
-      "q": "WordPress, Webflow, Shopify ou site codé : que choisir ?",
-      "a": "WordPress si votre équipe le connaît et publie souvent. Webflow si le design passe avant et que vous avez peu d'intégrations. Shopify si la vente en ligne est le cœur de l'activité. Un site codé si la performance, les intégrations et la maîtrise du code comptent le plus. Je tranche à l'audit, selon la personne qui fera vivre le site."
-    },
-    {
-      "q": "Le site est-il conforme au RGPD ?",
-      "a": "Nous configurons le bandeau, la mesure d'audience et les formulaires selon les règles de la CNIL, dont celle-ci : refuser doit être aussi simple qu'accepter (FAQ de la CNIL sur les traceurs, mise à jour le 29 avril 2026). Les données collectées sont documentées, et nous vous remettons la liste des traitements du site. La politique de confidentialité reste sous votre responsabilité."
+      "a": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à Bordeaux ou à distance. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail."
     }
   ],
   "faq_en": [
@@ -87,31 +91,31 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Agence site web · un outil du système",
+      "kicker_fr": "Création de site internet",
       "kicker_en": "§ Web agency · a tool in the system",
       "h1_fr": "Création de site internet pour PME : un <i class=\"acc\">prix fixe</i>, et un site que votre équipe modifie seule.",
       "h1_en": "Web agency for SMBs: a <i class=\"acc\">fixed price</i>, and a site your team edits on its own.",
-      "lede_fr": "Nous assurons la création et la refonte de sites internet pour PME, avec un contenu structuré pour Google et les assistants IA. Prix fixe, dès {{prix.web.site.vitrine}} € HT, sans devis ; à ce premier prix, relier le formulaire à votre CRM coûte {{prix.web.extra.outil}} € HT de plus. La plateforme se choisit selon la personne qui fera vivre le site.",
+      "lede_fr": "Trois devis, trois prix, et aucun ne compte la même chose. Ici, vous connaissez votre prix avant le premier appel : le site, les options, le total. Et le jour où un tarif change, votre équipe le corrige sans nous appeler.",
       "lede_en": "Waimia is a web agency and an automation studio: the content is structured for Google and AI engines. Fixed price, from €{{prix.web.site.vitrine.en}} excl. VAT, with no quote; at that first price, connecting the form to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more. The platform is chosen according to who will run the site.",
       "badges": [
         {
-          "label_fr": "Connexion au CRM possible",
+          "label_fr": "Prix affiché, sans devis",
           "label_en": "CRM connection available"
         },
         {
-          "label_fr": "SEO et GEO",
+          "label_fr": "Maquette validée avant la construction",
           "label_en": "SEO and GEO"
         },
         {
-          "label_fr": "Éditable sans développeur",
+          "label_fr": "Neuf ou refonte : même prix",
           "label_en": "Editable without a developer"
         },
         {
-          "label_fr": "Code et accès remis",
+          "label_fr": "TPE et PME, jusqu'à 250 personnes",
           "label_en": "Code and access handed over"
         }
       ],
-      "cta_sub_fr": "Audit gratuit de 45 minutes en visio : nous suivons le trajet d'une demande depuis votre site, et vous repartez avec un ou deux chantiers classés. Avant l'appel, le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges d'un site internet</a> aide à poser le brief.",
+      "cta_sub_fr": "Pas encore de site ? Nous partons de celui d'un concurrent.",
       "cta_sub_en": "Free 45-minute audit by video call: we follow a request from your site and you leave with one or two ranked projects.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -120,9 +124,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
-        "label_en": "How the audit works",
-        "href": "/audit-ia-pme#site-web-logiciel",
+        "label_fr": "Voir les prix",
+        "label_en": "Voir les prix",
+        "href": "#prix",
         "variant": "ghost"
       },
       "media_src": "/images/line-art/swi-livrable-site.svg",
@@ -130,259 +134,73 @@
       "media_alt_en": "Diagram of a website page: a title bar, then lines of content."
     },
     {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "anchor": "combien-coute",
+      "question_fr": "Combien coûte un site internet pour une PME ?",
+      "question_en": "Combien coûte un site internet pour une PME ?",
+      "answer_fr": "La création d'un site internet pour PME coûte, chez Waimia, {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne et {{prix.web.site.complet}} € HT pour un site complet en deux langues. Ces prix sont fixes, sans devis, et une refonte coûte le même montant. Vous validez une maquette avant la construction.",
+      "answer_en": "La création d'un site internet pour PME coûte, chez Waimia, {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne et {{prix.web.site.complet}} € HT pour un site complet en deux langues. Ces prix sont fixes, sans devis, et une refonte coûte le même montant. Vous validez une maquette avant la construction."
+    },
+    {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Dès {{prix.web.site.vitrine}} € HT",
-          "label_fr": "prix fixe hors taxes : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique, {{prix.web.site.complet}} € le site complet, sans devis",
-          "label_en": "fixed price: €{{prix.web.site.vitrine.en}} showcase, €{{prix.web.site.boutique.en}} shop, €{{prix.web.site.complet.en}} complete, excl. VAT, no quote",
+          "value": "6 semaines",
+          "label_fr": "pour livrer le site d'Amploi, formulaires et fichier clients reliés",
+          "label_en": "pour livrer le site d'Amploi, formulaires et fichier clients reliés",
           "emphasis": true
         },
         {
-          "value": "Fixé à l'audit",
-          "label_fr": "le délai suit le périmètre, fixé à l'audit gratuit de 45 minutes en visio",
-          "label_en": "the timeline follows the scope, set during the free 45-minute audit by video call",
+          "value": "100 sur 100",
+          "label_fr": "à PageSpeed Insights, le test de vitesse de Google, pour ce même site, sur mobile et sur ordinateur (5 octobre 2026)",
+          "label_en": "à PageSpeed Insights, le test de vitesse de Google, pour ce même site, sur mobile et sur ordinateur (5 octobre 2026)",
           "emphasis": false
         },
         {
-          "value": "CRM en option",
-          "label_fr": "{{prix.web.extra.outil}} € HT de plus sur le site vitrine ; compris dans la boutique (CRM léger) et le site complet",
-          "label_en": "€{{prix.web.extra.outil.en}} excl. VAT more on the showcase website; included in the shop (light CRM) and the complete website",
+          "value": "5,2 → 2,4 s",
+          "label_fr": "le chargement de la boutique Balzeo sur mobile, avant et après sa refonte (relevé du 10 avril 2026)",
+          "label_en": "le chargement de la boutique Balzeo sur mobile, avant et après sa refonte (relevé du 10 avril 2026)",
           "emphasis": false
         },
         {
-          "value": "Transférable",
-          "label_fr": "code et contenus remis ; le nom de domaine est à votre nom",
-          "label_en": "code and content handed over; the domain name is in your name",
+          "value": "45 min",
+          "label_fr": "d'audit gratuit en visio pour choisir votre formule, avant tout paiement",
+          "label_en": "d'audit gratuit en visio pour choisir votre formule, avant tout paiement",
           "emphasis": false
         }
       ]
-    },
-    {
-      "type": "definition-extract",
-      "background": "paper",
-      "kicker_fr": "§ Qu'est-ce qu'un site web relié à vos process ?",
-      "kicker_en": "§ What is a website connected to your processes?",
-      "statement_fr": "Un <i class=\"acc\">site web relié à vos process</i> est un site dont chaque formulaire alimente directement vos outils (CRM, agenda, messagerie) et dont le contenu est structuré pour les moteurs de recherche et les assistants IA. Un site vitrine s'arrête au clic ; celui-ci commence là.",
-      "statement_en": "A <i class=\"acc\">website connected to your processes</i> is a site where every form feeds your tools directly (CRM, calendar, mail) and whose content is structured for search engines and AI assistants. The difference from a brochure site is what happens after the click.",
-      "pills": [
-        {
-          "label_fr": "Formulaires branchés",
-          "label_en": "Connected forms"
-        },
-        {
-          "label_fr": "Données structurées",
-          "label_en": "Structured data"
-        },
-        {
-          "label_fr": "Mesure d'audience",
-          "label_en": "Analytics"
-        },
-        {
-          "label_fr": "Contenu éditable",
-          "label_en": "Editable content"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "WordPress, WooCommerce, Shopify, Webflow, Framer, Lovable ou headless",
-          "label_en": "WordPress, WooCommerce, Shopify, Webflow, Framer, Lovable or headless"
-        },
-        {
-          "label_fr": "HubSpot, Pipedrive, Odoo",
-          "label_en": "HubSpot, Pipedrive, Odoo"
-        },
-        {
-          "label_fr": "schema.org",
-          "label_en": "schema.org"
-        },
-        {
-          "label_fr": "Consentement RGPD",
-          "label_en": "GDPR consent"
-        }
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Ce que nous faisons, et ce que je déconseille</h2>\n<p>Nous créons, refondons et reprenons des sites de PME : site de services, boutique, landing page, dont la <a href=\"/services/landing-pages-tunnels\">landing page de campagne Google Ads</a>. <a href=\"/ressources/exemples-landing-pages\">Six exemples de landing pages</a> montrent ce que nous regardons en premier. Le site est pensé avec ce qui vient après le formulaire (demandes de devis, prise de rendez-vous, support), jamais comme une page isolée. Je déconseille le site de quelques pages sans formulaire ni mesure : un outil de création en ligne fera aussi bien, pour moins cher.</p>\n<p>Un bon brief évite les allers-retours. Le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges d'un site internet</a> donne le plan, un exemple de brief et les choix techniques ; pour une refonte, les cinq annexes à ajouter au cahier des charges comptent autant. Si le site existe déjà, la <a href=\"/ressources/outils/grille-audit-site-internet\">grille d'audit de site internet</a> dit s'il faut refondre ou seulement corriger.</p>\n<h2>Ce qui est livré</h2>\n<p>Un site rapide, que votre équipe modifie seule. Relié à votre CRM, il crée une fiche par demande, avec sa source : c'est compris dans la boutique (CRM léger) et le site complet, et c'est une option à {{prix.web.extra.outil}} € HT sur le site vitrine. Un balisage schema.org et une structure de contenu pensés pour le <a href=\"/services/seo-geo-contenu\">référencement sur Google</a> et pour la citation par les assistants IA : c'est notre travail d'<a href=\"/services/referencement-ia\">agence GEO</a>. La technologie suit la personne qui fera vivre le site : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.</p>\n<p>Côté cookies, nous appliquons la règle de la CNIL (FAQ mise à jour le 29 avril 2026) : refuser doit être aussi simple qu'accepter. La mesure d'audience peut se passer de consentement si elle reste limitée à des statistiques anonymes, pour le seul compte du site, sans suivi sur d'autres sites ni transmission à des tiers. C'est le réglage que nous visons par défaut.</p>\n<p>Trois projets relèvent de ce volet : <a href=\"/cas-clients/amploi\">Amploi</a> (site et HubSpot), <a href=\"/cas-clients/balzeo\">Balzeo</a> (boutique WooCommerce) et <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a> (référencement local).</p>\n<p>Deux autres sites relèvent aussi de ce volet : <a href=\"/cas-clients/createca\">Createca</a> (centre d'art-thérapie, site Astro et skills pour le mettre à jour avec un agent IA) et <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> (restaurant, site en français, anglais et arabe, en version de présentation).</p>\n<p>Artisan, avocat ou expert-comptable : vos clients ne posent pas les mêmes questions, et deux de ces métiers ont leurs règles de publicité. Chacun a donc sa page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-avocat\">site internet d'avocat</a>, <a href=\"/services/site-internet-expert-comptable\">site internet d'expert-comptable</a>.</p>\n<h2>Refonte de site internet : ce qui change, ce qui se garde</h2>\n<p>Une refonte reprend un site existant : nous gardons ce qui fonctionne, changeons ce qui bloque et redirigeons les anciennes adresses pour ne pas perdre le référencement. Le prix est celui d'un site neuf : {{prix.web.site.vitrine}} € HT pour cinq pages, contenus repris et anciennes adresses redirigées. Le site complet, à {{prix.web.site.complet}} € HT, reprend environ 20 pages, redirections des anciennes URL et migration de contenu comprises. Pour préparer le projet, lisez le guide <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> (étapes, coût, référencement à conserver) et la <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">liste de contrôle pour ne pas perdre son trafic</a>.</p>\n<h2>Quelle plateforme choisir</h2>\n<p>La plateforme se choisit selon la personne qui fera vivre le site, pas selon les préférences du prestataire. Cinq options, chacune avec sa page :</p>\n<ul>\n<li><a href=\"/services/webflow\">Agence Webflow</a> : un site soigné, édité par votre équipe, avec peu d'intégrations.</li>\n<li><a href=\"/services/wordpress\">Agence WordPress</a> : un écosystème d'extensions, une équipe qui le connaît, une maintenance à prévoir ; WooCommerce avec Stripe pour vendre.</li>\n<li><a href=\"/services/shopify\">Agence Shopify</a> : la vente en ligne est le cœur de l'activité.</li>\n<li><a href=\"/services/mvp-saas\">Site Lovable</a> : un prototype repris, sécurisé et mis en production ; un espace client se chiffre sur devis, un logiciel revendu à vos clients relève du MVP.</li>\n<li><a href=\"/services/sur-mesure-headless\">Site sur mesure et CMS headless</a> : intégrations métier, performance, code remis et transférable.</li>\n</ul>\n<p>Pour une seule offre ou une campagne, une <a href=\"/services/landing-pages-tunnels\">landing page et son tunnel de qualification</a> suffit souvent, sans refaire le site.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Premier danger : les contenus qui n'arrivent pas. Ils retardent tout le projet, alors nous fixons dès le départ qui écrit quoi. Second danger : refaire le site sans toucher au process derrière. Les demandes arrivent mieux, et attendent toujours aussi longtemps. Pour regarder l'ensemble, commencez par l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>What we do, and what we advise against</h2>\n<p>We build, redesign and take over SME sites: service sites, shops, landing pages. <a href=\"/ressources/exemples-landing-pages\">Six landing page examples</a> show what we look at first. Our angle: the site is designed with what comes after the form (quote requests, appointment booking, support), not as an isolated page. We advise against a few-page site with no form and no measurement: an online builder will do as well, for less.</p>\n<h2>What is delivered</h2>\n<p>A fast site your team edits on its own. Connected to your CRM, it creates one record per request, with its source: this is included in the shop (light CRM) and the complete website, and it is a €{{prix.web.extra.outil.en}} excl. VAT option on the showcase website. Schema.org markup and a content structure built for <a href=\"/services/seo-geo-contenu\">visibility on Google and in AI engines</a>. The technology depends on who will run the site: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.</p>\n<p>On cookies, we apply the CNIL rule as stated in its FAQ updated 29 April 2026 (read 6 October 2026): refusing must be as easy as accepting. Audience measurement can skip consent if it stays limited to anonymous statistics, for the site's own use, with no cross-site tracking and no sharing with third parties. That is the setup we aim for by default.</p>\n<p>The <a href=\"/cas-clients/amploi\">Amploi</a> (site and HubSpot), <a href=\"/cas-clients/balzeo\">Balzeo</a> (WooCommerce shop) and <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a> (local SEO) projects belong to this strand.</p>\n<p>Two other sites belong to this strand too: <a href=\"/cas-clients/createca\">Createca</a> (an art-therapy centre, an Astro site and skills to update it with an AI agent) and <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> (a restaurant, a site in French, English and Arabic, as a preview version).</p>\n<p>Tradesperson, lawyer or accountant: your clients do not ask the same questions, and two of these professions have advertising rules of their own. So each has its page: <a href=\"/services/site-internet-artisan\">website design for tradespeople</a>, <a href=\"/services/site-internet-avocat\">website design for lawyers</a>, <a href=\"/services/site-internet-expert-comptable\">website design for accountants</a>.</p>\n<h2>Website redesign: what changes, what stays</h2>\n<p>A redesign takes over an existing site: we keep what works, change what blocks, and redirect the old addresses so the search ranking is not lost. The price is that of a new site: €{{prix.web.site.vitrine.en}} excl. VAT for five pages, content carried over and old addresses redirected. The complete website, at €{{prix.web.site.complet.en}} excl. VAT, takes over about 20 pages, old-URL redirects and content migration included. To prepare the project (steps, cost, search ranking to keep), read the guide on <a href=\"/ressources/guides/refonte-site-internet\">website redesign</a>.</p>\n<h2>Which platform to choose</h2>\n<p>The platform is chosen according to who will run the site, not according to our preferences. Five options, each with its own page:</p>\n<ul>\n<li><a href=\"/services/webflow\">Webflow agency</a>: a polished site, edited by your team, with few integrations.</li>\n<li><a href=\"/services/wordpress\">WordPress agency</a>: an extension ecosystem, a team that knows it, maintenance to plan for; WooCommerce with Stripe to sell.</li>\n<li><a href=\"/services/shopify\">Shopify agency</a>: online sales are the core of the business.</li>\n<li><a href=\"/services/mvp-saas\">Lovable site</a>: a prototype taken over, secured and put into production; a client area is priced on quote, software resold to your own customers is an MVP.</li>\n<li><a href=\"/services/sur-mesure-headless\">Bespoke site and headless CMS</a>: business integrations, performance, code handed over and transferable.</li>\n</ul>\n<p>For a single offer or a campaign, a <a href=\"/services/landing-pages-tunnels\">landing page and its qualification funnel</a> is often enough, without redoing the site.</p>\n<h2>What can go wrong</h2>\n<p>Content that never arrives holds up the whole project, so we settle who writes what from day one. A site rebuilt while the process behind it stays the same: requests arrive better and wait just as long. To look at the whole picture, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple : le site d'un cabinet de conseil",
-      "h2_en": "Typical example: a consulting firm's site",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Un formulaire qui envoie un email",
-      "without_title_en": "A form that sends an email",
-      "without_items": [
-        {
-          "text_fr": "Le formulaire de contact envoie un e-mail à une adresse générique.",
-          "text_en": "The contact form sends an email to a generic address."
-        },
-        {
-          "text_fr": "Personne ne sait d'où vient la demande.",
-          "text_en": "Nobody knows where the request came from."
-        },
-        {
-          "text_fr": "La fiche est créée dans le CRM plusieurs jours après, ou jamais.",
-          "text_en": "The record is created in the CRM days later, or never."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Un formulaire qui crée une fiche",
-      "with_title_en": "A form that creates a record",
-      "with_items": [
-        {
-          "text_fr": "La demande crée la fiche dans le CRM avec sa page d'origine.",
-          "text_en": "The request creates the CRM record with its source page."
-        },
-        {
-          "text_fr": "Le bon associé reçoit une tâche le jour même.",
-          "text_en": "The right partner gets a task the same day."
-        },
-        {
-          "text_fr": "Le visiteur reçoit un accusé de réception avec un lien de prise de rendez-vous.",
-          "text_en": "The visitor gets an acknowledgement with a booking link."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Le site vous est remis ; la maintenance est un abonnement sans engagement.",
-      "lead_en": "The site is handed over to you; maintenance is a subscription with no commitment.",
-      "items": [
-        {
-          "title_fr": "Le code et les contenus",
-          "title_en": "Code and content",
-          "body_fr": "Remis à la livraison : vous pouvez les modifier ou les confier à quelqu'un d'autre.",
-          "body_en": "Handed over at delivery: you can change them or give them to someone else.",
-          "format_fr": "SITE",
-          "format_en": "SITE"
-        },
-        {
-          "title_fr": "Le nom de domaine et l'hébergement",
-          "title_en": "Domain and hosting",
-          "body_fr": "Le domaine est à votre nom. Le site tourne sur nos comptes. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables.",
-          "body_en": "The domain is in your name. The site runs on our accounts. Prefer accounts in your name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, and we remain responsible for them.",
-          "format_fr": "INFRA",
-          "format_en": "INFRA"
-        },
-        {
-          "title_fr": "Les connexions",
-          "title_en": "The connections",
-          "body_fr": "Formulaires reliés au CRM quand l'offre ou l'option le prévoit, documentés.",
-          "body_en": "Forms connected to the CRM when the plan or the option covers it, documented.",
-          "format_fr": "CRM",
-          "format_en": "CRM"
-        },
-        {
-          "title_fr": "La prise en main",
-          "title_en": "The handover",
-          "body_fr": "Une session pour apprendre à modifier une page et publier.",
-          "body_en": "A session to learn how to edit a page and publish.",
-          "format_fr": "FORMATION",
-          "format_en": "FORMATION"
-        }
-      ]
-    },
-    {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Waimia n'est pas le bon choix si",
-      "heading_en": "Do not hand us your site if",
-      "items": [
-        {
-          "label_fr": "Vous voulez un site de quelques pages, sans formulaire ni mesure : un outil de création en ligne suffira.",
-          "label_en": "You want a few-page site with no form and no measurement: an online builder will be enough."
-        },
-        {
-          "label_fr": "Votre priorité est la création graphique d'une identité de marque : ce n'est pas notre métier.",
-          "label_en": "Your priority is the graphic design of a brand identity."
-        },
-        {
-          "label_fr": "Vous cherchez le prix le plus bas pour quelques pages.",
-          "label_en": "You are after the lowest price for a few pages."
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "reveal_mode": "cursor",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Cas clients",
-      "fig_title_en": "Client cases",
-      "spec_fr": "Cas clients · chiffres repris des fiches publiées",
-      "spec_en": "Client cases · figures taken from the published case pages",
-      "h2_fr": "Trois projets de ce volet",
-      "h2_en": "Three projects from this strand",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
-      "impact_label_fr": "Ce que dit la fiche",
-      "impact_label_en": "What the page says",
-      "cases": [
-        {
-          "ref": "cases/amploi"
-        },
-        {
-          "ref": "cases/balzeo"
-        },
-        {
-          "ref": "cases/desangles-peinture"
-        }
-      ],
-      "all_label_fr": "Voir tous les cas →",
-      "all_label_en": "See all cases →",
-      "all_href": "/cas-clients"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ La grille",
+      "kicker_fr": "Les prix",
       "kicker_en": "§ The grid",
-      "h2_fr": "Combien coûte un site internet",
+      "h2_fr": "Que comprend chaque formule ? Trois sites à prix fixe, ou un abonnement",
       "h2_en": "What a website costs",
-      "lede_fr": "Choisissez votre site, ajoutez les options dont vous avez besoin : le total est votre prix, hors taxes. Il ne dépend pas de la taille de votre entreprise. Un doute ? L'audit gratuit de 45 minutes en visio sert à choisir. Plateformes : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.",
+      "lede_fr": "Le prix suit ce que le site doit faire, et jamais le nombre de vos salariés. Choisissez une formule, ajoutez vos options : le total devient votre bon de commande. La moitié se paie à la commande, l'autre moitié à la livraison.",
       "lede_en": "Choose your website, add the options you need: the total is your price, excl. VAT. It does not depend on how big your company is. Not sure? The free 45-minute audit by video call helps you choose. Platforms: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.",
       "tiers": [
         {
           "name_fr": "Site vitrine",
           "name_en": "Showcase website",
           "price": "{{prix.web.site.vitrine}} €",
-          "period_fr": "HT · une fois",
+          "period_fr": "HT, une fois",
           "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Cinq pages, sur Webflow, Framer ou WordPress",
+            "Pour être trouvé et recevoir des demandes : cinq pages, sur Webflow, Framer ou WordPress",
             "Une maquette à valider avant la construction",
-            "Formulaire de contact, RGPD et mesure d'audience",
-            "Deux tours de retouches, formation à la prise en main",
-            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
+            "Formulaire de contact, règles sur les données personnelles et mesure d'audience",
+            "Deux tours de retouches, puis une séance de prise en main"
           ],
           "features_en": [
-            "Five pages, on Webflow, Framer or WordPress",
-            "One mock-up to approve before the build",
-            "Contact form, GDPR and analytics",
-            "Two rounds of changes, onboarding training",
-            "New site or redesign: content carried over, old addresses redirected"
+            "Pour être trouvé et recevoir des demandes : cinq pages, sur Webflow, Framer ou WordPress",
+            "Une maquette à valider avant la construction",
+            "Formulaire de contact, règles sur les données personnelles et mesure d'audience",
+            "Deux tours de retouches, puis une séance de prise en main"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -390,101 +208,108 @@
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "primary"
           },
-          "featured": true
+          "featured": true,
+          "description_fr": "Pour être trouvé, compris, et recevoir des demandes.",
+          "description_en": "Pour être trouvé, compris, et recevoir des demandes."
         },
         {
           "name_fr": "Boutique en ligne",
           "name_en": "Online shop",
           "price": "{{prix.web.site.boutique}} €",
-          "period_fr": "HT · une fois",
+          "period_fr": "HT, une fois",
           "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Jusqu'à 200 produits, catalogue importé",
-            "Shopify, ou WooCommerce avec Stripe : paiement et livraison configurés",
-            "Reliée à un de vos outils : agenda, facturation ou CRM léger",
-            "Une maquette à valider, trois tours de retouches, formation de l'équipe",
-            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
+            "Pour vendre en ligne : jusqu'à 200 produits, que nous importons",
+            "Paiement en ligne et livraison réglés, sur Shopify ou sur WooCommerce, la boutique de WordPress",
+            "Reliée à un de vos outils : agenda, facturation ou fichier clients",
+            "Une maquette à valider, trois tours de retouches"
           ],
           "features_en": [
-            "Up to 200 products, catalogue imported",
-            "Shopify, or WooCommerce with Stripe: payment and shipping set up",
-            "Connected to one of your tools: calendar, invoicing or light CRM",
-            "One mock-up to approve, three rounds of changes, team training",
-            "New site or redesign: content carried over, old addresses redirected"
+            "Pour vendre en ligne : jusqu'à 200 produits, que nous importons",
+            "Paiement en ligne et livraison réglés, sur Shopify ou sur WooCommerce, la boutique de WordPress",
+            "Reliée à un de vos outils : agenda, facturation ou fichier clients",
+            "Une maquette à valider, trois tours de retouches"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=site-web-ia&intent=site-boutique",
             "variant": "ghost"
-          }
+          },
+          "description_fr": "Pour vendre et encaisser depuis votre site.",
+          "description_en": "Pour vendre et encaisser depuis votre site."
         },
         {
           "name_fr": "Site complet",
           "name_en": "Complete website",
           "price": "{{prix.web.site.complet}} €",
-          "period_fr": "HT · une fois",
+          "period_fr": "HT, une fois",
           "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Environ 20 pages, site neuf ou refonte, en deux langues",
-            "Stratégie, cinq illustrations et un écran animé",
-            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
-            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées",
-            "Cadrage approfondi, trois tours de retouches, essais avec vos équipes",
-            "SEO et GEO : l'étude et dix pages"
+            "Pour tout refaire d'un coup : une vingtaine de pages, en deux langues",
+            "Le cadrage de votre stratégie, cinq illustrations et un écran animé",
+            "Relié à votre CRM (le fichier de vos clients) ou à votre ERP (ventes, stocks et comptabilité)",
+            "L'étude et dix pages écrites pour Google (SEO) et pour les réponses des IA (GEO)",
+            "Un kit graphique pour vos réseaux et vos imprimés",
+            "Trois tours de retouches, essais avec vos équipes"
           ],
           "features_en": [
-            "About 20 pages, new site or redesign, in two languages",
-            "Strategy, five illustrations and one animated screen",
-            "Design kit for your social media, future illustrations, flyers and other print",
-            "Connected to your CRM or ERP, content migrated, old addresses redirected",
-            "In-depth scoping, three rounds of changes, testing with your teams",
-            "SEO and GEO: the study and ten pages"
+            "Pour tout refaire d'un coup : une vingtaine de pages, en deux langues",
+            "Le cadrage de votre stratégie, cinq illustrations et un écran animé",
+            "Relié à votre CRM (le fichier de vos clients) ou à votre ERP (ventes, stocks et comptabilité)",
+            "L'étude et dix pages écrites pour Google (SEO) et pour les réponses des IA (GEO)",
+            "Un kit graphique pour vos réseaux et vos imprimés",
+            "Trois tours de retouches, essais avec vos équipes"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=site-web-ia&intent=site-complet",
             "variant": "ghost"
-          }
+          },
+          "description_fr": "Quand le site, l'image et les outils se refont ensemble.",
+          "description_en": "Quand le site, l'image et les outils se refont ensemble."
         },
         {
           "name_fr": "Site par abonnement",
           "name_en": "Website subscription",
-          "price": "{{prix.web.waas.vitrine}} €",
-          "period_fr": "par mois, dès · HT",
+          "price": "Dès {{prix.web.waas.vitrine}} €",
+          "period_fr": "HT par mois, pour cinq pages",
           "period_en": "per month, from · ex VAT",
           "features_fr": [
-            "Création, hébergement, maintenance et petites modifications",
-            "Sans frais de mise en place, engagement 24 mois puis résiliable",
-            "Cinq pages {{prix.web.waas.vitrine}} €, 6 à 12 pages {{prix.web.waas.pages12}} €, environ 20 pages {{prix.web.waas.pages20}} € HT par mois",
-            "Boutique Shopify ou WooCommerce avec Stripe, 200 produits : {{prix.web.waas.boutique}} € HT par mois"
+            "Pour ne rien avancer : 24 mois d'engagement, puis vous arrêtez quand vous voulez",
+            "Hébergement, entretien et petites modifications compris",
+            "De six à douze pages : {{prix.web.waas.pages12}} € ; une vingtaine : {{prix.web.waas.pages20}} €",
+            "Boutique de 200 produits : {{prix.web.waas.boutique}} €"
           ],
           "features_en": [
-            "Creation, hosting, maintenance and small changes",
-            "No setup fee, 24-month commitment, then cancel anytime",
-            "Five pages €{{prix.web.waas.vitrine.en}}, 6 to 12 pages €{{prix.web.waas.pages12.en}}, about 20 pages €{{prix.web.waas.pages20.en}} ex VAT a month",
-            "Shopify or WooCommerce shop with Stripe, 200 products: €{{prix.web.waas.boutique.en}} ex VAT a month"
+            "Pour ne rien avancer : 24 mois d'engagement, puis vous arrêtez quand vous voulez",
+            "Hébergement, entretien et petites modifications compris",
+            "De six à douze pages : {{prix.web.waas.pages12}} € ; une vingtaine : {{prix.web.waas.pages20}} €",
+            "Boutique de 200 produits : {{prix.web.waas.boutique}} €"
           ],
           "cta": {
-            "label_fr": "Choisir l'abonnement →",
+            "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Choose the subscription →",
             "href": "/contact?offer=site-web-ia&intent=abonnement",
             "variant": "ghost"
-          }
+          },
+          "description_fr": "Pour ne rien avancer.",
+          "description_en": "Pour ne rien avancer."
         }
       ],
-      "footnote_fr": "Les options sont dans le tableau ci-dessous, chacune à prix fixe. Textes, photos, nom de domaine et abonnements aux outils (Webflow, Framer, Shopify) restent à votre charge. Après la mise en ligne, la maintenance est un abonnement sans engagement, détaillé plus bas.",
-      "footnote_en": "The options are in the table below, each at a fixed price. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. After launch, maintenance is a subscription with no commitment, detailed further down."
+      "footnote_fr": "À votre charge dans tous les cas : les textes, les photos, le nom de domaine et l'abonnement à l'outil (Webflow, Framer, Shopify). Pour faire l'addition sans nous, le <a href=\"/tarifs/marketing-digital\">prix d'un site internet</a> se calcule en ligne, options comprises.",
+      "footnote_en": "The options are in the table below, each at a fixed price. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. After launch, maintenance is a subscription with no commitment, detailed further down.",
+      "anchor": "prix"
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
-      "kicker_fr": "§ Options",
+      "kicker_fr": "Les options",
       "kicker_en": "§ Options",
       "heading_fr": "Les options d'un site, chacune à prix fixe",
       "heading_en": "Website options, each at a fixed price",
-      "caption_fr": "Prix hors taxes, payés une fois, à ajouter au prix du site.",
+      "caption_fr": "Prix hors taxes, payés une fois. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + trois pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT.",
       "caption_en": "Prices excl. VAT, paid once, added to the price of the site.",
       "columns_fr": [
         "Option",
@@ -613,153 +438,205 @@
       "variant": "default"
     },
     {
-      "type": "pricing-cards",
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"plateforme\">WordPress, Webflow, Shopify ou code : qui s'en servira décide</h2>\n<p>La plateforme, c'est l'écran que votre équipe ouvrira pour changer un horaire. Nous la choisissons donc avec la personne qui s'en chargera.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous prenons</th><th>Ce qu'il faut accepter</th></tr></thead><tbody>\n<tr><td>La mise en page compte, et l'équipe veut la retoucher à l'écran</td><td><a href=\"/services/webflow\">Webflow</a>, ou Framer</td><td>Un abonnement à l'outil</td></tr>\n<tr><td>Vous publiez souvent, ou votre équipe connaît déjà l'outil</td><td><a href=\"/services/wordpress\">WordPress</a></td><td>Des mises à jour toute l'année</td></tr>\n<tr><td>Vous vendez des produits en ligne</td><td><a href=\"/services/shopify\">Shopify</a>, ou WooCommerce si vous publiez aussi beaucoup</td><td>Un abonnement, et des frais sur les paiements</td></tr>\n<tr><td>Des logiciels métier à relier, des règles qu'aucun outil du commerce ne prévoit</td><td>Un <a href=\"/services/sur-mesure-headless\">site sur mesure</a></td><td>Un développeur pour chaque changement de structure</td></tr>\n</tbody></table>\n<p>Votre métier a ses propres questions, et parfois ses règles de publicité. Trois d'entre eux ont leur page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-avocat\">site internet d'avocat</a> et <a href=\"/services/site-internet-expert-comptable\">site internet d'expert-comptable</a>.</p>",
+      "html_en": "<h2 id=\"plateforme\">WordPress, Webflow, Shopify ou code : qui s'en servira décide</h2>\n<p>La plateforme, c'est l'écran que votre équipe ouvrira pour changer un horaire. Nous la choisissons donc avec la personne qui s'en chargera.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous prenons</th><th>Ce qu'il faut accepter</th></tr></thead><tbody>\n<tr><td>La mise en page compte, et l'équipe veut la retoucher à l'écran</td><td><a href=\"/services/webflow\">Webflow</a>, ou Framer</td><td>Un abonnement à l'outil</td></tr>\n<tr><td>Vous publiez souvent, ou votre équipe connaît déjà l'outil</td><td><a href=\"/services/wordpress\">WordPress</a></td><td>Des mises à jour toute l'année</td></tr>\n<tr><td>Vous vendez des produits en ligne</td><td><a href=\"/services/shopify\">Shopify</a>, ou WooCommerce si vous publiez aussi beaucoup</td><td>Un abonnement, et des frais sur les paiements</td></tr>\n<tr><td>Des logiciels métier à relier, des règles qu'aucun outil du commerce ne prévoit</td><td>Un <a href=\"/services/sur-mesure-headless\">site sur mesure</a></td><td>Un développeur pour chaque changement de structure</td></tr>\n</tbody></table>\n<p>Votre métier a ses propres questions, et parfois ses règles de publicité. Trois d'entre eux ont leur page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-avocat\">site internet d'avocat</a> et <a href=\"/services/site-internet-expert-comptable\">site internet d'expert-comptable</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper-2",
-      "kicker_fr": "§ Après la mise en ligne",
-      "kicker_en": "§ After launch",
-      "h2_fr": "Maintenance du site : trois abonnements sans engagement",
-      "h2_en": "Site maintenance: three subscriptions with no commitment",
-      "lede_fr": "Chaque formule reprend la précédente et y ajoute du suivi. Vous changez de formule ou arrêtez quand vous voulez.",
-      "lede_en": "Each plan builds on the previous one and adds follow-up. You switch plans or stop whenever you want.",
-      "tiers": [
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"refonte\">Refonte : ce que Google connaît de vous, nous le gardons</h2>\n<p>Une refonte coûte le prix d'un site neuf : {{prix.web.site.vitrine}} € HT pour cinq pages, contenus repris. Avant de dessiner quoi que ce soit, nous relevons les pages qui vous amènent des visites et celles que d'autres sites citent.</p>\n<p>Ensuite, chaque ancienne adresse mène à la nouvelle. Le client qui avait mis votre page de tarifs en favori arrive au bon endroit, et Google aussi. Sans ce relevé, un beau site neuf peut disparaître des résultats.</p>\n<p>Balzeo vend des gourdes en ligne. Chaque mise à jour de sa boutique passait par un technicien. Elle a changé de plateforme en huit semaines, sans perdre une seule adresse. Pour savoir si la vôtre doit prendre ce chemin, lisez d'abord notre guide de la <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> : il dit aussi quand s'abstenir.</p>",
+      "html_en": "<h2 id=\"refonte\">Refonte : ce que Google connaît de vous, nous le gardons</h2>\n<p>Une refonte coûte le prix d'un site neuf : {{prix.web.site.vitrine}} € HT pour cinq pages, contenus repris. Avant de dessiner quoi que ce soit, nous relevons les pages qui vous amènent des visites et celles que d'autres sites citent.</p>\n<p>Ensuite, chaque ancienne adresse mène à la nouvelle. Le client qui avait mis votre page de tarifs en favori arrive au bon endroit, et Google aussi. Sans ce relevé, un beau site neuf peut disparaître des résultats.</p>\n<p>Balzeo vend des gourdes en ligne. Chaque mise à jour de sa boutique passait par un technicien. Elle a changé de plateforme en huit semaines, sans perdre une seule adresse. Pour savoir si la vôtre doit prendre ce chemin, lisez d'abord notre guide de la <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> : il dit aussi quand s'abstenir.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "anchor": "etapes",
+      "kicker_fr": "Étape par étape",
+      "kicker_en": "Étape par étape",
+      "h2_fr": "Créer un site internet en six étapes : votre part et la nôtre",
+      "h2_en": "Créer un site internet en six étapes : votre part et la nôtre",
+      "intro_fr": "La technique est pour nous. Vos métiers, vos prix, vos réalisations : personne ne peut les écrire à votre place.",
+      "intro_en": "La technique est pour nous. Vos métiers, vos prix, vos réalisations : personne ne peut les écrire à votre place.",
+      "steps": [
         {
-          "name_fr": "Essentielle",
-          "name_en": "Essential",
-          "price": "{{prix.web.maintenance.essentielle}} €",
-          "period_fr": "par mois · HT",
-          "period_en": "per month · ex VAT",
-          "features_fr": [
-            "Mises à jour, sauvegardes, sécurité et supervision",
-            "HTTPS",
-            "Deux petites modifications par mois",
-            "Support par e-mail"
-          ],
-          "features_en": [
-            "Updates, backups, security and monitoring",
-            "HTTPS",
-            "Two small changes a month",
-            "Email support"
-          ],
-          "cta": {
-            "label_fr": "Choisir Essentielle →",
-            "label_en": "Choose Essential →",
-            "href": "/contact?offer=maintenance-growth&intent=essentielle",
-            "variant": "ghost"
-          }
+          "title_fr": "L'audit",
+          "title_en": "L'audit",
+          "meta_fr": "45 minutes en visio, gratuit",
+          "meta_en": "45 minutes en visio, gratuit",
+          "body_fr": "Vous dites ce que le site doit vous amener : des appels, des commandes, des candidatures. Notre avis suit par écrit, même s'il est de garder votre site.",
+          "body_en": "Vous dites ce que le site doit vous amener : des appels, des commandes, des candidatures. Notre avis suit par écrit, même s'il est de garder votre site."
         },
         {
-          "name_fr": "Boutique",
-          "name_en": "Shop",
-          "price": "{{prix.web.maintenance.boutique}} €",
-          "period_fr": "par mois · HT",
-          "period_en": "per month · ex VAT",
-          "features_fr": [
-            "Tout Essentielle",
-            "Suivi SEO mensuel : positions, Search Console, conseils écrits",
-            "Contrôle des paiements, commandes et formulaires ; vitesse et erreurs",
-            "Quatre modifications par mois, support WhatsApp"
-          ],
-          "features_en": [
-            "Everything in Essential",
-            "Monthly SEO follow-up: rankings, Search Console, written advice",
-            "Checks on payments, orders and forms; speed and errors",
-            "Four changes a month, WhatsApp support"
-          ],
-          "cta": {
-            "label_fr": "Choisir Boutique →",
-            "label_en": "Choose Shop →",
-            "href": "/contact?offer=maintenance-growth&intent=boutique",
-            "variant": "primary"
-          },
-          "featured": true
+          "title_fr": "Le bon de commande",
+          "title_en": "Le bon de commande",
+          "meta_fr": "La moitié du prix",
+          "meta_en": "La moitié du prix",
+          "body_fr": "Il reprend la formule, vos options et le délai. Si vous arrêtez avant la livraison, la seconde moitié n'est pas due.",
+          "body_en": "Il reprend la formule, vos options et le délai. Si vous arrêtez avant la livraison, la seconde moitié n'est pas due."
         },
         {
-          "name_fr": "Sérénité",
-          "name_en": "Peace of mind",
-          "price": "{{prix.web.maintenance.serenite}} €",
-          "period_fr": "par mois · HT",
-          "period_en": "per month · ex VAT",
-          "features_fr": [
-            "Toute la formule Boutique",
-            "Deux heures d'intervention incluses par mois",
-            "Demandes revues sous 48 heures ouvrées",
-            "Contenu à la demande jusqu'à quatre heures par mois, support prioritaire"
-          ],
-          "features_en": [
-            "Everything in Shop",
-            "Two hours of work included each month",
-            "Requests reviewed within 48 business hours",
-            "Content on request up to four hours a month, priority support"
-          ],
-          "cta": {
-            "label_fr": "Choisir Sérénité →",
-            "label_en": "Choose Peace of mind →",
-            "href": "/contact?offer=maintenance-growth&intent=serenite",
-            "variant": "ghost"
-          }
+          "title_fr": "Les textes et les photos",
+          "title_en": "Les textes et les photos",
+          "meta_fr": "Votre part",
+          "meta_en": "Votre part",
+          "body_fr": "Vous recevez le plan des pages, avec ce qui manque dans chacune. Nommez une personne : c'est ici que les projets s'enlisent.",
+          "body_en": "Vous recevez le plan des pages, avec ce qui manque dans chacune. Nommez une personne : c'est ici que les projets s'enlisent."
+        },
+        {
+          "title_fr": "La maquette",
+          "title_en": "La maquette",
+          "meta_fr": "Votre accord",
+          "meta_en": "Votre accord",
+          "body_fr": "Vous voyez le site dessiné avant qu'il soit construit. C'est le moment de dire que la photo du haut ne vous ressemble pas.",
+          "body_en": "Vous voyez le site dessiné avant qu'il soit construit. C'est le moment de dire que la photo du haut ne vous ressemble pas."
+        },
+        {
+          "title_fr": "La construction",
+          "title_en": "La construction",
+          "meta_fr": "Deux ou trois tours de retouches",
+          "meta_en": "Deux ou trois tours de retouches",
+          "body_fr": "Vous ouvrez le site sur votre téléphone, vous notez ce qui coince, nous corrigeons.",
+          "body_en": "Vous ouvrez le site sur votre téléphone, vous notez ce qui coince, nous corrigeons."
+        },
+        {
+          "title_fr": "La mise en ligne",
+          "title_en": "La mise en ligne",
+          "meta_fr": "L'autre moitié, à la livraison",
+          "meta_en": "L'autre moitié, à la livraison",
+          "body_fr": "Nous publions et nous testons chaque formulaire. Puis la personne nommée à la troisième étape apprend à changer une page.",
+          "body_en": "Nous publions et nous testons chaque formulaire. Puis la personne nommée à la troisième étape apprend à changer une page."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"modifier\">Qui modifie le site ensuite ? Votre équipe, pour presque tout</h2>\n<table><thead><tr><th>Ce que vous voulez changer</th><th>Qui s'en occupe</th><th>Le prix</th></tr></thead><tbody>\n<tr><td>Un texte, un tarif, une photo</td><td>Votre équipe, après la prise en main</td><td>Rien</td></tr>\n<tr><td>Une actualité, un nouveau produit</td><td>Votre équipe, sur un modèle déjà prêt</td><td>Rien</td></tr>\n<tr><td>Les mises à jour, les sauvegardes, la surveillance</td><td>Nous, si vous prenez la <a href=\"/services/maintenance-growth\">maintenance du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une fonction nouvelle, un logiciel à relier</td><td>Nous, une fois le temps prévu accepté par vous</td><td>{{prix.horaire}} € HT de l'heure</td></tr>\n</tbody></table>\n<p>La maintenance est facultative et s'arrête quand vous voulez. Le nom de domaine est à vous dès le premier jour ; le site, lui, tourne sur nos comptes. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables.</p>\n<p>Vous pouvez aussi reprendre le code et le confier à quelqu'un d'autre. C'est votre site.</p>\n<p>Createca, un centre d'art-thérapie de Bordeaux, a choisi une autre façon de faire. L'équipe écrit à un agent IA, un programme d'intelligence artificielle relié au site, ce qu'elle veut annoncer. Il prépare la page, elle donne son accord, il publie.</p>",
+      "html_en": "<h2 id=\"modifier\">Qui modifie le site ensuite ? Votre équipe, pour presque tout</h2>\n<table><thead><tr><th>Ce que vous voulez changer</th><th>Qui s'en occupe</th><th>Le prix</th></tr></thead><tbody>\n<tr><td>Un texte, un tarif, une photo</td><td>Votre équipe, après la prise en main</td><td>Rien</td></tr>\n<tr><td>Une actualité, un nouveau produit</td><td>Votre équipe, sur un modèle déjà prêt</td><td>Rien</td></tr>\n<tr><td>Les mises à jour, les sauvegardes, la surveillance</td><td>Nous, si vous prenez la <a href=\"/services/maintenance-growth\">maintenance du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une fonction nouvelle, un logiciel à relier</td><td>Nous, une fois le temps prévu accepté par vous</td><td>{{prix.horaire}} € HT de l'heure</td></tr>\n</tbody></table>\n<p>La maintenance est facultative et s'arrête quand vous voulez. Le nom de domaine est à vous dès le premier jour ; le site, lui, tourne sur nos comptes. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables.</p>\n<p>Vous pouvez aussi reprendre le code et le confier à quelqu'un d'autre. C'est votre site.</p>\n<p>Createca, un centre d'art-thérapie de Bordeaux, a choisi une autre façon de faire. L'équipe écrit à un agent IA, un programme d'intelligence artificielle relié au site, ce qu'elle veut annoncer. Il prépare la page, elle donne son accord, il publie.</p>"
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "reveal_mode": "cursor",
+      "fig_num": "Fig. 05",
+      "fig_title_fr": "Cas clients",
+      "fig_title_en": "Client cases",
+      "spec_fr": "Chiffres datés, repris de chaque fiche",
+      "spec_en": "Client cases · figures taken from the published case pages",
+      "h2_fr": "Trois sites livrés, avec ce que nous y avons mesuré",
+      "h2_en": "Three projects from this strand",
+      "case_label_fr": "CAS",
+      "case_label_en": "CASE",
+      "sector_label_fr": "Secteur · Durée",
+      "sector_label_en": "Sector · Duration",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "What the page says",
+      "cases": [
+        {
+          "ref": "cases/amploi"
+        },
+        {
+          "ref": "cases/balzeo"
+        },
+        {
+          "ref": "cases/createca"
         }
       ],
-      "footnote_fr": "Besoin de développement continu ? Abonnement Standard à {{prix.web.dev.standard}} € HT par mois (une demande à la fois, WhatsApp, point hebdomadaire en visio) ou Pro à {{prix.web.dev.pro}} € HT (deux chantiers en parallèle, applications mobile et SaaS, priorité). La première demande sert d'essai gratuit.",
-      "footnote_en": "Need ongoing development? Standard subscription at €{{prix.web.dev.standard.en}} ex VAT a month (one request at a time, WhatsApp, weekly video call) or Pro at €{{prix.web.dev.pro.en}} ex VAT (two projects in parallel, mobile apps and SaaS, priority). The first request is a free trial."
+      "all_label_fr": "Voir tous les cas →",
+      "all_label_en": "See all cases →",
+      "all_href": "/cas-clients",
+      "kicker_fr": "Cas clients"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "Avant de nous appeler",
+      "kicker_en": "Avant de nous appeler",
+      "heading_fr": "Quand Waimia n'est pas le bon choix pour votre site",
+      "heading_en": "Quand Waimia n'est pas le bon choix pour votre site",
+      "items": [
+        {
+          "label_fr": "Vous avez le temps de monter cinq pages vous-même : un outil de création en ligne vous coûtera moins cher que nous.",
+          "label_en": "Vous avez le temps de monter cinq pages vous-même : un outil de création en ligne vous coûtera moins cher que nous."
+        },
+        {
+          "label_fr": "Vous cherchez d'abord un logo et une identité : voyez un graphiste, puis revenez avec sa charte.",
+          "label_en": "Vous cherchez d'abord un logo et une identité : voyez un graphiste, puis revenez avec sa charte."
+        },
+        {
+          "label_fr": "Personne chez vous ne peut fournir les textes et les photos : le site attendrait, à moitié vide.",
+          "label_en": "Personne chez vous ne peut fournir les textes et les photos : le site attendrait, à moitié vide."
+        },
+        {
+          "label_fr": "Vos clients viennent du bouche-à-oreille et votre carnet est plein : tenez votre fiche Google, elle est gratuite.",
+          "label_en": "Vos clients viennent du bouche-à-oreille et votre carnet est plein : tenez votre fiche Google, elle est gratuite."
+        }
+      ]
     },
     {
       "type": "lead-capture-band",
       "lead_magnet": "grille-audit-site-internet",
       "background": "ink",
       "anchor_id": "recevoir-grille-audit-site",
-      "kicker_fr": "§ Grille d'audit · PDF gratuit",
+      "kicker_fr": "Grille d'audit, PDF gratuit",
       "kicker_en": "§ Audit grid · free PDF",
-      "h2_fr": "Pas encore prêt à lancer le site ? Auditez d'abord votre site actuel",
+      "h2_fr": "Vous avez déjà un site ? Notez-le avant de le refaire",
       "h2_en": "Not ready to start the site yet? Audit your current site first"
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "web"
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
+      "kicker_fr": "Questions fréquentes",
       "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Création de site internet : vos questions",
+      "h2_fr": "Votre site internet : vos questions avant de commander",
       "h2_en": "Website creation: your questions",
       "items": [
         {
-          "q_fr": "Combien coûte la création d'un site internet pour une PME ?",
-          "a_fr": "Trois prix fixes, sans devis : {{prix.web.site.vitrine}} € HT pour un site vitrine de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, avec la stratégie, les illustrations, le motion design et un kit design. Vous ajoutez ensuite vos options, chacune à prix fixe. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + 3 pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.vitrine}} € HT par mois, hébergement et maintenance compris, engagement 24 mois.",
-          "q_en": "How much does it cost to create a website for an SMB?",
-          "a_en": "Three fixed prices, with no quote: €{{prix.web.site.vitrine.en}} excl. VAT for a five-page showcase website, €{{prix.web.site.boutique.en}} for an online shop of up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, with strategy, illustrations, motion design and a design kit. You then add your options, each at a fixed price. Example: an eight-page site in two languages costs €{{prix.web.site.vitrine.en}} + 3 pages at €{{prix.web.extra.page.en}} + one language at €{{prix.web.extra.langue.en}}, or €{{prix.web.exemple.vitrine.en}} excl. VAT. With no upfront cost, the website subscription starts at €{{prix.web.waas.vitrine.en}} excl. VAT a month, hosting and maintenance included, 24-month commitment."
+          "q_fr": "Peut-on créer son site internet soi-même ?",
+          "q_en": "Peut-on créer son site internet soi-même ?",
+          "a_fr": "Oui, pour quelques pages et si vous avez du temps. Réservez le nom de domaine à votre nom. Écrivez vos textes avant de choisir un modèle, montez les pages dans un outil en ligne comme Wix ou Framer, testez le formulaire depuis un téléphone, puis publiez. Nous devenons utiles quand il faut vendre en ligne, relier un logiciel ou reprendre un site existant.",
+          "a_en": "Oui, pour quelques pages et si vous avez du temps. Réservez le nom de domaine à votre nom. Écrivez vos textes avant de choisir un modèle, montez les pages dans un outil en ligne comme Wix ou Framer, testez le formulaire depuis un téléphone, puis publiez. Nous devenons utiles quand il faut vendre en ligne, relier un logiciel ou reprendre un site existant."
         },
         {
-          "q_fr": "Combien coûte la maintenance d'un site ?",
-          "q_en": "How much does website maintenance cost?",
-          "a_fr": "Trois abonnements, sans engagement. Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois et support par e-mail. Boutique à {{prix.web.maintenance.boutique}} € HT : en plus, suivi SEO mensuel, contrôle des paiements, commandes et formulaires, quatre modifications par mois et WhatsApp. Sérénité à {{prix.web.maintenance.serenite}} € HT : en plus, deux heures d'intervention incluses par mois, demandes revues sous 48 heures ouvrées et support prioritaire.",
-          "a_en": "Three subscriptions, with no commitment. Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small changes a month and email support. Shop at €{{prix.web.maintenance.boutique.en}}: on top, monthly SEO follow-up, checks on payments, orders and forms, four changes a month and WhatsApp. Peace of mind at €{{prix.web.maintenance.serenite.en}}: on top, two hours of work included each month, requests reviewed within 48 business hours and priority support."
+          "q_fr": "Combien de temps faut-il pour créer un site ?",
+          "q_en": "Combien de temps faut-il pour créer un site ?",
+          "a_fr": "Le délai est écrit dans votre bon de commande. Un repère : le site d'Amploi, formulaires et fichier clients reliés, a été livré en six semaines. Ce qui rallonge un projet, ce sont presque toujours les textes et les photos. Plus tôt ils arrivent, plus tôt le site sort.",
+          "a_en": "Le délai est écrit dans votre bon de commande. Un repère : le site d'Amploi, formulaires et fichier clients reliés, a été livré en six semaines. Ce qui rallonge un projet, ce sont presque toujours les textes et les photos. Plus tôt ils arrivent, plus tôt le site sort."
+        },
+        {
+          "q_fr": "Quel est le prix d'un site e-commerce ?",
+          "q_en": "Quel est le prix d'un site e-commerce ?",
+          "a_fr": "{{prix.web.site.boutique}} € HT jusqu'à 200 produits, paiement en ligne et livraison réglés. Cent produits de plus coûtent {{prix.web.extra.produits}} € HT. Avec cinq illustrations, un écran animé et le référencement, la même boutique revient à {{prix.web.exemple.boutique}} € HT. Refaire une boutique existante coûte le même prix, catalogue et anciennes adresses repris.",
+          "a_en": "{{prix.web.site.boutique}} € HT jusqu'à 200 produits, paiement en ligne et livraison réglés. Cent produits de plus coûtent {{prix.web.extra.produits}} € HT. Avec cinq illustrations, un écran animé et le référencement, la même boutique revient à {{prix.web.exemple.boutique}} € HT. Refaire une boutique existante coûte le même prix, catalogue et anciennes adresses repris."
+        },
+        {
+          "q_fr": "Acheter son site ou le prendre en abonnement : que choisir ?",
+          "q_en": "Acheter son site ou le prendre en abonnement : que choisir ?",
+          "a_fr": "Comptez en mois. Acheté, un site de cinq pages coûte {{prix.web.site.vitrine}} € HT, puis {{prix.web.maintenance.essentielle}} € par mois si vous prenez l'entretien. En abonnement, c'est {{prix.web.waas.vitrine}} € par mois, rien au départ, pendant 24 mois au moins. L'abonnement revient moins cher les deux premières années. Au-delà de deux ans et demi, l'achat l'emporte.",
+          "a_en": "Comptez en mois. Acheté, un site de cinq pages coûte {{prix.web.site.vitrine}} € HT, puis {{prix.web.maintenance.essentielle}} € par mois si vous prenez l'entretien. En abonnement, c'est {{prix.web.waas.vitrine}} € par mois, rien au départ, pendant 24 mois au moins. L'abonnement revient moins cher les deux premières années. Au-delà de deux ans et demi, l'achat l'emporte."
+        },
+        {
+          "q_fr": "Mon site sera-t-il visible sur Google dès sa mise en ligne ?",
+          "q_en": "Mon site sera-t-il visible sur Google dès sa mise en ligne ?",
+          "a_fr": "Google pourra le trouver ; passer devant vos concurrents est un autre travail. Chaque page livrée a son titre, sa description et une structure que les moteurs savent lire. Pour sortir sur un métier ou une ville, il faut des pages écrites pour ces recherches : c'est l'option SEO et GEO, à {{prix.web.extra.seo}} € HT. Nous ne promettons aucune position.",
+          "a_en": "Google pourra le trouver ; passer devant vos concurrents est un autre travail. Chaque page livrée a son titre, sa description et une structure que les moteurs savent lire. Pour sortir sur un métier ou une ville, il faut des pages écrites pour ces recherches : c'est l'option SEO et GEO, à {{prix.web.extra.seo}} € HT. Nous ne promettons aucune position."
+        },
+        {
+          "q_fr": "Le site respecte-t-il les règles sur les cookies ?",
+          "q_en": "Le site respecte-t-il les règles sur les cookies ?",
+          "a_fr": "Oui. Refuser y est aussi simple qu'accepter, comme le demande la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Des statistiques de visite anonymes, gardées pour vous seul, se passent même d'accord. Nous réglons le bandeau et la mesure d'audience selon ces règles, et vous recevez la liste des données collectées. Votre politique de confidentialité reste sous votre responsabilité.",
+          "a_en": "Oui. Refuser y est aussi simple qu'accepter, comme le demande la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Des statistiques de visite anonymes, gardées pour vous seul, se passent même d'accord. Nous réglons le bandeau et la mesure d'audience selon ces règles, et vous recevez la liste des données collectées. Votre politique de confidentialité reste sous votre responsabilité."
         },
         {
           "q_fr": "Waimia est-elle une agence web ?",
-          "a_fr": "Oui. Nous créons, refondons et reprenons des sites sur Webflow, WordPress, Shopify ou en code, et nous livrons des sites sur mesure. Nous sommes aussi un studio d'automatisation et d'IA : le site est conçu avec ce qui suit le formulaire (CRM, relances, mesure). Vous recevez le code et les accès.",
-          "q_en": "Is Waimia a web agency?",
-          "a_en": "Yes. Waimia does web development: creation, redesign and takeover of sites on Webflow, WordPress, Shopify or in code, and bespoke sites. Waimia is also an automation and AI studio: the site is designed with what comes after the form (CRM, follow-ups, measurement), and you receive the code and the access."
-        },
-        {
-          "q_fr": "Combien de temps pour créer un site ?",
-          "a_fr": "Le délai suit le périmètre, que nous fixons à l'audit gratuit de 45 minutes en visio. Ce qui le fait varier, ce sont surtout vos contenus : textes, photos, références. Plus ils arrivent tôt, plus le site sort tôt.",
-          "q_en": "How long does it take to create a site?",
-          "a_en": "Depending on scope, set during the free 45-minute audit by video call. What moves the timeline is mostly your content: copy, photos, references."
-        },
-        {
-          "q_fr": "WordPress, Webflow, Shopify ou site codé : que choisir ?",
-          "a_fr": "WordPress si votre équipe le connaît et publie souvent. Webflow si le design passe avant et que vous avez peu d'intégrations. Shopify si la vente en ligne est le cœur de l'activité. Un site codé si la performance, les intégrations et la maîtrise du code comptent le plus. Je tranche à l'audit, selon la personne qui fera vivre le site.",
-          "q_en": "WordPress, Webflow, Shopify or a coded site: which to choose?",
-          "a_en": "WordPress if your team knows it and publishes often. Webflow if design comes first and you have few integrations. Shopify if online sales are the core of the business. A coded site if performance, integrations and code control matter most. We decide at the audit, based on who will run the site."
-        },
-        {
-          "q_fr": "Le site est-il conforme au RGPD ?",
-          "a_fr": "Nous configurons le bandeau, la mesure d'audience et les formulaires selon les règles de la CNIL, dont celle-ci : refuser doit être aussi simple qu'accepter (FAQ de la CNIL sur les traceurs, mise à jour le 29 avril 2026). Les données collectées sont documentées, et nous vous remettons la liste des traitements du site. La politique de confidentialité reste sous votre responsabilité.",
-          "q_en": "Is the site GDPR compliant?",
-          "a_en": "We configure the banner, analytics and forms to CNIL rules: as of 6 October 2026, its FAQ (updated 29 April 2026) requires refusing to be as easy as accepting. Collected data is documented and we hand you the list of the site's processing activities. The privacy policy remains your responsibility."
+          "q_en": "Waimia est-elle une agence web ?",
+          "a_fr": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à Bordeaux ou à distance. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail.",
+          "a_en": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à Bordeaux ou à distance. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail."
         }
       ]
     },
@@ -770,11 +647,11 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Free AI audit",
-      "h2_fr": "Votre site est-il à corriger, à refaire ou à reprendre ?",
+      "h2_fr": "Ouvrons votre site ensemble, ou celui qui vous fait envie",
       "h2_en": "Does your site need fixing, rebuilding or taking over?",
-      "subtitle_fr": "Quarante-cinq minutes en visio, gratuites et sans engagement : nous regardons votre site et nous vous disons s'il faut le corriger, le refaire ou le reprendre. Vous repartez avec un ou deux chantiers classés.",
+      "subtitle_fr": "En 45 minutes de visio, gratuites, nous regardons ce qu'il doit vous amener. Sous trois jours ouvrés, vous recevez notre avis par écrit : la formule à prendre, ou les corrections qui suffisent.",
       "subtitle_en": "Forty-five minutes on a call, free and with no commitment: we look at your site and tell you whether to fix it, rebuild it or take it over. You leave with one or two ranked projects.",
       "buttons": [
         {

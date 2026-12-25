@@ -7,7 +7,7 @@
   "description_en": "GEO and AI SEO agency: pages citable by ChatGPT, Perplexity, Gemini, AI Overviews. Citations measured before and after, no promises. Free audit.",
   "slug": "referencement-ia",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "acquisition",
   "tags": [
     "referencement-ia",
@@ -18,8 +18,13 @@
   ],
   "sources": [
     {
-      "name": "Google Search Central, AI features and your website (AI Overviews, AI Mode), lue le 14 octobre 2026",
-      "url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "name": "Google Search Central, guide d'optimisation pour l'IA générative dans la recherche (AI Overviews, AI Mode, GEO), lu le 25 décembre 2026",
+      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Search Console, contrôle de l'IA générative dans la Recherche (ouvert à tous les sites depuis le 31 août 2026), lue le 25 décembre 2026",
+      "url": "https://support.google.com/webmasters/answer/16908024?hl=fr",
       "type": "enterprise"
     },
     {
@@ -36,7 +41,7 @@
   "seo": {
     "noindex": false,
     "serviceType": "Référencement IA (GEO, Generative Engine Optimization) : audit de citabilité, passages extractibles, mesure des citations",
-    "priceRange": "649-3290€",
+    "priceRange": "de 649 à 3 290 € HT par mois",
     "priceMin": 649,
     "priceMax": 3290
   },
@@ -55,7 +60,7 @@
     },
     {
       "q": "Faut-il une optimisation spéciale pour les AI Overviews ou AI Mode de Google ?",
-      "a": "Non, d'après Google : aucune exigence ni optimisation spéciale ne s'applique à ces deux fonctionnalités. Leur trafic est compté dans le type de recherche Web de Search Console, avec le reste de votre trafic de recherche. Ce qui aide reste un passage clair, sourcé, lisible par les robots, et vérifié."
+      "a": "Non, d'après Google : une page indexée, affichable avec un extrait, suffit, sans fichier ni balisage spécial. Un réglage de Search Console permet en revanche, depuis le 31 août 2026, d'exclure un site de ces fonctions : vérifiez que le vôtre y est inclus. Le rapport « IA générative » du même outil compte ensuite vos impressions et vos clics."
     },
     {
       "q": "Combien de temps avant d'être cité ?",
@@ -181,9 +186,9 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ En quoi consiste le référencement IA ?",
+      "kicker_fr": "§ Que fait une agence de référencement IA (GEO) ?",
       "kicker_en": "§ What does AI SEO involve?",
-      "statement_fr": "Le <i class=\"acc\">référencement IA</i>, ou GEO (Generative Engine Optimization), consiste à rédiger et structurer un contenu pour qu'un moteur génératif puisse en extraire un passage et le citer comme source. Le terme vient d'une étude présentée à la conférence KDD 2024. Il complète le SEO classique : une page doit d'abord être explorée et indexée.",
+      "statement_fr": "Une agence GEO rend vos pages faciles à comprendre et à citer par ChatGPT, Perplexity, Gemini ou les réponses de Google. Google précise que ce travail reste du référencement : des pages utiles, à jour, bien indexées. Waimia relève les citations avant et après, sans promettre de place, dans ses packs dès {{prix.web.pack.visibilite}} € HT par mois.",
       "statement_en": "<i class=\"acc\">AI SEO</i>, or GEO (Generative Engine Optimization), means writing and structuring content so a generative engine can extract a passage and cite it as a source. The term comes from a study presented at the KDD 2024 conference. It complements classic SEO: a page must first be crawled and indexed.",
       "pills": [
         {
@@ -242,7 +247,7 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce qu'un moteur génératif reprend de votre page</h2>\n<p>Une ou deux phrases, rarement plus : celles qui répondent à une vraie question, qui s'appuient sur une source fiable et qui se comprennent sans le reste du texte. Tout le travail relève de la structuration des contenus, afin de rendre ces phrases faciles à isoler sur vos pages.</p>\n<p>Nous fabriquons ces passages sur vos pages clés : réponse en tête de section, définitions explicites, faits datés avec leurs sources citées, marque et concepts nommés en toutes lettres. Les mécaniques sont détaillées dans l'article <a href=\"/blog/seo-geo-etre-cite-par-les-ia-generatives\">être cité par les IA : les mécaniques du GEO</a>. Elles servent votre <a href=\"/services/ia-marketing\">système d'acquisition</a> : une citation ne vaut que si elle ramène une demande.</p>\n<h2>Ce que Google dit, et ce que nous en faisons</h2>\n<p><a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener noreferrer\" target=\"_blank\">Google écrit qu'aucune optimisation spéciale n'est requise</a> pour apparaître dans les Google AI Overviews ni dans AI Mode : la page doit être indexée et éligible à l'extrait. Les données structurées schema.org lèvent des ambiguïtés (auteur, date, organisation), elles ne forcent aucune citation. Notre travail ne relève donc pas d'une astuce Google : il porte sur la lisibilité de vos passages, pour tous les moteurs IA qui les lisent.</p>\n<p>Les deux fonctionnalités de Google peuvent lancer plusieurs recherches voisines pour composer une réponse (« query fan-out ») : faites répondre chaque section à une question précise. Ce que Google annonce et ce que la Search Console mesure est détaillé dans l'article <a href=\"/blog/ai-mode-google-ai-overviews-pme\">AI Mode et AI Overviews de Google</a>, et le <a href=\"/ressources/guides/mesurer-visibilite-ia-chatgpt\">guide de mesure</a> décrit un relevé mensuel sans abonnement.</p>\n<p>Côté annonces payantes, une publicité dans ChatGPT n'achète aucune place dans la réponse : voir le <a href=\"/ressources/guides/publicite-chatgpt\">guide de la publicité dans ChatGPT</a>.</p>\n<h2>Avant le GEO</h2>\n<p>Je ne vends pas de stratégie GEO à un site dont les pages ne sont pas indexées : aucune citation ne viendra, commencez par l'<a href=\"/services/audit-seo-technique\">audit SEO technique</a>. Si vous avez peu de contenu à citer, la <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a> passe avant. Une activité de zone relève du <a href=\"/services/seo-local\">SEO local</a>, et le <a href=\"/ressources/comparatifs/geo-vs-seo\">comparatif GEO vs SEO</a> aide à répartir l'effort entre les deux disciplines. Vue d'ensemble : notre <a href=\"/services/seo-geo-contenu\">offre SEO</a>.</p>",
+      "html_fr": "<h2>Ce qu'un moteur génératif reprend de votre page</h2>\n<p>Une ou deux phrases, rarement plus : celles qui répondent à une vraie question, qui s'appuient sur une source fiable et qui se comprennent sans le reste du texte. Tout le travail relève de la structuration des contenus, afin de rendre ces phrases faciles à isoler sur vos pages.</p>\n<p>Nous fabriquons ces passages sur vos pages clés : réponse en tête de section, définitions explicites, faits datés avec leurs sources citées, marque et concepts nommés en toutes lettres. Une citation ne vaut que si elle ramène une demande.</p>\n<h2>Ce que Google dit, et ce que nous en faisons</h2>\n<p><a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pour Google, le GEO reste du SEO</a> : pour apparaître dans les Google AI Overviews ou dans AI Mode, la page doit être indexée et éligible à l'extrait, sans balisage spécial. Les données structurées schema.org lèvent des ambiguïtés (auteur, date, organisation), elles ne forcent aucune citation. Notre travail ne relève donc pas d'une astuce Google : il porte sur la lisibilité de vos passages, pour tous les moteurs IA qui les lisent.</p>\n<p>Les deux fonctionnalités de Google peuvent lancer plusieurs recherches voisines pour composer une réponse (« query fan-out ») : faites répondre chaque section à une question précise. Ce que Google annonce et ce que la Search Console mesure est détaillé dans l'article <a href=\"/blog/ai-mode-google-ai-overviews-pme\">AI Mode et AI Overviews de Google</a>.</p>\n<p>Côté annonces payantes, une publicité dans ChatGPT n'achète aucune place dans la réponse : voir le <a href=\"/ressources/guides/publicite-chatgpt\">guide de la publicité dans ChatGPT</a>.</p>\n<h2>Avant le GEO</h2>\n<p>Je ne vends pas de stratégie GEO à un site dont les pages ne sont pas indexées : aucune citation ne viendra, commencez par l'<a href=\"/services/audit-seo-technique\">audit SEO technique</a>. Si vous avez peu de contenu à citer, la <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a> passe avant. Une activité de zone relève du <a href=\"/services/seo-local\">SEO local</a>.</p>",
       "html_en": "<h2>What an AI picks up</h2>\n<p>A generative engine does not cite a page, it cites a passage: one or two sentences that answer a real question, rest on a reliable source, understandable without the rest of the text.</p>\n<p>We produce these passages on your key pages: answer at the top of each section, explicit definitions, dated facts with their cited sources, brand and concepts named in full. The mechanics are detailed in the post <a href=\"/blog/seo-geo-etre-cite-par-les-ia-generatives\">getting cited by AIs: the mechanics of GEO</a>.</p>\n<h2>What Google says, and what follows</h2>\n<p><a href=\"https://developers.google.com/search/docs/appearance/ai-features\" rel=\"noopener noreferrer\" target=\"_blank\">Google writes that no special optimisation is required</a> to appear in Google AI Overviews or in AI Mode: the page must be indexed and eligible for a snippet. schema.org structured data removes ambiguities (author, date, organisation), it forces no citation.</p>\n<p>Both features may issue several related searches (\"query fan-out\"): a reason to have each section answer one precise question. What Google announces and what Search Console measures is detailed in the post <a href=\"/blog/ai-mode-google-ai-overviews-pme\">Google AI Mode and AI Overviews</a>, and the <a href=\"/ressources/guides/mesurer-visibilite-ia-chatgpt\">measurement guide</a> describes a monthly reading with no subscription.</p>\n<p>On paid ads, a ChatGPT ad buys no place in the answer: see the <a href=\"/ressources/guides/publicite-chatgpt\">guide to advertising in ChatGPT</a>.</p>\n<h2>What this page does not cover</h2>\n<p>If your pages are not indexed, no citation will come: start with the <a href=\"/services/audit-seo-technique\">technical SEO audit</a>. The content itself falls under <a href=\"/services/redaction-seo-contenu\">SEO writing</a>. For an area-based business, see <a href=\"/services/seo-local\">local SEO</a>. To choose between the two disciplines, the <a href=\"/ressources/comparatifs/geo-vs-seo\">GEO vs SEO comparison</a>. Overview: the <a href=\"/services/seo-geo-contenu\">SEO and organic search agency offer</a>, within the <a href=\"/services/ia-marketing\">acquisition system</a>.</p>"
     },
     {
@@ -612,7 +617,7 @@
         {
           "q_fr": "Faut-il une optimisation spéciale pour les AI Overviews ou AI Mode de Google ?",
           "q_en": "Is special optimisation needed for Google AI Overviews or AI Mode?",
-          "a_fr": "Non, d'après Google : aucune exigence ni optimisation spéciale ne s'applique à ces deux fonctionnalités. Leur trafic est compté dans le type de recherche Web de Search Console, avec le reste de votre trafic de recherche. Ce qui aide reste un passage clair, sourcé, lisible par les robots, et vérifié.",
+          "a_fr": "Non, d'après Google : une page indexée, affichable avec un extrait, suffit, sans fichier ni balisage spécial. Un réglage de Search Console permet en revanche, depuis le 31 août 2026, d'exclure un site de ces fonctions : vérifiez que le vôtre y est inclus. Le rapport « IA générative » du même outil compte ensuite vos impressions et vos clics.",
           "a_en": "No, according to Google: no special requirement or optimisation applies to these two features. Their traffic is counted under the Web search type in Search Console, with the rest of your search traffic. What helps remains a clear, sourced passage, readable by robots, and verified."
         },
         {
@@ -646,7 +651,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Que répondent les assistants IA quand on les interroge sur votre marché ?",
       "h2_en": "What do AI assistants answer when asked about your market?",
-      "subtitle_fr": "L'audit gratuit de 45 minutes : nous revoyons votre site et nous repérons ce qui empêche vos pages d'être citées. Vous repartez avec un ou deux chantiers classés, que nous travaillions ensemble ou non.",
+      "subtitle_fr": "L'audit gratuit de 45 minutes : nous revoyons votre site et nous repérons ce qui empêche vos pages d'être citées. Vous recevez sous trois jours ouvrés un ou deux chantiers classés, que nous travaillions ensemble ou non.",
       "subtitle_en": "The free 45-minute audit: we review your website and processes together and spot what keeps your pages from being cited. You leave with one or two ranked projects, whether we work together or not. Across the table, the founder, who scopes and executes himself.",
       "buttons": [
         {

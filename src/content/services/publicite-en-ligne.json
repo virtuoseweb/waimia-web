@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Agence Google Ads et Meta Ads pour PME · pilotée au ROI",
+  "title_fr": "Agence Google Ads et Meta Ads pour PME · Waimia",
   "title_en": "Google Ads and Meta Ads agency for SMEs · ROI-piloted",
-  "description_fr": "Google Ads, Meta, TikTok ou Pinterest gérés pour vous, avec visuels, landing pages et tests A/B. Dès {{prix.web.ads.essentiel}} € HT par mois, budget pub en plus.",
+  "description_fr": "Agence Google Ads et Meta Ads pour PME : campagnes, visuels et pages d'arrivée, demandes comptées. Dès {{prix.web.ads.essentiel}} € HT par mois, budget publicitaire en plus.",
   "description_en": "Google Ads, Meta, TikTok or Pinterest run for you, with creatives, landing pages and A/B tests. From €{{prix.web.ads.essentiel.en}} a month excl. VAT, ad spend extra.",
   "slug": "publicite-en-ligne",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "acquisition",
   "tags": [
     "publicite-en-ligne",
@@ -14,6 +14,40 @@
     "meta-ads",
     "publicite-ia",
     "acquisition-ia"
+  ],
+  "sources": [
+    {
+      "name": "Aide Google Ads, suppléments facturés dans certaines juridictions, dont la France",
+      "url": "https://support.google.com/google-ads/answer/9750227?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "La Fabrique, Orange Business, les frais de localisation de Meta (12 mars 2026)",
+      "url": "https://lafabrique.orange-business.com/actualite/49/25-meta-annonce-repercuter-la-taxe-gafa-sur-les-annonceurs-tour-d-horizon-de-ce-changement.htm",
+      "type": "enterprise",
+      "publishedAt": "2026-03-12"
+    },
+    {
+      "name": "Aide Google Ads, budget quotidien moyen et limite mensuelle",
+      "url": "https://support.google.com/google-ads/answer/2375423?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Ads, créer une campagne sur le Réseau de Recherche",
+      "url": "https://support.google.com/google-ads/answer/9510373?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Ads, à propos des mots clés à exclure",
+      "url": "https://support.google.com/google-ads/answer/2453972?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "CNIL, questions-réponses sur les cookies et autres traceurs, mise à jour du 29 avril 2026",
+      "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ",
+      "type": "state",
+      "publishedAt": "2026-04-29"
+    }
   ],
   "seo": {
     "noindex": false,
@@ -24,32 +58,28 @@
   },
   "faq_fr": [
     {
-      "q": "La publicité en ligne, qu'est-ce que ça couvre exactement chez Waimia ?",
-      "a": "Quatre canaux, une seule chaîne mesurée. Google Ads capte les intentions chaudes, celles qui tapent déjà votre offre dans la barre de recherche. Meta va chercher la demande latente sur Facebook et Instagram, par lots de créas et de retargeting. TikTok et Pinterest touchent ceux qui découvrent par la vidéo et l'image. La formule Essentiel en active deux, la formule Croissance les quatre. Autour, on crée les visuels et vidéos pub, on câble le tracking, on accorde chaque campagne à une landing page testée en A/B, on relie chaque clic à un lead dans votre CRM et on prolonge par des relances e-mail et SMS. On ne vend pas du budget média : on pilote un dispositif où chaque euro dépensé est mesuré."
+      "q": "Freelance Google Ads, consultant SEA ou agence : qui choisir ?",
+      "a": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les annonces, les visuels et les pages sont compris dans le prix."
     },
     {
-      "q": "Quel budget média minimum faut-il prévoir ?",
-      "a": "Il n'y a pas de plancher universel, et méfiez-vous de qui vous en promet un. Le budget dépend du coût par clic de votre secteur, de votre zone et de la concurrence sur vos mots-clés : quelques centimes ici, plusieurs euros ailleurs. Au diagnostic, on estime une fourchette réaliste à partir de vos vrais mots-clés avant de dépenser quoi que ce soit. Le budget média est payé directement aux plateformes (Google, Meta, TikTok, Pinterest), en plus de notre abonnement, et vous en gardez la main."
+      "q": "Avez-vous des résultats à montrer en publicité ?",
+      "a": "Pas encore de cas client publié en publicité, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous."
     },
     {
-      "q": "Qui possède les comptes publicitaires ?",
-      "a": "Vous, toujours. On travaille dans vos comptes Google Ads, Meta Business, TikTok et Pinterest, jamais dans une coquille à notre nom que vous perdriez en partant. Les identifiants, l'historique de campagnes, les audiences et la donnée de conversion restent chez vous. Si un jour vous arrêtez ou reprenez la main en interne, tout est déjà à sa place, sans captivité."
+      "q": "Faites-vous un audit de mes campagnes actuelles ?",
+      "a": "Oui, gratuitement. Pendant 45 minutes, nous ouvrons votre compte avec vous. Nous regardons les recherches qui ont déclenché vos annonces, la page où elles mènent et ce que la plateforme compte comme une réussite. Vous repartez avec les lignes à couper, même si vous gardez votre prestataire."
     },
     {
-      "q": "La publicité dans les IA conversationnelles, c'est déjà mûr ?",
-      "a": "Non, et on préfère le dire. Les annonces dans les réponses des chatbots et des moteurs IA sont des formats émergents : personne n'a de recul long, les règles bougent, aucun résultat n'est garanti. Ils ne font pas partie des canaux de l'abonnement, qui restent Google Ads, Meta, TikTok et Pinterest. Ce qu'on fait déjà : préparer la marque pour qu'elle soit citable par les IA (structuration GEO, données structurées, présence sourcée), le travail de notre offre référencement IA. On ne promet aucun chiffre sur un terrain que personne ne maîtrise encore."
+      "q": "Combien de temps avant les premières demandes ?",
+      "a": "Elles peuvent venir dès que les annonces tournent. Pour juger une campagne, il en faut assez pour comparer : plus le budget est petit, plus c'est long. Nous ne promettons ni volume ni coût par demande avant d'avoir vu vos chiffres."
     },
     {
-      "q": "Comment se branche la mesure, et résiste-t-elle aux bloqueurs ?",
-      "a": "On pose les conversions sur les vrais événements de valeur, un lead qualifié, pas un simple clic, via Google Tag Manager, le pixel Meta et la Conversions API. Pour résister aux bloqueurs et à la fin des cookies tiers, on passe par du suivi server-side et une approche first-party : le signal part de votre serveur, plus fiable et plus durable. Le tout en mode consenti et conforme RGPD, pour que les plateformes optimisent sur ce qui rapporte vraiment et que chaque lead soit relié à la campagne qui l'a généré."
+      "q": "Faut-il l'accord des visiteurs pour mesurer mes publicités ?",
+      "a": "Oui. Un traceur publicitaire demande l'accord du visiteur, selon la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Une partie des gens refuse, et la plateforme ne les voit pas. Nous comptons donc aussi ce qui arrive pour de vrai : les formulaires, les appels, les commandes."
     },
     {
-      "q": "Combien coûte une agence Google Ads : budget média ou honoraire ?",
-      "a": "Deux lignes distinctes. Le budget média part chez Google, Meta, TikTok ou Pinterest : il vous appartient et reste sur vos comptes. Notre gestion est un abonnement mensuel à prix fixe, sans frais de mise en place : Essentiel à {{prix.web.ads.essentiel}} € HT par mois pour deux canaux, Croissance à {{prix.web.ads.croissance}} € HT par mois pour les quatre. On ne prend jamais de pourcentage du budget média : notre intérêt n'est pas que vous dépensiez plus."
-    },
-    {
-      "q": "Comment facturez-vous, et gérez-vous aussi les landing pages ?",
-      "a": "Par abonnement mensuel, sans devis : l'audit gratuit de 45 minutes en visio suffit à choisir la formule. Les landing pages, l'audit de conversion et les tests A/B sont compris dans les deux formules, comme la création des visuels et vidéos pub, la rétention par e-mail et SMS, le reporting sur WhatsApp et un point hebdomadaire. Si vous voulez aussi le référencement naturel, les packs Acquisition ({{prix.web.pack.acquisition}} € HT par mois, deux canaux pub) et Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois, quatre canaux) réunissent publicité, SEO et contenu, avec un engagement de 3 mois puis résiliable. Dans tous les cas, le budget pub reste à part, payé aux plateformes."
+      "q": "Gérez-vous la publicité dans ChatGPT ?",
+      "a": "Elle ne fait pas partie des deux formules. C'est un test, à tenter quand Google ou Meta tournent déjà : le format, les prix et la marche à suivre sont dans notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>."
     }
   ],
   "faq_en": [
@@ -86,31 +116,31 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Publicité en ligne",
+      "kicker_fr": "Publicité en ligne",
       "kicker_en": "§ Online advertising",
-      "h1_fr": "Agence Google Ads et Meta Ads : un budget dépensé sur les <i class=\"acc\">intentions qui rapportent</i>.",
+      "h1_fr": "Agence <i class=\"acc\">Google Ads</i> et Meta Ads : chaque demande a son coût",
       "h1_en": "Your ad budget, spent on the <i class=\"acc\">intents that pay off</i>.",
-      "lede_fr": "Le SEO construit le fond, lentement. La publicité en ligne achète le trafic tout de suite, à condition de savoir ce que chaque euro rapporte. Nous gérons vos campagnes Google Ads, Meta, TikTok ou Pinterest sur un tracking sérieux, chaque clic relié à un lead dans votre CRM.",
+      "lede_fr": "Vous avez sponsorisé trois publications, payé 200 €, reçu des « j'aime » et aucun appel. Une campagne se juge autrement : combien a coûté chaque demande, et combien sont devenues des clients. Nous réglons la vôtre sur ce chiffre, et nous coupons ce qui n'amène rien.",
       "lede_en": "SEO builds the foundation, slowly. Online advertising buys the traffic right now, as long as you know what each euro returns. We run your Google Ads, Meta, TikTok or Pinterest campaigns on serious tracking, every click linked to a lead in your CRM.",
       "badges": [
         {
-          "label_fr": "Google Ads · intentions chaudes",
+          "label_fr": "Annonces, visuels et pages compris",
           "label_en": "Google Ads · hot intent"
         },
         {
-          "label_fr": "Meta · demande latente",
+          "label_fr": "Comptes à votre nom",
           "label_en": "Meta · latent demand"
         },
         {
-          "label_fr": "TikTok et Pinterest · découverte",
+          "label_fr": "Aucune commission sur le budget",
           "label_en": "TikTok and Pinterest · discovery"
         },
         {
-          "label_fr": "Tracking branché à votre CRM",
+          "label_fr": "Un point chaque semaine",
           "label_en": "Tracking wired to your CRM"
         }
       ],
-      "cta_sub_fr": "Diagnostic de 45 min, gratuit et sans engagement.",
+      "cta_sub_fr": "Vos campagnes tournent déjà ? Ouvrez le compte pendant l'appel : les recherches payées pour rien se voient vite.",
       "cta_sub_en": "45-min diagnostic, free and no commitment.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -119,9 +149,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir les leviers",
-        "label_en": "See the levers",
-        "href": "#capacites",
+        "label_fr": "Calculer le budget",
+        "label_en": "Calculer le budget",
+        "href": "#budget",
         "variant": "ghost"
       },
       "media_src": "/images/line-art/dispositif-flow.svg",
@@ -129,493 +159,85 @@
       "media_alt_en": "Diagram: a paid campaign brings a visitor to a matched landing, captured then linked to a lead in the CRM."
     },
     {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "anchor": "combien-coute",
+      "question_fr": "Combien coûte une agence Google Ads ?",
+      "question_en": "Combien coûte une agence Google Ads ?",
+      "answer_fr": "Une agence Google Ads règle vos campagnes, écrit les annonces et compte les demandes obtenues, au lieu des clics. Chez Waimia, la gestion coûte {{prix.web.ads.essentiel}} € HT par mois pour deux canaux, {{prix.web.ads.croissance}} € HT pour quatre. Le budget des annonces se paie en plus, directement à Google ou à Meta, sans commission pour nous.",
+      "answer_en": "Une agence Google Ads règle vos campagnes, écrit les annonces et compte les demandes obtenues, au lieu des clics. Chez Waimia, la gestion coûte {{prix.web.ads.essentiel}} € HT par mois pour deux canaux, {{prix.web.ads.croissance}} € HT pour quatre. Le budget des annonces se paie en plus, directement à Google ou à Meta, sans commission pour nous."
+    },
+    {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ At a glance",
       "metrics": [
         {
           "value": "{{prix.web.ads.essentiel}} €",
-          "label_fr": "HT par mois, formule Essentiel · budget pub payé aux plateformes en plus",
-          "label_en": "excl. VAT per month, Essential plan · ad spend paid to the platforms on top",
+          "label_fr": "HT par mois : deux canaux, les annonces, les visuels et les pages d'arrivée",
+          "label_en": "HT par mois : deux canaux, les annonces, les visuels et les pages d'arrivée",
           "emphasis": true
         },
         {
-          "value": "4 canaux",
-          "label_fr": "Google Ads, Meta, TikTok, Pinterest",
-          "label_en": "Google Ads, Meta, TikTok, Pinterest"
+          "value": "0 %",
+          "label_fr": "de commission sur votre budget : nous ne gagnons rien à vous faire dépenser plus",
+          "label_en": "de commission sur votre budget : nous ne gagnons rien à vous faire dépenser plus",
+          "emphasis": false
         },
         {
-          "value": "Vos comptes",
-          "label_fr": "vous les gardez si vous changez de prestataire",
-          "label_en": "you keep everything, zero lock-in"
+          "value": "3 %",
+          "label_fr": "de frais ajoutés par Meta, et par Google dès le 1er janvier 2027, sur les annonces vues en France",
+          "label_en": "de frais ajoutés par Meta, et par Google dès le 1er janvier 2027, sur les annonces vues en France",
+          "emphasis": false
         },
         {
-          "value": "Mesuré",
-          "label_fr": "chaque clic relié à un lead dans le CRM",
-          "label_en": "every click linked to a lead in the CRM"
+          "value": "1 point",
+          "label_fr": "par semaine : ce qui a été coupé, ce qui a été renforcé, et pourquoi",
+          "label_en": "par semaine : ce qui a été coupé, ce qui a été renforcé, et pourquoi",
+          "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ À quoi sert la publicité en ligne ?",
-      "kicker_en": "§ What is online advertising for?",
-      "statement_fr": "La <i class=\"acc\">publicité en ligne</i> achète le trafic que le SEO met des mois à construire : Google Ads sur les intentions chaudes, Meta, TikTok et Pinterest sur la demande latente. C'est l'accélérateur que Waimia gère pour les PME en abonnement mensuel, sur un tracking sérieux et une boucle avec les landing pages et le CRM. La plateforme amène le clic, la landing le convertit, le CRM le priorise.",
-      "statement_en": "<i class=\"acc\">Online advertising</i> buys the traffic SEO takes months to build: Google Ads on hot intent, Meta, TikTok and Pinterest on latent demand. It is the accelerator Waimia runs for SMEs on a monthly subscription, on serious tracking and a loop with the landing pages and the CRM. The platform brings the click, the landing converts it, the CRM prioritises it.",
-      "pills": [
-        {
-          "label_fr": "Google Ads",
-          "label_en": "Google Ads"
-        },
-        {
-          "label_fr": "Meta Ads",
-          "label_en": "Meta Ads"
-        },
-        {
-          "label_fr": "TikTok et Pinterest",
-          "label_en": "TikTok and Pinterest"
-        },
-        {
-          "label_fr": "Conversions server-side",
-          "label_en": "Server-side conversions"
-        },
-        {
-          "label_fr": "Branché au CRM",
-          "label_en": "CRM-connected"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "Intentions chaudes",
-          "label_en": "Hot intent"
-        },
-        {
-          "label_fr": "Demande latente",
-          "label_en": "Latent demand"
-        },
-        {
-          "label_fr": "Retargeting",
-          "label_en": "Retargeting"
-        },
-        {
-          "label_fr": "Suivi de conversion",
-          "label_en": "Conversion tracking"
-        },
-        {
-          "label_fr": "Landing accordée",
-          "label_en": "Matched landing"
-        }
-      ]
-    },
-    {
-      "type": "pain-severity-list",
-      "background": "ink",
-      "kicker_fr": "Là où le budget se perd",
-      "kicker_en": "Where the budget gets lost",
-      "h2_fr": "Pourquoi votre budget pub ne devient pas du business",
-      "h2_en": "Why your ad budget doesn't become business",
-      "items": [
-        {
-          "severity": "critical",
-          "title_fr": "Un budget dépensé sans structure de compte",
-          "title_en": "A budget spent with no account structure",
-          "desc_fr": "Campagnes en vrac, aucun mot-clé exclu, enchères automatiques laissées à elles-mêmes. Le budget arrose des recherches hors sujet et des clics qui n'achèteront jamais. Google encaisse, la marge fond.",
-          "desc_en": "Campaigns in bulk, no negative keywords, automatic bidding left to itself. The budget waters off-topic searches and clicks that will never buy. Google collects, the margin melts.",
-          "fix_fr": "Compte structuré, mots-clés exclus, enchères pilotées.",
-          "fix_en": "Structured account, negative keywords, steered bidding."
-        },
-        {
-          "severity": "high",
-          "title_fr": "Des annonces sans landing ni tracking",
-          "title_en": "Ads with no landing and no tracking",
-          "desc_fr": "Le clic tombe sur la page d'accueil, le visiteur se perd, et rien ne remonte. Sans conversion posée sur les vrais événements de valeur, les plateformes optimisent sur des clics, pas sur des leads. On pilote au ressenti.",
-          "desc_en": "The click lands on the home page, the visitor gets lost, and nothing comes back. Without conversions set on real value events, the platforms optimise on clicks, not leads. Management runs on gut feel.",
-          "fix_fr": "Landing accordée + conversions server-side.",
-          "fix_en": "Matched landing + server-side conversions."
-        },
-        {
-          "severity": "medium",
-          "title_fr": "Un clic qui n'est jamais relié à un lead",
-          "title_en": "A click never linked to a lead",
-          "desc_fr": "Vous savez combien de clics vous payez, jamais lesquels sont devenus des clients. Impossible de couper ce qui ne rapporte pas ni de nourrir ce qui marche. L'attribution manque, la décision aussi.",
-          "desc_en": "You know how many clicks you pay for, never which became customers. Impossible to cut what doesn't return or feed what works. Attribution is missing, so is the decision.",
-          "fix_fr": "Attribution clic vers lead, remontée CRM.",
-          "fix_en": "Click-to-lead attribution, CRM handover."
-        }
-      ]
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper-2",
-      "kicker_fr": "§ L'équation",
-      "kicker_en": "§ The equation",
-      "h2_fr": "Pourquoi un dispositif <i class=\"acc\">instrumenté</i> change l'équation",
-      "h2_en": "Why an <i class=\"acc\">instrumented</i> setup changes the equation",
-      "without_label_fr": "Pub subie",
-      "without_label_en": "Advertising endured",
-      "without_title_fr": "Ce qu'elle laisse filer",
-      "without_title_en": "What it lets slip",
-      "without_items": [
-        {
-          "text_fr": "Le budget arrose large, sans mot-clé exclu ni ciblage serré.",
-          "text_en": "The budget waters wide, with no negatives and no tight targeting."
-        },
-        {
-          "text_fr": "Le clic atterrit sur une page qui présente, pas qui convertit.",
-          "text_en": "The click lands on a page that presents, not one that converts."
-        },
-        {
-          "text_fr": "Les plateformes optimisent sur des clics, pas sur des leads réels.",
-          "text_en": "The platforms optimise on clicks, not on real leads."
-        },
-        {
-          "text_fr": "On juge au coût par clic, sans lien avec le chiffre d'affaires.",
-          "text_en": "It is judged on cost per click, with no link to revenue."
-        }
-      ],
-      "with_label_fr": "Dispositif instrumenté",
-      "with_label_en": "Instrumented setup",
-      "with_title_fr": "Ce qu'elle met au travail",
-      "with_title_en": "What it puts to work",
-      "with_items": [
-        {
-          "text_fr": "Chaque campagne vise une intention et exclut le hors sujet.",
-          "text_en": "Each campaign targets an intent and excludes the off-topic."
-        },
-        {
-          "text_fr": "Le clic atterrit sur une landing accordée à son audience.",
-          "text_en": "The click lands on a page matched to its audience."
-        },
-        {
-          "text_fr": "Les conversions posées sur les vrais événements de valeur.",
-          "text_en": "Conversions set on the real value events."
-        },
-        {
-          "text_fr": "Le pilotage relie chaque euro dépensé à un lead concret.",
-          "text_en": "Steering links every euro spent to a concrete lead."
-        }
-      ]
-    },
-    {
-      "type": "method-stepline",
-      "background": "paper-3",
-      "kicker_fr": "§ Maturité",
-      "kicker_en": "§ Maturity",
-      "h2_fr": "Les 6 niveaux d'une publicité en ligne",
-      "h2_en": "The 6 levels of online advertising",
-      "lede_fr": "Du post boosté au dispositif multi-canal mesuré, six paliers. On vous situe, puis on vous fait monter d'un cran.",
-      "lede_en": "From a boosted post to a measured multi-channel setup, six tiers. We place you, then move you up a notch.",
-      "steps": [
-        {
-          "title_fr": "Post boosté",
-          "title_en": "Boosted post",
-          "sub_fr": "Dépense, ne cible rien",
-          "sub_en": "Spends, targets nothing"
-        },
-        {
-          "title_fr": "Campagne isolée",
-          "title_en": "Isolated campaign",
-          "sub_fr": "Diffuse, mais ne mesure pas",
-          "sub_en": "Runs, but doesn't measure"
-        },
-        {
-          "title_fr": "Compte structuré",
-          "title_en": "Structured account",
-          "sub_fr": "Mots-clés exclus, enchères réglées",
-          "sub_en": "Negatives, bidding tuned"
-        },
-        {
-          "title_fr": "Ads tracées",
-          "title_en": "Tracked ads",
-          "sub_fr": "Conversions posées sur la valeur",
-          "sub_en": "Conversions set on value"
-        },
-        {
-          "title_fr": "Ads branchées CRM",
-          "title_en": "CRM-wired ads",
-          "sub_fr": "Attribution clic vers lead",
-          "sub_en": "Click-to-lead attribution"
-        },
-        {
-          "title_fr": "Dispositif optimisé",
-          "title_en": "Optimised setup",
-          "sub_fr": "Multi-canal, tests A/B continus, relances",
-          "sub_en": "Multi-channel, ongoing A/B tests, follow-ups"
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper",
-      "kicker_fr": "§ Livrables",
-      "kicker_en": "§ Deliverables",
-      "title_fr": "Ce qu'on branche chez vous",
-      "title_en": "What we wire at your side",
-      "lead_fr": "Des comptes propres dans vos identifiants et une mesure qui relie la dépense au chiffre d'affaires, pas un rapport de vanité. Vous gardez les comptes quand on part. La publicité dans ChatGPT sort de ce périmètre : c'est un test, détaillé dans le <a href=\"/ressources/guides/publicite-chatgpt\">guide de la publicité dans ChatGPT</a>.",
-      "lead_en": "Clean accounts under your credentials and a measurement that links spend to revenue, not a vanity report. You keep the accounts when we leave. Advertising in ChatGPT is outside this scope: it is a test, covered in the <a href=\"/ressources/guides/publicite-chatgpt\">guide to advertising in ChatGPT</a>.",
-      "items": [
-        {
-          "title_fr": "Compte Google Ads structuré",
-          "title_en": "Structured Google Ads account",
-          "body_fr": "Arborescence par intention, mots-clés exclus, suivi de conversion et enchères pilotées sur les recherches qui achètent, dans votre compte.",
-          "body_en": "Intent-based structure, negative keywords, conversion tracking and bidding steered on searches that buy, inside your account.",
-          "format_fr": "COMPTE",
-          "format_en": "ACCOUNT"
-        },
-        {
-          "title_fr": "Comptes Meta, TikTok et Pinterest",
-          "title_en": "Meta, TikTok and Pinterest accounts",
-          "body_fr": "Audiences, campagnes de prospection et de retargeting, créas testées par lots sur Facebook, Instagram, TikTok ou Pinterest, dans vos propres comptes.",
-          "body_en": "Audiences, prospecting and retargeting campaigns, creatives tested in batches on Facebook, Instagram, TikTok or Pinterest, inside your own accounts.",
-          "format_fr": "COMPTE",
-          "format_en": "ACCOUNT"
-        },
-        {
-          "title_fr": "Tracking et conversions server-side",
-          "title_en": "Tracking and server-side conversions",
-          "body_fr": "Plan de mesure GA4, Tag Manager, pixel Meta et Conversions API posés sur les vrais événements de valeur, en mode consenti et conforme RGPD.",
-          "body_en": "GA4 measurement plan, Tag Manager, Meta pixel and Conversions API set on real value events, in consent mode and GDPR-compliant.",
-          "format_fr": "TRACKING",
-          "format_en": "TRACKING"
-        },
-        {
-          "title_fr": "Visuels et vidéos pub",
-          "title_en": "Ad visuals and videos",
-          "body_fr": "Accroches, visuels et vidéos créés pour chaque canal, mis en concurrence sur de vraies impressions. Un visuel réaliste généré par IA est signalé comme tel.",
-          "body_en": "Hooks, visuals and videos created for each channel, pitted against each other on real impressions. A realistic AI-generated visual is labelled as such.",
-          "format_fr": "CRÉAS",
-          "format_en": "CREATIVE"
-        },
-        {
-          "title_fr": "Landing pages accordées",
-          "title_en": "Matched landing pages",
-          "body_fr": "Chaque campagne atterrit sur une page accordée à son audience et son message, pas sur l'accueil. Landing pages et tests A/B sont compris dans l'abonnement.",
-          "body_en": "Each campaign lands on a page matched to its audience and message, not on the home page. Landing pages and A/B tests are included in the subscription.",
-          "format_fr": "BRIDGE",
-          "format_en": "BRIDGE"
-        },
-        {
-          "title_fr": "Reporting et point hebdo",
-          "title_en": "Reporting and weekly check-in",
-          "body_fr": "Coût par lead, conversions par canal, attribution clic vers lead, envoyés sur WhatsApp, et un point chaque semaine pour décider quoi couper et quoi nourrir.",
-          "body_en": "Cost per lead, conversions per channel, click-to-lead attribution, sent on WhatsApp, and a check-in every week to decide what to cut and what to feed.",
-          "format_fr": "TABLEAU",
-          "format_en": "DASHBOARD"
-        }
-      ]
-    },
-    {
-      "type": "feature-grid",
-      "anchor": "capacites",
-      "background": "paper",
-      "kicker_fr": "§ Les leviers",
-      "kicker_en": "§ The levers",
-      "h2_fr": "Les leviers d'une publicité qui rapporte",
-      "h2_en": "The levers of advertising that returns",
-      "lede_fr": "Sept leviers, une seule chaîne mesurée. On active ceux qui servent, quand ils servent. Pas de canal qu'on vous facture pour faire du chiffre.",
-      "lede_en": "Seven levers, a single measured chain. We activate the ones that serve, when they serve. No channel billed to you just to inflate the invoice.",
-      "columns": "4",
-      "fillMedia": "services-layer.svg",
-      "features": [
-        {
-          "icon": "qualif",
-          "title_fr": "Google Ads Search",
-          "title_en": "Google Ads Search",
-          "body_fr": "Les intentions chaudes, celles qui tapent déjà votre offre : structure de compte propre, mots-clés exclus, Quality Score travaillé, suivi de conversion posé.",
-          "body_en": "Hot intent, people already typing your offer: clean account structure, negative keywords, Quality Score worked, conversion tracking set."
-        },
-        {
-          "icon": "contenu",
-          "title_fr": "Meta Ads",
-          "title_en": "Meta Ads",
-          "body_fr": "La demande latente sur Facebook et Instagram : audiences travaillées, créas testées par lots, retargeting des visiteurs qui n'ont pas converti.",
-          "body_en": "Latent demand on Facebook and Instagram: worked audiences, creatives tested in batches, retargeting of visitors who didn't convert."
-        },
-        {
-          "icon": "ia",
-          "title_fr": "TikTok et Pinterest",
-          "title_en": "TikTok and Pinterest",
-          "body_fr": "La découverte par la vidéo et l'image : créas pensées pour chaque format, audiences testées. Deux canaux au choix en Essentiel, les quatre en Croissance.",
-          "body_en": "Discovery through video and images: creatives designed for each format, audiences tested. Two channels of your choice in Essential, all four in Growth."
-        },
-        {
-          "icon": "tracking",
-          "title_fr": "Tracking et conversions",
-          "title_en": "Tracking and conversions",
-          "body_fr": "GA4, Tag Manager, pixel Meta et Conversions API sur les vrais événements de valeur, suivi server-side, consentement RGPD.",
-          "body_en": "GA4, Tag Manager, Meta pixel and Conversions API on real value events, server-side tracking, GDPR consent."
-        },
-        {
-          "icon": "design",
-          "title_fr": "Créas et messages",
-          "title_en": "Creatives and messages",
-          "body_fr": "Accroches, visuels et vidéos produits par lots, écrits à partir de la voix de vos clients, mis en concurrence sur de vraies impressions. Un visuel IA réaliste est signalé.",
-          "body_en": "Hooks, visuals and videos produced in batches, written from your customers' voice, pitted against each other on real impressions. A realistic AI visual is labelled."
-        },
-        {
-          "icon": "crm",
-          "title_fr": "Landing, CRM et relances",
-          "title_en": "Landing, CRM and follow-ups",
-          "body_fr": "Chaque campagne atterrit sur une landing accordée, chaque clic remonte relié à un lead dans votre CRM, et les contacts captés reçoivent des relances par e-mail et SMS.",
-          "body_en": "Each campaign lands on a matched page, each click surfaces linked to a lead in your CRM, and captured contacts receive email and SMS follow-ups."
-        },
-        {
-          "icon": "pilotage",
-          "title_fr": "Pilotage et A/B",
-          "title_en": "Steering and A/B",
-          "body_fr": "Enchères, audiences, créas et landing testées sur de vrais budgets : les décisions se prennent sur le coût par lead, pas sur des intuitions.",
-          "body_en": "Bidding, audiences, creatives and landing tested on real budgets: decisions are made on cost per lead, not on hunches."
-        }
-      ]
-    },
-    {
-      "type": "system-flow",
-      "background": "ink",
-      "fig_num": "Fig. 3.0",
-      "fig_title_fr": "La campagne, de bout en bout",
-      "fig_title_en": "The campaign, end to end",
-      "meta_fr": "AdLoop · v1",
-      "meta_en": "AdLoop · v1",
-      "h2_fr": "Comment tout fonctionne ensemble",
-      "h2_en": "How it all works together",
-      "lede_fr": "Les leviers ne sont pas des options à la carte. Ils forment un circuit. Chaque maillon transforme une intention en clic, puis en lead, et renvoie la mesure aux plateformes pour dépenser mieux sur le suivant.",
-      "lede_en": "The levers are not options on a menu. They form a circuit. Each link turns an intent into a click, then into a lead, and feeds the measurement back to the platforms to spend better on the next.",
-      "steps": [
-        {
-          "title_fr": "Intention",
-          "title_en": "Intent",
-          "desc_fr": "Une recherche chaude sur Google ou une audience latente sur Meta, TikTok ou Pinterest, ciblée précisément.",
-          "desc_en": "A hot search on Google or a latent audience on Meta, TikTok or Pinterest, precisely targeted."
-        },
-        {
-          "title_fr": "Annonce",
-          "title_en": "Ad",
-          "desc_fr": "Message accordé à l'intention, créa testée, enchère pilotée sur ce qui convertit.",
-          "desc_en": "Message matched to the intent, tested creative, bidding steered on what converts."
-        },
-        {
-          "title_fr": "Clic",
-          "title_en": "Click",
-          "desc_fr": "Le visiteur arrive sur une landing accordée à son audience, pas sur l'accueil.",
-          "desc_en": "The visitor lands on a page matched to their audience, not on the home page."
-        },
-        {
-          "title_fr": "Conversion",
-          "title_en": "Conversion",
-          "desc_fr": "L'événement de valeur est posé et remonté server-side, pas un simple clic.",
-          "desc_en": "The value event is set and sent server-side, not a mere click."
-        },
-        {
-          "title_fr": "CRM",
-          "title_en": "CRM",
-          "desc_fr": "Le lead arrive relié à sa campagne sur sa fiche, prêt à être priorisé.",
-          "desc_en": "The lead arrives linked to its campaign on its record, ready to be prioritised."
-        },
-        {
-          "title_fr": "Mesure",
-          "title_en": "Measurement",
-          "desc_fr": "Le coût par lead revient aux plateformes. On coupe ce qui ne rapporte pas. La boucle se referme.",
-          "desc_en": "Cost per lead returns to the platforms. We cut what doesn't return. The loop closes."
-        }
-      ],
-      "loop_label_fr": "boucle d'optimisation continue",
-      "loop_label_en": "continuous optimisation loop"
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "reveal_mode": "cursor",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Cas clients",
-      "fig_title_en": "Client cases",
-      "spec_fr": "Cas clients · trafic capté, converti, mesuré",
-      "spec_en": "Client cases · traffic captured, converted, measured",
-      "h2_fr": "Du trafic mieux transformé sur le terrain",
-      "h2_en": "Traffic better converted in the field",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
-      "impact_label_fr": "Impact",
-      "impact_label_en": "Impact",
-      "cases": [
-        {
-          "client": "Balzeo",
-          "sector_fr": "E-commerce écoresponsable",
-          "sector_en": "Eco-friendly e-commerce",
-          "duration": "8 sem.",
-          "stack": "Refonte · E-commerce · Perf",
-          "impact_fr": "Parcours et performance retravaillés pour mieux transformer le trafic entrant : temps de chargement réduit de moitié (5,2 s à 2,4 s), coût de maintenance -84 %.",
-          "impact_en": "Journey and performance reworked to convert incoming traffic better: load time halved (5.2s to 2.4s), maintenance cost cut by 84%.",
-          "href": "/cas-clients/balzeo",
-          "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-ink.webp",
-          "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
-          "media_alt_en": "A shop in cross-section: the sales floor and stockroom of the rebuilt eco-friendly store."
-        },
-        {
-          "client": "Amploi · groupe Vigiscope",
-          "sector_fr": "Externalisation RH",
-          "sector_en": "HR outsourcing",
-          "duration": "6 sem.",
-          "stack": "Site · Formulaires · HubSpot",
-          "impact_fr": "Site livré avec ses formulaires branchés à HubSpot : chaque demande arrive dans le CRM sans ressaisie.",
-          "impact_en": "Site delivered with HubSpot-connected forms: each request lands in the CRM with no retyping.",
-          "href": "/cas-clients/amploi",
-          "media_src": "/images/illustrations/ds/super-girl-ink.webp",
-          "media_alt_fr": "Une figure dynamique : l'externalisation RH qui reçoit ses demandes.",
-          "media_alt_en": "A dynamic figure: HR outsourcing that receives its requests."
-        },
-        {
-          "client": "Les Carnets de Montpellier",
-          "sector_fr": "Patrimoine / Média local",
-          "sector_en": "Heritage / Local media",
-          "duration": "6 sem.",
-          "stack": "Création · Audience · Conversion",
-          "impact_fr": "Audience construite avec un contenu assisté par IA : page Facebook en hausse de 425 % en trois mois (relevé du 10 juillet 2026), 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
-          "impact_en": "Audience built with AI-assisted content: Facebook page up 425% in three months (measured on 10 July 2026), 2,000 members and over 4,000 newsletter subscribers (December 2026).",
-          "href": "/cas-clients/les-carnets-de-montpellier",
-          "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
-          "media_alt_fr": "Quatre personnes vues de dos regardent un téléviseur à antenne.",
-          "media_alt_en": "Four people seen from behind look at a TV set with an aerial."
-        }
-      ],
-      "all_label_fr": "Voir tous les cas →",
-      "all_label_en": "See all cases →",
-      "all_href": "/cas-clients"
+      "maxWidth": "wide",
+      "anchor": "budget",
+      "html_fr": "<h2>Quel budget minimum pour commencer ? Faites ce calcul avant de signer</h2>\n<p>Prenons un clic à 2 €, et une demande tous les vingt clics. Ces deux chiffres changent d'un métier à l'autre ; le calcul, lui, reste le même.</p>\n<table><caption>Exemple de calcul, avec une gestion à {{prix.web.ads.essentiel}} € HT par mois. Ce n'est pas une moyenne du marché.</caption><thead><tr><th>Budget des annonces, par mois</th><th>Clics</th><th>Demandes</th><th>Une demande vous coûte, gestion comprise</th></tr></thead><tbody>\n<tr><td>400 €</td><td>200</td><td>10</td><td>139 €</td></tr>\n<tr><td>1 000 €</td><td>500</td><td>25</td><td>80 €</td></tr>\n<tr><td>2 000 €</td><td>1 000</td><td>50</td><td>60 €</td></tr>\n</tbody></table>\n<p>La question suivante est la seule qui compte : une demande à 80 €, est-ce rentable chez vous ? Pour une toiture, sans doute. Pour une coupe de cheveux, non.</p>\n<p>Autour de 1 000 € d'annonces par mois, les clics pèsent autant que la gestion : c'est notre repère pour prendre une agence. En dessous, lancez une seule campagne vous-même, ou commencez par le référencement. Vous dépenserez moins pour apprendre la même chose.</p>\n<p>Deux règles à connaître. Google peut dépenser jusqu'à deux fois votre budget un jour donné, mais <a href=\"https://support.google.com/google-ads/answer/2375423?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">jamais plus de 30,4 fois ce budget sur le mois</a>. Et un supplément s'ajoute aux annonces vues en France : 2 % chez Google, <a href=\"https://support.google.com/google-ads/answer/9750227?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">3 % à partir du 1er janvier 2027</a> ; 3 % chez Meta <a href=\"https://lafabrique.orange-business.com/actualite/49/25-meta-annonce-repercuter-la-taxe-gafa-sur-les-annonceurs-tour-d-horizon-de-ce-changement.htm\" rel=\"noopener noreferrer\" target=\"_blank\">depuis le 1er juillet 2026</a>.</p>",
+      "html_en": "<h2>Quel budget minimum pour commencer ? Faites ce calcul avant de signer</h2>\n<p>Prenons un clic à 2 €, et une demande tous les vingt clics. Ces deux chiffres changent d'un métier à l'autre ; le calcul, lui, reste le même.</p>\n<table><caption>Exemple de calcul, avec une gestion à {{prix.web.ads.essentiel}} € HT par mois. Ce n'est pas une moyenne du marché.</caption><thead><tr><th>Budget des annonces, par mois</th><th>Clics</th><th>Demandes</th><th>Une demande vous coûte, gestion comprise</th></tr></thead><tbody>\n<tr><td>400 €</td><td>200</td><td>10</td><td>139 €</td></tr>\n<tr><td>1 000 €</td><td>500</td><td>25</td><td>80 €</td></tr>\n<tr><td>2 000 €</td><td>1 000</td><td>50</td><td>60 €</td></tr>\n</tbody></table>\n<p>La question suivante est la seule qui compte : une demande à 80 €, est-ce rentable chez vous ? Pour une toiture, sans doute. Pour une coupe de cheveux, non.</p>\n<p>Autour de 1 000 € d'annonces par mois, les clics pèsent autant que la gestion : c'est notre repère pour prendre une agence. En dessous, lancez une seule campagne vous-même, ou commencez par le référencement. Vous dépenserez moins pour apprendre la même chose.</p>\n<p>Deux règles à connaître. Google peut dépenser jusqu'à deux fois votre budget un jour donné, mais <a href=\"https://support.google.com/google-ads/answer/2375423?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">jamais plus de 30,4 fois ce budget sur le mois</a>. Et un supplément s'ajoute aux annonces vues en France : 2 % chez Google, <a href=\"https://support.google.com/google-ads/answer/9750227?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">3 % à partir du 1er janvier 2027</a> ; 3 % chez Meta <a href=\"https://lafabrique.orange-business.com/actualite/49/25-meta-annonce-repercuter-la-taxe-gafa-sur-les-annonceurs-tour-d-horizon-de-ce-changement.htm\" rel=\"noopener noreferrer\" target=\"_blank\">depuis le 1er juillet 2026</a>.</p>"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
       "layout": "grid-asym",
       "colRatio": "2-3",
-      "kicker_fr": "§ Deux formules",
+      "kicker_fr": "Les prix",
       "kicker_en": "§ Two plans",
-      "h2_fr": "Deux formules pour mettre votre budget pub au travail",
+      "h2_fr": "Deux formules de gestion, le budget des annonces à part",
       "h2_en": "Two plans to put your ad budget to work",
-      "lede_fr": "Un abonnement mensuel à prix fixe, sans frais de mise en place et sans devis : l'audit gratuit de 45 minutes en visio suffit à choisir la formule. Le budget publicitaire est payé directement aux plateformes, en plus. Vous gardez les comptes et la donnée.",
+      "lede_fr": "Un prix fixe par mois, sans frais de mise en place ni devis. Nous estimons d'abord le coût du clic sur vos vrais mots-clés ; vous choisissez ensuite.",
       "lede_en": "A fixed-price monthly subscription, with no setup fee and no quote: the free 45-minute audit by video call is enough to choose the plan. The ad budget is paid directly to the platforms, on top. You keep the accounts and the data.",
       "tiers": [
         {
           "name_fr": "Essentiel",
           "name_en": "Essential",
           "price": "{{prix.web.ads.essentiel}} €",
-          "period_fr": "/ mois · HT",
+          "period_fr": "HT par mois",
           "period_en": "/ month · excl. VAT",
           "features_fr": [
-            "2 canaux au choix : Google Ads, Meta, TikTok, Pinterest",
-            "Visuels et vidéos pub créés pour chaque canal",
-            "Conversion : audit, landing pages, tests A/B",
-            "Rétention par e-mail et SMS",
-            "Reporting sur WhatsApp, point hebdomadaire"
+            "Deux canaux parmi Google Ads, Meta, TikTok et Pinterest",
+            "Les annonces, leurs visuels et leurs vidéos",
+            "Les pages d'arrivée et leurs essais",
+            "Les relances par e-mail et SMS",
+            "Les chiffres sur WhatsApp et un point chaque semaine"
           ],
           "features_en": [
-            "2 channels of your choice: Google Ads, Meta, TikTok, Pinterest",
-            "Ad visuals and videos created for each channel",
-            "Conversion: audit, landing pages, A/B tests",
-            "Email and SMS retention",
-            "Reporting on WhatsApp, weekly check-in"
+            "Deux canaux parmi Google Ads, Meta, TikTok et Pinterest",
+            "Les annonces, leurs visuels et leurs vidéos",
+            "Les pages d'arrivée et leurs essais",
+            "Les relances par e-mail et SMS",
+            "Les chiffres sur WhatsApp et un point chaque semaine"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -629,19 +251,19 @@
           "name_fr": "Croissance",
           "name_en": "Growth",
           "price": "{{prix.web.ads.croissance}} €",
-          "period_fr": "/ mois · HT",
+          "period_fr": "HT par mois",
           "period_en": "/ month · excl. VAT",
           "features_fr": [
-            "Les 4 canaux : Google Ads, Meta, TikTok, Pinterest",
-            "Tout ce que comprend la formule Essentiel",
-            "Feuille de route d'expérimentations élargie",
-            "Traitement prioritaire de vos demandes"
+            "Les quatre canaux ensemble",
+            "Tout ce que comprend Essentiel",
+            "Davantage d'essais, planifiés avec vous",
+            "Vos demandes traitées en priorité"
           ],
           "features_en": [
-            "All 4 channels: Google Ads, Meta, TikTok, Pinterest",
-            "Everything in the Essential plan",
-            "Broader experimentation roadmap",
-            "Priority handling of your requests"
+            "Les quatre canaux ensemble",
+            "Tout ce que comprend Essentiel",
+            "Davantage d'essais, planifiés avec vous",
+            "Vos demandes traitées en priorité"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -652,63 +274,205 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Prix HT, par mois, sans frais de mise en place. Le budget publicitaire est distinct : il est payé directement aux plateformes (Google, Meta, TikTok, Pinterest), vous en gardez la main et nous ne prenons aucune commission dessus. Vous voulez aussi le référencement naturel ? Le pack Acquisition ({{prix.web.pack.acquisition}} € HT par mois : deux canaux pub, 2 tests A/B par mois, référencement continu, netlinking et communication) et le pack Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois : quatre canaux, 4 tests A/B, maintenance du site et gestion des opérations) réunissent tout, avec un engagement de 3 mois puis résiliable. Le détail figure sur la page Tarifs.",
-      "footnote_en": "Prices excl. VAT, per month, no setup fee. The ad budget is separate: it is paid directly to the platforms (Google, Meta, TikTok, Pinterest), you keep control of it and we take no commission on it. Want organic search too? The Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month: two ad channels, 2 A/B tests a month, ongoing SEO, link building and communication) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month: four channels, 4 A/B tests, site maintenance and operations management) bring it all together, with a 3-month commitment, then cancellable. Details are on the Pricing page."
+      "footnote_fr": "Vous voulez aussi le référencement et l'entretien du site ? Les packs réunissent tout, dès {{prix.web.pack.acquisition}} € HT par mois, trois mois au moins. Le <a href=\"/tarifs/marketing-digital\">prix de la publicité</a>, gestion et budget séparés, est sur la grille des tarifs.",
+      "footnote_en": "Prices excl. VAT, per month, no setup fee. The ad budget is separate: it is paid directly to the platforms (Google, Meta, TikTok, Pinterest), you keep control of it and we take no commission on it. Want organic search too? The Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month: two ad channels, 2 A/B tests a month, ongoing SEO, link building and communication) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month: four channels, 4 A/B tests, site maintenance and operations management) bring it all together, with a 3-month commitment, then cancellable. Details are on the Pricing page.",
+      "anchor": "prix"
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "acquisition"
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"seo-ou-sea\">SEO ou SEA : le premier se construit, le second s'achète</h2>\n<p>Le SEA, ou référencement payant, achète une place dans les résultats de Google : vous payez chaque clic. Le SEO, ou référencement naturel, se gagne avec des pages utiles, sans payer Google.</p>\n<table><thead><tr><th>Ce que vous comparez</th><th>SEA, payant</th><th>SEO, naturel</th></tr></thead><tbody>\n<tr><td>Les premières demandes</td><td>Dès que les annonces tournent</td><td>Après plusieurs mois</td></tr>\n<tr><td>Ce que vous payez</td><td>Chaque clic, même perdu</td><td>Le travail sur vos pages</td></tr>\n<tr><td>Le jour où vous arrêtez</td><td>Plus rien n'arrive</td><td>Les pages restent</td></tr>\n<tr><td>Le bon moment</td><td>Un lancement, une saison, un agenda à remplir</td><td>Un métier que l'on cherche toute l'année</td></tr>\n</tbody></table>\n<p>Par quoi commencer ? Par le SEA si vous avez besoin d'appels ce trimestre, par le SEO sinon. L'un sert l'autre : les recherches qui rapportent en publicité disent quelles pages écrire.</p>",
+      "html_en": "<h2 id=\"seo-ou-sea\">SEO ou SEA : le premier se construit, le second s'achète</h2>\n<p>Le SEA, ou référencement payant, achète une place dans les résultats de Google : vous payez chaque clic. Le SEO, ou référencement naturel, se gagne avec des pages utiles, sans payer Google.</p>\n<table><thead><tr><th>Ce que vous comparez</th><th>SEA, payant</th><th>SEO, naturel</th></tr></thead><tbody>\n<tr><td>Les premières demandes</td><td>Dès que les annonces tournent</td><td>Après plusieurs mois</td></tr>\n<tr><td>Ce que vous payez</td><td>Chaque clic, même perdu</td><td>Le travail sur vos pages</td></tr>\n<tr><td>Le jour où vous arrêtez</td><td>Plus rien n'arrive</td><td>Les pages restent</td></tr>\n<tr><td>Le bon moment</td><td>Un lancement, une saison, un agenda à remplir</td><td>Un métier que l'on cherche toute l'année</td></tr>\n</tbody></table>\n<p>Par quoi commencer ? Par le SEA si vous avez besoin d'appels ce trimestre, par le SEO sinon. L'un sert l'autre : les recherches qui rapportent en publicité disent quelles pages écrire.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "anchor": "campagne",
+      "kicker_fr": "Étape par étape",
+      "kicker_en": "Étape par étape",
+      "h2_fr": "Une campagne Google Ads se construit en six étapes, dans cet ordre",
+      "h2_en": "Une campagne Google Ads se construit en six étapes, dans cet ordre",
+      "steps": [
+        {
+          "title_fr": "Compter",
+          "title_en": "Compter",
+          "meta_fr": "Avant la première annonce",
+          "meta_en": "Avant la première annonce",
+          "body_fr": "Un formulaire envoyé, un appel, une commande : nous fixons ce qui vaut une réussite. Google <a href=\"https://support.google.com/google-ads/answer/9510373?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">demande au moins un objectif</a> pour lancer la campagne.",
+          "body_en": "Un formulaire envoyé, un appel, une commande : nous fixons ce qui vaut une réussite. Google <a href=\"https://support.google.com/google-ads/answer/9510373?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">demande au moins un objectif</a> pour lancer la campagne."
+        },
+        {
+          "title_fr": "Choisir les recherches",
+          "title_en": "Choisir les recherches",
+          "meta_fr": "Avec vos mots",
+          "meta_en": "Avec vos mots",
+          "body_fr": "« Plombier Talence urgence », oui. « Devenir plombier », non. Nous listons ce que vous achetez, et <a href=\"https://support.google.com/google-ads/answer/2453972?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">les mots clés à exclure</a>.",
+          "body_en": "« Plombier Talence urgence », oui. « Devenir plombier », non. Nous listons ce que vous achetez, et <a href=\"https://support.google.com/google-ads/answer/2453972?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">les mots clés à exclure</a>."
+        },
+        {
+          "title_fr": "Écrire les annonces",
+          "title_en": "Écrire les annonces",
+          "meta_fr": "Une promesse par groupe de mots",
+          "meta_en": "Une promesse par groupe de mots",
+          "body_fr": "Un prix, une zone ou un délai valent mieux qu'un adjectif. Vous relisez avant la mise en ligne.",
+          "body_en": "Un prix, une zone ou un délai valent mieux qu'un adjectif. Vous relisez avant la mise en ligne."
+        },
+        {
+          "title_fr": "Préparer la page d'arrivée",
+          "title_en": "Préparer la page d'arrivée",
+          "meta_fr": "Comprise",
+          "meta_en": "Comprise",
+          "body_fr": "Chaque annonce mène à une <a href=\"/services/landing-pages-tunnels\">landing page</a> qui répète sa promesse, au lieu de votre page d'accueil. Vous voulez juger la vôtre ? Voici <a href=\"/ressources/exemples-landing-pages\">six exemples de landing pages</a>, captures à l'appui.",
+          "body_en": "Chaque annonce mène à une <a href=\"/services/landing-pages-tunnels\">landing page</a> qui répète sa promesse, au lieu de votre page d'accueil."
+        },
+        {
+          "title_fr": "Fixer le budget",
+          "title_en": "Fixer le budget",
+          "meta_fr": "Votre décision",
+          "meta_en": "Votre décision",
+          "body_fr": "Un montant par jour, que vous validez. Il ne bouge pas sans votre accord.",
+          "body_en": "Un montant par jour, que vous validez. Il ne bouge pas sans votre accord."
+        },
+        {
+          "title_fr": "Couper et renforcer",
+          "title_en": "Couper et renforcer",
+          "meta_fr": "Chaque semaine",
+          "meta_en": "Chaque semaine",
+          "body_fr": "Nous lisons les recherches qui ont déclenché vos annonces. Celles qui n'amènent rien sortent, leur budget passe aux autres.",
+          "body_en": "Nous lisons les recherches qui ont déclenché vos annonces. Celles qui n'amènent rien sortent, leur budget passe aux autres."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"canaux\">Google, Meta, TikTok ou Pinterest : le bon canal dépend de votre client</h2>\n<table><thead><tr><th>Votre client</th><th>Le canal</th><th>Ce qu'il vous faut</th></tr></thead><tbody>\n<tr><td>Il sait ce qu'il veut, et le cherche</td><td>Google Ads</td><td>Une offre nette, une page qui y répond</td></tr>\n<tr><td>Il ne cherche pas, mais se reconnaîtrait</td><td>Meta Ads : Facebook et Instagram</td><td>Des photos vraies, des clients qui racontent</td></tr>\n<tr><td>Il découvre en regardant des vidéos</td><td>TikTok</td><td>Des vidéos courtes, renouvelées souvent</td></tr>\n<tr><td>Il prépare un projet : maison, mariage, cadeau</td><td>Pinterest</td><td>Des images soignées, un catalogue</td></tr>\n</tbody></table>\n<p>Les trois derniers forment le social ads, la publicité sur les réseaux sociaux. Facebook Ads et Instagram Ads se règlent au même endroit, chez Meta. Ouvrez un canal, puis un second quand le premier a prouvé son coût.</p>",
+      "html_en": "<h2 id=\"canaux\">Google, Meta, TikTok ou Pinterest : le bon canal dépend de votre client</h2>\n<table><thead><tr><th>Votre client</th><th>Le canal</th><th>Ce qu'il vous faut</th></tr></thead><tbody>\n<tr><td>Il sait ce qu'il veut, et le cherche</td><td>Google Ads</td><td>Une offre nette, une page qui y répond</td></tr>\n<tr><td>Il ne cherche pas, mais se reconnaîtrait</td><td>Meta Ads : Facebook et Instagram</td><td>Des photos vraies, des clients qui racontent</td></tr>\n<tr><td>Il découvre en regardant des vidéos</td><td>TikTok</td><td>Des vidéos courtes, renouvelées souvent</td></tr>\n<tr><td>Il prépare un projet : maison, mariage, cadeau</td><td>Pinterest</td><td>Des images soignées, un catalogue</td></tr>\n</tbody></table>\n<p>Les trois derniers forment le social ads, la publicité sur les réseaux sociaux. Facebook Ads et Instagram Ads se règlent au même endroit, chez Meta. Ouvrez un canal, puis un second quand le premier a prouvé son coût.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "Ce que vous gardez",
+      "kicker_en": "§ Deliverables",
+      "title_fr": "Les comptes sont à vous : ce que vous emportez si vous nous quittez",
+      "title_en": "What we wire at your side",
+      "lead_fr": "Nous travaillons dans vos comptes, avec un accès que vous retirez quand vous voulez.",
+      "lead_en": "Clean accounts under your credentials and a measurement that links spend to revenue, not a vanity report. You keep the accounts when we leave. Advertising in ChatGPT is outside this scope: it is a test, covered in the <a href=\"/ressources/guides/publicite-chatgpt\">guide to advertising in ChatGPT</a>.",
+      "items": [
+        {
+          "title_fr": "Les comptes Google Ads et Meta",
+          "title_en": "Les comptes Google Ads et Meta",
+          "body_fr": "Ouverts à votre nom et payés par vous, du premier jour au dernier.",
+          "body_en": "Ouverts à votre nom et payés par vous, du premier jour au dernier.",
+          "format_fr": "À votre nom",
+          "format_en": "À votre nom"
+        },
+        {
+          "title_fr": "L'historique",
+          "title_en": "L'historique",
+          "body_fr": "Chaque campagne, ce qu'elle a coûté et ce qu'elle a amené. Un nouveau prestataire repart de là.",
+          "body_en": "Chaque campagne, ce qu'elle a coûté et ce qu'elle a amené. Un nouveau prestataire repart de là.",
+          "format_fr": "Données",
+          "format_en": "Données"
+        },
+        {
+          "title_fr": "Les annonces et les visuels",
+          "title_en": "Les annonces et les visuels",
+          "body_fr": "Textes, images et vidéos. Une image réaliste créée par intelligence artificielle est signalée comme telle.",
+          "body_en": "Textes, images et vidéos. Une image réaliste créée par intelligence artificielle est signalée comme telle.",
+          "format_fr": "Fichiers",
+          "format_en": "Fichiers"
+        },
+        {
+          "title_fr": "Les pages d'arrivée",
+          "title_en": "Les pages d'arrivée",
+          "body_fr": "Sur votre site, modifiables par votre équipe.",
+          "body_en": "Sur votre site, modifiables par votre équipe.",
+          "format_fr": "Pages",
+          "format_en": "Pages"
+        },
+        {
+          "title_fr": "La liste des recherches exclues",
+          "title_en": "La liste des recherches exclues",
+          "body_fr": "Ce que vous ne voulez plus payer : elle vaut des mois d'essais.",
+          "body_en": "Ce que vous ne voulez plus payer : elle vaut des mois d'essais.",
+          "format_fr": "Liste",
+          "format_en": "Liste"
+        }
+      ],
+      "anchor": "comptes"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "Savoir couper",
+      "kicker_en": "Savoir couper",
+      "heading_fr": "Quand arrêter une campagne : quatre cas où il ne faut pas insister",
+      "heading_en": "Quand arrêter une campagne : quatre cas où il ne faut pas insister",
+      "items": [
+        {
+          "label_fr": "Une demande coûte plus cher que ce qu'un client vous rapporte.",
+          "label_en": "Une demande coûte plus cher que ce qu'un client vous rapporte."
+        },
+        {
+          "label_fr": "Les demandes arrivent, mais d'ailleurs : mauvaise zone, autre métier, budget trop court.",
+          "label_en": "Les demandes arrivent, mais d'ailleurs : mauvaise zone, autre métier, budget trop court."
+        },
+        {
+          "label_fr": "Personne ne rappelle dans la journée. Payer des clics ne sert à rien si personne ne fait le <a href=\"/services/agent-qualification-leads\">tri des demandes</a>.",
+          "label_en": "Personne ne rappelle dans la journée. Payer des clics ne sert à rien si personne ne fait le <a href=\"/services/agent-qualification-leads\">tri des demandes</a>."
+        },
+        {
+          "label_fr": "Votre carnet est plein : une campagne se met en pause, et reprend quand vous voulez.",
+          "label_en": "Votre carnet est plein : une campagne se met en pause, et reprend quand vous voulez."
+        }
+      ]
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
+      "kicker_fr": "Questions fréquentes",
       "kicker_en": "§ Frequently asked",
-      "h2_fr": "Ce que vous nous demandez",
+      "h2_fr": "Vos questions avant de nous confier un budget",
       "h2_en": "What you ask us",
       "items": [
         {
-          "q_fr": "La publicité en ligne, qu'est-ce que ça couvre exactement chez Waimia ?",
-          "q_en": "What does online advertising actually cover at Waimia?",
-          "a_fr": "Quatre canaux, une seule chaîne mesurée. Google Ads capte les intentions chaudes, celles qui tapent déjà votre offre dans la barre de recherche. Meta va chercher la demande latente sur Facebook et Instagram, par lots de créas et de retargeting. TikTok et Pinterest touchent ceux qui découvrent par la vidéo et l'image. La formule Essentiel en active deux, la formule Croissance les quatre. Autour, on crée les visuels et vidéos pub, on câble le tracking, on accorde chaque campagne à une landing page testée en A/B, on relie chaque clic à un lead dans votre CRM et on prolonge par des relances e-mail et SMS. On ne vend pas du budget média : on pilote un dispositif où chaque euro dépensé est mesuré.",
-          "a_en": "Four channels, one measured chain. Google Ads captures hot intent, the people already typing your offer into the search bar. Meta reaches latent demand on Facebook and Instagram, through batches of creatives and retargeting. TikTok and Pinterest reach people who discover through video and images. The Essential plan runs two of them, the Growth plan all four. Around them, we create the ad visuals and videos, wire the tracking, match each campaign to a landing page tested in A/B, link every click to a lead in your CRM and follow up by email and SMS. We don't sell media budget: we steer a setup where every euro spent is measured."
+          "q_fr": "Freelance Google Ads, consultant SEA ou agence : qui choisir ?",
+          "q_en": "Freelance Google Ads, consultant SEA ou agence : qui choisir ?",
+          "a_fr": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les annonces, les visuels et les pages sont compris dans le prix.",
+          "a_en": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les annonces, les visuels et les pages sont compris dans le prix."
         },
         {
-          "q_fr": "Quel budget média minimum faut-il prévoir ?",
-          "q_en": "What minimum media budget should we plan for?",
-          "a_fr": "Il n'y a pas de plancher universel, et méfiez-vous de qui vous en promet un. Le budget dépend du coût par clic de votre secteur, de votre zone et de la concurrence sur vos mots-clés : quelques centimes ici, plusieurs euros ailleurs. Au diagnostic, on estime une fourchette réaliste à partir de vos vrais mots-clés avant de dépenser quoi que ce soit. Le budget média est payé directement aux plateformes (Google, Meta, TikTok, Pinterest), en plus de notre abonnement, et vous en gardez la main.",
-          "a_en": "There is no universal floor, and be wary of anyone who promises one. Budget depends on the cost per click in your sector, your area and the competition on your keywords: a few cents here, several euros elsewhere. At the diagnostic, we estimate a realistic range from your real keywords before spending anything. The media budget is paid directly to the platforms (Google, Meta, TikTok, Pinterest), on top of our subscription, and you keep control of it."
+          "q_fr": "Avez-vous des résultats à montrer en publicité ?",
+          "q_en": "Avez-vous des résultats à montrer en publicité ?",
+          "a_fr": "Pas encore de cas client publié en publicité, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous.",
+          "a_en": "Pas encore de cas client publié en publicité, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous."
         },
         {
-          "q_fr": "Qui possède les comptes publicitaires ?",
-          "q_en": "Who owns the ad accounts?",
-          "a_fr": "Vous, toujours. On travaille dans vos comptes Google Ads, Meta Business, TikTok et Pinterest, jamais dans une coquille à notre nom que vous perdriez en partant. Les identifiants, l'historique de campagnes, les audiences et la donnée de conversion restent chez vous. Si un jour vous arrêtez ou reprenez la main en interne, tout est déjà à sa place, sans captivité.",
-          "a_en": "You do, always. We work inside your Google Ads, Meta Business, TikTok and Pinterest accounts, never in a shell in our name that you would lose on leaving. The credentials, campaign history, audiences and conversion data stay with you. If one day you stop or take it back in-house, everything is already in place, with no lock-in."
+          "q_fr": "Faites-vous un audit de mes campagnes actuelles ?",
+          "q_en": "Faites-vous un audit de mes campagnes actuelles ?",
+          "a_fr": "Oui, gratuitement. Pendant 45 minutes, nous ouvrons votre compte avec vous. Nous regardons les recherches qui ont déclenché vos annonces, la page où elles mènent et ce que la plateforme compte comme une réussite. Vous repartez avec les lignes à couper, même si vous gardez votre prestataire.",
+          "a_en": "Oui, gratuitement. Pendant 45 minutes, nous ouvrons votre compte avec vous. Nous regardons les recherches qui ont déclenché vos annonces, la page où elles mènent et ce que la plateforme compte comme une réussite. Vous repartez avec les lignes à couper, même si vous gardez votre prestataire."
         },
         {
-          "q_fr": "La publicité dans les IA conversationnelles, c'est déjà mûr ?",
-          "q_en": "Is advertising in conversational AIs already mature?",
-          "a_fr": "Non, et on préfère le dire. Les annonces dans les réponses des chatbots et des moteurs IA sont des formats émergents : personne n'a de recul long, les règles bougent, aucun résultat n'est garanti. Ils ne font pas partie des canaux de l'abonnement, qui restent Google Ads, Meta, TikTok et Pinterest. Ce qu'on fait déjà : préparer la marque pour qu'elle soit citable par les IA (structuration GEO, données structurées, présence sourcée), le travail de notre offre référencement IA. On ne promet aucun chiffre sur un terrain que personne ne maîtrise encore.",
-          "a_en": "No, and we would rather say so. Ads inside chatbot and AI-engine answers are emerging formats: no one has long hindsight, the rules move, no result is guaranteed. They are not among the subscription's channels, which remain Google Ads, Meta, TikTok and Pinterest. What we already do: prepare the brand to be citable by AIs (GEO structuring, structured data, sourced presence), the work of our AI search optimisation offer. We promise no figures on ground no one has mastered yet."
+          "q_fr": "Combien de temps avant les premières demandes ?",
+          "q_en": "Combien de temps avant les premières demandes ?",
+          "a_fr": "Elles peuvent venir dès que les annonces tournent. Pour juger une campagne, il en faut assez pour comparer : plus le budget est petit, plus c'est long. Nous ne promettons ni volume ni coût par demande avant d'avoir vu vos chiffres.",
+          "a_en": "Elles peuvent venir dès que les annonces tournent. Pour juger une campagne, il en faut assez pour comparer : plus le budget est petit, plus c'est long. Nous ne promettons ni volume ni coût par demande avant d'avoir vu vos chiffres."
         },
         {
-          "q_fr": "Comment se branche la mesure, et résiste-t-elle aux bloqueurs ?",
-          "q_en": "How does measurement connect, and does it resist blockers?",
-          "a_fr": "On pose les conversions sur les vrais événements de valeur, un lead qualifié, pas un simple clic, via Google Tag Manager, le pixel Meta et la Conversions API. Pour résister aux bloqueurs et à la fin des cookies tiers, on passe par du suivi server-side et une approche first-party : le signal part de votre serveur, plus fiable et plus durable. Le tout en mode consenti et conforme RGPD, pour que les plateformes optimisent sur ce qui rapporte vraiment et que chaque lead soit relié à la campagne qui l'a généré.",
-          "a_en": "We set conversions on real value events, a qualified lead, not a mere click, through Google Tag Manager, the Meta pixel and the Conversions API. To resist blockers and the end of third-party cookies, we route through server-side tracking and a first-party approach: the signal leaves your server, more reliable and more durable. All in consent mode and GDPR-compliant, so the platforms optimise on what truly returns and each lead is linked to the campaign that generated it."
+          "q_fr": "Faut-il l'accord des visiteurs pour mesurer mes publicités ?",
+          "q_en": "Faut-il l'accord des visiteurs pour mesurer mes publicités ?",
+          "a_fr": "Oui. Un traceur publicitaire demande l'accord du visiteur, selon la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Une partie des gens refuse, et la plateforme ne les voit pas. Nous comptons donc aussi ce qui arrive pour de vrai : les formulaires, les appels, les commandes.",
+          "a_en": "Oui. Un traceur publicitaire demande l'accord du visiteur, selon la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Une partie des gens refuse, et la plateforme ne les voit pas. Nous comptons donc aussi ce qui arrive pour de vrai : les formulaires, les appels, les commandes."
         },
         {
-          "q_fr": "Combien coûte une agence Google Ads : budget média ou honoraire ?",
-          "q_en": "How much does a Google Ads agency cost: media budget or fees?",
-          "a_fr": "Deux lignes distinctes. Le budget média part chez Google, Meta, TikTok ou Pinterest : il vous appartient et reste sur vos comptes. Notre gestion est un abonnement mensuel à prix fixe, sans frais de mise en place : Essentiel à {{prix.web.ads.essentiel}} € HT par mois pour deux canaux, Croissance à {{prix.web.ads.croissance}} € HT par mois pour les quatre. On ne prend jamais de pourcentage du budget média : notre intérêt n'est pas que vous dépensiez plus.",
-          "a_en": "Two separate lines. The media budget goes to Google, Meta, TikTok or Pinterest: it is yours and stays on your accounts. Our management is a fixed-price monthly subscription with no setup fee: Essential at €{{prix.web.ads.essentiel.en}} excl. VAT per month for two channels, Growth at €{{prix.web.ads.croissance.en}} excl. VAT per month for all four. We never take a percentage of the media budget: our interest is not that you spend more."
-        },
-        {
-          "q_fr": "Comment facturez-vous, et gérez-vous aussi les landing pages ?",
-          "q_en": "How do you bill, and do you also handle the landing pages?",
-          "a_fr": "Par abonnement mensuel, sans devis : l'audit gratuit de 45 minutes en visio suffit à choisir la formule. Les landing pages, l'audit de conversion et les tests A/B sont compris dans les deux formules, comme la création des visuels et vidéos pub, la rétention par e-mail et SMS, le reporting sur WhatsApp et un point hebdomadaire. Si vous voulez aussi le référencement naturel, les packs Acquisition ({{prix.web.pack.acquisition}} € HT par mois, deux canaux pub) et Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois, quatre canaux) réunissent publicité, SEO et contenu, avec un engagement de 3 mois puis résiliable. Dans tous les cas, le budget pub reste à part, payé aux plateformes.",
-          "a_en": "By monthly subscription, with no quote: the free 45-minute audit by video call is enough to choose the plan. Landing pages, the conversion audit and A/B tests are included in both plans, as are the ad visuals and videos, email and SMS retention, reporting on WhatsApp and a weekly check-in. If you also want organic search, the Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month, two ad channels) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month, four channels) combine advertising, SEO and content, with a 3-month commitment, then cancellable. In every case, the ad budget stays separate, paid to the platforms."
+          "q_fr": "Gérez-vous la publicité dans ChatGPT ?",
+          "q_en": "Gérez-vous la publicité dans ChatGPT ?",
+          "a_fr": "Elle ne fait pas partie des deux formules. C'est un test, à tenter quand Google ou Meta tournent déjà : le format, les prix et la marche à suivre sont dans notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>.",
+          "a_en": "Elle ne fait pas partie des deux formules. C'est un test, à tenter quand Google ou Meta tournent déjà : le format, les prix et la marche à suivre sont dans notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>."
         }
       ]
     },
@@ -719,11 +483,11 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Prêt à dépenser mieux ?",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Ready to spend better?",
-      "h2_fr": "Transformez votre budget pub en leads mesurés.",
+      "h2_fr": "Combien vous coûte une demande aujourd'hui ?",
       "h2_en": "Turn your ad budget into measured leads.",
-      "subtitle_fr": "Un diagnostic de 45 min, gratuit et sans engagement : on lit votre marché et vos comptes, on repère où le budget se perd, on estime une fourchette réaliste et on vous montre à quoi ressemblerait un dispositif publicitaire branché à vos landing pages et votre CRM. En face, le fondateur, qui cadre et branche lui-même.",
+      "subtitle_fr": "Si vous ne le savez pas, commençons par là. En 45 minutes de visio, gratuites, nous ouvrons vos campagnes, ou nous chiffrons les premières sur vos vrais mots-clés. Vous recevez le calcul par écrit.",
       "subtitle_en": "A 45-min diagnostic, free and with no commitment: we read your market and your accounts, spot where budget is lost, estimate a realistic range and show you what an advertising setup wired to your landing pages and your CRM would look like. Across the table, the founder, who frames and wires it himself.",
       "buttons": [
         {
@@ -731,15 +495,9 @@
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
-        },
-        {
-          "label_fr": "Voir les landing pages et tunnels",
-          "label_en": "See landing pages and funnels",
-          "href": "/services/landing-pages-tunnels",
-          "variant": "ghost"
         }
       ]
     }
   ],
-  "seoTitle_fr": "Agence Google Ads et Meta Ads pour PME, pilotée au ROI"
+  "seoTitle_fr": "Agence Google Ads pour PME : gestion dès {{prix.web.ads.essentiel}} € HT"
 }
