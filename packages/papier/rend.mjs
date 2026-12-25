@@ -147,14 +147,17 @@ export const enPage = ({ titre, css, corps, script }) => {
 };
 
 const FIN_D_ARTICLE = (await lire('billet-ressources')).sections.find((s) => s.id === 'cloture');
-async function article(modele, { page: p, sections }, donnees) {
+const AUDIT = ['Réserver l’audit gratuit', '/contact?offer=audit-ia-pme&intent=audit'];
+async function article(modele, { page: p, sections }, donnees, fin = AUDIT) {
   const [M, classe] = ARTICLES[modele], voir = [];
   if (modele === 'billet' && !donnees) throw new Error(`${p.route} : un article du blog se monte avec son contenu d'origine`);
   const texte = modele === 'billet' ? texteArticle(lisArticle(donnees), { title: p.title, theme: p.theme, publie: p.publie, maj: p.maj, ressource: p.ressource }) : texteGuide({ page: p, sections });
-  // un article finit sur un appel de quinze minutes ; quand rien dans son texte ne mène à l'audit gratuit, la fin le propose aussi
-  if (/^(billet|actualite)$/.test(modele) && !/offer=audit-ia-pme|\/audit-ia-pme/.test(JSON.stringify(texte.sections))) {
-    const audit = ["Réserver l'audit gratuit", '/contact?offer=audit-ia-pme&intent=audit'], F = texte.sections.find((s) => s.id === 'cloture');
-    if (F?.boutons) F.boutons = [...F.boutons, audit].slice(0, 2); else texte.sections.push({ ...F, id: 'cloture', boutons: [...FIN_D_ARTICLE.boutons, audit] });
+  // un article finit sur un appel de quinze minutes, puis sur ce que son intention appelle (suites.mjs) ; quand rien ne mène à l'audit gratuit, une phrase le propose
+  if (/^(billet|actualite)$/.test(modele)) {
+    const vers = JSON.stringify([texte.sections, fin]), i = texte.sections.findIndex((s) => s.id === 'cloture'), F = { ...FIN_D_ARTICLE, ...texte.sections[i] };
+    F.boutons = [F.boutons[0], fin];
+    if (!/offer=audit-ia-pme|\/audit-ia-pme/.test(vers)) F.p = [...F.p, `Votre projet est déjà clair ? [L’audit gratuit de 45 minutes](${AUDIT[1]}) part de vos tâches réelles.`];
+    texte.sections.splice(i < 0 ? texte.sections.length : i, 1, F);
   }
   // un dessin inconnu ne se remplace pas ici : le modèle prend celui que la liste des pages donne à cette adresse, sinon celui de la page
   // la plus proche par le sujet, sans la légende, qui décrirait une autre image ; il le dit
@@ -199,11 +202,11 @@ const slugDe = ({ page, sections }) => (id) => (id === 'f-ressource' && page.res
 // ressources : { slug: { bouton, fichier } }, ce que le site envoie par e-mail ; relance : le site écrit-il trois jours plus tard ?
 let file = Promise.resolve();
 const aLaSuite = (f) => { const suite = file.then(() => { remettre(); return f(); }); file = suite.catch(() => {}); return suite; };
-export function rend(nom, contenu, donnees, { ressources = {}, relance = false } = {}) {
+export function rend(nom, contenu, donnees, { ressources = {}, relance = false, fin } = {}) {
   if (!MODELES.includes(nom)) return Promise.reject(new Error(`modèle inconnu : ${nom}`));
   const modele = ALIAS[nom] || nom;
   return aLaSuite(async () => {
-    const { route, title } = contenu.page, { page, voir } = ARTICLES[modele] ? await article(modele, contenu, donnees) : scene(modele, structuredClone({ page: contenu.page, sections: contenu.sections }));
+    const { route, title } = contenu.page, { page, voir } = ARTICLES[modele] ? await article(modele, contenu, donnees, fin) : scene(modele, structuredClone({ page: contenu.page, sections: contenu.sections }));
     if (!page.titre) throw new Error(`${route} : page sans titre (${title})`);
     const assemblee = navigation(page, route);
     if (ARTICLES[modele]) assemblee.corps = demande(assemblee.corps, { slug: contenu.page.ressource, ressources });

@@ -107,6 +107,10 @@ jobs:
       - name: Test · formulaires du nouveau design (faux Resend, faux MailerLite)
         run: node --test scripts/tests/papier-formulaires.test.mjs
 
+      # Où chaque page mène ensuite : fin d'article selon l'intention, autres cas, ressource de chaque service.
+      - name: Test · suites des pages du nouveau design
+        run: node --test scripts/tests/cta-intent.test.mjs scripts/tests/papier-suites.test.mjs
+
       # H2 (Q24, Q25) : prix = heures × taux horaire, sprint jamais additionné.
       - name: Test · estimateur sur mesure
         run: npx tsx --test scripts/tests/custom-estimate.test.mjs

@@ -24,6 +24,7 @@ import * as prix from '../data/pricing';
 import * as taxonomies from '../data/taxonomies';
 import dessins from '../data/illustrations.json';
 import * as site from '../site.config';
+import * as intentions from './cta-intent';
 import * as devis from './custom-estimate';
 import { listFormations } from './formations';
 import * as dessinsDeTete from './hero-illustrations';
@@ -49,7 +50,7 @@ const depuisAstro = createRequire(createRequire(path.join(RACINE, 'package.json'
 const depuisVite = createRequire(depuisAstro.resolve('vite/package.json'));
 const CODE = {
   ...gabarits, ...gabaritMetier, ...gabaritCas, ...gabaritLanding, ...casDesMetiers, ...maillage, ...references, ...surtitres,
-  ...appel, ...devis, ...dessinsDeTete, ...dates, ...services, ...prix, ...taxonomies, ...conversion, ...eeat,
+  ...appel, ...intentions, ...devis, ...dessinsDeTete, ...dates, ...services, ...prix, ...taxonomies, ...conversion, ...eeat,
   ...casDuMarche, ...aEviter, ...charte, ...checklist, ...site,
 };
 const ressources = import.meta.glob<{ data?: unknown }>('../data/lead-magnets/*.ts');

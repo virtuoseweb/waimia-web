@@ -33,9 +33,12 @@ export function poseAussi(page, maillage, maj) {
     return { ...page, corps: `${fin.slice(0, -'</section>'.length)}${date}</section>${page.corps.slice(place)}`, css: page.css + CSS_DATE };
   }
   const voisine = [...avant.matchAll(/<section\b[^>]*class="([^"]*)"/g)].at(-1)?.[1] || '', fond = /\bs-papier\b/.test(voisine) ? 's-pale' : 's-papier';
+  // un contenu qui a déjà sa partie « Pour aller plus loin » : le bloc prend l'autre titre, deux parties ne portent pas le même nom
+  const nus = (x) => x.replace(/<[^>]+>|&nbsp;|[^\p{L}]/gu, '').toLowerCase(), pris = [...main.matchAll(/<h2\b[^>]*>([\s\S]*?)<\/h2>/g)].map(([, x]) => nus(x));
+  const titre = maillage.h2_fr && !pris.includes(nus(maillage.h2_fr)) ? maillage.h2_fr : COURANT;
   // les cas clients suivent un tube, dans la marge, d'un bout à l'autre de la page
   const tube = page.corps.includes('<span class="cc-tv ') ? '<span class="cc-tv " aria-hidden="true"></span>' : '';
-  const bloc = `<section class="s ${fond} aussi${tube ? ' cc-dec' : ''}" aria-labelledby="t-aussi">${tube}<div><h2 class="titre" id="t-aussi">${riche(maillage.h2_fr || COURANT)}</h2>${date}</div><div class="aussi-g" role="navigation" aria-labelledby="t-aussi">${groupes.map((g) => `<div><h3>${riche(g.nom)}</h3><ul>${g.liens.map((l) => `<li><a href="${l.href}"><span>${riche(l.label_fr)}</span></a></li>`).join('')}</ul></div>`).join('')}</div></section>`;
+  const bloc = `<section class="s ${fond} aussi${tube ? ' cc-dec' : ''}" aria-labelledby="t-aussi">${tube}<div><h2 class="titre" id="t-aussi">${riche(titre)}</h2>${date}</div><div class="aussi-g" role="navigation" aria-labelledby="t-aussi">${groupes.map((g) => `<div><h3>${riche(g.nom)}</h3><ul>${g.liens.map((l) => `<li><a href="${l.href}"><span>${riche(l.label_fr)}</span></a></li>`).join('')}</ul></div>`).join('')}</div></section>`;
   return { ...page, corps: avant + bloc + page.corps.slice(place), css: page.css + CSS };
 }
 

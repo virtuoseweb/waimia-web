@@ -22,6 +22,7 @@ node bin/importe.mjs services site-web-ia    # écrit le texte converti d'un con
 | `site.mjs` | la porte entre le site et le paquet : `ouvre()`, puis `page(collection, slug)` ou `unique(nom)` |
 | `rend.mjs` | une page prête pour le site : images servies, liens relatifs, `<main>`, menu et pied communs |
 | `aussi.mjs` | « Sur le même sujet » : les liens calculés par `src/lib/internal-mesh.ts`, et la date de mise à jour |
+| `suites.mjs` | où mener ensuite : la fin d'un article selon son intention, les autres cas d'un cas client, la ressource gratuite d'un service |
 | `allege.mjs` | la feuille de style de la page, réduite aux pièces qu'elle montre |
 | `formulaires.mjs` | où part chaque formulaire d'une page montée, et ses champs de garde |
 | `hors-build.mjs` | le même générateur ouvert sans construire le site, pour `essai.mjs` et les tests |
