@@ -1,6 +1,6 @@
 // Calcul de l'estimation « Estimer mon projet » du sur mesure.
 // Source des heures et des prix : src/data/pricing.ts (CUSTOM_ESTIMATE_QUESTIONS, HOURLY_RATE_EUR,
-// SCOPING_SPRINT_EUR). Aucun montant ici : prix = heures × taux horaire, avec deux planchers lus dans pricing.ts (pilote, MVP). Fonction pure, utilisée
+// SCOPING_SPRINT_EUR). Aucun montant ici : prix = heures × taux horaire, avec trois planchers lus dans pricing.ts (pilote, MVP, système complet). Fonction pure, utilisée
 // par le rendu serveur (fourchette par défaut) et par l'île du navigateur (même code des deux côtés).
 
 import {
@@ -9,6 +9,7 @@ import {
   PILOT_FLOOR_EUR,
   SCOPING_SPRINT_EUR,
   WEB_PRICING_EUR,
+  tierById,
   formatEur,
   formatEurEn,
   type EstimateQuestionId,
@@ -35,16 +36,16 @@ export function defaultAnswers(): EstimateAnswers {
 export function customEstimate(answers: EstimateAnswers): CustomEstimate {
   let min = 0;
   let max = 0;
-  let isMvp = false;
+  let floor: number = PILOT_FLOOR_EUR;
   for (const q of CUSTOM_ESTIMATE_QUESTIONS) {
     const option = q.options.find((o) => o.id === answers[q.id]);
     if (!option) throw new Error(`réponse inconnue pour « ${q.id} » : ${String(answers[q.id])}`);
-    if (q.id === 'type' && option.id === 'mvp-saas') isMvp = true;
+    // Chaque type part du prix annoncé ailleurs : le MVP de la grille unique, un CRM, un ERP ou un système complet du dernier palier.
+    if (q.id === 'type' && option.id === 'mvp-saas') floor = Math.max(floor, WEB_PRICING_EUR.app.mvp);
+    if (q.id === 'type' && option.id === 'back-office') floor = Math.max(floor, tierById('systeme').price as number);
     min += option.hours.min;
     max += option.hours.max;
   }
-  // Plancher du pilote ; un MVP SaaS ne descend pas sous la grille unique du MVP.
-  const floor = isMvp ? Math.max(PILOT_FLOOR_EUR, WEB_PRICING_EUR.app.mvp) : PILOT_FLOOR_EUR;
   return {
     hours: { min, max },
     build: { min: Math.max(min * HOURLY_RATE_EUR, floor), max: Math.max(max * HOURLY_RATE_EUR, floor) },
@@ -59,8 +60,10 @@ export function formatHoursRange(range: { min: number; max: number }, lang: 'fr'
   return `${range.min} ${word} ${range.max} h`;
 }
 
-/** « 2 772 à 5 940 € HT » (fr) ou « €2,772 to €5,940 excl. VAT » (en). */
+/** « 2 800 € à 5 900 € HT » (fr) ou « €2,800 to €5,900 excl. VAT » (en). */
 export function formatPriceRange(range: { min: number; max: number }, lang: 'fr' | 'en'): string {
-  if (lang === 'fr') return `${formatEur(range.min)} à ${formatEur(range.max)} HT`;
-  return `${formatEurEn(range.min)} to ${formatEurEn(range.max)} excl. VAT`;
+  // Une estimation se dit à la centaine : à l'euro près, elle passerait pour un devis.
+  const rond = (n: number) => Math.round(n / 100) * 100;
+  if (lang === 'fr') return `${formatEur(rond(range.min))} à ${formatEur(rond(range.max))} HT`;
+  return `${formatEurEn(rond(range.min))} to ${formatEurEn(rond(range.max))} excl. VAT`;
 }

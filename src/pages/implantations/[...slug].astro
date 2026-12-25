@@ -5,9 +5,8 @@ export const prerender = true;
 
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Papier from '../../layouts/Papier.astro';
-import { articleDe, pagePapier } from '../../lib/papier';
-import { HQ_CITY_SLUG } from '../../lib/seo/page-schema';
-import { AREA_SERVED, buildCityService, buildLocalBusiness } from '../../lib/seo/schema-builder';
+import { pagePapier } from '../../lib/papier';
+import { AREA_SERVED, HQ_CITY_SLUG, buildCityService, buildLocalBusiness, buildWebPage, citySlug } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -20,19 +19,18 @@ const { entry } = Astro.props as Props;
 const d = entry.data;
 const url = `${SITE.url}/implantations/${entry.id}`;
 
-// Le siège porte son adresse. Ailleurs, aucun bureau : le service est rendu par Waimia, avec la ville pour zone.
-const enSlug = (v: string) => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-');
-const ville = AREA_SERVED.find((a) => a['@type'] === 'City' && enSlug(String(a.name)) === entry.id);
-const localLd = entry.id === HQ_CITY_SLUG
-  ? [buildLocalBusiness()]
-  : ville ? [buildCityService({ city: String(ville.name), url, description: d.description_fr })] : [];
+// Le siège porte son adresse. Ailleurs, aucun bureau : le service est rendu à distance, avec la ville pour zone.
+const ville = AREA_SERVED.find((a) => a['@type'] === 'City' && citySlug(String(a.name)) === entry.id);
+if (!ville) throw new Error(`/implantations/${entry.id} : ville absente d'AREA_SERVED (src/lib/seo/schema-builder.ts)`);
+const localLd = entry.id === HQ_CITY_SLUG ? buildLocalBusiness() : buildCityService({ city: String(ville.name), url, description: d.description_fr });
 
-const { page, jsonLd } = await pagePapier('implantations', entry.id);
+const { contenu, page, jsonLd } = await pagePapier('implantations', entry.id);
+const pageLd = buildWebPage({ url, name: d.title_fr, dateModified: contenu.page.maj, about: localLd });
 ---
 <Papier
   title={d.seoTitle_fr ?? d.title_fr}
   description={d.description_fr}
-  jsonLd={[articleDe(d, url), ...localLd, ...jsonLd]}
+  jsonLd={[pageLd, localLd, ...jsonLd]}
   noindex={d.seo?.noindex}
   page={page}
 />

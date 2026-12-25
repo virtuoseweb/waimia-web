@@ -1,14 +1,14 @@
 ---
 // Route · /services/<slug> · une page par service, dans le nouveau design.
-// Le contenu reste dans src/content/services. @waimia/papier en tire la page.
+// Le contenu reste dans src/content/services. @waimia/papier en tire la page. Ce qu'elle vend, et à quel prix : src/data/page-services.ts.
 export const prerender = true;
 
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Papier from '../../layouts/Papier.astro';
 import { DEPUBLISHED_SERVICE_IDS } from '../../data/depublished';
 import { pagePapier } from '../../lib/papier';
-import { buildService } from '../../lib/seo/schema-builder';
-import { hubChildren } from '../../lib/seo/service-catalog';
+import { serviceDe } from '../../lib/papier-montre';
+import { buildWebPage } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -23,23 +23,14 @@ type Props = { entry: CollectionEntry<'services'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
 const route = `/services/${entry.id}`;
-const enfants = hubChildren(route);
-const serviceLd = buildService({
-  name: d.title_fr,
-  description: d.description_fr,
-  url: `${SITE.url}${route}`,
-  serviceType: d.seo?.serviceType,
-  ...(enfants.length ? { catalog: { name: d.title_fr.split(' · ')[0], services: enfants } } : {}),
-  priceRange: d.seo?.priceRange,
-  priceMin: d.seo?.priceMin,
-  priceMax: d.seo?.priceMax,
-});
-const { page, jsonLd } = await pagePapier('services', entry.id);
+const { contenu, page, jsonLd } = await pagePapier('services', entry.id);
+const serviceLd = serviceDe(route, d, page);
+const pageLd = buildWebPage({ url: `${SITE.url}${route}`, name: d.title_fr, dateModified: contenu.page.maj, about: serviceLd });
 ---
 <Papier
   title={d.seoTitle_fr ?? d.title_fr}
   description={d.description_fr}
-  jsonLd={[serviceLd, ...jsonLd]}
+  jsonLd={[pageLd, serviceLd, ...jsonLd]}
   noindex={d.seo?.noindex}
   page={page}
 />

@@ -1,15 +1,15 @@
 ---
 // Route · /secteurs/<slug> · une page par métier, dans le nouveau design.
 // Le contenu reste dans src/content/secteurs. @waimia/papier en tire la page : mêmes textes, mêmes sections,
-// mêmes questions, y compris quand le JSON porte ses propres `sections:`.
+// mêmes questions, y compris quand le JSON porte ses propres `sections:`. Ce qu'elle vend au métier : src/data/page-services.ts.
 export const prerender = true;
 
 import { type CollectionEntry } from 'astro:content';
 import { getLiveCollection } from '../../lib/live-collection';
 import Papier from '../../layouts/Papier.astro';
 import { pagePapier } from '../../lib/papier';
-import { prixDentree } from '../../lib/papier-montre';
-import { buildService } from '../../lib/seo/schema-builder';
+import { serviceDe } from '../../lib/papier-montre';
+import { buildWebPage } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -26,23 +26,18 @@ type Props = { entry: CollectionEntry<'secteurs'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
 const slug = d.slug ?? entry.id;
+const route = `/secteurs/${slug}`;
 const nom = d.title_fr.split(/\s*:\s*/)[0].trim();
 
-const { page, jsonLd } = await pagePapier('secteurs', slug);
-// La page vend une prestation à un métier : un `Service`, au prix d'entrée qu'elle affiche. Son fil d'Ariane et ses questions sont dans `jsonLd`.
-const sectorLd = buildService({
-  name: nom,
-  description: d.description_fr,
-  url: `${SITE.url}/secteurs/${slug}`,
-  serviceType: d.seo?.serviceType,
-  audience: d.icp_fr,
-  priceMin: prixDentree(page),
-});
+const { contenu, page, jsonLd } = await pagePapier('secteurs', slug);
+// La page vend une prestation à un métier : un `Service`, et la page qui en parle. Son fil d'Ariane et ses questions sont dans `jsonLd`.
+const sectorLd = serviceDe(route, d, page);
+const pageLd = buildWebPage({ url: `${SITE.url}${route}`, name: d.title_fr, dateModified: contenu.page.maj, about: sectorLd });
 ---
 <Papier
   title={d.seoTitle_fr ?? `${nom} · Waimia`}
   description={d.description_fr}
-  jsonLd={[sectorLd, ...jsonLd]}
+  jsonLd={[pageLd, sectorLd, ...jsonLd]}
   noindex={d.seo?.noindex}
   page={page}
 />

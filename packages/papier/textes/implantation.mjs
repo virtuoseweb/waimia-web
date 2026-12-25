@@ -152,6 +152,6 @@ export const COMMUN = {
     marseille: { h2: 'Trois projets à ouvrir, dont un en trois langues', ordre: ['izakaya', 'airess', 'desangles'] },
     strasbourg: { h2: 'Trois projets à ouvrir, dont un en trois langues', ordre: ['carnets', 'izakaya', 'desangles'] },
     montpellier: { h2: 'Trois projets à ouvrir, dont deux à Montpellier', ordre: ['carnets', 'browx', 'desangles'], ici: 1 },
-    bordeaux: { h2: 'Trois projets à ouvrir, dont un à Bordeaux', ordre: ['createca', 'desangles', 'carnets'], ici: 1 } },
+    bordeaux: { h2: 'Trois de nos projets, dont un à Bordeaux', ordre: ['createca', 'desangles', 'carnets'], ici: 1 } },
   metiers: metiersDe,
 };

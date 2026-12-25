@@ -80,7 +80,7 @@ export default {
     { id: 'suites', h2: 'Pour aller plus loin',
       affiches: [
         { href: '/formations', titre: 'Les formations IA et automatisation de Waimia', raison: 'Claude, ChatGPT, automatisation, n8n, Make : formats, niveaux et prix par session.' },
-        { href: '/ressources/guides/accompagnement-ia-pme', titre: 'Accompagnement IA : quelle forme choisir ?', raison: "De l'audit gratuit à la maintenance : sept formes d'aide, et où vous arrêter pour chacune." },
+        { href: '/ressources/guides/accompagnement-ia-pme', titre: 'Accompagnement IA : quelle forme choisir ?', raison: "Audit, conseil, formation ou construction : quatre formes, leurs prix, et où vous arrêter pour chacune." },
         { href: '/ressources/guides/financement-formation-ia-opco', titre: "Financer une formation IA par l'OPCO", raison: 'Identifier son OPCO, déposer la demande avant la session, devis et convention.' }] },
     { id: 'questions', h2: 'Formateur IA : questions fréquentes',
       questions: [

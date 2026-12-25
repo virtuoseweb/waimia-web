@@ -34,6 +34,8 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 - Un nouveau modèle se conçoit d'abord dans un artefact Claude Design (décision de Simon du 12/12/2026,
   `docs/state/29-goal-excellence-pages.md` §13) ; une version publiée ne s'y remplace jamais. L'index des
   prototypes suit chaque envoi.
+- Page de service, de métier ou de campagne ajoutée : sa ligne dans `src/data/page-services.ts` (nom, genre et prix donnés aux moteurs) ;
+  la page montre ces mots et ce prix (`check-jsonld`).
 - Contenu JSON sous `src/content/`, schémas des sections dans `packages/ds-kernel/src/sections/<type>/schema.ts`,
   prose `body_sections`/`editorial-prose` (`html_fr`, `html_en`). Pas de retour au MDX.
 - Contenu réutilisé : source partagée par ID/slug, override d'instance possible ; aucune copie de valeur entre

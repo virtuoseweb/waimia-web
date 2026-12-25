@@ -63,7 +63,7 @@ export default {
         { p: "Ces recommandations sont celles de Waimia, pas celles d'Anthropic." }] },
     { id: 'en-entreprise-deployer-figer-les', h2: 'En entreprise : déployer, figer les versions, cadrer les extensions',
       corps: [
-        { p: 'Anthropic décrit un déploiement standard : installeurs MSIX sous Windows et PKG sous Mac, contrôle des versions pour tester et valider à votre rythme, authentification SSO automatique sur les appareils gérés, pré-approbation des extensions. Quelle offre prendre, et ce que chacune coûte : voir notre guide des [fonctionnalités de Claude pour une PME](/ressources/guides/claude-fonctionnalites-pme).' },
+        { p: 'Anthropic décrit un déploiement standard : installeurs MSIX sous Windows et PKG sous Mac, contrôle des versions pour tester et valider à votre rythme, authentification SSO automatique sur les appareils gérés, pré-approbation des extensions. Quelle offre prendre, et ce que chacune coûte : voir les [prix de Claude pour une PME](/ressources/guides/claude-fonctionnalites-pme).' },
         { p: "Le point qui surprend est la liste d'autorisation des extensions, réservée aux propriétaires des offres Team et Enterprise. Elle est désactivée par défaut : tant que personne ne l'active, chaque utilisateur accède à tout le registre. Elle se règle dans Organization settings > Connectors, onglet Desktop." },
         { p: "Une fois active, elle supprime de force les extensions déjà installées et bloque toute nouvelle extension absente de la liste. Elle ne protège pas contre la modification locale des fichiers d'une extension. Anthropic conseille de la configurer hors des heures de travail ; une politique posée sur la machine l'emporte sur ces réglages." },
         { p: "Pour une équipe, j'active la liste, vide, avant que les postes ne s'installent, je garde Stable, et j'écris en une page quels dossiers Claude peut ouvrir et quelles extensions sont admises. Poser ces réglages sur vos postes, avec la règle d'usage qui va avec, c'est le travail de notre [intégration de Claude en entreprise](/services/integration-claude)." }] },
@@ -75,7 +75,7 @@ export default {
     { id: 'questions', h2: 'Questions fréquentes sur Claude Desktop',
       questions: [
         { q: 'Claude Desktop est-il gratuit ?', r: [
-            "L'application se télécharge et se connecte avec un compte de n'importe quelle offre, Free comprise, et le chat y est disponible partout. Claude Code et Claude Cowork dans l'application demandent une offre payante : Pro, Max, Ultra, Team ou Enterprise. Les prix sont dans notre guide des fonctionnalités de Claude pour une PME."] },
+            "L'application se télécharge et se connecte avec un compte de n'importe quelle offre, Free comprise, et le chat y est disponible partout. Claude Code et Claude Cowork dans l'application demandent une offre payante : Pro, Max, Ultra, Team ou Enterprise. Les prix sont dans notre guide des abonnements Claude."] },
         { q: 'Comment installer Claude Desktop sur Windows ou sur Mac ?', r: [
             'Téléchargez le fichier sur claude.com/download, ouvrez-le, lancez Claude depuis Applications (Mac) ou le menu Démarrer (Windows), puis connectez-vous. Il faut macOS 13 (Ventura) ou plus, ou Windows 10 ou plus. Une version Windows Arm 64 et une version Microsoft Store existent aussi.'] },
         { q: 'Claude Desktop existe-t-il sur Linux ?', r: [

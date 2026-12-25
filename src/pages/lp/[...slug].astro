@@ -1,12 +1,12 @@
 ---
 // Route · /lp/<slug> · les pages de campagne, dans le nouveau design : ni menu ni fil d'Ariane, jamais dans l'index.
-// Le contenu reste dans src/content/lp. @waimia/papier en tire la page.
+// Le contenu reste dans src/content/lp. @waimia/papier en tire la page. Ce qu'elle vend, et à quel prix : src/data/page-services.ts.
 export const prerender = true;
 
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Papier from '../../layouts/Papier.astro';
 import { pagePapier } from '../../lib/papier';
-import { buildService } from '../../lib/seo/schema-builder';
+import { serviceDe } from '../../lib/papier-montre';
 
 export async function getStaticPaths() {
   const entries = await getCollection('lp');
@@ -16,14 +16,7 @@ export async function getStaticPaths() {
 type Props = { entry: CollectionEntry<'lp'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
-const serviceLd = buildService({
-  name: d.title_fr,
-  description: d.description_fr,
-  serviceType: d.seo?.serviceType,
-  priceRange: d.seo?.priceRange,
-  priceMin: d.seo?.priceMin,
-  priceMax: d.seo?.priceMax,
-});
 const { page, jsonLd } = await pagePapier('lp', entry.id);
+const serviceLd = serviceDe(`/lp/${entry.id}`, d, page);
 ---
 <Papier title={d.title_fr} description={d.description_fr} jsonLd={[serviceLd, ...jsonLd]} noindex page={page} />

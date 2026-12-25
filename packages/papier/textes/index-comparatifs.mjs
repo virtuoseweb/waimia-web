@@ -13,8 +13,7 @@ const VERDICTS = {
   'claude-duet-vs-chatgpt-dots': ['Déléguer à un agent permanent', 'Claude Duet ou ChatGPT dots', [['equipe', 'qui y a accès, une personne ou plusieurs']], "ChatGPT dots, en équipe. Claude Duet n'est pas encore ouvert en France."],
   'lovable-vs-developpement-sur-mesure': ['Monter une application', 'Lovable ou sur mesure', [['donnees', 'celles de vrais clients, ou pas encore'], ['equipe', 'qui relit le code']], 'Lovable pour montrer. Un développeur dès que de vraies données y entrent.'],
   'chatgpt-claude-gemini-perplexity-pme': ['Ouvrir un premier assistant', 'ChatGPT, Claude, Gemini ou Perplexity', [['donnees', 'ce que le contrat en dit'], ['equipe', "l'outil où vous travaillez"]], 'Gemini avec Google Workspace, Perplexity pour chercher, sinon les deux autres.'],
-  'claude-code-vs-codex-vs-vibe': ['Équiper vos développeurs', 'Claude Code, Codex ou Mistral Vibe', [['prix', "l'abonnement déjà payé"], ['donnees', "l'endroit où part le code"]], "Celui de l'abonnement en place. Vibe si le code doit rester en Europe."],
-  'claude-code-vs-cursor': ['Écrire du code', 'Claude Code ou Cursor', [['equipe', 'relire chaque ligne, ou confier la tâche']], 'Cursor pour le travail fin, Claude Code pour déléguer. Les deux se combinent.'],
+  'claude-code-vs-codex-vs-vibe': ['Équiper vos développeurs', 'Claude Code, Codex, Cursor ou Mistral Vibe', [['prix', "l'abonnement déjà payé"], ['donnees', "l'endroit où part le code"]], "Celui de l'abonnement en place. Vibe si le code doit rester en Europe, Cursor pour relire ligne à ligne."],
   'claude-vs-chatgpt-pme': ['Équiper vos bureaux', 'Claude ou ChatGPT', [['equipe', "ce qu'elle a déjà ouvert"], ['donnees', 'vos règles sur les données']], "Celui déjà ouvert. Sinon Claude pour un logiciel à vous, ChatGPT pour l'image."],
   'crm-sur-mesure-vs-crm-du-marche': ['Faire construire son CRM', 'CRM sur mesure ou du marché', [['equipe', 'sa manière de travailler'], ['prix', 'le prix par siège']], 'Celui du marché, avec du sur mesure autour, à trois exceptions près.'],
   'formateur-ia-organisme-freelance-agence': ['Se former', 'Organisme, indépendant ou agence', [['prix', 'qui finance']], "Un organisme Qualiopi si l'OPCO paie. Sinon, une pratique prouvée par écrit."],
@@ -55,7 +54,7 @@ export default {
       points: [
         { t: 'Les prix', p: "Ils sont dans chaque comparatif, pris sur la page de l'éditeur, avec leur date. Recopiés ici, ils se périmeraient." },
         { t: 'Vos données', p: "Nous citons ce que l'éditeur s'engage à en faire. Cela pèse souvent plus que le tarif." },
-        { t: "L'autre camp", p: "Quand il convient mieux, nous l'écrivons. « Si vos équipes sont dans Google Workspace, Gemini est déjà dans la suite : je n'ajouterais pas un second contrat. »" },
+        { t: "L'autre camp", p: "Quand il convient mieux, nous l'écrivons. Pour une équipe sur Google Workspace : « Gemini y est déjà, dans l'abonnement que vous payez. »" },
       ],
       signature: 'Verdicts rendus par Simon Beros.' },
 
@@ -88,7 +87,7 @@ export default {
       etiquette: 'En attendant',
       citations: [
         { sur: 'Les agents à installer chez vous', q: '« Si personne ne peut les entretenir chaque mois, je déconseille les deux. »', ou: '[Hermes Agent ou OpenClaw](/ressources/comparatifs/hermes-agent-vs-openclaw)', conseil: 'Regardez plutôt un agent tenu par son éditeur, ou fait pour vous.' },
-        { sur: 'Les outils qui écrivent du code', q: "« Personne dans l'entreprise ne relit de code : aucun des trois. »", ou: '[Claude Code, Codex ou Mistral Vibe](/ressources/comparatifs/claude-code-vs-codex-vs-vibe)', conseil: 'Ils font gagner du temps à un développeur, ils ne le remplacent pas. Trouvez le vôtre avant de vous abonner.' },
+        { sur: 'Les outils qui écrivent du code', q: "« Personne ne relit de code chez vous : aucun des quatre. »", ou: '[Claude Code, Codex, Cursor ou Mistral Vibe](/ressources/comparatifs/claude-code-vs-codex-vs-vibe)', conseil: 'Ils font gagner du temps à un développeur, ils ne le remplacent pas. Trouvez le vôtre avant de vous abonner.' },
         { sur: 'Les CRM', q: '« Vous recevez trois demandes par mois ? Gardez votre tableur. »', ou: '[Meilleur CRM pour PME](/ressources/comparatifs/meilleurs-crm-pme)', conseil: 'Changez le jour où deux versions du fichier circulent.' },
       ] },
 
@@ -99,10 +98,10 @@ export default {
         { t: 'Sortez dix cas de la semaine passée', p: 'Les pénibles compris : une démonstration les montre rarement. Retirez les noms.' },
         { t: 'Passez-les dans les deux outils', p: "Avec les personnes qui s'en serviront. Comptez les ratés de chacun." },
       ],
-      agences: 'Vous comparez plutôt des prestataires ? Nos dix critères pour [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme) valent pour nous aussi.',
+      agences: 'Vous comparez plutôt des prestataires ? Nos dix questions pour [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme) valent pour nous aussi.',
       fin: 'Encore à égalité ? Dites les deux noms à Simon.',
       boutons: [['15 min avec Simon', 'APPEL']],
-      mention: 'Appel gratuit de 15 minutes. Vous repartez avec un nom, ou avec le test qui en donnera un.' },
+      mention: 'Appel gratuit de 15 minutes. Vous aurez un nom, ou le test qui en donnera un.' },
 
     { id: 'choisi', fond: 'pâle', 
       h2: "Une fois l'outil choisi, voici ce que nous faisons avec",

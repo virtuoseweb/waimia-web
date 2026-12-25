@@ -3,7 +3,7 @@
 // Ce que le modèle remplit seul : affiche et sa place, teinte, corps du titre, durée, date, onglets, ressource du milieu, affiches et raisons de la suite, pages voisines.
 // À DÉCIDER · titre de 72 signes : « Ce que l'aide administrateur dit, et ce qui concerne une PME en Business »
 export default {
-  page: { modele: 'actualite', route: '/blog/gemini-agent-minis-workspace-pme', title: 'Gemini agent et minis Workspace : le guide PME', ressource: 'grille-cadrage-agent-ia', theme: 'agents', publie: '2026-12-11', affiche: 'gemini-agent-porte-cle' },
+  page: { modele: 'actualite', route: '/blog/gemini-agent-minis-workspace-pme', title: 'Gemini agent et minis Workspace : le guide PME', ressource: 'grille-cadrage-agent-ia', theme: 'agents', publie: '2026-12-11', maj: '2026-12-25', affiche: 'gemini-agent-porte-cle' },
   faits: [],
   sections: [
     { id: 'heros',
@@ -12,10 +12,10 @@ export default {
     { id: 'reponse', h2: 'Gemini agent et minis : ce que Google a lancé le 9 décembre 2026',
       reponse: "Le 9 décembre 2026, Google a intégré le Gemini agent aux applications Google Workspace (Gmail, Docs, Sheets, Slides, Drive, Chat) et lancé en préversion les minis, des agents spécialisés qui travaillent soit sous l'identité d'un salarié, soit avec leur propre compte Workspace.",
       corps: [
-        { p: "Le déploiement commence par les nouveaux clients Business Standard et Business Plus ; les clients existants suivent dans les semaines qui viennent, ou plus tôt par le programme Gemini Beta. Pour une PME, la décision utile porte sur une seule chose : qui aura le droit de créer un mini d'équipe, et avec quels accès." },
+        { p: "Le déploiement commence par les nouveaux clients Business Standard et Business Plus ; les clients existants suivent dans les semaines qui viennent, ou plus tôt par le programme Gemini Beta. Pour une PME, la décision utile porte sur une seule chose : qui aura le droit de créer un mini d'équipe, et avec quels accès. Si Gemini Team est sur votre compte, elle attendra : Google n'y laisse encore créer aucun mini, seul son propre agent y travaille ([aide de Google](https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console))." },
         { p: "Je laisserais vos équipes essayer le Gemini agent sur leur propre travail, et je garderais les minis d'équipe fermés tant qu'aucun responsable n'est nommé par mini et que vos partages Drive n'ont pas été relus." },
         { p: "L'aide administrateur de Google le dit elle-même : pendant la bêta, ces agents sont fournis sans engagement de service ni support technique, et ils ne sont pas prévus pour des données sensibles." },
-        { p: "L'annonce tient dans [un billet du blog Google Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) signé Yulie Kwon Kim et Chandu Thota, complété le même jour par [Sundar Pichai](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) et par [Thomas Kurian, chez Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent). Aucune des trois ne donne de prix ; pour les nouveaux clients Workspace Business, Google Cloud écrit que l'agent est intégré aux applications, sans module complémentaire." },
+        { p: "L'annonce tient dans [un billet du blog Google Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) signé Yulie Kwon Kim et Chandu Thota, complété le même jour par [Sundar Pichai](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) et par [Thomas Kurian, chez Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent). Le prix des offres Team est sur [la page de Google Cloud](https://cloud.google.com/gemini) : 20 $ par personne et par mois à l'année en Standard, 100 $ en Premium, ou 25 et 125 $ au mois. Pour les nouveaux clients Workspace Business, Google Cloud écrit que l'agent est intégré aux applications, sans module complémentaire." },
         { p: "Google parle d'un déploiement mondial par étapes, sans liste de pays, et le point qui freine une PME française se trouve dans la résidence des données." }] },
     { id: 'aide-admin', h2: "Ce que l'aide administrateur dit, et ce qui concerne une PME en Business",
       corps: [
@@ -84,7 +84,7 @@ export default {
               [
                 'Nouveau client Business Standard ou Business Plus',
                 'Gemini agent dans les applications et en version autonome sur le web et le mobile, déploiement progressif depuis le 9 décembre',
-                "Régler la création de minis avant que l'équipe ne s'en empare."],
+                "Décider qui créera des minis. Si Gemini Team est sur le compte, vous avez le temps : la création y est encore fermée."],
               ['Nouveau client Business Starter', 'Gemini agent autonome sur le web et le mobile seulement, pas dans les applications', "Rien d'urgent."],
               [
                 'Client existant Business ou Enterprise',
@@ -92,7 +92,7 @@ export default {
                 "Activer la bêta pour un groupe pilote, jamais pour toute l'organisation."],
               [
                 'Équipe sans Workspace, sur Microsoft 365 par exemple',
-                'Deux offres nouvelles, de 1 à 200 utilisateurs : Team Standard, avec un essai gratuit de 30 jours, et [Team Premium, qui donne cinq fois le quota hebdomadaire de Team Standard](https://docs.cloud.google.com/gemini-enterprise/client/team)',
+                "Deux offres nouvelles, de 1 à 200 utilisateurs : Team Standard, 20 $ par mois à l'année, avec un essai gratuit de 30 jours, et Team Premium, 100 $, qui donne [cinq fois le quota hebdomadaire de Team Standard](https://docs.cloud.google.com/gemini-enterprise/client/team)",
                 "Comparer avec les abonnements d'IA déjà payés avant d'en ajouter un."]] } },
         { p: "Pour une PME européenne, le point dur reste la résidence des données. Pendant la bêta, les régions de données de Workspace ne s'appliquent ni aux agents ni à leurs conversations, selon [l'aide de Google](https://knowledge.workspace.google.com/p/gemini-agent-beta)." },
         { p: "L'offre Team incluse dans Workspace Business tourne dans la seule région mondiale, d'après [le centre de confidentialité de Workspace](https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub), et la documentation des offres Team annonce un traitement sans contrôle de résidence. Google promet des contrôles de résidence et de conformité supplémentaires pour les organisations réglementées début 2027." },
@@ -109,14 +109,14 @@ export default {
       corps: [
         { etapes: [
             "Repérer votre édition, votre date d'abonnement et votre console. Deux consoles coexistent, selon [l'aide de Google](https://knowledge.workspace.google.com/admin/generative-ai/gemini-enterprise/add-and-set-up-gemini-enterprise-business-edition) : la console d'administration Google et la nouvelle console Gemini (gemini.admin.google.com), qui gère l'offre Team incluse dans Workspace Business. La bêta des agents se règle dans la console d'administration Google, menu AI and agents, puis Settings, Gemini in Workspace, panneau Gemini Beta features, avec un compte super-administrateur.",
-            "Décider qui crée des minis d'équipe. Google ne précise le réglage par défaut que pour les organisations Enterprise, où [la création est désactivée](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace). Sur une édition Business, vérifiez le réglage au lieu de le supposer, et ouvrez-le à un groupe pilote de deux ou trois personnes.",
+            "Décider qui crée des minis d'équipe. Google ne précise le réglage par défaut que pour les organisations Enterprise, où [la création est désactivée](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace). Sur une édition Business sans Gemini Team, vérifiez le réglage au lieu de le supposer, et ouvrez-le à un groupe pilote de deux ou trois personnes. Avec Gemini Team, la création de minis n'est pas encore ouverte.",
             "Nommer un responsable par mini, avec une phrase de mission et la liste de ce qu'il a le droit de voir. Si la mission ne tient pas en une phrase, ce sont deux minis, ou aucun.",
             "Nettoyer les partages de l'équipe pilote : dossiers ouverts à toute l'organisation, espaces Chat aux membres périmés.",
             "Laisser les modèles tiers fermés tant que personne n'a lu leurs conditions. Google laisse l'administrateur [ajouter Claude Opus 5.5 et Claude Sonnet 5.5 d'Anthropic, puis les modèles d'OpenAI en préversion](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent) ; sur les offres Team, ces modèles partenaires [demandent d'activer une facturation à l'usage](https://docs.cloud.google.com/gemini-enterprise/client/team).",
             "Mesurer la consommation du pilote avant le 31 janvier 2027, fin des limites promotionnelles, puis seulement décider d'élargir."] },
         { p: "Si vous n'avez pas d'administrateur en interne et passez par un infogérant, demandez-lui si Gemini Beta est activé chez vous et qui peut créer des minis d'équipe, puis faites-vous remettre la liste des agents existants et de leurs responsables." },
         { p: "Côté salariés, une consigne suffit pour commencer : on essaie le Gemini agent sur son propre travail, et on ne partage à un mini que ce qu'on partagerait à un stagiaire arrivé le matin même. Notre [modèle de charte IA pour PME](/ressources/outils/charte-ia-entreprise) donne la trame pour l'écrire." },
-        { p: 'Les agents externes, eux, changent de régime le 1er février 2027 : Claude, ChatGPT ou un workflow n8n branchés sur Gmail et Drive devront passer par les serveurs MCP de Google. Notre [guide de Gemini](/ressources/guides/gemini) dit ce que cela change pour chaque montage.' }] },
+        { p: 'Les agents externes, eux, changent de régime le 1er février 2027 : Claude, ChatGPT ou un workflow n8n qui fait lire Gmail à une IA devront passer par les serveurs MCP de Google. Le guide de Gemini donne [la règle, montage par montage](/ressources/guides/gemini#agents-mcp).' }] },
     { id: 'ne-pas-activer', h2: "Ne l'activez pas si…",
       corps: [
         { puces: [
@@ -126,11 +126,11 @@ export default {
             "personne chez vous n'a le temps de tenir la liste des minis et de leurs responsables."] },
         { p: "Évitez aussi d'activer Gemini Beta pour toute l'organisation d'un coup, de laisser chaque salarié créer son mini d'équipe pour voir, ou de brancher un processus client sur une préversion sans support. Pour un agent qui tourne sur vos données avec des journaux que vous gardez, notre page [agents IA](/services/agents-ia) décrit comment nous travaillons." },
         { p: 'Pour comparer les agents toujours actifs du marché, notre comparatif [Duet, dots, Hermes ou OpenClaw pour une PME](/blog/agents-ia-toujours-actifs-pme) pose les critères.' },
-        { p: "Si vos salariés se servent déjà de Gems, Google les remplace par des compétences réutilisables : [notre guide de Gemini](/ressources/guides/gemini) donne le calendrier. Pour trier les tâches de votre équipe qui méritent un mini, l'[audit IA gratuit](/audit-ia-pme) passe vos processus en revue." }] },
+        { p: "Si vos salariés se servent déjà de Gems, Google les remplace par des compétences réutilisables : le guide de Gemini dit [quoi faire de vos Gems avant mars 2027](/ressources/guides/gemini#gems). Pour trier les tâches de votre équipe qui méritent un mini, l'[audit IA gratuit](/audit-ia-pme) passe vos processus en revue." }] },
     { id: 'suites', h2: 'À lire ensuite',
       affiches: [
-        { href: '/blog/agents-ia-toujours-actifs-pme', titre: 'Agent IA toujours actif : Duet, dots, Hermes, OpenClaw, que choisir en PME', raison: 'Agent IA open source ou propriétaire en entreprise : Claude Duet, ChatGPT dots, Hermes Agent, OpenClaw. Données, contrôle, maintenance, coût, garde-fous.' },
-        { href: '/ressources/guides/gemini', titre: 'Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace', raison: 'Gems Gemini remplacés par les compétences : dates pour Workspace, Gems personnels supprimés le 17 décembre 2026, où reconstruire, réglages admin.' },
+        { href: '/blog/agents-ia-toujours-actifs-pme', titre: 'Agent IA toujours actif : open source ou propriétaire ?', raison: "Claude Duet, ChatGPT dots, Hermes ou OpenClaw : les missions à confier, le coût par mois, et ce que l'agent ne fait jamais la nuit." },
+        { href: '/ressources/guides/gemini', titre: 'Gemini en entreprise : prix, réglages et données', raison: "Ce que coûte Gemini par personne, quatre réglages avant de l'ouvrir à l'équipe, et la règle de Google pour les agents en février 2027." },
         { href: '/blog/comptes-ia-personnels-depart-salarie', titre: "Départ d'un salarié : que faire de ses comptes d'IA personnels", raison: "ChatGPT, Claude, Mistral : ce que deviennent les conversations d'un salarié qui part, les 4 questions à poser avant son départ, ce qu'on ne peut pas exiger." }] },
     { id: 'questions', h2: 'Questions fréquentes',
       questions: [
@@ -139,7 +139,7 @@ export default {
         { q: "Quelle différence entre un mini personnel et un mini d'équipe ?", r: [
             "Le mini personnel agit sous l'identité du salarié, n'accède qu'à ce qu'il lui ouvre et ne travaille qu'avec lui. Le mini d'équipe reçoit son propre compte Workspace, une adresse e-mail, un Drive et un agenda, et démarre sans aucun accès aux données privées. L'équipe le sollicite dans Chat ou dans un commentaire Docs, comme un collègue."] },
         { q: "Le Gemini agent est-il inclus dans l'abonnement Google Workspace ?", r: [
-            "Pour les nouveaux clients Workspace Business, Google Cloud indique que l'agent est intégré aux applications sans module complémentaire. Business Starter n'a que la version autonome sur le web et le mobile. Les équipes sans Workspace peuvent passer par les nouvelles offres Team Standard et Team Premium, dont les annonces ne donnent pas le prix."] },
+            "Pour les nouveaux clients Workspace Business, Google Cloud indique que l'agent est intégré aux applications sans module complémentaire. Business Starter n'a que la version autonome sur le web et le mobile. Les équipes sans Workspace peuvent passer par les nouvelles offres Team, à 20 $ par personne et par mois à l'année en Standard et 100 $ en Premium, d'après Google Cloud."] },
         { q: 'Le Gemini agent et les minis sont-ils disponibles en France ?', r: [
             "Google annonce un déploiement mondial progressif, sans liste de pays. Le frein pour une entreprise européenne est la résidence des données : pendant la bêta, les régions de données de Workspace ne s'appliquent pas aux agents. Google annonce des contrôles de résidence supplémentaires début 2027."] },
         { q: 'Google entraîne-t-il ses modèles sur les données des minis ?', r: [
@@ -175,6 +175,10 @@ export default {
         [
           'Google Cloud Documentation, « Gemini Team Standard and Premium plans », lu le 11 décembre 2026',
           'https://docs.cloud.google.com/gemini-enterprise/client/team'],
+        ['Google Cloud, Gemini pour les entreprises (prix des offres Team), lu le 25 décembre 2026', 'https://cloud.google.com/gemini'],
+        [
+          'Google Workspace, aide administrateur, « About the Gemini Admin console » (création de minis fermée avec Gemini Team), lue le 25 décembre 2026',
+          'https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console'],
         [
           'Google Workspace, aide administrateur, « Compare Business editions », lu le 11 décembre 2026',
           'https://knowledge.workspace.google.com/admin/getting-started/editions/compare-business-editions'],
