@@ -7,6 +7,7 @@ import { remettre } from './kit-v15/compteurs.mjs';
 import { monte } from './kit-v15/moteur.mjs';
 import { ouverturePapier } from './kit-v15/scenes/papiers.mjs';
 import { PAGES } from './gen/scenes/plans15.mjs';
+import { remplacer7 } from './gen/scenes/nav7-monter.mjs';
 import * as sousService from './gen/scenes/sous-service16.mjs';
 import * as serviceAutonome from './gen/scenes/service-autonome16.mjs';
 import * as secteur from './gen/scenes/secteur16.mjs';
@@ -54,6 +55,16 @@ function corpsMain(corps) {
   const debut = tete + '</header>'.length;
   return `${corps.slice(0, debut)}<main id="main" tabindex="-1">${corps.slice(debut, pied)}</main>${corps.slice(pied)}`;
 }
+// navigation : les modèles portent encore l'en-tête et le pied de leur maquette ; le site n'en a qu'un, le menu à cinq portes.
+// remplacer7 travaille sur la page entière et s'arrête si une pièce manque ou se trouve deux fois
+const COUPE = '\n/*-coupe-*/\n';
+export const navigation = ({ titre, css, corps, script }, actif) => {
+  const [style, html, js] = remplacer7([css.join('\n'), corps, script].join(COUPE), { actif }).split(COUPE);
+  // la maquette signale dans le menu une page qu'elle attendait encore ; un visiteur n'a pas à lire cette note
+  const net = html.replace('<small>page à créer</small>', '');
+  if (/à créer/.test(net.slice(0, net.indexOf('</header>')))) throw new Error('menu : la mention « page à créer » est restée');
+  return { titre, css: [style], corps: net, script: js };
+};
 // enPage : ce que le site change à une page assemblée. Une page qui a déjà son <main> garde le sien
 export const enPage = ({ titre, css, corps, script }) => {
   const sien = /<main\b/.test(corps);
@@ -67,9 +78,11 @@ export function rend(modele, module) {
   const M = structuredClone(module);
   M.page.theme ||= CATALOGUE.get(M.page.route)?.theme || '';
   if (F.teinte) M.page.teinte ??= F.teinte;
+  // une page de campagne n'a ni menu ni pages voisines : un logo et un bouton. Il reprend celui de l'ouverture s'il tient à côté du logo sur un téléphone
+  if (F.lp) { const b = M.sections[0].boutons?.[0]?.[0] || ''; M.page.lp ??= b && b.length <= 25 ? b : F.lp; }
   S.prepare?.(M);
   const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
   S.finir?.(y.sections, { M, mod: M });
   const page = compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || ''), script: [...y.script, ...[S.script || []].flat()] });
-  return { ...enPage(page), aVoir: [...(M.aVoir || []), ...y.aVoir] };
+  return { ...enPage(navigation(page, M.page.route)), aVoir: [...(M.aVoir || []), ...y.aVoir] };
 }
