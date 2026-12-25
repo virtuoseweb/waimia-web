@@ -556,26 +556,23 @@ Les requêtes dont la page n'allait pas de soi, et pourquoi. Toutes les autres s
 
 | Page | Recherches par mois | Requêtes (mots qui manquent) |
 | --- | --- | --- |
-| `/services/seo-geo-contenu` | 7 540 | « accompagnement seo » (accompagnement) ; « consultant seo » (consultant) ; « freelance seo » (freelance) ; « consultant référencement naturel » (consultant) ; « consulting seo » (consulting) |
 | `/implantations/bordeaux` | 5 742 | « agence seo bordeaux » (seo) ; « agence ads bordeaux » (ads) ; « consultant seo bordeaux » (consultant, seo) ; « agence marketing digital bordeaux » (marketing, digital) ; « agence sea bordeaux » (sea) ; « agence marketing bordeaux » (marketing) ; « agence digital bordeaux » (digital) ; « expert seo bordeaux » (expert, seo) |
+| `/services/seo-geo-contenu` | 4 120 | « accompagnement seo » (accompagnement) ; « prestation seo » (prestation) ; « consulting seo » (consulting) |
 | `/services/redaction-seo-contenu` | 2 410 | « agence éditoriale » (editoriale) ; « agence création de contenu » (creation) ; « création de contenu web » (creation) ; « tarif rédaction web » (tarif) ; « rédacteur web seo freelance » (freelance) |
 | `/services/publicite-en-ligne` | 2 360 | « agence analytics » (analytics) ; « expert sea » (expert) ; « agence google analytics » (analytics) |
 | `/services/audit-seo-technique` | 2 195 | « audit référencement naturel » (naturel) ; « audit seo complet » (complet) ; « audit positionnement seo » (positionnement) ; « audit seo wordpress » (wordpress) |
-| `/services/consultant-ia-claude` | 1 820 | « expert ia » (expert) ; « expert intelligence artificielle » (expert) ; « consult ia » (consult) ; « consulting ia » (consulting) ; « architecte ia » (architecte) ; « conseil stratégie ia » (strategie) |
 | `/ressources/outils/modele-tableau-de-bord-pme` | 1 600 | « tableau de bord excel » (excel) |
 | `/blog/tableau-de-bord-pme-quelles-donnees-suivre` | 1 550 | « tableau de bord rh » (rh) ; « tableau de bord financier » (financier) |
 | `/` | 1 485 | « ia en entreprise » (entreprise) ; « entreprise ia » (entreprise) ; « wimea » (wimea) ; « intégrateur ia » (integrateur) ; « agence accompagnement ia » (accompagnement) ; « société ia » (societe) |
 | `/services/referencement-ia` | 1 070 | « agence gso » (gso) ; « consultant geo » (consultant) |
 | `/services/applications-internes` | 929 | « creation logiciel sur mesure » (creation) ; « création application métier » (creation) ; « logiciel de gestion sur mesure » (gestion) ; « agence web intranet » (intranet) |
+| `/services/consultant-ia-claude` | 840 | « consult ia » (consult) ; « consulting ia » (consulting) ; « architecte ia » (architecte) ; « conseil stratégie ia » (strategie) |
 | `/services/agent-support-client` | 613 | « chatbot site web » (web) ; « chatbot entreprise » (entreprise) ; « chatbot call center » (call, center) ; « chatbot helpdesk » (helpdesk) ; « chatbot support it » (it) ; « chatbot relation client » (relation) ; « consultant chatbot ia » (consultant) |
 | `/services/landing-pages-tunnels` | 600 | « landing page définition » (definition) |
-| `/blog/facture-electronique-reception-pme` | 590 | « facturation électronique calendrier » (calendrier) |
 | `/services/sur-mesure-headless` | 480 | « entreprise de développement web » (entreprise) |
-| `/ressources/guides/n8n-auto-heberge-rgpd` | 432 | « hostinger n8n » (hostinger) ; « n8n self hosted » (self, hosted) ; « n8n 3 » (3) |
 | `/services/mvp-saas` | 390 | « price lovable » (price) |
 | `/services/shopify` | 390 | « consultant seo e-commerce » (consultant) |
 | `/ressources/guides/claude-fonctionnalites-pme` | 341 | « claude price » (price) |
-| `/ressources/guides/choisir-agence-ia-pme` | 320 | « meilleure agence ia » (meilleure) |
 | `/services/webflow` | 320 | « expert webflow » (expert) ; « freelance webflow » (freelance) |
 | `/services/seo-local` | 260 | « freelance seo local » (freelance) |
 | `/secteurs/esn` | 235 | « logiciel gestion devis esn » (gestion) |
@@ -584,20 +581,15 @@ Les requêtes dont la page n'allait pas de soi, et pourquoi. Toutes les autres s
 | `/services/prospection-automatisee` | 110 | « automatisation prospection » (automatisation) ; « ia équipe commerciale » (equipe) |
 | `/services/site-internet-artisan` | 110 | « création site internet paysagiste » (paysagiste) |
 | `/secteurs/conseil` | 97 | « création site internet cabinet de conseil » (creation, site, internet) |
-| `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | 90 | « claude code vs cursor » (cursor) ; « meilleure ia pour coder » (meilleure, coder) |
 | `/ressources/outils/charte-ia-entreprise` | 90 | « charte utilisation ia » (utilisation) |
-| `/ressources/guides/claude-code-entreprise` | 70 | « mods claude code » (mods) ; « claude code mod » (mod) ; « mods claude code sécurité » (mods) |
 | `/tarifs/marketing-digital` | 70 | « tarif agence de communication digitale » (digitale) |
 | `/services/agents-ia` | 60 | « agence création agents ia » (creation) |
 | `/ressources/guides/claude-cowork` | 40 | « claude ai cowork » (ai) |
 | `/secteurs/comptabilite` | 40 | « claude finance » (finance) |
 | `/implantations/marseille` | 20 | « automatisation vocale par ia pour les entreprises marseille fr fr » (vocale) |
 | `/services/ia-marketing` | 20 | « automatisation réseaux sociaux » (automatisation) |
-| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | n.m. | « profound couvre-t-il suffisamment de plateformes d'ia comme chatgpt, perplexity, gemini et claude ? » (profound, couvre, suffisamment, plateformes) |
-| `/ressources/guides/aides-financement-projet-ia` | n.m. | « impulsion ia 2027 » (impulsion) |
+| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | n.m. | « profound couvre-t-il suffisamment de plateformes d'ia comme chatgpt, perplexity, gemini et claude ? » (profound, suffisamment, plateformes) |
 | `/ressources/guides/automatisation-factures-fournisseurs-pme` | n.m. | « quelle solution utiliser pour automatiser le traitement des factures fournisseurs dans une eti de 500 personnes ? » (utiliser) |
-| `/ressources/guides/chatgpt-business` | n.m. | « actions personnalisées gpt plugin » (actions, personnalisees) ; « migrer compte chatgpt personnel vers business » (migrer) |
-| `/ressources/guides/gemini` | n.m. | « google workspace agents ia mcp » (mcp) |
 | `/ressources/guides/openclaw` | n.m. | « openclaw 2.0 migration » (migration) |
 | `/secteurs/e-commerce` | n.m. | « ia e-commerçant » (ecommercant) |
 | `/services/integration-hermes-agent` | n.m. | « agence hermes agent » (agence) |
@@ -671,11 +663,11 @@ Au sens large (2.1, règle 3), 22 besoins gardent plusieurs pages parce que l'in
 | agence d'agents IA | `/services/agents-ia` : « agence agent ia », title « conception, mise en production » ; `/secteurs/conseil` : « agent ia cabinet de conseil », title « IA pour cabinet de conseil » | « cabinet de conseil » y est le métier du lecteur, pas le prestataire cherché |
 | automatisation IA | `/ressources/guides/taches-a-automatiser-pme` : « automatisation ia », title « par où commencer » ; `/services/systemes-operationnels-ia` : « automatisation ia entreprise », title « Agence automatisation IA » | choisir ses premières tâches, ou faire faire par une agence |
 | exemple de tableau de bord | `/ressources/outils/modele-tableau-de-bord-pme` : « modèle de tableau de bord », title « Modèle de tableau de bord PME » ; `/blog/tableau-de-bord-pme-quelles-donnees-suivre` : « exemple de tableau de bord », title « Exemple de tableau de bord de PME » | un fichier à télécharger, ou les chiffres à y mettre |
-| Claude | `/services/integration-claude` : « claude entreprise », title « agence Claude pour PME » ; `/ressources/guides/claude-pme` : « claude pme », title « guide, coût et plan sur 90 jours » ; `/ressources/guides/claude-ia` : « claude ia », title « le guide complet pour bien l'utiliser » | le faire installer par une agence, le déployer soi-même, ou apprendre à s'en servir |
+| Claude | `/services/integration-claude` : « claude entreprise », title « agence Claude pour PME » ; `/ressources/guides/claude-pme` : « claude pme », title « guide, coût et plan sur 90 jours » ; `/ressources/guides/claude-ia` : « claude ia », title « Claude IA » | le faire installer par une agence, le déployer soi-même, ou apprendre à s'en servir |
 | comptabilité | `/ressources/guides/automatisation-comptable` : « ia comptabilité », title « quoi déléguer, dans quel ordre » ; `/secteurs/comptabilite` : « ia comptable », title « IA pour expert-comptable » | la comptabilité d'une PME, ou le travail d'un cabinet |
 | audit ou diagnostic IA | `/audit-ia-pme` : « audit ia », title « 45 min, vos tâches classées » ; `/ressources/diagnostics/maturite-ia` : « diagnostic ia », title « votre maturité IA en 10 questions » | un rendez-vous avec Waimia, ou un questionnaire à remplir seul |
 | audit de visibilité dans les IA | `/services/referencement-ia` : « audit geo ia », title « être cité par ChatGPT » ; `/ressources/guides/audit-geo-pme` : « audit geo », title « les contrôles à faire avant d'en payer un » ; `/ressources/outils/grille-audit-visibilite-ia-geo` : « audit visibilité ia », title « grille GEO » | le commander, apprendre à le faire, ou prendre la grille à remplir |
-| CRM | `/services/crm-scoring-routing` : « crm ia », title « Intégrateur CRM pour PME » ; `/ressources/comparatifs/meilleurs-crm-pme` : « crm pme », title « lequel choisir, prix et limites » | le faire brancher, ou le choisir |
+| CRM | `/services/crm-scoring-routing` : « crm ia », title « Intégrateur CRM PME » ; `/ressources/comparatifs/meilleurs-crm-pme` : « crm pme », title « lequel choisir, prix et limites » | le faire brancher, ou le choisir |
 | agence web | `/services/sur-mesure-headless` : « agence développement web », title « site codé, rapide, à vous » ; `/secteurs/conseil` : « création site internet cabinet de conseil », title « IA pour cabinet de conseil » | le site d'un métier est une partie de la page du métier, sauf pour l'artisan, l'avocat et l'expert-comptable, qui ont leur page (1.4) |
 | développement de site | `/services/sur-mesure-headless` : « développement site web », H1 « code documenté, remis et transférable » ; `/services/site-web-ia` : « création site internet pme », title « Création de site internet pour PME » | un site codé de bout en bout, ou un site de PME, quelle que soit la technique |
 | formation IA | `/formations/ia-entreprise` : « formation ia entreprise », title « Formation IA en entreprise » ; `/formations` : « formation ia », H1 « choisissez le programme » | une session pour son entreprise, ou la liste des programmes |
@@ -685,7 +677,7 @@ Au sens large (2.1, règle 3), 22 besoins gardent plusieurs pages parce que l'in
 | offre Claude Team | `/ressources/guides/claude-fonctionnalites-pme` : « claude team », title « Prix de Claude » ; `/blog/claude-pro-vs-team` : « claude teams plan », title « quel plan choisir » | le hub des prix porte l'offre ; le billet compare deux abonnements |
 | service client | `/services/agent-support-client` : « chatbot service client », title « Chatbot service client » ; `/cas-usages/support-sav` : « service client ia », H1 « automatisation du service client » | commander un chatbot, ou choisir ce qu'on automatise d'abord |
 | AI Act | `/conformite-ia` : « conformité ai act », title « ce qu'une PME doit écrire » ; `/blog/ai-act-pme-utilisatrice-ia` : « ai act pme », title « vos obligations avec ChatGPT ou Claude » | la page qui mène à l'audit, ou ce que la loi demande à une PME qui utilise l'IA |
-| application mobile ou logiciel | `/services/application-mobile` : « développement application mobile », title « Développement d'application mobile » ; `/services/applications-internes` : « application métier sur mesure », title « Logiciel métier sur mesure pour PME » | saisir hors ligne sur un téléphone, ou un outil pour l'équipe dans le navigateur |
+| application mobile ou logiciel | `/services/application-mobile` : « développement application mobile », title « Développement d'application mobile » ; `/services/applications-internes` : « application métier sur mesure », title « Logiciel et application métier sur mesure » | saisir hors ligne sur un téléphone, ou un outil pour l'équipe dans le navigateur |
 
 ### 2.6 Pages protégées (26)
 
@@ -720,7 +712,7 @@ La définition est en section 0. La table garde la base W50, sur laquelle la lis
 | `/services/integration-mistral-ai` | « agence intégration mistral ai » | « agence intégration mistral ai » | 7,3 |
 | `/services/systemes-operationnels-ia` | « agence automatisation ia » | « standardiser les opérations » (sur `/cas-usages/standardiser-processus`, redirigée) | 9,1 |
 
-**Ce qui a changé le 25/12/2026.** Sur ces pages, `/formations` a un title et un H1 neufs ; `/services/automatisation-n8n`, `/services/integration-mistral-ai` et `/services/systemes-operationnels-ia` ont une description neuve. Leur base de comparaison est le relevé W52. Les autres ont gardé title, description et H1. Le texte a pu changer partout.
+**Ce qui a changé le 25/12/2026.** Sur ces pages, `/formations` a un title et un H1 neufs ; `/ressources/guides/claude-cowork`, `/services/automatisation-n8n` et `/services/integration-mistral-ai` ont une description neuve ; `/services/systemes-operationnels-ia` a un title et une description neufs. Leur base de comparaison est le relevé W52. Les autres ont gardé title, description et H1. Le texte a pu changer partout.
 
 Couples du top 10 qui ne vont pas à leur page (tous les autres sont, dans `keywords.json`, sur leur page ou sur l'héritière de l'adresse redirigée) :
 
@@ -785,7 +777,7 @@ Base W52 : tranche 1 à 3 : 17 pages, médiane 0 %, 0 page sous la médiane hors
 | `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` | 89 | 0 | P4 | title et description réécrits pour le clic sur « cloud souverain français », les trois hébergeurs comparés dans la description ; relevé GSC à J+28 |
 | `/ressources/comparatifs/mistral-vs-claude-pme` | 69 | 0 | P3 | title réécrit pour le clic sur « mistral vs claude » ; description refaite le 25/12/2026 ; relevé GSC à J+28 |
 
-### 2.9 Requête principale, title et H1 (32 pages)
+### 2.9 Requête principale, title et H1 (29 pages)
 
 Pages servies dont un mot de la requête principale manque au title, au H1 ou aux deux (minuscules, sans accent, pluriel admis). Une page gelée attend le relevé du 22/01/2027 ; les autres se corrigent à leur prochaine reprise, après lecture de la page de résultats (2.1, règle 6). Si le mot ne se dit pas naturellement, c'est la requête principale qui change.
 
@@ -795,17 +787,15 @@ Pages servies dont un mot de la requête principale manque au title, au H1 ou au
 | `/services/integration-hermes-agent` | « agence hermes agent » | « agence » | « agence » | à sa reprise | « Hermes Agent » y est ; reste à dire qu'une agence l'installe |
 | `/services/integration-openclaw` | « agence openclaw » | « agence » | « agence » | à sa reprise | « OpenClaw » y est ; reste à dire qu'une agence l'installe |
 | `/services/redaction-seo-contenu` | « agence content marketing » | « content », « marketing » | « content », « marketing » | à sa reprise | la page vend de la rédaction SEO ; « content marketing » a sa partie dans le texte, le title garde le mot français |
+| `/services/consultant-ia-claude` | « conseil ia » | - | « conseil » | à sa reprise | - |
 | `/secteurs/conseil` | « agent ia cabinet de conseil » | - | « agent » | à sa reprise | - |
 | `/secteurs/esn` | « agent ia esn » | - | « agent » | à sa reprise | - |
 | `/secteurs/formation` | « agent ia organisme de formation » | - | « agent » | à sa reprise | - |
 | `/secteurs/services-b2b` | « agent ia services b2b » | - | « agent » | à sa reprise | - |
-| `/ressources/guides/aides-financement-projet-ia` | « subvention ia » | « subvention » | « subvention » | à sa reprise | « financement » et « aides » disent la même chose que « subvention » |
 | `/ressources/guides/chatbot-transparence-article-50` | « chatbot et ai act » | « chatbot » | - | à sa reprise | - |
 | `/ressources/guides/chatgpt` | « fonctionnement de chatgpt » | « fonctionnement » | « fonctionnement » | à sa reprise | « c'est quoi » et « guide complet » répondent à la même question, dans d'autres mots |
-| `/ressources/guides/choisir-agence-ia-pme` | « meilleure agence ia » | « meilleure » | « meilleure » | à sa reprise | le guide compare huit agences selon dix critères, sans dire laquelle est la meilleure (A-D44) |
 | `/ressources/guides/claude-code-entreprise` | « claude code prix » | - | « prix » | à sa reprise | - |
 | `/ressources/guides/mesurer-visibilite-ia-chatgpt` | « surveiller visibilité ia chatgpt » | « surveiller » | - | à sa reprise | - |
-| `/ressources/guides/n8n-auto-heberge-rgpd` | « installer n8n » | « installer » | « installer » | à sa reprise | le guide dit « auto-hébergé » ; « installer » entre au title avec la partie sur Docker |
 | `/ressources/guides/prompt-engineering-pme` | « comment faire un bon prompt ia » | « comment », « faire », « bon », « ia » | - | à sa reprise | - |
 | `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | « quelle ia choisir en 2026 » | « choisir », « 2026 » | - | après le 22/01/2027 | title prêt en 6.5 |
 | `/ressources/outils/grille-audit-site-internet` | « audit de site web » | « web » | « web » | après le 22/01/2027 | title prêt en 6.5 |
@@ -816,7 +806,6 @@ Pages servies dont un mot de la requête principale manque au title, au H1 ou au
 | `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` | « cloud souverain français » | « francais » | - | à sa reprise | - |
 | `/blog/cnil-email-professionnel-devine-prospection` | « reconstitution adresse email professionnelle cnil » | « reconstitution », « adresse », « professionnelle » | « reconstitution » | à sa reprise | - |
 | `/blog/expertise-cse-projet-ia` | « expertise cse nouvelles technologies ia » | « nouvelles », « technologies » | « nouvelles », « technologies » | après le 22/01/2027 | « projet d'IA » dit « nouvelles technologies », le mot du Code du travail |
-| `/blog/facture-electronique-reception-pme` | « plateforme agréée facturation électronique » | « plateforme », « agreee », « facturation » | « plateforme », « agreee », « facturation » | à sa reprise | le billet répond d'abord à la réception ; la plateforme agréée a sa partie dans le texte |
 | `/blog/questionnaire-securite-ia` | « questionnaire de sécurité fournisseur ia » | « fournisseur » | « fournisseur » | à sa reprise | title prêt, page protégée : « Questionnaire de sécurité fournisseur : répondre avec l'IA » ; relevé avant et à J+28 |
 | `/blog/questions-editeur-logiciel-fonction-ia` | « questions fournisseur ia saas » | « fournisseur » | - | à sa reprise | - |
 | `/blog/registre-maitrise-ia-article-4` | « registre maîtrise ia article 4 » | « maitrise » | - | à sa reprise | - |
@@ -1639,6 +1628,7 @@ L'index passe de 367 à 264 pages. `src/data/depublished.ts` dit où va chaque p
 **Attend le relevé du 22/01/2027**
 
 - Le title, la description et le H1 des 26 pages gelées. Elles font tous les clics du site (64 en 28 jours au relevé W52). Leur dessin et leur texte viennent de changer : un title changé en même temps empêcherait de dire ce qui a fait monter ou baisser une page. Neuf titles et quatre descriptions sont prêts en 6.5, sur dix pages.
+  Exception : la description de `/ressources/guides/claude-skills` a été corrigée le 25/12 au soir, parce qu'un prix ou un nombre y était faux ; leur relevé se lit avec cette réserve.
 - Le jugement du nouveau design, sur les pages dont le texte n'a pas bougé.
 - Le jugement des pages réécrites que Google aura lues. Les autres attendent 28 jours après leur lecture (6.1).
 
@@ -1718,7 +1708,7 @@ Première colonne : libellé exact de `31-recos-ahrefs-semrush.md` (contrôle R)
 | A01 / A08 K.3.2 « agent ia gratuit » | faite | `/blog/agent-ia-gratuit`, `/ressources/guides/agent-ia-definition` | requête au billet ; le guide de définition y renvoie : « Un agent IA gratuit suffit pour comprendre » |
 | A01 « chatbot interne entreprise » | faite | `/services/base-de-connaissance-ia` | title et H1 servis : « Chatbot interne d'entreprise » |
 | A03 « n8n templates » | faite | `/ressources/templates-n8n` | title et H1 servis : « Templates n8n » |
-| A01 « hostinger n8n » (K.3.2) | P3 | `/ressources/guides/n8n-auto-heberge-rgpd` | section hébergeurs, Hostinger nommé (2.2) |
+| A01 « hostinger n8n » (K.3.2) | faite | `/ressources/guides/n8n-auto-heberge-rgpd` | partie servie : « Hostinger et n8n » |
 | I.1 « claude teams plan » (position 38) | faite | `/blog/claude-pro-vs-team` | title servi : « Claude Pro vs Team : différences, prix, quel plan choisir » |
 | I.5 / S30 title et H1 « Claude gratuit en français » | faite | `/ressources/guides/claude-gratuit` | section servie : « Claude gratuit est-il disponible en France et en français » |
 | I.5 / S30 page prix « pricing claude » | P3 | `/ressources/guides/claude-fonctionnalites-pme` | page gelée : title proposé en 6.5, qui s'ouvre sur « Claude prix » |
@@ -1738,7 +1728,7 @@ Elles sont vingt (« à vérifier », `31-recos-ahrefs-semrush.md:20`). Chacune 
 | Recommandation (31-) | Statut | Lot | Action, preuve ou raison |
 | --- | --- | --- | --- |
 | P05 « formation ia dirigeant » | faite | - | `/formations/ia-entreprise` : « Une formation IA pour un dirigeant sert à décider » |
-| A01 « meilleure agence ia » | à faire | P3 | « meilleure agence ia » à écrire sur `/ressources/guides/choisir-agence-ia-pme` (2.9) |
+| A01 « meilleure agence ia » | faite | - | title et H1 de `/ressources/guides/choisir-agence-ia-pme` : « Meilleure agence IA » |
 | A01 « automatisation des processus rh » | faite | - | title et H1 de `/cas-usages/rh` : « Automatisation des processus RH » |
 | A01 / P05 « agent ia comptable » | faite | - | la requête est à `/secteurs/comptabilite` dans `keywords.json`, qui l'écrit : « agent IA comptable » |
 | I.1 « agence n8n » | faite | - | title et H1 de `/services/automatisation-n8n` : « Agence d'automatisation n8n pour PME » |
@@ -1751,7 +1741,7 @@ Elles sont vingt (« à vérifier », `31-recos-ahrefs-semrush.md:20`). Chacune 
 | K.3.1 n8n : « cloud privé », « Make ou Zapier », « données sensibles » (OPSC) | à faire | P1 | « cloud privé » et « données sensibles » manquent au texte de `/services/automatisation-n8n` |
 | K.3.1 FAQ par grappe (ia entreprise, chatbot, chatgpt entreprise) | à faire | P3 | questions de longue traîne en H2 ou en FAQ des guides piliers (recette de page, 6.1) |
 | K.3.2 « formation n8n » (800, KD 2) et « formation agent ia » (400, KD 2) | faite | - | `/formations/n8n` : « Formation n8n » ; `/formations/agents-ia` : « Formation agents IA » |
-| K.3.2 « meilleure agence ia » (400, KD 0) | à faire | P3 | même action que la ligne A01 « meilleure agence ia » |
+| K.3.2 « meilleure agence ia » (400, KD 0) | faite | - | même preuve : title et H1 de `/ressources/guides/choisir-agence-ia-pme`, « Meilleure agence IA » |
 | K.10 Semrush SEO Writing Assistant | écartée | - | Semrush non fourni (Q38) : l'outil n'est pas accessible |
 | P04 §4.4 31 erreurs 5xx (Ahrefs) | à faire | L16 | moniteur quotidien de `/api/healthcheck` |
 | P04 §26.3 5 articles « contenu à optimiser » pour les IA (AI Search, Semrush) | à faire | P4 | réponse courte en tête de section et FAQ sur les cinq pages nommées en P4 (6.2) |
@@ -1818,7 +1808,7 @@ Demande de Simon du 14/12/2026 : « livrer un article dans chaque sillo/cluster 
 - **Silo** : clé de `SILOS` (`src/data/taxonomies.ts`), champ `category` du JSON. **Lead magnet** : la ressource propre du silo, `SILOS[silo].leadMagnet`.
 - Un fait, un chiffre ou un prix qui ne figure dans aucune source relue le jour de la rédaction ne s'écrit pas (`docs/seo/ROUTINE.md`, 5.3).
 
-### 8.2 Sujets ouverts et la page qui les prend (9)
+### 8.2 Sujets ouverts et la page qui les prend (8)
 
 Les idées du calendrier éditorial, sans date. Celles qui en ont une sont en 6.1. Le 25/12/2026, cinq sujets que les pages couvrent déjà ont été fermés (métier juridique, cours d'Anthropic, avatar vidéo, mention des textes écrits avec l'IA, entretien professionnel). « aucune » : pas de page, et rien à écrire tant qu'aucune demande n'est mesurée.
 
@@ -1830,7 +1820,6 @@ Les idées du calendrier éditorial, sans date. Celles qui en ont une sont en 6.
 | `idee-claude-connecteur-microsoft-365-ecriture` | `/ressources/guides/mcp-claude` | Une partie sur le connecteur Microsoft 365 : lire, écrire, demander à chaque fois. |
 | `idee-claude-quick-write-dictee` | `/ressources/guides/claude-desktop` | Une question courte sur Quick Write. |
 | `idee-exporter-conversations-chatgpt-business` | `/ressources/guides/chatgpt-business` | Une question : qui peut exporter, quoi, et ce qui manque. |
-| `idee-pret-boost-ia-bpifrance` | `/ressources/guides/aides-financement-projet-ia` | Une ligne du tableau des aides, relue à la source. |
 | `idee-claude-3d-builds-industrie` | aucune | Claude 3D Builds : ce que l'outil fait pour un atelier ou un bureau d'études de PME |
 | `idee-page-securite-publique-pme` | aucune | Page sécurité publique d'une PME : ce qu'on peut y mettre pour recevoir moins de questionnaires |
 
@@ -1867,15 +1856,14 @@ Contenus = guides, comparatifs et articles servis dont `category` vaut le silo. 
 
 Gardes de la CI : `check-silos`, `check-tunnels`, `check-lead-magnet-silo`, et la suite « Test · lettre et outils gratuits », qui joue les formulaires, leurs routes et les e-mails, pannes comprises. Aucune ne contrôle que la ressource soit annoncée dans le texte : la routine le relit.
 
-### 8.5 Questions sans réponse, par silo (47)
+### 8.5 Questions sans réponse, par silo (43)
 
-Questions cherchées dans Google (exports Ahrefs et Semrush du 23/11 au 2/12/2026, hors du dépôt) dont aucun titre de la page ne porte encore les mots. Sur les 90 relevées avant le 25/12/2026, 43 ont leur réponse. Chacune se répond sur la page nommée, sous un titre à elle, par 40 à 60 mots qui se suffisent ; aucune page n'est créée pour elles. Une question que la page traite déjà sous d'autres mots se saute.
+Questions cherchées dans Google (exports Ahrefs et Semrush du 23/11 au 2/12/2026, hors du dépôt) dont aucun titre de la page ne porte encore les mots. Sur les 90 relevées avant le 25/12/2026, 47 ont leur réponse. Chacune se répond sur la page nommée, sous un titre à elle, par 40 à 60 mots qui se suffisent ; aucune page n'est créée pour elles. Une question que la page traite déjà sous d'autres mots se saute.
 
 | Silo | Page qui répond | Questions |
 | --- | --- | --- |
-| commercial | `/blog/facture-electronique-reception-pme` | « annuaire facturation électronique » ; « plateforme de facturation électronique gratuite » ; « format facture électronique » ; « e reporting facturation électronique » |
+| commercial | `/blog/facture-electronique-reception-pme` | « plateforme de facturation électronique gratuite » ; « e reporting facturation électronique » |
 | claude | `/ressources/guides/gemini` | « notebook llm » |
-| claude | `/ressources/guides/claude-fonctionnalites-pme` | « connecter claude a adobe » |
 | claude | `/ressources/comparatifs/claude-platform-vs-openai-platform` | « chatgpt api key » |
 | claude | `/ressources/guides/claude-ia` | « claude ai avis » |
 | donnees | `/blog/tableau-de-bord-pme-quelles-donnees-suivre` | « tableau de bord commercial » ; « tableau de bord rh » |
@@ -1886,7 +1874,6 @@ Questions cherchées dans Google (exports Ahrefs et Semrush du 23/11 au 2/12/202
 | web | `/services/landing-pages-tunnels` | « landing page définition » |
 | web | `/services/sur-mesure-headless` | « cms def » |
 | automatisation | `/secteurs/juridique` | « automatisation des documents juridiques » |
-| automatisation | `/blog/facture-electronique-reception-pme` | « opérateur de dématérialisation » |
 | automatisation | `/ressources/guides/taches-a-automatiser-pme` | « automatisation des achats » |
 | automatisation | `/ressources/guides/automatisation-comptable` | « automatisation note de frais » |
 | automatisation | `/services/sequences-de-suivi` | « automatisation sms » |
@@ -3969,7 +3956,7 @@ EMPREINTES = {"/": "c17f5a85", "/blog/agents-ia-toujours-actifs-pme": "a60a8cbb"
               "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme": "20157949", "/ressources/comparatifs/claude-duet-vs-chatgpt-dots": "8f308851", "/ressources/comparatifs/claude-vs-chatgpt-pme": "68fb8c51",
               "/ressources/guides/automatisation-factures-fournisseurs-pme": "462d8b09", "/ressources/guides/chatgpt-dots": "1e08a486", "/ressources/guides/claude-fonctionnalites-pme": "49b1c3be",
               "/ressources/guides/claude-for-small-business": "c0038ba8", "/ressources/guides/claude-in-chrome-entreprise": "5f35e56a", "/ressources/guides/claude-pme": "ffa682ee",
-              "/ressources/guides/claude-skills": "4f903dcd", "/ressources/outils/grille-audit-site-internet": "20d46356", "/secteurs/industrie-logistique": "fc1b0edf",
+              "/ressources/guides/claude-skills": "d3771e77", "/ressources/outils/grille-audit-site-internet": "20d46356", "/secteurs/industrie-logistique": "fc1b0edf",
               "/services/agents-ia": "7cb24c34", "/services/integration-claude": "d065d6d0"}
 def GEL(doc, src=None):
     # pages gelées jusqu'au relevé du 22/01/2027 (section 0) : la liste écrite en 6.5 est celle que GSC désigne ; le title servi est encore celui qui y est écrit ; un title proposé
