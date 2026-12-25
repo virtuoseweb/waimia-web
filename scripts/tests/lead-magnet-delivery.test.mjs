@@ -13,11 +13,12 @@ import assert from 'node:assert/strict';
 import http from 'node:http';
 import { createRequire, registerHooks } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { dirname, join, resolve } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync, readdirSync, realpathSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { PDFDocument } from 'pdf-lib';
-import { DIAG } from './fixtures/lead-tools.mjs';
+import { DIAG, ROI } from './fixtures/lead-tools.mjs';
+import { lirePdf, lireZip, pageServie } from './_pdf.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -367,11 +368,11 @@ test('endpoint contact : un e-mail suffit, et la tâche choisie suit la demande'
   const [alerte, accuse] = await lire({ company: 'Atelier Test', name: '', phone: '', brief: '', tache: 'Relancer les devis' });
   assert.ok(alerte.html.includes('Atelier Test') && alerte.html.includes('Point de départ choisi') && alerte.html.includes('Relancer les devis'));
   assert.ok(!alerte.html.includes('Téléphone') && !alerte.html.includes('undefined'), 'aucune ligne vide dans l’alerte');
-  assert.ok(accuse.html.includes('Votre point de départ') && accuse.html.includes('Votre demande est bien arrivée'));
+  assert.ok(accuse.html.includes('Votre point de départ') && accuse.html.includes('Votre demande est arrivée'));
   assert.ok(!accuse.html.includes('Votre message') && !/undefined|«  »/.test(accuse.html), 'pas de citation vide');
-  // Sans tâche ni message, l'accusé tient encore debout.
+  // Sans tâche ni message, l'accusé tient encore debout, et demande de quoi il s'agit.
   const [, nu] = await lire({});
-  assert.ok(nu.html.includes("C'est reçu.") && !/undefined|point de départ|Votre message/.test(nu.html));
+  assert.ok(/En une ligne, de quoi s.agit-il\s\?/.test(nu.text) && !/undefined|point de départ|Votre message/.test(nu.html), nu.text);
 });
 
 test('endpoint lead-magnet (route Astro) : honeypot et slug inconnu', async () => {
@@ -755,6 +756,10 @@ const sectionsDeRessource = () => {
 };
 /** Tous les textes d'un objet de contenu. */
 const chaines = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(chaines) : []);
+/** Ce que les trois outils à remplir en ligne écrivent autour de leur contenu, avec les données du site qu'ils lisent. */
+const { default: EN_LIGNE } = await import('../../packages/papier/textes/outils-en-ligne.mjs');
+const DONNEES = { LEAD_CAPTURE_COPY, ...(await import(srcUrl('data/charte-ia-pme.ts'))), ...(await import(srcUrl('data/checklist-90-jours-claude.ts'))) };
+const enLigne = (slug) => EN_LIGNE[slug](DONNEES);
 
 test('mention légale du formulaire : elle annonce le nombre d’e-mails réellement envoyés, relance active ou non', async () => {
   const inactif = {
@@ -792,12 +797,13 @@ test('mention légale du formulaire : elle annonce le nombre d’e-mails réelle
     }
   }
   delete process.env.RELANCE_SECRET;
-  // Câblage : les deux gabarits de mention passent par la fonction, les deux pages d'outil par afterSubmitLead().
+  // Câblage : les deux gabarits de mention passent par la fonction. Les pages d'outil renvoient à la phrase écrite sous leur
+  // formulaire, que packages/papier/formulaires.mjs choisit selon la relance (scripts/tests/papier-formulaires.test.mjs).
   const src = (p) => readFileSync(join(ROOT, 'src', p), 'utf8');
   const lc = src('components/ui/organisms/conversion/LeadCapture.astro');
   assert.ok(lc.includes("{leadLegalMention('fr', 'short')} Responsable") && lc.includes("{leadLegalMention('fr', 'long')} Responsable"));
   for (const page of ['charte-ia-entreprise', 'grille-taches-a-automatiser']) {
-    assert.ok(src(`pages/ressources/outils/${page}.astro`).includes('<p>" + afterSubmitLead() + " '), page);
+    assert.match(chaines(json(`src/content/outils/${page}.json`)).join(' '), /Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser\./, page);
   }
 });
 
@@ -830,11 +836,13 @@ test('garde : aucun texte fixe lié à une ressource ne compte les e-mails (il i
   const fiches = Object.keys(LEAD_MAGNETS).map((s) => `src/content/outils/${s}.json`).filter((p) => existsSync(join(ROOT, p)));
   assert.ok(donnees.length >= 8 && fiches.length >= 10, `découverte des ressources cassée : ${donnees.length} données, ${fiches.length} fiches`);
   for (const p of [...fiches, 'src/content/outils/score-maturite-ia.json', 'src/content/diagnostics/maturite-ia.json', 'src/content/legal/bienvenue-livre-blanc.json']) ajouter(p, json(p));
+  assert.equal(Object.keys(EN_LIGNE).length, 3, 'découverte des outils à remplir cassée');
+  for (const slug of Object.keys(EN_LIGNE)) ajouter(`packages/papier/textes/outils-en-ligne.mjs, ${slug}`, enLigne(slug));
 
   // 3. Gabarits et pages qui posent le formulaire, lus en texte.
   const poseurs = readdirSync(join(ROOT, 'src'), { recursive: true }).filter((f) => f.endsWith('.astro')).map((f) => [`src/${f}`, readFileSync(join(ROOT, 'src', f), 'utf8')])
     .filter(([, t]) => /LeadCapture|LeadMagnetLanding|lead_magnet|\/api\/lead-magnet/.test(t));
-  for (const attendu of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'components/templates/LeadMagnetLanding', 'pages/ressources/outils/charte-ia-entreprise', 'pages/ressources/outils/grille-taches-a-automatiser']) {
+  for (const attendu of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'components/templates/LeadMagnetLanding']) {
     assert.ok(poseurs.some(([f]) => f === `src/${attendu}.astro`), `découverte des gabarits cassée : ${attendu}`);
   }
   lu.push(...poseurs);
@@ -1122,8 +1130,9 @@ test('charte : le PDF n’est jamais dit prêt à signer ; la page et l’e-mail
     JSON.parse(readFileSync(join(ROOT, 'src/content', f), 'utf8'), (_, o) => (o?.href === LEAD_MAGNETS[ressource].path && lu.push([`src/content/${f}`, o]), o));
   }
   assert.ok(sections >= 10 && lu.length >= sections + 6, `découverte cassée : ${sections} sections, ${lu.length} textes`);
-  const page = readFileSync(join(ROOT, `src/pages${LEAD_MAGNETS[ressource].path}.astro`), 'utf8');
-  lu.push([`src/pages${LEAD_MAGNETS[ressource].path}.astro`, page]);
+  // La page du modèle : son contenu, et ce qu'elle écrit autour. Seules comptent ici les phrases sur le fichier envoyé.
+  const textes = chaines([json(`src/content/outils/${ressource}.json`), enLigne(ressource)]), page = textes.join('\n');
+  lu.push(['page du modèle', textes.filter((t) => /PDF|e-mail/i.test(t))]);
   assert.deepEqual(lu.flatMap(([source, o]) => chaines(o).filter(vierge).map((t) => `${source} : ${t}`)), []);
 
   // 2. La bande telle qu'elle est servie (formulaire et mention légale compris), puis l'e-mail de la vraie route.
@@ -1148,4 +1157,129 @@ test('charte : le PDF n’est jamais dit prêt à signer ; la page et l’e-mail
   reset();
   await processLeadMagnet(good, deps);
   assert.doesNotMatch(auVisiteur()[0].body.html, /Word/);
+});
+
+// ───── Les documents et les e-mails, tels qu'ils partent ─────
+const { SLUGS, SOURCES, LIVRES, code, fichierPdf, texteDe } = await import('../../packages/papier/pdf/envois.mjs');
+const { resout } = await import('../../packages/papier/pdf/faits.mjs');
+const { default: cartographie } = await import('../../packages/papier/pdf/textes/exemple-cartographie-audit.mjs');
+const REFAIRE = 'relancer node scripts/gen-lead-pdf.mjs';
+/** Une chaîne sans espaces, tirets de coupe ni guillemets : la mise en page les déplace. */
+const brut = (t) => t.replace(/[\s\u00ad\u2011-]+/g, '').replace(/[’‘]/g, "'").replace(/[«»“”"]/g, '').toLowerCase();
+/** Textes d'un document, avec leur place. Ce qui ne s'imprime pas reste dehors : repères, genres de champs, e-mail d'envoi. */
+const HORS_PAGE = new Set(['slug', 'silo', 'modele', 'id', 'type', 'ligne', 'outils', 'duree', 'email']);
+const imprimes = (v, place = '') => (typeof v === 'string' ? [[place, v]] : v && typeof v === 'object' ? Object.entries(v).flatMap(([k, x]) => (HORS_PAGE.has(k) ? [] : imprimes(x, `${place}.${k}`))) : []);
+
+test('documents : chaque phrase et chaque adresse du texte est dans le PDF livré ; polices, champs, liens, poids', { timeout: 120_000 }, async () => {
+  const documents = [['exemple-cartographie-audit', 'exemple-cartographie-audit.pdf', resout(cartographie), []]];
+  for (const slug of SLUGS) documents.push([slug, fichierPdf(slug), await texteDe(slug), [3, 4]]);
+  assert.deepEqual(SLUGS, Object.keys(LEAD_MAGNETS).filter((s) => LEAD_MAGNETS[s].attachments).sort(), 'un texte par ressource envoyée en pièce jointe');
+  for (const [slug, fichier, texte, fiche] of documents) {
+    const octets = readFileSync(join(LIVRES, fichier));
+    const { pages, polices, signets, langue } = await lirePdf(octets);
+    assert.ok(octets.length < 1.5 * 1024 * 1024, `${fichier} : ${octets.length} octets`);
+    assert.match(langue, /^fr/, fichier);
+    assert.ok(signets.length >= 4, `${fichier} : ${signets.length} signets`);
+    assert.ok(polices.size && [...polices.values()].every(Boolean), `${fichier} : police non incorporée parmi ${[...polices.keys()]}`);
+    // « Ouvrez-le à la page 3 : c'est la fiche à remplir. »
+    assert.deepEqual(pages.flatMap((p, i) => (p.champs.length ? [i + 1] : [])), fiche, `${fichier} : pages à remplir`);
+    assert.ok(pages.every((p) => p.champs.every((c) => c.trim().length > 2)), `${fichier} : un champ sans nom`);
+
+    const liens = pages.flatMap((p) => p.liens.map((l) => l.uri));
+    for (const uri of liens) {
+      if (/^(mailto|tel):/.test(uri)) continue;
+      const { origin, pathname, searchParams, protocol } = new URL(uri);
+      assert.equal(protocol, 'https:', `${fichier} : ${uri}`);
+      if (origin !== 'https://waimia.com') continue;
+      assert.ok(pathname === '/' || pageServie(pathname), `${fichier} : page absente ou redirigée, ${uri}`);
+      assert.deepEqual([searchParams.get('utm_source'), searchParams.get('utm_medium'), searchParams.get('utm_campaign')], ['pdf', 'ressource', slug], `${fichier} : ${uri}`);
+    }
+    const lu = brut(pages.flatMap((p) => [p.texte, ...p.champs]).join(' '));
+    const sansProvenance = liens.map((u) => { const x = new URL(u); for (const k of [...x.searchParams.keys()]) if (k.startsWith('utm_')) x.searchParams.delete(k); return x.href.replace('https://waimia.com/', '/'); });
+    const perdus = imprimes(texte).filter(([place, t]) => {
+      if (/^(\/|https:)/.test(t)) return !sansProvenance.includes(new URL(t, 'https://waimia.com').href.replace('https://waimia.com/', '/'));
+      return !place.endsWith('.colonnes.0') && !lu.includes(brut(t)); // la première colonne d'un tableau mis en cartes n'a pas d'en-tête
+    });
+    assert.deepEqual(perdus, [], `${fichier} n'est plus à jour : ${REFAIRE} ${slug}`);
+  }
+  assert.equal(readFileSync(join(ROOT, 'src/data/ressources-envoi.generated.ts'), 'utf8'), await code(), `src/data/ressources-envoi.generated.ts n'est plus à jour : ${REFAIRE} --tout`);
+});
+
+test('documents : l’exemple de cartographie n’est annoncé par aucune ressource ; l’archive du pack contient les consignes du dépôt, et un zip par consigne', () => {
+  assert.ok(!JSON.stringify(LEAD_MAGNETS).includes('exemple-cartographie'));
+  const dossier = join(SOURCES, 'pack-skills-claude-pme', 'skills');
+  const attendus = new Map(readdirSync(dossier, { recursive: true, withFileTypes: true }).filter((f) => f.isFile()).map((f) => join(f.parentPath, f.name)).map((f) => [relative(dossier, f), readFileSync(f, 'utf8')]));
+  const enTexte = (zip) => new Map([...lireZip(zip)].map(([f, octets]) => [f, octets.toString('utf8')]));
+  const archive = lireZip(readFileSync(join(LIVRES, 'pack-skills-claude-pme.zip')));
+  const consignes = readdirSync(dossier).sort();
+  assert.equal(consignes.length, 8);
+  assert.deepEqual([...archive.keys()].filter((f) => f.startsWith('pour-claude-ai/')).sort(), consignes.map((c) => `pour-claude-ai/${c}.zip`));
+  assert.equal(archive.get('LISEZ-MOI.txt').toString('utf8'), readFileSync(join(SOURCES, 'pack-skills-claude-pme/LISEZ-MOI.txt'), 'utf8'));
+  const trie = (m) => [...m].sort(([a], [b]) => (a < b ? -1 : 1));
+  const memes = (m, quoi) => assert.deepEqual(trie(m), trie(attendus), `${quoi} : refaire l'archive (commande en tête de scripts/gen-lead-pdf.mjs)`);
+  memes(new Map([...archive].filter(([f]) => f.startsWith('skills/')).map(([f, o]) => [f.slice('skills/'.length), o.toString('utf8')])), 'dossier skills/');
+  memes(new Map(consignes.flatMap((c) => [...enTexte(archive.get(`pour-claude-ai/${c}.zip`))])), 'zips par consigne');
+});
+
+test('e-mails : version texte entière, un seul bouton, 600 px, images du site avec leur texte, liens suivis vers des pages qui existent', { timeout: 60_000 }, async () => {
+  const { AUDIT_PROMISE, AUDIT_DUREE, AUDIT_DELAI } = await import(srcUrl('data/conversion.ts'));
+  const { RELANCE_DELAY_MS } = await import(srcUrl('lib/relance.ts'));
+  const { enTexte } = await import(srcUrl('lib/emails/_texte.ts'));
+  const lettre = await import(srcUrl('lib/emails/WelcomeNewsletter.ts'));
+  const devis = await import(srcUrl('lib/emails/DevisRecap.ts'));
+  // Les faits de l'audit que citent e-mails et rapports sont ceux de la promesse affichée sur le site.
+  for (const l of ['fr', 'en']) {
+    const promesse = AUDIT_PROMISE.general.short[l].replace('-minute', ' minutes');
+    for (const fait of [AUDIT_DUREE[l], AUDIT_DELAI[l]]) assert.ok(promesse.includes(fait), `${l} : la promesse de l'audit ne dit plus « ${fait} »`);
+  }
+
+  const recus = [];
+  const garde = (nom, medium, campagne, boutons, m) => recus.push({ nom, medium, campagne, boutons, sujet: m.subject, html: m.html, texte: m.text });
+  const resultats = { 'diagnostic-maturite-ia': DIAG.moyen, 'calculateur-roi-ia': ROI.moyen };
+  for (const slug of Object.keys(LEAD_MAGNETS)) for (const lang of ['fr', 'en']) {
+    reset();
+    process.env.RELANCE_SECRET = SECRET;
+    const r = await processLeadMagnet({ ...good, slug, lang, result: resultats[slug] }, { baseDirs: [ROOT] });
+    assert.equal(r.status, 200, `${slug} : ${JSON.stringify(r.body).slice(0, 200)}`);
+    garde(`${slug} ${lang}`, 'ressource', slug, 1, auVisiteur().find((x) => !x.body.scheduled_at).body);
+    garde(`relance ${slug} ${lang}`, 'relance', null, 0, planned()[0].body);
+  }
+  const { ALL } = await import(srcUrl('pages/api/contact.ts'));
+  for (const corps of [{}, { name: 'Claire Martin', brief: 'Bonjour,\nmerci.' }, { tache: 'Relancer les devis' }]) {
+    reset();
+    assert.equal((await ALL({ request: post('/api/contact', { email: good.email, _t: T(), ...corps }) })).status, 200);
+    garde(`contact ${JSON.stringify(corps)}`, 'contact', 'contact', 1, auVisiteur()[0].body);
+  }
+  const seul = (nom, medium, campagne, subject, html) => garde(nom, medium, campagne, 1, { subject, html, text: enTexte(html) });
+  seul('lettre', 'lettre', 'bienvenue', lettre.welcomeSubject(), lettre.default({ firstName: 'Claire' }));
+  seul('devis', 'contact', 'devis', devis.devisSubject('DV-1'), devis.default({ firstName: 'Claire', reference: 'DV-1', offerSlug: 'application-metier', offerLabel: 'Application métier', budget: 'standard', brief: 'Un portail' }));
+
+  for (const { nom, medium, campagne, boutons, sujet, html, texte } of recus) {
+    assert.ok(sujet && sujet.length <= 50 && !/undefined|\n/.test(sujet), `${nom} : objet « ${sujet} »`);
+    assert.equal(html.match(/data-action="principal"/g)?.length ?? 0, boutons, `${nom} : boutons`);
+    assert.doesNotMatch(html, /data-action="second"|<script|<link|@import|@font-face|undefined|\u2014/, nom);
+    const larges = [...html.matchAll(/\swidth="(\d+)"|(?<![-\w])width:(\d+)px/g)].map((m) => Number(m[1] ?? m[2]));
+    assert.ok(html.includes('max-width:600px') && Math.max(0, ...larges) <= 600, `${nom} : largeur ${Math.max(0, ...larges)}`);
+    for (const [, img] of html.matchAll(/<img ([^>]*)>/g)) {
+      const a = (n) => img.match(new RegExp(`\\b${n}="([^"]*)"`))?.[1];
+      assert.ok(a('alt') && a('width') && a('height') && a('src').startsWith('https://waimia.com/') && existsSync(join(ROOT, 'public', new URL(a('src')).pathname)), `${nom} : ${img}`);
+    }
+    assert.ok(texte.length > 200 && !/<\/?(?:p|td|table|a|br|strong|div|img)\b|&(?:nbsp|amp|#\d+);|undefined/.test(texte), `${nom} : version texte ${texte.slice(0, 200)}`);
+    const liens = [...html.matchAll(/<a\s[^>]*?href="([^"]*)"/g)].map((m) => m[1].replaceAll('&amp;', '&'));
+    for (const href of liens.filter((h) => !/^(mailto|tel):/.test(h))) {
+      assert.ok(texte.includes(href), `${nom} : la version texte perd ${href}`);
+      const { origin, pathname, searchParams } = new URL(href);
+      assert.equal(origin, 'https://waimia.com', `${nom} : ${href}`);
+      if (pathname === '/api/relance/refus') continue;
+      assert.ok(pathname === '/' || pageServie(pathname), `${nom} : page absente ou redirigée, ${href}`);
+      if (pathname === '/politique-confidentialite') continue;
+      assert.deepEqual([searchParams.get('utm_source'), searchParams.get('utm_medium')], ['email', medium], `${nom} : ${href}`);
+      if (campagne) assert.equal(searchParams.get('utm_campaign'), campagne, `${nom} : ${href}`);
+    }
+    // Le délai de la relance est un nombre du code, pas une phrase recopiée.
+    const jours = RELANCE_DELAY_MS / 86_400_000;
+    assert.equal(jours, 3, 'src/lib/emails/RelanceJ3.ts dit « il y a trois jours » en toutes lettres');
+    if (medium === 'ressource') assert.match(plat(texte), nom.endsWith(' en') && !resultats[campagne] ? new RegExp(`I will write to you once, in ${jours} days`) : new RegExp(`Je vous écrirai une fois, dans ${jours} jours`), nom);
+  }
+  assert.ok(recus.length >= 60, `${recus.length} e-mails`);
 });

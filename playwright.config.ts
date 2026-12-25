@@ -17,6 +17,8 @@ export default defineConfig({
     baseURL: process.env.PLAYWRIGHT_BASE_URL ?? "http://localhost:4321",
     trace: "on-first-retry",
     screenshot: "only-on-failure",
+    // Après un fondu entre deux pages (@view-transition), le Chromium sans écran des essais ne dessine plus : tout clic y attend sans fin.
+    launchOptions: { args: ["--disable-features=ViewTransitionOnNavigation"] },
   },
   projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
   webServer: process.env.PLAYWRIGHT_BASE_URL

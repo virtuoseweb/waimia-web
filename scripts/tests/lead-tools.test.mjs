@@ -12,7 +12,8 @@ import { readFileSync } from 'node:fs';
 import { stripTypeScriptTypes } from 'node:module';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { PDFDocument, PDFName, PDFArray, PDFDict, PDFPage, PDFString } from 'pdf-lib';
+import { PDFDocument } from 'pdf-lib';
+import { lirePdf, pageServie } from './_pdf.mjs';
 import { DIAG, ROI, LONG_EMAIL } from './fixtures/lead-tools.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -21,6 +22,7 @@ const { computeDiagnostic, computeRoi, computeLeadTool, DIAGNOSTIC_QUESTION_IDS 
 const { LeadToolPayloadSchema } = await import(src('lib/lead-tools/schema.ts'));
 const { gmailComposeUrl, digestLeadTool, replyDraft } = await import(src('lib/lead-tools/digest.ts'));
 const { AUDIT_RDV_URL } = await import(src('lib/lead-tools/links.ts'));
+const { texteRapport } = await import(src('lib/emails/rapports.ts'));
 const { renderLeadToolPdf } = await import(src('lib/pdf/index.ts'));
 const { fr } = await import(src('lib/pdf/kit.ts'));
 const { AUDIT_NEXT, levels, dimensions } = await import(src('data/diagnostic-maturite-ia.ts'));
@@ -28,6 +30,8 @@ const { processLeadMagnet } = await import(src('lib/lead-magnet-delivery.ts'));
 
 const RDV = 'https://waimia.com/contact?offer=audit-ia-pme&intent=audit#rdv';
 const MESSAGE = 'https://waimia.com/contact?intent=message#message';
+/** Le même lien, avec sa provenance (docs/mesure-des-leads.md) : `ou` est l'e-mail ou le PDF, `place` l'endroit où il est posé. */
+const suivi = (url, ou, outil, place) => url.replace('#', `&utm_source=${ou}&utm_medium=ressource&utm_campaign=${outil}&utm_content=${place}#`);
 const ids = dimensions.flatMap((d) => d.questions.map((q) => q.id));
 
 /* ───── Calculs ───── */
@@ -171,57 +175,46 @@ test('lien Gmail : encodage complet et longueur < 1800 même avec accents et adr
 
 /* ───── Rapport PDF ───── */
 
-async function inspect(bytes) {
-  const doc = await PDFDocument.load(bytes);
-  const links = [];
-  doc.getPages().forEach((page, i) => {
-    const annots = page.node.lookup(PDFName.of('Annots'));
-    if (!(annots instanceof PDFArray)) return;
-    for (let k = 0; k < annots.size(); k++) {
-      const a = annots.lookup(k, PDFDict);
-      const act = a.lookup(PDFName.of('A'), PDFDict);
-      const uri = act.lookup(PDFName.of('URI'));
-      const rect = a.lookup(PDFName.of('Rect'), PDFArray).asArray().map((n) => n.asNumber());
-      links.push({ page: i + 1, uri: uri instanceof PDFString ? uri.decodeText() : uri.decodeText(), w: rect[2] - rect[0], h: rect[3] - rect[1] });
-    }
-  });
-  const lang = doc.catalog.lookup(PDFName.of('Lang'));
-  return { doc, links, lang: lang?.decodeText?.() };
-}
-
 const ctx = (email = 'claire.martin@atelier-durand.fr') => ({ email, date: new Date('2026-10-11T08:30:00Z'), lang: 'fr' });
 
-for (const [name, payload, pages] of [
-  ...Object.entries(DIAG).map(([k, v]) => [`diagnostic ${k}`, v, 4]),
-  ...Object.entries(ROI).map(([k, v]) => [`ROI ${k}`, v, 3]),
-]) {
+const PLACES = ['couverture', 'fiche', 'fin'];
+for (const [name, payload] of [...Object.entries(DIAG).map(([k, v]) => [`diagnostic ${k}`, v]), ...Object.entries(ROI).map(([k, v]) => [`ROI ${k}`, v])]) {
   test(`PDF ${name} : pages, poids < 1 Mo, bouton CTA cliquable vers l'URL exacte, métadonnées`, async () => {
     const res = computeLeadTool(payload);
-    const { bytes, filename } = await renderLeadToolPdf(res, ctx(name.endsWith('fort') || name.endsWith('maxima') ? LONG_EMAIL : undefined));
+    const rapport = await renderLeadToolPdf(res, ctx(name.endsWith('fort') || name.endsWith('maxima') ? LONG_EMAIL : undefined));
+    const { bytes, filename, depart } = rapport;
     assert.ok(filename.endsWith('.pdf'));
     assert.equal(Buffer.from(bytes.slice(0, 5)).toString(), '%PDF-');
     assert.ok(bytes.length < 1024 * 1024, `${bytes.length} octets`);
-    const { doc, links, lang } = await inspect(bytes);
-    assert.equal(doc.getPageCount(), pages);
+    const { doc, pages, langue, polices } = await lirePdf(bytes);
+    const n = pages.length;
+    // Au niveau 5, rien à faire lundi : pas de fiche, donc une page de moins.
+    assert.equal(n, name === 'diagnostic fort' ? 6 : res.tool === 'diagnostic-maturite-ia' ? 7 : 6);
+    assert.equal(rapport.pages, n, "le nombre de pages que l'e-mail annonce");
     assert.equal(doc.getAuthor(), 'Waimia');
     assert.ok(doc.getTitle().length > 10);
-    assert.equal(lang, 'fr-FR');
+    assert.equal(langue, 'fr-FR');
+    assert.ok(polices.size && [...polices.values()].every(Boolean), `polices incorporées : ${[...polices.keys()]}`);
+    // « La réponse est en page 2, … en page 3, une fiche à remplir en page 4 » : ces pages portent bien cela.
+    const [, reponse, detail, fiche] = depart.match(/page (\d).*?page (\d)(?:.*?page (\d))?/);
+    assert.ok(plat(pages[detail - 1].texte).startsWith(res.tool === 'diagnostic-maturite-ia' ? 'Vos cinq notes' : 'Le calcul, étape par étape'), depart);
+    assert.equal(Number(reponse), 2);
+    assert.deepEqual(pages.flatMap((p, i) => (p.champs.length ? [i + 1] : [])), fiche ? [Number(fiche)] : [], depart);
+    if (fiche) assert.ok(pages[fiche - 1].champs.length >= 3 && pages[fiche - 1].champs.every((c) => c.length > 5), 'chaque champ dit ce qu’il attend');
     // Niveau 5 : le diagnostic dit de se passer d'audit, le bouton mène au formulaire de contact.
     const [attendu, absent] = name === 'diagnostic fort' ? [MESSAGE, RDV] : [RDV, MESSAGE];
-    const cta = links.filter((l) => l.uri === attendu);
-    assert.ok(cta.some((l) => l.page === pages && l.w >= 150 && l.h >= 40), `bouton CTA cliquable page ${pages} : ${JSON.stringify(cta)}`);
-    assert.ok(!links.some((l) => l.uri === absent), `un seul rendez-vous proposé : ${absent}`);
-    for (let p = 1; p <= pages; p++) {
-      const uris = links.filter((l) => l.page === p).map((l) => l.uri);
-      assert.ok(uris.includes('https://waimia.com'), `waimia.com page ${p}`);
-      assert.ok(uris.includes('mailto:contact@virtuoseweb.fr'), `e-mail page ${p}`);
-      assert.ok(uris.includes('tel:+33620615693'), `téléphone page ${p}`);
-    }
+    const liens = pages.flatMap((p, i) => p.liens.map((l) => ({ page: i + 1, ...l })));
+    const vers = (url) => liens.filter((l) => PLACES.some((place) => l.uri === suivi(url, 'pdf', payload.tool, place)));
+    assert.ok(vers(attendu).some((l) => l.page === n && l.uri.includes('utm_content=fin') && l.l >= 150 && l.h >= 40), `bouton CTA cliquable page ${n} : ${JSON.stringify(vers(attendu))}`);
+    assert.ok(!liens.some((l) => l.uri.startsWith(absent.split('#')[0])), `un seul rendez-vous proposé : ${absent}`);
+    // Nos coordonnées, en dernière page ; et aucun lien vers une page absente ou redirigée.
+    const fin = pages[n - 1].liens.map((l) => l.uri);
+    assert.ok(fin.some((u) => /^https:\/\/waimia\.com\/\?utm_source=pdf&/.test(u)) && fin.includes('mailto:contact@virtuoseweb.fr') && fin.includes('tel:+33620615693'), fin.join(' '));
+    for (const { uri } of liens.filter((l) => l.uri.startsWith('https://waimia.com'))) assert.ok(pageServie(new URL(uri).pathname), uri);
   });
 }
 
-
-test('PDF diagnostic : chaque dimension la plus faible × chaque niveau, et libellés les plus longs, tiennent en 4 pages', async () => {
+test('PDF diagnostic : chaque dimension la plus faible × chaque niveau, et libellés les plus longs, tiennent en 7 pages (6 sans fiche)', async () => {
   const longest = {};
   for (const d of dimensions) for (const q of d.questions) {
     longest[q.id] = q.options.reduce((a, o) => (o.label.length > a.label.length ? o : a)).value;
@@ -247,46 +240,69 @@ test('PDF diagnostic : chaque dimension la plus faible × chaque niveau, et libe
     const res = computeLeadTool(c);
     seen.add(`${res.weak?.key}/${res.level.level}`);
     const { bytes } = await renderLeadToolPdf(res, ctx(LONG_EMAIL));
-    assert.equal((await PDFDocument.load(bytes)).getPageCount(), 4, `${res.weak?.key} niveau ${res.level.level}`);
+    assert.equal((await PDFDocument.load(bytes)).getPageCount(), res.level.noAudit ? 6 : 7, `${res.weak?.key} niveau ${res.level.level}`);
   }
   for (const d of dimensions) assert.ok([...seen].some((k) => k.startsWith(d.key + '/')), `dimension ${d.key} rendue en point faible`);
   for (const l of levels) assert.ok([...seen].some((k) => k.endsWith('/' + l.level)), `niveau ${l.level} rendu`);
 });
 
-/** Texte du rapport, page par page, tel que le code le dessine. */
-async function textePdf(payload) {
-  const { drawText } = PDFPage.prototype;
-  const pages = new Map();
-  PDFPage.prototype.drawText = function (t, o) {
-    pages.set(this, `${pages.get(this) ?? ''}${t}${t.length > 1 ? ' ' : ''}`); // les libellés sont dessinés lettre à lettre
-    return drawText.call(this, t, o);
-  };
-  try {
-    await renderLeadToolPdf(computeLeadTool(payload), ctx());
-  } finally {
-    PDFPage.prototype.drawText = drawText;
-  }
-  return [...pages.values()].map(plat);
-}
+/** Texte du rapport, page par page, tel qu'un lecteur le copie. */
+const textePdf = async (payload) => (await lirePdf((await renderLeadToolPdf(computeLeadTool(payload), ctx())).bytes)).pages.map((p) => plat(p.texte));
 
 test('PDF diagnostic : « rien ne bloque » sans point faible, sinon son conseil et l’ordre des étapes', async () => {
   const pdf = (...n) => textePdf({ tool: 'diagnostic-maturite-ia', answers: notes(...n) });
   for (const n of [[6, 6, 6, 6, 6], [3, 3, 4, 3, 3]]) {
-    const [, lecture, , suite] = await pdf(...n);
-    assert.ok(lecture.includes(ETATS.rien) && suite.includes(ETATS.rien), `${n} : ${suite}`);
-    assert.doesNotMatch(lecture, /à traiter en premier/i, `${n}`);
-    for (const d of dimensions) assert.ok(!suite.includes(plat(d.advice)), `${n} : aucun conseil`);
+    const pages = await pdf(...n);
+    assert.ok(pages[1].includes(ETATS.rien), `${n} : ${pages[1]}`);
+    assert.doesNotMatch(pages.join(' '), /à traiter en premier/i, `${n}`);
+    for (const d of dimensions) assert.ok(!pages.join(' ').includes(plat(d.advice)), `${n} : aucun conseil`);
   }
-  const [, , , cinq] = await pdf(6, 6, 6, 6, 6);
-  assert.doesNotMatch(cinq, /audit ia|réserver|cartographie/i, 'niveau 5 : aucun audit proposé');
+  const cinq = (await pdf(6, 6, 6, 6, 6)).join(' ');
+  assert.doesNotMatch(cinq.replace(plat(levels[4].next), ''), /audit|réserver|cartographie/i, 'niveau 5 : aucun audit proposé');
   assert.match(cinq, /Écrire un message/);
 
-  const [, lecture, , un] = await pdf(1, 1, 1, 1, 0);
-  assert.match(lecture, /À TRAITER EN PREMIER/);
-  assert.ok(un.includes('Direction') && un.includes('Nommez une personne responsable') && un.includes(ETATS.niveau1), un);
+  const [, un] = await pdf(1, 1, 1, 1, 0);
+  assert.ok(un.includes('À traiter en premier : Direction, 0 sur 6') && un.includes('Nommez une personne responsable') && un.includes(ETATS.niveau1), un);
   assert.ok(!un.includes('Calculateur') && !un.includes(ETATS.egalite), un);
-  const [, , , deux] = await pdf(2, 1, 2, 1, 2);
-  assert.ok(deux.includes('Process') && deux.includes(`${ETATS.ordre} ${ETATS.egalite}`), deux);
+  const [, deux] = await pdf(2, 1, 2, 1, 2);
+  assert.ok(deux.includes('À traiter en premier : Process, 1 sur 6') && deux.includes(`${ETATS.ordre} ${ETATS.egalite}`), deux);
+});
+
+test('PDF diagnostic : les dix réponses, leurs points et les notes sont ceux du calcul', async () => {
+  for (const answers of [DIAG.competences.answers, notes(6, 1, 3, 0, 5)]) {
+    const res = computeDiagnostic(answers);
+    const pages = await textePdf({ tool: 'diagnostic-maturite-ia', answers });
+    assert.ok(pages[0].includes(`Niveau ${res.level.level} sur 5, ${res.level.name}`), pages[0]);
+    assert.ok(pages[1].includes(plat(res.level.reading)) && pages[1].includes(plat(res.level.next)), pages[1]);
+    assert.ok(pages[2].includes(`sur ${res.max}`) && pages[2].includes(String(res.total)), pages[2]);
+    const reponses = pages.slice(4, 6).join(' ');
+    for (const d of res.dims) {
+      assert.ok(pages[2].includes(`${d.score} sur ${d.max}`) && pages[2].includes(plat(d.why)), d.name);
+      for (const q of d.questions) assert.ok(reponses.includes(`${plat(q.text)} ${q.value} sur 3 ${plat(q.answer)}`), `${q.id} : ${reponses}`);
+    }
+  }
+});
+
+test('PDF ROI : ses quatre conclusions, et jamais un budget négatif', async () => {
+  const lire = async (payload) => (await textePdf(payload)).join(' ');
+  const cas = {
+    moyen: ['Un budget maximal de 23 000 €, à revoir à la baisse', 'laissé le coût mensuel à zéro'],
+    fort: ['Votre budget maximal : 319 140 €', 'À 70 % de part automatisable au lieu de 90 %, ce budget tombe à 245 820 €.'],
+    negatif: ["Rien à lancer pour l'instant", 'ne se rembourse pas en douze mois', 'coûterait 2 400 € par an, pour 720 € de temps récupéré'],
+    coutEgal: ["Rien à lancer pour l'instant", 'ne se rembourse pas en douze mois'],
+    heuresZero: ['Il manque un chiffre pour conclure', 'une valeur est à zéro'],
+    tauxZero: ['Il manque un chiffre pour conclure'],
+    zero: ['Il manque un chiffre pour conclure'],
+  };
+  for (const [nom, phrases] of Object.entries(cas)) {
+    const texte = await lire(ROI[nom]);
+    for (const p of phrases) assert.ok(texte.includes(p), `${nom} sans « ${p} » : ${texte}`);
+    assert.doesNotMatch(texte, /[-\u2212]\s?\d[\d ]* €/, `${nom} : montant négatif`);
+    // Le tableau de sensibilité dit les mêmes chiffres que le calcul, ou n'est pas là.
+    const res = computeLeadTool(ROI[nom]);
+    if (res.values.valeurAn > 0) for (const o of res.scenarios) assert.ok(texte.includes(`${new Intl.NumberFormat('fr-FR', { maximumFractionDigits: 0 }).format(o.outputs.valeurAn).replace(/\s/g, ' ')} €`), `${nom} : ${o.partAuto} %`);
+    else assert.doesNotMatch(texte, /Favorable|Votre budget maximal/, nom);
+  }
 });
 
 /* ───── API (logique de /api/lead-magnet) avec faux Resend ───── */
@@ -324,13 +340,13 @@ test('API diagnostic : recalcul serveur, PDF joint au visiteur ET à l’alerte,
   assert.equal(r.body.ok, true);
   assert.equal(r.body.pdf.filename, 'waimia-diagnostic-maturite-ia.pdf');
   const bytes = Buffer.from(r.body.pdf.base64, 'base64');
-  assert.equal((await PDFDocument.load(bytes)).getPageCount(), 4);
+  const pages = (await PDFDocument.load(bytes)).getPageCount();
   const v = toVisitor();
-  assert.equal(v.subject, 'Votre rapport de maturité IA · niveau 1 sur 5');
+  assert.equal(plat(v.subject), 'Votre maturité IA : niveau 1 sur 5');
   assert.equal(v.attachments.length, 1);
   assert.equal(v.attachments[0].content, r.body.pdf.base64, 'même PDF');
-  assert.ok(v.html.includes('Votre rapport est prêt'));
-  assert.ok(v.html.includes(`href="${RDV}"`), 'bouton vers le rendez-vous');
+  assert.ok(plat(v.text).includes(`PDF, ${pages} pages, `), `pages annoncées : ${v.text}`);
+  assert.ok(v.html.includes(`href="${suivi(RDV, 'email', 'diagnostic-maturite-ia', 'bouton')}"`), 'bouton vers le rendez-vous');
   const t = toTeam();
   assert.equal(t.subject, '[Lead] diagnostic maturité IA · Claire Martin · claire.martin@atelier-durand.fr');
   assert.equal(t.attachments[0].content, r.body.pdf.base64, 'même PDF dans l’alerte');
@@ -349,15 +365,15 @@ test('API diagnostic : recalcul serveur, PDF joint au visiteur ET à l’alerte,
   assert.ok(!/—/.test(v.html + t.html), 'aucun tiret cadratin');
 });
 
-test('API ROI : hypothèses et résultats complets dans l’alerte, PDF 3 pages', async () => {
+test('API ROI : hypothèses et résultats complets dans l’alerte, pages du PDF annoncées', async () => {
   const r = await post({ slug: 'calculateur-roi-ia', result: ROI.moyen });
   assert.equal(r.status, 200);
-  assert.equal((await PDFDocument.load(Buffer.from(r.body.pdf.base64, 'base64'))).getPageCount(), 3);
+  assert.ok(plat(toVisitor().text).includes(`PDF, ${(await PDFDocument.load(Buffer.from(r.body.pdf.base64, 'base64'))).getPageCount()} pages, `), toVisitor().text);
   const t = toTeam();
   assert.equal(t.subject, '[Lead] calculateur ROI IA · Claire Martin · claire.martin@atelier-durand.fr');
   assert.ok(t.html.includes('Hypothèses saisies') && t.html.includes('Sensibilité'));
   assert.ok(t.html.includes('460'), 'heures récupérables');
-  assert.ok(toVisitor().subject.startsWith('Votre estimation · 460 heures'));
+  assert.equal(plat(toVisitor().subject), 'Votre estimation : 460 heures par an');
 });
 
 test('API : 400 propre si résultat invalide ou d’un autre outil, rien envoyé', async () => {
@@ -409,17 +425,20 @@ const digestText = (res) => {
   const dr = replyDraft(res);
   return {
     d,
-    all: [d.headline, d.preview, ...d.metrics.map((m) => `${m.label} ${m.value}`), ...d.angle, ...d.sections.flatMap((s) => s.rows.map((r) => `${r.label} ${r.value}`)), ...dr.paragraphs].join('\n'),
+    all: [d.headline, ...Object.values(texteRapport(res)).filter((v) => typeof v === 'string'), ...d.metrics.map((m) => `${m.label} ${m.value}`), ...d.angle, ...d.sections.flatMap((s) => s.rows.map((r) => `${r.label} ${r.value}`)), ...dr.paragraphs].join('\n'),
     draft: dr.paragraphs.join('\n'),
   };
 };
+
+/** Sans ce que l'e-mail dit justement quand aucune note n'est basse. */
+const sansBlocage = (t) => t.replaceAll('Aucune de vos notes ne bloque.', '');
 
 test('digest diagnostic : niveau 5 à 30/30, aucun faux point faible ni « blocage »', () => {
   const res = computeLeadTool(DIAG.fort);
   assert.equal(res.total, 30);
   const { d, all, draft } = digestText(res);
-  // Le texte « suggestion » du niveau 5 (données du diagnostic) dit « si un sujet précis bloque » : exclu.
-  assert.ok(!/dimension la plus faible|point faible|la plus faible|bloque|À traiter en premier/.test(all.replace(res.level.next, '')), all);
+  // Le niveau 5 dit « si un sujet précis bloque » (rapport et e-mail), et l'e-mail que rien ne bloque : exclus.
+  assert.ok(!/dimension la plus faible|point faible|la plus faible|bloque|traiter en premier/.test(sansBlocage(all.replace(res.level.next, '')).replace(/Si un sujet précis bloque, écrivez-moi|Quel sujet bloque en ce moment/g, '')), all);
   assert.ok(d.headline.includes('niveau maximal'));
   assert.ok(d.angle.some((a) => a.includes('industrialisation et de gouvernance, pas d\'un blocage')));
   assert.ok(draft.includes('industrialiser et de gouverner'));
@@ -431,7 +450,7 @@ test('digest diagnostic : notes toutes égales à 3 ou plus (hors maximum), aucu
   for (const fx of [DIAG.uniforme, { tool: 'diagnostic-maturite-ia', answers: notes(3, 3, 3, 3, 3) }]) {
     const res = computeLeadTool(fx);
     const { d, all, draft } = digestText(res);
-    assert.ok(!/la plus faible|point faible|bloque|À traiter en premier/.test(all), all);
+    assert.ok(!/la plus faible|point faible|bloque|traiter en premier/.test(sansBlocage(all)), all);
     assert.ok(d.angle[0].includes('aucune dimension en retrait'));
     assert.ok(d.angle[0].includes('au même niveau'));
     assert.ok(d.angle[1].includes('premier chantier visé'));
@@ -507,15 +526,18 @@ test('digest ROI : heures ou taux à 0, plafond nul dit en clair, pas « suresti
   assert.ok(digestLeadTool(computeLeadTool(ROI.moyen)).angle[2].includes('surestimé'));
 });
 
-test('digest : texte d’aperçu sans pièce jointe quand le PDF manque', () => {
-  for (const fx of [DIAG.moyen, ROI.moyen]) {
-    const res = computeLeadTool(fx);
-    assert.ok(digestLeadTool(res).preview.includes('en pièce jointe'), 'par défaut : PDF annoncé');
-    assert.ok(digestLeadTool(res, { hasPdf: true }).preview.includes('en pièce jointe'));
-    const sans = digestLeadTool(res, { hasPdf: false }).preview;
-    assert.ok(!sans.includes('pièce jointe'), sans);
-    assert.ok(!/—/.test(sans));
-  }
+test('texte des rapports par e-mail : objet et aperçu qui tiennent, une question, et la consigne de chaque résultat', () => {
+  const lus = [...Object.values(DIAG), ...levels.map((l) => ({ tool: 'diagnostic-maturite-ia', answers: notes(...[6, 6, 6, 6, 6].map((n, i) => Math.max(0, Math.min(6, l.min - i * 6)))) })), ...Object.values(ROI)].map((p) => {
+    const res = computeLeadTool(p);
+    const t = texteRapport(res);
+    assert.ok(t.objet.length <= 50 && t.apercu.length <= 90 && t.apercu !== t.objet, `${t.objet} | ${t.apercu}`);
+    assert.match(plat(t.question), /^[^?]+ \?$/);
+    assert.doesNotMatch(Object.values(t).join(' '), /pièce jointe|undefined|NaN|[-\u2212]\s?\d/, "le texte ne dépend pas du PDF, qui peut manquer");
+    if (res.weak) assert.ok(plat(t.utile).includes(`Le point à traiter en premier : ${res.weak.name}.`), t.utile);
+    assert.equal(t.bouton.url, res.level?.noAudit ? MESSAGE : RDV);
+    return res.level?.level ?? 'roi';
+  });
+  assert.deepEqual([...new Set(lus)].sort(), [1, 2, 3, 4, 5, 'roi'], 'les cinq niveaux sont passés');
 });
 
 test('API : result OBLIGATOIRE pour un slug d’outil, 400 invalid_result, rien envoyé, headline/summary ignorés', async () => {
@@ -539,9 +561,10 @@ test('API : result OBLIGATOIRE pour un slug d’outil, 400 invalid_result, rien 
 test('API : PDF absent, l’aperçu de l’e-mail visiteur n’annonce pas de pièce jointe', async () => {
   const r = await post({ slug: 'calculateur-roi-ia', result: ROI.moyen }, { renderPdf: async () => { throw new Error('panne'); } });
   assert.equal(r.status, 200);
-  const html = toVisitor().html;
-  assert.ok(!html.includes('Votre rapport complet est en pièce jointe'));
-  assert.ok(html.includes('Votre résultat est détaillé dans cet e-mail'));
+  const { html, text } = toVisitor();
+  assert.doesNotMatch(plat(text), /en pièce jointe|rapport est joint/);
+  assert.doesNotMatch(html, /Votre rapport est joint/, 'ni dans le texte de remplacement de la bande');
+  assert.ok(plat(text).includes("Le rapport PDF n'a pas pu être joint cette fois."), text);
 });
 
 /* ───── Page du diagnostic : le vrai composant et son vrai script, jusqu'à l'e-mail reçu ───── */
@@ -683,17 +706,18 @@ test('du questionnaire à l’e-mail : écran, PDF, e-mail, alerte et brouillon 
 
     const visiteur = toVisitor();
     const lu = plat(new JSDOM(visiteur.html).window.document.body.textContent);
-    const { links } = await inspect(Buffer.from(visiteur.attachments[0].content, 'base64'));
+    const liens = (await lirePdf(Buffer.from(visiteur.attachments[0].content, 'base64'))).pages.flatMap((p) => p.liens.map((l) => l.uri));
+    const bouton = (url) => suivi(url, 'email', 'diagnostic-maturite-ia', 'bouton');
     const pdf = await textePdf(envoye.result);
     const brouillon = plat(decodeURIComponent(toTeam().html.match(/href="(https:\/\/mail\.google\.com[^"]+)"/)[1].replace(/&amp;/g, '&')));
     const equipe = plat(new JSDOM(toTeam().html).window.document.body.textContent);
 
     // L'audit : partout, sauf au niveau 5 qui propose un message.
     const sansAudit = niveau === 5;
-    assert.equal(visiteur.html.includes(RDV.replace('&', '&amp;')) || visiteur.html.includes(RDV), !sansAudit, `${scores} : audit dans l'e-mail`);
-    assert.equal(visiteur.html.includes(MESSAGE), sansAudit, `${scores} : formulaire de contact dans l'e-mail`);
+    assert.equal(visiteur.html.includes(bouton(RDV)), !sansAudit, `${scores} : audit dans l'e-mail`);
+    assert.equal(visiteur.html.includes(bouton(MESSAGE)), sansAudit, `${scores} : formulaire de contact dans l'e-mail`);
     assert.equal(/réserver/i.test(lu), !sansAudit, `${scores} : ${lu}`);
-    assert.equal(links.some((l) => l.uri === RDV), !sansAudit, `${scores} : audit dans le PDF joint`);
+    assert.equal(liens.includes(suivi(RDV, 'pdf', 'diagnostic-maturite-ia', 'fin')), !sansAudit, `${scores} : audit dans le PDF joint`);
     assert.equal(brouillon.includes('45 minutes en visio'), !sansAudit, `${scores} : audit dans le brouillon : ${brouillon}`);
 
     // Le point à traiter en premier : le même partout, ou aucun partout.
@@ -703,8 +727,9 @@ test('du questionnaire à l’e-mail : écran, PDF, e-mail, alerte et brouillon 
     } else {
       const { name } = dimensions[faible];
       assert.deepEqual(affiche.accent, [name], `${scores} : écran`);
-      assert.ok(pdf[3].includes(name) && /À TRAITER EN PREMIER/.test(pdf[1]), `${scores} : PDF : ${pdf[3]}`);
-      assert.match(lu, new RegExp(`À traiter en premier ?${name}`, 'i'), `${scores} : e-mail`);
+      assert.ok(pdf[1].includes(`À traiter en premier : ${name}, `), `${scores} : PDF : ${pdf[1]}`);
+      assert.ok(pdf[1].includes(plat(recap[7].value)), `${scores} : le conseil de l'écran est dans le PDF : ${pdf[1]}`);
+      assert.match(lu, new RegExp(`Le point à traiter en premier : ${name}\\..*À traiter en premier ?${name}`), `${scores} : e-mail : ${lu}`);
       assert.ok(equipe.includes(`${name} (à traiter en premier)`), `${scores} : alerte : ${equipe}`);
       assert.ok(brouillon.includes(`avec ${name} comme point à traiter en premier`), `${scores} : brouillon : ${brouillon}`);
     }
@@ -712,14 +737,15 @@ test('du questionnaire à l’e-mail : écran, PDF, e-mail, alerte et brouillon 
     // Niveau 1 : aucun projet, nulle part. Aux autres niveaux, l'audit mène au premier chantier.
     const partout = { écran: page.ecran(), PDF: pdf.join(' '), 'e-mail': lu, alerte: equipe, brouillon };
     for (const [ou, texte] of Object.entries(partout)) {
-      assert.equal(texte.includes('Ne lancez pas de projet IA maintenant'), niveau === 1, `${scores}, ${ou} : ${texte}`);
+      // L'e-mail est court : il dit la consigne en une phrase, le PDF joint la donne en entier.
+      assert.equal(texte.includes(ou === 'e-mail' ? "Rien à lancer pour l'instant" : 'Ne lancez pas de projet IA maintenant'), niveau === 1, `${scores}, ${ou} : ${texte}`);
       if (niveau === 1) assert.doesNotMatch(texte, /(au|à un|quel est le) premier chantier|chantier visé/i, `${scores}, ${ou}`);
     }
     if (!sansAudit) {
       const titre = niveau === 1 ? TITRE_NIVEAU1 : TITRE;
       assert.equal(affiche.titre, titre, `${scores} : écran`);
-      assert.ok(pdf[3].includes(titre), `${scores} : PDF : ${pdf[3]}`);
-      assert.equal(lu.includes('Pour passer de ce résultat à un premier chantier'), niveau !== 1, `${scores} : e-mail : ${lu}`);
+      assert.ok(pdf.at(-1).includes(titre), `${scores} : PDF : ${pdf.at(-1)}`);
+      assert.ok(lu.includes('Pour en parler : 45 minutes en visio, gratuites.'), `${scores} : e-mail : ${lu}`);
     }
   }
 });

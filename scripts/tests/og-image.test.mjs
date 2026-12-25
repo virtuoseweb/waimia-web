@@ -28,9 +28,9 @@ const LONG = 'Main-d’œuvre et IA générative\u00a0: où gagner du temps, à 
 /** Zones du dessin : [x0, y0, x1, y1]. */
 const ZONES = {
   surtitre: [80, 70, 1120, 120],
-  titre: [70, 136, 1130, 510],
-  signature: [80, 535, 300, 600],
-  adresse: [900, 550, 1120, 600],
+  titre: [70, 136, 1130, 446],
+  signature: [80, 562, 300, 612],
+  adresse: [900, 566, 1120, 612],
 };
 
 async function get(params = {}) {
@@ -46,17 +46,17 @@ function pixels(png) {
   return new Resvg(svg, { font: { loadSystemFonts: false } }).render().pixels;
 }
 
-/** Nombre de pixels qui se détachent du papier (#F6F1E8) dans une zone. */
+/** Nombre de pixels clairs (lettres) dans une zone : le ciel et la ville sont sombres. */
 function ink(px, [x0, y0, x1, y1]) {
   let count = 0;
   for (let y = y0; y < y1; y++) {
-    for (let x = x0; x < x1; x++) if (px[(y * W + x) * 4 + 1] < 0xb0) count++;
+    for (let x = x0; x < x1; x++) if (px[(y * W + x) * 4 + 1] > 0x90) count++;
   }
   return count;
 }
 
 test('titre, surtitre, signature et adresse sont dessinés, sans police système', async () => {
-  const { res, png } = await get({ title: 'Agence IA pour PME', kicker: 'Studio IA pour PME' });
+  const { res, png } = await get({ title: 'Agence IA pour PME', kicker: 'Agence IA pour PME' });
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('content-type'), 'image/png');
   assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [W, H], 'dimensions du PNG');
@@ -94,7 +94,7 @@ test('un titre long, sans espace ou démesuré reste dans le cadre', async () =>
     assert.equal(ink(px, [0, 0, 74, H]), 0, `marge gauche vide (${title.slice(0, 12)}…)`);
     assert.equal(ink(px, [1126, 0, W, H]), 0, `marge droite vide (${title.slice(0, 12)}…)`);
     assert.equal(ink(px, [80, 122, 1120, 136]), 0, `titre et surtitre séparés (${title.slice(0, 12)}…)`);
-    assert.equal(ink(px, [80, 510, 1120, 518]), 0, `titre et filet séparés (${title.slice(0, 12)}…)`);
+    assert.equal(ink(px, [80, 446, 1120, 470]), 0, `titre et ville séparés (${title.slice(0, 12)}…)`);
   }
 });
 
