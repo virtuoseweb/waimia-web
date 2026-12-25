@@ -168,7 +168,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - **Billets et guides** : toutes les `body_sections` d'un billet sont rendues (#383, `0d68b492`) : le prototype admet plusieurs blocs de prose avec leurs ancres.
 - **Gabarit G1 appliqué** à `seo-geo-contenu`, `agent-support-client`, `formations/claude` et `n8n` (#364, #368) : ce sont les étalons de mesure de service-pilier, service-autonome et formation.
 - **Outillage de design retiré** (#384 `5736109b`, #385 `cc95cea0`) : le générateur des pages met en ligne une maquette arrêtée, et les sections inutilisées sortent avec l'ancien design, au lot n° 19 (`29-` §19 ; 32-§6.1).
-- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 423 routes au 24/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, quatre pages de service de la PR #393, quatre billets et six actualités publiés par la routine du 15 au 24/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; deux routes changent d'état : `/ressources/comparatifs/n8n-vs-make-vs-zapier`, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:124`), et la fiche `/cas-clients/isabelle-diaz-naturopathe`, retirée et redirigée vers `/cas-clients` le 24/12 (`src/data/depublished.ts:126`). Les six pages d'outil prennent le modèle `outil-document` ; les quatre pages de service, `sous-service` ; les billets, `billet` ; les actualités, `actualite`.
+- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 423 routes au 24/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, quatre pages de service de la PR #393, quatre billets et six actualités publiés par la routine du 15 au 24/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; deux routes changent d'état : `/ressources/comparatifs/n8n-vs-make-vs-zapier`, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:122`), et la fiche `/cas-clients/isabelle-diaz-naturopathe`, retirée et redirigée vers `/cas-clients` le 24/12 (`src/data/depublished.ts:124`). Les six pages d'outil prennent le modèle `outil-document` ; les quatre pages de service, `sous-service` ; les billets, `billet` ; les actualités, `actualite`.
 
 ### 4.1 `accueil`
 
@@ -215,7 +215,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.6 `contact`
 
 - Ordre réel gardé (32-§3.4, l.1509) : bloc #rdv (audit de 45 minutes, calendrier), puis bloc #message ; CTA de tête `AUDIT`, principal `CONTACT`.
-- Bloc #message à deux champs (e-mail professionnel, entreprise) : sur une rangée à 1440, empilés à 390 ; la case de la lettre dessous, facultative et décochée (en place, PR #390, commit `b5536192`) ; l'onglet « Écrire un message » change de libellé avec le formulaire et la validation serveur (`src/pages/api/contact.ts:74-77`) (33-§2.18, l.485 ; écart 11, 33-§5).
+- Bloc #message à deux champs (e-mail professionnel, entreprise) : sur une rangée à 1440, empilés à 390 ; la case de la lettre dessous, facultative et décochée (en place, PR #390, commit `b5536192`) ; l'onglet « Écrire un message » change de libellé avec le formulaire et la validation serveur, qui n'exige plus que l'e-mail depuis la PR #395 (`src/pages/api/contact.ts:77`) (33-§2.18, l.485 ; écart 11, 33-§5).
 - Embed du calendrier thémé si l'embed l'accepte, sinon cadre `--paper` (33-§2.18).
 - Photo et phrase d'appel déjà près du formulaire (#362).
 - Lots : L7c, V9, P1.
@@ -337,7 +337,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.21 bis `index-preuves`
 
 - Couvre `/cas-usages`, `/implantations` et `/secteurs/_index` ; clôture `AUDIT` (32-§1.2 : « solutions par problème métier », « choisir une agence locale »). Liste complète filtrable, tout le HTML servi, sans pagination (33-§2.24 ; pack:2839, G9).
-- `/secteurs`, la liste des métiers, une des cinq portes du menu (`29-` §19) : à créer au lot n° 6 ; son modèle est en cours de dessin. L'adresse redirige aujourd'hui vers `/services` (`src/data/depublished.ts:79`) ; `src/pages/secteurs/_index.astro`, non routé, pose `sector-card-grid` (carte, douleur en une phrase, « vous ne voyez pas votre secteur ? »).
+- `/secteurs`, la liste des métiers, une des cinq portes du menu (`29-` §19) : créée au lot n° 6 le 25/12/2026 (`src/pages/secteurs/index.astro`, texte dans `packages/papier/textes/index-secteurs.mjs`).
 - Les études de cas du marché de la décision du 12/12 concernent l'index des cas clients (4.21), pas ces trois index ; aucune source ne dit qu'elles y figurent aussi.
 - Lots : L7e (`/secteurs` au lot n° 6), V11, P5 (hubs).
 
@@ -496,7 +496,7 @@ Briefs de lot à confier à un designer, dans l'ordre de valeur ; les quatre pr
 | Sujet | Fait | Décision attendue |
 | --- | --- | --- |
 | `/demonstrations/avant-apres` et `/demonstrations/integration-claude` | 301 en vigueur (`src/data/depublished.ts:57` ; `astro.config.mjs:299`) ; maquettes de la vague 2 en cours | republier (lever la 301, 32-§1.3 les tient hors funnel) ou abandonner les maquettes |
-| `/secteurs` | redirige vers `/services` (`src/data/depublished.ts:79`) ; `src/pages/secteurs/_index.astro` existe | aucune : la page est à créer, décision du 24/12/2026 (`29-` §19 ; L7e, lot n° 6) |
+| `/secteurs` | créée le 25/12/2026 (PR #395) | `src/pages/secteurs/index.astro` ; décision du 24/12/2026 (`29-` §19 ; L7e, lot n° 6) |
 | `/demonstrations`, `/equipe`, `/ressources/diagnostics` | fichiers `_index.astro` non routés, hubs minces | confirmer `hors-refonte` |
 | `/sources-methodologie` | 32-§3.15 la dit légale, le brief la groupe avec l'agence | conflit tranché ici en `agence-fond` sans clôture `AUDIT` : à confirmer |
 | `/conformite-ia` | 32-§3.3 lui donne son ordre propre | aucune : modèle dérivé de l'audit, à dessiner après le 31/12/2026 (`29-` §19 ; 33-§2.19) |

@@ -501,7 +501,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/blog/ia-esn` | c:blog/ia-esn.json | oui | indexée | « ia pour esn » (n.m.) | non · moy. 7,6 (8 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/ia-organisme-de-formation` | c:blog/ia-organisme-de-formation.json | oui | indexée | « ia organisme de formation » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/ia-pme-guide-complet-2026` | c:blog/ia-pme-guide-complet-2026.json | oui | indexée | aucune | non · moy. 14,6 (95 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
-| `/modeles-ia` | p:modeles-ia.astro | oui (ligne écrite à la main le 25/12) | hors liste | « modèles ia » (n.m.) | non · aucune impression (28 j) | nouveau design (`packages/papier/textes/modeles-ia.mjs`) | à juger · rôle : notoriété |
+| `/modeles-ia` | p:modeles-ia.astro | oui (ligne écrite à la main le 25/12, sans build) | hors liste | « modèles ia » (n.m.) | non · aucune impression (28 j) | nouveau design (`packages/papier/textes/modeles-ia.mjs`) | à juger · rôle : notoriété |
 | `/blog/ia-pme-industrielle` | c:blog/ia-pme-industrielle.json | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119)) | hors liste | « ia pme industrielle » (n.m.) | non · moy. 17,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
 | `/blog/ia-pour-powerpoint-entreprise` | c:blog/ia-pour-powerpoint-entreprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/ia-reponse-appel-offres-pme` | c:blog/ia-reponse-appel-offres-pme.json | oui | indexée | « ia réponse appel d'offres » (n.m.) | non · moy. 5,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
@@ -654,7 +654,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/ressources/comparatifs` | p:ressources/comparatifs/index.astro | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : notoriété |
 | `/ressources/guides` | p:ressources/guides/index.astro | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : notoriété |
 | `/ressources/outils` | p:ressources/outils/index.astro | oui | indexée | aucune | non · moy. 23,6 (10 impr.) | inconnu (bespoke) | à juger · rôle : notoriété |
-| `/secteurs` | p:secteurs/index.astro | oui (ligne écrite à la main le 25/12) | hors liste | aucune | non · aucune impression (28 j) | nouveau design (`packages/papier/textes/index-secteurs.mjs`) | à juger · rôle : conversion |
+| `/secteurs` | p:secteurs/index.astro | oui (ligne écrite à la main le 25/12, sans build) | hors liste | aucune | non · aucune impression (28 j) | nouveau design (`packages/papier/textes/index-secteurs.mjs`) | à juger · rôle : conversion |
 | `/services` | p:services/index.astro | oui | indexée | « prestataire ia » (90) | oui (« waimia » p. 1,7, 25 impr. ; requête de marque) · moy. 5,4 | inconnu (bespoke) | à juger · top 10 : mesure GSC avant et à J+28, non gelée (`29-` §15) · rôle : conversion |
 
 ### 4.25 remerciement (post-conversion) (3)

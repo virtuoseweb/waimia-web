@@ -270,7 +270,7 @@ Trois propositions écartées, parce qu'une décision de Simon, ou prise sous sa
 
 - « claude team » (opportunité 55) reste sur le hub « Prix de Claude », pas sur le billet (D24, `R1-decisions.md:34`).
 - La fiche de la landing page prévoit une colonne « durée » : le tableau des prix s'écrit sans elle (« Aucun délai par palier ni garantie publiés », `26-reponses-simon-2026-12-10.md:14`).
-- La fiche de l'index des secteurs n'avait pas d'ordre au chapitre 3, parce que ce hub est retiré (« Hubs retirés (décision Simon 2026-10) », `src/data/depublished.ts:75`). Simon le rouvre le 24/12/2026 : `/secteurs`, la liste des métiers, est à créer (§19) ; son ordre s'écrira en 3.14 de `32-strategie.md` à l'arrêt de son modèle.
+- La fiche de l'index des secteurs n'avait pas d'ordre au chapitre 3, parce que ce hub est retiré (décision d'octobre 2026). Simon le rouvre le 24/12/2026 : `/secteurs`, la liste des métiers, est créée le 25/12/2026 (§19) ; son ordre est en 3.14 de `32-strategie.md`.
 
 ### Suite du 23/12/2026 : après la passe 19 du juge
 
@@ -352,7 +352,7 @@ Réponses de Simon à quarante-six questions, puis à trois précisions, dans la
 - **Chiffres des clients.** Google PageSpeed pour Balzeo et Amploi, WooCommerce Analytics pour Les Carnets de Montpellier. Les heures gagnées sont des estimations et s’annoncent comme telles.
 - **Retraits.** Fiche d’Isabelle Diaz ; un nom d’entreprise sur la maquette de la page Toulouse, où la clause reste citée sans lui ; rétention de Balzeo, sans source ; lien vers le règlement européen des litiges en ligne.
 - **Reporté à la mise en ligne du nouveau site** : demande d’indexation à la main, MailerLite, liens Cal, dépôt public.
-- **Attendent encore sa réponse** : le comptage des visites.
+- **Comptage des visites** (24/12/2026 au soir) : « Non, laisse ». Umami et Vercel Web Analytics restent et comptent chaque visite ; la page de confidentialité du nouveau site dira ce qui se passe, sans promettre d’accord préalable.
 - **Notation des maquettes.** Une grille de 240 points, dont 40 propres au type de page et 64 d’animation, et trois notes, la page, l’ensemble et le site (§19) ; aucune vitesse mesurée sur des maquettes ; aucun point pour la ressemblance avec l’ancien site ; « c au juge de trancher pas mon avis personnel ». Les anciennes notes 10/10 n’ont plus de valeur. La grille classe nos versions entre elles : elle ne prédit aucun prix.
 
 ## 19. Décisions de Simon du 24/12/2026, suite : paiement, prix écrits, menu, mise en ligne du nouveau design
