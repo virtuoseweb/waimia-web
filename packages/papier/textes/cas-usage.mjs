@@ -66,7 +66,7 @@ export default {
       note: "**Un agent à 2 000 € et douze mois de Suivi : 3 188 € HT, plus l'usage du modèle.** Le Suivi, c'est l'entretien : dès 99 € HT par mois, dont 30 € d'hébergement, au même prix si les comptes sont à votre nom. Le modèle est refacturé sans marge : moins de 10 dollars par mois pour 300 messages ([le calcul](/services/agents-ia)). [Tous les tarifs](/tarifs)",
       contre: { h3: 'Gardez votre budget si', l: ["Vous recevez moins d'une dizaine de demandes par semaine : une FAQ suffit.", "Votre logiciel de support a déjà un agent : essayez-le d'abord. Intercom compte 0,99 $ par résultat, Zendesk 1,50 à 2,00 $ par résolution au-delà du quota inclus ([prix lus le 28 novembre 2026](/blog/ia-zendesk-intercom-vs-assistant)).", 'Chaque demande est un cas particulier : il vous faut une personne.'] } },
 
-    { id: 'marche', fond: 'papier', 
+    { id: 'marche', ancres: ['etudes-de-cas-du-marche'], fond: 'papier', 
       h2: "Ce que taisent les chiffres publiés ailleurs",
       intro: "Trois études publiées par ceux qui vendent l'outil, relevées en décembre 2026.",
       etiquette: 'Cas documenté, non réalisé par Waimia',
@@ -95,7 +95,7 @@ export default {
     { id: 'questions', fond: 'papier', 
       h2: 'Chatbot, envoi sans relecture, données : vos autres questions',
       questions: [
-        { q: 'Faut-il un chatbot ou un agent IA pour le service client ?', r: ["Un chatbot suffit quand dix questions font le gros du volume et que la réponse ne dépend pas du client. S'il faut ouvrir une commande, prenez un agent."] },
+        { q: 'Faut-il un chatbot ou un agent IA pour le service client ?', r: ["Un chatbot suffit quand dix questions font le gros du volume et que la réponse ne dépend pas du client. S'il faut ouvrir une commande, prenez un [agent IA](/ressources/guides/agent-ia-definition)."] },
         { q: "L'agent peut-il répondre sans relecture ?", r: ["Techniquement, oui. Pas pour un premier pilote. L'envoi direct s'ouvre plus tard, un type de demande à la fois, là où les brouillons partent sans retouche.",
           "L'agent devra alors dire qu'il est une IA, sauf si c'est évident : [l'article 50 du règlement européen](/ressources/guides/chatbot-transparence-article-50) l'exige depuis le 2 août 2026. Il ne joue pas tant qu'une personne relit et envoie."] },
         { q: 'Quelles données de nos clients voit-il, et où partent-elles ?', r: ["Le message, la commande, le suivi du transporteur, jamais les moyens de paiement. Tout passe par l'éditeur du modèle : Anthropic, pour Claude, ou OpenAI. Nous retirons le superflu et fixons la durée de conservation. [Notre démarche RGPD et AI Act](/conformite-ia)",

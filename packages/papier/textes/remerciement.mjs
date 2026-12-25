@@ -21,7 +21,7 @@ export default {
       etapes: [
         { quand: 'Maintenant', p: "Un e-mail de confirmation est parti. S'il n'arrive pas, regardez dans les indésirables." },
         { quand: 'Sous 24 heures ouvrées', p: "Simon répond à votre question, propose une heure, ou vous dit que ce n'est pas pour nous. Sans message de votre part, il vous demande de quoi il s'agit. Client avec une maintenance ? Votre formule peut fixer un délai." },
-        { quand: 'Ensuite', p: "Aucune relance commerciale. Si vous n'y donnez pas suite, l'échange s'arrête là." },
+        { quand: 'Ensuite', p: "Aucune relance commerciale. Si vous n'y donnez pas suite, l'échange s'arrête là, sauf la lettre si vous l'avez demandée." },
       ],
       formation: "Vous avez demandé une formation ? La prise en charge se demande avant la première séance. Lisez [comment financer une formation IA avec l'OPCO](/ressources/guides/financement-formation-ia-opco)." },
 

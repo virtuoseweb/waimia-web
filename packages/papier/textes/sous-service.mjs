@@ -13,7 +13,7 @@ export default {
 
     { id: 'reponse', fond: 'papier', 
       h2: "L'agent lit et note vos demandes, vous gardez devis et délais",
-      reponse: "Un agent IA de qualification de leads est un programme d'intelligence artificielle qui lit chaque demande entrante (formulaire, e-mail ou chat) et la compare à vos critères. Il **écrit en une phrase s'il faut rappeler, et pourquoi**, puis transmet au bon commercial. Votre équipe reprend les cas douteux. Un premier agent : dès 2 000 € HT, sur devis.",
+      reponse: "Un [agent IA](/ressources/guides/agent-ia-definition) de qualification de leads est un programme d'intelligence artificielle qui lit chaque demande entrante (formulaire, e-mail ou chat) et la compare à vos critères. Il **écrit en une phrase s'il faut rappeler, et pourquoi**, puis transmet au bon commercial. Votre équipe reprend les cas douteux. Un premier agent : dès 2 000 € HT, sur devis.",
       limites: "**Il ne chiffre aucun devis, ne promet aucun délai et ne répond rien sur le fond sans votre accord.** Comme tous nos [agents IA pour PME](/services/agents-ia), il tient le journal de ses actions." },
 
     { id: 'exemple', fond: 'agents, nuit', 
@@ -67,10 +67,10 @@ export default {
         ['Des phrases : e-mail, message, chat', '**Un agent IA**', "L'information est noyée dans le texte"],
         ['Les deux', 'Un agent, puis des règles', "L'agent remplit les champs, les règles notent et affectent"],
         ['Surtout des questions de vos clients', '[Un chatbot de service client](/services/agent-support-client)', 'Il répond avec vos documents et passe la main'],
-        ['Quelques demandes par semaine', 'Ni agent, ni règles', 'Un commercial les lit en dix minutes'],
+        ['Quelques demandes par semaine', 'Ni agent, ni règles', 'Un commercial les lit en dix minutes ; commencez par en [recevoir davantage](/services/systeme-acquisition)'],
       ] },
       pasBon: { titre: 'Un agent ne changera rien si', l: ["vous rappelez trois jours plus tard une demande lue en une minute ;", "vous n'avez pas une heure pour vos critères."] },
-      suite: "**Combien de demandes faut-il ?** Au moins 40 par semaine. À 2 minutes l'une et 50 € de l'heure, les lire coûte autant que l'agent la première année, suivi compris (notre estimation, décembre 2026). En dessous, seule l'urgence le justifie. Pour cadrer seul : [la grille d'un premier agent IA](/ressources/outils/grille-cadrage-agent-ia)." },
+      suite: "**Combien de demandes faut-il ?** Au moins 40 par semaine. Comptez 2 minutes par demande et 50 € pour une heure de travail : les lire coûte autant que l'agent la première année, suivi compris (notre estimation, décembre 2026). En dessous, seule l'urgence le justifie. Pour cadrer seul : [la grille d'un premier agent IA](/ressources/outils/grille-cadrage-agent-ia)." },
 
     { id: 'methode', fond: 'pâle', 
       h2: 'Une heure pour vos critères, un test sur vos anciennes demandes',
@@ -96,7 +96,7 @@ export default {
       questions: [
         { q: 'Avec quels CRM ?', r: ["Pipedrive, HubSpot et Odoo : Simon les a déjà reliés. Pour un autre, nous vérifions avant le devis qu'il se branche.", "Sans CRM, commencez par [trier vos e-mails entrants](/blog/trier-emails-entrant-claude-n8n). Nous vous aidons aussi à choisir [un CRM pour PME](/ressources/comparatifs/meilleurs-crm-pme)."] },
         { q: "Comment intégrer l'IA à notre scoring de leads ?", r: ["L'agent remplit les champs, votre note par points continue de calculer. Celle de HubSpot demande une offre Professional ou Enterprise ([aide HubSpot](https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool), lue le 23 décembre 2026)."] },
-        { q: "L'agent peut-il répondre au prospect ?", r: ["Une ou deux questions quand l'essentiel manque, si vous l'y autorisez. Le reste appartient à votre commercial."] },
+        { q: "L'agent peut-il répondre au prospect ?", r: ["Une ou deux questions quand l'essentiel manque, si vous l'y autorisez. Le reste appartient à votre commercial. Pour la suite : [relances et suivi commercial](/services/systeme-commercial)."] },
         { q: 'Que faut-il prévoir pour le RGPD ?', r: ["Ce règlement européen protège les données personnelles. Nous limitons ce que le modèle reçoit, fixons une durée de conservation et vous remettons la fiche pour votre registre. [RGPD et agents IA : 12 points à vérifier](/ressources/guides/rgpd-agents-ia-checklist)"] },
         { q: 'Nos demandes peuvent-elles rester chez nous ?', r: ["Oui, avec un modèle ouvert installé sur votre serveur ([agents IA open source](/services/agents-ia-open-source)). Nous vérifions d'abord qu'il lit assez bien."] }] },
 

@@ -65,17 +65,15 @@ export default {
       intro: "Exemple type : lundi, 9 heures, dans une PME.",
       avant: { h3: 'Une boîte partagée, quatre lecteurs', l: ['Personne ne sait qui a déjà répondu.', 'Une demande urgente ressemble aux autres, et attend.'] },
       apres: { h3: 'Un agent de tri, sous contrôle', l: ['La bonne personne reçoit la tâche, résumée en trois lignes.', "Ce qu'il ne sait pas classer reste « à trier »."] },
-      bacs: ['Devis', 'Support', 'Factures', 'À trier'],
-      boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      mention: "45 minutes en visio, et la réponse écrite : ce qu'un agent trierait chez vous." },
+      bacs: ['Devis', 'Support', 'Factures', 'À trier'] },
 
     { id: 'choisir', fond: 'papier', 
       h2: 'Souvent, une automatisation suffit',
       intro: "Si la règle s'écrit « si ceci, alors cela », [automatiser la tâche](/services/automatisations) coûte moins cher qu'un agent, avec moins d'erreurs.",
       table: { legende: 'Notre conseil', tetes: ['Votre situation', 'Ce que nous conseillons'], lignes: [
         ["Une personne veut un assistant qui garde son objectif d'un jour à l'autre", "[Un agent tout prêt](/ressources/guides/claude-duet) : ChatGPT dots, ouvert en France ; Claude Duet, pas encore"],
-        ['La mission vit dans vos outils, avec journal et validation', '**Un agent sur mesure**, sur Claude ou OpenAI'],
-        ['Vos données doivent rester chez vous', 'Un modèle installé chez vous et un [agent IA open source](/services/agents-ia-open-source)'],
+        ['La mission vit dans vos outils, avec journal et validation', '**Un agent sur mesure**, sur [Claude](/services/integration-claude) ou OpenAI'],
+        ['Vos données doivent rester chez vous', 'Un modèle installé chez vous et un [agent IA open source](/services/agents-ia-open-source), comme [Hermes Agent ou OpenClaw](/ressources/comparatifs/hermes-agent-vs-openclaw)'],
       ] },
       pasBon: { titre: "Un agent n'est pas la bonne réponse si", l: ['une erreur ne se rattrape pas et personne ne validera ;', "ses informations ne sont écrites nulle part ;", "il s'agit de quelques cas par mois."] },
 },
@@ -94,7 +92,7 @@ export default {
       etapes: [
         { t: 'Écrire la mission', d: "À faire seul : [la grille de cadrage d'un agent IA](/ressources/outils/grille-cadrage-agent-ia)." },
         { t: "Isoler l'agent", d: "Un compte dédié, des droits limités." },
-        { t: "Intégrer l'agent à vos outils", d: "Par leur accès officiel (API), par n8n, qui relie les logiciels, ou par MCP, qui branche une IA. Déjà reliés : Pipedrive, HubSpot, Odoo, PayFit, Graneet." },
+        { t: "Intégrer l'agent à vos outils", d: "Par leur accès officiel (API), par n8n, qui relie les logiciels, ou par MCP, qui branche une IA. [Déjà reliés](/technologies) : Pipedrive, HubSpot, Odoo, PayFit, Graneet." },
         { t: 'Écrire les garde-fous', d: "Qui valide quoi, quel budget, comment l'arrêter." },
         { t: 'Exploiter et mettre à jour', d: 'Mises à jour testées, corrections humaines comptées.' }],
       garder: { h3: 'Vous arrêtez, voici ce qui reste', intro: "Vous reprenez le code et les accès quand vous le demandez.",
@@ -122,9 +120,9 @@ export default {
       questions: [
         { q: 'Chatbot, agent IA, agent autonome : quelle différence ?', r: ["Un chatbot répond dans une fenêtre. Un agent agit : il crée un ticket, met à jour une fiche. Un agent autonome enchaîne une tâche complexe sans validation : à garder pour ce qui se rattrape."] },
         { q: 'Quelles données confier à un agent IA ?', r: ["Le strict nécessaire : vos documents en lecture, l'écriture limitée aux actions prévues. Santé, paie et secrets d'affaires demandent un cadrage d'abord. Côté RGPD (données personnelles) : un journal et une ligne à votre registre."] },
-        { q: 'Quels éditeurs proposent des agents IA avec supervision humaine ?', r: ["Dust, où l'agent [demande un accord outil par outil](https://docs.dust.tt/docs/user-documentation/agents/tools). Microsoft Copilot Studio, qui [attend une réponse](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop). Limova, [selon vos réglages](/blog/limova-avis-alternative). À comparer : [Dust ou agent sur mesure](/blog/dust-vs-agent-sur-mesure)."] },
+        { q: 'Quels éditeurs proposent des agents IA avec supervision humaine ?', r: ["Dust, où l'agent [demande un accord outil par outil](https://docs.dust.tt/docs/user-documentation/agents/tools). Microsoft Copilot Studio, qui [attend une réponse](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop). Limova, [selon vos réglages](/blog/limova-avis-alternative). Pour rédiger des communications client réglementées, faites valider chaque envoi. À comparer : [Dust ou agent sur mesure](/blog/dust-vs-agent-sur-mesure)."] },
         { q: 'Un agent peut-il traiter la messagerie la nuit ?', r: ["Oui, pour le travail courant : il lit, classe et prépare. La validation attend le matin."] },
-        { q: "Agence, freelance ou outil prêt à l'emploi : que choisir ?", r: ["L'outil suffit si la tâche ressemble à ce qu'il fait déjà ; un freelance, si l'agent est isolé. Une agence ajoute le cadrage et le lien avec vos outils. Si Simon est absent, un partenaire prend le relais."] }] },
+        { q: "Agence, freelance ou outil prêt à l'emploi : que choisir ?", r: ["L'outil suffit si la tâche ressemble à ce qu'il fait déjà ; un freelance, si l'agent est isolé. Une agence ajoute le cadrage et le lien avec vos outils. Si Simon est absent, un partenaire prend le relais. Pour le construire vous-même : la [formation agents IA](/formations/agents-ia)."] }] },
 
     { id: 'audit', fond: 'nuit', 
       h2: 'Parlons de la tâche à confier à un agent',

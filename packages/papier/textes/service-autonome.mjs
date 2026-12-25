@@ -58,7 +58,7 @@ export default {
       ecrit: "À l'écrit, nous en avons livré. [Createca](/cas-clients/createca), centre d'art-thérapie, décrit en français ce qui change sur son site ; l'agent le fait, attend l'accord, publie.",
       legende: 'appels par jour',
       cas: [
-        { h3: 'Cas documenté, non réalisé par Waimia', nom: 'Clinique mutualiste de Pessac', p: "En imagerie, 300 appels par jour en moyenne restaient sans réponse ([actualité de la clinique](https://www.clinique-pessac.fr/275-actualites/1340-centre-d-imagerie-medicale-et-consultations-de-pessac-deploiement-d-un-assistant-vocal-intelligent.html), 10 juin 2026). Après un test, elle a gardé son assistant vocal pour les demandes simples, puis l'a ouvert à trois autres consultations." },
+        { h3: 'Cas documenté, non réalisé par Waimia', nom: 'Clinique mutualiste de Pessac', p: "En imagerie, 300 appels par jour en moyenne restaient sans réponse ([actualité de la clinique](https://www.clinique-pessac.fr/275-actualites/1340-centre-d-imagerie-medicale-et-consultations-de-pessac-deploiement-d-un-assistant-vocal-intelligent.html), 10 juin 2026). Après un test, elle a gardé son assistant vocal pour les demandes simples, puis l'a ouvert à d'autres consultations, dont l'orthopédie et l'anesthésie." },
         { h3: "À l'écrit, en test chez un client", nom: 'Brow.X, produits pour cils et sourcils', p: "L'agent prépare la réponse à partir de la commande. L'équipe la relit avant l'envoi.", lien: ["L'agent IA pour le SAV de Brow.X", '/cas-clients/brow-x-professionnel'] }] },
 
     { id: 'choisir', fond: 'agents, jour', 
@@ -86,7 +86,7 @@ export default {
         ['Démarche un particulier', "Interdit sans son accord préalable, depuis le 11 août 2026 (CNIL)", 'Nous le déconseillons'],
       ], sources: 'Les textes, relus le 23 décembre 2026', note: "[Lignes directrices de la Commission](https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-07/guidelines_on_the_implementation_of_the_transparency_obligations_for_certain_ai_systems_under_article_50_of_the_ai_act_bzptwqhk0ikg1dtlddap41psfy_131215.pdf) sur l'AI Act, la loi européenne sur l'IA ; CNIL sur [l'enregistrement](https://www.cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses) et [la prospection](https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles)." },
       responsable: "L'annonce est l'affaire du fournisseur de l'agent : vous, peut-être, s'il est développé sous votre nom. Votre avocat tranche.",
-      suite: "À lui transmettre : [des exemples d'annonce selon l'article 50](/ressources/guides/chatbot-transparence-article-50) et [les 12 points RGPD d'un agent IA](/ressources/guides/rgpd-agents-ia-checklist)." },
+      suite: "À lui transmettre : [des exemples d'annonce selon l'article 50](/ressources/guides/chatbot-transparence-article-50) et [les 12 points RGPD d'un agent IA](/ressources/guides/rgpd-agents-ia-checklist). Pour le reste du règlement : [AI Act et PME, vos obligations](/blog/ai-act-pme-utilisatrice-ia)." },
 
     { id: 'methode', fond: 'agents, nuit', 
       h2: "Nous ouvrons d'abord les heures où ça ne répond pas",

@@ -7,8 +7,7 @@ export default {
       h1: 'Application ou logiciel métier : définition et exemples par service dans une PME',
       lede: "Une application métier est un logiciel qui gère le cœur de l'activité d'une entreprise : ses devis, ses chantiers, ses interventions. Ma règle : achetez par défaut.",
       boutons: [['15 min avec Simon', 'APPEL']],
-      mention: "Un appel gratuit de 15 min, et mon avis : acheter, développer ou attendre. L'audit, 45 min, couvre toute l'entreprise, compte rendu écrit compris.",
-      bande: "Un logiciel du marché convient à beaucoup d'entreprises. Votre process a peut-être une autre forme." },
+      mention: "Un appel gratuit de 15 min, et mon avis : acheter, développer ou attendre. L'audit, 45 min, couvre toute l'entreprise, compte rendu écrit compris." },
 
     { id: 'reponse', forme: 'la réponse à gauche, quatre repères à droite',
       h2: "Qu'est-ce qu'une application métier ?",
@@ -48,7 +47,7 @@ export default {
       corps: [
         { p: "Des situations types, pas des cas clients. Les logiciels cités sont à essayer d'abord, sans classement." },
         { forme: 'exemples', quand: 'Le standard ne suffit plus quand', lignes: [
-          { scene: 'devis', h3: 'Devis et ventes', fait: 'Elle chiffre selon vos règles, envoie le devis, suit la signature et relance.', cale: 'une seule personne connaît les règles de prix : options, coefficients, métrés.', voir: 'À essayer : [Pipedrive ou HubSpot](/ressources/comparatifs/meilleurs-crm-pme) pour les ventes, Obat ou Tolteck pour les travaux. Sinon, le [devis automatisé](/ressources/guides/devis-automatise).' },
+          { scene: 'devis', h3: 'Devis et ventes', fait: 'Elle chiffre selon vos règles, envoie le devis, suit la signature et relance.', cale: 'une seule personne connaît les règles de prix : options, coefficients, métrés.', voir: 'À essayer : [Pipedrive ou HubSpot](/ressources/comparatifs/meilleurs-crm-pme) pour les ventes, Obat ou Tolteck pour [le bâtiment](/secteurs/batiment). Sinon, le [devis automatisé](/ressources/guides/devis-automatise).' },
           { scene: 'planning', h3: 'Planning et interventions', fait: "Elle affecte les interventions, garde la trace et s'ouvre sur le téléphone du technicien.", cale: 'le planning se ressaisit chaque semaine et finit en doubles réservations.', voir: 'À essayer : Praxedo. Sinon, le [back-office sur mesure](/services/back-office-sur-mesure).',
             avant: "Les comptes rendus arrivent par messagerie, l'assistante les recopie pour facturer.", apres: 'Le technicien dépose compte rendu et photos depuis son téléphone, et la ligne de facture se prépare.' },
           { scene: 'chantier', h3: 'Suivi de chantier', fait: "Elle réunit l'avancement, les photos, les réserves et les comptes rendus.", cale: 'votre client téléphone pour savoir où en sont les travaux.', voir: 'À essayer : Batappli, Obat ou Graneet ([six logiciels de chantier comparés](/ressources/comparatifs/logiciel-gestion-chantier-btp)). Sinon, le [portail client sur mesure](/services/portail-client).' },
@@ -81,8 +80,8 @@ export default {
     { id: 'prix', court: 'Prix', h2: 'Combien coûte une application métier ?',
       corps: [
         { p: "Achetée, elle coûte un abonnement ou une licence, au tarif de l'éditeur." },
-        { p: "Chez Waimia, une première version sur mesure se chiffre sur devis, **dès 2 000 € HT**, mise en service comprise. Le prix monte avec le nombre de logiciels à brancher et l'état de vos données ([tous les tarifs](/tarifs))." },
-        { p: "Le délai est écrit dans votre devis. Repère : six semaines pour le site d'abonnements des Carnets de Montpellier." },
+        { p: "Chez Waimia, une [première version](/blog/poc-ou-mvp-differences-pme) sur mesure se chiffre sur devis, **dès 2 000 € HT**, mise en service comprise. Le prix monte avec le nombre de logiciels à brancher et l'état de vos données ([tous les tarifs](/tarifs))." },
+        { p: "Le délai est écrit dans votre devis. Repère : six semaines pour le site des Carnets de Montpellier, espace membre compris." },
         { note: ['Avant de demander un devis', "[Combien coûte un logiciel métier sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure), avec les prix de trois prestataires.", "[Modèle de cahier des charges d'une application métier](/ressources/outils/modele-cahier-des-charges-application-metier), pour écrire votre besoin."] },
         { p: 'Pour comparer, posez les deux additions sur 36 mois, hors taxes.' },
         { forme: 'boulier', legende: "Une perle, un mois. L'abonnement pèse autant chaque mois ; le sur-mesure, surtout au début.", additions: [
