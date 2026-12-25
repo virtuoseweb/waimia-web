@@ -1,5 +1,7 @@
 # 35. Modèles de page à prototyper : inventaire exhaustif avant la refonte
 
+**Au 25/12/2026, chaque modèle de cet inventaire est en ligne** (PR #397, `29-goal-excellence-pages.md` §20). Les 46 modèles et leur version sont dans `packages/papier/pages.json` ; les notes des jurés, dans l'index des prototypes.
+
 Date : 12/12/2026. Branche `docs/strategie-goal`, worktree `goal-excellence`. Demande de Simon : « tous les modèles de chaque page (accueil, lp, hub, etc.) tout sans exceptions », avec le contenu amélioré, le nouveau design, les recommandations du Drive SEO et des dernières PR, et des modèles créés « si besoin ». Ce fichier est l'inventaire ; il ne modifie ni 29-, ni 32-, ni 33-.
 
 Mis à jour le 24/12/2026 : l'ordre et les lots des quatre modèles dérivés, le secteur partenaire, les cas clients sans résultat mesuré et l'accent bleu suivent `32-strategie.md` (sections 3.3, 3.4, 3.5, 3.7, 3.9, 3.13, 3.15 et 7) ; les formulaires, la page de remerciement, la clôture de `/tarifs/marketing-digital` et les offres de Claude suivent la PR #390 (commit `b5536192`) ; le menu, la mise en ligne du nouveau design, la notation, les modèles dérivés, `/secteurs`, le bon de commande et les déplacements suivent les décisions de Simon du 24/12/2026 (`29-` §19). Un lot L ou V nommé ici est un cahier des charges : son travail part dans le lot n° de `32-` 6.1 qui met la page en ligne. Le reste garde sa date.
@@ -207,7 +209,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ### 4.5 `lp-orientation` (dérivé de `landing`, à dessiner après le 31/12/2026)
 
-- État : `/lp` sert la page ; la clé de registre est `/lp/hub` (`src/pages/lp/[...slug].astro:18-25` ; `curl` : `/lp` 200, `/lp/hub` 404).
+- État : `/lp` sert la page ; la clé de registre est `/lp/hub` (`src/pages/lp/[...slug].astro` au commit `bd87465b`, lignes 18 à 25 ; `curl` : `/lp` 200, `/lp/hub` 404).
 - Contenu actuel : H1 « Quel système freine votre croissance ? », une grille de situations, une barre de preuves, trois cas, clôture « on vous oriente en 45 minutes » ; quatre problèmes, quatre systèmes (description du JSON).
 - À prototyper : chaque situation mène à une LP fille ; même en-tête réduit et même pied que `landing` (Q5) ; un seul CTA ; cas avec accord seulement (Q32).
 - Étape décision, CTA `CONTACT` (32-§1.3). Ordre propre, en exception de 32-§3.9 : cinq sections, dans l'ordre servi. Lots : L7b, V9, P1.
@@ -421,7 +423,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ### 4.32 `ressource-galerie-lp`
 
-- Ordre de 32-§3.14 : `hero-split-media`, `direct-answer`, `site-showcase` et `editorial-prose` (`src/data/exemples-landing-pages.ts:424-449`), `lead-capture-band`, `used-service-callout`, FAQ, `cta-band` `LEAD`.
+- Ordre de 32-§3.14 : `hero-split-media`, `direct-answer`, `site-showcase` et `editorial-prose` (`src/data/exemples-landing-pages.ts` au commit `bd87465b`, lignes 424 à 449), `lead-capture-band`, `used-service-callout`, FAQ, `cta-band` `LEAD`.
 - Requête « exemples landing pages », lead magnet `grille-audit-site-internet` (32-§1.3).
 - Lots : L7e, V11, P3.
 
