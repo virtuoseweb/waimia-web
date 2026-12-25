@@ -21,6 +21,9 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
   (lire son `README.md`) : la route garde sa tête et ses données structurées, puis demande
   `pagePapier(collection, slug)` ou `pageUnique(nom)` (`src/lib/papier.ts`), rendu par
   `src/layouts/Papier.astro`. Un contenu ajouté dans `src/content/` se monte seul, sans toucher au design.
+- Vingt-six adresses servent leur propre maquette, texte compris (`DESSINEES`, `packages/papier/rend.mjs`) : leur texte
+  se corrige dans `packages/papier/textes/<nom>.mjs`, plus dans `src/content/`, qui ne garde que leur titre, leur
+  description, leurs dates et leur catégorie. Les autres pages passent par le modèle général de leur famille.
 - Avant de pousser un contenu : `node packages/papier/essai.mjs <collection>/<slug>` (0 à revoir). Phrase perdue,
   image absente, ancre morte ou titre abîmé se corrige dans le contenu ; un défaut de dessin, dans la pièce.
 - Corriger la pièce, jamais une page : scènes dans `gen/scenes/`, pièces communes dans `kit-v15/` ; une pièce
@@ -92,6 +95,7 @@ Design
 - Décider alignement, densité et fond par rôle de section, pas par règle uniforme .
 - Un type de page = un template canonique ; sous-page : air de famille, pas copie de la home.
 - Effet livré seulement s'il est vu à l'écran, aux deux tailles, sur une vraie page.
+- Avant d'écrire « la maquette est en ligne » : comparer la page servie à sa maquette, texte et dessins (part de mots communs, hauteur des parties). Le 25/12/2026, 17 familles servaient un modèle général rempli des anciens textes, et l'index disait l'inverse.
 - Hero : un seul lede (subtitle seulement si distinct) ; preuve : bas des CTA ≤ hauteur du viewport à 390×844.
 - Étalon désigné par Simon : le lire en entier et le mesurer avant de reproduire.
 

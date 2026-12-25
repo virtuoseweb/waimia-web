@@ -84,7 +84,7 @@ export default {
       cartes: [
         { titre: 'Desangles Peinture, artisan dans le Gers', p: 'Le plus proche de Toulouse, fait entièrement à distance. En 10 semaines, de la page 6 à la page 1 de Google sur de nombreux mots-clés locaux (relevé en 2026).', lien: '[Desangles Peinture](/cas-clients/desangles-peinture)' },
         PROJETS.carnets, PROJETS.browx],
-      passage: "Un cas toulousain à lire, qui n'est pas le nôtre. À Saint-Martin-du-Touch, Dedienne Aerospace fait vérifier ses devis et conditions clients par une IA reliée à son logiciel de gestion. Gain annoncé : jusqu'à 1,75 jour par semaine, pour 50 000 à 100 000 € ([Bpifrance](https://conseil.bpifrance.fr/accelerez-ia/cas-usage/Dedienne-Aerospace), juin 2026). Une PME commence plus petit, par une question : à qui est le plan ?" },
+      passage: "Un cas toulousain à lire, qui n'est pas le nôtre. À Saint-Martin-du-Touch, Dedienne Aerospace fait vérifier ses devis et conditions clients par une IA reliée à son logiciel de gestion. Gain annoncé : 1,75 jour par semaine, pour 50 000 à 100 000 € ([Bpifrance](https://conseil.bpifrance.fr/accelerez-ia/cas-usage/Dedienne-Aerospace), juin 2026). Une PME commence plus petit, par une question : à qui est le plan ?" },
 
     { id: 'plan', fond: 'sombre', 
       h2: 'Pouvez-vous montrer le plan d’un client à une IA ?',
@@ -114,17 +114,18 @@ export default {
         { h3: "Votre problème n'est pas un mail ?", p: "Un suivi qui déborde d'un tableur devient une [application métier](/services/applications-internes). Une réponse que personne ne retrouve demande une [base de connaissance](/services/base-de-connaissance-ia)." }] },
 
     { id: 'questions', fond: 'papier', 
-      h2: "Distance, n8n, formation : ce qu'il reste à savoir",
+      h2: "Distance, n8n, Make, formation : ce qu'il reste à savoir",
       questions: [
         { q: 'Travailler à distance avec un prestataire IA, est-ce que ça marche ?', r: ["Oui, à une condition : quelqu'un chez vous porte le projet et connaît la tâche. Sans cette personne, un prestataire installé en bas de votre rue ne ferait pas mieux."] },
-        { q: "Pourquoi vous plutôt qu'une agence IA toulousaine ?", r: ["Parce que la personne qui mène l'audit construit aussi l'outil, et que vous jugez une première tâche, mesurée, avant d'engager la suite. Si Simon est absent, un partenaire prend le relais."] },
-        { q: 'Un sous-traitant aéronautique peut-il automatiser ses tâches administratives ?', r: ["Oui : consultations de prix, dossiers de conformité, relances de fournisseurs. Notre page [industrie et logistique](/secteurs/industrie-logistique) donne cinq tâches d'atelier, avec la consigne à coller."] },
+        { q: "Pourquoi vous plutôt qu'une agence IA toulousaine ?", r: ["Parce que la personne qui mène l'audit construit aussi l'outil, et que vous jugez une première tâche, mesurée, avant d'engager la suite : c'est [notre méthode](/agence/methode). Si Simon est absent, un partenaire prend le relais."] },
+        { q: 'Un sous-traitant aéronautique peut-il automatiser ses tâches administratives ?', r: ["Oui : consultations de prix, dossiers de conformité, relances de fournisseurs. Notre page [industrie et logistique](/secteurs/industrie-logistique) donne cinq tâches d'atelier, avec la consigne à coller. Vous vendez de l'ingénierie ou de l'informatique ? Voyez [l'IA pour les ESN](/secteurs/esn)."] },
         { q: 'Installez-vous n8n sur nos serveurs ?', r: ["Oui, avec les sauvegardes et la procédure de mise à jour. Sinon, nous vous réservons un serveur et nous le gérons. Pour modifier vos automatisations vous-mêmes, prenez un compte n8n à votre nom : la [formation n8n](/formations/n8n) sert à cela."] },
+        { q: 'Existe-t-il une agence spécialisée en automatisation Make à Toulouse ?', r: ["Oui, à distance depuis Bordeaux. Nous construisons les scénarios Make avec vos connexions, et nous vous les remettons documentés. Vous avez déjà un compte ? Nous travaillons dessus. L'abonnement Make est à votre charge, au coût réel, sans marge."] },
         { q: 'Proposez-vous une formation IA à Toulouse ?', r: ["Oui, pour votre équipe seule, à distance ou dans vos locaux, la journée sur place en plus : 10 heures, huit personnes au plus, 2 000 € HT la session. Nos [formations IA](/formations) passent par Akigora, organisme certifié Qualiopi."] }] },
 
     { id: 'cloture', fond: 'sombre', 
       h2: 'Commençons par 45 minutes en visio.',
-      texte: ["Racontez-nous le trajet d'une consultation de prix, du mail à l'offre. Ou montrez-nous la tâche que vous refaites chaque semaine."],
+      texte: ["Racontez-nous le trajet d'une consultation de prix, du mail à l'offre. Ou montrez-nous la tâche que vous refaites chaque semaine. Vous hésitez entre plusieurs ? Voyez [laquelle automatiser en premier](/ressources/guides/taches-a-automatiser-pme)."],
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ["Comment se passe l'audit", '/audit-ia-pme']],
       mention: 'Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.',
       qui: 'Appel direct avec Simon, sans commercial.',

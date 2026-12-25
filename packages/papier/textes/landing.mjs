@@ -28,7 +28,7 @@ export default {
       boutons: [["Réserver l'audit gratuit", '#formulaire']],
       mention: "45 minutes sur la vôtre, puis notre avis par écrit.",
       cout: { h3: "Ce qu'une tâche répétée vous coûte aujourd'hui", tetes: ['Temps par semaine', 'Coût par an'], lignes: [['2 heures', '4 600 €'], ['5 heures', '11 500 €'], ['10 heures', '23 000 €']],
-        note: "Nos hypothèses, à remplacer par vos chiffres : 50 € l'heure, charges comprises, et 46 semaines travaillées.",
+        note: "Nos hypothèses, à remplacer par vos chiffres : 50 € pour une heure de travail, charges comprises, et 46 semaines travaillées.",
         suite: "Le temps récupéré se mesure après la mise en service." } },
 
     { id: 'preuve', fond: 'papier', 

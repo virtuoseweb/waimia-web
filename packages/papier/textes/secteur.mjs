@@ -24,8 +24,8 @@ export default {
       editeurs: [
         { nom: 'Pennylane', ecrit: "« Envoi automatique de demande comptable » : un message part quand un paiement reste 15 jours sans facture ([aide de Pennylane](https://help.pennylane.com/fr/articles/18635-echanger-avec-un-client-sur-pennylane), décembre 2026).", question: 'Sur lesquels de nos dossiers est-il activé ?' },
         { nom: 'ACD', ecrit: "i-Banque envoie son relevé au client, qui y joint la pièce. L'envoi peut être automatisé ([fiche d'ACD](https://www.acd-groupe.fr/wp-content/uploads/2026/04/FP-i-Banque_Avril2026-1.pdf), 2026).", question: "L'envoi automatique est-il en marche chez nous ?" },
-        { nom: 'Cegid', ecrit: "Une plateforme commune au cabinet et à ses clients, ouverte par API à d'autres logiciels ([Cegid](https://www.cegid.com/fr/solutions/expertise-comptable/), décembre 2026).", question: 'Relance-t-elle seule un client quand une pièce manque ?' },
-        { nom: 'Sage', ecrit: "Dans Sage for Accountants, l'IA extrait et préremplit les informations de la facture.", question: 'Peut-on exporter la liste des paiements sans pièce ?' }],
+        { nom: 'Cegid', ecrit: "Une plateforme commune au cabinet et à ses clients, qui reprend aussi les flux de paie, de caisse et de facturation d'autres logiciels ([Cegid](https://www.cegid.com/fr/solutions/expertise-comptable/), décembre 2026).", question: 'Relance-t-elle seule un client quand une pièce manque ?' },
+        { nom: 'Sage', ecrit: "Dans Sage for Accountants, l'IA extrait et préremplit les informations de la facture ([Sage](https://www.sage.com/fr-fr/experts-comptables/saisie-comptable-automatique/), décembre 2026).", question: 'Peut-on exporter la liste des paiements sans pièce ?' }],
       chute: "Si cela suffit, gardez votre budget. Pas de réponse ? L'audit dit si l'outil que vous payez s'en charge.",
       reste: { h3: 'Ce qui reste à la main, et où nous travaillons', l: [
         'Les dossiers en comptabilité de trésorerie : le réglage de Pennylane ne les couvre pas.',
@@ -75,10 +75,10 @@ export default {
       table: { legende: "Automatisation de la saisie comptable et de ce qui l'entoure", tetes: ['Tâche', 'Ce que vous recevez', 'Avec quoi', 'Risque'], lignes: [
         ['Réclamer les pièces', 'La liste par client, prête à partir', 'n8n', 'Faible'],
         ['Recevoir et ranger', 'La pièce au bon dossier, un accusé pour le client', 'n8n', 'Faible'],
-        ['Lire une facture, proposer un compte', "L'écriture préparée, à valider", 'Votre logiciel, puis Claude', 'Moyen : un mauvais compte passe vite'],
+        ['[Lire une facture](/services/agent-traitement-documents), proposer un compte', "L'écriture préparée, à valider", 'Votre logiciel, puis Claude', 'Moyen : un mauvais compte passe vite'],
         ['Contrôler avant relecture', 'Les doublons, les montants inhabituels, la TVA absente', 'n8n et Claude', 'Moyen'],
-        ['Suivre les [factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)', "L'écart entre la facture et le paiement prévu", 'n8n ou Make', 'Moyen'],
-        ['Répondre aux questions courantes', 'Un brouillon, sans conseil individuel', '[Agent IA](/services/agents-ia)', 'Moyen'],
+        ['Suivre les [factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)', "L'écart entre la facture et le paiement prévu", 'n8n ou [Make](/services/automatisation-make)', 'Moyen'],
+        ['Répondre aux questions courantes', 'Un brouillon, sans conseil individuel', '[Agent IA](/services/agents-ia) et [base de connaissance](/services/base-de-connaissance-ia)', 'Moyen'],
         ['Préparer la révision', "Les écarts d'un exercice à l'autre, avec leur pièce", 'Claude', 'Élevé : une erreur plausible se voit mal'],
       ],
         note: "n8n et Make enchaînent des actions entre vos logiciels ; Claude est un modèle d'IA. Le risque est notre appréciation : refaites-la avec [la grille des tâches à automatiser](/ressources/outils/grille-taches-a-automatiser)." },

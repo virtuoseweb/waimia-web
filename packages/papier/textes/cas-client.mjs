@@ -79,7 +79,7 @@ export default {
         ['Une page de plus', "Quand cinq ne suffisent pas", '150 €'],
         ['Le lien vers votre CRM', "Chaque demande s'y inscrit seule", '500 €'],
         ["L'agent qui publie", 'Mise en service et formation comprises', 'Dès 2 000 €, sur devis'],
-        ["L'entretien du site, facultatif", "30 € d'hébergement compris", 'Dès 79 € par mois'],
+        ["L'entretien du site, facultatif", "30 € d'hébergement compris", "Dès 79 € par mois, 99 € avec l'agent"],
       ], note: "Le budget d'Amploi n'est pas publié. Textes, photos et nom de domaine restent à votre charge. Pour une boutique : [tous nos tarifs](/tarifs)." },
       pour: { h3: 'Prenez un site codé quand', l: ['Vous voulez publier en parlant à un agent.', 'Vos clients vous cherchent sur leur téléphone.'] },
       contre: { h3: 'Évitez le site codé quand', l: ["Votre équipe connaît déjà WordPress et publie souvent."] },
@@ -91,7 +91,7 @@ export default {
         { q: "Qu'est-ce qu'Amploi ?", r: ["Amploi est une entreprise adaptée et une SCIC, société coopérative d'intérêt collectif, à Beauvais et à Cergy. Depuis 2010, elle suit les obligations RH de grandes entreprises : visites médicales, paie, données. Sa plateforme, VigiScope, suit plus de 85 000 salariés selon amploi.fr."] },
         { q: 'Un agent peut-il publier une erreur en notre nom ?', r: ["Oui, comme une personne pressée. Il suit donc des consignes écrites, et chaque version du site est gardée : la précédente se remet en place. Chez vous, il peut attendre votre accord avant de publier."] },
         { q: 'Faut-il HubSpot pour relier un formulaire ?', r: ["Non. Simon a déjà relié HubSpot, Pipedrive et Odoo. Pour un autre logiciel, nous vérifions avant tout devis qu'il accepte les connexions."] },
-        { q: 'Les assistants IA citent-ils Amploi ?', r: ["Nous ne le savons pas encore. Le site porte une description que les moteurs savent lire (schema.org) et un fichier pour les assistants (llm.md), dont Google dit ne pas avoir besoin. La démonstration montre [ce que les assistants IA lisent](/demonstrations/site-web-intelligent) sur ces pages."] },
+        { q: 'Les assistants IA citent-ils Amploi ?', r: ["Nous ne le savons pas encore. Le site porte une description que les moteurs savent lire (schema.org) et un fichier pour les assistants (llm.md), dont Google dit ne pas avoir besoin. La démonstration montre [ce que les assistants IA lisent](/demonstrations/site-web-intelligent) sur ces pages. Pour les vôtres, voyez notre [référencement IA](/services/referencement-ia)."] },
         { q: 'Peut-on parler à ce client ?', r: ["Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation."] }] },
 
     { id: 'realisations', fond: 'sombre', 

@@ -79,7 +79,7 @@ export default {
         { t: 'Le programme et le devis', p: "Le niveau, vos tâches, les séances et leurs dates, choisies avec vous : tout est écrit avant de signer." },
         { t: 'La réponse sur le financement', p: "Nous regardons la prise en charge avec vous et Akigora. Attendez la réponse de votre opérateur de compétences (OPCO) pour signer." },
         { t: 'Les séances', p: "Huit personnes au plus, entre collègues, sur vos documents. Dix heures font un jour et demi environ ; vingt heures, trois jours." },
-        { t: 'La suite, sans nous', p: "Consignes, skills et règles restent écrits. Un référent de chez vous les fait vivre." },
+        { t: 'La suite, sans nous', p: "Consignes, skills et règles restent écrits. Un référent de chez vous les fait vivre, et relève les progrès à 30 et 90 jours avec [le plan de montée en compétence](/ressources/outils/plan-montee-en-competence-ia-equipe)." },
       ],
       suivi: { h3: "Aucun suivi n'est compris après la session", p: "C'est pour cela que tout s'écrit, et qu'un référent est formé. S'il vous faut un suivi, demandez-le avant le devis." } },
 

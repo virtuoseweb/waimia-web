@@ -10,7 +10,7 @@ export default {
       lede: "Quelqu'un chez vous a confié l'e-mail d'un client à une intelligence artificielle. En aviez-vous le droit ? Le CEPD, qui réunit les CNIL d'Europe, refuse de lister les usages permis. **Il reprend les trois questions du RGPD, et vos réponses tiennent sur une page.**",
       boutons: [['15 min avec Simon', 'APPEL']],
       mention: "Appel gratuit de 15 minutes avec Waimia, agence IA. Vous repartez avec l'usage à traiter en premier.",
-      signature: { nom: 'Simon Beros', maj: 'Écrit le 17 novembre 2026, sources relues le 24 décembre 2026', lecture: '9 min de lecture' } },
+      signature: { nom: 'Simon Beros', maj: 'Écrit le 17 novembre 2026, sources relues le 25 décembre 2026', lecture: '9 min de lecture' } },
 
     { id: 'reponse', fond: 'papier', 
       h2: 'Intérêt légitime et IA : que devez-vous écrire, et quand ?',
@@ -72,10 +72,10 @@ export default {
       couverture: 'Charte IA pour PME',
       champs: ['E-mail professionnel', 'Entreprise (facultatif)'],
       bouton: 'Recevoir la charte IA',
-      mention: 'Neuf articles, 5 pages, envoyés par e-mail en Word et en PDF.',
+      mention: 'Neuf articles, un PDF de 15 pages envoyé par e-mail. La version Word se télécharge sur la page de la charte.',
       relance: "Simon vous écrit une fois, trois jours plus tard, sauf refus ici ou dans l'e-mail. Aucune liste sans votre accord.",
       refus: "Je préfère que Simon ne m'écrive pas trois jours plus tard.",
-      apres: ["À lire avant de donner votre adresse : [la charte IA, en extraits](/ressources/outils/charte-ia-entreprise), et notre [politique de confidentialité](/politique-confidentialite)."] },
+      apres: ["À lire avant de donner votre adresse : [la charte IA, en entier](/ressources/outils/charte-ia-entreprise), et notre [politique de confidentialité](/politique-confidentialite)."] },
 
     { id: 'analyse', fond: 'papier', 
       h2: "Comment écrire l'analyse en une page, avant de commencer ?",

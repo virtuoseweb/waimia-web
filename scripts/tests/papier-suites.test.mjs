@@ -19,8 +19,9 @@ test('chaque article finit sur l’appel de quinze minutes, puis sur ce que son 
     const corps = await monte('blog', id), fin = bloc(corps, 'cloture'), plan = CODE.planCta({ collection: 'blog', id, category: d.category, type: d.type, cta_intent: d.cta_intent, lead_magnet: d.lead_magnet });
     const boutons = adresses(fin.slice(fin.indexOf('class="ctas"')));
     intentions.add(plan.intent);
-    assert.match(boutons[0], /^https:\/\/cal\.com\//, id);
-    assert.equal(boutons[1], plan.end.href, id);
+    // l'appel, puis l'intention ; un article dessiné peut préférer le document de sa page au bouton de l'intention
+    assert.ok(boutons.some((u) => /^https:\/\/cal\.com\//.test(u)), id);
+    assert.ok(boutons[1] === plan.end.href || boutons[0].startsWith('#'), `${id} : ${boutons}`);
     assert.match(corps, /offer=audit-ia-pme|\/audit-ia-pme/, `${id} : rien ne mène à l’audit`);
     for (const r of plan.rows.filter((x) => x.kind === 'formation')) assert.ok(adresses(corps).includes(r.href), `${id} : ${r.href} manque`);
     // la mesure : l'intention est posée sur la ressource du milieu et sur la fin
@@ -51,4 +52,17 @@ test('les listes du blog et des cas clients gardent leur chemin vers les service
     const dits = new Set(adresses((await papier.unique(nom)).page.corps));
     assert.deepEqual(maillage.groups.flatMap((g) => g.links.map((l) => l.href)).filter((u) => !dits.has(u)), [], nom);
   }
+});
+
+test('un article dessiné demande sa ressource sur place, et ses questions passent dans les données structurées', async () => {
+  const { DESSINEES } = await import('../../packages/papier/rend.mjs');
+  const ou = { blog: '/blog/', guides: '/ressources/guides/', comparatifs: '/ressources/comparatifs/' }; let vus = 0;
+  for (const [route, nom] of Object.entries(DESSINEES)) for (const [collection, prefixe] of Object.entries(ou)) {
+    if (!route.startsWith(prefixe)) continue;
+    const { contenu, page, dessinee } = await papier.page(collection, route.slice(prefixe.length));
+    vus += 1; assert.equal(dessinee, nom, route);
+    if (nom !== 'billet') assert.match(page.corps, /action="\/api\/lead-magnet"/, route); // le billet met son calculateur à la place du document
+    assert.ok(contenu.sections.some((x) => x.bloc === 'questions' && x.liste.length > 2), `${route} : questions`);
+  }
+  assert.ok(vus > 5);
 });
