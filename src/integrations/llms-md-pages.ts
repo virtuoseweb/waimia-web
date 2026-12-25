@@ -90,7 +90,8 @@ export function htmlToMarkdown(html: string): string {
   for (let i = 6; i >= 1; i--) {
     const prefix = '#'.repeat(i);
     md = md.replace(new RegExp(`<h${i}[^>]*>([\\s\\S]*?)<\\/h${i}>`, 'gi'), (_m, content) => {
-      return `\n\n${prefix} ${cleanInline(content).trim()}\n\n`;
+      // un titre écrit sur plusieurs lignes à l'écran reste un seul titre
+      return `\n\n${prefix} ${cleanInline(content).replace(/\s+/g, ' ').trim()}\n\n`;
     });
   }
 
@@ -122,7 +123,9 @@ export function htmlToMarkdown(html: string): string {
 
   // List items
   md = md.replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (_m, content) => {
-    return `\n- ${cleanInline(content).trim()}`;
+    // un prix ou une note écrits sous l'élément restent avec lui ; un titre, une liste ou un tableau y garde sa place
+    const dedans = cleanInline(content).trim();
+    return `\n- ${/\n\s*(?:[#>|`-])/.test(dedans) ? dedans : dedans.replace(/\s+/g, ' ')}`;
   });
 
   // Unordered/ordered lists wrapper
@@ -161,8 +164,8 @@ export function htmlToMarkdown(html: string): string {
   md = decodeEntities(md);
 
   // Clean up whitespace
-  md = md.replace(/\n{3,}/g, '\n\n');
   md = md.replace(/[ \t]+$/gm, '');
+  md = md.replace(/\n{3,}/g, '\n\n');
   md = md.replace(/^[ \t]+/gm, (match) => {
     // Preserve indentation for list items
     return match;
