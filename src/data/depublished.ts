@@ -71,12 +71,10 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/blog/google-ads-vs-meta-ads-pme-2026': '/services/publicite-en-ligne',
   // Secteurs : les cinq pages en 301 vers /services (comptabilité, formation, services B2B,
   // thérapeutes, libéral) sont republiées le 7/12/2026 (D3, Q1 : toutes les pages secteurs
-  // réécrites, avec des études de cas du marché sourcées). Le hub /secteurs reste redirigé.
-  // Hubs retirés (décision Simon 2026-10) : les trois pages secteur et la démonstration
-  // restantes restent publiées sans page d'index (batiment et e-commerce indexables depuis
-  // le 2026-10-05, startup-logiciel en noindex faute de cas éditeur réel). Pages statiques renommées
-  // `_index.astro` (src/pages/secteurs, src/pages/demonstrations) pour sortir du routing.
-  '/secteurs': '/services',
+  // réécrites, avec des études de cas du marché sourcées).
+  // Démonstrations : la page restante reste publiée sans page d'index (décision Simon 2026-10) ; l'ancien
+  // index est gardé sous `_index.astro` (src/pages/demonstrations), hors du routing. La liste des métiers,
+  // /secteurs, est revenue avec le nouveau design (décision Simon du 24/12/2026).
   // Doublons orphelins relevés au chap. 06.3 du pack du 6/12 (A3) : servis en 404 depuis la refonte,
   // présents dans le crawl de la carte thématique. Un seul saut vers la page canonique.
   '/formations/formations': '/formations',

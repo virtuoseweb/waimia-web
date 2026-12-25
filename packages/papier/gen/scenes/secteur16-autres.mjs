@@ -1,0 +1,16 @@
+import { riche } from '../../kit-v15/textes.mjs';
+import { choisit } from './secteur16-pieces.mjs'; import { h2, paras, niche, objetPour } from './secteur16-livre.mjs';
+const NIVEAU = { critique: 'Critique', eleve: 'Élevé', modere: 'Modéré' };
+export const coute = { fond: 'papier', h: [1000, 900], visuel: 1, rend: (s) => { const V = choisit(s.liste), L = s.liste.filter((_, i) => i !== V.i), deja = new Set(), G = Math.ceil(L.length / 2), un = (x) => `<div class="gq gq-${x.niveau || ''}"><div class="gq-n" data-visuel>${niche(objetPour(x.t, deja, x.d), 132, 158, V.forme)}</div><div class="gq-t">${NIVEAU[x.niveau] ? `<p class="gq-v">${NIVEAU[x.niveau]}</p>` : ''}<h3>${riche(x.t)}</h3>${x.d ? `<p>${riche(x.d)}</p>` : ''}</div></div>`;
+  return `<section class="gl-s gl-cou" id="${s.id}" aria-labelledby="${s.id}-t"><div class="gl-in"><div class="gl-pg1">${h2(s.id, s.h2 || s.titre)}${s.intro ? paras(s.intro) : ''}<div class="gq-l">${L.slice(0, G - 1 || 1).map(un).join('')}</div></div><div class="gl-pg2">${L.slice(G - 1 || 1).map(un).join('')}</div></div></section>`; } };
+
+const croix = (p, t) => [45, -45].map((a) => `repeating-linear-gradient(${a}deg,#0000 0 6px,color-mix(in srgb,var(--papier) 15%,#0000) 6px 7.500px) ${p}/${t} no-repeat`).join(',') + `,linear-gradient(var(--b52),var(--b52)) ${p}/${t} no-repeat`;
+export const cssAutres = `
+.gl-cou .gl-in{align-items:start}.gq{display:grid;grid-template-columns:132px minmax(0,1fr);gap:0 28px;align-items:start}.gq+.gq{margin-top:26px;padding-top:26px;border-top:2px solid var(--b90)}.gq-l{margin-top:clamp(28px,4.6vh,48px)}.gq-n{padding-top:4px}.gl-s .gq-v{font-size:17px;line-height:1.3;font-weight:700;color:var(--lien)}.gl-s .gq-critique .gq-v{color:var(--encre)}.gl-s .gq-t h3{margin-top:3px;font-size:clamp(21px,1.8vw,27px)}.gl-s .gq-t h3+p{margin-top:8px;font-size:18px;line-height:1.5}
+/* les sections de lecture du site, reliées dans le livre */
+.page>.s{--bx:max(26px,calc((100vw - 1640px)/2));--on:var(--fs);background:${croix('0 0', 'var(--bx) 100%')},${croix('100% 0', 'var(--bx) 100%')},${croix('0 0', '100% 24px')},var(--fs);padding:calc(clamp(64px,10vh,112px) + 24px) max(var(--marge),calc(var(--bx) + 46px)) clamp(64px,10vh,112px);scroll-margin-top:86px}.page>.s-nuit{--onc:var(--papier)}.page>.s>.ps{display:none}.page>section.gl-s:has(+section>.ps){padding-bottom:0}.page>section.s:has(+section>.ps){padding-bottom:clamp(64px,10vh,112px)}
+.gl-fin.cloture.gf-long h2.titre{font-size:clamp(32px,3.15vw,50px);line-height:1.06}
+@media (max-width:900px){.gq{grid-template-columns:76px minmax(0,1fr);gap:0 16px}.gq+.gq{margin-top:16px;padding-top:16px}.gq-l{margin-top:20px}.gl-cou .gl-pg2{margin-top:16px;padding-top:0}.gl-cou .gl-pg2>.gq:first-child{border-top:2px solid var(--b90);padding-top:16px}.gl-s .gq-t h3{font-size:20px}.gl-s .gq-t h3+p{margin-top:4px;font-size:17px;line-height:1.44}
+.page>.s{--bx:0px;background:${croix('100% 0', '15px 100%')},${croix('0 0', '100% 24px')},linear-gradient(90deg,color-mix(in srgb,var(--nuit) 17%,#0000) 0 5px,color-mix(in srgb,var(--nuit) 9%,#0000) 5px 11px,color-mix(in srgb,var(--nuit) 4%,#0000) 11px 19px,#0000 19px),var(--fs);padding:66px calc(var(--marge) + 15px) 46px calc(var(--marge) + 4px)}
+.gl-fin.cloture.gf-long h2.titre{font-size:clamp(28px,7.4vw,46px)}}
+`;

@@ -153,6 +153,9 @@ const allAuthors = (await getCollection('authors'))
 
 // Hubs/index publics indexables omis par les méga-menus, classés par univers.
 const homePage: PlanLink = { href: '/', label: { fr: 'Accueil', en: 'Home' } };
+// Pages qui n'existent qu'une fois, sans fichier dans src/content (nouveau design).
+const sectorIndex: PlanLink = { href: '/secteurs', label: { fr: 'Tous les métiers', en: 'All industries' } };
+const modelsPage: PlanLink = { href: '/modeles-ia', label: { fr: "Modèles d'IA en entreprise", en: 'AI models for business' } };
 const teamPages: PlanLink[] = [
   { href: '/sources-methodologie', label: { fr: 'Sources & méthodologie', en: 'Sources & methodology' } },
 ];
@@ -166,8 +169,8 @@ const indexSection: PlanSection = {
   },
   groups: [
     { heading: { fr: 'Cas clients', en: 'Case studies' }, links: uniqueAgainstNav(allCases).sort(sortFr) },
-    { heading: { fr: 'Secteurs', en: 'Sectors' }, links: uniqueAgainstNav(allSecteurs).sort(sortFr) },
-    { heading: { fr: 'Articles & ressources', en: 'Articles & resources' }, links: uniqueAgainstNav(allBlog).sort(sortFr) },
+    { heading: { fr: 'Secteurs', en: 'Sectors' }, links: uniqueAgainstNav([sectorIndex, ...allSecteurs]).sort(sortFr) },
+    { heading: { fr: 'Articles & ressources', en: 'Articles & resources' }, links: uniqueAgainstNav([modelsPage, ...allBlog]).sort(sortFr) },
     { heading: { fr: 'Outils', en: 'Tools' }, links: uniqueAgainstNav(allOutils).sort(sortFr) },
     { heading: { fr: 'Guides', en: 'Guides' }, links: uniqueAgainstNav(allGuides).sort(sortFr) },
     { heading: { fr: 'Comparatifs', en: 'Comparisons' }, links: uniqueAgainstNav(allComparatifs).sort(sortFr) },

@@ -1,0 +1,16 @@
+---
+// Route · /modeles-ia · quel modèle d'IA pour un texte, une image, une vidéo ou une voix.
+// Texte : packages/papier/textes/modeles-ia.mjs. Dessin : packages/papier/gen/modeles-ia-v6.mjs.
+export const prerender = true;
+
+import Papier from '../layouts/Papier.astro';
+import { pageUnique } from '../lib/papier';
+import { buildArticle } from '../lib/seo/schema-builder';
+import { SITE } from '../site.config';
+
+const { contenu, page, jsonLd } = await pageUnique('modeles-ia');
+const { title, description, route } = contenu.page;
+const h1 = contenu.sections.find((s) => s.bloc === 'heros')?.h1 as string;
+const article = buildArticle({ headline: h1, description, datePublished: '2026-12-25', mainEntityOfPage: `${SITE.url}${route}` });
+---
+<Papier title={title} description={description} ogType="article" jsonLd={[article, ...jsonLd]} page={page} />

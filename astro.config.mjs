@@ -389,7 +389,18 @@ export default defineConfig({
   vite: {
     // sectionCssChunks : un chunk serveur par composant atteint depuis une section, pour que la
     // CSS propagée d'une section n'entraîne pas la feuille globale (cf le fichier).
-    plugins: [/** @type {any} */ (tailwindcss()), /** @type {any} */ (sectionCssChunks())],
+    // @waimia/papier (le nouveau design) lit ses fichiers à côté de lui et n'a rien à compiler : il reste
+    // un module Node pendant le rendu des pages, au lieu d'être recopié dans le paquet du serveur.
+    plugins: [
+      /** @type {any} */ (tailwindcss()),
+      /** @type {any} */ (sectionCssChunks()),
+      {
+        name: 'papier-externe',
+        configEnvironment(/** @type {string} */ nom) {
+          return nom === 'prerender' ? { resolve: { external: ['@waimia/papier'] } } : undefined;
+        },
+      },
+    ],
     // Feuilles CSS bloquantes (audit v5 X11a/T3 : 4 à 13 par page, médiane 6) : Astro en 'auto'
     // n'inline que les feuilles de moins de 4 Ko. On relève ce seuil à 12 Ko POUR LES SEULES
     // FEUILLES CSS (forme fonction : `undefined` laisse la règle par défaut aux images, polices

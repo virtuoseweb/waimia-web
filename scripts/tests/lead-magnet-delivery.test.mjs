@@ -334,12 +334,12 @@ test('endpoint contact : la provenance et la page du formulaire arrivent dans l�
   assert.ok(!toProspect.body.html.includes('google.com'), 'la provenance ne part jamais chez le prospect');
 });
 
-test('endpoint contact : le téléphone est obligatoire et arrive dans l’alerte interne', async () => {
+test('endpoint contact : un téléphone donné est contrôlé et arrive dans l’alerte interne', async () => {
   const { ALL } = await import(srcUrl('pages/api/contact.ts'));
   const base = { email: 'prospect@example.com', name: 'Prospect Test', brief: 'Un besoin réel.', _t: T() };
-  for (const phone of [undefined, '', 'abc', '12345', '0612345678901234567']) {
+  for (const phone of ['abc', '12345', '0612345678901234567']) {
     reset();
-    const res = await ALL({ request: post('/api/contact', phone === undefined ? base : { ...base, phone }) });
+    const res = await ALL({ request: post('/api/contact', { ...base, phone }) });
     assert.equal(res.status, 400, `phone=${JSON.stringify(phone)} doit être refusé`);
     const body = await res.json();
     assert.deepEqual(body.fields, ['phone'], 'seul le champ téléphone est signalé');
@@ -352,6 +352,26 @@ test('endpoint contact : le téléphone est obligatoire et arrive dans l’alert
   assert.ok(internal.body.html.includes('+33 6 12 34 56 78'), 'alerte interne sans le téléphone');
   const toProspect = received.find((x) => x.body.to?.[0] === 'prospect@example.com');
   assert.ok(!toProspect.body.html.includes('+33 6 12 34 56 78'), 'le téléphone ne revient pas dans la confirmation');
+});
+
+test('endpoint contact : un e-mail suffit, et la tâche choisie suit la demande', async () => {
+  const { ALL } = await import(srcUrl('pages/api/contact.ts'));
+  const lire = async (corps) => {
+    reset();
+    const res = await ALL({ request: post('/api/contact', { email: 'prospect@example.com', _t: T(), ...corps }) });
+    assert.equal(res.status, 200, JSON.stringify(corps));
+    assert.equal((await res.json()).redirect, '/bienvenue/contact');
+    return [received.find((x) => x.body.to?.[0] !== 'prospect@example.com').body, received.find((x) => x.body.to?.[0] === 'prospect@example.com').body];
+  };
+  // Champs vides : ce que poste un navigateur sans JavaScript.
+  const [alerte, accuse] = await lire({ company: 'Atelier Test', name: '', phone: '', brief: '', tache: 'Relancer les devis' });
+  assert.ok(alerte.html.includes('Atelier Test') && alerte.html.includes('Point de départ choisi') && alerte.html.includes('Relancer les devis'));
+  assert.ok(!alerte.html.includes('Téléphone') && !alerte.html.includes('undefined'), 'aucune ligne vide dans l’alerte');
+  assert.ok(accuse.html.includes('Votre point de départ') && accuse.html.includes('Votre demande est bien arrivée'));
+  assert.ok(!accuse.html.includes('Votre message') && !/undefined|«  »/.test(accuse.html), 'pas de citation vide');
+  // Sans tâche ni message, l'accusé tient encore debout.
+  const [, nu] = await lire({});
+  assert.ok(nu.html.includes("C'est reçu.") && !/undefined|point de départ|Votre message/.test(nu.html));
 });
 
 test('endpoint lead-magnet (route Astro) : honeypot et slug inconnu', async () => {

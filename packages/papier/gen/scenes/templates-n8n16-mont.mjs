@@ -1,0 +1,25 @@
+import { n1 } from './liste-dessin.mjs';
+const LAMPE = ((v) => { const m = Math.hypot(...v); return v.map((a) => a / m); })([.6, -.56, .58]);
+const jour = (a, b, c, k) => { const u = [b[0] - a[0], b[1] - a[1], (b[2] - a[2]) * k], v = [c[0] - a[0], c[1] - a[1], (c[2] - a[2]) * k]; let n = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]]; const m = Math.hypot(...n) || 1; if (n[2] < 0) n = n.map((x) => -x); return (n[0] * LAMPE[0] + n[1] * LAMPE[1] + n[2] * LAMPE[2]) / m; };
+const ton = (s, l) => Math.max(0, Math.min(l - 1, Math.floor((s + .12) / 1.08 * l)));
+export const hasard = (n) => { let s = (n * 9301 + 49297) % 233280; for (let i = 0; i < 3; i++) s = (s * 9301 + 49297) % 233280; return (a = 1) => ((s = (s * 9301 + 49297) % 233280) / 233280 - .5) * a; };
+export const pans = (R, { k = 60, neige = .8 } = {}) => { const T = new Map(), pose = (a, b, c) => { const z = (a[2] + b[2] + c[2]) / 3, s = jour(a, b, c, k), v = z > neige ? `g${ton(s, 5)}` : `r${ton(s, 7)}`; T.set(v, `${T.get(v) || ''}M${n1(a[0])} ${n1(a[1])}L${n1(b[0])} ${n1(b[1])}L${n1(c[0])} ${n1(c[1])}Z`); };
+  for (let i = 0; i < R.length - 1; i++) for (let j = 0; j < R[i].length - 1; j++) { const a = R[i][j], b = R[i][j + 1], c = R[i + 1][j + 1], d = R[i + 1][j]; if (Math.abs(a[2] - c[2]) < Math.abs(b[2] - d[2])) { pose(a, b, c); pose(a, c, d); } else { pose(a, b, d); pose(b, c, d); } }
+  return [...T].map(([v, d]) => `<path class="m${v}" d="${d}"/>`).join(''); };
+export const bord = (R) => `M${[...R[0], ...R.slice(1, -1).map((l) => l.at(-1)), ...[...R.at(-1)].reverse(), ...R.slice(1, -1).map((l) => l[0]).reverse()].map(([x, y]) => `${n1(x)} ${n1(y)}`).join('L')}Z`;
+export const ombre = (g, { d: [dx, dy] = [-26, 30], de = 0, pied = .3 } = {}) => { const y1 = Math.max(...g.at(-1).map((p) => p[1])), k = (y) => (y < de ? 1 : 1 - (1 - pied) * (y - de) / (y1 - de)), L = [...g[0], ...g.slice(1, -1).map((l) => l.at(-1)), ...[...g.at(-1)].reverse(), ...g.slice(1, -1).map((l) => l[0]).reverse()]; return `M${L.map(([x, y]) => `${n1(x + dx * k(y))} ${n1(Math.min(y1, y + dy * k(y)))}`).join('L')}Z`; };
+export const JOINT = [[26, 0], [64, .4], [100, .72], [138, .4], [174, 0]];
+export const tranche = (n, t = .74) => { const d = hasard(n), bas = (y) => JOINT.map(([x, z]) => [x, y, z]), g = n % 2, T = t * 100, c = d(34), v = (y, e = 0) => [[34 + d(8) + e, y + d(6), 0], [70 + d(12), y + d(8), .22 + d(.14)], [100 + c * .4 + d(10), y + d(6), .66 + d(.12)], [133 + d(12), y + d(8), .22 + d(.14)], [167 + d(8) - e, y + d(6), 0]];
+  const petit = [[g ? 10 + d(10) : 33 + d(6), T * .52 + d(6), 0], [g ? 52 + d(10) : 72 + d(8), T * .5 + d(8), g ? .62 : .3], [98 + c * .7 + d(8), T * .5 + d(8), .96 + d(.16)], [g ? 130 + d(8) : 148 + d(10), T * .5 + d(8), g ? .3 : .62], [g ? 168 + d(6) : 190 + d(10), T * .53 + d(6), 0]];
+  const grand = [[4 + d(9), T + d(4), 0], [46 + d(16), T - 2 + d(8), .7 + d(.14)], [102 + c, T - 3 + d(6), 1.12 + d(.18)], [154 + d(16), T - 1 + d(8), .7 + d(.14)], [196 + d(9), T + d(4), 0]];
+  return [bas(0), v(T * .24), petit, v(T * .76, 2), grand, v(T + (100 - T) * .54), bas(100)]; };
+export const courte = (n) => { const d = hasard(n), bas = (y) => JOINT.map(([x, z]) => [x, y, z]); return [bas(0), [[34 + d(8), 24 + d(10), 0], [70 + d(12), 26 + d(10), .24], [100 + d(20), 24 + d(10), .7], [133 + d(12), 26 + d(10), .24], [168 + d(8), 24 + d(10), 0]], [[8 + d(10), 60 + d(10), 0], [50 + d(12), 56 + d(10), .68], [98 + d(24), 56 + d(8), 1.1], [150 + d(14), 58 + d(10), .68], [190 + d(10), 60 + d(10), 0]], bas(100)]; };
+export const massif = ({ axe, graine = 5, e = 1, x0 = 0, y1 }) => { const d = hasard(graine), P = [1, .72, .43, .19];
+  const R = axe.map(([x, y, z, g, dr], i) => { const c = i % 2, v = c ? [0, .5, .74, .9] : [0, .1, .32, .62], q = (l, s) => P.map((p, k) => [x + s * l * (p + (k ? d(.07) : 0)), y + d(k ? 20 : 26), z * v[k] * (1 + d(.2))]); return [...q(g, -1), [x, y, z], ...q(dr, 1).reverse()]; });
+  const jy = y1 ?? axe.at(-1)[1] + 74, J = JOINT.map(([x, z]) => [x0 + x * e, jy, z]), entre = (a, b, t) => a.map((v, i) => v + (b[i] - v) * t); R.push([J[0], entre(J[0], J[1], .4), entre(J[0], J[1], .75), J[1], J[2], J[3], entre(J[4], J[3], .75), entre(J[4], J[3], .4), J[4]]); return R; };
+
+export const cssMont = `
+.pg{--r0:var(--nuit);--r1:var(--c1);--r2:var(--b45);--r3:var(--b52);--r4:var(--b58);--r5:var(--b64);--r6:var(--b76);--g0:var(--b64);--g1:var(--b76);--g2:var(--b90);--g3:var(--papier);--g4:var(--papier)}
+.mlu{--r0:var(--mi);--r1:var(--mi);--r2:var(--sol-s);--r3:var(--sol-s);--r4:var(--fond);--r5:var(--h1);--r6:var(--h2);--g0:var(--fond);--g1:var(--h2);--g2:var(--h3);--g3:var(--papier);--g4:var(--papier)}
+${[0, 1, 2, 3, 4, 5, 6].map((i) => `.mr${i}{fill:var(--r${i});stroke:var(--r${i})}`).join('')}${[0, 1, 2, 3, 4].map((i) => `.mg${i}{fill:var(--g${i});stroke:var(--g${i})}`).join('')}${[0, 1, 2, 3, 4, 5, 6].map((i) => `.mr${i}`).join()},${[0, 1, 2, 3, 4].map((i) => `.mg${i}`).join()}{stroke-width:.7;stroke-linejoin:round}.mom{fill:var(--mi)}
+`;

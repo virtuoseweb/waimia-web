@@ -84,6 +84,7 @@ export function routeForPageFile(root, file) {
   return route.length > 1 ? route.replace(/\/$/, '') : '/';
 }
 
+const PAGE_UNIQUE = /pageUnique\(['"]([\w-]+)['"]\)/g;
 const PAGE_DATA_IMPORT = /from\s+['"]((?:\.\.\/)+data\/pages\/[\w-]+\.json)['"]/g;
 
 /** Fichiers sources qui portent une route : [{ route, file }]. */
@@ -98,10 +99,11 @@ export function listRouteSources(root) {
     const route = routeForPageFile(root, file);
     if (!route) continue;
     out.push({ route, file });
+    const source = readFileSync(file, 'utf8');
     // Une page dont le texte vit dans `src/data/pages/*.json` (Tarifs) change avec ce fichier.
-    for (const [, data] of readFileSync(file, 'utf8').matchAll(PAGE_DATA_IMPORT)) {
-      out.push({ route, file: join(dirname(file), data) });
-    }
+    for (const [, data] of source.matchAll(PAGE_DATA_IMPORT)) out.push({ route, file: join(dirname(file), data) });
+    // Une page unique du nouveau design (Métiers, Modèles IA) change avec son texte.
+    for (const [, nom] of source.matchAll(PAGE_UNIQUE)) out.push({ route, file: join(root, 'packages', 'papier', 'textes', `${nom}.mjs`) });
   }
   return out;
 }

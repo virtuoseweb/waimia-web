@@ -50,6 +50,11 @@ function htmlToMarkdown(html: string): string {
   // Remove HTML comments
   md = md.replace(/<!--[\s\S]*?-->/g, '');
 
+  // Le nouveau design écrit ses blocs sans espace entre eux, et dessine avec des <b> et des <i> vides :
+  // sans cela, deux blocs voisins se lisent d'un trait et chaque dessin laisse « **** ».
+  md = md.replace(/<(b|i|strong|em)\b[^>]*>\s*<\/\1>/gi, '');
+  md = md.replace(/(<\/(?:div|figure|figcaption|dt|dd|label|a|time)>)(?=<(?:div|figure|figcaption|dt|dd|label|a|time|span)\b)/gi, '$1 ');
+
   // Headings (h1-h6)
   for (let i = 6; i >= 1; i--) {
     const prefix = '#'.repeat(i);

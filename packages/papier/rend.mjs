@@ -1,0 +1,189 @@
+// rend.mjs : monte une page du site à partir d'un contenu converti ({ page, sections }). Rend { titre, css, corps, script, aVoir } ; n'écrit aucun fichier.
+// Les scènes sont importées ici, et non à la demande : remettre() doit connaître tous les compteurs avant la première page.
+// Le site n'importe pas ce fichier lui-même : il passe par site.mjs, qui prépare d'abord la liste des pages.
+import fs from 'node:fs';
+import path from 'node:path';
+import { compose, versLeSite } from './kit-v15/page.mjs';
+import { remettre } from './kit-v15/compteurs.mjs';
+import LISTE, { ferme } from './donnees/catalogue.mjs';
+import CADRES from './donnees/cadrages.mjs';
+import { monte } from './kit-v15/moteur.mjs';
+import { lire } from './kit-v15/textes.mjs';
+import { ouverturePapier } from './kit-v15/scenes/papiers.mjs';
+import { PAGES } from './gen/scenes/plans15.mjs';
+import { remplacer7 } from './gen/scenes/nav7-monter.mjs';
+import * as sousService from './gen/scenes/sous-service16.mjs';
+import * as secteur from './gen/scenes/secteur16.mjs';
+import * as casClient from './gen/scenes/cas-client16.mjs';
+import * as casUsage from './gen/scenes/cas-usage16.mjs';
+import * as demonstration from './gen/scenes/demonstration16.mjs';
+import * as implantation from './gen/scenes/implantation16.mjs';
+import * as landing from './gen/scenes/landing16.mjs';
+import * as formation from './gen/scenes/formation15.mjs';
+import * as outil from './gen/scenes/outil15.mjs';
+import * as legal from './gen/scenes/legal15.mjs';
+import * as billet from './gen/scenes/billet15-modele.mjs';
+import * as guide from './gen/scenes/guide15-modele.mjs';
+import * as comparatif from './gen/scenes/comparatif15-modele.mjs';
+import * as actualite from './gen/scenes/actualite15-modele.mjs';
+import { importe as lisArticle, texteDe as texteArticle } from './gen/scenes/billet-importe.mjs';
+import { texteDe as texteGuide } from './gen/scenes/guide-importe.mjs';
+import { FORMES_SITE, COTES_SITE, cssSite } from './gen/scenes/importe-formes.mjs';
+import { branche, demande } from './formulaires.mjs';
+
+ferme('rend.mjs');
+
+const ICI = import.meta.dirname;
+const lis = (f) => JSON.parse(fs.readFileSync(path.join(ICI, f), 'utf8'));
+const IMAGES = lis('images.json');
+const CATALOGUE = new Map(LISTE.map((p) => [p.url, p]));
+const COMMUNE = {};
+// un modèle sans scène propre prend l'ouverture commune. « service-autonome » aussi : l'ouverture dessinée pour l'agent vocal ne tient qu'avec ses mots
+const SCENES = { 'sous-service': sousService, 'service-autonome': COMMUNE, 'service-pilier': COMMUNE, secteur, 'cas-client': casClient, 'cas-usage': casUsage, demonstration, implantation, landing, formation, outil, legal, 'hub-formations': COMMUNE, 'agence-fond': COMMUNE, remerciement: COMMUNE };
+// un article n'a pas de scène : son modèle lit le texte entier et place lui-même ses images. [modèle, classe de la page]
+const ARTICLES = { billet: [billet, 'bi'], guide: [guide, 'bi gu'], comparatif: [comparatif, 'bi gu cq'], actualite: [actualite, 'bi gu jn'] };
+// le site distingue les outils à télécharger des calculateurs ; ces derniers n'ont pas encore leur modèle
+const ALIAS = { 'outil-document': 'outil' };
+export const MODELES = [...Object.keys(SCENES), ...Object.keys(ARTICLES), ...Object.keys(ALIAS)];
+// Une page unique n'a pas de contenu dans src/content : son texte est dans textes/, son dessin dans le module de sa maquette
+const UNIQUES = { 'index-secteurs': () => import('./gen/index-secteurs-v5.mjs'), 'modeles-ia': () => import('./gen/modeles-ia-v6.mjs') };
+export const PAGES_UNIQUES = Object.keys(UNIQUES);
+
+const ouvertureCommune = Object.assign((m) => ouverturePapier(m), { h: ouverturePapier.h });
+const PHOTO = '/_blob/bc7dd80439284e33239c66b0a9e32f48', AVATAR = '/_blob/783a37e1c787f91a04c42ed89d31bd62';
+
+// image : l'adresse servie derrière une adresse de maquette. Une capture qui n'est pas encore dans public/ arrête la page au lieu de laisser une image cassée
+const image = (html) => html.replace(/\/_blob\/([\w-]+)/g, (x, id) => {
+  const servie = IMAGES[id];
+  if (!servie?.startsWith('/')) throw new Error(`image sans adresse sur le site : ${x}${servie ? ` (${servie})` : ''}`);
+  return servie;
+});
+// lien : les maquettes écrivent leurs liens en entier ; le site les veut relatifs. Seuls les href changent : un texte peut citer l'adresse du site
+const lien = (html) => html.replace(/(\shref=")https:\/\/waimia\.com(?=[/"#?])\/?/g, '$1/');
+
+// La maquette pose en-tête, sections et pied au même niveau. Le site veut un <main> : robots, lecteurs d'écran et versions markdown le cherchent.
+// Il s'ouvre après l'en-tête et se ferme avant le pied. :where(main) ne pèse rien : chaque règle garde sa priorité
+const HORS_MAIN = String.raw`(?!\.(?:entete|evite|fl|reserve)\b|footer\b|\.pied\b|svg\b|header\b)`;
+const PAGE = String.raw`\.page(?:\.[\w-]+|:has\((?:[^()]|\([^()]*\))*\))*`;
+const cssMain = (css) => css
+  .replace(new RegExp(`(${PAGE})>${HORS_MAIN}`, 'g'), '$1>:where(main)>')
+  .replaceAll('.entete:has(~ .heros)', '.entete:has(~ :where(main)>.heros)')
+  .replace(/(\.[\w-]+)\+\.pied(?![\w-])/g, ':where(main):has(>$1:where(:last-child))+.pied');
+function corpsMain(corps) {
+  const tete = corps.indexOf('</header>'), pied = corps.lastIndexOf('<footer');
+  if (tete < 0 || pied < tete) throw new Error('page sans en-tête ou sans pied : où ouvrir <main> ?');
+  const debut = tete + '</header>'.length;
+  return `${corps.slice(0, debut)}<main id="main" tabindex="-1">${corps.slice(debut, pied)}</main>${corps.slice(pied)}`;
+}
+// navigation : les modèles portent encore l'en-tête et le pied de leur maquette ; le site n'en a qu'un, le menu à cinq portes.
+// remplacer7 travaille sur la page entière et s'arrête si une pièce manque ou se trouve deux fois
+const COUPE = '\n/*-coupe-*/\n';
+export const navigation = ({ titre, css, corps, script }, actif) => {
+  const [style, html, js] = remplacer7([css.join('\n'), corps, script].join(COUPE), { actif }).split(COUPE);
+  // la maquette signale dans le menu une page qu'elle attendait encore ; un visiteur n'a pas à lire cette note
+  const net = html.replace('<small>page à créer</small>', '');
+  if (/à créer/.test(net.slice(0, net.indexOf('</header>')))) throw new Error('menu : la mention « page à créer » est restée');
+  return { titre, css: [style], corps: net, script: js };
+};
+// Les maquettes gardent « e-mail » ou « faut-il » d'un seul tenant par un trait d'union spécial (U+2011). On ne le tape pas, on ne le cherche pas,
+// et rien ne dit qu'un moteur le lise comme le vrai : le site écrit le trait ordinaire et garde le mot entier par le style
+const TRAIT = '\u2011', MOT = /[\p{L}\p{N}’'&]*(?:\u2011[\p{L}\p{N}’']+)+/gu;
+const OPAQUE = /(<(?:script|style)\b[\s\S]*?<\/(?:script|style)>|<!--[\s\S]*?-->)/i, BALISE = /(<\/?[a-z](?:[^>"']|"[^"]*"|'[^']*')*>)/i;
+const traits = (html) => {
+  let part = 0; // dans un dessin ou une liste de choix, le mot reste nu
+  const mots = (x, i) => {
+    if (i % 2) part += /^<(?:svg|textarea|option|title)\b/i.test(x) && !x.endsWith('/>') ? 1 : /^<\/(?:svg|textarea|option|title)>/i.test(x) ? -1 : 0;
+    if (i % 2 || part || !x.includes(TRAIT)) return x;
+    // un bouton ou une étiquette en flex ferait du mot une case à part et mangerait l'espace voisin : la phrase reste d'un seul morceau
+    const y = x.replace(MOT, '<bdi class="uni">$&</bdi>');
+    return y === x || /^<bdi class="uni">[^<]*<\/bdi>$/.test(y) ? y : `<bdi>${y}</bdi>`;
+  };
+  const r = html.split(OPAQUE).map((x, i) => (i % 2 ? x : x.split(BALISE).map(mots).join(''))).join('').replaceAll(TRAIT, '-');
+  if (part) throw new Error('page mal fermée : un dessin ou une liste de choix reste ouvert');
+  return r;
+};
+// enPage : ce que le site change à une page assemblée. Une page qui a déjà son <main> garde le sien
+export const enPage = ({ titre, css, corps, script }) => {
+  const sien = /<main\b/.test(corps);
+  return { titre, css: `${image(sien ? css.join('\n') : cssMain(css.join('\n')))}.uni{white-space:nowrap}`, corps: traits(lien(image(sien ? corps : corpsMain(corps)))), script };
+};
+
+async function article(modele, { page: p, sections }, donnees) {
+  const [M, classe] = ARTICLES[modele], voir = [];
+  if (modele === 'billet' && !donnees) throw new Error(`${p.route} : un article du blog se monte avec son contenu d'origine`);
+  const texte = modele === 'billet' ? texteArticle(lisArticle(donnees), { title: p.title, theme: p.theme, publie: p.publie, maj: p.maj, ressource: p.ressource }) : texteGuide({ page: p, sections });
+  // sans dessin connu, la page prend celui de la plus proche de son thème : elle se monte, et le dit
+  if (!CADRES[texte.page.affiche]) {
+    const voisine = LISTE.find((x) => x.theme === texte.page.theme && CADRES[x.affiche]) || LISTE.find((x) => CADRES[x.affiche]);
+    voir.push(`pas de dessin pour cette page : celui de ${voisine.url} le remplace`);
+    texte.page.affiche = voisine.affiche;
+  }
+  const y = await M.monter(texte, { dire: () => {}, ...(modele === 'billet' ? {} : { formes: FORMES_SITE, cotesDe: COTES_SITE, plus: cssSite(texte.sections) }) });
+  return { page: compose({ titre: y.titre, sections: y.sections, css: y.css + (modele === 'billet' ? '' : ETAPES), script: y.script, classe }), voir: [...voir, ...y.voir] };
+}
+
+// une page de campagne finit par la demande elle-même : deux champs, et ce qu'on a choisi plus haut. Ses mots sont ceux de la maquette, son bouton celui de la page ; ces pages font choisir une tâche ou un défaut, le feuillet dit donc « point de départ »
+const DEMANDE = (await lire('landing')).sections.find((s) => s.id === 'formulaire');
+const finirParLaDemande = (sections) => {
+  const C = sections.at(-1); if (C.bloc !== 'cloture' || !C.boutons?.length) return;
+  const [mail, entreprise] = DEMANDE.champs;
+  C.formulaire = { tache: { titre: 'Votre point de départ', choisie: 'Il part avec votre demande.', aucune: 'Pas encore choisi. Nous le chercherons ensemble.' }, bouton: C.boutons[0][0], mention: DEMANDE.mention, donnees: DEMANDE.donnees,
+    champs: [['email', mail.libelle, 'email', 'email', 1, mail.exemple], ['entreprise', entreprise.libelle, 'text', 'organization', 0]] };
+  C.etats = DEMANDE.etats;
+};
+
+// « Qui intervient » montre la carte de visite, que les maquettes ne posent que dans une section qui a ses couleurs
+const QUI = '.qui-s{--t:var(--encre);--t2:var(--encre-2);--fe-a:var(--pale)}';
+// une liste d'étapes hors d'un billet, qui seul a une couleur de ligne : le trait qui relie les numéros
+const ETAPES = '.bi-etapes{--voie:var(--champ)}';
+
+function scene(modele, M) {
+  const S = SCENES[modele], F = PAGES[modele] || {};
+  M.page.theme ||= CATALOGUE.get(M.page.route)?.theme || '';
+  if (F.teinte) M.page.teinte ??= F.teinte;
+  // une page de campagne n'a ni menu ni pages voisines : un logo et un bouton. Il reprend celui de l'ouverture s'il tient à côté du logo sur un téléphone
+  if (F.lp) { const b = M.sections[0].boutons?.[0]?.[0] || ''; M.page.lp ??= b && b.length <= 25 ? b : F.lp; }
+  if (modele === 'landing') finirParLaDemande(M.sections);
+  S.prepare?.(M);
+  const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
+  S.finir?.(y.sections, { M, mod: M });
+  return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || '') + (S.cssSite || '') + QUI, script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
+}
+
+// slugDe : la ressource que demande un formulaire. Sur la page d'un outil, l'outil ; dans un article, celle du milieu ; sinon celle de sa section
+const slugDe = ({ page, sections }) => (id) => (id === 'f-ressource' && page.ressource)
+  || sections.find((s) => s.bloc === 'ressource' && s.slug && `f-${s.id}` === id)?.slug || page.slug;
+
+// une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro.
+// ressources : { slug: { bouton, fichier } }, ce que le site envoie par e-mail ; relance : le site écrit-il trois jours plus tard ?
+let file = Promise.resolve();
+const aLaSuite = (f) => { const suite = file.then(() => { remettre(); return f(); }); file = suite.catch(() => {}); return suite; };
+export function rend(nom, contenu, donnees, { ressources = {}, relance = false } = {}) {
+  if (!MODELES.includes(nom)) return Promise.reject(new Error(`modèle inconnu : ${nom}`));
+  const modele = ALIAS[nom] || nom;
+  return aLaSuite(async () => {
+    const { route, title } = contenu.page, { page, voir } = ARTICLES[modele] ? await article(modele, contenu, donnees) : scene(modele, structuredClone({ page: contenu.page, sections: contenu.sections }));
+    if (!page.titre) throw new Error(`${route} : page sans titre (${title})`);
+    const assemblee = navigation(page, route);
+    if (ARTICLES[modele]) assemblee.corps = demande(assemblee.corps, { slug: contenu.page.ressource, ressources });
+    return { ...enPage(branche(assemblee, { slugDe: slugDe(contenu), ressources, relance })), aVoir: [...(contenu.aVoir || []), ...voir] };
+  });
+}
+
+// Le module d'une page unique ne s'exécute qu'une fois : ce qu'il rend est gardé
+const gardees = new Map();
+export function rendUnique(nom, { ressources = {}, relance = false } = {}) {
+  if (!UNIQUES[nom]) return Promise.reject(new Error(`page unique inconnue : ${nom}`));
+  return aLaSuite(async () => {
+    if (!gardees.has(nom)) {
+      const { default: texte } = await import(`./textes/${nom}.mjs`); let recue;
+      versLeSite((x) => { recue = x; });
+      try { await UNIQUES[nom](); } finally { versLeSite(null); }
+      if (!recue) throw new Error(`${nom} : la maquette n'a rien rendu`);
+      if (recue.absents.length) throw new Error(`${nom} : texte perdu au montage : ${recue.absents[0].join(' : ').slice(0, 200)}`);
+      gardees.set(nom, { page: recue.page, contenu: { page: { ...texte.page }, sections: recue.contenu?.sections || texte.sections } });
+    }
+    const { page, contenu } = gardees.get(nom);
+    return { contenu, page: { ...enPage(branche(navigation(page, contenu.page.route), { slugDe: slugDe(contenu), ressources, relance })), aVoir: [] } };
+  });
+}

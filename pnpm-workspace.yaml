@@ -1,5 +1,6 @@
 # Waimia monorepo (#40, T1) : frontières packages.
 # App hôte = racine (waimia-web). Paquets restants : ds-kernel, ds-tokens, apps-seo-dashboard.
+# papier = le nouveau design, pas encore appelé par le site (voir packages/papier/README.md).
 # Le serveur MCP du catalogue (mcp/) et l'outillage de design (atelier, builder, catalogue)
 # sont retirés le 12/12/2026 : le design se fait en artefact.
 packages:

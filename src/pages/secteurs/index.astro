@@ -1,0 +1,22 @@
+---
+// Route · /secteurs · la liste des métiers, porte « Métiers » du menu du nouveau design.
+// Texte : packages/papier/textes/index-secteurs.mjs. Dessin : packages/papier/gen/index-secteurs-v5.mjs.
+export const prerender = true;
+
+import Papier from '../../layouts/Papier.astro';
+import { pageUnique } from '../../lib/papier';
+import { buildCollectionPage } from '../../lib/seo/schema-builder';
+import { SITE } from '../../site.config';
+
+const { contenu, page, jsonLd } = await pageUnique('index-secteurs');
+const { title, description } = contenu.page;
+
+// La liste balisée suit le tableau que la page montre : un métier par ligne, écrit « [Nom](/secteurs/slug) ».
+const lignes = contenu.sections.find((s) => s.id === 'liste')?.lignes as Record<string, { page: string }>;
+const metiers = Object.values(lignes).map((ligne) => {
+  const [, name, adresse] = /^\[([^\]]+)\]\((\/secteurs\/[^)]+)\)$/.exec(ligne.page) ?? [];
+  if (!adresse) throw new Error(`/secteurs : ligne sans page de métier (${ligne.page})`);
+  return { '@type': 'WebPage', name, url: `${SITE.url}${adresse}` };
+});
+---
+<Papier title={title} description={description} jsonLd={[buildCollectionPage(title, description, metiers), ...jsonLd]} page={page} />

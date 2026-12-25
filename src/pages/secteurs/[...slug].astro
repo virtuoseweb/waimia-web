@@ -1,24 +1,14 @@
 ---
-// Route · /secteurs/<slug> · hub sectoriel Waimia · rendu 100 % composable (registry).
-// « Template-as-data » (décision nuit 0018) : la séquence RICHE (hero-sector · pain-severity ·
-// feature-zigzag · metric-callout · grille de cas · diagnostic · tech-stack · editorial-prose ·
-// faq · maillage · footer-cta · trust-badges) vit dans la DÉFINITION `sectorTemplate`
-// (src/lib/templates/sector.ts), résolue avec le contenu de la page puis rendue par le registry.
-// La prose GEO est portée par le champ `body_sections` (html_fr, rendu par editorial-prose).
-// Le frontmatter `sections:` du JSON, s'il existe, prend le pas (override total).
+// Route · /secteurs/<slug> · une page par métier, dans le nouveau design.
+// Le contenu reste dans src/content/secteurs. @waimia/papier en tire la page : mêmes textes, mêmes sections,
+// mêmes questions, y compris quand le JSON porte ses propres `sections:`.
 export const prerender = true;
 
 import { type CollectionEntry } from 'astro:content';
 import { getLiveCollection } from '../../lib/live-collection';
-import { resolveTemplate } from '@waimia/ds-kernel/templates';
-import { sectorTemplate } from '../../lib/templates/sector';
-import Base from '../../layouts/Base.astro';
-import MastheadBar from '../../components/sections/MastheadBar.astro';
-import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
-import { localizeHref } from '../../lib/i18n';
-import { sectorCaseGridData } from '../../lib/sector-cases';
+import Papier from '../../layouts/Papier.astro';
+import { pagePapier } from '../../lib/papier';
 import { buildArticle } from '../../lib/seo/schema-builder';
-import type { SectionData } from '@waimia/ds-kernel';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -34,13 +24,9 @@ export async function getStaticPaths() {
 type Props = { entry: CollectionEntry<'secteurs'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
-const lang = 'fr' as const; // site FR-monolingue
 const slug = d.slug ?? entry.id;
 
-// ── JSON-LD · Article (GEO/AIO) · PRÉSERVÉ À L'IDENTIQUE. Le FAQPage JSON-LD est émis
-//    UNE seule fois par la section catalogue `faq-accordion` (source canonique). ──
 const siteUrl = SITE.url;
-const sectorUrl = `${siteUrl}/secteurs/${slug}`;
 const sectorLd = buildArticle({
   headline: d.title_fr,
   description: d.description_fr,
@@ -52,41 +38,15 @@ const sectorLd = buildArticle({
     name: SITE.name,
     logo: { '@type': 'ImageObject', url: `${siteUrl}/favicon-256.png` },
   },
-  mainEntityOfPage: sectorUrl,
+  mainEntityOfPage: `${siteUrl}/secteurs/${slug}`,
 });
-const sectorJsonLd = [sectorLd] as Array<Record<string, unknown>>;
 
-// ── Override total : un JSON qui renseigne `sections:` pilote lui-même tout le rendu. ──
-const override = Array.isArray(d.sections) && d.sections.length > 0 ? d.sections : null;
-
-// ── Grille de cas INJECTÉE (sector-cases.ts, async cross-collection) → contexte template. ──
-const caseGrid = await sectorCaseGridData(slug, lang, d.caseRefs ?? (d.caseRef ? [d.caseRef] : []));
-
-// ── « Template-as-data » : la séquence composable se résout depuis `sectorTemplate`
-//    (aucun slot hors-catalogue pour ce template → items = sections cataloguées). ──
-const templateSections: SectionData[] = override
-  ? []
-  : resolveTemplate(sectorTemplate, { data: d, lang, slug, caseGrid }).flatMap((item) =>
-      item.kind === 'section' ? [item.section] : [],
-    );
-
-const renderSections = override ?? templateSections;
+const { page, jsonLd } = await pagePapier('secteurs', slug);
 ---
-<Base
+<Papier
   title={d.seoTitle_fr ?? `${d.title_fr.split(/\s*:\s*/)[0].trim()} · Waimia`}
   description={d.description_fr}
-  jsonLd={sectorJsonLd}
+  jsonLd={[sectorLd, ...jsonLd]}
   noindex={d.seo?.noindex}
->
-  <MastheadBar
-    lang={lang}
-    items={[
-      { label: 'Accueil', href: '/' },
-      // Le hub /secteurs est redirigé en 301 vers /services : le fil d'Ariane remonte là.
-      { label: 'Services', href: localizeHref('/services', lang) },
-      { label: d.title_fr },
-    ]}
-  />
-
-  <SectionsRenderer sections={renderSections} lang={lang} />
-</Base>
+  page={page}
+/>

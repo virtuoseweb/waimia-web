@@ -75,3 +75,26 @@ export async function sectorCaseGridData(
     all_href: localizeHref('/cas-clients', lang),
   };
 }
+
+/**
+ * Les pages voisines d'un métier, sous « Juste à côté » : un service, un cas d'usage ou un cas proche, puis un
+ * article ou un guide du métier (docs/state/32-strategie.md, 3.5). Quatre au plus, choisies à la main : un calcul
+ * de ressemblance proposait un audit SEO technique à un recruteur.
+ */
+export const SUITES_DU_METIER: Record<string, string[]> = {
+  agence: ['/services/developpement-sur-mesure', '/cas-clients/inbound-value', '/blog/ia-agence-communication'],
+  batiment: ['/services/site-internet-artisan', '/ressources/comparatifs/logiciel-gestion-chantier-btp', '/blog/automatiser-relance-devis-n8n'],
+  comptabilite: ['/services/agent-traitement-documents', '/cas-usages/finance-comptabilite', '/blog/ia-cabinet-comptable'],
+  conseil: ['/services/base-de-connaissance-ia', '/cas-usages/generer-plus-de-leads', '/blog/ia-cabinet-conseil'],
+  'e-commerce': ['/services/agent-support-client', '/services/shopify', '/ressources/guides/agent-sav-architecture'],
+  esn: ['/services/agents-ia', '/blog/ia-reponse-appel-offres-pme', '/blog/ia-esn', '/blog/dossier-competences-ia-esn'],
+  formation: ['/services/agents-ia', '/ressources/guides/financement-formation-ia-opco', '/blog/ia-organisme-de-formation', '/blog/formation-ia-cpf-qualiopi'],
+  immobilier: ['/services/agent-vocal-ia', '/cas-usages/generer-plus-de-leads', '/blog/ia-agence-immobiliere'],
+  'industrie-logistique': ['/services/erp-crm-sur-mesure', '/cas-usages/standardiser-processus', '/ressources/guides/exports-erp-assistant-ia'],
+  juridique: ['/services/base-de-connaissance-ia', '/services/site-internet-avocat', '/ressources/guides/claude-rgpd-pme'],
+  'liberal-independant': ['/services/agent-vocal-ia', '/blog/automatiser-relance-devis-n8n', '/ressources/outils/pack-skills-claude-pme'],
+  'rh-recrutement': ['/services/agents-ia', '/cas-usages/rh', '/blog/ia-entretiens-annuels-cse-rgpd'],
+  'services-b2b': ['/services/systeme-commercial', '/cas-usages/generer-plus-de-leads', '/blog/automatiser-relance-devis-n8n', '/ressources/outils/checklist-systeme-commercial-automatise'],
+  'startup-logiciel': ['/services/mvp-saas', '/cas-usages/support-sav', '/blog/ia-editeur-saas'],
+  therapeutes: ['/services/agent-vocal-ia', '/services/seo-local', '/ressources/guides/rgpd-agents-ia-checklist'],
+};

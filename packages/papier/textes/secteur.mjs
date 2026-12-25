@@ -1,0 +1,136 @@
+export default {
+  page: { modele: 'secteur', route: '/secteurs/comptabilite', requete: 'automatisation comptable', title: "Automatisation comptable et IA pour cabinets d'expertise" },
+
+
+  sections: [
+    { id: 'heros', fond: 'conseil, jour', 
+      h1: "Automatisation comptable et IA pour cabinets d'expertise comptable",
+      lede: "Mi-avril, le bilan est presque prêt. Il manque des justificatifs, et quelqu'un rappelle le client, encore. **Nous construisons l'outil qui réclame, range et contrôle avant l'écriture. Un collaborateur valide ; l'expert-comptable signe.**",
+      boutons: [["Réserver l'audit gratuit", 'AUDIT'], ["Comment se passe l'audit", '/audit-ia-pme']],
+      qui: '**Appel direct avec Simon, sans commercial.** 45 minutes en visio, puis le trajet de vos pièces, par écrit, et le premier chantier à ouvrir.',
+      reperes: [['Premier chantier', 'La relance des pièces', '#mois'], ['IA sur vos dossiers', 'Aucune au départ', '#secret'], ['Premier essai', 'Sur un exercice clos', '#essai'], ["Son prix", "999 € HT, 10 heures", '#essai']],
+      sommaire: [['Votre logiciel', '#logiciel'], ['De janvier à mai', '#mois'], ['Sept tâches', '#taches'], ['Secret professionnel', '#secret'], ['Essai et prix', '#essai'], ['Questions', '#questions']] },
+
+    { id: 'reponse', fond: 'papier', 
+      h2: 'Automatisation comptable : commencez par la pièce qui manque',
+      reponse: "L'automatisation comptable prend en charge ce qui précède l'écriture : réclamer la pièce qui manque, la ranger, lire la facture, proposer un compte. Un collaborateur relit et valide. Commencez par les relances : aucune écriture n'en dépend, et l'essai se fait sur un exercice déjà clos.",
+      attente: { h3: 'Ce qui dort au compte 471', p: "Un paiement sans justificatif y patiente. Le plan comptable ne l'admet qu'« à titre exceptionnel » et demande de le solder « dans les moindres délais possibles » ([ANC, article 1214-47](https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf), version du 1er janvier 2026). Vos collaborateurs le savent. Il leur manque une réponse du client." },
+      suite: "Aller la chercher, sans oublier personne, est un travail pour l'[automatisation de vos processus](/services/automatisations)." },
+
+    { id: 'logiciel', fond: 'clair', 
+      h2: "Sur Pennylane ou ACD, activez d'abord la relance du logiciel",
+      texte: "Regardez ce que votre éditeur écrit, puis posez-lui une question.",
+      cases: ["Ce que l'éditeur écrit", 'La question à lui poser'],
+      editeurs: [
+        { nom: 'Pennylane', ecrit: "« Envoi automatique de demande comptable » : un message part quand un paiement reste 15 jours sans facture ([aide de Pennylane](https://help.pennylane.com/fr/articles/18635-echanger-avec-un-client-sur-pennylane), décembre 2026).", question: 'Sur lesquels de nos dossiers est-il activé ?' },
+        { nom: 'ACD', ecrit: "i-Banque envoie son relevé au client, qui y joint la pièce. L'envoi peut être automatisé ([fiche d'ACD](https://www.acd-groupe.fr/wp-content/uploads/2026/04/FP-i-Banque_Avril2026-1.pdf), 2026).", question: "L'envoi automatique est-il en marche chez nous ?" },
+        { nom: 'Cegid', ecrit: "Une plateforme commune au cabinet et à ses clients, ouverte par API à d'autres logiciels ([Cegid](https://www.cegid.com/fr/solutions/expertise-comptable/), décembre 2026).", question: 'Relance-t-elle seule un client quand une pièce manque ?' },
+        { nom: 'Sage', ecrit: "Dans Sage for Accountants, l'IA extrait et préremplit les informations de la facture.", question: 'Peut-on exporter la liste des paiements sans pièce ?' }],
+      chute: "Si cela suffit, gardez votre budget. Pas de réponse ? L'audit dit si l'outil que vous payez s'en charge.",
+      reste: { h3: 'Ce qui reste à la main, et où nous travaillons', l: [
+        'Les dossiers en comptabilité de trésorerie : le réglage de Pennylane ne les couvre pas.',
+        'Les encaissements, et ce qui date de plus de 15 jours avant son activation.',
+        "Les réponses arrivées dans la boîte d'un collaborateur, photo en pièce jointe."] },
+      facture: { h3: 'La facture électronique va-t-elle régler le problème ?', p: "En partie. Elle couvre les factures entre entreprises établies en France et assujetties à la TVA ([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique), décembre 2026). L'abonnement d'un éditeur étranger n'y passe pas. Jusqu'au 1er septembre 2027, une PME peut encore envoyer un PDF : voyez [ce qui change à la réception](/blog/facture-electronique-reception-pme)." } },
+
+    { id: 'marche', fond: 'papier', 
+      h2: 'Deux cabinets ont commencé par un logiciel du marché, sans nous',
+      etiquette: 'Cas documenté, non réalisé par Waimia',
+      cas: [
+        { nom: 'Asartis, Angers, plus de 140 collaborateurs', p: "« Jusqu'à 2 heures gagnées par mois et par client », écrit [Dext](https://dext.com/fr/ressources/cas-clients-temoignages/asartis), qui vend l'outil. C'est un maximum ; la moyenne n'est pas donnée." },
+        { nom: 'Groupe Eurex, 900 collaborateurs', p: "Des tests en 2019, un pilote dans 3 cabinets, puis plus de 200 utilisateurs ([Dext](https://dext.com/fr/ressources/cas-clients-temoignages/eurex)). Aucun gain mesuré n'est publié." }],
+      chute: 'Faites comme eux. Le sur-mesure vient après, pour ce que le logiciel laisse de côté.' },
+
+    { id: 'mois', fond: 'sombre', 
+      h2: "De janvier à mai, l'outil réclame et le collaborateur décide",
+      intro: 'Dossier inventé, clos le 31 décembre 2026.',
+      geste: {
+        invitation: 'Choisissez un mois',
+        defaut: 'Commencez par janvier.',
+        etiquettes: ["L'outil", 'Votre collaborateur', 'Le dossier'],
+        choix: [
+          { nom: 'Janvier', outil: 'Compare la banque aux pièces reçues, puis liste ce qui manque.', vous: "Relit la liste, puis l'envoie.", dossier: 'Chaque trou a une date, un montant et un fournisseur.' },
+          { nom: 'Février', outil: 'Range les pièces reçues, prépare la relance des autres.', vous: 'Relit, puis répond aux questions des clients.', dossier: 'Une photo reçue par e-mail ferme une ligne.' },
+          { nom: 'Mars', outil: 'Prépare la relance suivante, à la date prévue.', vous: 'Impute ce qui attendait au 471.', dossier: 'Restent les paiements que le client ne reconnaît pas.' },
+          { nom: 'Avril', outil: "S'arrête au nombre de relances prévu.", vous: 'Appelle le client.', dossier: 'La dernière pièce se demande de vive voix.' },
+          { nom: 'Mai', outil: 'Garde la date de chaque demande.', vous: "Boucle le dossier ; l'expert-comptable signe.", dossier: 'Dépôt le 4 mai 2027 au plus tard, 15 jours de plus par télétransmission ([impots.gouv.fr](https://www.impots.gouv.fr/professionnel/questions/dans-le-cas-dune-entreprise-concernee-par-un-regime-reel-dimposition-limpot)).' }] },
+      liste: { titre: "La liste que l'outil imprime", etiquette: 'Exemple inventé', tetes: ['Date', 'Paiement', 'Euros'], lignes: [
+        ['4 octobre', 'Imprimeur', '348,00', 'Reçue', 3],
+        ['12 octobre', 'Papeterie', '26,90', "À l'accueil", 1],
+        ['21 octobre', 'Logiciel étranger', '49,00', 'Reçue', 2],
+        ['17 novembre', 'Station-service', '71,20', 'Au téléphone', 4],
+        ['2 décembre', 'Hôtel', '118,00', 'En photo', 1]],
+        egare: "Ce ticket est resté à l'accueil. L'outil ne le voit pas.", ranger: 'Ranger le ticket', relu: 'Relu, la demande peut partir', oubli: 'La papeterie est réclamée pour rien.', range: 'Une demande de moins.' },
+      message: { h3: 'Ce que votre client reçoit', etiquette: 'Exemple inventé', p: "« Bonjour, il nous manque le justificatif de ces paiements. Répondez à ce message avec une photo ou un PDF, cela suffit. »", note: 'Il porte le nom de votre collaborateur.', etats: ['Brouillon', 'Envoyé'] },
+      ordre: { h3: 'Chez vous, dans cet ordre', l: [
+        ['Audit', '45 minutes, gratuit'],
+        ['Cartographie écrite', 'Sous trois jours ouvrés'],
+        ['Essai sur un exercice clos', 'Dix heures, même en pleine saison'],
+        ['Mise en service', 'Une fois la période fiscale passée'],
+        ['Première mesure', 'Après la première clôture']],
+        note: "Personne n'apprend un nouveau geste en avril. Signé aujourd'hui, l'outil sert la saison suivante." } },
+
+    { id: 'taches', fond: 'papier', 
+      h2: "Sept tâches du cabinet, de la plus sûre à la plus délicate",
+      table: { legende: "Automatisation de la saisie comptable et de ce qui l'entoure", tetes: ['Tâche', 'Ce que vous recevez', 'Avec quoi', 'Risque'], lignes: [
+        ['Réclamer les pièces', 'La liste par client, prête à partir', 'n8n', 'Faible'],
+        ['Recevoir et ranger', 'La pièce au bon dossier, un accusé pour le client', 'n8n', 'Faible'],
+        ['Lire une facture, proposer un compte', "L'écriture préparée, à valider", 'Votre logiciel, puis Claude', 'Moyen : un mauvais compte passe vite'],
+        ['Contrôler avant relecture', 'Les doublons, les montants inhabituels, la TVA absente', 'n8n et Claude', 'Moyen'],
+        ['Suivre les [factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)', "L'écart entre la facture et le paiement prévu", 'n8n ou Make', 'Moyen'],
+        ['Répondre aux questions courantes', 'Un brouillon, sans conseil individuel', '[Agent IA](/services/agents-ia)', 'Moyen'],
+        ['Préparer la révision', "Les écarts d'un exercice à l'autre, avec leur pièce", 'Claude', 'Élevé : une erreur plausible se voit mal'],
+      ],
+        note: "n8n et Make enchaînent des actions entre vos logiciels ; Claude est un modèle d'IA. Le risque est notre appréciation : refaites-la avec [la grille des tâches à automatiser](/ressources/outils/grille-taches-a-automatiser)." },
+      regle: "Dans les sept cas, l'outil ne valide aucune écriture, ne dépose aucune déclaration et ne paie rien. Sur une facture, gardez les [trois contrôles de notre guide](/ressources/guides/automatisation-factures-fournisseurs-pme) : saisir, approuver et payer séparément, relire un échantillon chaque mois, ne donner à l'outil aucun droit de paiement. Le cabinet y ajoute trois alertes : doublon, montant inhabituel, TVA absente.",
+      appel: "Lequel de vos dossiers a le plus traîné l'an dernier ?",
+      boutons: [["Réserver l'audit gratuit", 'AUDIT']],
+      mention: "45 minutes en visio. Racontez-le sans nommer le client : vous saurez, par écrit, où la pièce s'est arrêtée." },
+
+    { id: 'secret', fond: 'clair', 
+      h2: 'Premier chantier : aucune intelligence artificielle sur vos dossiers',
+      choix: { h3: "Vous choisissez où tourne l'outil", l: [
+        ['Nos comptes', "Par défaut : un serveur n8n réservé à votre cabinet."],
+        ['Les comptes du cabinet', 'Un compte n8n à votre nom, demandé dès le devis.']],
+        commun: "Nous les gérons au même prix, et nous en restons responsables. Serveur en Europe possible." },
+      engagement: { h3: "Ce que nous signons", p: "« Garder confidentielles les informations reçues pendant la durée du contrat et pendant 2 ans après son terme » ([conditions de vente](/cgv), article 10). Ce n'est pas le secret professionnel, et l'audit vient avant le contrat : n'y nommez aucun client." },
+      texte: ["La relance suit des règles : à chaque paiement sans pièce, elle prépare un message d'après un texte que vous avez approuvé. Aucun modèle d'IA ne lit le dossier, [n8n](/services/automatisation-n8n) suffit.",
+        "Lire une facture demande ensuite un modèle comme Claude : la pièce part chez son éditeur. La CNIL conseille d'y éviter autant que possible les données personnelles ([questions-réponses de la CNIL](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative))."],
+      ordre: { h3: "Ce que rappelle l'Ordre", p: "« Pas de mails clients, de FEC, de DSN… non anonymisés dans des sites non maîtrisés », écrit son Conseil national dans [sa notice sur ChatGPT](https://www.experts-comptables.fr/sites/default/files/assets/files/COMMENT%20UTILISER%20CHATGPT%20-%20A4_p%C3%A0p.pdf). Voyez aussi [le secret professionnel en détail](/cas-usages/finance-comptabilite)." },
+      ecrit: { h3: 'Écrit avant de brancher', l: ["Ce que l'outil lit, dossier par dossier.", 'Où il tourne, et où part le résultat.', 'Ce que le fournisseur du modèle conserve.'] } },
+
+    { id: 'essai', fond: 'papier', 
+      h2: '999 € HT pour un essai sur un exercice déjà clos',
+      texte: "Nous n'avons encore livré aucun projet dans un cabinet comptable. Le cadrage commence donc par une preuve : nous rejouons un de vos exercices clos, et l'outil dit quelles pièces il aurait réclamées, à quelle date. Rien ne part chez vos clients. Vous comparez avec ce qui s'est passé.",
+      page: { h3: 'Notre page à nous', l: [
+        ['La relance, sans IA', "Notre modèle n8n « Relance automatique des devis » lit une liste et s'arrête au brouillon. Il a tourné sur un vrai compte, pas chez un client : [téléchargez-le](/ressources/templates-n8n)."],
+        ['Des logiciels reliés', 'Pipedrive, HubSpot, Odoo, PayFit et Graneet.'],
+        ["Un accord avant d'agir", "Chez [Createca](/cas-clients/createca), centre d'art-thérapie à Bordeaux, l'agent prépare la mise à jour du site et attend l'accord de l'équipe."]] },
+      avis: "Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.",
+      lignes: [
+        ['Audit', 'Gratuit', "45 minutes en visio. Le trajet d'une pièce, du client à l'écriture."],
+        ['Cadrage', '999 € HT', "10 heures, prix fixe. Vos règles de relance écrites, l'essai sur quelques dossiers clos, pour un seul type de pièce. Déduit du projet signé sous 30 jours."],
+        ['Premier système', 'Dès 2 000 € HT', "Sur devis, pour cette seule tâche : la relance en service, chaque liste relue avant l'envoi."],
+        ['Ensuite, chaque mois', 'Dès 99 € HT', "L'hébergement et le suivi, 30 € de frais compris ; n8n s'y ajoute, au coût réel, sans marge. Vous arrêtez quand vous voulez."]],
+      mesure: 'Après la première clôture, vous comptez les pièces obtenues sans appel. Nous ne promettons aucun chiffre avant.',
+      note: "Le délai est écrit dans votre devis. Plusieurs tâches ? Voyez [tous les tarifs](/tarifs)." },
+
+    { id: 'questions', fond: 'clair', 
+      h2: 'Saisie, logiciel, équipe : ce que demandent les cabinets',
+      questions: [
+        { q: "Peut-on automatiser la saisie comptable avec l'IA ?", r: ["En grande partie : la réception, la lecture, la proposition de compte. Votre logiciel en fait déjà une part. Un collaborateur relit chaque écriture."] },
+        { q: 'Faut-il changer de logiciel ?', r: ["En général, non : nous nous branchons sur ce que le vôtre ouvre, une API ou un export. En changer est un autre projet : ne menez pas les deux ensemble."] },
+        { q: "Qu'est-ce qu'un agent IA comptable ?", r: ["Un assistant relié aux données du cabinet. Un client écrit « où en est mon bilan ? ». L'agent lit le dossier et rédige la réponse, un collaborateur l'envoie. Il ne signe rien."] },
+        { q: 'Et si un client est relancé pour une pièce déjà envoyée ?', r: ["C'est l'erreur à chercher pendant l'essai : un collaborateur relit chaque liste, et nous corrigeons la règle."] },
+        { q: "Peut-on former l'équipe en même temps ?", r: ["Oui, sur vos propres dossiers : quoi demander, quoi ne jamais coller, comment relire. La [formation à Claude](/formations/claude) passe par Akigora, organisme certifié Qualiopi."] }] },
+
+    { id: 'cloture', fond: 'sombre', 
+      h2: "Suivons une pièce, du client à l'écriture",
+      texte: ["Choisissez un créneau, puis un dossier qui vous a fait perdre patience. Racontez-le : aucun fichier à envoyer, aucun accès à ouvrir."],
+      boutons: [["Réserver l'audit gratuit", 'AUDIT'], ["Comment se passe l'audit", '/audit-ia-pme']],
+      mention: '45 minutes en visio, gratuites. Vous recevez ensuite, par écrit, le trajet de cette pièce et un ou deux chantiers classés.',
+      tirer: 'Poussez la pièce dans son trou.',
+      qui: 'Appel direct avec Simon, sans commercial.',
+      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
+  ],
+};

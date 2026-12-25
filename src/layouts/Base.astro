@@ -11,34 +11,19 @@ import PagePill from '../components/ui/molecules/PagePill.astro';
 import CookiesBanner from '../components/ui/organisms/CookiesBanner.astro';
 import CursorDot from '../components/ui/atoms/CursorDot.astro';
 import ProgressBar from '../components/ui/atoms/ProgressBar.astro';
-import JsonLd from '../components/seo/JsonLd.astro';
-import { SEO } from 'astro-seo';
+import Provenance from '../components/seo/Provenance.astro';
+import Tete from '../components/seo/Tete.astro';
 import PageUpdated from '../components/seo/PageUpdated.astro';
 import RelatedLinks from '../components/sections/RelatedLinks.astro';
 import { meshForPath } from '../lib/internal-mesh';
-import { finalizePageSchema } from '../lib/seo/page-schema';
-import { lastmodFor } from '../lib/seo/lastmod.mjs';
-import { SITE } from '../site.config';
-import { langFromPath, HREFLANG } from '../lib/i18n';
+import { teteDe, type TeteProps } from '../lib/seo/tete';
+import { HREFLANG } from '../lib/i18n';
 import { ClientRouter } from 'astro:transitions';
 import Analytics from '@vercel/analytics/astro';
 // Le script /_vercel/insights n'existe que sur Vercel : hors Vercel (build local, E2E), rien n'est injecté.
 const onVercel = Boolean(process.env.VERCEL);
-import { isInternalPath } from '../lib/seo/internal-tools.mjs';
 
-interface Props {
-  title: string;
-  description: string;
-  /** Bloc(s) JSON-LD spécifiques à la page (Service / Article / FAQ…). Organization+WebSite sont auto-injectés. */
-  jsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
-  /** Bloc(s) JSON-LD additionnels injectés par un template parent sans écraser jsonLd. */
-  additionalJsonLd?: Record<string, unknown> | Array<Record<string, unknown>>;
-  /** OG image absolue */
-  ogImage?: string;
-  /** Pas d'index (pages WIP) */
-  noindex?: boolean;
-  /** Override canonical (sinon dérivé du chemin) */
-  canonical?: string;
+interface Props extends TeteProps {
   /** Conservé pour compatibilité des appelants : le site est monolingue FR, aucun
    * alternate de langue n'est émis (le miroir /en n'existe pas). */
   alternate?: string | false;
@@ -51,83 +36,12 @@ interface Props {
    * - `undefined` : affiché si la page est au registre de lib/internal-mesh.ts
    * - `false` : jamais (page qui pose elle-même sa section related-links) */
   showMesh?: boolean;
-  /** Couleur thème navigateur */
-  themeColor?: string;
-  /** Type OG (og:type). Défaut 'website' ; utiliser 'article' pour les pages de contenu éditorial. */
-  ogType?: 'website' | 'article';
 }
 
-const {
-  title,
-  description,
-  jsonLd,
-  additionalJsonLd,
-  ogImage,
-  noindex = false,
-  canonical,
-  showUpdated,
-  showMesh,
-  themeColor = SITE.themeColor,
-  ogType = 'website',
-} = Astro.props;
-
-const lang = langFromPath(Astro.url.pathname);
-const siteUrl = SITE.url;
-// Une seule forme d'URL : sans slash final (sauf l'accueil), quel que soit le chemin
-// réellement demandé (`/x/` en dev ou derrière un proxy).
-const pagePath = Astro.url.pathname.length > 1 ? Astro.url.pathname.replace(/\/+$/, '') : '/';
-const canonicalUrl = canonical ?? `${siteUrl}${pagePath}`;
-// Staging non-indexable : forcé sur les projets Vercel de preview (env PUBLIC_STAGING_NOINDEX=1), inactif sur waimia.com.
-const robotsNoindex = noindex || import.meta.env.PUBLIC_STAGING_NOINDEX === '1';
-
-// Règle unique du <title> : le suffixe « · Waimia » (écrit dans title_fr de nombreuses
-// pages) saute quand le titre complet dépasse 60 caractères. Jamais de second suffixe,
-// jamais de troncature. Même valeur pour og:title et twitter:title.
-const TITLE_SUFFIX_RE = /[\s\u00A0\u202F]· Waimia$/;
-const TITLE_MAX = 60;
-const suffixMatch = TITLE_SUFFIX_RE.exec(title);
-const pageTitle = suffixMatch && [...title].length > TITLE_MAX ? title.slice(0, suffixMatch.index) : title;
-
-// Miroir markdown (.md) : mêmes pages que l'intégration llms-md-pages (indexables, hors surfaces
-// internes, hors 404/admin/api/bienvenue/lp). Lien émis seulement si la page est indexable.
-const MD_EXCLUDED_PREFIXES = ['/admin', '/api', '/bienvenue', '/lp'];
-const hasMarkdownMirror =
-  !robotsNoindex &&
-  !isInternalPath(pagePath) &&
-  pagePath !== '/404' &&
-  !MD_EXCLUDED_PREFIXES.some((prefix) => pagePath === prefix || pagePath.startsWith(`${prefix}/`));
-const markdownHref = pagePath === '/' ? '/index.md' : `${pagePath}.md`;
-
-// T1.6b · OG image dynamique via /api/og.png si pas d'image fournie (la route borne les longueurs).
-// `v` : à augmenter quand le dessin change. Réseaux sociaux et navigateurs gardent l'image par adresse,
-// et celle d'avant le 23/12/2026, sans aucun texte, était servie pour un an.
-const ogTitle = encodeURIComponent(title.split('·')[0].trim());
-const ogKicker = encodeURIComponent(lang === 'fr' ? 'Studio IA pour PME' : 'AI studio for SMBs');
-const dynamicOgUrl = `${siteUrl}/api/og.png?title=${ogTitle}&kicker=${ogKicker}&v=2`;
-const finalOgImage = ogImage ?? dynamicOgUrl;
-
-const pageLd = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
-const additionalLd = additionalJsonLd
-  ? (Array.isArray(additionalJsonLd) ? additionalJsonLd : [additionalJsonLd])
-  : [];
-
-// Date réelle de dernière modification du contenu (null si inconnue ; lecture disque au
-// build uniquement, d'où le garde-fou pour un éventuel rendu serverless).
-let lastmod: string | null = null;
-try {
-  lastmod = lastmodFor(pagePath);
-} catch {
-  lastmod = null;
-}
-
-// JSON-LD final : Organization + WebSite + blocs de la page, complétés et dédoublonnés.
-const allLd = finalizePageSchema([...pageLd, ...additionalLd], {
-  pathname: pagePath,
-  canonicalUrl,
-  lang,
-  ogImage: finalOgImage,
-  lastmod,
-});
+const { showUpdated, showMesh } = Astro.props;
+// Titre, canonique, robots, image des réseaux et JSON-LD : lib/seo/tete.ts, partagé avec Papier.astro.
+const tete = teteDe(Astro.props, Astro.url.pathname);
+const { lang, pagePath, robotsNoindex, lastmod } = tete;
 
 // Ligne « Page mise à jour le … par … » : pages de contenu que l'on veut voir citées.
 // Les articles de blog et la page auteur affichent déjà leur date et leur signature.
@@ -175,80 +89,19 @@ if (meshDelegated && meshHandoff) meshHandoff.mesh = autoMesh;
 <!doctype html>
 <html lang={HREFLANG[lang]} data-lang={lang}>
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <meta name="theme-color" content={themeColor} />
-    <meta name="color-scheme" content="light" />
-    <meta name="format-detection" content="telephone=no" />
-
-    <SEO
-      title={pageTitle}
-      description={description}
-      noindex={robotsNoindex}
-      canonical={canonicalUrl}
-      openGraph={{
-        basic: {
-          title: pageTitle,
-          type: ogType,
-          image: finalOgImage,
-          url: canonicalUrl,
-        },
-        optional: {
-          description: description,
-          siteName: SITE.name,
-          locale: lang === 'fr' ? 'fr_FR' : 'en_US',
-        },
-        image: {
-          url: finalOgImage,
-          width: 1200,
-          height: 630,
-          type: 'image/png',
-          alt: pageTitle,
-        },
-      }}
-      twitter={{
-        card: 'summary_large_image',
-        title: pageTitle,
-        description: description,
-        image: finalOgImage,
-        imageAlt: pageTitle,
-      }}
-    />
-
-    {/* Aucun hreflang : site monolingue FR, la langue est portée par <html lang> (décision D27, 7 décembre 2026).
-        twitter:site n'est pas émis : le compte déclaré dans site.config n'existe pas sur X (404 vérifié le 4 octobre 2026). */}
-    <link rel="alternate" type="application/rss+xml" title="Waimia · Blog" href="/rss.xml" />
-    {hasMarkdownMirror && <link rel="alternate" type="text/markdown" href={markdownHref} />}
-
-
-    {/* Favicons + PWA manifest · nouveau mark PNG (identité géométrique) */}
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
-    <link rel="manifest" href="/manifest.json" />
-
-    {/* Polices self-hosted · Mission 03 perf · @font-face dans src/styles/fonts.css
-        woff2 latin + latin-ext, servi depuis /public/fonts/ → 0 requête CDN tiers */}
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-regular.woff2" crossorigin />
-    {/* Italique préchargée avec la régulière : les titres mêlent les deux (<i class="acc">) ; si
-        l'italique arrive après, le titre change de nombre de lignes (CLS 0,15 mesuré). */}
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic.woff2" crossorigin />
-    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-tight-regular.woff2" crossorigin fetchpriority="high" />
-
-    {/* JSON-LD : Organization + WebSite + blocs de la page (cf lib/seo/page-schema.ts) */}
-    <JsonLd data={allLd} />
-
-    {/* Sitemap & RSS */}
-    <link rel="sitemap" href="/sitemap-index.xml" />
-
-    <ClientRouter />
-    <slot name="head" />
-    {/* Umami Cloud (offre Hobby, sans cookie) : parcours, entonnoirs et UTM de tous les visiteurs.
-        Production seulement (`data-domains`) : ni le local ni un autre hôte ne sont comptés. */}
-    {onVercel && (
-      <script defer src="https://cloud.umami.is/script.js" data-website-id="28ad2e51-a08d-4a77-88b0-5820e08b267a" data-domains="waimia.com"></script>
-    )}
+    <Tete tete={tete}>
+      <Fragment slot="polices">
+        {/* Polices self-hosted · Mission 03 perf · @font-face dans src/styles/fonts.css
+            woff2 latin + latin-ext, servi depuis /public/fonts/ → 0 requête CDN tiers */}
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-regular.woff2" crossorigin />
+        {/* Italique préchargée avec la régulière : les titres mêlent les deux (<i class="acc">) ; si
+            l'italique arrive après, le titre change de nombre de lignes (CLS 0,15 mesuré). */}
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/instrument-serif-italic.woff2" crossorigin />
+        <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-tight-regular.woff2" crossorigin fetchpriority="high" />
+      </Fragment>
+      <ClientRouter />
+      <slot name="head" />
+    </Tete>
     {/* S18 : sans JavaScript, aucun état d'apparition ne masque le texte. Inerte quand le JS tourne.
         Dernier élément du head, balise explicite : en `<noscript set:html />` auto-fermant, le script
         Umami du build Vercel était rendu DANS le noscript (jamais exécuté au premier chargement), et
@@ -295,100 +148,7 @@ if (meshDelegated && meshHandoff) meshHandoff.mesh = autoMesh;
       initScrollMorph();
     </script>
 
-    {/* Provenance des demandes (src/lib/lead-source.ts) : page d'arrivée, source d'entrée, page
-        précédente et parcours de la visite, tenus EN MÉMOIRE pendant la visite (ni cookie ni stockage). Les formulaires
-        lisent window.wmLeadSource() au moment de l'envoi ; l'embed Cal la reçoit à son affichage
-        (politique de confidentialité v1.1). */}
-    <script is:inline>
-      (() => {
-        if (typeof window === 'undefined' || window.wmLeadSource) return;
-        const state = { landing: location.pathname, entry: 'direct', prev: '', current: location.pathname, path: [location.pathname] };
-        try {
-          if (document.referrer) {
-            const u = new URL(document.referrer);
-            if (u.origin === location.origin) { state.entry = 'interne'; state.prev = u.pathname; }
-            else state.entry = u.hostname.replace(/^www\./, '');
-          }
-        } catch (_) { /* référent illisible : on garde « direct » */ }
-        // UTM de l'URL d'arrivée : première attribution conservée (le script ne tourne qu'une fois,
-        // la navigation Astro garde cet état). Chaîne simple de 80 caractères au plus, jamais interprétée.
-        try {
-          const q = new URLSearchParams(location.search);
-          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => {
-            const v = (q.get(k) || '').trim().slice(0, 80);
-            if (/^[A-Za-z0-9][A-Za-z0-9 _.\-+]*$/.test(v)) state[k] = v;
-          });
-        } catch (_) { /* paramètres illisibles : on les ignore */ }
-        document.addEventListener('astro:after-swap', () => {
-          if (location.pathname === state.current) return;
-          state.prev = state.current;
-          state.current = location.pathname;
-          // Parcours de la visite, dans l'ordre : 20 pages au plus (les plus récentes).
-          state.path.push(location.pathname);
-          if (state.path.length > 20) state.path.shift();
-        });
-        // Conversion vers Vercel Web Analytics (événement personnalisé, plan Pro) et Umami : page et canal
-        // UTM seulement, aucune donnée personnelle. Même file `va` que @vercel/analytics/track().
-        window.wmTrack = (name) => {
-          try {
-            window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-            const data = { page: location.pathname, landing: state.landing || '' };
-            if (state.utm_source) data.utm_source = state.utm_source;
-            window.va('event', { name, data });
-            if (window.umami && typeof window.umami.track === 'function') window.umami.track(name, data);
-          } catch (_) { /* mesure seulement : ne bloque jamais l'envoi */ }
-        };
-        // Clics d'appel à l'action, étape intermédiaire des entonnoirs Umami (docs/mesure-des-leads.md).
-        // Un seul écouteur délégué : aucun attribut à poser dans les sections cataloguées.
-        // Envoyé à Umami seulement : page, zone et cible du lien, aucune donnée personnelle.
-        const ctaOf = (a) => {
-          const href = a.getAttribute('href') || '';
-          if (/^(mailto|tel):/.test(href)) return 'cta_direct';
-          if (/cal\.com\//.test(href)) return 'cta_rdv';
-          let u;
-          try { u = new URL(href, location.href); } catch (_) { return null; }
-          if (u.origin !== location.origin) return null;
-          if (u.pathname === '/audit-ia-pme' || (u.pathname === '/contact' && /[?&](offer|intent)=/.test(u.search))) return 'cta_audit';
-          if (u.pathname === '/contact') return 'cta_contact';
-          if (u.pathname.startsWith('/ressources/') && u.pathname !== location.pathname) return 'cta_ressource';
-          return null;
-        };
-        document.addEventListener('click', (e) => {
-          try {
-            const a = e.target instanceof Element ? e.target.closest('a[href]') : null;
-            if (!a || !window.umami || typeof window.umami.track !== 'function') return;
-            // Blocs d'intention des billets (data-cta-intent, milieu et fin) : l'intention est jointe au clic,
-            // et un lien de service ou de formation, ignoré par ctaOf, est compté en `cta_intent`.
-            const box = a.closest('[data-cta-intent]');
-            const intent = box ? box.getAttribute('data-cta-intent') : null;
-            const name = ctaOf(a) || (intent ? 'cta_intent' : null);
-            if (!name) return;
-            const zone = a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : 'page';
-            const data = { page: location.pathname, zone, cible: (a.getAttribute('href') || '').slice(0, 120) };
-            if (intent && box) { data.intent = intent; data.bloc = box.getAttribute('data-cta-slot') || ''; }
-            window.umami.track(name, data);
-          } catch (_) { /* mesure seulement */ }
-        }, true);
-        // Profondeur de lecture des articles et ressources (50 % puis 90 %), une fois par page :
-        // dit si les lecteurs atteignent les CTA et la bande de capture placés bas dans la page.
-        let lu = {};
-        document.addEventListener('astro:after-swap', () => { lu = {}; });
-        window.addEventListener('scroll', () => {
-          if (!/^\/(blog|ressources)\//.test(location.pathname) || !window.umami || typeof window.umami.track !== 'function') return;
-          const h = document.documentElement.scrollHeight - innerHeight;
-          if (h <= 0) return;
-          const p = scrollY / h;
-          [50, 90].forEach((s) => {
-            if (p >= s / 100 && !lu[s]) { lu[s] = 1; try { window.umami.track('lecture_' + s, { page: location.pathname }); } catch (_) {} }
-          });
-        }, { passive: true });
-        window.wmLeadSource = () => ({
-          landing: state.landing, entry: state.entry, prev: state.prev || undefined, path: state.path.slice(),
-          utm_source: state.utm_source, utm_medium: state.utm_medium,
-          utm_campaign: state.utm_campaign, utm_content: state.utm_content,
-        });
-      })();
-    </script>
+    <Provenance />
 
     {/* Magnetic hover sur [data-mag] · réexécuté après View Transitions */}
     <script is:inline>

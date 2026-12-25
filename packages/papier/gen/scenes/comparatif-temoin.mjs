@@ -1,0 +1,13 @@
+import { formulaire } from '../../kit-v15/blocs.mjs'; import { nu, t } from './billet-modele.mjs'; import { cite } from './comparatif-formes.mjs';
+export const verdict = (c) => { const [gpt, cla, eur, img, agent, teams, logiciel, simon] = c, b = img || agent || teams, a = logiciel || simon; return eur ? 'europe' : gpt && cla ? 'doublon' : gpt ? (logiciel ? 'garderMais' : 'garderChatgpt') : cla ? (b ? 'garderMais' : 'garderClaude') : a && b ? 'egalite' : a ? 'claude' : b ? 'chatgpt' : 'vide'; };
+const S = '.cq-jeu', C = (n) => `:has(.cq-p:nth-child(${n}) :checked)`, UN = (...l) => `:has(.cq-p:is(${l.map((n) => `:nth-child(${n})`).join(',')}) :checked)`, NON = (...l) => `:not(${UN(...l)})`;
+const REGLES = [['europe', C(3), 0], ['doublon', `${NON(3)}${C(1)}${C(2)}`, 0], ['garderMais', `${NON(2, 3)}${C(1)}${C(7)}`, -.3], ['garderMais', `${NON(1, 3)}${C(2)}${UN(4, 5, 6)}`, .3], ['garderChatgpt', `${NON(2, 3, 7)}${C(1)}`, -.6], ['garderClaude', `${NON(1, 3, 4, 5, 6)}${C(2)}`, .6], ['egalite', `${NON(1, 2, 3)}${UN(4, 5, 6)}${UN(7, 8)}`, 0], ['chatgpt', `${NON(1, 2, 3, 7, 8)}${UN(4, 5, 6)}`, -1], ['claude', `${NON(1, 2, 3, 4, 5, 6)}${UN(7, 8)}`, 1], ['vide', ':not(:has(.cq-p :checked))', 0]];
+export const cssVerdict = REGLES.map(([e, q, f]) => `${S}${q}{--f:${f}}${S}${q} [data-etat=${e}]{visibility:visible}`).join('');
+export const adapte = ({ noms, gagne = {} }) => (s) => {
+  if (s.corps || s.forme === 'ressource') return s; if (s.id === 'reponse') return { ...s, corps: s.suite ? [{ p: s.suite }] : [] };
+  if (s.champs) return { ...s, source: 'guide-achat-claude-pme', agir: formulaire({ id: `${s.id}-envoi`, bouton: t(s.bouton), champs: s.champs.map((x, i) => [i ? 'entreprise' : 'email', x, i ? 'text' : 'email', i ? 'organization' : 'email', i ? 0 : 1]) }) };
+  const p = (l) => (l || []).map((x) => ({ p: x })), [un, ...plus] = p(s.p), T = s.table, calcul = T && T.lignes.every((l) => /×/.test(l.at(-2)) && /[$€]/.test(l.at(-1)));
+  return { ...s, table: undefined, corps: [un, ...(s.marge || []).map((x) => ({ note: x })), ...plus,
+    s.criteres && { p: s.intro }, s.criteres && { forme: 'camps', liste: s.criteres.map((x) => ({ t: x.t, p: x.p, etiquette: x.cote, cote: cite(nu(x.cote), noms)[0] })), etiquette: s.etiquette, etats: s.etats },
+    T && (calcul ? { forme: 'somme', ...T } : { table: { ...T, gagne: T.lignes.map((l) => gagne[l[0]] || []) } }), s.gestes && { forme: 'feuillets', liste: s.gestes.map((x) => ({ t: x.h3, p: [x.p] })) },
+    s.regles && { h3: s.regles.h3 }, s.regles && { forme: 'cocher', liste: s.regles.l }, s.regles && { p: s.regles.p }, s.client && { h3: s.client.h3 }, s.client && { p: s.client.p }, s.etapes && { forme: 'calendrier', liste: s.etapes }, ...p(s.apres)].filter(Boolean) }; };

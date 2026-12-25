@@ -389,6 +389,7 @@ node scripts/check-ai-tells.mjs             # voix humaine : aucune nouvelle tra
 node scripts/check-internal-links.mjs
 node scripts/check-content-refs.mjs
 node scripts/check-section-modules.mjs
+node packages/papier/essai.mjs blog/<slug>  # chaque page créée ou révisée : elle se monte aussi dans le nouveau design (voir ci-dessous)
 node scripts/seo-routine/check-config.mjs   # si keywords.json, feeds.json ou competitors.json a changé
 node scripts/seo-routine/check-calendar.mjs # toujours : le calendrier change chaque semaine. Lis aussi ses avertissements.
 
@@ -399,6 +400,8 @@ npx -y pnpm@9.15.0 exec astro check
 La CI lance aussi un build complet (job « build ») et les tests Playwright (job « e2e »), désormais après le push, sur `main`. Si tu as modifié autre chose que du contenu JSON, lance-les d'abord en local : `npx -y pnpm@9.15.0 build` puis la commande du job « e2e » de `.github/workflows/ci.yml`.
 
 Preuve visuelle (GF-1) pour toute page créée ou dont la structure a changé : sers le build (`node scripts/serve-dist.mjs --port 4330 --root dist/client`), puis capture Playwright à 1440 px et 390 px ; vérifie que le H1 est visible, qu'il n'y a ni débordement horizontal ni erreur console.
+
+**Nouveau design.** Le site y passe par petits lots : une page publiée entre-temps doit pouvoir y passer telle quelle. `node packages/papier/essai.mjs <collection>/<slug>` (`blog`, `guides`, `comparatifs`, `services`…) monte la page sans construire le site et signale une phrase perdue, une image absente, une ancre morte ou un titre abîmé. Il demande Node 22.15 ou plus récent, et répond par le code 2 si la version est trop ancienne. Un défaut du contenu se corrige avant le push. Un défaut du modèle ne retient pas la livraison : recopie sa ligne dans le compte rendu.
 
 ## 8. Livrer : déploiement direct sur `main`
 
