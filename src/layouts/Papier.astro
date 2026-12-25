@@ -1,0 +1,39 @@
+---
+// Enveloppe du nouveau design. Le paquet @waimia/papier écrit le corps, la feuille et le script de la page ;
+// ici : la tête (référencement, données structurées, statistiques), la police et le bandeau de cookies.
+// N'importe pas global.css : ses règles changeraient la page. Pas de ClientRouter non plus, la navigation est
+// celle du navigateur, avec un fondu quand il sait le faire.
+import type { PagePapier } from '@waimia/papier';
+import Analytics from '@vercel/analytics/astro';
+import Tete from '../components/seo/Tete.astro';
+import CookiesBanner from '../components/ui/organisms/CookiesBanner.astro';
+import { teteDe, type TeteProps } from '../lib/seo/tete';
+import { HREFLANG } from '../lib/i18n';
+
+interface Props extends TeteProps {
+  page: Pick<PagePapier, 'css' | 'corps' | 'script'>;
+}
+const { page, ...reste } = Astro.props;
+const tete = teteDe({ themeColor: '#0B194F', ...reste }, Astro.url.pathname);
+const onVercel = Boolean(process.env.VERCEL);
+
+const police = `@font-face{font-family:'Schibsted Grotesk';src:url(/fonts/schibsted-grotesk.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap}`;
+// Le bandeau lit les variables de global.css : elles sont données ici, aux couleurs du nouveau design.
+const bandeau = `#cookies-banner{--paper:#FDFDFB;--paper-2:#FDFDFB;--ink:#0B194F;--ink-2:#3A4877;--hairline:#A9B6E0;--hairline-strong:#3B64BC;--space-2:8px;--space-3:12px;--space-4:18px;--text-small:15px;--leading-body:1.45;--leading-relaxed:1.55;--font-mono:inherit;--tracking-mono:0;--radius-xs:6px;--dur-fast:.16s;--fw-medium:650;font-family:'Schibsted Grotesk',sans-serif}#cookies-banner .wrap{margin-inline:auto;max-width:1440px;padding-inline:clamp(20px,4.45vw,64px);box-sizing:border-box}#cookies-banner .cb-btn{text-transform:none;min-height:44px}`;
+const fondu = '@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}';
+---
+<!doctype html>
+<html lang={HREFLANG[tete.lang]} data-lang={tete.lang}>
+  <head>
+    <Tete tete={tete}>
+      <link slot="polices" rel="preload" as="font" type="font/woff2" href="/fonts/schibsted-grotesk.woff2" crossorigin />
+    </Tete>
+    <style is:inline set:html={`${police}${fondu}${page.css}\n${bandeau}`}></style>
+  </head>
+  <body>
+    <Fragment set:html={page.corps} />
+    <CookiesBanner lang={tete.lang} />
+    <script is:inline set:html={`(()=>{${page.script}\n})()`}></script>
+    {onVercel && <Analytics />}
+  </body>
+</html>
