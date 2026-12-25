@@ -17,6 +17,8 @@ interface Reponse {
   ok: boolean;
   /** Phrase à lire : elle passe avant celle de la page. Un échec en a toujours une, avec notre adresse. */
   message?: string;
+  /** Le serveur refuse l'adresse e-mail : c'est elle que le visiteur doit corriger. */
+  adresse?: boolean;
   /** Rapport d'un outil : à télécharger tout de suite, ou `null` s'il n'a pas pu être fabriqué. */
   pdf?: { base64: string; filename?: string } | null;
 }
@@ -66,8 +68,8 @@ async function envoie(form: HTMLFormElement, joint: Record<string, unknown> = {}
 
   try {
     const reponse = await fetch(adresse, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(corps) });
-    const lu = (await reponse.json()) as { ok?: boolean; message?: string; error?: string; redirect?: string; delivered?: boolean; pdf?: Reponse['pdf'] };
-    if (!reponse.ok || !lu.ok) return echec(lu.error);
+    const lu = (await reponse.json()) as { ok?: boolean; message?: string; code?: string; error?: string; redirect?: string; delivered?: boolean; pdf?: Reponse['pdf'] };
+    if (!reponse.ok || !lu.ok) return { ...echec(lu.error), adresse: lu.code === 'invalid_email' };
     // Un succès sans suite nommée : la demande est tenue pour suspecte (src/lib/honeypot.ts). L'équipe l'a
     // reçue, mais rien n'est parti tout seul : la page ne promet donc ni document ni redirection.
     if (!lu.redirect && !lu.message && !lu.delivered) return { ok: true, message: 'Votre demande est bien arrivée. Nous vous répondons par e-mail.' };
@@ -140,12 +142,17 @@ for (const form of document.querySelectorAll<HTMLFormElement>('form[data-envoi="
     form.dispatchEvent(new CustomEvent('cv:collect', { bubbles: true, detail: recolte }));
     if (recolte.error) return montre('echec', recolte.error);
     montre('encours');
-    const { ok, message, pdf } = await envoie(form, {
+    const { ok, message, adresse: refusee, pdf } = await envoie(form, {
       ...(recolte.summary.length ? { summary: recolte.summary.slice(0, 40) } : {}),
       ...(recolte.headline ? { headline: recolte.headline } : {}),
       ...(recolte.result ? { result: recolte.result } : {}),
     });
     const perdu = 'Rien dans quelques minutes\u00a0? Regardez dans les indésirables.';
+    if (refusee) {
+      montre('erreur', message);
+      email.focus();
+      return;
+    }
     if (!ok) montre('echec', message);
     else if (message) montre('envoyee', message);
     else if (!outil) montre('envoyee', `C’est parti\u00a0: le document arrive en pièce jointe à ${adresse}. ${perdu}`);

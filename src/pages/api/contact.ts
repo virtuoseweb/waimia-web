@@ -36,7 +36,7 @@ const MSGS = {
   fr: {
     missing_email: "Email manquant ou invalide.",
     missing_fields: "Champs requis manquants.",
-    invalid_email: "Email invalide.",
+    invalid_email: "Cette adresse e-mail n'est pas valide : vérifiez les accents et les espaces.",
     invalid_request: "Requête invalide.",
     send_failed: "Erreur lors de l'envoi. Veuillez réessayer.",
     too_many_requests: "Trop de tentatives. Veuillez patienter.",
@@ -140,8 +140,10 @@ const handle = async (request: Request): Promise<Response> => {
   const parsed = ContactSchema.safeParse(rawPayload);
   if (!parsed.success) {
     const fields = [...new Set(parsed.error.issues.map((i) => String(i.path[0])))];
+    // L'adresse est le seul champ obligatoire : la page la marque et y ramène le visiteur.
+    const code = fields.includes("email") ? "invalid_email" : "invalid_fields";
     return Response.json(
-      { ok: false, code: "invalid_fields", fields, error: msg("missing_fields", rawLang) },
+      { ok: false, code, fields, error: msg(code === "invalid_email" ? code : "missing_fields", rawLang) },
       { status: 400, headers: CORS_HEADERS },
     );
   }

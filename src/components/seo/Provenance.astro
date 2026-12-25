@@ -40,21 +40,31 @@
           });
         } catch (_) { /* paramètres illisibles : on les ignore */ }
         // Sans ClientRouter, la page suivante se charge en entier : les paramètres de campagne la suivent
-        // dans l'adresse du lien, au moment du clic. Rien n'est écrit sur l'appareil.
+        // dans l'adresse du lien. Posés dès qu'on vise le lien, pas au clic : sinon la page préchargée au survol
+        // n'est pas celle qui s'ouvre, et elle se télécharge deux fois. Rien n'est écrit sur l'appareil.
+        const SUIVIS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'de'];
         if (!document.querySelector('meta[name="astro-view-transitions-enabled"]')) {
-          document.addEventListener('click', (e) => {
+          const porte = (e) => {
             const venu = /\./.test(state.entry) ? state.entry : '';
             const a = (state.utm_source || venu) && e.target instanceof Element ? e.target.closest('a[href]') : null;
             if (!a) return;
             try {
               const u = new URL(a.href);
               if (u.origin !== location.origin || u.pathname === location.pathname || u.searchParams.has('utm_source')) return;
-              ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => { if (state[k]) u.searchParams.set(k, state[k]); });
-              if (venu) u.searchParams.set('de', venu);
+              SUIVIS.forEach((k) => { const v = k === 'de' ? venu : state[k]; if (v) u.searchParams.set(k, v); });
               a.href = u.href;
             } catch (_) { /* adresse illisible : le lien part tel quel */ }
-          }, true);
+          };
+          ['pointerover', 'touchstart', 'focusin', 'click'].forEach((t) => document.addEventListener(t, porte, { capture: true, passive: true }));
         }
+        // La cible d'un clic, sans ce que nous y avons ajouté : une seule valeur par page visée.
+        const cible = (a) => {
+          const href = a.getAttribute('href') || '';
+          if (!SUIVIS.some((k) => href.includes(k + '='))) return href.slice(0, 120);
+          const u = new URL(href, location.href);
+          SUIVIS.forEach((k) => u.searchParams.delete(k));
+          return ((u.origin === location.origin ? '' : u.origin) + u.pathname + u.search + u.hash).slice(0, 120);
+        };
         document.addEventListener('astro:after-swap', () => {
           if (location.pathname === state.current) return;
           state.prev = state.current;
@@ -100,7 +110,7 @@
             const name = ctaOf(a) || (intent ? 'cta_intent' : null);
             if (!name) return;
             const zone = a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : 'page';
-            const data = { page: location.pathname, zone, cible: (a.getAttribute('href') || '').slice(0, 120) };
+            const data = { page: location.pathname, zone, cible: cible(a) };
             if (intent && box) { data.intent = intent; data.bloc = box.getAttribute('data-cta-slot') || ''; }
             window.umami.track(name, data);
           } catch (_) { /* mesure seulement */ }

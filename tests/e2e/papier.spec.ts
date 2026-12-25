@@ -55,6 +55,7 @@ for (const path of PAGES) for (const [nom, viewport] of Object.entries(TAILLES))
     await expect(page.locator("h1")).toHaveCount(1);
     await expect(page.locator("h1")).toBeVisible();
     expect(await page.evaluate(textesCoupes, viewport.width)).toEqual([]);
+    // la page garde son cadre (.page{overflow-x:clip}) : sans lui, un dessin qui dépasse la ferait défiler de côté
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(viewport.width);
     await context.close();
   });

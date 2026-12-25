@@ -19,7 +19,9 @@ export function enTexte(html: string): string {
     .replace(/<!--[\s\S]*?-->/g, "")
     // l'aperçu de la boîte de réception, caché dans le corps
     .replace(/<div style="display:none[\s\S]*?<\/div>/i, "")
-    .replace(/\s*\n\s*/g, " ")
+    // un saut de ligne du gabarit n'est qu'un espace ; les espaces se regroupent plus bas. Pas de `\s*\n\s*` : sur une longue
+    // suite d'espaces, son temps est quadratique, et une seule requête figerait la fonction
+    .replace(/\n/g, " ")
     // un lien garde son adresse entre chevrons : le point qui le suit n'en fait pas partie
     .replace(/<a\s[^>]*?href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi, (_, url: string, dedans: string) => {
       const mots = dedans.replace(/<[^>]+>/g, "").trim();

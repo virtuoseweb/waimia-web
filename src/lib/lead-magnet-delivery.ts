@@ -56,7 +56,7 @@ import { renderLeadToolPdf } from "./pdf";
 
 export const MSGS = {
   fr: {
-    invalid_email: "Email invalide.",
+    invalid_email: "Cette adresse e-mail n'est pas valide : vérifiez les accents et les espaces.",
     invalid_request: "Requête invalide.",
     send_failed: "Erreur lors de l'envoi. Veuillez réessayer.",
     too_many_requests: "Trop de tentatives. Veuillez patienter.",

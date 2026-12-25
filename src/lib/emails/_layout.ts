@@ -157,9 +157,13 @@ export const alerte = (html: string): string =>
   `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 22px;"><tr>` +
   `<td class="w-note" bgcolor="${NOTE}" style="background:${NOTE};border-left:6px solid ${INK};padding:14px 18px;font-family:${POLICE};font-size:17px;line-height:1.45;font-weight:bold;color:${INK};">${html}</td></tr></table>`;
 
-/** « Bonjour Claire, » ; sans prénom, « Bonjour, ». */
+/** Un prénom, tel qu'on accepte de l'écrire à quelqu'un : ni adresse (e-mail, lien, domaine nu), ni chevron, ni saut de ligne. */
+export const PRENOM = /^(?!.*(?:@|:\/\/|[\p{L}\p{N}-]\.\p{L}{2}))[^<>\p{Cc}\p{Zl}\p{Zp}]*$/u;
+
+/** « Bonjour Claire, » ; sans prénom, ou s'il n'en a pas l'air, « Bonjour, ». */
 export function salut(firstName?: string, lang: Lang = "fr"): string {
-  const nom = (firstName ?? "").trim();
+  const dit = (firstName ?? "").trim();
+  const nom = dit.length <= 80 && PRENOM.test(dit) ? dit : "";
   return p(`${lang === "en" ? "Hello" : "Bonjour"}${nom ? ` ${escapeHtml(nom)}` : ""},`);
 }
 

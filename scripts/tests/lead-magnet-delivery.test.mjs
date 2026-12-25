@@ -1283,3 +1283,34 @@ test('e-mails : version texte entière, un seul bouton, 600 px, images du site a
   }
   assert.ok(recus.length >= 60, `${recus.length} e-mails`);
 });
+
+test('un texte piégé ne fige pas la fonction, et un prénom ne porte pas de lien', async () => {
+  const { enTexte } = await import(srcUrl('lib/emails/_texte.ts'));
+  for (const vide of [' ', '\n', '\t', '\u00a0', ' \n']) {
+    const debut = performance.now();
+    enTexte(`<p>a${vide.repeat(300_000)}b</p>`);
+    assert.ok(performance.now() - debut < 1500, `${JSON.stringify(vide)} : temps linéaire`);
+  }
+
+  // un nom de champ vient aussi du visiteur : l'alerte [Suspect] le borne
+  const { ALL } = await import(srcUrl('pages/api/contact.ts'));
+  reset();
+  const debut = performance.now();
+  assert.equal((await ALL({ request: post('/api/contact', { [`a${' '.repeat(200_000)}b`]: 'x' }) })).status, 200);
+  assert.ok(performance.now() - debut < 1500, 'réponse sans attente');
+
+  const { salut } = await import(srcUrl('lib/emails/_layout.ts'));
+  assert.match(salut('Claire'), />Bonjour Claire,</);
+  assert.match(salut('Jean-Luc'), />Bonjour Jean-Luc,</);
+  for (const nom of ['vous avez gagné : https://evil.example/lot', 'gagnez sur evil.example', 'a@b.fr', '<b>x', undefined]) assert.match(salut(nom), />Bonjour,</, String(nom));
+});
+
+test('contact : une adresse refusée se dit, et nomme son champ', async () => {
+  const { ALL } = await import(srcUrl('pages/api/contact.ts'));
+  reset();
+  const r = await ALL({ request: post('/api/contact', { email: 'rené@exemple.fr', _t: T() }) }), corps = await r.json();
+  assert.equal(r.status, 400);
+  assert.equal(corps.code, 'invalid_email');
+  assert.deepEqual(corps.fields, ['email']);
+  assert.match(corps.error, /accents/);
+});

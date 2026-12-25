@@ -311,3 +311,16 @@ for (const [path, selector, errorSel] of FORMULAIRES_LEAD) {
     for (const key of ["firstName", "lastName", "phone"]) expect(bodies[0]).not.toHaveProperty(key);
   });
 }
+
+// Chaque page se charge en entier : le site d'où l'on vient suit le visiteur dans l'adresse du lien, puis en disparaît.
+test("provenance : posée dès qu'on vise un lien, lue par la page suivante, absente de son adresse", async ({ page }) => {
+  await page.goto("/", { referer: "https://www.google.com/" });
+  const vise = "/services/automatisations";
+  const lien = page.locator(`main a[href*="${vise}"]`).first();
+  await lien.scrollIntoViewIfNeeded();
+  await lien.hover();
+  await expect(lien).toHaveAttribute("href", new RegExp(`${vise}\\?de=google\\.com$`));
+  await lien.click();
+  await page.waitForURL((u) => u.pathname === vise && !u.searchParams.has("de"));
+  expect(await page.evaluate(() => (window as unknown as { wmLeadSource(): { entry: string; prev: string } }).wmLeadSource())).toMatchObject({ entry: "google.com", prev: "/" });
+});

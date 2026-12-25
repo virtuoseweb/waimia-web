@@ -36,7 +36,7 @@ juste=()=>{const ok=er.hidden=/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(ma.value.
 f.noValidate=true;on(ma,'input',()=>{er.hidden=true;ma.removeAttribute(IN)});on(ac,'click',e=>{const b=cl(e,'[data-pour]');if(b)cas(b.dataset.pour)});
 on(f,'submit',async e=>{pd(e);if(f.matches('.part'))return;dire('');if(!juste())return;if(!W.wmEnvoi){f.submit();return}
 const t=performance.now(),envoi=wmEnvoi(f);f.classList.add('part');face.inert=true;dire('encours');const r=await envoi;await new Promise(x=>X(x,calme.matches?0:Math.max(0,780-performance.now()+t)));
-if(!r.ok){f.classList.remove('part');face.inert=false;dire('echec',r.message);foc(bt);return}
+if(!r.ok){f.classList.remove('part');face.inert=false;dire('echec',r.message);if(r.adresse){at(ma,IN,'true');ma.focus()}else foc(bt);return}
 f.classList.add('close');et.tabIndex=-1;X(()=>{dire('envoyee',r.message);foc(et)},calme.matches?0:420)});
 /* l'adresse dit ce que la personne a cliqué : ?offer=…&intent=…, ou #offer=…&intent=… dans les documents déjà envoyés */
 const h=location.hash.slice(1),q=k=>{const v=(new URLSearchParams(/\\b(offer|intent)=/.test(h)?h:location.search).get(k)||'').toLowerCase();return(k==='offer'?/^[a-z0-9-]{1,60}$/:/^[a-z0-9-]{1,40}$/).test(v)?v:''},offre=q('offer'),but=q('intent'),C=f.elements,forme=offre.startsWith('formation')||but==='formation',ecrire=forme||'message devis question contact projet'.split(' ').includes(but);

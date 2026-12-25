@@ -62,6 +62,9 @@ function sansMasques(html: string): string {
 export function htmlToMarkdown(html: string): string {
   let md = html;
 
+  // Une liste avec sa recherche est un <form data-form-local> : rien n'en part, c'est du contenu.
+  md = md.replace(/<form\b(?=[^>]*\sdata-form-local\b)[^>]*>([\s\S]*?)<\/form>/gi, '$1');
+
   // Remove unwanted tags entirely (content included)
   md = stripTags(md, 'script', 'style', 'noscript', 'svg', 'iframe', 'audio', 'video', 'form', 'button', 'nav', 'picture');
 
