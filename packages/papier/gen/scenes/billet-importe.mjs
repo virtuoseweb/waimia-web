@@ -6,7 +6,7 @@ export const ligne = (h) => deco(resolu(h).replace(/<code[^>]*>([\s\S]*?)<\/code
 export const nMots = (s) => (s.replace(/\]\([^)]*\)/g, '').match(/[\p{L}\d][\p{L}\d’'.,/-]*/gu) || []).length;
 export const phrases = (s) => { const r = []; let d = 0; for (const m of s.matchAll(/(?<=[.!?…](?: ?»)?(?:\*\*)?(?:\))?) (?=[A-ZÀ-ÝŒ«[*`\d])/g)) { const a = s.slice(d, m.index); if (/(?:\b(?:M|MM|Mme|art|p|n°|vs|etc|cf|ex|no|al)\.)$/i.test(a) || (a.match(/\(/g) || []).length > (a.match(/\)/g) || []).length || (a.match(/«/g) || []).length > (a.match(/»/g) || []).length || (a.match(/\*\*/g) || []).length % 2) continue; r.push(a); d = m.index + 1; } r.push(s.slice(d)); return r; };
 export const decoupe = (s, max = 60) => { if (nMots(s) <= max) return [s]; const r = []; for (const p of phrases(s)) { if (r.length && nMots(`${r.at(-1)} ${p}`) <= max) r[r.length - 1] += ` ${p}`; else r.push(p); } if (r.length > 1 && nMots(r.at(-1)) < 9) { const f = r.pop(); r[r.length - 1] += ` ${f}`; } return r; };
-const RESERVES = new Set(['heros', 'reponse', 'suites', 'questions', 'cloture', 'sources']);
+const RESERVES = new Set(['heros', 'reponse', 'suite', 'suites', 'questions', 'cloture', 'sources', 'sommaire', 'contenu', 'main']);
 export const idDe = (id) => (RESERVES.has(id) ? `partie-${id}` : id);
 const items = (h) => [...h.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)].map((m) => ligne(m[1]));
 export function blocs(html, vu = {}) {

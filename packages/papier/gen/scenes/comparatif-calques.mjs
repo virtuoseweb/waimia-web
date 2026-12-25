@@ -40,7 +40,7 @@ export function ouverture({ slug, nom = 'bleu', fil, h1, ecrit, lede, bouton, me
   const style = `${fin1.map((x, j) => `--f${j + 1}:${x}`).join(';')};--c:min(${n(B.c / 14.4)}cqw,${n(B.c * 1.2)}px);--cm:${n(M.c / 3.9)}cqw;--lig:${lig};--hx:${hx};--ax:${n(X.ax / 624)};--l:${n(624 / X.l)};--y:${n(624 / (X.b - X.h))};--bs:${n(1 - X.b / 624)}`;
   return { style, noms: D.noms, k, html: `<section class="heros cq-heros cq-k${k}${apres && reste ? '' : ' cq-nu'}${avant ? ' cq-tete' : ''}" id="heros" style="${teinte(nom, 'jour')}">
 <div class="cq-fonds cq-couches" aria-hidden="true">${couches('', '', '')}</div>
-<div class="cq-haut" id="contenu" tabindex="-1">${fil}<h1 class="titre">${avant ? `${avant} ` : ''}<span class="g cq-noms">${corps}</span>${apres}</h1></div>
+<div class="cq-haut" id="contenu" tabindex="-1">${fil}<h1 class="titre">${avant ? `${avant} ` : ''}<span class="g cq-noms">${corps}</span>${apres && /^\s/.test(ap) ? ' ' : ''}${apres}</h1></div>
 <div class="cq-fiche"><p class="lede">${lede}</p><div class="cq-agir"><div class="ctas">${bouton}</div><p class="qui">${mention}</p>${signe}</div></div>
 <div class="cq-bande" aria-hidden="true" data-visuel><div class="cq-couches">${affiche3(slug, nom, 'cq')}</div><svg class="cq-chat" viewBox="-44 -60 88 78" focusable="false">${chat({ pose: 'assis', sens: -1 })}</svg></div></section>` };
 }

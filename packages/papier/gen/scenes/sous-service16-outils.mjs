@@ -52,7 +52,7 @@ const PAP = {
 export const dessin = (g) => PAP[g]('');
 export const papier = (g, { x = 0, y = 0, e = 1, r = 0, mot = '', cl = '', st = '', om = 1 } = {}) => { const [l, h] = TAILLE[g] || TAILLE.feuille; return `<g transform="translate(${n(x)} ${n(y)})"><g class="${cl}"${st ? ` style="${st}"` : ''}><g transform="rotate(${r}) scale(${e})">${om ? `<path class="tm-om" transform="rotate(${-r}) translate(-7 8) rotate(${r})" d="${g === 'demande' ? 'M-56 -71H28L56 -43V71H-56Z' : FEU(l, h)}"/>` : ''}${(PAP[g] || PAP.feuille)(mot)}</g></g></g>`; };
 
-export const largeCaisse = (t, c = 17) => Math.max(Math.round(c * 5.6), Math.round(large(t || '—') * c + c * 1.9));
+export const largeCaisse = (t, c = 17) => Math.max(Math.round(c * 5.6), Math.round(large(t || '\u2014') * c + c * 1.9));
 export const caisse = (t, { x, y, l = largeCaisse(t), h = 66, jaune = 0, dedans = '', c = 17, pl = c * .4 } = {}) => ({
   derriere: `<path class="tm-ca2" d="M${x + 5} ${y}H${x + l - 5}V${y + 20}H${x + 5}Z"/>${dedans}`,
   devant: `<path class="${jaune ? 'tm-caj' : 'tm-ca'}" d="M${x} ${y + 9}H${x + l}V${y + h}H${x}Z"/><path class="tm-cal" d="M${x} ${n(y + 9 + (h - 9) / 2)}H${x + l}"/><path class="tm-cah" d="M${x} ${y + 9}H${x + l}v3.500H${x}Z"/>${t ? `<path class="tm-p" d="M${n(x + pl)} ${n(y + h / 2 + 4 - c * .82)}H${n(x + l - pl)}V${n(y + h / 2 + 4 + c * .82)}H${n(x + pl)}Z"/><text class="tm-tx" x="${n(x + l / 2)}" y="${n(y + h / 2 + 4 + c * .35)}" text-anchor="middle" font-size="${c}">${t}</text>` : ''}`,
