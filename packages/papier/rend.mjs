@@ -1,9 +1,12 @@
 // rend.mjs : monte une page du site à partir d'un contenu converti ({ page, sections }). Rend { titre, css, corps, script, aVoir } ; n'écrit aucun fichier.
 // Les scènes sont importées ici, et non à la demande : remettre() doit connaître tous les compteurs avant la première page.
+// Le site n'importe pas ce fichier lui-même : il passe par site.mjs, qui prépare d'abord la liste des pages.
 import fs from 'node:fs';
 import path from 'node:path';
 import { compose } from './kit-v15/page.mjs';
 import { remettre } from './kit-v15/compteurs.mjs';
+import LISTE, { ferme } from './donnees/catalogue.mjs';
+import CADRES from './donnees/cadrages.mjs';
 import { monte } from './kit-v15/moteur.mjs';
 import { ouverturePapier } from './kit-v15/scenes/papiers.mjs';
 import { PAGES } from './gen/scenes/plans15.mjs';
@@ -19,15 +22,27 @@ import * as landing from './gen/scenes/landing16.mjs';
 import * as formation from './gen/scenes/formation15.mjs';
 import * as outil from './gen/scenes/outil15.mjs';
 import * as legal from './gen/scenes/legal15.mjs';
+import * as billet from './gen/scenes/billet15-modele.mjs';
+import * as guide from './gen/scenes/guide15-modele.mjs';
+import * as comparatif from './gen/scenes/comparatif15-modele.mjs';
+import * as actualite from './gen/scenes/actualite15-modele.mjs';
+import { importe as lisArticle, texteDe as texteArticle } from './gen/scenes/billet-importe.mjs';
+import { texteDe as texteGuide } from './gen/scenes/guide-importe.mjs';
+
+ferme('rend.mjs');
 
 const ICI = import.meta.dirname;
 const lis = (f) => JSON.parse(fs.readFileSync(path.join(ICI, f), 'utf8'));
 const IMAGES = lis('images.json');
-const CATALOGUE = new Map(lis('donnees/catalogue.json').map((p) => [p.url, p]));
+const CATALOGUE = new Map(LISTE.map((p) => [p.url, p]));
 const COMMUNE = {};
 // un modèle sans scène propre prend l'ouverture commune
 const SCENES = { 'sous-service': sousService, 'service-autonome': serviceAutonome, 'service-pilier': COMMUNE, secteur, 'cas-client': casClient, 'cas-usage': casUsage, demonstration, implantation, landing, formation, outil, legal, 'hub-formations': COMMUNE, 'agence-fond': COMMUNE, remerciement: COMMUNE };
-export const MODELES = Object.keys(SCENES);
+// un article n'a pas de scène : son modèle lit le texte entier et place lui-même ses images. [modèle, classe de la page]
+const ARTICLES = { billet: [billet, 'bi'], guide: [guide, 'bi gu'], comparatif: [comparatif, 'bi gu cq'], actualite: [actualite, 'bi gu jn'] };
+// le site distingue les outils à télécharger des calculateurs ; ces derniers n'ont pas encore leur modèle
+const ALIAS = { 'outil-document': 'outil' };
+export const MODELES = [...Object.keys(SCENES), ...Object.keys(ARTICLES), ...Object.keys(ALIAS)];
 
 const ouvertureCommune = Object.assign((m) => ouverturePapier(m), { h: ouverturePapier.h });
 const PHOTO = '/_blob/bc7dd80439284e33239c66b0a9e32f48', AVATAR = '/_blob/783a37e1c787f91a04c42ed89d31bd62';
@@ -71,11 +86,22 @@ export const enPage = ({ titre, css, corps, script }) => {
   return { titre, css: image(sien ? css.join('\n') : cssMain(css.join('\n'))), corps: lien(image(sien ? corps : corpsMain(corps))), script };
 };
 
-export function rend(modele, module) {
+async function article(modele, { page: p, sections }, donnees) {
+  const [M, classe] = ARTICLES[modele], voir = [];
+  if (modele === 'billet' && !donnees) throw new Error(`${p.route} : un article du blog se monte avec son contenu d'origine`);
+  const texte = modele === 'billet' ? texteArticle(lisArticle(donnees), { title: p.title, theme: p.theme, publie: p.publie, maj: p.maj, ressource: p.ressource }) : texteGuide({ page: p, sections });
+  // sans dessin connu, la page prend celui de la plus proche de son thème : elle se monte, et le dit
+  if (!CADRES[texte.page.affiche]) {
+    const voisine = LISTE.find((x) => x.theme === texte.page.theme && CADRES[x.affiche]) || LISTE.find((x) => CADRES[x.affiche]);
+    voir.push(`pas de dessin pour cette page : celui de ${voisine.url} le remplace`);
+    texte.page.affiche = voisine.affiche;
+  }
+  const y = await M.monter(texte, { dire: () => {} });
+  return { page: compose({ titre: y.titre, sections: y.sections, css: y.css, script: y.script, classe }), voir: [...voir, ...y.voir] };
+}
+
+function scene(modele, M) {
   const S = SCENES[modele], F = PAGES[modele] || {};
-  if (!S) throw new Error(`modèle inconnu : ${modele}`);
-  remettre();
-  const M = structuredClone(module);
   M.page.theme ||= CATALOGUE.get(M.page.route)?.theme || '';
   if (F.teinte) M.page.teinte ??= F.teinte;
   // une page de campagne n'a ni menu ni pages voisines : un logo et un bouton. Il reprend celui de l'ouverture s'il tient à côté du logo sur un téléphone
@@ -83,6 +109,20 @@ export function rend(modele, module) {
   S.prepare?.(M);
   const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
   S.finir?.(y.sections, { M, mod: M });
-  const page = compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || ''), script: [...y.script, ...[S.script || []].flat()] });
-  return { ...enPage(navigation(page, M.page.route)), aVoir: [...(M.aVoir || []), ...y.aVoir] };
+  return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || ''), script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
+}
+
+// une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro
+let file = Promise.resolve();
+export function rend(nom, contenu, donnees) {
+  if (!MODELES.includes(nom)) return Promise.reject(new Error(`modèle inconnu : ${nom}`));
+  const modele = ALIAS[nom] || nom;
+  const suite = file.then(async () => {
+    remettre();
+    const { route, title } = contenu.page, { page, voir } = ARTICLES[modele] ? await article(modele, contenu, donnees) : scene(modele, structuredClone({ page: contenu.page, sections: contenu.sections }));
+    if (!page.titre) throw new Error(`${route} : page sans titre (${title})`);
+    return { ...enPage(navigation(page, route)), aVoir: [...(contenu.aVoir || []), ...voir] };
+  });
+  file = suite.catch(() => {});
+  return suite;
 }

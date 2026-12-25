@@ -8,6 +8,10 @@
     ".": {
       "types": "./rend.d.mts",
       "default": "./rend.mjs"
+    },
+    "./site": {
+      "types": "./site.d.mts",
+      "default": "./site.mjs"
     }
   },
   "scripts": {
