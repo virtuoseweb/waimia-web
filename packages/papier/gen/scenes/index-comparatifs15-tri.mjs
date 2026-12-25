@@ -15,8 +15,7 @@ export const DUELS = {
   'claude-duet-vs-chatgpt-dots': { noms: ['Claude Duet', 'ChatGPT dots'], part: ["n'est pas encore ouvert en France", 'en équipe'] },
   'hermes-agent-vs-openclaw': { noms: ['Hermes Agent', 'OpenClaw'], dit: ['Hermes', 'OpenClaw'], part: ["s'il doit apprendre", "pour l'assistant d'une personne"], reste: 'Sans suivi, aucun.' },
   'lovable-vs-developpement-sur-mesure': { noms: ['Lovable', 'sur mesure'], dit: ['Lovable', ''], part: ['pour montrer', 'Un développeur dès que de vraies données y entrent'] },
-  'claude-code-vs-cursor': { noms: ['Claude Code', 'Cursor'], part: ['pour déléguer', 'pour le travail fin'], reste: 'Les deux se combinent.' },
-  'claude-code-vs-codex-vs-vibe': { noms: ['Claude Code', 'Codex', 'Mistral Vibe'] },
+  'claude-code-vs-codex-vs-vibe': { noms: ['Claude Code', 'Codex', 'Cursor', 'Mistral Vibe'] },
   'claude-platform-vs-openai-platform': { noms: ['Claude Platform', 'OpenAI Platform'] },
 };
 const plat = (t) => t.replace(/&nbsp;/g, '\u00a0'), norme = (t) => plat(t).replace(/[\u00a0\u202f]/g, ' ').replace(/\u2019/g, "'").replace(/\u2011/g, '-'), rend = (t) => t.replace(/\u00a0/g, '&nbsp;');

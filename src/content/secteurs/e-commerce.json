@@ -2,7 +2,7 @@
   "title_fr": "IA pour l'e-commerce : support client, commandes et catalogue",
   "seoTitle_fr": "IA e-commerce : SAV, commandes, fiches produits",
   "title_en": "AI for e-commerce: customer support, orders and catalogue",
-  "description_fr": "Agent IA pour le SAV, commandes sans ressaisie, fiches produits complétées : ce qu'un site e-commerce peut automatiser, et ce qui reste humain.",
+  "description_fr": "IA e-commerce : suivi de commande, retours, fiches produits, sur Shopify ou WooCommerce. Ce qui reste à votre équipe, et le prix : dès {{prix.pilote}} € HT.",
   "description_en": "An AI agent for support, orders without re-keying, completed product pages: what an online shop can automate, and what stays human.",
   "slug": "e-commerce",
   "publishedAt": "2026-06-15",
@@ -15,7 +15,7 @@
   "pains_fr": [
     {
       "title": "Le support répond toujours à la même question",
-      "body": "Numéro, adresse, suivi, réponse : les trois premiers dorment dans vos outils. La réponse, quelqu'un doit encore l'écrire."
+      "body": "Numéro, adresse, suivi, réponse : seule la réponse manque, et quelqu'un doit encore l'écrire."
     },
     {
       "title": "Un catalogue qui prend du retard",
@@ -174,14 +174,14 @@
           "severity": "critical",
           "title_fr": "IA e-commerce : elle retrouve la commande, vous décidez du remboursement",
           "title_en": "IA e-commerce : elle retrouve la commande, vous décidez du remboursement",
-          "desc_fr": "Dans une boutique en ligne, l'intelligence artificielle prépare la réponse à « où est ma commande ? », complète les fiches produits et classe les retours. Une personne relit avant l'envoi. Waimia la branche à WooCommerce ou à Shopify et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Pour vingt messages par semaine, des réponses types suffisent.",
+          "desc_fr": "Dans une boutique en ligne, l'intelligence artificielle prépare la réponse à « où est ma commande ? », complète les fiches produits et classe les retours. Une personne relit avant l'envoi. Waimia la branche à WooCommerce ou à Shopify et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Sous dix messages par semaine, des réponses types suffisent.",
           "desc_en": "Dans une boutique en ligne, l'intelligence artificielle prépare la réponse à « où est ma commande ? », complète les fiches produits et classe les retours. Une personne relit avant l'envoi. Waimia la branche à WooCommerce ou à Shopify et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Pour vingt messages par semaine, des réponses types suffisent."
         },
         {
           "severity": "low",
           "title_fr": "8 h 30, la boîte de la boutique",
           "title_en": "8 h 30, la boîte de la boutique",
-          "desc_fr": "Numéro, adresse, suivi, réponse : les trois premiers dorment dans vos outils. La réponse, quelqu'un doit encore l'écrire.",
+          "desc_fr": "Numéro, adresse, suivi, réponse : seule la réponse manque, et quelqu'un doit encore l'écrire.",
           "desc_en": "Numéro, adresse, suivi, réponse : les trois premiers dorment dans vos outils. La réponse, quelqu'un doit encore l'écrire."
         },
         {
@@ -204,6 +204,13 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
+      "html_fr": "<h2 id=\"usages\">Que peut faire l'IA pour une boutique en ligne ?</h2>\n<p>Répondre aux clients, compléter les fiches produits, recommander des articles, prévoir les stocks, repérer la fraude, ajuster les prix : la liste vient de <a href=\"https://www.shopify.com/fr/blog/ia-e-commerce\" rel=\"noopener noreferrer\" target=\"_blank\">Shopify</a> (août 2026).</p>\n<p>Nous construisons les deux premiers usages, et le suivi des commandes. Pour les quatre autres, regardez d'abord ce que votre plateforme propose déjà.</p>",
+      "html_en": "<h2 id=\"usages\">Que peut faire l'IA pour une boutique en ligne ?</h2>\n<p>Répondre aux clients, compléter les fiches produits, recommander des articles, prévoir les stocks, repérer la fraude, ajuster les prix : la liste vient de <a href=\"https://www.shopify.com/fr/blog/ia-e-commerce\" rel=\"noopener noreferrer\" target=\"_blank\">Shopify</a> (août 2026).</p>\n<p>Nous construisons les deux premiers usages, et le suivi des commandes. Pour les quatre autres, regardez d'abord ce que votre plateforme propose déjà.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
       "html_fr": "<h2 id=\"commande\">« Où est ma commande ? » : l'outil cherche, vous relisez, la réponse part</h2>\n<p>Le client écrit « toujours rien reçu ». L'outil retrouve la commande par son numéro, lit le suivi du transporteur et prépare la réponse avec la date annoncée. Un colis bloqué remonte en haut de la liste, avec son dossier. La décision est à vous.</p>\n<p>Au début, il ne traite que les messages qui portent un numéro de commande. Son travail s'élargit question par question, quand ses réponses tombent juste. Chez <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, boutique Shopify de Montpellier, un agent construit ainsi est en test : une personne relit chaque envoi.</p>\n<p>L'étape suivante compte plus encore pour l'expérience client : annoncer un retard avant la question. Aucune IA n'y est nécessaire, une date dépassée suffit.</p>",
       "html_en": "<h2 id=\"commande\">« Où est ma commande ? » : l'outil cherche, vous relisez, la réponse part</h2>\n<p>Le client écrit « toujours rien reçu ». L'outil retrouve la commande par son numéro, lit le suivi du transporteur et prépare la réponse avec la date annoncée. Un colis bloqué remonte en haut de la liste, avec son dossier. La décision est à vous.</p>\n<p>Au début, il ne traite que les messages qui portent un numéro de commande. Son travail s'élargit question par question, quand ses réponses tombent juste. Chez <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, boutique Shopify de Montpellier, un agent construit ainsi est en test : une personne relit chaque envoi.</p>\n<p>L'étape suivante compte plus encore pour l'expérience client : annoncer un retard avant la question. Aucune IA n'y est nécessaire, une date dépassée suffit.</p>"
     },
@@ -214,7 +221,7 @@
       "kicker_en": "Tableau",
       "heading_fr": "Sept messages de la boîte contact@, et qui répond",
       "heading_en": "Sept messages de la boîte contact@, et qui répond",
-      "caption_fr": "La septième réponse peut partir seule. Depuis le 19 juin 2026, une boutique en ligne doit afficher un bouton « renoncer au contrat ici ». Elle envoie ensuite un accusé de réception, avec la date et l'heure (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article D. 221-5</a>). Une règle fixe s'en charge, sans IA.",
+      "caption_fr": "Une seule de ces réponses part sans relecture : l'accusé de réception d'une annulation. Depuis le 19 juin 2026, une boutique en ligne doit afficher un bouton « renoncer au contrat ici », puis envoyer cet accusé, avec la date et l'heure (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article D. 221-5</a>). Une règle fixe s'en charge, sans IA.",
       "caption_en": "La septième réponse peut partir seule. Depuis le 19 juin 2026, une boutique en ligne doit afficher un bouton « renoncer au contrat ici ». Elle envoie ensuite un accusé de réception, avec la date et l'heure (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article D. 221-5</a>). Une règle fixe s'en charge, sans IA.",
       "columns_fr": [
         "Le client écrit",
@@ -322,14 +329,14 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"chatbot\">Chatbot e-commerce : il vaut le coup si vos règles tiennent sur une page</h2>\n<p>Un chatbot répond pendant que le visiteur hésite encore : délai, taille, retour, disponibilité. Il rend service quand les mêmes questions arrivent le soir et le week-end. Il lui faut vos règles de livraison et de retour, écrites. Notre <a href=\"/services/agent-support-client\">agent IA de service client</a> part de là, et passe la main dès qu'un client réclame.</p>\n<p>Trois cas où nous disons non. Une vingtaine de messages par semaine : des réponses types suffisent. Un outil de support qui propose déjà un assistant correct : gardez-le. Des fiches fournisseurs pleines de trous : complétez-les d'abord.</p>\n<p>Un agent, une simple règle, ou attendre ? La <a href=\"/ressources/outils/grille-cadrage-agent-ia\">grille de cadrage d'un premier agent IA</a>, un PDF gratuit, vous fait noter votre cas, vos données et les droits à donner, puis dit lequel des trois choisir.</p>\n<h3 id=\"panier\">Le panier abandonné : une relance qui demande un accord</h3>\n<p>Shopify sait déjà <a href=\"https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer ces relances</a>, inutile de nous payer pour cela. Mais pousser quelqu'un à finir son achat, c'est de la prospection, selon notre lecture. S'il n'a encore rien acheté chez vous, il doit l'avoir acceptée ; créer un compte ne suffit pas (<a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, juin 2026).</p>",
+      "html_fr": "<h2 id=\"chatbot\">Chatbot e-commerce : il vaut le coup si vos règles tiennent sur une page</h2>\n<p>Un chatbot répond pendant que le visiteur hésite encore : délai, taille, retour, disponibilité. Il rend service quand les mêmes questions arrivent le soir et le week-end. Il lui faut vos règles de livraison et de retour, écrites. Notre <a href=\"/services/agent-support-client\">agent IA de service client</a> part de là, et passe la main dès qu'un client réclame.</p>\n<p>Trois cas où nous disons non. Moins de dix messages par semaine : des réponses types suffisent. Un outil de support qui propose déjà un assistant correct : gardez-le. Des fiches fournisseurs pleines de trous : complétez-les d'abord.</p>\n<p>Un agent, une simple règle, ou attendre ? La <a href=\"/ressources/outils/grille-cadrage-agent-ia\">grille de cadrage d'un premier agent IA</a>, un PDF gratuit, vous fait noter votre cas, vos données et les droits à donner, puis dit lequel des trois choisir.</p>\n<h3 id=\"panier\">Le panier abandonné : une relance qui demande un accord</h3>\n<p>Shopify sait déjà <a href=\"https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer ces relances</a>, inutile de nous payer pour cela. Mais pousser quelqu'un à finir son achat, c'est de la prospection, selon notre lecture. S'il n'a encore rien acheté chez vous, il doit l'avoir acceptée ; créer un compte ne suffit pas (<a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, juin 2026).</p>",
       "html_en": "<h2 id=\"chatbot\">Chatbot e-commerce : il vaut le coup si vos règles tiennent sur une page</h2>\n<p>Un chatbot répond pendant que le visiteur hésite encore : délai, taille, retour, disponibilité. Il rend service quand les mêmes questions arrivent le soir et le week-end. Il lui faut vos règles de livraison et de retour, écrites. Notre <a href=\"/services/agent-support-client\">agent IA de service client</a> part de là, et passe la main dès qu'un client réclame.</p>\n<p>Trois cas où nous disons non. Une vingtaine de messages par semaine : des réponses types suffisent. Un outil de support qui propose déjà un assistant correct : gardez-le. Des fiches fournisseurs pleines de trous : complétez-les d'abord.</p>\n<h3 id=\"panier\">Le panier abandonné : une relance qui demande un accord</h3>\n<p>Shopify sait déjà <a href=\"https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer ces relances</a>, inutile de nous payer pour cela. Mais pousser quelqu'un à finir son achat, c'est de la prospection, selon notre lecture. S'il n'a encore rien acheté chez vous, il doit l'avoir acceptée ; créer un compte ne suffit pas (<a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, juin 2026).</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"fiches\">Fiches produits : l'IA met en forme, elle n'invente pas une dimension</h2>\n<p>Le fournisseur écrit pour un acheteur, votre client lit sur son téléphone. L'outil part de la fiche fournisseur, rédige la vôtre et liste ce qui manque : une matière, une compatibilité, un entretien. Une dimension inventée devient une promesse, puis un retour.</p>\n<p>Le texte du fournisseur est déjà chez vos concurrents. Ajoutez ce que vous seul savez : si le modèle taille petit, ce que les clients en disent, avec quoi il se porte.</p>\n<h3 id=\"consigne-fiche\">La consigne pour votre prochaine fiche, sans nous</h3>\n<pre><code>Voici la fiche fournisseur d'un produit : [texte ou tableau].\nRédige une fiche pour notre boutique : un titre de 70 caractères au plus, trois phrases, la liste des caractéristiques, l'entretien.\nN'écris aucune dimension, matière ou certification absente de la fiche fournisseur.\nTermine par « À compléter » : ce qui manque pour qu'un client décide.</code></pre>\n<p>Pour les photos, gardez au moins une image réelle. Un visuel retouché qui ne ressemble plus au produit reçu revient par la poste.</p>",
+      "html_fr": "<h2 id=\"fiches\">Fiches produits : l'IA met en forme, elle n'invente pas une dimension</h2>\n<p>Le fournisseur écrit pour un acheteur, votre client lit sur son téléphone. L'outil part de la fiche fournisseur, rédige la vôtre et liste ce qui manque : une matière, une compatibilité, un entretien. Une dimension inventée devient une promesse, puis un retour.</p>\n<p>Le texte du fournisseur est déjà chez vos concurrents. Ajoutez ce que vous seul savez : si le modèle taille petit, ce que les clients en disent, avec quoi il se porte.</p>\n<h3 id=\"consigne-fiche\">La consigne pour votre prochaine fiche, sans nous</h3>\n<pre><code>Voici la fiche fournisseur d'un produit : [texte ou tableau].\nRédige une fiche pour notre boutique : un titre de 70 caractères au plus, trois phrases, la liste des caractéristiques, l'entretien.\nN'écris aucune dimension, matière ou certification absente de la fiche fournisseur.\nTermine par « À compléter » : ce qui manque pour qu'un client décide.</code></pre>\n<p>Pour les photos, gardez au moins une image réelle. Un produit qui ne ressemble pas à sa photo retouchée revient par la poste.</p>",
       "html_en": "<h2 id=\"fiches\">Fiches produits : l'IA met en forme, elle n'invente pas une dimension</h2>\n<p>Le fournisseur écrit pour un acheteur, votre client lit sur son téléphone. L'outil part de la fiche fournisseur, rédige la vôtre et liste ce qui manque : une matière, une compatibilité, un entretien. Une dimension inventée devient une promesse, puis un retour.</p>\n<p>Le texte du fournisseur est déjà chez vos concurrents. Ajoutez ce que vous seul savez : si le modèle taille petit, ce que les clients en disent, avec quoi il se porte.</p>\n<h3 id=\"consigne-fiche\">La consigne pour votre prochaine fiche, sans nous</h3>\n<pre><code>Voici la fiche fournisseur d'un produit : [texte ou tableau].\nRédige une fiche pour notre boutique : un titre de 70 caractères au plus, trois phrases, la liste des caractéristiques, l'entretien.\nN'écris aucune dimension, matière ou certification absente de la fiche fournisseur.\nTermine par « À compléter » : ce qui manque pour qu'un client décide.</code></pre>\n<p>Pour les photos, gardez au moins une image réelle. Un visuel retouché qui ne ressemble plus au produit reçu revient par la poste.</p>"
     },
     {
@@ -396,7 +403,7 @@
         [
           "Ce que nous y avons fait",
           "L'agent de Brow.X, en test",
-          "La boutique de Balzeo, ouverte en 2,4 s sur téléphone au lieu de 5,2 (Google PageSpeed, 10 avril 2026)"
+          "La boutique de Balzeo, livrée sans agent IA : 2,4 s sur téléphone au lieu de 5,2 (10 avril 2026)"
         ]
       ],
       "rows_en": [
@@ -467,7 +474,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
             "label_en": "Réserver l'audit gratuit",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=e-commerce&intent=premiere-tache",
             "variant": "primary"
           }
         },
@@ -479,7 +486,7 @@
           "period_en": "par mois · HT",
           "features_fr": [
             "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
-            "Le modèle d'IA en plus, au coût réel, sans marge : moins de 10 dollars par mois pour 300 messages (notre estimation, décembre 2026)",
+            "En plus, au coût réel, sans marge : le modèle d'IA, moins de 10 dollars par mois pour 300 messages (notre estimation, décembre 2026)",
             "Vous arrêtez quand vous voulez"
           ],
           "features_en": [
@@ -490,12 +497,12 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
             "label_en": "Réserver l'audit gratuit",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=e-commerce&intent=suivi",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis.",
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai, indicatif, est écrit dans votre devis.",
       "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis."
     },
     {

@@ -1,9 +1,9 @@
 {
   "title_fr": "IA immobilier : ce qu'une agence ou un gestionnaire peut automatiser",
-  "seoTitle_fr": "IA immobilier : annonces, demandes, relances, CRM",
+  "seoTitle_fr": "IA immobilier : outils, usages et prix pour une agence",
   "title_en": "AI for real estate: what an agency or a property management firm can automate",
   "seoTitle_en": "AI for real estate: use cases, mandates, data, price",
-  "description_fr": "IA pour agence immobilière : annonces préparées, demandes triées, visites relancées, CRM tenu à jour. Ce qui se fait, ce qui reste au négociateur, et le prix.",
+  "description_fr": "IA immobilier : les outils du marché, puis ce que nous relions. Annonces contrôlées, demandes triées, visites relancées, CRM à jour, dès {{prix.pilote}} € HT.",
   "description_en": "AI for real estate: what an agency can automate (listings, requests, reminders) and what stays outside AI, mandates and data included. Free audit.",
   "slug": "immobilier",
   "publishedAt": "2026-12-07",
@@ -16,7 +16,7 @@
   "pains_fr": [
     {
       "title": "L'annonce part incomplète",
-      "body": "Surface, photos, DPE, honoraires : les trois premiers y sont. Le dernier manque, et personne ne l'a vu avant la mise en ligne."
+      "body": "Surface, photos, DPE, honoraires : seuls les honoraires manquent, et personne ne l'a vu avant la mise en ligne."
     },
     {
       "title": "La même demande, traitée deux fois",
@@ -153,7 +153,7 @@
           "severity": "low",
           "title_fr": "Vendredi, 18 h : l'annonce",
           "title_en": "Vendredi, 18 h : l'annonce",
-          "desc_fr": "Surface, photos, DPE, honoraires : les trois premiers y sont. Le dernier manque, et personne ne l'a vu avant la mise en ligne.",
+          "desc_fr": "Surface, photos, DPE, honoraires : seuls les honoraires manquent, et personne ne l'a vu avant la mise en ligne.",
           "desc_en": "Surface, photos, DPE, honoraires : les trois premiers y sont. Le dernier manque, et personne ne l'a vu avant la mise en ligne."
         },
         {
@@ -171,6 +171,13 @@
           "desc_en": "L'acquéreur réfléchit, et personne ne l'a rappelé. Le vendeur, lui, téléphone pour avoir des nouvelles."
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"outils-ia\">Quels outils IA pour une agence immobilière ? Prenez d'abord ceux du marché</h2>\n<p>Écrire une annonce, estimer, meubler une photo : un outil le fait déjà, et il vous coûtera moins cher que nous. Nous construisons ce qu'aucun ne règle chez vous.</p>\n<table><thead><tr><th>Le besoin</th><th>Ce qui existe déjà</th><th>Ce que nous ajoutons</th></tr></thead><tbody>\n<tr><td>Écrire l'annonce</td><td>Le module de votre CRM, chez Hektor ou Apimo</td><td>Rien, gardez le vôtre</td></tr>\n<tr><td>Estimer un bien</td><td><a href=\"https://www.yanport.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Yanport</a> ou <a href=\"https://www.pricehubble.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">PriceHubble</a></td><td>Rien : l'avis de valeur reste le vôtre</td></tr>\n<tr><td>Meubler une pièce vide sur la photo</td><td>L'aménagement virtuel d'Apimo, ou <a href=\"https://pedra.ai/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pedra</a>, 29 € par mois (tarif de décembre 2026)</td><td>Rien, mais signalez l'image</td></tr>\n<tr><td>Relancer après la visite</td><td>L'assistant de Modelo, ou les rappels de votre CRM</td><td>Rien, s'ils suffisent</td></tr>\n<tr><td>Contrôler les mentions avant la mise en ligne</td><td>Une liste à cocher</td><td>L'outil qui bloque une annonce incomplète, dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Trier les demandes des portails</td><td>Votre CRM, pour ce qui arrive déjà dedans</td><td>Le reste, reçu par e-mail ou par le formulaire du site, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>",
+      "html_en": "<h2 id=\"outils-ia\">Quels outils IA pour une agence immobilière ? Prenez d'abord ceux du marché</h2>\n<p>Écrire une annonce, estimer, meubler une photo : un outil le fait déjà, et il vous coûtera moins cher que nous. Nous construisons ce qu'aucun ne règle chez vous.</p>\n<table><thead><tr><th>Le besoin</th><th>Ce qui existe déjà</th><th>Ce que nous ajoutons</th></tr></thead><tbody>\n<tr><td>Écrire l'annonce</td><td>Le module de votre CRM, chez Hektor ou Apimo</td><td>Rien, gardez le vôtre</td></tr>\n<tr><td>Estimer un bien</td><td><a href=\"https://www.yanport.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Yanport</a> ou <a href=\"https://www.pricehubble.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">PriceHubble</a></td><td>Rien : l'avis de valeur reste le vôtre</td></tr>\n<tr><td>Meubler une pièce vide sur la photo</td><td>L'aménagement virtuel d'Apimo, ou <a href=\"https://pedra.ai/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pedra</a>, 29 € par mois (tarif de décembre 2026)</td><td>Rien, mais signalez l'image</td></tr>\n<tr><td>Relancer après la visite</td><td>L'assistant de Modelo, ou les rappels de votre CRM</td><td>Rien, s'ils suffisent</td></tr>\n<tr><td>Contrôler les mentions avant la mise en ligne</td><td>Une liste à cocher</td><td>L'outil qui bloque une annonce incomplète, dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Trier les demandes des portails</td><td>Votre CRM, pour ce qui arrive déjà dedans</td><td>Le reste, reçu par e-mail ou par le formulaire du site, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>"
     },
     {
       "type": "editorial-prose",
@@ -278,7 +285,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"demandes\">Les demandes des portails : une fiche par personne, un créneau par visite</h2>\n<p>SeLoger, Leboncoin, votre site, le téléphone. L'outil lit chaque demande, reconnaît la personne qui a écrit deux fois et n'ouvre qu'une fiche, chez le bon négociateur. Il prépare la réponse, avec deux créneaux de visite. Vous relisez, vous envoyez.</p>\n<p>Un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a> prend les demandes de visite le soir et le week-end : le bien, le nom, le numéro, les disponibilités. La question porte sur le prix ? Il passe la main.</p>\n<p>Aucun des deux ne réclame de fiche de paie. Avant la visite, seuls l'identité, les coordonnées et les critères de recherche sont utiles (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025).</p>\n<p>Nous n'avons pas encore d'agence immobilière parmi nos clients. Le mécanisme, lui, tourne déjà : chez <a href=\"/cas-clients/amploi\">Amploi</a>, une plateforme RH, chaque demande du site arrive rangée dans le fichier clients. Chez vous, l'essai se fera sur une semaine de demandes passées.</p>",
+      "html_fr": "<h2 id=\"demandes\">Les demandes des portails : une fiche par personne, un créneau par visite</h2>\n<p>SeLoger, Leboncoin, votre site, le téléphone. L'outil lit chaque demande, reconnaît la personne qui a écrit deux fois et n'ouvre qu'une fiche, chez le bon négociateur. Il prépare la réponse, avec deux créneaux de visite. Vous relisez, vous envoyez.</p>\n<p>Un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a> peut noter les demandes de visite le soir et le week-end : le bien, le nom, le numéro, les disponibilités. Une question sur le prix ? Il prend le message, un négociateur rappelle. Nous n'en avons pas encore livré : vous l'essayez donc avant vos clients.</p>\n<p>Aucun des deux ne réclame de fiche de paie. Avant la visite, seuls l'identité, les coordonnées et les critères de recherche sont utiles (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025).</p>\n<p>Nous n'avons pas encore d'agence immobilière parmi nos clients. Le mécanisme, lui, tourne déjà : chez <a href=\"/cas-clients/amploi\">Amploi</a>, une plateforme RH, chaque demande du site arrive rangée dans le fichier clients. Chez vous, l'essai se fera sur une semaine de demandes passées.</p>",
       "html_en": "<h2 id=\"demandes\">Les demandes des portails : une fiche par personne, un créneau par visite</h2>\n<p>SeLoger, Leboncoin, votre site, le téléphone. L'outil lit chaque demande, reconnaît la personne qui a écrit deux fois et n'ouvre qu'une fiche, chez le bon négociateur. Il prépare la réponse, avec deux créneaux de visite. Vous relisez, vous envoyez.</p>\n<p>Un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a> prend les demandes de visite le soir et le week-end : le bien, le nom, le numéro, les disponibilités. La question porte sur le prix ? Il passe la main.</p>\n<p>Aucun des deux ne réclame de fiche de paie. Avant la visite, seuls l'identité, les coordonnées et les critères de recherche sont utiles (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025).</p>\n<p>Nous n'avons pas encore d'agence immobilière parmi nos clients. Le mécanisme, lui, tourne déjà : chez <a href=\"/cas-clients/amploi\">Amploi</a>, une plateforme RH, chaque demande du site arrive rangée dans le fichier clients. Chez vous, l'essai se fera sur une semaine de demandes passées.</p>"
     },
     {
@@ -295,7 +302,7 @@
       "kicker_en": "Tableau",
       "heading_fr": "Que peut faire l'IA dans une agence immobilière : sept tâches, dont une sans IA",
       "heading_en": "Que peut faire l'IA dans une agence immobilière : sept tâches, dont une sans IA",
-      "caption_fr": "Il manque exprès une huitième ligne : noter un candidat locataire. Le risque est notre appréciation.",
+      "caption_fr": "Il manque exprès une ligne : noter un candidat locataire. La colonne « Risque » est notre avis.",
       "caption_en": "Il manque exprès une huitième ligne : noter un candidat locataire. Le risque est notre appréciation.",
       "columns_fr": [
         "La tâche",
@@ -348,7 +355,7 @@
         ],
         [
           "Ranger les pièces d'un locataire",
-          "IA pour reconnaître la pièce, liste légale pour la refuser",
+          "Liste légale pour la refuser, IA choisie avec vous pour la reconnaître",
           "Choisir le locataire",
           "Élevé : des pièces financières"
         ]
@@ -424,7 +431,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"limites\">Photos, dossier du locataire, AI Act : trois lignes à ne pas franchir</h2>\n<h3 id=\"photos\">Une photo retouchée se signale, un défaut effacé trompe</h3>\n<p>Redresser une perspective ne pose pas de problème. Meubler virtuellement une pièce vide se signale sur l'image : l'AI Act, le règlement européen sur l'IA, l'impose depuis le 2 août 2026 pour une image qui passe pour vraie. Effacer une fissure ou un vis-à-vis cache une information essentielle, avec ou sans mention, et la répression des fraudes peut sanctionner (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question n° 13930</a>, réponse du 14 juillet 2026).</p>\n<h3 id=\"dossier-locataire\">Une fiche de paie n'entre pas dans ChatGPT</h3>\n<p>La liste des pièces que vous pouvez demander est fixée par décret. Un relevé de compte ou une carte Vitale n'y figure pas, et l'exiger peut coûter jusqu'à 15 000 € à une société (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour un candidat écarté, la CNIL juge en principe trois mois suffisants (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de 2021</a>) : l'outil supprime à la date prévue. Même règle pour les codes d'accès, l'emplacement des clés et les dates d'absence du propriétaire : rien de tout cela dans un assistant.</p>\n<h3 id=\"note-candidat\">Personne ne note un candidat</h3>\n<p>L'AI Act range l'évaluation de la solvabilité d'une personne parmi les usages à haut risque (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">annexe III</a>), avec des obligations à partir du 2 décembre 2027. Un outil qui classe des candidats locataires s'en approche, selon notre lecture. Nous n'en construisons pas. Écarter quelqu'un sur un critère interdit reste une discrimination, machine ou non.</p>",
+      "html_fr": "<h2 id=\"limites\">Photos, dossier du locataire, AI Act : trois lignes à ne pas franchir</h2>\n<h3 id=\"photos\">Une photo retouchée se signale, un défaut effacé trompe</h3>\n<p>Redresser une perspective ne pose pas de problème. Meubler virtuellement une pièce vide se signale sur l'image : l'AI Act, le règlement européen sur l'IA, l'impose depuis le 2 août 2026 pour une image qui passe pour vraie. Effacer une fissure ou un vis-à-vis cache une information essentielle, avec ou sans mention, et la répression des fraudes peut sanctionner (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question n° 13930</a>, réponse du 14 juillet 2026).</p>\n<h3 id=\"dossier-locataire\">Une fiche de paie n'entre pas dans ChatGPT</h3>\n<p>Si vous nous confiez le rangement des pièces, l'IA et son hébergement se choisissent avec vous, avant le devis. La liste des pièces que vous pouvez demander est fixée par décret. Un relevé de compte ou une carte Vitale n'y figure pas, et l'exiger peut coûter jusqu'à 15 000 € à une société (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour un candidat écarté, la CNIL juge en principe trois mois suffisants (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de 2021</a>) : l'outil supprime à la date prévue. Même règle pour les codes d'accès, l'emplacement des clés et les dates d'absence du propriétaire : rien de tout cela dans un assistant.</p>\n<h3 id=\"note-candidat\">Personne ne note un candidat</h3>\n<p>L'AI Act range l'évaluation de la solvabilité d'une personne parmi les usages à haut risque (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">annexe III</a>), avec des obligations à partir du 2 décembre 2027. Un outil qui classe des candidats locataires s'en approche, selon notre lecture. Nous n'en construisons pas. Écarter quelqu'un sur un critère interdit reste une discrimination, machine ou non.</p>",
       "html_en": "<h2 id=\"limites\">Photos, dossier du locataire, AI Act : trois lignes à ne pas franchir</h2>\n<h3 id=\"photos\">Une photo retouchée se signale, un défaut effacé trompe</h3>\n<p>Redresser une perspective ne pose pas de problème. Meubler virtuellement une pièce vide se signale sur l'image : l'AI Act, le règlement européen sur l'IA, l'impose depuis le 2 août 2026 pour une image qui passe pour vraie. Effacer une fissure ou un vis-à-vis cache une information essentielle, avec ou sans mention, et la répression des fraudes peut sanctionner (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question n° 13930</a>, réponse du 14 juillet 2026).</p>\n<h3 id=\"dossier-locataire\">Une fiche de paie n'entre pas dans ChatGPT</h3>\n<p>La liste des pièces que vous pouvez demander est fixée par décret. Un relevé de compte ou une carte Vitale n'y figure pas, et l'exiger peut coûter jusqu'à 15 000 € à une société (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour un candidat écarté, la CNIL juge en principe trois mois suffisants (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de 2021</a>) : l'outil supprime à la date prévue. Même règle pour les codes d'accès, l'emplacement des clés et les dates d'absence du propriétaire : rien de tout cela dans un assistant.</p>\n<h3 id=\"note-candidat\">Personne ne note un candidat</h3>\n<p>L'AI Act range l'évaluation de la solvabilité d'une personne parmi les usages à haut risque (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">annexe III</a>), avec des obligations à partir du 2 décembre 2027. Un outil qui classe des candidats locataires s'en approche, selon notre lecture. Nous n'en construisons pas. Écarter quelqu'un sur un critère interdit reste une discrimination, machine ou non.</p>"
     },
     {
@@ -478,7 +485,7 @@
           "period_en": "par mois · HT",
           "features_fr": [
             "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
-            "Le modèle d'IA et n8n, l'outil qui relie vos logiciels, au coût réel, sans marge",
+            "En plus, au coût réel, sans marge : le modèle d'IA et n8n, l'outil qui relie vos logiciels",
             "Vous arrêtez quand vous voulez"
           ],
           "features_en": [
@@ -494,14 +501,14 @@
           }
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis.",
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai, indicatif, est écrit dans votre devis.",
       "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis."
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"site\">Création de site internet immobilier : ce que le prix comprend, ce qui s'ajoute</h2>\n<p>Cinq pages coûtent {{prix.web.site.vitrine}} € HT, à prix fixe : l'agence, l'équipe, l'estimation, les avis, le contact. Notre <a href=\"/services/site-web-ia\">création de site internet</a> s'arrête là. Afficher vos biens et les tenir à jour depuis votre logiciel est un travail de plus, chiffré sur devis.</p>\n<p>Regardez d'abord du côté de votre éditeur. Apimo, par exemple, vend aussi des sites : si le sien vous convient, prenez-le.</p>",
+      "html_fr": "<h2 id=\"site\">Création de site internet immobilier : ce que le prix comprend, ce qui s'ajoute</h2>\n<p>Cinq pages coûtent {{prix.web.site.vitrine}} € HT, à prix fixe : l'agence, l'équipe, l'estimation, les avis, le contact. Notre <a href=\"/services/site-web-ia\">création de site internet</a> s'arrête là. Afficher vos biens depuis votre logiciel, et les tenir à jour, sort de cette grille : ce travail se chiffre sur devis.</p>\n<p>Regardez d'abord du côté de votre éditeur. Apimo, par exemple, vend aussi des sites : si le sien vous convient, prenez-le.</p>",
       "html_en": "<h2 id=\"site\">Création de site internet immobilier : ce que le prix comprend, ce qui s'ajoute</h2>\n<p>Cinq pages coûtent {{prix.web.site.vitrine}} € HT, à prix fixe : l'agence, l'équipe, l'estimation, les avis, le contact. Notre <a href=\"/services/site-web-ia\">création de site internet</a> s'arrête là. Afficher vos biens et les tenir à jour depuis votre logiciel est un travail de plus, chiffré sur devis.</p>\n<p>Regardez d'abord du côté de votre éditeur. Apimo, par exemple, vend aussi des sites : si le sien vous convient, prenez-le.</p>"
     },
     {

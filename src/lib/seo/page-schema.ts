@@ -5,6 +5,7 @@
 // chaque type de page sorte un graphe valide SANS que chaque template ait à s'en soucier :
 //   · Organization + WebSite sur toutes les pages (un seul constructeur) ;
 //   · ProfessionalService du siège sur l'accueil, le contact et la page de sa ville ;
+//   · WebPage : son nom sans le suffixe de marque ;
 //   · Service : provider relié à l'Organization, areaServed, serviceType, url ;
 //   · Article / BlogPosting : auteur Person relié à sa page, éditeur, date de mise à jour
 //     réelle, titre sans le suffixe de marque, mainEntityOfPage ;
@@ -15,7 +16,7 @@
 // scripts/check-jsonld.mjs.
 
 import { SITE } from '../../site.config';
-import { buildLocalBusiness, buildOrganization, buildWebSite, AREA_SERVED, FOUNDER, SCHEMA_IDS } from './schema-builder';
+import { buildLocalBusiness, buildOrganization, buildWebSite, AREA_SERVED, FOUNDER, HQ_CITY_SLUG, SCHEMA_IDS } from './schema-builder';
 import { normalizeNode, typesOf, type SiteIdentity } from './schema-normalize.mjs';
 
 type Json = Record<string, any>;
@@ -52,13 +53,6 @@ export interface FinalizeContext {
 function wantsLocalBusiness(pathname: string): boolean {
   return pathname === '/' || pathname === '/contact' || pathname === `/implantations/${HQ_CITY_SLUG}`;
 }
-
-/** Slug de la page implantation de l'adresse d'activité (ville de SITE.city). */
-export const HQ_CITY_SLUG = SITE.city
-  .toLowerCase()
-  .normalize('NFD')
-  .replace(/[\u0300-\u036f]/g, '')
-  .replace(/[^a-z0-9]+/g, '-');
 
 /**
  * Retourne la liste finale des blocs JSON-LD à émettre dans le <head>.

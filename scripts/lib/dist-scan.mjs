@@ -1,14 +1,16 @@
 // scripts/lib/dist-scan.mjs · lecture commune du build (dist/client) pour les gates SEO.
 // 0 dépendance npm. Chaque gate importe `scanDist()` au lieu de re-parser le HTML à sa façon.
+// Un gate lancé avec `--dist <dossier>` lit ce rendu à la place de dist/client (tests, pages rendues sans construire le site).
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, relative, sep, dirname } from 'node:path';
+import { join, relative, resolve, sep, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isInternalPath } from '../../src/lib/seo/internal-tools.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 export const ROOT = join(__dirname, '..', '..');
-export const DIST = join(ROOT, 'dist', 'client');
+const ailleurs = process.argv.indexOf('--dist');
+export const DIST = ailleurs > -1 ? resolve(process.argv[ailleurs + 1]) : join(ROOT, 'dist', 'client');
 export const VERCEL_CONFIG = join(ROOT, '.vercel', 'output', 'config.json');
 export const SITE_ORIGIN = 'https://waimia.com';
 
@@ -255,7 +257,7 @@ export function readVercelRedirects() {
 /** Scanne tout dist/client. */
 export function scanDist() {
   if (!existsSync(DIST)) {
-    console.error("✗ dist/client introuvable : lance d'abord `pnpm build`.");
+    console.error(ailleurs > -1 ? `✗ ${DIST} introuvable.` : "✗ dist/client introuvable : lance d'abord `pnpm build`.");
     process.exit(2);
   }
   const pages = walk(DIST, (f) => f.endsWith('.html')).map(parsePage);

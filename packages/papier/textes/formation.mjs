@@ -64,9 +64,9 @@ export default {
 
     { id: 'academy', fond: 'clair', 
       h2: "Les cours gratuits d'Anthropic ne parlent pas de vos dossiers",
-      p: "Claude Academy, ou Anthropic Academy selon les pages, est une bonne école. Son cours Claude 101 tient en 9 leçons, en anglais, pour 1 h 30 (page lue le 23 décembre 2026). Si chacun chez vous apprend volontiers seul, commencez par là.",
+      p: "Claude Academy, ou Anthropic Academy selon les pages, est une bonne école. Son cours Claude 101 tient en 9 leçons et 1 h 30 : le texte existe en français, les vidéos restent en anglais (page lue le 25 décembre 2026). Si chacun chez vous apprend volontiers seul, commencez par là.",
       table: { legende: 'Payer, ou non', tetes: ['Votre cas', 'Notre conseil', 'Ce qui manquera'], lignes: [
-        ["Chacun apprend seul, à l'aise en anglais", '[Claude Academy](https://academy.claude.com/)', "Vos méthodes, vos données, vos règles d'usage"],
+        ["Chacun apprend volontiers seul", '[Claude Academy](https://academy.claude.com/)', "Vos méthodes, vos données, vos règles d'usage"],
         ['Une personne à former tout de suite', 'Une session inter-entreprises, que nous ne proposons pas', "Vos documents, car les cas viennent d'ailleurs"],
         ['Une équipe, sur ses propres tâches', '**Une session réservée à votre équipe (intra-entreprise)**', "Une date au catalogue, puisqu'elle se fixe avec vous"],
         ["Deux ou trois personnes déjà à l'aise", 'Pas de formation : [la checklist des 90 jours](/ressources/outils/checklist-90-jours-claude)', "Quelqu'un pour corriger les mauvaises habitudes"],

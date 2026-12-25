@@ -24,15 +24,26 @@
  *  12. interdits     : aucun Review, AggregateRating, Product ni NewsArticle
  *                      (pas d'avis vérifiable, pas de produit, pas d'actualité) ; un VideoObject
  *                      seulement si la page rend la vidéo (<video src> = contentUrl, fichiers dans le build),
- *                      aucun SearchAction (pas de recherche interne).
+ *                      aucun SearchAction (pas de recherche interne) ;
+ *  13. page datée    : une page de service, de métier, de formation, de ville ou de cas d'usage porte un seul
+ *                      WebPage (#webpage), relié à son auteur et au site, à la date de mise à jour qu'elle affiche ;
+ *                      un Article posé à côté le désigne (mainEntityOfPage) au lieu d'en déclarer un second ;
+ *  14. ce qui vend   : une page de service, de métier, de formation ou de ville n'est pas un Article ; un Service
+ *                      dit ce qui est vendu, et à qui, jamais un mot-clé seul (« Avocat IA ») ; un service de
+ *                      catalogue a son lien sur la page, sous le nom affiché (lib/jsonld.mjs → sellingFaults) ;
+ *  15. villes        : le siège a sa fiche (sa page, sa position) ; les autres villes, un service rendu à
+ *                      distance, dont la zone est la ville.
  *
- * Usage : node scripts/check-jsonld.mjs [--report] [--json]
+ * Usage : node scripts/check-jsonld.mjs [--dist <dossier>] [--report] [--json]
  * Exit  : 0 propre · 1 erreur(s) · 2 dist/client absent.
+ * Épreuve : scripts/tests/check-jsonld.test.mjs (une page saine par type, puis chaque faute, une à une).
  */
 
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { scanDist, isIndexable, textOf, normalizePath, SITE_ORIGIN, DIST } from './lib/dist-scan.mjs';
+import { ARTICLE_TYPES, BLOG_ARTICLE_TYPES, CITY_PATH, mainOf, sellingFaults, squash, topLevel, typesOf, walkNodes } from './lib/jsonld.mjs';
+import { dayLabel } from '../src/lib/seo/lastmod.mjs';
 
 const SITE_NAME = 'Waimia';
 const FOUNDER_NAME = 'Simon Beros';
@@ -73,15 +84,12 @@ const REQUIRED = {
   HowTo: ['name', 'step'],
   ItemList: ['itemListElement'],
   CollectionPage: ['name'],
-  WebPage: ['name'],
+  WebPage: ['name', 'url'],
   ContactPage: ['name'],
   AboutPage: ['name'],
   Book: ['name'],
   Event: ['name', 'startDate', 'location'],
 };
-const ARTICLE_TYPES = ['Article', 'BlogPosting', 'TechArticle'];
-// Un billet de blog daté à la minute (type « actualite ») porte un NewsArticle à la place.
-const BLOG_ARTICLE_TYPES = [...ARTICLE_TYPES, 'NewsArticle'];
 // Types et propriétés interdits : le site n'a ni avis vérifiable, ni produit, ni vidéo, ni
 // recherche interne. NewsArticle : réservé aux billets /blog/ `type: "actualite"` (voir
 // NEWS_ALLOWED_PATH ; check-news.mjs garantit qu'aucun autre billet n'en émet). Les baliser serait une donnée structurée trompeuse.
@@ -92,9 +100,15 @@ const NEWS_ALLOWED_PATH = /^\/blog\/[^/]+$/;
 const FORBIDDEN_PROPS = new Set(['review', 'aggregateRating', 'reviewRating', 'video', 'potentialAction']);
 const ORG_ID = `${SITE_ORIGIN}/#organization`;
 const HQ_ID = `${SITE_ORIGIN}/#localbusiness`;
+const WEBSITE_ID = `${SITE_ORIGIN}/#website`;
+// Couplage : « bordeaux » doit rester le slug de SITE.city (src/site.config.ts, HQ_CITY_SLUG dans
+// src/lib/seo/schema-builder.ts) ; ce script .mjs ne peut pas importer ces modules TypeScript.
+const HQ_PATH = '/implantations/bordeaux';
+/** Pages qui affichent leur date de mise à jour et leur auteur : elles portent un WebPage daté. */
+const DATED_PATH = /^\/(?:services|secteurs|formations|implantations|cas-usages)\/.+/;
 /** Propriétés qui doivent RÉFÉRENCER l'Organization du site (jamais en recopier une). */
 const ORG_REF_PROPS = ['provider', 'publisher', 'worksFor', 'parentOrganization', 'seller'];
-const SINGLETONS = ['Organization', 'WebSite', 'BreadcrumbList', 'FAQPage', 'ProfessionalService', 'OfferCatalog'];
+const SINGLETONS = ['Organization', 'WebSite', 'WebPage', 'Service', 'BreadcrumbList', 'FAQPage', 'ProfessionalService', 'OfferCatalog'];
 
 /** Slugs des ressources verrouillées : un fichier `src/data/lead-magnets/<slug>.ts` par ressource (hors types.ts). */
 const GATED_RESOURCES = new Set(
@@ -120,11 +134,10 @@ const COVERAGE = [
   [(p) => /^\/ressources\/outils\/.+/.test(p) && !GATED_RESOURCES.has(p.split('/').pop()), [ARTICLE_TYPES], 'outil interactif'],
   [(p) => /^\/cas-clients\/.+/.test(p), [ARTICLE_TYPES], 'cas client'],
   [(p) => /^\/equipe\/.+/.test(p), [['Person'], ['ProfilePage']], 'page auteur'],
+  [(p) => DATED_PATH.test(p), [['WebPage']], 'page datée'],
   // Siège (Bordeaux) : ProfessionalService avec adresse. Autres villes, sans bureau : Service (areaServed).
-  // Couplage : « bordeaux » doit rester le slug de SITE.city (src/site.config.ts, HQ_CITY_SLUG dans
-  // src/lib/seo/page-schema.ts) ; ce script .mjs ne peut pas importer ces modules TypeScript.
-  [(p) => /^\/implantations\/bordeaux\/?$/.test(p), [['ProfessionalService']], 'page implantation du siège'],
-  [(p) => /^\/implantations\/.+/.test(p) && !/^\/implantations\/bordeaux\/?$/.test(p), [['Service']], 'page implantation (ville desservie)'],
+  [(p) => p === HQ_PATH, [['ProfessionalService']], 'page implantation du siège'],
+  [(p) => CITY_PATH.test(p) && p !== HQ_PATH, [['Service']], 'page implantation (ville desservie)'],
   [(p) => /^\/audit-/.test(p), [['Service']], "page d'audit"],
   [(p) => p === '/tarifs', [['OfferCatalog']], 'tarifs'],
   [(p) => p === '/services', [['OfferCatalog']], 'catalogue des services'],
@@ -134,40 +147,14 @@ const COVERAGE = [
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?)?$/;
 const URL_PROPS = new Set(['url', 'item', 'sameAs', 'logo', 'image', '@id', 'mainEntityOfPage', 'contentUrl', 'thumbnailUrl']);
 
-const typesOf = (n) => (Array.isArray(n['@type']) ? n['@type'] : n['@type'] ? [n['@type']] : []);
-
-/** Aplatis les blocs de premier niveau (objet, tableau, @graph). */
-function topLevel(data) {
-  if (Array.isArray(data)) return data.flatMap(topLevel);
-  if (data && typeof data === 'object' && Array.isArray(data['@graph'])) return data['@graph'];
-  return data && typeof data === 'object' ? [data] : [];
-}
-
-/** Parcourt tous les nœuds typés (imbriqués compris). */
-function* walkNodes(node, path = '') {
-  if (Array.isArray(node)) {
-    for (let i = 0; i < node.length; i++) yield* walkNodes(node[i], `${path}[${i}]`);
-    return;
-  }
-  if (!node || typeof node !== 'object') return;
-  yield { node, path };
-  for (const [k, v] of Object.entries(node)) {
-    if (v && typeof v === 'object') yield* walkNodes(v, path ? `${path}.${k}` : k);
-  }
-}
-
 function visibleText(html) {
-  const main = /<main\b[\s\S]*<\/main>/i.exec(html);
-  const src = (main ? main[0] : html).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
-  return textOf(src);
+  return textOf(mainOf(html).replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' '));
 }
 
-const squash = (s) =>
-  String(s)
-    .toLowerCase()
-    .normalize('NFKD')
-    .replace(/[̀-ͯ]/g, '')
-    .replace(/[^a-z0-9]+/g, '');
+/** « 1er décembre 2026 », comme la page l'écrit. */
+const longDay = (iso) => dayLabel(String(iso).slice(0, 10)).replace(/\s/g, ' ').replace(/^1 /, '1er ');
+/** Les dates de mise à jour que la page affiche. */
+const shownUpdates = (text) => [...text.matchAll(/mise? à jour le (\d{1,2}(?:er)? \p{L}+ \d{4})/giu)].map(([, day]) => day);
 
 function checkPage(page) {
   const errors = [];
@@ -261,6 +248,8 @@ function checkPage(page) {
       }
       if (nt.includes('ProfessionalService')) {
         if (node['@id'] === HQ_ID && !node.address) err('requis', `${where} : entité du siège sans adresse`);
+        if (node['@id'] === HQ_ID && !(node.geo?.latitude && node.geo?.longitude)) err('villes', `${where} : entité du siège sans position (geo)`);
+        if (node['@id'] === HQ_ID && node.url !== SITE_ORIGIN + HQ_PATH) err('villes', `${where} : url ${node.url}, alors que la page du siège est ${HQ_PATH}`);
         if (node['@id'] !== HQ_ID && node.address) err('honnêteté', `${where} : adresse postale sur une ville sans bureau`);
       }
       if (nt.includes('WebSite') && !path && (!node.publisher || !node.inLanguage)) err('requis', `${where} (WebSite) : publisher ou inLanguage manquant`);
@@ -372,6 +361,32 @@ function checkPage(page) {
     }
   }
 
+  for (const { rule, msg } of sellingFaults({ pathname: page.pathname, html: page.html, blocks })) err(rule, msg);
+
+  // La page elle-même : une seule identité, datée du jour qu'elle affiche.
+  const self = SITE_ORIGIN + page.pathname;
+  const webPage = blocks.find((b) => typesOf(b).includes('WebPage'));
+  if (DATED_PATH.test(page.pathname) && webPage) {
+    if (webPage['@id'] !== `${self}#webpage` || webPage.url !== self) err('page datée', `WebPage : @id ou url ne désigne pas ${self}`);
+    if (!webPage.author?.['@id'] || webPage.isPartOf?.['@id'] !== WEBSITE_ID) err('page datée', 'WebPage : author ou isPartOf sans référence (@id)');
+    const shown = shownUpdates(text);
+    if (!webPage.dateModified) err('page datée', 'WebPage sans dateModified');
+    else if (!shown.includes(longDay(webPage.dateModified))) err('page datée', `WebPage : dateModified ${webPage.dateModified}, la page affiche ${shown.join(', ') || 'aucune date de mise à jour'}`);
+    for (const a of blocks.filter((b) => typesOf(b).some((t) => BLOG_ARTICLE_TYPES.includes(t)))) {
+      if (a.mainEntityOfPage?.['@id'] !== webPage['@id']) err('page datée', `${typesOf(a).join('+')} : mainEntityOfPage déclare une seconde page (${a.mainEntityOfPage?.['@id']})`);
+    }
+  }
+
+  // Une ville : le siège parle de sa fiche, une autre d'un service rendu à distance, dont la zone est la ville.
+  if (page.pathname === HQ_PATH && webPage && webPage.about?.['@id'] !== HQ_ID) err('villes', `WebPage du siège : about doit désigner ${HQ_ID}`);
+  if (CITY_PATH.test(page.pathname) && page.pathname !== HQ_PATH) {
+    for (const s of blocks.filter((b) => typesOf(b).includes('Service'))) {
+      const zones = [].concat(s.areaServed ?? []).map((zone) => zone.name);
+      if (zones.length !== 1 || !page.h1s.some((h) => squash(h).includes(squash(zones[0])))) err('villes', `Service : zone servie « ${zones.join(', ')} », et non la ville de la page`);
+      if (!/à distance/i.test(`${s.name} ${s.serviceType}`)) err('villes', `Service « ${s.name} » : aucun bureau dans cette ville, dire « à distance »`);
+    }
+  }
+
   // Le fil d'Ariane structuré ne doit lister que des URL du site.
   for (const b of blocks.filter((x) => typesOf(x).includes('BreadcrumbList'))) {
     for (const it of [].concat(b.itemListElement || [])) {
@@ -403,7 +418,7 @@ if (AS_JSON) {
 
 const LINE = '═'.repeat(68);
 console.log(`\n${LINE}`);
-console.log('  check:jsonld : données structurées sur dist/client');
+console.log(`  check:jsonld : données structurées sur ${DIST}`);
 console.log(`  Pages indexables : ${indexable.length} · blocs JSON-LD : ${results.reduce((n, r) => n + r.types.length, 0)}`);
 console.log(LINE);
 

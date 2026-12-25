@@ -7,7 +7,7 @@ export const prerender = true;
 
 import Papier from '../layouts/Papier.astro';
 import { AUDIT_BOOKING_HREF, AUDIT_WEB_ANCHOR } from '../data/conversion';
-import { engagementOffer } from '../data/pricing';
+import { AUDIT_DURATION_MIN, engagementOffer } from '../data/pricing';
 import { pageUnique } from '../lib/papier';
 import { buildOffer, buildService } from '../lib/seo/schema-builder';
 import { SITE } from '../site.config';
@@ -22,7 +22,7 @@ const service = buildService({
   name: title,
   description,
   url: `${SITE.url}${route}`,
-  serviceType: 'Audit IA',
+  serviceType: `Audit IA de ${AUDIT_DURATION_MIN} minutes pour TPE et PME`,
   offers: buildOffer({ name, price, priceCurrency: 'EUR', url: `${SITE.url}${AUDIT_BOOKING_HREF}`, nested: true }),
 });
 ---

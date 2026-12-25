@@ -127,7 +127,7 @@ export default {
       reste: { h3: 'Les comptes et le code', p: "Deux comptes font tourner un système : l'hébergeur et le modèle d'IA. Par défaut, ce sont les nôtres, et le forfait s'en occupe. Sur demande, nous les ouvrons à votre nom, au même prix, et nous en restons responsables. Dans les deux cas, vous reprenez le code et les accès quand vous le demandez." },
       donnees: { h3: 'Vos données', p: "Seul le strict nécessaire circule. Des serveurs en Europe sont possibles : demandez-les dès le devis. [Conformité AI Act et RGPD](/conformite-ia)" },
       limite: { h3: 'Quand nous disons non', p: "Avant de coder, nous vérifions qu'un outil existant ne fait pas déjà le travail." },
-      suite: '[Choisir une agence IA : 10 critères, 8 agences](/ressources/guides/choisir-agence-ia-pme)' },
+      suite: '[Choisir une agence IA : 8 agences, 10 questions](/ressources/guides/choisir-agence-ia-pme)' },
 
     { id: 'preuve', fond: 'papier', 
       h2: "Aux Carnets de Montpellier, nous avons livré le site, l'abonnement et l'agent IA",

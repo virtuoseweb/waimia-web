@@ -10,7 +10,7 @@ const LIGNES = [
   ['/secteurs/comptabilite', "L'IA en comptabilité", 'De la pièce réclamée à la révision : sept tâches, leur outil et leur risque.', [1]],
   ['/cas-usages/rh', 'Ressources humaines', 'Arrivées, départs, rappels, paie et congés.', [2]],
   ['/formations/automatisation', 'Formation automatisation', 'Relier vos logiciels vous-même, sans prestataire.', [2, 3]],
-  ['/ressources/comparatifs/n8n-vs-make', 'n8n ou Make', 'Facturation, hébergement, maintenance, puis un verdict par cas.', [3]],
+  ['/ressources/comparatifs/n8n-vs-make', 'n8n, Make ou Zapier', 'Deux scénarios chiffrés dans les trois outils, et un verdict par cas.', [3]],
   ['/ressources/diagnostics/maturite-ia', 'Diagnostic de maturité IA', 'Votre niveau, et le point à traiter en premier.', [0, 1, 2]],
 ].filter(([u]) => SERVIES.has(u));
 const CHOIX = ROLES.map((_, r) => LIGNES.flatMap(([, , , roles], i) => (roles.includes(r) ? [i] : [])));

@@ -78,6 +78,9 @@ export function normalizeNode(node, ctx, site) {
     delete out.priceRange; // propriété de LocalBusiness, invalide sur Service
   }
 
+  // Le nom d'une page ne porte pas la marque : `isPartOf` dit déjà de quel site elle est.
+  if (types.includes('WebPage') && typeof out.name === 'string') out.name = out.name.replace(brandSuffix, '').trim();
+
   if (types.some((t) => ARTICLE_TYPES.has(t))) {
     if (!out.headline && typeof out.name === 'string') out.headline = out.name;
     if (typeof out.headline === 'string') out.headline = out.headline.replace(brandSuffix, '').trim();

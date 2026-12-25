@@ -1,7 +1,7 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Chatbot et agent IA de service client pour PME · Waimia",
-  "seoTitle_fr": "Chatbot service client : agent IA et relais humain",
+  "seoTitle_fr": "Chatbot service client : prix comparés, relais humain",
   "title_en": "Chatbot and AI customer service agent agency · Waimia",
   "description_fr": "Chatbot de service client pour PME : un agent IA répond depuis vos documents, ouvre le ticket et passe la main à une personne. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Customer service chatbot and AI agent: it answers from your knowledge base, creates the ticket, hands over to a human. Scoping €{{prix.sprint.en}} excl. VAT. Free audit.",
@@ -25,11 +25,11 @@
   "faq_fr": [
     {
       "q": "Combien de temps pour le mettre en place ?",
-      "a": "Le délai est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment automatiser le service client."
+      "a": "Le délai, indicatif, est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment automatiser le service client."
     },
     {
       "q": "Et s'il donne une mauvaise réponse à un client ?",
-      "a": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et un échantillon est relu chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une base de connaissance à jour, et quelqu'un pour la tenir."
+      "a": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et nous en relisons un échantillon chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une base de connaissance à jour, et quelqu'un pour la tenir."
     },
     {
       "q": "Chatbot, agent conversationnel, agent IA : quelle différence ?",
@@ -45,7 +45,7 @@
     },
     {
       "q": "ChatGPT peut-il répondre à nos clients dans Zendesk ?",
-      "a": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (aide d'OpenAI) ; comptez 20 $ par personne et par mois à l'année (ChatGPT Business, décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent."
+      "a": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (aide d'OpenAI) ; comptez 21 € par personne et par mois à l'année (ChatGPT Business, prix affiché en France en décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent."
     },
     {
       "q": "Que demandent l'AI Act et le RGPD ?",
@@ -101,7 +101,7 @@
           "label_en": "Answers from your sources"
         },
         {
-          "label_fr": "Site, WhatsApp, e-mail",
+          "label_fr": "Site, WhatsApp ou e-mail",
           "label_en": "Email, form, chat"
         },
         {
@@ -132,7 +132,7 @@
         "alt_fr": "Photo de Simon Beros",
         "alt_en": "Photo of Simon Beros",
         "name": "Simon",
-        "line_fr": "Moins de dix demandes par semaine ? Gardez votre argent : une page de questions bien écrite suffit.",
+        "line_fr": "Moins de dix messages par semaine ? Gardez votre argent : une page de questions bien écrite suffit.",
         "line_en": "If your requests are few and always the same, I recommend a decision tree rather than an AI agent."
       }
     },
@@ -144,25 +144,25 @@
       "metrics": [
         {
           "value": "Dès {{prix.pilote}} € HT",
-          "label_fr": "le premier agent, sur devis",
+          "label_fr": "Premier agent, sur devis",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "Dès {{prix.maintenance.p1}} € HT",
-          "label_fr": "l'entretien, chaque mois, {{prix.hebergement}} € d'hébergement compris",
+          "value": "Dès {{prix.maintenance.p1}} € HT par mois",
+          "label_fr": "Entretien, {{prix.hebergement}} € d'hébergement compris",
           "label_en": "for a first support agent, written in your quote",
           "emphasis": false
         },
         {
-          "value": "Vos réponses",
-          "label_fr": "approuvées par vous avant son ouverture",
+          "value": "Approuvées par vous avant l'ouverture",
+          "label_fr": "Ses réponses",
           "label_en": "FAQ, documentation, CRM, order tracking",
           "emphasis": false
         },
         {
-          "value": "Une personne",
-          "label_fr": "pour les remboursements, les litiges et les clients fâchés",
+          "value": "Toujours une personne",
+          "label_fr": "Remboursements, litiges, clients fâchés",
           "label_en": "knowledge base, rules and connectors",
           "emphasis": false
         }
@@ -252,9 +252,9 @@
       "anchor": "realisations",
       "fig_title_fr": "Réalisations",
       "fig_title_en": "Réalisations",
-      "h2_fr": "Chez deux clients, l'agent attend un oui avant d'agir",
+      "h2_fr": "Au service client, notre premier agent est en test",
       "h2_en": "Chez deux clients, l'agent attend un oui avant d'agir",
-      "spec_fr": "Celui de Brow.X est en test, et nous ne publions aucun chiffre tant que l'essai dure. Createca, un centre d'art-thérapie, se sert du sien depuis octobre 2026 : l'agent modifie le site, montre ce qu'il a fait et attend un oui pour publier.",
+      "spec_fr": "Chez Brow.X, il prépare les réponses et l'équipe les relit ; nous ne publions aucun chiffre tant que l'essai dure. Chez Createca, un centre d'art-thérapie, un agent d'un autre métier modifie le site depuis octobre 2026, et attend un oui pour publier.",
       "spec_en": "Celui de Brow.X est en test, et nous ne publions aucun chiffre tant que l'essai dure. Createca, un centre d'art-thérapie, se sert du sien depuis octobre 2026 : l'agent modifie le site, montre ce qu'il a fait et attend un oui pour publier.",
       "cases": [
         {
@@ -307,7 +307,7 @@
           "title_en": "Ouvrez un seul tas d'abord",
           "meta_fr": "Délai écrit au devis",
           "meta_en": "Délai écrit au devis",
-          "body_fr": "Un type de message, à un seul endroit, avec de vrais clients. Au début, un échantillon des échanges est relu chaque semaine ; ensuite, vous élargissez.",
+          "body_fr": "Un type de message, à un seul endroit, avec de vrais clients. Au début, nous relisons des échanges chaque semaine ; ensuite, vous élargissez.",
           "body_en": "Un type de message, à un seul endroit, avec de vrais clients. Au début, un échantillon des échanges est relu chaque semaine ; ensuite, vous élargissez."
         }
       ]
@@ -321,7 +321,7 @@
       "kicker_en": "Le même mois, dans trois cas",
       "heading_fr": "Zendesk, Intercom ou agent sur mesure : le prix de 240 réponses",
       "heading_en": "Zendesk, Intercom ou agent sur mesure : le prix de 240 réponses",
-      "caption_fr": "L'hypothèse : trois personnes au support, et quatre demandes sur dix réglées par l'IA ; votre chiffre sort de vos trois tas. Prix publics de décembre 2026, sièges payés à l'année : <a href=\"https://www.intercom.com/fr-fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Intercom</a> (29 $ le siège, moins 35 % pour un nouveau client) et <a href=\"https://www.zendesk.fr/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Zendesk</a> (55 € le siège). Pour un agent sur mesure, l'usage de l'IA coûte <a href=\"/services/agents-ia\">moins de 10 dollars</a> pour 300 messages, sans marge ; une conversation en compte souvent plusieurs.",
+      "caption_fr": "Pour 240 demandes réglées par mois et trois sièges, Intercom revient à 324,60 $ par mois et Zendesk à 502,50 € au moins. Un agent construit par Waimia revient à {{prix.maintenance.p1}} € HT par mois au moins, plus l'usage de l'IA et votre outil actuel, après {{prix.pilote}} € HT au départ. Si vous êtes déjà client de l'un d'eux, avec des articles d'aide à jour, allumez d'abord son agent. L'hypothèse : trois personnes au support, et quatre demandes sur dix réglées par l'IA ; votre chiffre sort de vos trois tas. Prix publics de décembre 2026, sièges payés à l'année : <a href=\"https://www.intercom.com/fr-fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Intercom</a> (29 $ le siège, moins 35 % pour un nouveau client) et <a href=\"https://www.zendesk.fr/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Zendesk</a> (55 € le siège). Pour un agent sur mesure, l'usage de l'IA coûte <a href=\"/services/agents-ia\">moins de 10 dollars</a> pour 300 messages, sans marge : moins de 80 pour 600 conversations de quatre messages.",
       "caption_en": "L'hypothèse : trois personnes au support, et quatre demandes sur dix réglées par l'IA ; votre chiffre sort de vos trois tas. Prix publics de décembre 2026, sièges payés à l'année : <a href=\"https://www.intercom.com/fr-fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Intercom</a> (29 $ le siège, moins 35 % pour un nouveau client) et <a href=\"https://www.zendesk.fr/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Zendesk</a> (55 € le siège). Pour un agent sur mesure, l'usage de l'IA coûte <a href=\"/services/agents-ia\">moins de 10 dollars</a> pour 300 messages, sans marge ; une conversation en compte souvent plusieurs.",
       "columns_fr": [
         "Pour 600 conversations par mois",
@@ -346,7 +346,7 @@
           "240 demandes réglées",
           "237,60 $, soit 0,99 $ chacune",
           "337,50 à 450 €, soit 1,50 à 2 € chacune après les 15 incluses",
-          "L'usage de l'IA, au coût réel, selon le nombre de messages"
+          "L'usage de l'IA, au coût réel : moins de 80 $ à quatre messages par conversation"
         ],
         [
           "L'IA et les sièges, par mois",
@@ -396,7 +396,7 @@
       "colRatio": "2-3",
       "kicker_fr": "Prix",
       "kicker_en": "Prix",
-      "h2_fr": "Un chatbot de service client coûte dès {{prix.pilote}} € HT, puis son entretien",
+      "h2_fr": "Un chatbot de service client : {{prix.pilote}} € HT au minimum, puis son entretien",
       "h2_en": "Un chatbot de service client coûte dès {{prix.pilote}} € HT, puis son entretien",
       "lede_fr": "Le prix suit le nombre de logiciels à relier et d'endroits où l'on vous écrit. Des réponses déjà écrites le font descendre.",
       "lede_en": "Le prix suit le nombre de logiciels à relier et d'endroits où l'on vous écrit. Des réponses déjà écrites le font descendre.",
@@ -404,8 +404,8 @@
         {
           "name_fr": "Le premier agent",
           "name_en": "Le premier agent",
-          "price": "{{prix.pilote}} €",
-          "period_fr": "à partir de, sur devis · HT",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
           "period_en": "à partir de, sur devis · HT",
           "features_fr": [
             "Un type de message, à un seul endroit, avec de vrais clients",
@@ -422,7 +422,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
             "label_en": "Réserver l'audit gratuit",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=agent-support-client&intent=premier-agent",
             "variant": "primary"
           },
           "featured": true
@@ -430,8 +430,8 @@
         {
           "name_fr": "Chaque mois, ensuite",
           "name_en": "Chaque mois, ensuite",
-          "price": "{{prix.maintenance.p1}} €",
-          "period_fr": "à partir de · HT par mois",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
           "period_en": "à partir de · HT par mois",
           "features_fr": [
             "Un passage de contrôle mensuel, avec {{prix.hebergement}} € d'hébergement",
@@ -454,7 +454,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Vos sujets sont encore flous ? Un cadrage de 10 heures, à {{prix.sprint}} € HT, les écrit avec vous et se déduit du projet signé sous 30 jours.",
+      "footnote_fr": "L'audit gratuit, 45 minutes en visio, vous dit par écrit si vos messages s'y prêtent. La moitié à la commande, l'autre moitié à la livraison. Vos sujets sont encore flous ? Un cadrage de 10 heures, à {{prix.sprint}} € HT, les écrit avec vous et se déduit du projet signé sous 30 jours.",
       "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Vos sujets sont encore flous ? Un cadrage de 10 heures, à {{prix.sprint}} € HT, les écrit avec vous et se déduit du projet signé sous 30 jours."
     },
     {
@@ -497,13 +497,13 @@
         {
           "q_fr": "Combien de temps pour le mettre en place ?",
           "q_en": "Combien de temps pour le mettre en place ?",
-          "a_fr": "Le délai est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment <a href=\"/cas-usages/support-sav\">automatiser le service client</a>.",
+          "a_fr": "Le délai, indicatif, est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment <a href=\"/cas-usages/support-sav\">automatiser le service client</a>.",
           "a_en": "Le délai est écrit dans votre devis. Vos réponses en décident : si elles existent déjà, le plus long est fait ; sinon, nous les écrivons ensemble. Pour choisir le premier message à confier, voyez comment <a href=\"/cas-usages/support-sav\">automatiser le service client</a>."
         },
         {
           "q_fr": "Et s'il donne une mauvaise réponse à un client ?",
           "q_en": "Et s'il donne une mauvaise réponse à un client ?",
-          "a_fr": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et un échantillon est relu chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour, et quelqu'un pour la tenir.",
+          "a_fr": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et nous en relisons un échantillon chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour, et quelqu'un pour la tenir.",
           "a_en": "C'est le premier risque. Il ne répond que d'après vos documents, chaque échange est gardé, et un échantillon est relu chaque semaine au début. L'erreur vient souvent d'une page périmée : d'où une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> à jour, et quelqu'un pour la tenir."
         },
         {
@@ -527,7 +527,7 @@
         {
           "q_fr": "ChatGPT peut-il répondre à nos clients dans Zendesk ?",
           "q_en": "ChatGPT peut-il répondre à nos clients dans Zendesk ?",
-          "a_fr": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (<a href=\"https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>) ; comptez 20 $ par personne et par mois à l'année (ChatGPT Business, décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent.",
+          "a_fr": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (<a href=\"https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>) ; comptez 21 € par personne et par mois à l'année (ChatGPT Business, prix affiché en France en décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent.",
           "a_en": "Pas seul. Relié à Zendesk, il retrouve un historique et prépare un brouillon pour la personne qui répond (<a href=\"https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>) ; comptez 20 $ par personne et par mois à l'année (ChatGPT Business, décembre 2026). Pour une IA qui répond elle-même, prenez celle de Zendesk, ou un agent."
         },
         {

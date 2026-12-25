@@ -2,7 +2,7 @@
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Claude Cowork : fusion dans Claude, prix et Windows (2026)",
   "title_en": "Claude Cowork: merger into Claude, price and Windows (2026)",
-  "description_fr": "Claude Cowork fusionne dans Claude depuis le 16 septembre 2026 : où retrouver chaque fonction, prix, version Windows et réglages d'administration.",
+  "description_fr": "Claude Cowork, fondu dans Claude : ce qu'il fait, l'abonnement qu'il faut, l'installation sous Windows et Mac, et la différence avec Claude Code.",
   "description_en": "Claude Cowork has been merging into Claude since 16 September 2026: where each feature went, price, Windows version and admin settings.",
   "slug": "claude-cowork",
   "publishedAt": "2026-10-04T00:00:00.000Z",
@@ -22,101 +22,114 @@
   },
   "sources": [
     {
-      "name": "Anthropic, Cowork is now Claude, lu le 11 novembre 2026",
+      "name": "Anthropic, « Cowork is now Claude » (16 septembre 2026), lu le 25 décembre 2026",
       "url": "https://claude.com/blog/cowork-is-now-claude",
-      "type": "enterprise",
-      "publishedAt": "2026-09-16"
+      "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, Claude Cowork and chat are one Claude, lu le 11 novembre 2026",
+      "name": "Anthropic, page produit de Claude Cowork, lue le 25 décembre 2026",
+      "url": "https://claude.com/product/cowork",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Claude Cowork and chat are one Claude (où retrouver chaque fonction), lu le 25 décembre 2026",
       "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
       "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, Cowork sur les offres Team et Enterprise",
-      "url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans",
+      "name": "Centre d'aide Claude, la nouvelle expérience Claude unifiée pour les organisations Team (dates, /export), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/fr/articles/18342806",
       "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, Get started with Claude Cowork",
+      "name": "Centre d'aide Claude, Get started with Claude Cowork (offres, modes, suppressions), lu le 25 décembre 2026",
       "url": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
       "type": "enterprise"
     },
     {
-      "name": "Centre d'aide Claude, notes de version",
-      "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "name": "Centre d'aide Claude, Use Claude Cowork on web, desktop, and mobile (changement du 6 octobre 2026), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, tarifs de Claude, lu le 11 novembre 2026",
-      "url": "https://claude.com/pricing",
+      "name": "Centre d'aide Claude, Use Claude Cowork on Team and Enterprise plans (réglages, historique local, EDR), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, conformité régionale et résidence des données, lu le 11 novembre 2026",
-      "url": "https://claude.com/regional-compliance",
+      "name": "Centre d'aide Claude, Use Claude Cowork safely (dossier dédié, sauvegardes, documents financiers), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Cowork plugins, 30 janvier 2026",
-      "url": "https://claude.com/blog/cowork-plugins",
-      "type": "enterprise",
-      "publishedAt": "2026-01-30"
+      "name": "Centre d'aide Claude, Déployer Claude Desktop pour Windows (droits, machine virtuelle, erreurs), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/fr/articles/12622703",
+      "type": "enterprise"
     },
     {
-      "name": "Anthropic, Cowork for enterprise (disponibilité générale), 9 avril 2026",
-      "url": "https://claude.com/blog/cowork-for-enterprise",
-      "type": "enterprise",
-      "publishedAt": "2026-04-09"
+      "name": "Centre d'aide Claude, Enterprise configuration for Claude Desktop (règles Windows), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop",
+      "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude for Small Business, 13 mai 2026",
-      "url": "https://www.anthropic.com/news/claude-for-small-business",
-      "type": "enterprise",
-      "publishedAt": "2026-05-13"
+      "name": "Centre d'aide Claude, Install Claude Desktop (systèmes requis), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop",
+      "type": "enterprise"
     },
     {
-      "name": "Aide de Claude, « Set up and manage the new unified Claude experience for your Team organization », lu le 1er décembre 2026",
-      "url": "https://support.claude.com/en/articles/18342806",
+      "name": "Centre d'aide Claude, Let Claude use your computer in Cowork (macOS 15, arrière-plan), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation Claude Code, Platforms and integrations (où ouvrir Claude Code), lue le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/platforms",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Use Claude Code with your Team or Enterprise plan (quota partagé, onglet Code), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, page de prix de Claude en France, lue le 25 décembre 2026",
+      "url": "https://claude.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Commencer avec Claude Duet (pays ouverts), lu le 25 décembre 2026",
+      "url": "https://support.claude.com/fr/articles/17631495",
       "type": "enterprise"
     }
   ],
   "faq_fr": [
     {
-      "q": "Claude Cowork existe-t-il encore ?",
-      "a": "Oui, sous le nom de Claude : Cowork et la conversation ne font plus qu'un, et le nom Cowork reste utilisé dans l'aide officielle et dans les réglages d'administration."
+      "q": "Je ne vois plus le bouton Cowork : est-ce normal ?",
+      "a": "Oui, si votre compte est passé à la version fusionnée. Décrivez votre tâche dans une conversation ordinaire, Claude s'en charge. Vos anciennes tâches sont dans « Récents » et s'ouvrent comme avant."
     },
     {
-      "q": "Claude Cowork prix : combien ça coûte ?",
-      "a": "Cowork n'est pas vendu à part : il est inclus dans les offres payantes de Claude. D'après la page tarifs d'Anthropic : Pro à 20 dollars par mois (17 en annuel), Max à 100 dollars par mois, Ultra à 200 dollars par mois, Team Standard à 25 dollars par siège et par mois (20 en annuel), Enterprise à 20 dollars par siège en annuel plus l'usage au tarif de l'API. Prix hors TVA et hors taux de change."
+      "q": "Claude Cowork travaille-t-il quand l'ordinateur est éteint ?",
+      "a": "Oui, dans le cloud : une tâche longue ou planifiée continue sans vous. Mais dès qu'elle a besoin d'un dossier, du navigateur intégré ou d'un logiciel de votre poste, l'application doit être ouverte."
     },
     {
-      "q": "Claude Cowork fonctionne-t-il sur Windows ?",
-      "a": "Oui. Cowork est disponible sur Windows et macOS depuis le 9 avril 2026, dans toutes les offres payantes. Il demande la dernière version de Claude pour Windows, à télécharger sur claude.com/download."
+      "q": "Faut-il Windows Pro pour utiliser Cowork ?",
+      "a": "L'aide d'Anthropic ne demande pas d'édition particulière. Elle demande Windows 10 ou plus récent, des droits d'administrateur et la fonction Virtual Machine Platform. Essayez sur un seul poste avant d'équiper les autres."
     },
     {
-      "q": "Je ne vois plus le bouton Cowork. Est-ce normal ?",
-      "a": "Oui, si vous êtes en Pro, Max ou Ultra : la fusion s'y déploie depuis le 16 septembre 2026, sur le web, le bureau et le mobile. Vos tâches sont désormais dans la liste Recents, avec les conversations. Une fois migré, il n'y a pas de retour à deux modes séparés."
+      "q": "Peut-on garder une tâche sur son ordinateur ?",
+      "a": "Plus avec Cowork sur Pro, Max et Ultra : les nouvelles tâches partent dans le cloud. Anthropic renvoie à Claude Code, dans l'application de bureau, qui s'exécute sur le poste et y garde vos dossiers et l'historique."
     },
     {
-      "q": "Mon équipe est en Team ou Enterprise : qu'est-ce qui change ?",
-      "a": "Sur Team, l'option « Chat and Cowork unified » s'est activée d'office le 1er décembre 2026, sauf si un propriétaire l'avait gardée éteinte, et l'expérience séparée disparaît le 1er février 2027. Sur Enterprise, la fusion est disponible là où cette option est activée. Relisez vos réglages de connecteurs et d'accès réseau dans les paramètres de l'organisation."
+      "q": "Un non-développeur peut-il se servir de Claude Code ?",
+      "a": "Oui, l'application a un onglet Code, sans terminal. Encore faut-il pouvoir relire une modification de code. Pour un rapport ou un tableur, une conversation ordinaire suffit."
     },
     {
-      "q": "Où sont passées mes tâches planifiées et mes dossiers ?",
-      "a": "D'après l'aide d'Anthropic : les tâches planifiées se créent avec la commande /schedule ou le menu « + » et tournent dans le cloud, appareil éteint possible. L'accès aux fichiers locaux passe par le réglage « Trusted folders » de Claude Desktop. Les projets sont disponibles dans chaque conversation."
+      "q": "Claude Cowork respecte-t-il le RGPD ?",
+      "a": "Cela dépend de l'offre et de vos règles. Prenez Team ou Enterprise : le contrat est commercial et vos contenus n'entraînent pas les modèles par défaut. Les données restent stockées aux États-Unis, ce qui se note au registre."
     },
     {
-      "q": "Quelle différence entre Cowork et Claude Code ?",
-      "a": "Claude Code s'adresse aux développeurs : il travaille dans un dépôt de code, depuis un terminal, un éditeur ou l'application de bureau. Cowork, aujourd'hui fondu dans Claude, s'adresse au travail de bureau : documents, tableurs, présentations, recherches. Sur Team et Enterprise, les deux puisent dans le même quota par siège que la conversation."
-    },
-    {
-      "q": "Cowork est-il compatible avec le RGPD ?",
-      "a": "Ça dépend de vos réglages. Team et Enterprise n'entraînent pas les modèles sur vos données par défaut, un DPA est disponible, mais les apps Claude stockent les données aux États-Unis par défaut. Point à connaître : l'historique local des sessions Cowork échappe à la politique de rétention standard et ne peut pas être supprimé centralement par les administrateurs."
-    },
-    {
-      "q": "Peut-on laisser Claude agir sans validation ?",
-      "a": "Oui, c'est même le réglage par défaut sur Pro, Max, Ultra et Team : en Auto, Claude continue sans demander à chaque étape, avec des contrôles de sécurité automatiques. Manual, par défaut sur Enterprise, demande avant chaque action. En Team et Enterprise, l'administrateur contrôle aussi le mode d'approbation automatique. Pour tout ce qui envoie un message, paie ou supprime, je recommande de passer en Manual, et de ne laisser en Auto que des tâches vues se dérouler sans erreur à plusieurs reprises."
+      "q": "Quelle différence avec Claude Duet ?",
+      "a": "Cowork attend votre demande. Claude Duet, une application à part, prend l'initiative et surveille vos outils. Il n'est pas encore ouvert aux abonnements payés depuis la France."
     }
   ],
   "faq_en": [
@@ -165,20 +178,24 @@
       "kicker_en": "§ Guide · Claude Cowork",
       "h1_fr": "Claude Cowork est désormais Claude : <i class=\"acc\">ce qui change</i>",
       "h1_en": "Claude Cowork is now Claude: <i class=\"acc\">what changes</i>",
-      "lede_fr": "Claude Cowork, l'agent de Claude qui exécute des tâches dans vos fichiers et vos outils, est désormais intégré à Claude. Le déploiement est en cours sur Pro, Max et Ultra. Il tourne sur macOS et Windows, dans toutes les offres payantes.",
+      "lede_fr": "Claude Cowork, l'agent d'Anthropic qui travaille dans vos fichiers, a rejoint la conversation : il n'y a plus qu'un seul Claude. Vous décrivez le résultat voulu, il rend un document fini. Voici ce qu'il sait faire, ce qu'il coûte et comment l'installer sous Windows ou sur Mac.",
       "lede_en": "Claude Cowork, the Claude agent that carries out tasks in your files and tools, is now built into Claude. The rollout is under way on Pro, Max and Ultra. It runs on macOS and Windows, on every paid plan.",
       "badges": [
         {
-          "label_fr": "Fusion du 16 septembre 2026",
-          "label_en": "Merger of 16 September 2026"
+          "label_fr": "Compris dans chaque abonnement payant, sans supplément",
+          "label_en": "Compris dans chaque abonnement payant, sans supplément"
         },
         {
-          "label_fr": "Sources officielles Anthropic",
-          "label_en": "Official Anthropic sources"
+          "label_fr": "Windows 10 ou macOS 13 au moins, pour lire un dossier de l'ordinateur",
+          "label_en": "Windows 10 ou macOS 13 au moins, pour lire un dossier de l'ordinateur"
         },
         {
-          "label_fr": "Recommandations PME",
-          "label_en": "SMB recommendations"
+          "label_fr": "Sur Team, l'ancien Cowork s'arrête le 1er février 2027",
+          "label_en": "Sur Team, l'ancien Cowork s'arrête le 1er février 2027"
+        },
+        {
+          "label_fr": "Une copie du dossier pour commencer, jamais le seul original",
+          "label_en": "Une copie du dossier pour commencer, jamais le seul original"
         }
       ],
       "cta_primary": {
@@ -203,432 +220,108 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Qu'est devenu Claude Cowork ?",
+      "question_fr": "Claude Cowork, c'est quoi aujourd'hui ?",
       "question_en": "What happened to Claude Cowork?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Le 16 septembre 2026, Anthropic a annoncé la fusion de Cowork et de la conversation en un seul Claude : plus de mode à choisir, Claude décide s'il répond ou s'il prend la tâche. Le déploiement a commencé sur Pro, Max et Ultra ; l'offre gratuite suivra.",
+      "answer_fr": "Claude Cowork, désormais fondu dans Claude, sert à confier un travail entier à l'intelligence artificielle d'Anthropic : trier un dossier, comparer des devis, rendre un rapport. Le travail se fait dans le cloud. Pour toucher un dossier de votre ordinateur, l'application Claude Desktop doit rester ouverte. Il est compris dans les abonnements payants, Pro et Team inclus.",
       "answer_en": "On 16 September 2026, Anthropic announced that Cowork and chat are merging into one Claude: no mode to pick, Claude decides whether to answer or take the task on. It started on Pro, Max and Ultra; the free plan will follow."
     },
     {
-      "type": "media-block",
-      "background": "paper-2",
-      "display": "inset",
-      "media_kind": "video",
-      "src": "/videos/claude-cowork-capsule.webm",
-      "poster": "/videos/claude-cowork-capsule.jpg",
-      "width": 1280,
-      "height": 720,
-      "alt_fr": "Capsule animée sans son : Claude Cowork intégré à Claude, où retrouver ses tâches et ses dossiers, la tâche planifiée et le réglage d'autonomie.",
-      "alt_en": "Silent animated capsule: Claude Cowork built into Claude, where to find tasks and folders, scheduled tasks and the autonomy setting.",
-      "caption_fr": "Claude Cowork devenu Claude, en six plans, sans son. Le texte affiché est transcrit juste en dessous.",
-      "caption_en": "Claude Cowork becoming Claude, in six shots, without sound. The on-screen text (in French) is transcribed and translated just below.",
-      "video_title_fr": "Claude Cowork devenu Claude, en six plans",
-      "video_title_en": "Claude Cowork becoming Claude, in six shots",
-      "upload_date": "2026-12-08",
-      "duration": "PT1M18S"
-    },
-    {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2 id=\"capsule-transcription\">Transcription de la capsule</h2><p>La capsule n'a pas de son. Voici le texte affiché, plan par plan.</p><ol><li>Claude Cowork est désormais Claude. L'agent qui exécute des tâches dans vos fichiers et vos outils. Le déploiement est en cours sur Pro, Max et Ultra. À l'écran, la fenêtre de Claude propose encore deux modes : « Conversation » et « Cowork ».</li><li>Plus de mode à choisir. Claude décide s'il répond ou s'il prend la tâche. Les deux modes se rejoignent en un seul Claude ; demande : « Prépare le rapport hebdo à partir des trois exports du dossier Ventes. » Étiquette : « Claude décide qu'il s'agit d'une tâche ».</li><li>Tâches et conversations, dans Recents. L'accès aux fichiers locaux passe par le réglage « Trusted folders » de Claude Desktop. Liste Recents : « Rapport hebdo », « Synthèse de réunion » et des conversations ; dossier <code>Ventes</code> : « Claude ne lit et n'écrit que dans les dossiers déclarés. »</li><li>Une tâche planifiée tourne dans le cloud. Commande <code>/schedule</code> ou menu « + », même ordinateur éteint. Utile pour un point hebdomadaire. Étiquette : « Un point planifié chaque lundi ».</li><li>Auto ou Manual : deux réglages d'autonomie. Passez en Manual tant que l'équipe n'a pas vu plusieurs tâches se dérouler correctement. Encadré : « En Manual, Claude demande avant d'agir. » Note : « Auto par défaut, sauf sur Enterprise. »</li><li>Savoir quelles tâches confier à Claude, et avec quels réglages. L'audit de 45 minutes est gratuit. Bouton : <a href=\"/contact?offer=audit-ia-pme&intent=audit\">Réserver l'audit gratuit</a>, waimia.com.</li></ol>",
-      "html_en": "<h2 id=\"capsule-transcription\">Capsule transcript</h2><p>The capsule has no sound and its on-screen text is in French. Here is that text in English, shot by shot.</p><ol><li>Claude Cowork is now Claude. The agent that carries out tasks in your files and tools. The rollout is under way on Pro, Max and Ultra. On screen, the Claude window still offers two modes: “Conversation” and “Cowork”.</li><li>No mode to pick. Claude decides whether to answer or take the task on. The two modes merge into one Claude; request: “Prepare the weekly report from the three exports in the Sales folder.” Label: “Claude decides it is a task”.</li><li>Tasks and conversations, in Recents. Access to local files goes through the “Trusted folders” setting in Claude Desktop. Recents list: “Weekly report”, “Meeting summary” and conversations; folder <code>Ventes</code> (Sales): “Claude only reads and writes in declared folders.”</li><li>A scheduled task runs in the cloud. <code>/schedule</code> command or “+” menu, even with your computer off. Useful for a weekly update. Label: “An update scheduled every Monday”.</li><li>Auto or Manual: two autonomy settings. Switch to Manual until the team has seen several tasks go right. Box: “In Manual, Claude asks before acting.” Note: “Auto by default, except on Enterprise.”</li><li>Know which tasks to hand to Claude, and with which settings. The 45-minute audit is free. Button: <a href=\"/contact?offer=audit-ia-pme&intent=audit\">Book the free audit</a>, waimia.com.</li></ol>"
+      "background": "paper",
+      "html_fr": "<h2 id=\"fusion\">Depuis la fusion avec Claude, qu'est-ce qui a changé ?</h2>\n<p>Le bouton a disparu, les fonctions sont restées. Depuis le 16 septembre 2026, vous écrivez votre demande dans n'importe quelle conversation. Claude décide s'il répond ou s'il se met au travail. Le passage se fait par étapes sur Pro, Max et Ultra, sans retour possible.</p>\n<p>Sur Team, il s'est fait d'office le 1er décembre 2026, sauf refus du propriétaire du compte. L'ancienne version s'arrête le 1er février 2027. Avant cette date, tapez <code>/export</code> dans chaque tâche à garder parmi celles qui tournent encore sur un ordinateur (<a href=\"https://support.claude.com/fr/articles/18342806\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic pour Team</a>). Sur Enterprise, un propriétaire décide.</p>\n<table><thead><tr><th>Ce que vous cherchez</th><th>Où le trouver maintenant</th></tr></thead><tbody>\n<tr><td>Vos tâches</td><td>Dans « Récents », avec vos conversations</td></tr>\n<tr><td>Vos dossiers</td><td>Dans l'application Claude Desktop, paramètre « Dossiers de confiance »</td></tr>\n<tr><td>Vos tâches planifiées</td><td>« Planifiée », dans la barre de gauche, ou la commande /schedule</td></tr>\n<tr><td>Vos consignes permanentes</td><td>Paramètres, Votre Claude, « Instructions pour Claude »</td></tr>\n<tr><td>Le choix de l'autonomie</td><td>Dans la zone de message : Auto ou Manuel</td></tr>\n<tr><td>Les réglages de l'entreprise</td><td>Paramètres de l'organisation, rubriques Cowork et Capacités</td></tr>\n</tbody></table>",
+      "html_en": "<h2 id=\"fusion\">Depuis la fusion avec Claude, qu'est-ce qui a changé ?</h2>\n<p>Le bouton a disparu, les fonctions sont restées. Depuis le 16 septembre 2026, vous écrivez votre demande dans n'importe quelle conversation. Claude décide s'il répond ou s'il se met au travail. Le passage se fait par étapes sur Pro, Max et Ultra, sans retour possible.</p>\n<p>Sur Team, il s'est fait d'office le 1er décembre 2026, sauf refus du propriétaire du compte. L'ancienne version s'arrête le 1er février 2027. Avant cette date, tapez <code>/export</code> dans chaque tâche à garder parmi celles qui tournent encore sur un ordinateur (<a href=\"https://support.claude.com/fr/articles/18342806\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic pour Team</a>). Sur Enterprise, un propriétaire décide.</p>\n<table><thead><tr><th>Ce que vous cherchez</th><th>Où le trouver maintenant</th></tr></thead><tbody>\n<tr><td>Vos tâches</td><td>Dans « Récents », avec vos conversations</td></tr>\n<tr><td>Vos dossiers</td><td>Dans l'application Claude Desktop, paramètre « Dossiers de confiance »</td></tr>\n<tr><td>Vos tâches planifiées</td><td>« Planifiée », dans la barre de gauche, ou la commande /schedule</td></tr>\n<tr><td>Vos consignes permanentes</td><td>Paramètres, Votre Claude, « Instructions pour Claude »</td></tr>\n<tr><td>Le choix de l'autonomie</td><td>Dans la zone de message : Auto ou Manuel</td></tr>\n<tr><td>Les réglages de l'entreprise</td><td>Paramètres de l'organisation, rubriques Cowork et Capacités</td></tr>\n</tbody></table>"
     },
     {
-      "type": "key-metric-grid",
-      "background": "paper",
-      "variant": "accent",
-      "columns": 4,
-      "eyebrow_fr": "§ Où en est la fusion",
-      "eyebrow_en": "§ Where the merge stands",
-      "title_fr": "Quatre repères avant de changer quoi que ce soit",
-      "title_en": "Four markers before changing anything",
-      "metrics": [
+      "type": "process-steps",
+      "background": "paper-2",
+      "anchor": "premiere-tache",
+      "kicker_fr": "§ Mode d'emploi",
+      "kicker_en": "§ Mode d'emploi",
+      "h2_fr": "Comment utiliser Claude Cowork la première fois ?",
+      "h2_en": "Comment utiliser Claude Cowork la première fois ?",
+      "intro_fr": "Prenez une tâche que vous connaissez bien. Vous jugerez le résultat en quelques minutes.",
+      "intro_en": "Prenez une tâche que vous connaissez bien. Vous jugerez le résultat en quelques minutes.",
+      "steps": [
         {
-          "value": "16/09/2026",
-          "label_fr": "Annonce de la fusion de Cowork et de la conversation",
-          "label_en": "Cowork and chat merge announced"
+          "title_fr": "Choisir un travail qui revient",
+          "title_en": "Choisir un travail qui revient",
+          "body_fr": "Le rapport du lundi, des devis à comparer, des comptes rendus à réunir. Pas le dossier le plus délicat de l'année.",
+          "body_en": "Le rapport du lundi, des devis à comparer, des comptes rendus à réunir. Pas le dossier le plus délicat de l'année."
         },
         {
-          "value": "Pro, Max, Ultra",
-          "label_fr": "Offres où la fusion se déploie en premier",
-          "label_en": "Plans getting the merge first"
+          "title_fr": "Préparer une copie",
+          "title_en": "Préparer une copie",
+          "body_fr": "Mettez des copies dans un dossier à part. Dans Claude Desktop, donnez accès à ce dossier et à aucun autre : Claude ne lit que ceux que vous avez connectés.",
+          "body_en": "Mettez des copies dans un dossier à part. Dans Claude Desktop, donnez accès à ce dossier et à aucun autre : Claude ne lit que ceux que vous avez connectés."
         },
         {
-          "value": "09/04/2026",
-          "label_fr": "Cowork disponible sur Windows et macOS, dans toutes les offres payantes",
-          "label_en": "Cowork available on Windows and macOS, on every paid plan"
+          "title_fr": "Décrire le résultat",
+          "title_en": "Décrire le résultat",
+          "body_fr": "« À partir des trois exports du dossier Ventes, prépare un tableau par client et une page de synthèse pour lundi. » Dites le format et ce qui compte pour vous. Claude trouve les étapes.",
+          "body_en": "« À partir des trois exports du dossier Ventes, prépare un tableau par client et une page de synthèse pour lundi. » Dites le format et ce qui compte pour vous. Claude trouve les étapes."
         },
         {
-          "value": "0 $",
-          "label_fr": "De supplément : Cowork reste inclus dans les offres payantes",
-          "label_en": "Extra: Cowork stays included in paid plans"
+          "title_fr": "Choisir Manuel, puis relire",
+          "title_en": "Choisir Manuel, puis relire",
+          "body_fr": "En Manuel, Claude demande votre accord avant d'agir. Gardez ce mode tant que vous n'avez pas vu plusieurs tâches se dérouler comme il faut.",
+          "body_en": "En Manuel, Claude demande votre accord avant d'agir. Gardez ce mode tant que vous n'avez pas vu plusieurs tâches se dérouler comme il faut."
         }
       ]
     },
     {
-      "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Avant / après",
-      "kicker_en": "§ Before / after",
-      "heading_fr": "Claude Cowork avant et après la fusion",
-      "heading_en": "Claude Cowork before and after the merge",
-      "caption_fr": "Colonne « après » : offres Pro, Max et Ultra, d'après l'article d'aide « Claude Cowork and chat are one Claude ». Le déploiement se fait sur plusieurs semaines : votre compte peut encore afficher l'ancienne version.",
-      "caption_en": "\"After\" column: Pro, Max and Ultra plans, based on the help article \"Claude Cowork and chat are one Claude\". The rollout takes several weeks: your account may still show the old version.",
-      "columns_fr": [
-        "Sujet",
-        "Avant la fusion",
-        "Après la fusion (Pro, Max, Ultra)"
-      ],
-      "columns_en": [
-        "Topic",
-        "Before the merge",
-        "After the merge (Pro, Max, Ultra)"
-      ],
-      "rows_fr": [
-        [
-          "Choisir le mode",
-          "Choisir entre conversation et Cowork",
-          "Plus de choix : Claude décide si la demande appelle une réponse rapide ou une tâche"
-        ],
-        [
-          "Retrouver une tâche",
-          "Dans l'espace Cowork, à part des conversations",
-          "Dans la liste Recents, avec les conversations"
-        ],
-        [
-          "Fichiers et dossiers locaux",
-          "Dossiers ouverts à Cowork dans l'application de bureau",
-          "Réglage « Trusted folders » de Claude Desktop"
-        ],
-        [
-          "Tâches planifiées",
-          "Créées depuis Cowork",
-          "Commande /schedule ou menu « + », exécution dans le cloud, appareil éteint possible"
-        ],
-        [
-          "Projets",
-          "Selon l'espace choisi",
-          "Disponibles dans chaque conversation"
-        ],
-        [
-          "Autonomie",
-          "Approbation des actions",
-          "Réglage Auto ou Manual : Auto par défaut sur Pro, Max, Ultra et Team, Manual sur Enterprise"
-        ],
-        [
-          "Revenir en arrière",
-          "Sans objet",
-          "Impossible : pas de retour à deux modes une fois migré"
-        ],
-        [
-          "Team et Enterprise",
-          "Conversation et Cowork séparés",
-          "Team : « Chat and Cowork unified » actif d'office depuis le 1er décembre 2026, expérience séparée retirée le 1er février 2027. Enterprise : disponible là où l'option est activée"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Picking the mode",
-          "Choose between chat and Cowork",
-          "No choice: Claude decides whether the request needs a quick answer or a task"
-        ],
-        [
-          "Finding a task",
-          "In the Cowork space, apart from chats",
-          "In the Recents list, with conversations"
-        ],
-        [
-          "Local files and folders",
-          "Folders opened to Cowork in the desktop app",
-          "\"Trusted folders\" setting in Claude Desktop"
-        ],
-        [
-          "Scheduled tasks",
-          "Created from Cowork",
-          "/schedule command or \"+\" menu, runs in the cloud, device can be off"
-        ],
-        [
-          "Projects",
-          "Depending on the space used",
-          "Available in every conversation"
-        ],
-        [
-          "Autonomy",
-          "Action approvals",
-          "Auto or Manual setting: Auto by default on Pro, Max, Ultra and Team, Manual on Enterprise"
-        ],
-        [
-          "Going back",
-          "Not applicable",
-          "Not possible: no return to two modes once migrated"
-        ],
-        [
-          "Team and Enterprise",
-          "Chat and Cowork separate",
-          "Team: \"Chat and Cowork unified\" on by default since 1 December 2026, separate experience retired on 1 February 2027. Enterprise: available where the option is turned on"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
       "type": "editorial-prose",
       "background": "paper",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/claude-cowork-pont-inacheve-paper.webp",
-          "alt_fr": "Un pont construit à moitié : des silhouettes marchent sur la partie finie, d'autres attendent en face",
-          "alt_en": "A half-built bridge: figures walk on the finished part while others wait on the far side",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Ce qui est déployé, et ce qui ne l'est pas</h2><p>La formule d'Anthropic sur sa page produit est courte : « Claude Cowork is now just Claude ». La réalité est plus progressive :</p><ul><li><strong>Pro, Max et Ultra</strong> : la fusion se déploie sur le web, l'application de bureau et le mobile, « dans les semaines qui viennent » selon l'annonce du 16 septembre.</li><li><strong>L'offre gratuite</strong> : annoncée « bientôt », sans date.</li><li><strong>Team et Enterprise</strong> : sur Enterprise, la fusion est en disponibilité générale depuis le 23 octobre 2026, là où l'option « Chat and Cowork unified » est activée. Sur Team, cette option s'est activée d'office le 1er décembre 2026, sauf si un propriétaire l'avait gardée éteinte, et l'expérience séparée sera retirée le 1er février 2027, selon <a href=\"https://support.claude.com/en/articles/18342806\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'Anthropic pour l'offre Team</a>. Elle est aussi le prérequis de la nouvelle version des projets, qui s'active d'office sur Team depuis le 17 décembre : voir <a href=\"/ressources/guides/claude-ia#nouveautes-team\">ce que le propriétaire doit régler</a>.</li><li><strong>Le nom Cowork</strong> : il reste dans l'aide officielle, dans les titres d'articles et dans les réglages d'administration (Organization settings &gt; Cowork).</li></ul><p>Certains articles de presse parlent de la « fin de Cowork ». La source primaire parle de fusion. Je ne retirerais donc pas Cowork de vos règles internes : renommez-le si vous voulez, mais gardez le périmètre. Pour situer Cowork parmi les autres briques de Claude, notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> donne la vue d'ensemble.</p><h2>Le nouveau vocabulaire</h2><ul><li><strong>Une tâche</strong> : ce qu'on appelait une session Cowork. <a href=\"/blog/creer-agent-ia-claude\">Claude planifie, travaille dans vos fichiers et vos outils connectés</a>, puis rend un livrable.</li><li><strong>Recents</strong> : la liste unique où se trouvent conversations et tâches.</li><li><strong>Trusted folders</strong> : les dossiers de votre ordinateur que Claude Desktop a le droit de lire et d'écrire.</li><li><strong>/schedule</strong> : la commande qui crée une tâche planifiée, exécutée dans le cloud.</li><li><strong>Auto et Manual</strong> : les deux réglages d'autonomie, Auto par défaut sauf sur Enterprise.</li></ul><p>La même annonce a lancé Claude Docs et Claude Slides en bêta, et intégré Claude Design aux conversations : voir le guide <a href=\"/ressources/guides/claude-design\">Claude Design</a>.</p>",
-      "html_en": "<h2>What is rolled out, and what is not</h2><p>Anthropic's product page puts it briefly: \"Claude Cowork is now just Claude\". The reality is more gradual:</p><ul><li><strong>Pro, Max and Ultra</strong>: the merge is rolling out on web, desktop and mobile, \"over the coming weeks\" per the 16 September announcement.</li><li><strong>The free plan</strong>: announced \"soon\", with no date.</li><li><strong>Team and Enterprise</strong>: on Enterprise, the merge has been generally available since 23 October 2026, where the \"Chat and Cowork unified\" option is turned on. On Team, that option turned on by default on 1 December 2026, unless an owner kept it off, and the separate experience will be retired on 1 February 2027, according to <a href=\"https://support.claude.com/en/articles/18342806\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's help for the Team plan</a>. It is also the prerequisite for the new version of projects, which has been turning on by default for Team since 17 December: see <a href=\"/ressources/guides/claude-ia\">what the owner should set</a>.</li><li><strong>The Cowork name</strong>: it remains in the official help center, in article titles and in admin settings (Organization settings &gt; Cowork).</li></ul><p>Some press articles talk about \"the end of Cowork\". The primary source talks about a merge. So do not drop Cowork from your internal rules: rename it if you like, but keep the scope.</p><h2>The new vocabulary</h2><ul><li><strong>A task</strong>: what used to be a Cowork session. <a href=\"/blog/creer-agent-ia-claude\">Claude plans, works in your files and connected tools</a>, then hands back a deliverable.</li><li><strong>Recents</strong>: the single list holding conversations and tasks.</li><li><strong>Trusted folders</strong>: the folders on your computer that Claude Desktop may read and write.</li><li><strong>/schedule</strong>: the command that creates a scheduled task, run in the cloud.</li><li><strong>Auto and Manual</strong>: the two autonomy settings, Auto by default except on Enterprise.</li></ul><p>The same announcement launched Claude Docs and Claude Slides in beta and built Claude Design into conversations: see our <a href=\"/ressources/guides/claude-design\">Claude Design</a> guide.</p>"
+      "html_fr": "<h2 id=\"prix\">Combien coûte Claude Cowork ?</h2>\n<p>Rien de plus que l'abonnement. Il est compris dans Pro, Max, Ultra, Team et Enterprise, et absent de l'offre gratuite. Pour une équipe, un siège Team Standard coûte 21,60 € TTC par mois payé à l'année, prix affiché en France au 25 décembre 2026.</p>\n<p>Ce qui s'épuise, c'est le quota. Une tâche ouvre des fichiers, lance des calculs et produit un document : elle consomme plus qu'une question, sur la même limite que vos conversations. Au bout d'un mois, regardez qui bute dessus et donnez-lui seul un siège Premium. Toutes les offres sont comparées dans les <a href=\"/ressources/guides/claude-fonctionnalites-pme\">prix de Claude</a>.</p>\n<h2 id=\"windows\">Claude Cowork sous Windows : que faut-il installer ?</h2>\n<p>Dans un navigateur, rien. Pour qu'il lise un dossier de l'ordinateur, il faut l'application Claude, Windows 10 ou plus récent, et un administrateur le jour de l'installation. Sans ses droits, Claude s'installe quand même, mais Cowork n'est pas disponible sur le poste.</p>\n<ol>\n<li>Téléchargez Claude sur claude.com/download et lancez l'installateur.</li>\n<li>Acceptez la demande d'administrateur de Windows. Si vous la refusez, seule la version sans Cowork vous est proposée.</li>\n<li>Si l'application réclame « Virtual Machine Platform », la fonction de Windows qui isole le travail de Claude, ouvrez PowerShell en administrateur et tapez : <code>Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform -All -NoRestart</code></li>\n<li>Choisissez Redémarrer. Arrêter puis rallumer peut laisser cette fonction éteinte.</li>\n<li>Connectez-vous avec un compte payant, puis donnez accès à un seul dossier.</li>\n</ol>\n<p>Si Cowork refuse encore de démarrer, le message affiché dit quoi faire (<a href=\"https://support.claude.com/fr/articles/12622703\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic pour Windows</a>).</p>\n<table><thead><tr><th>Ce que Windows affiche</th><th>Ce qu'il faut faire</th></tr></thead><tbody>\n<tr><td>« L'accès administrateur est requis », ou l'erreur 0x80073D28</td><td>Relancer l'installateur avec un compte administrateur</td></tr>\n<tr><td>L'erreur 0x80073CF6</td><td>Redémarrer, puis relancer l'installateur en administrateur. La réparation efface les réglages et les fichiers gardés seulement dans Cowork</td></tr>\n<tr><td>« Services HCS manquants : HNS, vmcompute, vfpext »</td><td>Réactiver Virtual Machine Platform avec la commande de l'étape 3, puis Redémarrer</td></tr>\n<tr><td>Une erreur de virtualisation, avec VMware ou VirtualBox sur le poste</td><td>Dans une invite administrateur, taper <code>bcdedit /set hypervisorlaunchtype auto</code>, puis redémarrer</td></tr>\n<tr><td>Un bureau virtuel (VDI) sans virtualisation imbriquée</td><td>Rien à faire : Cowork n'y fonctionne pas</td></tr>\n</tbody></table>\n<p>Toujours bloqué ? Dans l'application, ouvrez Aide, Dépannage, Afficher les journaux : le fichier <code>supported-features-info.json</code> nomme la vérification qui échoue.</p>\n<p>Pour équiper tout un parc, Anthropic fournit un paquet MSIX, à autoriser si AppLocker filtre vos applications. Deux <a href=\"https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop\" rel=\"noopener noreferrer\" target=\"_blank\">règles Windows</a> servent aussitôt : <code>allowedWorkspaceFolders</code> limite les dossiers que Cowork peut ouvrir, <code>disableAutoUpdates</code> rend les mises à jour à votre outil de gestion.</p>\n<p>Méfiez-vous des tutoriels d'avant l'automne. Depuis le 6 octobre 2026, les nouvelles tâches de Pro, Max et Ultra tournent <a href=\"https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile\" rel=\"noopener noreferrer\" target=\"_blank\">dans le cloud, sans autre choix</a>. La machine virtuelle du poste ne sert plus qu'aux tâches locales : les plus anciennes, celles d'Enterprise par défaut, et celles de Team si le cloud est coupé.</p>\n<h2 id=\"mac\">Et sur Mac ?</h2>\n<p>C'est plus court. Il faut macOS 13 (Ventura) ou plus récent : téléchargez l'application, lancez-la depuis Applications, connectez-vous, donnez accès à un dossier.</p>\n<p>Une fonction reste propre au Mac, à partir de macOS 15 : quand Claude se sert de vos logiciels, il le fait en arrière-plan et vous laisse l'écran. Sous Windows, Anthropic ne décrit pas ce mode. L'installation pas à pas, Linux compris, est dans le guide <a href=\"/ressources/guides/claude-desktop\">Claude Desktop</a>.</p>",
+      "html_en": "<h2 id=\"prix\">Combien coûte Claude Cowork ?</h2>\n<p>Rien de plus que l'abonnement. Il est compris dans Pro, Max, Ultra, Team et Enterprise, et absent de l'offre gratuite. Pour une équipe, un siège Team Standard coûte 21,60 € TTC par mois payé à l'année, prix affiché en France au 25 décembre 2026.</p>\n<p>Ce qui s'épuise, c'est le quota. Une tâche ouvre des fichiers, lance des calculs et produit un document : elle consomme plus qu'une question, sur la même limite que vos conversations. Au bout d'un mois, regardez qui bute dessus et donnez-lui seul un siège Premium. Toutes les offres sont comparées dans les <a href=\"/ressources/guides/claude-fonctionnalites-pme\">prix de Claude</a>.</p>\n<h2 id=\"windows\">Claude Cowork sous Windows : que faut-il installer ?</h2>\n<p>Dans un navigateur, rien. Pour qu'il lise un dossier de l'ordinateur, il faut l'application Claude, Windows 10 ou plus récent, et un administrateur le jour de l'installation. Sans ses droits, Claude s'installe quand même, mais Cowork n'est pas disponible sur le poste.</p>\n<ol>\n<li>Téléchargez Claude sur claude.com/download et lancez l'installateur.</li>\n<li>Acceptez la demande d'administrateur de Windows. Si vous la refusez, seule la version sans Cowork vous est proposée.</li>\n<li>Si l'application réclame « Virtual Machine Platform », la fonction de Windows qui isole le travail de Claude, ouvrez PowerShell en administrateur et tapez : <code>Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform -All -NoRestart</code></li>\n<li>Choisissez Redémarrer. Arrêter puis rallumer peut laisser cette fonction éteinte.</li>\n<li>Connectez-vous avec un compte payant, puis donnez accès à un seul dossier.</li>\n</ol>\n<p>Si Cowork refuse encore de démarrer, le message affiché dit quoi faire (<a href=\"https://support.claude.com/fr/articles/12622703\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic pour Windows</a>).</p>\n<table><thead><tr><th>Ce que Windows affiche</th><th>Ce qu'il faut faire</th></tr></thead><tbody>\n<tr><td>« L'accès administrateur est requis », ou l'erreur 0x80073D28</td><td>Relancer l'installateur avec un compte administrateur</td></tr>\n<tr><td>L'erreur 0x80073CF6</td><td>Redémarrer, puis relancer l'installateur en administrateur. La réparation efface les réglages et les fichiers gardés seulement dans Cowork</td></tr>\n<tr><td>« Services HCS manquants : HNS, vmcompute, vfpext »</td><td>Réactiver Virtual Machine Platform avec la commande de l'étape 3, puis Redémarrer</td></tr>\n<tr><td>Une erreur de virtualisation, avec VMware ou VirtualBox sur le poste</td><td>Dans une invite administrateur, taper <code>bcdedit /set hypervisorlaunchtype auto</code>, puis redémarrer</td></tr>\n<tr><td>Un bureau virtuel (VDI) sans virtualisation imbriquée</td><td>Rien à faire : Cowork n'y fonctionne pas</td></tr>\n</tbody></table>\n<p>Toujours bloqué ? Dans l'application, ouvrez Aide, Dépannage, Afficher les journaux : le fichier <code>supported-features-info.json</code> nomme la vérification qui échoue.</p>\n<p>Pour équiper tout un parc, Anthropic fournit un paquet MSIX, à autoriser si AppLocker filtre vos applications. Deux <a href=\"https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop\" rel=\"noopener noreferrer\" target=\"_blank\">règles Windows</a> servent aussitôt : <code>allowedWorkspaceFolders</code> limite les dossiers que Cowork peut ouvrir, <code>disableAutoUpdates</code> rend les mises à jour à votre outil de gestion.</p>\n<p>Méfiez-vous des tutoriels d'avant l'automne. Depuis le 6 octobre 2026, les nouvelles tâches de Pro, Max et Ultra tournent <a href=\"https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile\" rel=\"noopener noreferrer\" target=\"_blank\">dans le cloud, sans autre choix</a>. La machine virtuelle du poste ne sert plus qu'aux tâches locales : les plus anciennes, celles d'Enterprise par défaut, et celles de Team si le cloud est coupé.</p>\n<h2 id=\"mac\">Et sur Mac ?</h2>\n<p>C'est plus court. Il faut macOS 13 (Ventura) ou plus récent : téléchargez l'application, lancez-la depuis Applications, connectez-vous, donnez accès à un dossier.</p>\n<p>Une fonction reste propre au Mac, à partir de macOS 15 : quand Claude se sert de vos logiciels, il le fait en arrière-plan et vous laisse l'écran. Sous Windows, Anthropic ne décrit pas ce mode. L'installation pas à pas, Linux compris, est dans le guide <a href=\"/ressources/guides/claude-desktop\">Claude Desktop</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/claude-cowork-commode-tiroirs-paper.webp",
-          "alt_fr": "Une commode géante aux tiroirs ouverts ; trois silhouettes, dont une sur une échelle, cherchent dedans",
-          "alt_en": "A giant chest of drawers with open drawers; three figures, one on a ladder, look inside",
-          "side": "left"
-        }
-      ],
-      "html_fr": "<h2>Où retrouver chaque fonction de Cowork</h2><p>Fonction par fonction, d'après l'aide d'Anthropic, avec un conseil d'usage en PME :</p><ul><li>Confier une tâche. Écrivez-la dans n'importe quelle conversation : « <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">prépare le rapport hebdo à partir des trois exports du dossier Ventes</a> ». Claude décide qu'il s'agit d'une tâche. Conseil : décrivez le résultat attendu et le format, pas les étapes.</li><li>Travailler sur vos fichiers. Dans Claude Desktop, ouvrez un seul dossier de confiance par usage, dédié et rangé. Claude ne lit et n'écrit que dans les dossiers que vous déclarez.</li><li>Répéter une tâche. /schedule ou le menu « + » : la tâche tourne dans le cloud à la cadence choisie, même ordinateur éteint. Utile pour un point hebdomadaire ; à éviter pour un traitement qui doit tourner à l'identique des milliers de fois, où <a href=\"/services/systemes-operationnels-ia\">une automatisation</a> est plus sûre.</li><li>Garder le contexte. Les projets sont accessibles depuis chaque conversation : consignes, documents de référence, ton. La mémoire, étendue à la conversation et à Cowork depuis le 25 août 2026, complète sans remplacer.</li><li>Régler l'autonomie. En Auto, le réglage par défaut sur Pro, Max, Ultra et Team, Claude enchaîne les étapes sans demander, avec des contrôles de sécurité automatiques. En Manual, par défaut sur Enterprise, il demande avant d'agir. Je recommande de passer en Manual tant que l'équipe n'a pas vu plusieurs tâches se dérouler correctement.</li><li>Se spécialiser. Les plugins regroupent skills, connecteurs et sous-agents pour un métier ; ils fonctionnent dans Cowork. Exemple : Claude for Small Business, annoncé le 13 mai 2026, est un plugin Cowork de workflows pour petites entreprises (clôture du mois, relance des impayés), branché sur QuickBooks, HubSpot ou PayPal ; voir le guide <a href=\"/ressources/guides/claude-for-small-business\">Claude for Small Business</a>. Voir aussi <a href=\"/ressources/guides/claude-skills\">les skills Claude</a> et <a href=\"/ressources/guides/claude-plugins-entreprise\">les plugins en entreprise</a>.</li></ul><p>Le tableau complet des produits Claude, Cowork compris, est dans le guide des <a href=\"/ressources/guides/claude-fonctionnalites-pme\">fonctionnalités de Claude pour une PME</a>.</p><h2>Claude Cowork sur Windows</h2><p>Claude Cowork fonctionne sur Windows comme sur macOS : il est sorti de la preview sur les deux systèmes le 9 avril 2026, pour toutes les offres payantes. Il faut la dernière version de Claude pour Windows, à télécharger ou à mettre à jour sur claude.com/download. Une nuance : Anthropic ne décrit l'utilisation de l'ordinateur en fenêtres d'arrière-plan que pour macOS 15 ou plus. Prérequis, installation et limites propres à Windows : voir <a href=\"/blog/claude-cowork-windows\">Claude Cowork sur Windows</a>.</p>",
-      "html_en": "<h2>Where to find each Cowork feature</h2><p>Feature by feature, per Anthropic's help center, with SMB usage advice:</p><ul><li><strong>Handing over a task.</strong> Write it in any conversation: \"prepare the weekly report from the three exports in the Sales folder\". Claude decides it is a task. Tip: describe the expected outcome and format, not the steps.</li><li><strong>Working on your files.</strong> In Claude Desktop, open one trusted folder per use, dedicated and tidy. Claude only reads and writes in folders you declare.</li><li><strong>Repeating a task.</strong> /schedule or the \"+\" menu: the task runs in the cloud at the chosen cadence, even with your computer off. Useful for a weekly update; <a href=\"/services/systemes-operationnels-ia\">avoid it for processing that must run identically thousands of times</a>.</li><li><strong>Keeping context.</strong> Projects are available from every conversation: instructions, reference documents, tone. Memory, extended to chat and Cowork since 25 August 2026, complements them without replacing them.</li><li><strong>Setting autonomy.</strong> In Auto, the default on Pro, Max, Ultra and Team, Claude chains steps without asking, with automated safety checks. In Manual, the default on Enterprise, it asks before acting. I recommend switching to Manual until the team has seen several tasks go right.</li><li><strong>Specialising.</strong> Plugins bundle skills, connectors and sub-agents for a role; they work in Cowork. Example: Claude for Small Business, announced on 13 May 2026, is a Cowork plugin of workflows for small businesses (month-end close, invoice chasing), wired to QuickBooks, HubSpot or PayPal; see our <a href=\"/ressources/guides/claude-for-small-business\">Claude for Small Business</a> guide. See also <a href=\"/ressources/guides/claude-skills\">Claude skills</a> and <a href=\"/ressources/guides/claude-plugins-entreprise\">business plugins</a>.</li></ul><p>The full map of Claude products, Cowork included, is in our guide to <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude features for an SMB</a>.</p><h2>Claude Cowork on Windows</h2><p>Claude Cowork works on Windows as on macOS: it left preview on both systems on 9 April 2026, for all paid plans. You need the latest version of Claude for Windows, to download or update at claude.com/download. One nuance: computer use in background windows is only described by Anthropic for macOS 15 or later. Windows prerequisites, installation and limits: see <a href=\"/blog/claude-cowork-windows\">Claude Cowork on Windows</a>.</p>"
-    },
-    {
-      "type": "editorial-timeline",
-      "background": "paper",
-      "eyebrow_fr": "§ Historique",
-      "eyebrow_en": "§ History",
-      "title_fr": "Claude Cowork en six étapes, de janvier à septembre 2026",
-      "title_en": "Claude Cowork in six steps, January to September 2026",
-      "orientation": "vertical",
-      "events": [
-        {
-          "title_fr": "Lancement en research preview",
-          "title_en": "Launch as a research preview",
-          "meta_fr": "Janvier 2026",
-          "meta_en": "January 2026",
-          "body_fr": "Un agent de l'application de bureau qui travaille dans des dossiers locaux. Annonce sur le blog d'Anthropic, reprise par la presse.",
-          "body_en": "A desktop app agent working in local folders. Announced on Anthropic's blog, covered by the press."
-        },
-        {
-          "title_fr": "Arrivée des plugins",
-          "title_en": "Plugins arrive",
-          "meta_fr": "30 janvier 2026",
-          "meta_en": "30 January 2026",
-          "body_fr": "Des paquets de skills, connecteurs et sous-agents par métier. Anthropic publie en open source les 11 plugins qu'utilisent ses propres équipes.",
-          "body_en": "Bundles of skills, connectors and sub-agents per role. Anthropic open-sources the 11 plugins its own teams use."
-        },
-        {
-          "title_fr": "Disponibilité générale",
-          "title_en": "General availability",
-          "meta_fr": "9 avril 2026",
-          "meta_en": "9 April 2026",
-          "body_fr": "Cowork sort de la preview sur macOS et Windows, pour toutes les offres payantes.",
-          "body_en": "Cowork leaves preview on macOS and Windows, for all paid plans."
-        },
-        {
-          "title_fr": "Web et mobile",
-          "title_en": "Web and mobile",
-          "meta_fr": "7 juillet 2026",
-          "meta_en": "7 July 2026",
-          "body_fr": "Cowork s'ouvre au navigateur et aux applications mobiles, d'après les notes de version.",
-          "body_en": "Cowork opens up to the browser and mobile apps, per the release notes."
-        },
-        {
-          "title_fr": "Mémoire partagée",
-          "title_en": "Shared memory",
-          "meta_fr": "25 août 2026",
-          "meta_en": "25 August 2026",
-          "body_fr": "La mémoire s'étend à la conversation et à Cowork, avec des thèmes modifiables.",
-          "body_en": "Memory extends to chat and Cowork, with editable topics."
-        },
-        {
-          "title_fr": "Fusion en un seul Claude",
-          "title_en": "Merged into one Claude",
-          "meta_fr": "16 septembre 2026",
-          "meta_en": "16 September 2026",
-          "body_fr": "Cowork et la conversation ne font plus qu'un, d'abord sur Pro, Max et Ultra. Claude Docs et Claude Slides arrivent en bêta.",
-          "body_en": "Cowork and chat become one, first on Pro, Max and Ultra. Claude Docs and Claude Slides arrive in beta.",
-          "variant": "highlight"
-        }
-      ]
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Prix",
-      "kicker_en": "§ Price",
-      "heading_fr": "Claude Cowork prix : inclus dans les offres payantes",
-      "heading_en": "Claude Cowork price: included in paid plans",
-      "caption_fr": "Source : claude.com/pricing et centre d'aide Claude. Prix publics en dollars américains, hors TVA et hors taux de change : le montant facturé en euros peut différer. Sur Team et Enterprise, le quota par siège est partagé entre conversation, Cowork et Claude Code, sur une fenêtre glissante de 5 heures et une limite hebdomadaire.",
-      "caption_en": "Source: claude.com/pricing and Claude Help Center. Public prices in US dollars, excluding VAT and exchange rates: the amount billed in euros may differ. On Team and Enterprise, the per-seat quota is shared between chat, Cowork and Claude Code, over a rolling 5-hour window and a weekly limit.",
-      "columns_fr": [
-        "Offre",
-        "Prix affiché",
-        "Tâches (ex-Cowork)",
-        "Usage"
-      ],
-      "columns_en": [
-        "Plan",
-        "Listed price",
-        "Tasks (ex-Cowork)",
-        "Usage"
-      ],
-      "rows_fr": [
-        [
-          "Free",
-          "0 $",
-          "Fusion annoncée « bientôt »",
-          "Pour essayer"
-        ],
-        [
-          "Pro",
-          "20 $ par mois, 17 $ par mois en annuel (200 $ par an)",
-          "Incluses, fusion en cours",
-          "Référence"
-        ],
-        [
-          "Max",
-          "100 $ par mois",
-          "Incluses, fusion en cours",
-          "5 fois l'usage de Pro"
-        ],
-        [
-          "Ultra",
-          "200 $ par mois",
-          "Incluses, fusion en cours",
-          "10 fois l'usage hebdomadaire de Pro, sans limite de 5 heures pour les comptes vérifiés"
-        ],
-        [
-          "Team Standard",
-          "25 $ par siège et par mois, 20 $ en annuel, de 2 à 150 sièges",
-          "Incluses, fusion active d'office depuis le 1er décembre 2026",
-          "1,25 fois Pro par session"
-        ],
-        [
-          "Team Premium",
-          "125 $ par siège et par mois, 100 $ en annuel",
-          "Incluses, fusion active d'office depuis le 1er décembre 2026",
-          "6,25 fois Pro par session"
-        ],
-        [
-          "Enterprise",
-          "20 $ par siège et par mois en annuel, plus l'usage au tarif de l'API",
-          "Incluses, fusion disponible là où l'option est activée",
-          "Selon la consommation"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Free",
-          "$0",
-          "Merge announced \"soon\"",
-          "For trying"
-        ],
-        [
-          "Pro",
-          "$20 a month, $17 a month billed annually ($200 a year)",
-          "Included, merge under way",
-          "Baseline"
-        ],
-        [
-          "Max",
-          "$100 a month",
-          "Included, merge under way",
-          "5 times Pro usage"
-        ],
-        [
-          "Ultra",
-          "$200 a month",
-          "Included, merge under way",
-          "10 times Pro's weekly usage, no 5-hour limit for verified accounts"
-        ],
-        [
-          "Team Standard",
-          "$25 per seat per month, $20 billed annually, 2 to 150 seats",
-          "Included, merge on by default since 1 December 2026",
-          "1.25 times Pro per session"
-        ],
-        [
-          "Team Premium",
-          "$125 per seat per month, $100 billed annually",
-          "Included, merge on by default since 1 December 2026",
-          "6.25 times Pro per session"
-        ],
-        [
-          "Enterprise",
-          "$20 per seat per month billed annually, plus usage at API rates",
-          "Included, merge available where the option is turned on",
-          "Pay for what you use"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "html_fr": "<h2>Ce que coûte l'usage</h2><p>Une tâche confiée à Claude consomme plus de quota qu'une question : elle lit des fichiers, appelle des outils, produit un livrable. C'est l'usage, pas le nombre de tâches, qui fait la facture.</p><p><strong>Exemple illustratif.</strong> Une équipe de 10 personnes en Team Standard paie 200 dollars par mois en annuel (10 sièges à 20 dollars), ou 250 dollars en mensuel, hors taxes. Si deux personnes confient de longues tâches chaque jour, passer ces deux sièges en Premium porte la facture à 360 dollars par mois, toujours en annuel, (8 sièges à 20 dollars, 2 à 100 dollars). Au-delà du quota, Team et Enterprise peuvent activer des crédits d'usage, avec des plafonds par organisation, par groupe ou par membre.</p><p>Mon conseil : sièges Standard pour tout le monde, lecture de l'usage au bout d'un mois, Premium seulement pour ceux qui butent sur la limite.</p><h2>Les limites à connaître avant de confier une tâche</h2><ul><li>Claude modifie les fichiers de vos dossiers de confiance et agit dans les outils connectés. D'où l'intérêt de garder le réglage Manual au départ.</li><li>Les connecteurs ne sont pas tous audités. Anthropic examine les connecteurs de son annuaire, mais n'audite pas la sécurité des serveurs MCP. Branchez des outils connus, un par un. Le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a> détaille les précautions.</li><li>Les données partent aux États-Unis par défaut. Les apps Claude stockent les données aux États-Unis. D'après la page de conformité régionale d'Anthropic, la résidence en Europe passe par d'autres canaux : AWS Bedrock, Google Vertex et, bientôt, Microsoft Foundry.</li><li>L'historique local échappe aux administrateurs. Voir la section administration ci-dessous.</li></ul>",
-      "html_en": "<h2>What usage costs</h2><p>A task handed to Claude uses more quota than a question: it reads files, calls tools, produces a deliverable. Usage, not the number of tasks, drives the bill.</p><p><strong>Illustrative example.</strong> A team of 10 on Team Standard pays 200 dollars a month billed annually (10 seats at 20 dollars), or 250 dollars billed monthly, excluding tax. If two people hand over long tasks daily, moving those two seats to Premium brings the bill to 360 dollars a month, still billed annually, (8 seats at 20 dollars, 2 at 100). Beyond the quota, Team and Enterprise can turn on usage credits, with caps per organisation, group or member.</p><p>My advice: Standard seats for everyone, read usage after a month, Premium only for those who hit the limit.</p><h2>Limits to know before handing over a task</h2><ul><li><strong>Claude changes the files in your trusted folders</strong> and acts in connected tools. Hence the point of keeping Manual at the start.</li><li><strong>Not every connector is audited.</strong> Anthropic reviews the connectors in its directory but does not audit the security of MCP servers. Connect known tools, one at a time. Our <a href=\"/ressources/guides/mcp-claude\">MCP guide</a> covers the precautions.</li><li><strong>Data goes to the United States by default.</strong> Claude apps store data in the US. According to Anthropic's regional compliance page, EU residency goes through other channels: AWS Bedrock, Google Vertex and, soon, Microsoft Foundry.</li><li><strong>Local history is out of admins' reach.</strong> See the admin section below.</li></ul>"
+      "html_fr": "<h2 id=\"cowork-ou-claude-code\">Cowork ou Claude Code : lequel ouvrir ?</h2>\n<p>Cowork pour le bureau, Claude Code pour le code. Les deux partagent le même abonnement et le même quota, et vivent dans la même application. La question est de savoir qui, dans l'équipe, ouvre lequel.</p>\n<table><thead><tr><th></th><th>Cowork, dans Claude</th><th>Claude Code</th></tr></thead><tbody>\n<tr><td>Pour qui</td><td>Ceux qui font des rapports, des tableaux, des dossiers</td><td>Ceux qui écrivent ou entretiennent un logiciel</td></tr>\n<tr><td>Ce qu'il rend</td><td>Un document, un tableur, une présentation, un dossier rangé</td><td>Du code modifié, testé, prêt à relire</td></tr>\n<tr><td>Où il s'ouvre</td><td>Navigateur, application de bureau, téléphone, panneau de Chrome</td><td>Terminal, VS Code, JetBrains, onglet Code de l'application, navigateur</td></tr>\n<tr><td>Où il s'exécute</td><td>Dans le cloud d'Anthropic, par défaut</td><td>Sur votre ordinateur, ou dans le cloud si vous le choisissez</td></tr>\n<tr><td>Qui relit</td><td>La personne qui connaît le dossier</td><td>Quelqu'un qui sait lire une modification de code</td></tr>\n</tbody></table>\n<p>Exemple imaginé : une entreprise de quinze personnes qui tient elle-même son site. Le développeur confie à Claude Code la correction d'un formulaire. Sa collègue de l'administration confie à Cowork le rapport du lundi. Un seul abonnement Team, deux relectures.</p>\n<p>Si personne chez vous ne touche au code, oubliez Claude Code. Sinon, lisez ce qu'il coûte et les droits à lui poser dans <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>.</p>\n<h2 id=\"usages\">Trois usages en PME, et ce que vous relisez</h2>\n<h3>Le rapport du lundi</h3>\n<p>Trois exports dans un dossier : ventes, devis, heures. Claude rend un tableau et une page de synthèse. Vous contrôlez les totaux et les écarts qui surprennent. Une fois la consigne au point, <code>/schedule</code> la rejoue chaque semaine, ordinateur éteint, si les données viennent d'une application connectée.</p>\n<h3>Comparer cinq devis de fournisseurs</h3>\n<p>Claude lit les PDF et remplit un tableau : prix, délai, garantie, ce qui manque. Demandez la page d'où vient chaque chiffre. Vous vérifiez les lignes qui font la différence, puis vous choisissez.</p>\n<h3>Ranger un dossier partagé devenu illisible</h3>\n<p>Demandez d'abord un plan de classement, sans rien déplacer. Vous le corrigez, puis Claude renomme et range la copie. L'original ne bouge pas tant que vous n'avez pas parcouru le résultat.</p>",
+      "html_en": "<h2 id=\"cowork-ou-claude-code\">Cowork ou Claude Code : lequel ouvrir ?</h2>\n<p>Cowork pour le bureau, Claude Code pour le code. Les deux partagent le même abonnement et le même quota, et vivent dans la même application. La question est de savoir qui, dans l'équipe, ouvre lequel.</p>\n<table><thead><tr><th></th><th>Cowork, dans Claude</th><th>Claude Code</th></tr></thead><tbody>\n<tr><td>Pour qui</td><td>Ceux qui font des rapports, des tableaux, des dossiers</td><td>Ceux qui écrivent ou entretiennent un logiciel</td></tr>\n<tr><td>Ce qu'il rend</td><td>Un document, un tableur, une présentation, un dossier rangé</td><td>Du code modifié, testé, prêt à relire</td></tr>\n<tr><td>Où il s'ouvre</td><td>Navigateur, application de bureau, téléphone, panneau de Chrome</td><td>Terminal, VS Code, JetBrains, onglet Code de l'application, navigateur</td></tr>\n<tr><td>Où il s'exécute</td><td>Dans le cloud d'Anthropic, par défaut</td><td>Sur votre ordinateur, ou dans le cloud si vous le choisissez</td></tr>\n<tr><td>Qui relit</td><td>La personne qui connaît le dossier</td><td>Quelqu'un qui sait lire une modification de code</td></tr>\n</tbody></table>\n<p>Exemple imaginé : une entreprise de quinze personnes qui tient elle-même son site. Le développeur confie à Claude Code la correction d'un formulaire. Sa collègue de l'administration confie à Cowork le rapport du lundi. Un seul abonnement Team, deux relectures.</p>\n<p>Si personne chez vous ne touche au code, oubliez Claude Code. Sinon, lisez ce qu'il coûte et les droits à lui poser dans <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>.</p>\n<h2 id=\"usages\">Trois usages en PME, et ce que vous relisez</h2>\n<h3>Le rapport du lundi</h3>\n<p>Trois exports dans un dossier : ventes, devis, heures. Claude rend un tableau et une page de synthèse. Vous contrôlez les totaux et les écarts qui surprennent. Une fois la consigne au point, <code>/schedule</code> la rejoue chaque semaine, ordinateur éteint, si les données viennent d'une application connectée.</p>\n<h3>Comparer cinq devis de fournisseurs</h3>\n<p>Claude lit les PDF et remplit un tableau : prix, délai, garantie, ce qui manque. Demandez la page d'où vient chaque chiffre. Vous vérifiez les lignes qui font la différence, puis vous choisissez.</p>\n<h3>Ranger un dossier partagé devenu illisible</h3>\n<p>Demandez d'abord un plan de classement, sans rien déplacer. Vous le corrigez, puis Claude renomme et range la copie. L'original ne bouge pas tant que vous n'avez pas parcouru le résultat.</p>"
     },
     {
       "type": "tech-when-dual",
-      "background": "paper-2",
-      "kicker_fr": "§ Recommandations Waimia",
-      "kicker_en": "§ Waimia recommendations",
-      "title_fr": "Quelles tâches confier à Claude en PME, et lesquelles garder",
-      "title_en": "Which tasks to hand to Claude in an SMB, and which to keep",
-      "aside_fr": "Ces recommandations sont celles de Waimia, pas celles d'Anthropic. Elles valent avant comme après la fusion.",
-      "aside_en": "These recommendations are Waimia's, not Anthropic's. They hold before and after the merge.",
-      "use_title_fr": "À confier à Claude",
-      "use_title_en": "Hand over to Claude",
+      "background": "paper",
+      "anchor": "interdits",
+      "kicker_fr": "§ Mes règles",
+      "kicker_en": "§ Mes règles",
+      "title_fr": "Que lui confier, et que lui interdire ?",
+      "title_en": "Que lui confier, et que lui interdire ?",
+      "aside_fr": "Ces règles sont les miennes. Anthropic conseille aussi un dossier de travail à part, des sauvegardes, et de laisser dehors les documents financiers.",
+      "aside_en": "Ces règles sont les miennes. Anthropic conseille aussi un dossier de travail à part, des sauvegardes, et de laisser dehors les documents financiers.",
+      "use_title_fr": "À confier, puis à relire",
+      "use_title_en": "À confier, puis à relire",
       "use_items_fr": [
-        "Le rapport hebdomadaire assemblé à la main à partir de plusieurs exports",
-        "La première lecture d'un lot de documents : contrats, réponses à un appel d'offres, factures fournisseurs",
-        "La synthèse de comptes rendus de réunion en actions à suivre",
-        "Le rangement et le renommage d'un dossier partagé devenu illisible",
-        "Un point planifié chaque lundi, relu par une personne avant diffusion"
+        "Un rapport monté à la main à partir de plusieurs fichiers",
+        "La première lecture d'un lot de contrats, de réponses ou de factures",
+        "Des comptes rendus à transformer en liste d'actions",
+        "Un dossier à renommer et à classer, sur une copie"
       ],
       "use_items_en": [
-        "The weekly report assembled by hand from several exports",
-        "The first pass over a batch of documents: contracts, tender responses, supplier invoices",
-        "Turning meeting notes into action items",
-        "Tidying and renaming a shared folder that has become unreadable",
-        "A scheduled Monday update, reviewed by a person before it goes out"
+        "Un rapport monté à la main à partir de plusieurs fichiers",
+        "La première lecture d'un lot de contrats, de réponses ou de factures",
+        "Des comptes rendus à transformer en liste d'actions",
+        "Un dossier à renommer et à classer, sur une copie"
       ],
-      "avoid_title_fr": "À ne pas confier sans cadre",
-      "avoid_title_en": "Do not hand over without a frame",
+      "avoid_title_fr": "À lui interdire",
+      "avoid_title_en": "À lui interdire",
       "avoid_items_fr": [
-        "Tout paiement : vous le faites vous-même. Un message envoyé en votre nom ou une suppression : votre accord à chaque fois",
-        "Les données de santé, de paie ou disciplinaires, tant qu'une règle interne n'a pas été écrite",
-        "Une tâche qui doit tourner à l'identique des milliers de fois : c'est le rôle d'un workflow n8n ou Make",
-        "Une décision qui engage l'entreprise : Claude prépare, une personne décide"
+        "Tout paiement, tout virement, tout bon de commande",
+        "Un envoi en votre nom que personne n'a relu",
+        "La paie, la santé, les dossiers disciplinaires",
+        "Le seul exemplaire d'un fichier, sans sauvegarde",
+        "Un traitement identique des milliers de fois : une automatisation est plus sûre"
       ],
       "avoid_items_en": [
-        "Any payment: you make it yourself. A message sent as you or a deletion: your approval every time",
-        "Health, payroll or disciplinary data, until an internal rule has been written",
-        "A task that must run identically thousands of times: that is the job of an n8n or Make workflow",
-        "A decision that binds the company: Claude prepares, a person decides"
+        "Tout paiement, tout virement, tout bon de commande",
+        "Un envoi en votre nom que personne n'a relu",
+        "La paie, la santé, les dossiers disciplinaires",
+        "Le seul exemplaire d'un fichier, sans sauvegarde",
+        "Un traitement identique des milliers de fois : une automatisation est plus sûre"
       ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/claude-cowork-tableau-cles-paper.webp",
-          "alt_fr": "Un tableau mural garni de clés ; une silhouette en costume lève une seule grande clé bleue",
-          "alt_en": "A wall key cabinet full of keys; a figure in a suit lifts one single large blue key",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Administration en Team et Enterprise : les réglages à relire maintenant</h2><p>Pour les organisations, Cowork reste un réglage à part entière (Organization settings &gt; Cowork). D'après l'aide d'Anthropic sur Cowork en Team et Enterprise :</p><ul><li>Activation par organisation. Cowork est activé par défaut, sauf pour les organisations HIPAA où il est désactivé par défaut.</li><li>Exécution dans le cloud. L'option « Run Cowork in the cloud » est activée par défaut en Team, désactivée par défaut en Enterprise.</li><li>Contrôles séparés pour le navigateur intégré et pour <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome</a>, pour le mode d'approbation automatique, et pour le « Always allow » des connecteurs, désactivé par défaut.</li><li>Plugins. Marketplaces privées et quatre niveaux de diffusion : installé par défaut, disponible, requis, indisponible.</li></ul><p>Un point de vigilance sur la conformité : l'historique local des sessions Cowork n'est pas soumis à la politique de rétention standard et ne peut être ni géré ni supprimé centralement par les administrateurs. Si votre registre RGPD prévoit une durée de conservation, il faut une consigne écrite côté postes : où sont ces historiques, qui les nettoie, quand. Poser ces réglages et cette consigne avec vous, c'est le travail de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p><p>Pour cadrer le reste (charte d'usage, données interdites, DPA), voir la page <a href=\"/conformite-ia\">conformité IA</a> et le modèle de <a href=\"/ressources/outils/charte-ia-entreprise\">charte IA d'entreprise</a>.</p>",
-      "html_en": "<h2>Admin on Team and Enterprise: the settings to review now</h2><p>For organisations, Cowork remains a setting in its own right (Organization settings &gt; Cowork). According to Anthropic's help article on Cowork for Team and Enterprise:</p><ul><li><strong>Per-organisation activation.</strong> Cowork is on by default, except for HIPAA organisations where it is off by default.</li><li><strong>Cloud execution.</strong> \"Run Cowork in the cloud\" is on by default on Team, off by default on Enterprise.</li><li><strong>Separate controls</strong> for the built-in browser and for <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome</a>, for the automatic approval mode, and for connector \"Always allow\", off by default.</li><li><strong>Plugins.</strong> Private marketplaces and four distribution levels: installed by default, available, required, unavailable.</li></ul><p><strong>Compliance watch-point.</strong> The local history of Cowork sessions is not subject to the standard retention policy and cannot be managed or deleted centrally by admins. If your GDPR record sets a retention period, you need a written rule on the device side: where those histories live, who clears them, when. Setting up these options and this rule with you is the work of our <a href=\"/services/integration-claude\">Claude integration for business</a>.</p><p>To frame the rest (usage policy, off-limits data, DPA), see our <a href=\"/conformite-ia\">AI compliance</a> page and the <a href=\"/ressources/outils/charte-ia-entreprise\">company AI policy</a> template.</p>"
     },
     {
       "type": "lead-capture-band",
@@ -643,155 +336,186 @@
       "body_en": "Get the \"Claude compliance and admin kit for business\" by email, as a PDF. It reviews the settings of a Team organisation: automatic approval, browser, scheduled tasks, computer access, connectors, publishing of modules. It also says what Cowork leaves on computers, and that you cannot delete remotely."
     },
     {
-      "type": "process-steps",
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"permissions\">Auto ou Manuel : quelles permissions lui donner ?</h2>\n<p>Auto est le réglage de départ sur Pro, Max, Ultra et Team ; Enterprise part en Manuel. En Auto, un contrôle automatique examine les actions avant qu'elles ne se fassent, et Anthropic prévient qu'<a href=\"https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork\" rel=\"noopener noreferrer\" target=\"_blank\">il peut en laisser passer de risquées</a>. En Manuel, c'est vous qui dites oui.</p>\n<p>Ne laissez en Auto que les tâches que vous avez vues réussir plusieurs fois. Pour un outil qui envoie ou qui publie, choisissez « Toujours demander » dans les réglages du connecteur : la question revient dans tous les modes.</p>\n<p>Un garde-fou existe d'office. Claude demande avant de supprimer définitivement un fichier dans un dossier que vous avez connecté. Il ne vaut pas quand Claude se sert de vos logiciels à l'écran, ni pour les fichiers qu'une tâche garde pour elle.</p>",
+      "html_en": "<h2 id=\"permissions\">Auto ou Manuel : quelles permissions lui donner ?</h2>\n<p>Auto est le réglage de départ sur Pro, Max, Ultra et Team ; Enterprise part en Manuel. En Auto, un contrôle automatique examine les actions avant qu'elles ne se fassent, et Anthropic prévient qu'<a href=\"https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork\" rel=\"noopener noreferrer\" target=\"_blank\">il peut en laisser passer de risquées</a>. En Manuel, c'est vous qui dites oui.</p>\n<p>Ne laissez en Auto que les tâches que vous avez vues réussir plusieurs fois. Pour un outil qui envoie ou qui publie, choisissez « Toujours demander » dans les réglages du connecteur : la question revient dans tous les modes.</p>\n<p>Un garde-fou existe d'office. Claude demande avant de supprimer définitivement un fichier dans un dossier que vous avez connecté. Il ne vaut pas quand Claude se sert de vos logiciels à l'écran, ni pour les fichiers qu'une tâche garde pour elle.</p>"
+    },
+    {
+      "type": "editorial-table-block",
       "background": "paper",
-      "kicker_fr": "§ Méthode Waimia",
-      "kicker_en": "§ Waimia method",
-      "h2_fr": "Démarrer, ou passer la fusion, en quatre étapes",
-      "h2_en": "Getting started, or through the merge, in four steps",
-      "intro_fr": "Nos recommandations. L'audit de 45 minutes est gratuit ; le sprint de cadrage, facultatif, est à {{prix.sprint}} € HT pour 10 heures ; la réalisation est au prix du devis, dès {{prix.pilote}} € HT.",
-      "intro_en": "Our recommendations. The 45-minute audit is free; the optional scoping sprint is {{prix.sprint.en}} € ex VAT for 10 hours; the build is at the price on the quote, from {{prix.pilote.en}} € ex VAT.",
-      "steps": [
-        {
-          "title_fr": "Choisir une tâche",
-          "title_en": "Pick one task",
-          "body_fr": "Une tâche de bureau répétée chaque semaine, dont le résultat se relit en quelques minutes. Pas un projet de transformation.",
-          "body_en": "A desk task repeated every week, whose result can be reviewed in a few minutes. Not a transformation project."
-        },
-        {
-          "title_fr": "Ouvrir un seul dossier de confiance",
-          "title_en": "Open a single trusted folder",
-          "body_fr": "Un dossier dédié dans Claude Desktop, et rien d'autre. Claude ne lit et n'écrit que dans les dossiers déclarés.",
-          "body_en": "One dedicated folder in Claude Desktop, nothing else. Claude only reads and writes in declared folders."
-        },
-        {
-          "title_fr": "Passer en mode Manual",
-          "title_en": "Switch to Manual mode",
-          "body_fr": "Claude demande avant d'agir tant que l'équipe n'a pas vu plusieurs tâches se dérouler correctement. En Team ou Enterprise, relisez aussi le réglage d'approbation automatique côté administration.",
-          "body_en": "Claude asks before acting until the team has seen several tasks go right. On Team or Enterprise, also review the auto-approval setting on the admin side."
-        },
-        {
-          "title_fr": "Écrire la règle d'usage",
-          "title_en": "Write the usage rule",
-          "body_fr": "Une page : données interdites, qui valide quoi, où sont rangés les livrables, qui nettoie l'historique local. C'est le début de votre charte IA.",
-          "body_en": "One page: off-limits data, who approves what, where deliverables are stored, who clears local history. That is the start of your AI policy."
-        }
+      "anchor": "administration",
+      "kicker_fr": "§ Team et Enterprise",
+      "kicker_en": "§ Team et Enterprise",
+      "heading_fr": "Team et Enterprise : les réglages à vérifier",
+      "heading_en": "Team et Enterprise : les réglages à vérifier",
+      "caption_fr": "Source : aide d'Anthropic sur Cowork pour Team et Enterprise, décembre 2026. Réglages dans Paramètres de l'organisation, rubriques Cowork et Capacités.",
+      "caption_en": "Source : aide d'Anthropic sur Cowork pour Team et Enterprise, décembre 2026. Réglages dans Paramètres de l'organisation, rubriques Cowork et Capacités.",
+      "columns_fr": [
+        "Réglage",
+        "Au départ sur Team",
+        "Au départ sur Enterprise"
+      ],
+      "columns_en": [
+        "Réglage",
+        "Au départ sur Team",
+        "Au départ sur Enterprise"
+      ],
+      "rows_fr": [
+        [
+          "Cowork pour toute l'organisation",
+          "Ouvert",
+          "Ouvert"
+        ],
+        [
+          "Exécution dans le cloud",
+          "Ouverte",
+          "Fermée"
+        ],
+        [
+          "Mode de départ des nouvelles tâches",
+          "Auto",
+          "Manuel"
+        ],
+        [
+          "« Toujours autoriser » pour les outils qui écrivent",
+          "Fermé",
+          "Fermé"
+        ],
+        [
+          "Navigateur intégré à l'application",
+          "Ouvert",
+          "Ouvert"
+        ],
+        [
+          "Utilisation des logiciels à l'écran (bêta)",
+          "Fermée tant qu'un propriétaire ne l'ouvre pas",
+          "Fermée tant qu'un propriétaire ne l'ouvre pas"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Cowork pour toute l'organisation",
+          "Ouvert",
+          "Ouvert"
+        ],
+        [
+          "Exécution dans le cloud",
+          "Ouverte",
+          "Fermée"
+        ],
+        [
+          "Mode de départ des nouvelles tâches",
+          "Auto",
+          "Manuel"
+        ],
+        [
+          "« Toujours autoriser » pour les outils qui écrivent",
+          "Fermé",
+          "Fermé"
+        ],
+        [
+          "Navigateur intégré à l'application",
+          "Ouvert",
+          "Ouvert"
+        ],
+        [
+          "Utilisation des logiciels à l'écran (bêta)",
+          "Fermée tant qu'un propriétaire ne l'ouvre pas",
+          "Fermée tant qu'un propriétaire ne l'ouvre pas"
+        ]
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Les guides détaillés, produit par produit</h2><p>Cowork n'est plus un produit isolé. Pour chaque brique de Claude, un guide qui dit ce qu'elle fait, ce qu'elle coûte et quand se faire aider :</p><ul><li><a href=\"/ressources/guides/claude-pme\">Déployer Claude dans une PME</a> : le guide d'ensemble, prérequis et 90 premiers jours.</li><li><a href=\"/ressources/guides/claude-fonctionnalites-pme\">Les fonctionnalités de Claude pour une PME</a> : la carte de tous les produits.</li><li><a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a> : pour les équipes qui ont un développeur.</li><li><a href=\"/ressources/guides/claude-skills\">Les skills Claude</a> : écrire une fois vos consignes métier.</li><li><a href=\"/ressources/guides/claude-plugins-entreprise\">Les plugins Claude en entreprise</a> : diffuser skills et connecteurs à une équipe.</li><li><a href=\"/ressources/guides/claude-design\">Claude Design</a> : maquettes, decks et fiches d'une page.</li></ul><h2>Et Claude Duet ?</h2>\n<p>Le 21 octobre 2026, Anthropic a lancé Claude Duet, un agent proactif dans une application séparée, qui continue de travailler quand votre ordinateur est éteint. Il n'est pas la suite de Cowork, et il n'est pas encore ouvert en France : vous pouvez seulement rejoindre la liste d'attente. Le <a href=\"/ressources/guides/claude-duet\">guide Claude Duet</a> explique ce qui le distingue de Cowork et de Managed Agents.</p><h2>Les sources d'Anthropic</h2><ul><li><a href=\"https://claude.com/blog/cowork-is-now-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, « Cowork is now Claude », 16 septembre 2026</a></li><li><a href=\"https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Centre d'aide Claude, « Claude Cowork and chat are one Claude »</a></li><li><a href=\"https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans\" rel=\"noopener noreferrer\" target=\"_blank\">Centre d'aide Claude, Cowork sur les offres Team et Enterprise</a></li><li><a href=\"https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork\" rel=\"noopener noreferrer\" target=\"_blank\">Centre d'aide Claude, « Get started with Claude Cowork »</a></li><li><a href=\"https://claude.com/blog/cowork-plugins\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, « Cowork plugins », 30 janvier 2026</a></li><li><a href=\"https://claude.com/blog/cowork-for-enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, disponibilité générale de Cowork, 9 avril 2026</a></li><li><a href=\"https://www.anthropic.com/news/claude-for-small-business\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, « Claude for Small Business », 13 mai 2026</a></li><li><a href=\"https://support.claude.com/en/articles/12138966-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">Centre d'aide Claude, notes de version</a></li><li><a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, tarifs de Claude</a></li></ul>",
-      "html_en": "<h2>Detailed guides, product by product</h2><p>Cowork is no longer a standalone product. For each part of Claude, a guide covering what it does, what it costs and when to get help:</p><ul><li><a href=\"/ressources/guides/claude-pme\">Deploying Claude in an SMB</a>: the overview guide, prerequisites and first 90 days.</li><li><a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude features for an SMB</a>: the map of every product.</li><li><a href=\"/ressources/guides/claude-code-entreprise\">Claude Code for business</a>: for teams with a developer.</li><li><a href=\"/ressources/guides/claude-skills\">Claude skills</a>: write your business instructions once.</li><li><a href=\"/ressources/guides/claude-plugins-entreprise\">Claude plugins for business</a>: distribute skills and connectors to a team.</li><li><a href=\"/ressources/guides/claude-design\">Claude Design</a>: mock-ups, decks and one-pagers.</li></ul><h2>And Claude Duet?</h2>\n<p>On 21 October 2026, Anthropic launched Claude Duet, a proactive agent in a separate application that keeps working when your computer is off. It is not the successor to Cowork, and it is not open in France yet: all you can do is join the waitlist. The <a href=\"/ressources/guides/claude-duet\">Claude Duet guide</a> explains how it differs from Cowork and from Managed Agents.</p><h2>Anthropic's sources</h2><ul><li><a href=\"https://claude.com/blog/cowork-is-now-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, \"Cowork is now Claude\", 16 September 2026</a></li><li><a href=\"https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Help Center, \"Claude Cowork and chat are one Claude\"</a></li><li><a href=\"https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Help Center, Cowork on Team and Enterprise plans</a></li><li><a href=\"https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Help Center, \"Get started with Claude Cowork\"</a></li><li><a href=\"https://claude.com/blog/cowork-plugins\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, \"Cowork plugins\", 30 January 2026</a></li><li><a href=\"https://claude.com/blog/cowork-for-enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, Cowork general availability, 9 April 2026</a></li><li><a href=\"https://www.anthropic.com/news/claude-for-small-business\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, \"Claude for Small Business\", 13 May 2026</a></li><li><a href=\"https://support.claude.com/en/articles/12138966-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Help Center, release notes</a></li><li><a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, Claude pricing</a></li></ul>"
+      "html_fr": "<p>Le navigateur se règle à part, avec sa liste de sites permis : c'est la même pour le navigateur intégré et pour <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome</a>.</p>\n<p>Votre registre RGPD doit distinguer deux cas. Dans le cloud, tâches et fichiers suivent le compte du salarié. Pour les tâches restées sur un poste, l'historique échappe à votre durée de conservation et <a href=\"https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans\" rel=\"noopener noreferrer\" target=\"_blank\">aucun administrateur ne peut l'effacer à distance</a> : écrivez qui nettoie, et quand.</p>\n<p>Côté sécurité, votre outil de surveillance des postes (EDR) peut désormais tourner dans la machine virtuelle de Cowork, en bêta sous macOS et Windows.</p>\n<p>Personne pour s'en charger ? Ces réglages, la règle d'usage d'une page et la formation d'un référent font partie de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>",
+      "html_en": "<p>Le navigateur se règle à part, avec sa liste de sites permis : c'est la même pour le navigateur intégré et pour <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome</a>.</p>\n<p>Votre registre RGPD doit distinguer deux cas. Dans le cloud, tâches et fichiers suivent le compte du salarié. Pour les tâches restées sur un poste, l'historique échappe à votre durée de conservation et <a href=\"https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans\" rel=\"noopener noreferrer\" target=\"_blank\">aucun administrateur ne peut l'effacer à distance</a> : écrivez qui nettoie, et quand.</p>\n<p>Côté sécurité, votre outil de surveillance des postes (EDR) peut désormais tourner dans la machine virtuelle de Cowork, en bêta sous macOS et Windows.</p>\n<p>Personne pour s'en charger ? Ces réglages, la règle d'usage d'une page et la formation d'un référent font partie de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>"
     },
     {
       "type": "related-cards-band",
       "background": "paper",
       "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Go further",
+      "kicker_en": "§ Pour aller plus loin",
       "cards": [
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Déployer Claude dans une PME",
-          "title_en": "Deploying Claude in an SMB",
-          "lead_fr": "Prérequis, cas d'usage, gouvernance et 90 premiers jours.",
-          "lead_en": "Prerequisites, use cases, governance and the first 90 days.",
+          "title_fr": "Skills Claude : écrire vos procédures",
+          "title_en": "Skills Claude : écrire vos procédures",
+          "lead_fr": "La consigne qui marche se range une fois, puis sert à toute l'équipe.",
+          "lead_en": "La consigne qui marche se range une fois, puis sert à toute l'équipe.",
+          "href": "/ressources/guides/claude-skills"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Déployer Claude dans votre PME",
+          "title_en": "Déployer Claude dans votre PME",
+          "lead_fr": "Le premier cas, la règle et les 90 premiers jours.",
+          "lead_en": "Le premier cas, la règle et les 90 premiers jours.",
           "href": "/ressources/guides/claude-pme"
         },
         {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Claude en entreprise",
-          "title_en": "Claude for business",
-          "lead_fr": "Choix de l'offre, réglages d'administration, connecteurs, règles d'usage.",
-          "lead_en": "Plan choice, admin settings, connectors, usage rules.",
-          "href": "/services/integration-claude"
-        },
-        {
           "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation Claude et agents IA",
-          "title_en": "Claude and AI agents training",
-          "lead_fr": "Vos équipes apprennent sur leurs propres tâches.",
-          "lead_en": "Your teams learn on their own tasks.",
+          "kicker_en": "Formation",
+          "title_fr": "Formation Claude",
+          "title_en": "Formation Claude",
+          "lead_fr": "Vos équipes apprennent sur leurs propres fichiers.",
+          "lead_en": "Vos équipes apprennent sur leurs propres fichiers.",
           "href": "/formations/claude"
         }
       ]
     },
     {
       "type": "faq-accordion",
-      "background": "paper-2",
-      "h2_fr": "Questions fréquentes sur Claude Cowork",
-      "h2_en": "Claude Cowork FAQ",
+      "background": "paper",
+      "h2_fr": "Claude Cowork : vos questions",
+      "h2_en": "Claude Cowork : vos questions",
       "items": [
         {
-          "q_fr": "Claude Cowork existe-t-il encore ?",
-          "q_en": "Does Claude Cowork still exist?",
-          "a_fr": "Oui, sous le nom de Claude : Cowork et la conversation ne font plus qu'un, et le nom Cowork reste utilisé dans l'aide officielle et dans les réglages d'administration.",
-          "a_en": "Yes, under the Claude name: Cowork and chat are now one, and the Cowork name is still used in the official help center and admin settings."
+          "q_fr": "Je ne vois plus le bouton Cowork : est-ce normal ?",
+          "q_en": "Je ne vois plus le bouton Cowork : est-ce normal ?",
+          "a_fr": "Oui, si votre compte est passé à la version fusionnée. Décrivez votre tâche dans une conversation ordinaire, Claude s'en charge. Vos anciennes tâches sont dans « Récents » et s'ouvrent comme avant.",
+          "a_en": "Oui, si votre compte est passé à la version fusionnée. Décrivez votre tâche dans une conversation ordinaire, Claude s'en charge. Vos anciennes tâches sont dans « Récents » et s'ouvrent comme avant."
         },
         {
-          "q_fr": "Claude Cowork prix : combien ça coûte ?",
-          "q_en": "Claude Cowork price: how much does it cost?",
-          "a_fr": "Cowork n'est pas vendu à part : il est inclus dans les offres payantes de Claude. D'après la page tarifs d'Anthropic : Pro à 20 dollars par mois (17 en annuel), Max à 100 dollars par mois, Ultra à 200 dollars par mois, Team Standard à 25 dollars par siège et par mois (20 en annuel), Enterprise à 20 dollars par siège en annuel plus l'usage au tarif de l'API. Prix hors TVA et hors taux de change.",
-          "a_en": "Cowork is not sold separately: it is included in Claude's paid plans. According to Anthropic's pricing page: Pro at 20 dollars a month (17 billed annually), Max at 100 dollars a month, Ultra at 200 dollars a month, Team Standard at 25 dollars per seat per month (20 billed annually), Enterprise at 20 dollars per seat billed annually plus usage at API rates. Prices exclude VAT and exchange rates."
+          "q_fr": "Claude Cowork travaille-t-il quand l'ordinateur est éteint ?",
+          "q_en": "Claude Cowork travaille-t-il quand l'ordinateur est éteint ?",
+          "a_fr": "Oui, dans le cloud : une tâche longue ou planifiée continue sans vous. Mais dès qu'elle a besoin d'un dossier, du navigateur intégré ou d'un logiciel de votre poste, l'application doit être ouverte.",
+          "a_en": "Oui, dans le cloud : une tâche longue ou planifiée continue sans vous. Mais dès qu'elle a besoin d'un dossier, du navigateur intégré ou d'un logiciel de votre poste, l'application doit être ouverte."
         },
         {
-          "q_fr": "Claude Cowork fonctionne-t-il sur Windows ?",
-          "a_fr": "Oui. Cowork est disponible sur Windows et macOS depuis le 9 avril 2026, dans toutes les offres payantes. Il demande la dernière version de Claude pour Windows, à télécharger sur claude.com/download.",
-          "q_en": "Does Claude Cowork work on Windows?",
-          "a_en": "Yes. Cowork has been available on Windows and macOS since 9 April 2026, on all paid plans. It needs the latest version of Claude for Windows, available at claude.com/download."
+          "q_fr": "Faut-il Windows Pro pour utiliser Cowork ?",
+          "q_en": "Faut-il Windows Pro pour utiliser Cowork ?",
+          "a_fr": "L'aide d'Anthropic ne demande pas d'édition particulière. Elle demande Windows 10 ou plus récent, des droits d'administrateur et la fonction Virtual Machine Platform. Essayez sur un seul poste avant d'équiper les autres.",
+          "a_en": "L'aide d'Anthropic ne demande pas d'édition particulière. Elle demande Windows 10 ou plus récent, des droits d'administrateur et la fonction Virtual Machine Platform. Essayez sur un seul poste avant d'équiper les autres."
         },
         {
-          "q_fr": "Je ne vois plus le bouton Cowork. Est-ce normal ?",
-          "q_en": "I no longer see the Cowork button. Is that normal?",
-          "a_fr": "Oui, si vous êtes en Pro, Max ou Ultra : la fusion s'y déploie depuis le 16 septembre 2026, sur le web, le bureau et le mobile. Vos tâches sont désormais dans la liste Recents, avec les conversations. Une fois migré, il n'y a pas de retour à deux modes séparés.",
-          "a_en": "Yes, if you are on Pro, Max or Ultra: the merge has been rolling out there since 16 September 2026, on web, desktop and mobile. Your tasks now sit in the Recents list, with conversations. Once migrated, there is no going back to two separate modes."
+          "q_fr": "Peut-on garder une tâche sur son ordinateur ?",
+          "q_en": "Peut-on garder une tâche sur son ordinateur ?",
+          "a_fr": "Plus avec Cowork sur Pro, Max et Ultra : les nouvelles tâches partent dans le cloud. Anthropic renvoie à Claude Code, dans l'application de bureau, qui s'exécute sur le poste et y garde vos dossiers et l'historique.",
+          "a_en": "Plus avec Cowork sur Pro, Max et Ultra : les nouvelles tâches partent dans le cloud. Anthropic renvoie à Claude Code, dans l'application de bureau, qui s'exécute sur le poste et y garde vos dossiers et l'historique."
         },
         {
-          "q_fr": "Mon équipe est en Team ou Enterprise : qu'est-ce qui change ?",
-          "q_en": "My team is on Team or Enterprise: what changes?",
-          "a_fr": "Sur Team, l'option « Chat and Cowork unified » s'est activée d'office le 1er décembre 2026, sauf si un propriétaire l'avait gardée éteinte, et l'expérience séparée disparaît le 1er février 2027. Sur Enterprise, la fusion est disponible là où cette option est activée. Relisez vos réglages de connecteurs et d'accès réseau dans les paramètres de l'organisation.",
-          "a_en": "On Team, the \"Chat and Cowork unified\" option turned on by default on 1 December 2026, unless an owner kept it off, and the separate experience goes away on 1 February 2027. On Enterprise, the merge is available where that option is turned on. Review your connector and network access settings in organisation settings."
+          "q_fr": "Un non-développeur peut-il se servir de Claude Code ?",
+          "q_en": "Un non-développeur peut-il se servir de Claude Code ?",
+          "a_fr": "Oui, l'application a un onglet Code, sans terminal. Encore faut-il pouvoir relire une modification de code. Pour un rapport ou un tableur, une conversation ordinaire suffit.",
+          "a_en": "Oui, l'application a un onglet Code, sans terminal. Encore faut-il pouvoir relire une modification de code. Pour un rapport ou un tableur, une conversation ordinaire suffit."
         },
         {
-          "q_fr": "Où sont passées mes tâches planifiées et mes dossiers ?",
-          "q_en": "Where did my scheduled tasks and folders go?",
-          "a_fr": "D'après l'aide d'Anthropic : les tâches planifiées se créent avec la commande /schedule ou le menu « + » et tournent dans le cloud, appareil éteint possible. L'accès aux fichiers locaux passe par le réglage « Trusted folders » de Claude Desktop. Les projets sont disponibles dans chaque conversation.",
-          "a_en": "According to Anthropic's help center: scheduled tasks are created with the /schedule command or the \"+\" menu and run in the cloud, even with your device off. Local file access goes through the \"Trusted folders\" setting in Claude Desktop. Projects are available in every conversation."
+          "q_fr": "Claude Cowork respecte-t-il le RGPD ?",
+          "q_en": "Claude Cowork respecte-t-il le RGPD ?",
+          "a_fr": "Cela dépend de l'offre et de vos règles. Prenez Team ou Enterprise : le contrat est commercial et vos contenus n'entraînent pas les modèles par défaut. Les données restent stockées aux États-Unis, ce qui se note au registre.",
+          "a_en": "Cela dépend de l'offre et de vos règles. Prenez Team ou Enterprise : le contrat est commercial et vos contenus n'entraînent pas les modèles par défaut. Les données restent stockées aux États-Unis, ce qui se note au registre."
         },
         {
-          "q_fr": "Quelle différence entre Cowork et Claude Code ?",
-          "q_en": "What is the difference between Cowork and Claude Code?",
-          "a_fr": "Claude Code s'adresse aux développeurs : il travaille dans un dépôt de code, depuis un terminal, un éditeur ou l'application de bureau. Cowork, aujourd'hui fondu dans Claude, s'adresse au travail de bureau : documents, tableurs, présentations, recherches. Sur Team et Enterprise, les deux puisent dans le même quota par siège que la conversation.",
-          "a_en": "Claude Code is for developers: it works in a code repository, from a terminal, an editor or the desktop app. Cowork, now folded into Claude, is for knowledge work: documents, spreadsheets, presentations, research. On Team and Enterprise, both draw on the same per-seat quota as chat."
-        },
-        {
-          "q_fr": "Cowork est-il compatible avec le RGPD ?",
-          "q_en": "Is Cowork GDPR-compatible?",
-          "a_fr": "Ça dépend de vos réglages. Team et Enterprise n'entraînent pas les modèles sur vos données par défaut, un DPA est disponible, mais les apps Claude stockent les données aux États-Unis par défaut. Point à connaître : l'historique local des sessions Cowork échappe à la politique de rétention standard et ne peut pas être supprimé centralement par les administrateurs.",
-          "a_en": "It depends on your settings. Team and Enterprise do not train models on your data by default and a DPA is available, but Claude apps store data in the United States by default. One point to know: the local history of Cowork sessions is outside the standard retention policy and cannot be deleted centrally by admins."
-        },
-        {
-          "q_fr": "Peut-on laisser Claude agir sans validation ?",
-          "q_en": "Can you let Claude act without approval?",
-          "a_fr": "Oui, c'est même le réglage par défaut sur Pro, Max, Ultra et Team : en Auto, Claude continue sans demander à chaque étape, avec des contrôles de sécurité automatiques. Manual, par défaut sur Enterprise, demande avant chaque action. En Team et Enterprise, l'administrateur contrôle aussi le mode d'approbation automatique. Pour tout ce qui envoie un message, paie ou supprime, je recommande de passer en Manual, et de ne laisser en Auto que des tâches vues se dérouler sans erreur à plusieurs reprises.",
-          "a_en": "Yes, and it is even the default on Pro, Max, Ultra and Team: in Auto, Claude carries on without asking at each step, with automated safety checks. Manual, the default on Enterprise, asks before every action. On Team and Enterprise, the admin also controls the automatic approval mode. For anything that sends a message, pays or deletes, I recommend switching to Manual, and leaving only tasks you have seen run without error several times on Auto."
+          "q_fr": "Quelle différence avec Claude Duet ?",
+          "q_en": "Quelle différence avec Claude Duet ?",
+          "a_fr": "Cowork attend votre demande. Claude Duet, une application à part, prend l'initiative et surveille vos outils. Il n'est pas encore ouvert aux abonnements payés depuis la France.",
+          "a_en": "Cowork attend votre demande. Claude Duet, une application à part, prend l'initiative et surveille vos outils. Il n'est pas encore ouvert aux abonnements payés depuis la France."
         }
       ]
-    },
-    {
-      "type": "newsletter-signup-section",
-      "background": "paper-3",
-      "kicker_fr": "§ La lettre Waimia",
-      "kicker_en": "§ The Waimia letter",
-      "h2_fr": "La fusion n'est pas finie. Soyez prévenu quand elle touche votre offre.",
-      "h2_en": "The merge is not finished. Hear about it when it reaches your plan.",
-      "body_fr": "Une lettre courte quand un changement d'offre, de prix ou de réglage d'administration touche vraiment une PME : arrivée de la fusion sur Team et sur l'offre gratuite, nouvelles règles de rétention.",
-      "body_en": "A short letter when a change in plans, prices or admin settings really affects an SMB: the merge reaching Team and the free plan, new retention rules.",
-      "hint_fr": "Une fois par mois au plus. Désinscription en un clic.",
-      "hint_en": "Once a month at most. Unsubscribe in one click."
     },
     {
       "type": "footer-cta-band",
@@ -799,9 +523,9 @@
       "rounded": true,
       "kicker_fr": "§ Claude en PME",
       "kicker_en": "§ Claude for SMBs",
-      "h2_fr": "Savoir quelles tâches confier à Claude, et avec quels réglages.",
+      "h2_fr": "Quel travail confier à Claude en premier ?",
       "h2_en": "Know which tasks to hand to Claude, and with which settings.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. Nous repérons les tâches à confier à Claude dans votre entreprise et les réglages à poser. Vous recevez sous trois jours ouvrés un ou deux chantiers classés.",
+      "subtitle_fr": "45 minutes en visio, gratuites : vous montrez le dossier et la tâche qui vous pèsent. Vous saurez par écrit si Claude peut la prendre, et sous quels réglages.",
       "subtitle_en": "The 45-minute audit is free. We identify the tasks to hand to Claude in your company and the settings to put in place before the merge, and you leave with one or two ranked projects.",
       "buttons": [
         {

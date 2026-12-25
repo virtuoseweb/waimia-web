@@ -2,7 +2,7 @@
   "title_fr": "Création de site internet et d'IA en marque blanche, pour les agences",
   "seoTitle_fr": "Création de site internet et IA en marque blanche",
   "title_en": "Agency partnership: Waimia in white label",
-  "description_fr": "Création de site internet, d'automatisations et de logiciels en marque blanche pour agences : votre client ne voit que vous, le code vous est remis.",
+  "description_fr": "Création de site internet en marque blanche pour agences : cinq pages à {{prix.web.site.vitrine}} € HT, boutique à {{prix.web.site.boutique}} € HT, agents IA sur devis. Le code vous est remis.",
   "description_en": "Agencies, consulting firms, IT services: Waimia builds in white label the AI agents, automations and software you sell. Terms by quote.",
   "slug": "agence",
   "publishedAt": "2026-06-29",
@@ -19,7 +19,7 @@
     },
     {
       "title": "Un devis à rendre sans connaître le coût",
-      "body": "Idée, textes, charte, prix : les trois premiers sont prêts. Il manque ce que coûte la partie qui tourne derrière, et la réponse est attendue lundi."
+      "body": "Idée, textes, charte, prix : seul le prix manque, celui de la partie qui tourne derrière. La réponse est attendue lundi."
     },
     {
       "title": "Un livrable que personne ne sait reprendre",
@@ -116,7 +116,7 @@
       "dept_en": "Métier",
       "h1_fr": "Création de site internet et d'IA en marque blanche, pour les agences",
       "h1_en": "Création de site internet et d'IA en marque blanche, pour les agences",
-      "lead_fr": "Votre client veut un site, un chatbot ou une automatisation, et l'attend de vous. Vous gardez la relation, le contrat et la facture. Simon Beros construit ce qui tourne derrière, à un prix connu avant le vôtre.",
+      "lead_fr": "Votre client veut un site, un chatbot ou une automatisation, et l'attend de vous. Vous gardez la relation, le contrat et la facture. Simon Beros fabrique, et vous donne son prix avant que vous fixiez le vôtre.",
       "lead_en": "Votre client veut un site, un chatbot ou une automatisation, et l'attend de vous. Vous gardez la relation, le contrat et la facture. Simon Beros construit ce qui tourne derrière, à un prix connu avant le vôtre.",
       "cta": {
         "label_fr": "Demander un devis",
@@ -139,9 +139,9 @@
       "items": [
         {
           "severity": "critical",
-          "title_fr": "Marque blanche : vous signez le devis, nous fabriquons",
+          "title_fr": "Site internet en marque blanche : vous signez le devis, nous fabriquons",
           "title_en": "Marque blanche : vous signez le devis, nous fabriquons",
-          "desc_fr": "Waimia fabrique en marque blanche les sites internet, les automatisations, les agents IA et les logiciels que votre agence vend. Votre client ne voit que vous ; le code et la documentation vous sont remis. Chaque projet a son prix, écrit avant de commencer. Envoyez le besoin : nous disons ce qui est faisable et ce qui ne l'est pas.",
+          "desc_fr": "Waimia fabrique en marque blanche les sites internet, les automatisations, les agents IA et les logiciels que votre agence vend. Un site de cinq pages vous coûte {{prix.web.site.vitrine}} € HT, une boutique en ligne {{prix.web.site.boutique}} € HT. Votre client ne parle qu'à vous ; une clause de votre contrat lui dit que vous sous-traitez. Le code et la notice vous sont remis.",
           "desc_en": "Waimia fabrique en marque blanche les sites internet, les automatisations, les agents IA et les logiciels que votre agence vend. Votre client ne voit que vous ; le code et la documentation vous sont remis. Chaque projet a son prix, écrit avant de commencer. Envoyez le besoin : nous disons ce qui est faisable et ce qui ne l'est pas."
         },
         {
@@ -155,7 +155,7 @@
           "severity": "low",
           "title_fr": "Jeudi, le prix à donner",
           "title_en": "Jeudi, le prix à donner",
-          "desc_fr": "Idée, textes, charte, prix : les trois premiers sont prêts. Il manque ce que coûte la partie qui tourne derrière, et la réponse est attendue lundi.",
+          "desc_fr": "Idée, textes, charte, prix : seul le prix manque, celui de la partie qui tourne derrière. La réponse est attendue lundi.",
           "desc_en": "Idée, textes, charte, prix : les trois premiers sont prêts. Il manque ce que coûte la partie qui tourne derrière, et la réponse est attendue lundi."
         },
         {
@@ -174,7 +174,7 @@
       "kicker_en": "Tableau",
       "heading_fr": "Ce que vous pouvez nous sous-traiter, et votre prix d'achat",
       "heading_en": "Ce que vous pouvez nous sous-traiter, et votre prix d'achat",
-      "caption_fr": "Ce sont nos prix publics, sans grille réservée aux agences. Les conditions d'un partenariat, remise comprise, s'écrivent au devis, projet par projet. La moitié à la commande, l'autre moitié à la livraison.",
+      "caption_fr": "Ce sont nos prix publics, les mêmes pour tous. Une remise de partenaire se discute projet par projet et s'écrit au devis. La moitié à la commande, l'autre moitié à la livraison.",
       "caption_en": "Ce sont nos prix publics, sans grille réservée aux agences. Les conditions d'un partenariat, remise comprise, s'écrivent au devis, projet par projet. La moitié à la commande, l'autre moitié à la livraison.",
       "columns_fr": [
         "Votre client demande",
@@ -220,7 +220,7 @@
         [
           "Un <a href=\"/services/applications-internes\">logiciel sur mesure</a>",
           "Un espace client, un suivi, un outil interne, module par module",
-          "Sur devis"
+          "Dès {{prix.pilote}} €, sur devis"
         ]
       ],
       "rows_en": [
@@ -308,7 +308,7 @@
         [
           "L'entretien",
           "Le facture à son client",
-          "Dès {{prix.web.maintenance.essentielle}} € HT par mois pour un site, {{prix.maintenance.p1}} € pour un agent"
+          "Dès {{prix.web.maintenance.essentielle}} € HT par mois pour un site, {{prix.maintenance.p1}} € pour un agent ; le dimanche est compris à {{prix.maintenance.p3}} €"
         ],
         [
           "La panne",
@@ -436,26 +436,26 @@
       ]
     },
     {
-      "type": "footer-cta-band",
+      "type": "cta-final",
       "background": "ink",
       "h2_fr": "Envoyez-nous ce que vous venez de promettre",
       "h2_en": "Envoyez-nous ce que vous venez de promettre",
-      "subtitle_fr": "Le besoin du client, ses outils, la date espérée. Simon répond sous 24 heures ouvrées, avec un prix, des questions ou un non.",
-      "subtitle_en": "Le besoin du client, ses outils, la date espérée. Simon répond sous 24 heures ouvrées, avec un prix, des questions ou un non.",
-      "buttons": [
-        {
-          "label_fr": "Demander un devis",
-          "label_en": "Demander un devis",
-          "href": "/contact?offer=marque-blanche&intent=devis",
-          "variant": "accent"
-        },
-        {
-          "label_fr": "Écrire à Simon",
-          "label_en": "Écrire à Simon",
-          "href": "/contact?intent=message",
-          "variant": "ghost"
-        }
-      ]
+      "body_fr": "Le besoin du client, ses outils, la date espérée. Simon répond sous 24 heures ouvrées, avec un prix, des questions ou un non.",
+      "body_en": "Le besoin du client, ses outils, la date espérée. Simon répond sous 24 heures ouvrées, avec un prix, des questions ou un non.",
+      "reassurance_fr": "Une réponse écrite, de Simon lui-même.",
+      "reassurance_en": "Une réponse écrite, de Simon lui-même.",
+      "cta_primary": {
+        "label_fr": "Demander un devis",
+        "label_en": "Demander un devis",
+        "href": "/contact?offer=marque-blanche&intent=devis",
+        "variant": "accent"
+      },
+      "cta_secondary": {
+        "label_fr": "Écrire à Simon",
+        "label_en": "Écrire à Simon",
+        "href": "/contact?intent=message",
+        "variant": "ghost"
+      }
     }
   ]
 }

@@ -26,7 +26,8 @@ export function serviceDomains(): Array<{ name: string; services: CatalogService
 
 /**
  * Services enfants d'un hub : les pages qui le suivent dans sa colonne, jusqu'au hub
- * suivant. Tableau vide si `path` n'est pas un hub.
+ * suivant. Tableau vide si `path` n'est pas un hub. Le JSON-LD du hub n'en déclare que ceux
+ * que sa page montre, sous le nom affiché (src/lib/papier-montre.ts → servicesMontres).
  */
 export function hubChildren(path: string): CatalogService[] {
   if (!isHub(path)) return [];

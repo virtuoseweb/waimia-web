@@ -183,7 +183,7 @@ export default {
         { h3: 'Est-ce fini ?', p: 'En photo, une maquette et un outil en service se ressemblent.' },
         { h3: "Que fait l'IA, là-dedans ?", p: 'Plusieurs de nos projets sont des sites, sans IA. Leur ligne dit « site », et rien de plus.' },
       ],
-      guide: 'Notre guide pour [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme) donne dix critères et compare huit agences à la nôtre.',
+      guide: 'Notre guide pour [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme) pose dix questions et compare huit agences, la nôtre à part.',
       suite: "Votre métier n'y est pas ?",
       cas: [
         { h3: 'Cherchez votre tâche', p: "Une demande reçue sur un site suit le même trajet chez un couvreur et dans un bureau d'études. [Les cas d'usage de l'IA](/cas-usages) sont rangés par tâche, et [nos services](/services) par ce qui coince." },

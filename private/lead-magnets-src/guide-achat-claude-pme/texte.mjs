@@ -14,11 +14,11 @@ export default {
   },
   reponse: {
     titre: "Claude Team, en siège Standard, dès deux personnes",
-    texte: "Payé à l'année, un siège Standard coûte 22 € par personne et par mois, TVA comprise. Prenez-le pour tout le monde. Après un mois, passez en Premium, à 108 €, les personnes que le quota d'usage arrête en pleine journée. La formule Enterprise se choisit pour ses contrôles, comme le journal d'audit.",
+    texte: "Payé à l'année, un siège Standard coûte 21,60 € par personne et par mois, TVA comprise. Prenez-le pour tout le monde. Après un mois, passez en Premium, à 108 €, les personnes que le quota d'usage arrête en pleine journée. La formule Enterprise se choisit pour ses contrôles, comme le journal d'audit.",
     points: [
-      "5 personnes, dont un gros utilisateur : 196 € par mois.",
-      "15 personnes, dont trois gros utilisateurs : 588 € par mois.",
-      "40 personnes, dont six gros utilisateurs : 1 396 € par mois.",
+      "5 personnes, dont un gros utilisateur : 194,40 € par mois.",
+      "15 personnes, dont trois gros utilisateurs : 583,20 € par mois.",
+      "40 personnes, dont six gros utilisateurs : 1 382,40 € par mois.",
       "Les comptes gratuits, Pro ou Max ne sont pas prévus pour travailler en entreprise.",
       "Dans toutes les formules, l'application stocke vos données aux États-Unis.",
     ],
@@ -40,7 +40,7 @@ export default {
       {
         type: 'tableau', titre: "Votre budget par mois, TVA comprise",
         colonnes: ['Siège', 'Nombre', "Prix à l'année", 'Total'],
-        lignes: [['Standard', '', '22 €', ''], ['Premium', '', '108 €', ''], ['Total', '', 'par mois', '']],
+        lignes: [['Standard', '', '21,60 €', ''], ['Premium', '', '108 €', ''], ['Total', '', 'par mois', '']],
       },
       { type: 'texte', libelle: "Plafond mensuel pour l'usage au-delà du quota", aide: "Écrivez 0 € si vous n'en voulez pas. Ce dépassement n'existe que si vous l'activez.", lignes: 1 },
       { type: 'case', libelle: "Un client ou un contrat exige que nos données restent en Europe" },
@@ -92,7 +92,7 @@ export default {
       tableau: {
         colonnes: ['Formule', "Par mois, à l'année", 'Au mois', 'À savoir'],
         lignes: [
-          ['Team Standard', '22 €', '25,25 €', 'De 2 à 150 sièges'],
+          ['Team Standard', '21,60 €', '25,25 €', 'De 2 à 150 sièges'],
           ['Team Premium', '108 €', '126,28 €', "Cinq fois l'usage d'un siège Standard"],
           ['Enterprise', '20 $ HT', 'Non proposé', "20 sièges au moins, tout l'usage en plus"],
           ['API', "À l'usage", "À l'usage", 'Pas de siège, un développement à prévoir'],
@@ -109,9 +109,9 @@ export default {
       tableau: {
         colonnes: ['Équipe', 'Sièges', 'Par mois', 'Par an'],
         lignes: [
-          ['5 personnes', '4 Standard, 1 Premium', '196 €', '2 352 €'],
-          ['15 personnes', '12 Standard, 3 Premium', '588 €', '7 056 €'],
-          ['40 personnes', '34 Standard, 6 Premium', '1 396 €', '16 752 €'],
+          ['5 personnes', '4 Standard, 1 Premium', '194,40 €', '2 332,80 €'],
+          ['15 personnes', '12 Standard, 3 Premium', '583,20 €', '6 998,40 €'],
+          ['40 personnes', '34 Standard, 6 Premium', '1 382,40 €', '16 588,80 €'],
         ],
       },
       texte: [
@@ -173,7 +173,7 @@ export default {
 
   exemple: {
     titre: "Exemple fictif : un cabinet de cinq personnes",
-    texte: "Le premier mois, tout le monde est en Standard, payé au mois. Une consultante, qui confie de longs dossiers à Claude, est arrêtée par son quota presque chaque jour. Elle seule passe en Premium. Le cabinet s'engage alors à l'année et paie 196 € par mois, TVA comprise.",
+    texte: "Le premier mois, tout le monde est en Standard, payé au mois. Une consultante, qui confie de longs dossiers à Claude, est arrêtée par son quota presque chaque jour. Elle seule passe en Premium. Le cabinet s'engage alors à l'année et paie 194,40 € par mois, TVA comprise.",
   },
 
   suite: {
@@ -188,7 +188,7 @@ export default {
   },
 
   sources: [
-    { qui: 'Anthropic', quoi: 'Prix de Claude en France, TVA comprise', date: 'relevés le 6 décembre 2026', url: 'https://claude.com/fr/pricing' },
+    { qui: 'Anthropic', quoi: 'Prix de Claude en France, TVA comprise', date: 'relevés le 25 décembre 2026', url: 'https://claude.com/fr/pricing' },
     { qui: 'Anthropic', quoi: 'Prix de Claude en dollars hors taxes', date: 'relus le 24 décembre 2026', url: 'https://claude.com/pricing' },
     { qui: 'Anthropic', quoi: 'Formule Team', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/9266767-what-is-the-team-plan' },
     { qui: 'Anthropic', quoi: 'Sièges Team, achat et réduction', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans' },

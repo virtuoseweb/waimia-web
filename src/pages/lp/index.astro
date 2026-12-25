@@ -6,7 +6,7 @@ export const prerender = true;
 import { getEntry } from 'astro:content';
 import Papier from '../../layouts/Papier.astro';
 import { pageUnique } from '../../lib/papier';
-import { buildService } from '../../lib/seo/schema-builder';
+import { serviceDe } from '../../lib/papier-montre';
 
 const entry = await getEntry('lp', 'hub');
 if (!entry) throw new Error('lp/hub.json introuvable');
@@ -14,13 +14,6 @@ const d = entry.data;
 const { contenu, page, jsonLd } = await pageUnique('index-lp');
 // la description annonce le nombre de campagnes : il suit la liste affichée
 const description = contenu.page.description;
-const serviceLd = buildService({
-  name: d.title_fr,
-  description,
-  serviceType: d.seo?.serviceType,
-  priceRange: d.seo?.priceRange,
-  priceMin: d.seo?.priceMin,
-  priceMax: d.seo?.priceMax,
-});
+const serviceLd = serviceDe('/lp', { ...d, description_fr: description }, page);
 ---
 <Papier title={d.title_fr} description={description} jsonLd={[serviceLd, ...jsonLd]} noindex page={page} />
