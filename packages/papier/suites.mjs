@@ -36,6 +36,21 @@ export function suitesDe({ CODE, contenus, collection, slug, donnees, intention,
   return [];
 }
 
+/** Un article dessiné pour son adresse finit sur un seul bouton : on lui donne le second, celui de son intention. */
+export function poseFin(corps, [mots, adresse]) {
+  const i = corps.search(/<section\b[^>]*\sclass="[^"]*\bcloture\b/), j = corps.indexOf('<div class="ctas">', i), k = corps.indexOf('</div>', j);
+  if (i < 0 || j < 0 || (corps.slice(j, k).match(/<a /g) || []).length !== 1) return corps;
+  return `${corps.slice(0, k)}<a class="btn btn-2" href="${adresse}">${mots.replace(/'/g, '\u2019')}</a>${corps.slice(k)}`;
+}
+
+/** Un article, un guide ou un comparatif dessiné propose l'audit gratuit dans sa conclusion, comme les autres, s'il n'en parle nulle part. */
+export function poseAudit(corps) {
+  if (/offer=audit-ia-pme/.test(corps.slice(corps.indexOf('<main'), corps.lastIndexOf('</main>')))) return corps; // le menu y mène partout : il ne compte pas
+  const i = corps.search(/<section\b[^>]*\sclass="[^"]*\bcloture\b/), j = corps.indexOf('<div class="ctas">', i);
+  if (i < 0 || j < 0) return corps;
+  return `${corps.slice(0, j)}<p>Votre projet est déjà clair\u00a0? <a href="/contact?offer=audit-ia-pme&intent=audit">L\u2019audit gratuit de 45\u00a0minutes</a> part de vos tâches réelles.</p>${corps.slice(j)}`;
+}
+
 /** Un clic dans ces trois blocs dit l'intention de l'article (src/components/seo/Provenance.astro, docs/mesure-des-leads.md). */
 export const marque = (corps, intent) => [['(?:bi-gain|jn-f)', 'mid'], ['aussi', 'aussi'], ['cloture', 'end']]
   .reduce((c, [classe, bloc]) => c.replace(new RegExp(`<section(?=[^>]*\\sclass="[^"]*\\b${classe})`), `<section data-cta-intent="${intent}" data-cta-slot="${bloc}"`), corps);

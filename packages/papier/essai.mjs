@@ -15,7 +15,7 @@ const motif = new RegExp(process.argv.slice(2).find((a) => !a.startsWith('--')) 
 const PAR_LE_MODELE = new Set(['suite', 'cartes', 'ressource', 'cloture']);
 const VOULU = { heros: ['boutons', 'mention', 'faits'], calcul: ['vosChiffres', 'somme', 'graphique'], partie: ['fourchettes', 'vive'] }; // l'estimateur montre ses autres fourchettes à la réponse
 // Un champ qui n'est pas un texte à lire ; d'une image ou d'une vidéo, on ne lit que la légende
-const MUETS = new Set(['href', 'id', 'bloc', 'img', 'src', 'alt', 'slug', 'affiche', 'ancre', 'route', 'forme', 'signe', 'niveau', 'langue', 'genre', 'sommaire', 'teinte', 'scene', 'auto']);
+const MUETS = new Set(['href', 'id', 'bloc', 'ressource', 'img', 'src', 'alt', 'slug', 'affiche', 'ancre', 'route', 'forme', 'signe', 'niveau', 'langue', 'genre', 'sommaire', 'teinte', 'scene', 'auto']);
 // Une page qui attend son modèle : ses mots ne sont pas encore tous à l'écran
 const EN_ATTENTE = new Set([]);
 
@@ -25,7 +25,7 @@ const affiche = (html) => decode(html.replace(/<(script|style)\b[\s\S]*?<\/\1>/g
 const LIEN = /\[([^\]]+)\]\(((?:[^()]|\([^()]*\))*)\)/g;
 
 function* textes(o, cle = '') {
-  if (typeof o === 'string') { if (!/^(?:(?:\/|#|https?:|mailto:|tel:)\S*$|slug dans \[)/.test(o)) yield [cle, o]; }
+  if (typeof o === 'string') { if (!/^(?:(?:\/|#|https?:|mailto:|tel:)\S*$|slug dans \[|[a-z\d]+(?:-[a-z\d]+)+$)/.test(o)) yield [cle, o]; }
   else if (Array.isArray(o)) for (const x of o) yield* textes(x, cle);
   else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (!MUETS.has(k)) yield* textes(k === 'figure' ? v?.legende : v, k);
 }
@@ -72,8 +72,11 @@ const debut = Date.now();
 const { papier, contenus, SITE, COLLECTIONS, MODELES, PAGES_UNIQUES } = await import('./hors-build.mjs').catch((e) => { console.error(e.message); process.exit(2); });
 
 const compte = { montees: 0, attente: 0, seules: 0, 'non servies': 0 }; let faux = 0;
-function rapporte(cle, { contenu, page }) {
-  const dit = [...defauts(contenu, page), ...(EN_ATTENTE.has(cle) ? [] : manques(contenu, page.corps, cle.startsWith('pages/') || contenu.sections.some((s) => A_REMPLIR.has(s.bloc)) ? joue(page) : ''))];
+function rapporte(cle, { contenu, page, dessinee }) {
+  // une page dessinée pour son adresse ne lit plus son contenu : le corriger dans src/content n'y changerait rien. Les quatre remerciements partagent un texte, chacun n'en montre qu'une part
+  if (dessinee) console.log(`${cle} : son texte est dans packages/papier/textes/${dessinee.startsWith('remerciement') ? 'remerciement' : dessinee}.mjs ; src/content ne lui donne que son titre, sa description, ses dates et sa catégorie`);
+  // la relance à trois jours ne s'annonce que si le site sait l'envoyer (src/lib/relance.ts)
+  const dit = [...defauts(contenu, page), ...(EN_ATTENTE.has(cle) || dessinee?.startsWith('remerciement') ? [] : manques(contenu, page.corps, cle.startsWith('pages/') || contenu.sections.some((s) => A_REMPLIR.has(s.bloc)) ? joue(page) : '').filter((x) => !dessinee || !/trois jours plus tard/.test(x)))];
   compte.montees++; if (EN_ATTENTE.has(cle)) compte.attente++;
   if (dit.length) { faux++; console.log(`\n${cle}  (${contenu.page.modele}, ${contenu.page.route})`); dit.slice(0, 12).forEach((x) => console.log(`  ${x}`)); if (dit.length > 12) console.log(`  et ${dit.length - 12} autres`); }
   if (AVEC_PAGE) { const f = path.join(ICI, '.tmp/essai', `${cle.replace(/\W+/g, '-')}.html`); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, `<!doctype html><html lang="fr-FR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${pathToFileURL(path.join(SITE, 'public'))}/"><title>${page.titre}</title><style>${page.css}</style></head><body>${page.corps.replace(/((?:\s(?:src|poster)|<image\s[^>]*?href)=")\//g, '$1')}<script>(()=>{${page.script}\n})()</script></body></html>`); console.log(`  page : ${f}`); }

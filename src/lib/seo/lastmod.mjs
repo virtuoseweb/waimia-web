@@ -105,6 +105,12 @@ export function listRouteSources(root) {
     // Une page unique du nouveau design (Métiers, Modèles IA) change avec son texte.
     for (const [, nom] of source.matchAll(PAGE_UNIQUE)) out.push({ route, file: join(root, 'packages', 'papier', 'textes', `${nom}.mjs`) });
   }
+  // Une page dessinée pour son adresse (l'agent vocal, Toulouse) change avec son texte, plus avec son contenu.
+  const rend = join(root, 'packages', 'papier', 'rend.mjs');
+  const dessinees = existsSync(rend) ? (/DESSINEES = \{([\s\S]*?)\};/.exec(readFileSync(rend, 'utf8'))?.[1] ?? '') : '';
+  for (const [, route, nom] of dessinees.matchAll(/'(\/[^']+)': '([\w-]+)'/g)) {
+    out.push({ route, file: join(root, 'packages', 'papier', 'textes', `${nom.startsWith('remerciement') ? 'remerciement' : nom}.mjs`) });
+  }
   return out;
 }
 

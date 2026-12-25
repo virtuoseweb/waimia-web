@@ -9,7 +9,7 @@ import { remplace } from './donnees/catalogue.mjs';
 import { donne } from './donnees/code.mjs';
 import { complete } from './donnees/cadrages.mjs';
 import { poseAussi } from './aussi.mjs';
-import { intentionDe, marque, suitesDe } from './suites.mjs';
+import { intentionDe, marque, poseAudit, poseFin, suitesDe } from './suites.mjs';
 import { pose } from './donnees/du-site.mjs';
 export { COLLECTIONS };
 
@@ -43,7 +43,7 @@ export async function ouvre({ SITE, contenus, CODE, aimant, computeReadingTime, 
   pose({ SITE, contenus, CODE, importe }); // les pages uniques dont le texte vit dans src/
   remplace(await catalogue({ contenus, importe, redirige, computeReadingTime, illustrations }));
   await complete(sharp);
-  const { rend, rendUnique } = await import('./rend.mjs');
+  const { rend, rendUnique, DESSINEES } = await import('./rend.mjs');
   const { LEAD_MAGNETS, LEAD_CAPTURE_COPY } = CODE;
   const ressources = Object.fromEntries(Object.entries(LEAD_MAGNETS).map(([slug, r]) => [slug, { bouton: LEAD_CAPTURE_COPY[slug].fr.submit, fichier: Boolean(r.attachments?.length) }]));
   return {
@@ -53,9 +53,19 @@ export async function ouvre({ SITE, contenus, CODE, aimant, computeReadingTime, 
       return { contenu, page: LISTES[nom] ? poseAussi(page, CODE[LISTES[nom]]()) : page };
     },
     async page(collection, slug) {
-      const contenu = await importe(collection, slug);
+      const contenu = await importe(collection, slug), seule = DESSINEES[contenu.page.route];
+      // sans relance à trois jours, la page « document envoyé » n'en annonce pas
+      const dessinee = seule === 'remerciement-ressource' && !relance ? 'remerciement-ressource-seule' : seule;
       const donnees = contenus(collection).find((e) => e.id === slug)?.data;
       const intention = collection === 'blog' ? intentionDe(CODE, slug, donnees) : null;
+      if (dessinee) {
+        const sien = await rendUnique(dessinee, { ressources, relance, dates: contenu.page });
+        const suites = suitesDe({ CODE, contenus, collection, slug, donnees, intention, corps: sien.page.corps }), maillage = CODE.meshForPath(contenu.page.route);
+        const finie = poseAussi(sien.page, maillage || suites.length ? { ...maillage, groups: [...suites, ...(maillage?.groups ?? [])] } : null, REVUES.has(collection) && !sien.signee && contenu.page.maj);
+        // un article dessiné propose aussi l'audit gratuit ; un billet reçoit le second bouton de son intention et la mesure de ses clics
+        if (['blog', 'guides', 'comparatifs'].includes(collection)) finie.corps = poseAudit(finie.corps);
+        return { dessinee, contenu: { ...contenu, sections: sien.contenu.sections }, page: intention ? { ...finie, corps: marque(poseFin(finie.corps, intention.bouton), intention.intent) } : finie };
+      }
       const page = gardeAncres(donnees, await rend(contenu.page.modele, contenu, donnees, { ressources, relance, fin: intention?.bouton }));
       const suites = suitesDe({ CODE, contenus, collection, slug, donnees, intention, corps: page.corps }), maillage = CODE.meshForPath(contenu.page.route);
       const finie = poseAussi(page, { ...maillage, groups: [...suites, ...(maillage?.groups ?? [])] }, REVUES.has(collection) && contenu.page.maj);
