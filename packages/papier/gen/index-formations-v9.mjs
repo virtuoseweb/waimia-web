@@ -1,10 +1,9 @@
 import { ecrire } from '../kit-v15/page.mjs'; import { entete } from '../kit-v15/base.mjs'; import { pied } from '../kit-v15/pied.mjs'; import { fil } from '../kit-v15/heros.mjs'; import { bouton } from '../kit-v15/blocs.mjs'; import { teinte } from '../kit-v15/teintes.mjs'; import { reserve, cssPapier } from '../kit-v15/papier.mjs'; import { cssChat } from '../kit-v15/scenes/chat.mjs'; import { textes } from '../kit-v15/textes.mjs';
-import { contenus, cssFiltre, cssRangs, jsFiltre } from './scenes/liste15.mjs'; import { fiche } from './scenes/liste15-corps.mjs';
+import { cssFiltre, cssRangs, jsFiltre } from './scenes/liste15.mjs'; import { fiche } from './scenes/liste15-corps.mjs';
 import { cssTerre, cssAtelier } from './scenes/index-formations15-formes.mjs'; import { cssGens } from './scenes/index-formations15-gens.mjs'; import { cssObjets } from './scenes/index-formations15-objets.mjs';
 import { cssPieces16 } from './scenes/index-formations16-pieces.mjs'; import { cssGens16 } from './scenes/index-formations16-gens.mjs'; import { heros16, cssHeros16 } from './scenes/index-formations16.mjs'; import { trieur, liste, cssListe16, jsLampe16 } from './scenes/index-formations16-liste.mjs'; import { corps, cssSuite16 } from './scenes/index-formations16-suite.mjs';
 const M = 'index-formations', T = await textes(M), L = T.catalogue.formations;
 const I = { avatar: '/_blob/783a37e1c787f91a04c42ed89d31bd62', simon: '/_blob/bc7dd80439284e33239c66b0a9e32f48' };
-const cat = contenus('formations'); for (const e of cat) if (!L.some((x) => x.slug === e.slug)) throw new Error('formation sans ligne : ' + e.slug); for (const x of L) if (!cat.some((e) => e.slug === x.slug)) throw new Error('ligne sans formation : ' + x.slug);
 const F = trieur(T.catalogue, L);
 const portes = [['/ressources/outils/plan-montee-en-competence-ia-equipe', 'Un modèle', 'conseil'], ['/ressources/guides/financement-formation-ia-opco', 'Un guide', 'auto'], ['/ressources/comparatifs/formateur-ia-organisme-freelance-agence', 'Un comparatif', 'agents']].map(([href, type, metier]) => { const f = fiche(href); if (!f.raison) throw new Error(`index-formations : ${href} n’a pas de raison`); return { metier, type, titre: f.bref, raison: f.raison, href }; });
 const S = corps({ T, I, portes });

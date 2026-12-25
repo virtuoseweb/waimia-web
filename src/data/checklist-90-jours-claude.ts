@@ -1,6 +1,7 @@
-// Checklist « 90 jours pour déployer Claude en PME » · texte source (unique) de la page
-// /ressources/outils/checklist-90-jours-claude et du PDF
-// private/telechargements/checklist-90-jours-claude-pme-waimia.pdf (scripts/gen-checklist-pdf.mjs).
+// Checklist « 90 jours pour déployer Claude en PME » · texte de la page
+// /ressources/outils/checklist-90-jours-claude.
+// Le PDF envoyé par e-mail suit la même méthode, semaine par semaine, avec son propre texte :
+// private/lead-magnets-src/checklist-90-jours-claude/texte.mjs. Ce qui change ici s'y reporte.
 //
 // Reprend la trame du guide /ressources/guides/claude-pme (6 prérequis, 3 phases de 30 jours)
 // et la rend actionnable : une case par action, un livrable par semaine, des indicateurs à
@@ -133,12 +134,12 @@ export const phases: ChecklistPhase[] = [
       },
       {
         label: 'Semaine 7',
-        title: 'Alléger la relecture',
+        title: 'Alléger le contrôle',
         items: [
-          { label: 'Passer d\'une relecture totale à une relecture par échantillon sur les cas simples.' },
-          { label: 'Garder la relecture totale sur les cas sensibles (clients, chiffres, juridique).' },
+          { label: 'Sur les cas simples, ne plus faire contrôler qu\'un échantillon. Celui qui envoie une réponse la relit toujours.' },
+          { label: 'Garder un contrôle complet sur les cas sensibles (clients, chiffres, juridique).' },
         ],
-        deliverable: 'Règle de relecture écrite, par type de cas.',
+        deliverable: 'Règle de contrôle écrite, par type de cas.',
       },
       {
         label: 'Semaine 8',
@@ -181,7 +182,7 @@ export const phases: ChecklistPhase[] = [
         title: 'Gouverner',
         items: [
           { label: 'Écrire qui valide un nouveau cas d\'usage et sur quels critères.' },
-          { label: 'Fixer la date de révision de la politique d\'usage (au moins tous les six mois).' },
+          { label: 'Fixer la date de révision de la politique d\'usage (au moins une fois par an, et à chaque nouvel outil).' },
           { label: 'Tenir un registre des agents : rôle, données lues, accès, responsable.' },
         ],
         deliverable: 'Registre des agents + règle de validation.',

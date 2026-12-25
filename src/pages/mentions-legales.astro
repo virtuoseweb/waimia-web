@@ -1,38 +1,12 @@
 ---
-// Page · /mentions-legales · Mentions légales
+// Route · /mentions-legales · Mentions légales, dans le nouveau design. Le texte est dans src/content/legal/mentions-legales.json.
 export const prerender = true;
 
-// Composé de · TrustLegalTemplate (TOC sticky + sections légales empilées)
-// Template-as-data (V5, 2026-07-19) : contenu en JSON (src/content/legal/mentions-legales.json).
-// Sections pré-rendues (headlineHtml/ledeHtml/sectionsHtml) capturées depuis le rendu réel,
-// même idiome que `body_sections[].html_fr` (cases/secteurs), injectées via `set:html`.
-
 import { getEntry } from 'astro:content';
-import TrustLegalTemplate from '../components/templates/TrustLegalTemplate.astro';
-import Callout from '../components/editorial/Callout.astro';
+import Papier from '../layouts/Papier.astro';
+import { pagePapier, texteLegalDe } from '../lib/papier';
 
-const entry = await getEntry('legal', 'mentions-legales');
-if (!entry) throw new Error('Collection "legal" · entrée "mentions-legales" introuvable.');
-const d = entry.data;
+const d = (await getEntry('legal', 'mentions-legales'))!.data;
+const { page, jsonLd } = await pagePapier('legal', 'mentions-legales');
 ---
-<TrustLegalTemplate
-  title={d.title!}
-  description={d.description!}
-  kickerFr={d.kickerFr!}
-  kickerEn={d.kickerEn!}
-  ctaSubjectFr={d.ctaSubjectFr!}
-  ctaSubjectEn={d.ctaSubjectEn!}
-  revisedAt={d.revisedAt!}
-  version={d.version}
-  sections={d.toc!}
-  showCta={false}
->
-  <Fragment slot="headline" set:html={d.headlineHtml} />
-  <Fragment slot="lede" set:html={d.ledeHtml} />
-  <Fragment slot="sections" set:html={d.sectionsHtml} />
-</TrustLegalTemplate>
-
-{/* Instance masquée : force le bundling du CSS scopé de Callout (cf commentaire cgv.astro). */}
-<div style="display:none" aria-hidden="true">
-  <Callout variant="info" cite="_"><p>_</p></Callout>
-</div>
+<Papier title={d.title!} description={d.description!} jsonLd={[texteLegalDe(d, Astro.url.pathname), ...jsonLd]} page={page} />

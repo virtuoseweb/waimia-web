@@ -1,12 +1,17 @@
 import { planH, anneaux } from '../../kit-v15/heros.mjs'; import { toits } from '../../kit-v15/calques.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs'; import { tram, VIF } from '../../kit-v15/scenes/abribus.mjs'; import { affichette } from '../../kit-v15/affichettes.mjs'; import { tirage } from '../../kit-v15/theatre.mjs';
-import { THEMES, court, ailleurs, choix15, DUREE, THEME } from './liste15.mjs'; import { coureur, lectrice } from './index-blog15-gens.mjs';
+import { THEMES, court, ailleurs, choix15, DUREE, THEME } from './liste15.mjs'; import { coureur, lectrice } from './index-blog15-gens.mjs'; import { Lettres } from './bibliotheque.mjs';
 
-export const vitrine = (l, n = 5) => { const r = []; for (const e of l) if (r.length < n && e.affiche && e.minutes && !r.some((x) => x.minutes === e.minutes || x.nom === e.nom)) r.push(e); return r.sort((a, b) => a.minutes - b.minutes); };
+// Les abris de la rue : un article récent au moins par arrêt, des durées toutes différentes, et des couleurs différentes tant qu'il y en a. On essaie les six plus récents de chaque durée
+export const vitrine = (l, arrets, n = 5) => {
+  const rang = new Map(l.map((e, i) => [e, i])), de = (m) => l.filter((e) => e.minutes === m && e.affiche).slice(0, 6), tot = (m) => rang.get(de(m)[0]), pleines = arrets.map((x) => x.vals.filter((m) => de(m).length).sort((a, b) => tot(a) - tot(b))).filter((x) => x.length);
+  const durees = [...pleines.map((x) => x[0]), ...pleines.flatMap((x) => x.slice(1)).sort((a, b) => tot(a) - tot(b))].slice(0, n); let mieux = [], note = Infinity;
+  const essaie = (i, pris, somme) => { if (somme >= note) return; if (i === durees.length) { mieux = pris; note = somme; return; } for (const e of de(durees[i])) essaie(i + 1, [...pris, e], somme + rang.get(e) + (pris.some((x) => x.nom === e.nom) ? l.length : 0)); };
+  essaie(0, [], 0); return mieux.sort((a, b) => a.minutes - b.minutes); };
 export const cadrer = (html, f) => { if (!f) return html; const [x0, x1] = f, pc = (v) => `${+(v / 14.56).toFixed(3)}%`; return html.replace(/--fen:[\d.]+/, `--fen:${x1 - x0}`).replace(/--ox:[\d.]+%/, `--ox:${pc((x0 + x1) / 2)}`).replace(/--a:[-\d.]+%;--z:[-\d.]+%;--r:[-\d.]+%/g, `--a:${pc(-x0)};--z:${pc(-x0)};--r:${pc(-x0)}`); };
 export const CADRE = { 'ia-agence-maison-chevalet': [372, 1332], 'guide-achat-claude-pme-piles': [300, 1100] };
 
 export function rue({ articles, p = 'li', question, consigne }) {
-  const v = vitrine(articles), arrets = choix15(articles, DUREE), [m0, m1] = [v[0].minutes, v.at(-1).minutes], large = (m) => Math.round(132 + 112 * (m1 > m0 ? (m - m0) / (m1 - m0) : 1)), a = (e) => arrets.findIndex((x) => x.vals.includes(e.minutes)), n = arrets.length;
+  const arrets = choix15(articles, DUREE), v = vitrine(articles, arrets), [m0, m1] = [v[0].minutes, v.at(-1).minutes], large = (m) => Math.round(132 + 112 * (m1 > m0 ? (m - m0) / (m1 - m0) : 1)), a = (e) => arrets.findIndex((x) => x.vals.includes(e.minutes)), n = arrets.length;
   const tel = new Set(arrets.map((_, i) => v.findIndex((e) => a(e) === i)).slice(1)), col = [84, ...v.map((e) => large(e.minutes) + 30), 188];
   const minou = '<svg class="ib-chat" viewBox="-52 -48 104 66" aria-hidden="true" focusable="false"><g id="ib-minou">' + chat({ pose: 'couche' }) + '</g></svg>', minouTel = '<svg class="ib-chat ib-chat-t" viewBox="-52 -48 104 66" aria-hidden="true" focusable="false"><use href="#ib-minou"/></svg>';
   const maj = (x) => x[0].toUpperCase() + x.slice(1), abris = v.map((e, i) => { const w = large(e.minutes), t = THEMES[e.theme][2] || THEMES[e.theme][0], [t1, t2] = [t.split(' ')[0], t.split(' ').slice(1).join(' ')];
@@ -20,7 +25,7 @@ ${arrets.map((_, i) => `.page:has(${choisi(i)}) .ib-ligne [data-a="${i}"],.heros
 ${arrets.map((_, i) => `.heros:has(.ib-ligne label[data-a="${i}"]:hover) .ib-abri[data-a="${i}"] .ap`).join(',')},.ib-abri a:is(:hover,:focus-visible) .ap{transform:translateX(var(--z)) scale(calc(var(--k)*1.06))}`;
   const ville = [[-2100, -400, 5], [-400, 1900, 21], [1900, 2700, 9]].map(([de, x, graine]) => `<path d="${toits({ de, a: x, sol: 800, h: [44, 128], graine, pas: [40, 104] })}"/>`).join('');
   return { css, articles: v, arrets, style: `--ib-col:${col.map((w, i) => (i && i < col.length - 1 ? `calc(${w}*var(--u))` : `${w}px`)).join(' ')};--ib-a:${col.slice(1, -1).reduce((s, x) => s + x, 0)};--ib-v:${col[0] + col.at(-1)}px;--ib-n:${n}`,
-    abris: `<ul class="ib-rue" aria-label="Cinq articles récents, du plus court au plus long"><li class="ib-cours" aria-hidden="true">${coureur}</li>${abris}<li class="ib-assis" aria-hidden="true">${lectrice}</li></ul>`,
+    abris: `<ul class="ib-rue" aria-label="${Lettres(v.length)} articles récents, du plus court au plus long"><li class="ib-cours" aria-hidden="true">${coureur}</li>${abris}<li class="ib-assis" aria-hidden="true">${lectrice}</li></ul>`,
     plans: `${planH(0, anneaux(1098, 640, [330, 282, 236]))}${planH(1, ville)}${planH(2, `<g class="ib-tram" style="--vif:${VIF.bleu}"><g transform="translate(560 288) scale(.727)">${tram('ib-vitres')}</g></g>`)}`,
     arrets: `<div class="ib-arrets"><p class="ib-q"><b>${question}</b> <span>${consigne}</span></p><div class="ib-ligne">${etiquettes}</div></div>` };
 }

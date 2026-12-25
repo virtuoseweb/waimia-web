@@ -1,126 +1,146 @@
-PACK DE 8 SKILLS CLAUDE POUR PME
-Waimia · waimia.com · version du 5 octobre 2026
-
-Ce dossier contient 8 skills prêts à adapter :
-
-  devis-commercial            brouillon de devis à partir d'une demande client
-  compte-rendu-reunion        compte rendu : décisions, actions, points ouverts
-  relance-facture-impayee     relance graduée d'une facture impayée
-  fiche-de-poste              fiche de poste et offre d'emploi non discriminante
-  veille-concurrentielle      note de veille sourcée et datée
-  rapport-mensuel-pilotage    rapport mensuel à partir d'exports chiffrés
-  charte-redactionnelle       votre ton de marque appliqué à tous les textes
-  tri-emails-entrants         tri, repérage des e-mails suspects, brouillons
-
-Le mode d'emploi complet (PDF) vous a été envoyé avec ce fichier.
+HUIT CONSIGNES PRÊTES À L’EMPLOI POUR CLAUDE (SKILLS)
+Waimia · waimia.com · version du 24 décembre 2026
 
 
-CONTENU DU ZIP
---------------
+COMMENCEZ ICI
+-------------
 
-  skills/            un dossier par skill (SKILL.md + fichiers à compléter)
-                     à utiliser pour Claude Code, ou pour modifier un skill
-  pour-claude-ai/    un fichier .zip par skill, prêt à téléverser sur claude.ai
-  LISEZ-MOI.txt      ce fichier
+N’installez qu’une consigne cette semaine, celle de la tâche qui vous prend
+le plus d’heures par mois. La fiche du PDF reçu avec ce dossier vous aide à
+la choisir.
 
-
-ÉTAPE 0 · ADAPTER AVANT D'INSTALLER (15 à 45 minutes par skill)
----------------------------------------------------------------
-
-Six skills s'appuient sur un fichier à compléter, placé dans leur dossier :
-
-  devis-commercial          grille-tarifaire.md et modele-devis.md
-  relance-facture-impayee   modeles-relance.md
-  veille-concurrentielle    concurrents.md
-  rapport-mensuel-pilotage  indicateurs.md
-  charte-redactionnelle     charte.md
-  tri-emails-entrants       categories.md
-
-Remplacez chaque [À COMPLÉTER] avec un éditeur de texte (TextEdit en mode
-texte brut, Bloc-notes, VS Code). Tant qu'un champ reste vide, Claude le
-signale au lieu d'inventer.
-
-Si vous modifiez un dossier, refaites son zip pour claude.ai (voir plus bas).
+Il vous faut un compte Claude Team ou Enterprise. En Europe, les conditions
+des comptes gratuits, Pro, Max et Ultra excluent l’usage professionnel.
 
 
-INSTALLER SUR CLAUDE.AI (application web, bureau, mobile)
----------------------------------------------------------
-
-Chemins vérifiés dans le centre d'aide d'Anthropic le 5 octobre 2026.
-L'interface évolue : si un libellé a changé, cherchez « Skills » dans
-les réglages.
-
-1. Activez l'exécution de code :
-   - Free, Pro, Max : Paramètres > Capacités (Settings > Capabilities),
-     option « Exécution de code et création de fichiers ».
-   - Team, Enterprise : un propriétaire de l'organisation active
-     « Code execution and file creation » et « Skills » dans
-     Paramètres de l'organisation > Plugins & skills, onglet « Policy ».
-
-2. Ouvrez Personnaliser > Skills (Customize > Skills).
-
-3. Cliquez sur « + », puis « + Create skill », puis « Upload a skill ».
-
-4. Choisissez un fichier du dossier pour-claude-ai/ (un skill à la fois).
-
-5. Vérifiez que le skill est activé dans la liste.
-
-Règle à connaître : un skill téléversé sur claude.ai est personnel. Sur les
-offres Team et Enterprise, un propriétaire peut aussi le mettre à
-disposition de toute l'organisation, et le partage entre collègues dépend
-d'un réglage d'administration (« Skill sharing »). Sur Free, Pro et Max,
-chaque personne installe ses propres skills.
-
-Refaire le zip d'un skill modifié : le zip doit contenir le dossier du
-skill à sa racine, et le nom du dossier doit être celui du skill.
-   - Mac : clic droit sur le dossier skills/devis-commercial > Compresser.
-   - Windows : clic droit sur le dossier > Envoyer vers > Dossier compressé.
-
-
-INSTALLER DANS CLAUDE CODE
+CE QUE CONTIENT LE DOSSIER
 --------------------------
 
-Copiez le dossier du skill (pas le zip) dans l'un de ces emplacements :
+  skills/            un dossier par consigne, à ouvrir pour l’adapter
+  pour-claude-ai/    les mêmes consignes en zip, prêtes à ajouter à Claude
+  LISEZ-MOI.txt      ce fichier
 
-   ~/.claude/skills/<nom-du-skill>/     pour vous, dans tous vos projets
-   .claude/skills/<nom-du-skill>/       pour un projet (à versionner avec
-                                        le projet pour le partager)
+  Consigne                    Ce que Claude prépare
+  devis-commercial            un brouillon de devis, avec vos prix
+  compte-rendu-reunion        les décisions, les actions, les points ouverts
+  relance-facture-impayee     la relance qui correspond au retard
+  fiche-de-poste              une fiche de poste et une annonce
+  veille-concurrentielle      une note où chaque fait porte sa source
+  rapport-mensuel-pilotage    vos indicateurs du mois et leurs écarts
+  charte-redactionnelle       vos textes publics, avec votre ton
+  tri-emails-entrants         le tri de vos messages et des réponses à relire
 
-Exemple sur Mac ou Linux, depuis le dossier décompressé :
+
+1. REMPLISSEZ LE FICHIER
+------------------------
+
+Comptez 15 à 45 minutes, selon notre estimation. Ouvrez le dossier de la
+consigne, puis le fichier indiqué ici :
+
+  devis-commercial            grille-tarifaire.md, haut de modele-devis.md
+  relance-facture-impayee     modeles-relance.md
+  veille-concurrentielle      concurrents.md
+  rapport-mensuel-pilotage    indicateurs.md
+  charte-redactionnelle       charte.md
+  tri-emails-entrants         categories.md
+
+Le compte rendu et la fiche de poste s’utilisent sans rien remplir.
+
+Remplacez chaque [À COMPLÉTER] avec un éditeur de texte simple : Bloc-notes
+sur Windows, TextEdit en mode texte brut sur Mac. Si un champ reste vide,
+Claude a pour ordre de le dire au lieu d’inventer. Dans modele-devis.md,
+écrivez seulement l’identité de votre entreprise, en haut.
+
+
+2. REFAITES LE ZIP
+------------------
+
+Après chaque modification, compressez le dossier entier, sans changer son
+nom.
+
+  Mac        clic droit sur le dossier, puis Compresser
+  Windows    clic droit, Envoyer vers, Dossier compressé
+
+Quand on ouvre le zip, on doit d’abord voir le dossier de la consigne.
+Sinon, Claude refuse le fichier.
+
+
+3. AJOUTEZ LA CONSIGNE À CLAUDE
+-------------------------------
+
+Chemins relus le 24 décembre 2026 dans l’aide d’Anthropic, l’éditeur de
+Claude. Les menus sont donnés en anglais, comme dans cette aide.
+
+  1. Dans la colonne de gauche, ouvrez Plugins (ou claude.ai/plugins).
+  2. Cliquez sur Add, puis sur Upload plugin.
+  3. Choisissez le zip. La consigne apparaît dans Your plugins.
+
+Si vous voyez encore Customize dans la colonne de gauche, passez par
+Customize, Skills, puis le bouton +, Create skill et Upload a skill.
+
+Si un menu a changé, cherchez « Skills » dans les réglages. Sur Enterprise,
+un propriétaire du compte doit d’abord autoriser les skills et l’exécution
+de code.
+
+
+4. FAITES TROIS ESSAIS
+----------------------
+
+  1. Une vraie demande récente, sans nom de client.
+     Le format est bon et chaque chiffre est juste.
+  2. La même demande, avec une information en moins.
+     Claude pose la question au lieu de deviner.
+  3. Une demande sans rapport.
+     La consigne ne se déclenche pas.
+
+Si l’un des trois échoue, le PDF donne les causes les plus courantes.
+
+
+5. DONNEZ-LA À TOUTE L’ÉQUIPE
+-----------------------------
+
+Au départ, vous êtes seul à voir une consigne que vous ajoutez. Pour la
+donner à tous, un propriétaire du compte ouvre Organization settings,
+Plugins & skills, puis Add et Upload a skill. Chacun la reçoit, déjà activée.
+
+Faites relire toute consigne avant de la publier. Sur Team, la publication
+est ouverte à tous par défaut. Dans l’onglet Policy, choisissez « Requires
+review ».
+
+
+6. SI VOUS UTILISEZ CLAUDE CODE
+-------------------------------
+
+Les consignes activées dans Claude se chargent aussi dans Claude Code, avec
+le même compte, à partir de la version 2.1.273. L’inverse n’est pas vrai.
+
+Si vous vous connectez avec une clé d’API, copiez le dossier vous-même :
 
    mkdir -p ~/.claude/skills
    cp -R skills/devis-commercial ~/.claude/skills/
 
-Claude Code utilise le skill quand votre demande correspond à sa
-description, ou quand vous tapez /devis-commercial.
-
-Les skills ne se synchronisent pas entre claude.ai, Claude Code et l'API :
-installez-les sur chaque surface que vous utilisez.
+Pour un seul projet, copiez-le dans .claude/skills/ à la racine du projet.
 
 
-TESTER
-------
+AVANT D’INSTALLER, PARTOUT
+--------------------------
 
-Pour chaque skill, faites trois essais avant de l'utiliser pour de vrai :
-  1. une demande normale (ex. « prépare le devis pour cette demande »),
-  2. une demande incomplète (Claude doit poser des questions),
-  3. une demande qui ne le concerne pas (le skill ne doit pas se déclencher).
-Le PDF détaille la méthode et les erreurs fréquentes.
+Lisez toute consigne avant de l’installer. Un fichier malveillant peut faire
+sortir vos données. Celles de ce dossier sont du texte seul, sans programme
+ni appel à un site.
 
+N’y écrivez ni mot de passe, ni nom de client ou de salarié.
 
-SÉCURITÉ
---------
-
-N'installez que des skills dont vous avez lu le contenu. Ceux-ci ne
-contiennent que du texte : aucun script, aucun appel réseau.
-Relisez toujours ce que Claude produit avant de l'envoyer à un client,
-un candidat ou un fournisseur.
+Ces consignes préparent des brouillons. Une personne relit et décide avant
+tout envoi. Faites relire une fois vos modèles de devis et de mise en demeure
+par votre expert-comptable ou votre avocat.
 
 
 POUR ALLER PLUS LOIN
 --------------------
 
-Partager ces skills avec toute une équipe, les relier à vos outils
-(messagerie, CRM, facturation) ou les faire écrire sur vos propres
-processus : https://waimia.com/ressources/guides/claude-skills
-Audit gratuit : https://waimia.com/contact#offer=audit-ia-pme&intent=audit
+Écrire vos propres consignes, ou les relier à vos logiciels :
+https://waimia.com/ressources/guides/claude-skills
+
+Audit gratuit de 45 minutes en visio, avec Simon :
+https://waimia.com/contact?offer=audit-ia-pme&intent=audit#rdv

@@ -1,10 +1,12 @@
 // Ressource verrouillée : Plan de montée en compétence IA d'une équipe.
-// Livrée uniquement par e-mail : private/telechargements/plan-montee-en-competence-ia-equipe.pdf (PDF A4, 9 pages).
-// Source : private/lead-magnets-src/plan-montee-en-competence-ia-equipe/index.html ; génération :
-// node scripts/gen-lead-pdf.mjs plan-montee-en-competence-ia-equipe --footer "Plan de montée en compétence IA d'une équipe · waimia.com"
-// Faits : documentation d'éditeurs et sources publiques relevées dans les guides Waimia correspondants
-// (voir la liste des sources en fin de PDF) ; aucun prix ni chiffre de marché.
+// Livrée uniquement par e-mail : private/telechargements/plan-montee-en-competence-ia-equipe.pdf.
+// Texte du PDF : private/lead-magnets-src/plan-montee-en-competence-ia-equipe/texte.mjs ; génération : node scripts/gen-lead-pdf.mjs plan-montee-en-competence-ia-equipe
+// Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
+// Faits : France compétences, Constructys, OPCO Santé, Atlas et AKTO (sources datées en fin de PDF) ; prix Waimia : src/data/pricing.ts.
 import type { LeadMagnetPage } from './types';
+import { PAGES_PDF } from '../ressources-envoi.generated.ts';
+
+const pages = PAGES_PDF['plan-montee-en-competence-ia-equipe'];
 
 export const data: LeadMagnetPage = {
   slug: "plan-montee-en-competence-ia-equipe",
@@ -12,55 +14,55 @@ export const data: LeadMagnetPage = {
   title_en: "AI upskilling plan for a team",
   kicker_fr: "PDF · Dirigeants et responsables de PME",
   kicker_en: "PDF · SMB owners and managers",
-  promise_fr: "Un plan à remplir en une séance pour former une équipe à l'IA : les tâches à changer, le niveau visé par rôle, le parcours, les règles d'usage, les mesures à relever, et les sept étapes d'un dossier de financement par un OPCO.",
-  promise_en: "A plan to fill in during one session to train a team in AI: the tasks to change, the target level per role, the path, usage rules, the measures to track, and the seven steps of a funding application to an OPCO.",
-  format_fr: "PDF A4 · 9 pages",
-  format_en: "A4 PDF · 9 pages",
+  promise_fr: "Un plan à remplir en une séance pour former une équipe à l'IA : qui former d'abord, sur quelle tâche, ce qui doit être prêt avant la session et ce qu'il faut relever à 30 et 90 jours. Avec les questions à poser à l'organisme et les règles de financement par un OPCO.",
+  promise_en: "A plan to fill in during one session to train a team in AI: who to train first, on which task, what must be ready before the session and what to record at 30 and 90 days. With the questions to ask the training provider and the rules for OPCO funding.",
+  format_fr: `PDF · ${pages} pages`,
+  format_en: `PDF · ${pages} pages`,
   forWho_fr: [
     "Le dirigeant de PME qui veut former son équipe à l'IA sans acheter une session générale qui ne changera rien.",
     "Le responsable RH ou formation qui monte le dossier et doit le présenter à l'OPCO.",
-    "Le responsable d'équipe désigné référent, qui doit mesurer l'effet de la formation à 30, 60 et 90 jours.",
+    "Le responsable d'équipe désigné référent, qui doit mesurer l'effet de la formation à 30 et 90 jours.",
   ],
   forWho_en: [
     "The SMB owner who wants to train the team in AI without buying a generic session that changes nothing.",
     "The HR or training lead building the application and presenting it to the OPCO.",
-    "The team lead appointed as referent, who must measure the effect of training at 30, 60 and 90 days.",
+    "The team lead appointed as referent, who must measure the effect of training at 30 and 90 days.",
   ],
   inside_fr: [
-    { title: "Comment utiliser ce plan", desc: "Le déroulé en cinq temps, les étiquettes Source et Pratique, et ce que le plan ne fait pas." },
-    { title: "Partir des tâches", desc: "Un tableau d'inventaire par équipe : tâche, fréquence, temps relevé, données sensibles." },
-    { title: "Fixer le niveau cible de chaque rôle", desc: "Quatre niveaux, de spectateur à référent, avec la preuve qui atteste chacun, et le tableau par rôle." },
-    { title: "Construire le parcours", desc: "Avant, deux sessions, pratique, mise en habitude, et six questions à poser à un organisme." },
-    { title: "Poser les règles d'usage", desc: "Les cinq questions à trancher avant la première session." },
-    { title: "Dossier OPCO, puis mesures", desc: "Les sept étapes de financement, avec Qualiopi, les délais et la TVA, et les relevés à 30, 60 et 90 jours." },
+    { title: "Votre tâche de départ", desc: "La fiche à remplir : les tâches de chaque semaine, celle par laquelle commencer, quatre cases à régler avant, et la preuve que cela sert." },
+    { title: "Ce que votre fiche vous dit", desc: "Cinq cas, de « rien à acheter pour l'instant » à « formez cette personne maintenant »." },
+    { title: "Quatre niveaux, et la preuve de chacun", desc: "De spectateur à référent : ce que la personne sait montrer." },
+    { title: "Six questions à poser à l'organisme", desc: "Programme, durée, Qualiopi, prix, supports, suivi, puis le tarif des sessions de Waimia." },
+    { title: "Faire financer la formation", desc: "Trouver votre OPCO, vérifier Qualiopi, déposer le dossier avant le début, prévoir d'avancer l'argent." },
+    { title: "À 90 jours, trois issues", desc: "Former la personne suivante, accompagner, ou revoir le référent et les règles avant de racheter une formation." },
   ],
   inside_en: [
-    { title: "How to use the plan", desc: "The five-step routine, the Source and Practice labels, and what the plan does not do." },
-    { title: "Start from tasks", desc: "An inventory table per team: task, frequency, time recorded, sensitive data." },
-    { title: "Set each role's target level", desc: "Four levels, from spectator to referent, with the proof for each, and the table per role." },
-    { title: "Build the path", desc: "Before, two sessions, practice, habit, and six questions to ask a training provider." },
-    { title: "Set usage rules", desc: "The five questions to settle before the first session." },
-    { title: "OPCO file, then measures", desc: "The seven funding steps, with Qualiopi, deadlines and VAT, and the readings at 30, 60 and 90 days." },
+    { title: "Your starting task", desc: "The sheet to fill in: the weekly tasks, the one to start with, four boxes to settle first, and the proof that it is useful." },
+    { title: "What your sheet tells you", desc: "Five cases, from \"nothing to buy for now\" to \"train this person now\"." },
+    { title: "Four levels, and the proof of each", desc: "From spectator to referent: what the person can show." },
+    { title: "Six questions to ask the provider", desc: "Programme, length, Qualiopi, price, materials, follow-up, then the price of Waimia's sessions." },
+    { title: "Getting the training funded", desc: "Find your OPCO, check Qualiopi, file before the start, plan to pay first." },
+    { title: "Three outcomes at 90 days", desc: "Train the next person, support, or review the referent and the rules before buying more training." },
   ],
-  extract_fr: "<p><strong>Extrait du chapitre 6 : la certification de l'organisme.</strong> Sans Qualiopi, un OPCO ne peut pas financer l'action. France compétences l'exige depuis le 1er janvier 2022 de tout prestataire qui veut accéder à des fonds publics ou mutualisés.</p><ul><li>La liste publique des organismes de formation indique si la certification est en cours de validité.</li><li>Un organisme certifié peut voir un dossier refusé : Qualiopi atteste un cadre qualité, pas la décision de l'OPCO.</li></ul>",
-  extract_en: "<p><strong>Extract from chapter 6: the provider's certification.</strong> Without Qualiopi, an OPCO cannot fund the training. France compétences has required it since 1 January 2022 from any provider seeking public or pooled funds.</p><ul><li>The public list of training providers shows whether the certification is current.</li><li>A certified provider can still see an application refused: Qualiopi attests a quality framework, not the OPCO's decision.</li></ul>",
+  extract_fr: "<p><strong>Extrait : faire financer la formation.</strong> Votre OPCO, ou opérateur de compétences, gère les fonds de formation de votre branche. Lui seul peut vous dire oui.</p><ul><li>Qualiopi est exigée depuis le 1er janvier 2022 pour accéder aux fonds publics ou mutualisés. Elle ne garantit pas la prise en charge.</li><li>Le dossier se dépose avant le début : au moins 15 jours calendaires avant chez Constructys, deux mois chez OPCO Santé pour une réponse garantie.</li><li>Depuis le 1er octobre 2026, vous payez en principe l'organisme, puis l'OPCO vous rembourse.</li></ul>",
+  extract_en: "<p><strong>Extract: getting the training funded.</strong> Your OPCO manages the training funds of your sector in France. It alone can say yes.</p><ul><li>Qualiopi certification has been required since 1 January 2022 to access public or pooled funds. It does not guarantee funding.</li><li>The application is filed before the start: at least 15 calendar days before with Constructys, two months with OPCO Santé for a guaranteed answer.</li><li>Since 1 October 2026, you pay the provider in principle, then the OPCO reimburses you.</li></ul>",
   faq_fr: [
     { q: "Le plan dit-il si mon OPCO financera ma formation ?", a: "Non. Seule la réponse de votre OPCO compte, et ni un organisme ni Waimia ne peuvent la donner à sa place. Le plan ne fixe aucun taux de prise en charge." },
     { q: "Faut-il être certifié Qualiopi pour utiliser le plan ?", a: "Le plan s'utilise sans certification. En revanche, un OPCO ne finance pas un organisme sans Qualiopi : c'est l'un des points à vérifier avant de signer." },
-    { q: "Le plan promet-il un gain de productivité ?", a: "Non. Aucune source lue ne chiffre l'effet d'une formation IA sur la productivité d'une PME. Le plan vous fait relever vos propres chiffres à 30, 60 et 90 jours." },
+    { q: "Le plan promet-il un gain de productivité ?", a: "Non. Aucune source lue ne chiffre l'effet d'une formation IA sur la productivité d'une PME. Le plan vous fait relever vos propres chiffres au départ, à 30 et à 90 jours." },
     { q: "Que devient mon adresse e-mail ?", a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic." },
   ],
   faq_en: [
     { q: "Does the plan say whether my OPCO will fund the training?", a: "No. Only your OPCO's answer counts, and neither a provider nor Waimia can give it in its place. The plan sets no funding rate." },
     { q: "Do I need Qualiopi certification to use the plan?", a: "The plan works without it. However, an OPCO does not fund a provider without Qualiopi: it is one of the points to check before signing." },
-    { q: "Does the plan promise a productivity gain?", a: "No. No source read quantifies the effect of AI training on an SMB's productivity. The plan has you record your own figures at 30, 60 and 90 days." },
+    { q: "Does the plan promise a productivity gain?", a: "No. No source read quantifies the effect of AI training on an SMB's productivity. The plan has you record your own figures at the start, at 30 and at 90 days." },
     { q: "What happens to my email address?", a: "It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click." },
   ],
   relatedPages: ["/ressources/guides/financement-formation-ia-opco", "/formations", "/ressources/outils/charte-ia-entreprise", "/ressources/diagnostics/maturite-ia"],
   seoTitle_fr: "Plan de montée en compétence IA d'une équipe (PDF)",
   seoTitle_en: "AI upskilling plan for a team (free PDF)",
-  seoDescription_fr: "Plan de montée en compétence IA d'une équipe en PDF : tâches, niveaux par rôle, parcours, règles d'usage, dossier OPCO, mesures. Gratuit.",
-  seoDescription_en: "AI upskilling plan for a team as a free PDF: tasks, levels per role, path, usage rules, OPCO funding file, measures.",
+  seoDescription_fr: "Plan de montée en compétence IA d'une équipe en PDF : tâche de départ, niveaux, questions à l'organisme, dossier OPCO, relevés à 30 et 90 jours. Gratuit.",
+  seoDescription_en: "AI upskilling plan for a team as a free PDF: starting task, levels, questions for the provider, OPCO funding, readings at 30 and 90 days.",
   publishedAt: '2026-12-14',
-  updatedAt: '2026-12-14',
+  updatedAt: '2026-12-25',
 };

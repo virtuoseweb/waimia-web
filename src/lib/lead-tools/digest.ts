@@ -1,10 +1,12 @@
-// Restitution courte d'un résultat d'outil pour les e-mails (visiteur et alerte interne) :
-// chiffres clés, lignes détaillées, « angle de reprise » déterministe (aucun LLM) et brouillon
-// de réponse. Tout dérive du résultat recalculé côté serveur.
+// Restitution courte d'un résultat d'outil pour les e-mails : les chiffres clés, communs au visiteur et à l'alerte
+// interne ; puis, pour l'alerte seule, les lignes détaillées, un « angle de reprise » déterministe (aucun LLM) et un
+// brouillon de réponse. Les phrases adressées au visiteur sont dans ../emails/rapports.ts. Tout dérive du résultat
+// recalculé côté serveur.
 import type { DiagnosticResult, LeadToolResult } from './index';
 import { LEAD_TOOL_LABEL } from './index';
 import { ROI_SENSITIVITY_KEY } from './roi';
 import { AUDIT_RDV_URL } from './links';
+import { AUDIT_DUREE } from '../../data/conversion';
 
 const nf = (v: number, d = 0) => new Intl.NumberFormat('fr-FR', { maximumFractionDigits: d }).format(v).replace(/\u202F/g, '\u00A0');
 const eur = (v: number) =>
@@ -13,8 +15,6 @@ const eur = (v: number) =>
 export interface DigestMetric {
   label: string;
   value: string;
-  /** Mise en avant (accent). */
-  accent?: boolean;
 }
 export interface DigestRow {
   label: string;
@@ -28,10 +28,6 @@ export interface DigestSection {
 
 export interface LeadToolDigest {
   toolLabel: string;
-  /** Objet de l'e-mail au visiteur. */
-  visitorSubject: string;
-  /** Ligne de prévisualisation. */
-  preview: string;
   /** Une phrase de résultat (alerte interne, en-tête). */
   headline: string;
   metrics: DigestMetric[];
@@ -39,8 +35,6 @@ export interface LeadToolDigest {
   sections: DigestSection[];
   /** 2 à 3 phrases pour reprendre le contact. */
   angle: string[];
-  /** Nombre de pages du rapport PDF. */
-  pages: number;
 }
 
 /**
@@ -68,20 +62,17 @@ function budgetShort(plafond: number, coutMensuel: number): string {
   return coutMensuel > 0 ? 'pas de retour en 12 mois' : 'budget max nul';
 }
 
-export function digestLeadTool(res: LeadToolResult, opts: { hasPdf?: boolean } = {}): LeadToolDigest {
-  const hasPdf = opts.hasPdf !== false;
+export function digestLeadTool(res: LeadToolResult): LeadToolDigest {
   if (res.tool === 'diagnostic-maturite-ia') {
     const { even, maximal, named } = diagSpread(res);
     const nDims = res.dims.length;
     return {
       toolLabel: LEAD_TOOL_LABEL[res.tool],
-      visitorSubject: `Votre rapport de maturité IA · niveau ${res.level.level} sur 5`,
-      preview: `Niveau ${res.level.level} sur 5, ${res.level.name}. ${hasPdf ? 'Votre rapport complet est en pièce jointe.' : 'Votre résultat est détaillé dans cet e-mail.'}`,
       headline: `Niveau ${res.level.level} sur 5 (${res.level.name}) · ${res.total}/${res.max} · ${
         named ? `à traiter en premier : ${named.name}` : maximal ? 'niveau maximal, aucune dimension en retrait' : even ? 'aucune dimension en retrait' : 'aucun point faible'
       }`,
       metrics: [
-        { label: 'Niveau', value: `${res.level.level} sur 5 · ${res.level.name}`, accent: true },
+        { label: 'Niveau', value: `${res.level.level} sur 5 · ${res.level.name}` },
         { label: 'Score', value: `${res.total} sur ${res.max}` },
         named
           ? { label: 'À traiter en premier', value: named.name }
@@ -120,7 +111,6 @@ export function digestLeadTool(res: LeadToolResult, opts: { hasPdf?: boolean } =
             `Ouvrir par la question « ${named.lowest.text} » : réponse « ${named.lowest.answer} ».`,
             `Le rapport lui suggère : « ${res.order} ${res.level.next} »`,
           ],
-      pages: 4,
     };
   }
   const v = res.values;
@@ -129,11 +119,9 @@ export function digestLeadTool(res: LeadToolResult, opts: { hasPdf?: boolean } =
   const noPayback = cout > 0 && v.plafond <= 0;
   return {
     toolLabel: LEAD_TOOL_LABEL[res.tool],
-    visitorSubject: `Votre estimation · ${nf(v.heuresAn)} heures récupérables par an`,
-    preview: `${nf(v.heuresAn)} heures par an, ${eur(v.valeurAn)} de valeur. ${hasPdf ? 'Votre rapport complet est en pièce jointe.' : 'Votre résultat est détaillé dans cet e-mail.'}`,
     headline: `${nf(v.heuresAn)} h/an · ${eur(v.valeurAn)}/an · ${budgetShort(v.plafond, cout)}`,
     metrics: [
-      { label: 'Heures récupérables par an', value: `${nf(v.heuresAn)} h`, accent: true },
+      { label: 'Heures récupérables par an', value: `${nf(v.heuresAn)} h` },
       { label: 'Valeur de ce temps par an', value: eur(v.valeurAn) },
       { label: 'Budget maximal, retour en 12 mois', value: budgetValue(v.plafond, cout) },
     ],
@@ -165,7 +153,6 @@ export function digestLeadTool(res: LeadToolResult, opts: { hasPdf?: boolean } =
             ? 'Coût de fonctionnement laissé à zéro : le plafond est surestimé, à corriger ensemble.'
             : `Coût de fonctionnement déclaré : ${eur(cout)} par mois.`,
     ],
-    pages: 3,
   };
 }
 
@@ -204,7 +191,7 @@ export function replyDraft(res: LeadToolResult): { subject: string; paragraphs: 
             : `${even ? 'Aucune dimension ne ressort en retrait' : 'Rien ne bloque'} : le plus utile est de partir de ce que vous voulez réaliser en premier. Quel est le premier chantier que vous avez en tête ?`,
           res.level.noAudit
             ? 'Si vous avez un sujet précis en tête, décrivez-le en répondant à cet e-mail.'
-            : `Si c'est utile, on peut en parler 45 minutes en visio, gratuitement : ${AUDIT_RDV_URL}`,
+            : `Si c'est utile, on peut en parler ${AUDIT_DUREE.fr} en visio, gratuitement : ${AUDIT_RDV_URL}`,
           'Bien à vous,\nWaimia',
         ],
       };
@@ -217,7 +204,7 @@ export function replyDraft(res: LeadToolResult): { subject: string; paragraphs: 
         // Niveau 1 : la consigne d'abord, sinon la question et l'audit se lisent comme un projet à lancer.
         ...(res.level.level === 1 ? [res.level.next] : []),
         `Une question pour aller plus loin : sur « ${named.lowest.text} », vous avez répondu « ${named.lowest.answer} ». Qu'est-ce qui bloque aujourd'hui de ce côté ?`,
-        `Si c'est utile, on peut en parler 45 minutes en visio, gratuitement : ${AUDIT_RDV_URL}`,
+        `Si c'est utile, on peut en parler ${AUDIT_DUREE.fr} en visio, gratuitement : ${AUDIT_RDV_URL}`,
         'Bien à vous,\nWaimia',
       ],
     };
@@ -236,7 +223,7 @@ export function replyDraft(res: LeadToolResult): { subject: string; paragraphs: 
       'Bonjour,',
       `Merci d'avoir utilisé le calculateur sur waimia.com. Avec vos hypothèses, ${estimate}`,
       `L'hypothèse la plus fragile est la part automatisable (${nf(res.inputs[ROI_SENSITIVITY_KEY])} %). Quelles sont les tâches que vous aviez en tête ?`,
-      `Si c'est utile, on peut les passer en revue 45 minutes en visio, gratuitement : ${AUDIT_RDV_URL}`,
+      `Si c'est utile, on peut les passer en revue ${AUDIT_DUREE.fr} en visio, gratuitement : ${AUDIT_RDV_URL}`,
       'Bien à vous,\nWaimia',
     ],
   };

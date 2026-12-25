@@ -6,7 +6,7 @@ const outil = (nom) => (nom ? sansMots(nom).replace(/^<span[^>]*>\s*<svg[^>]*>/,
 const POIGNEE = '<svg class="lt-co qc-p" viewBox="0 0 64 24" width="64" height="24" aria-hidden="true" focusable="false"><path class="lt-co-o" d="M2 8H62C62 20 50 27 32 27S2 20 2 8Z" transform="translate(-5 6)"/><path class="lt-co-a" d="M0 4H64V9C62 19 50 24 32 24S2 19 0 9Z"/><path class="lt-co-b" d="M0 4H64V9H0Z"/></svg>';
 const TYPES = ['fiche', 'grille', 'devis', 'bon'];
 export const pieces = (L) => { const k = L.length, col = k < 5 ? k : 3;
-  return `<ol class="qc${col === 4 ? '' : ' qc-3'}" style="--k:${col}">${L.map((c, i) => { const bas = c.l.length > 1 ? c.l.slice(1) : c.l, haut = c.l.length > 1 ? c.l[0] : null, dit = ([a, b]) => `${a ? `<b class="qc-l">${riche(a)}</b> ` : ''}${riche(b)}`; return `<li style="--i:${i % col}"><div class="qc-t"><h3>${riche(c.t)}</h3>${haut ? `<p class="qc-s">${dit(haut)}</p>` : ''}</div>
+  return `<ol class="qc${col === 4 ? '' : ' qc-3'}" style="--k:${col}">${L.map((c, i) => { const bas = c.l.length > 1 ? c.l.slice(1) : c.l, haut = c.l.length > 1 ? c.l[0] : null, dit = ([a, b]) => `${a ? `<b class="qc-l">${riche(a)}</b> ` : ''}${riche(b).replace(/→ /g, '→&nbsp;')}`; return `<li style="--i:${i % col}"><div class="qc-t"><h3>${riche(c.t).replace(/ &amp; /g, ' &amp;&nbsp;')}</h3>${haut ? `<p class="qc-s">${dit(haut)}</p>` : ''}</div>
 <div class="qc-b" aria-hidden="true" data-visuel><span class="qc-c"></span><svg class="qc-f" viewBox="-20 -20 150 190" width="150" height="190" focusable="false">${feuille({ x: 0, y: 0, r: [-13, 11, -9, 14][i % 4], e: 1, type: TYPES[i % 4], ton: 'e', om: 0 })}</svg>${outil(c.objet)}</div>
 <div class="lt-f qc-a"><div>${bas.map((x) => `<p>${dit(x)}</p>`).join('')}</div>${POIGNEE}</div></li>`; }).join('')}</ol>`; };
 
@@ -34,8 +34,8 @@ export const cssPieces = `
 @media (max-width:900px){
 .lt-s.lt-cr{padding:50px 0 0}.lt-cr>.lt-inv{margin-inline:var(--marge)}
 .page .qc{grid-template-columns:minmax(0,1fr);gap:26px;padding:0 0 30px;margin-top:26px;box-shadow:none}
-.qc>li{grid-row:auto;grid-template:auto auto/minmax(0,1fr) 148px;column-gap:4px}
-.qc-t{padding:0 10px 38px var(--marge)}.lt-s .qc h3{font-size:24px}.lt-s .qc-s{margin-top:7px;font-size:17px}
+.qc>li{grid-row:auto;grid-template:auto auto/minmax(min-content,1fr) minmax(0,148px);column-gap:4px}
+.qc-t{padding:0 10px 38px var(--marge)}.lt-s .qc h3{font-size:clamp(20px,6.15vw,24px)}.lt-s .qc-s{margin-top:7px;font-size:17px}
 .qc-b{align-self:end;grid-template-columns:minmax(0,1fr);height:122px;margin-right:12px;clip-path:inset(-160px -40px -1px -400px)}.qc-c{height:26px;left:auto;right:-12px;width:100vw}.qc-f{margin-bottom:-18px;translate:-34% 0}.qc-o{width:162px;height:162px;max-width:none;margin-bottom:-10px}
 .qc-a{grid-column:1/-1;grid-template:auto/minmax(0,1fr);padding:14px 14px 18px}.qc-a::before{inset:8px -20px}.qc-p{display:none}.qc-a>div{padding:9px 14px 11px}.lt-s .qc-a p{font-size:17px}
 }

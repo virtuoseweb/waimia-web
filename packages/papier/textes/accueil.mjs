@@ -1,5 +1,24 @@
+import cat from '../donnees/catalogue.mjs';
+
+// « Par où commencer » : [adresse, titre, ce qu'on y trouve, les rôles à qui la page sert]. Une page retirée du site sort de la liste ; son type vient du catalogue
+const ROLES = ['Je dirige', 'Je tiens les comptes', 'Je gère les équipes', "Je m'occupe des outils"];
+const TYPE = { cases: 'Cas client', services: 'Service', 'cas-usages': "Cas d'usage", formations: 'Formation', comparatifs: 'Comparatif', diagnostics: 'Diagnostic', guides: 'Guide', outils: 'Outil', article: 'Article' };
+const SERVIES = new Map([['/audit-ia-pme', 'services'], ...cat.filter((c) => !c.noindex).map((c) => [c.url, c.genre])]); // la page de l'audit n'est dans aucune collection
+const LIGNES = [
+  ['/cas-clients/amploi', 'Cas client Amploi', 'Du formulaire à HubSpot en six semaines.', [0, 3]],
+  ['/audit-ia-pme', "Comment se passe l'audit", 'Le déroulé minute par minute, et ce que vous recevez.', [0, 1]],
+  ['/cas-usages/finance-comptabilite', 'Finance et comptabilité', "Ce que l'IA prend en charge, ce qui reste au comptable.", [1]],
+  ['/cas-usages/rh', 'Ressources humaines', 'Arrivées, départs, rappels, paie et congés.', [2]],
+  ['/formations/automatisation', 'Formation automatisation', 'Relier vos logiciels vous-même, sans prestataire.', [2, 3]],
+  ['/ressources/comparatifs/n8n-vs-make', 'n8n ou Make', 'Facturation, hébergement, maintenance, puis un verdict par cas.', [3]],
+  ['/ressources/diagnostics/maturite-ia', 'Diagnostic de maturité IA', 'Votre niveau, et le point à traiter en premier.', [0, 1, 2]],
+].filter(([u]) => SERVIES.has(u));
+const CHOIX = ROLES.map((_, r) => LIGNES.flatMap(([, , , roles], i) => (roles.includes(r) ? [i] : [])));
+const VILLES = cat.filter((c) => c.genre === 'implantations' && !c.noindex).length;
+const L = (n) => ['zéro', 'une', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize'][n] || String(n);
+
 export default {
-  page: { modele: 'accueil', route: '/', requete: 'agence ia', title: 'Waimia, Agence IA pour PME : automatisation et agents' },
+  page: { modele: 'accueil', route: '/', requete: 'agence ia', title: 'Waimia, Agence IA pour PME\u00a0: automatisation et agents', description: 'Agence IA pour PME\u00a0: on audite vos processus, puis on met en production automatisations, agents IA et applications métier. Code remis. Audit gratuit 45 min.' },
 
 
   sections: [
@@ -36,7 +55,7 @@ export default {
       intro: "Trois métiers, un même résultat : celui qui a l'information la saisit une fois, et personne ne la reprend derrière lui.",
       cas: [
         { nom: 'Amploi', secteur: 'RH et santé au travail, livré en 6 semaines', fort: 'Zéro ressaisie', quoi: 'Chaque demande envoyée depuis le site arrive dans HubSpot, son logiciel de suivi client, sans que personne la recopie.', mesure: "Pour publier, l'équipe discute avec un agent Claude : douze heures de travail tiennent en une heure (notre estimation, décembre 2026).", lien: ['Lire le cas Amploi', '/cas-clients/amploi'], site: ['Ouvrir amploi.fr', 'https://amploi.fr'] },
-        { nom: 'Les Carnets de Montpellier', secteur: 'Patrimoine et média local, livré en 6 semaines', fort: 'Zéro accès à ouvrir à la main', quoi: "L'inscription, le prélèvement et l'ouverture des articles réservés se font sans saisie manuelle.", mesure: "Un agent IA prépare aussi les textes, d'après les documents de l'historien : plus de six heures gagnées par semaine (notre estimation, décembre 2026).", lien: ['Lire le cas Les Carnets de Montpellier', '/cas-clients/les-carnets-de-montpellier'], site: ['Ouvrir lescarnetsdemontpellier.fr', 'https://lescarnetsdemontpellier.fr'] },
+        { nom: 'Les Carnets de Montpellier', secteur: 'Patrimoine et média local, livré en 6 semaines', fort: 'Zéro inscription à la main', quoi: "Le lecteur s'inscrit seul, gratuitement, sans saisie manuelle : 2 000\u00a0membres en décembre 2026.", mesure: "Un agent IA prépare aussi les textes, d'après les documents de l'historien : plus de six heures gagnées par semaine (notre estimation, décembre 2026).", lien: ['Lire le cas Les Carnets de Montpellier', '/cas-clients/les-carnets-de-montpellier'], site: ['Ouvrir lescarnetsdemontpellier.fr', 'https://lescarnetsdemontpellier.fr'] },
         { nom: 'Balzeo', secteur: 'E-commerce, livré en 8 semaines', fort: 'Zéro technicien à appeler', dit: ['Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même.', 'Le fondateur de Balzeo'], mesure: "L'équipe a été formée. Maintenance : de 500 € à 80 € par mois. Chargement sur mobile : de 5,2 s à 2,4 s (PageSpeed, relevé en 2026).", lien: ['Lire le cas Balzeo', '/cas-clients/balzeo'], site: ['Ouvrir balzeo.com', 'https://balzeo.com'] },
       ],
       essai: { h3: 'Et vos factures ?', p: "Aucun de nos projets publiés ne porte encore sur des factures. Commençons par essayer sur les vôtres : dix heures de cadrage, un premier résultat testé sur vos documents, et la suite chiffrée par écrit.", prix: '999 € HT, facultatif, déduit du projet signé sous 30 jours.' },
@@ -52,7 +71,7 @@ export default {
       arrets: [
         { corvee: 'Recopier un devis en facture', nom: 'Automatisation', h3: 'Un devis accepté crée sa facture',
           p: "Vos logiciels se transmettent les données, sans nouvelle saisie. Nous les relions avec n8n ou Make, deux outils faits pour cela, et vous gardez les enchaînements, documentés.",
-          liens: [['Automatisation des processus', '/services/automatisations']] },
+          liens: [['Automatisation des processus', '/services/automatisations'], ["Agence d'automatisation IA", '/services/systemes-operationnels-ia']] },
         { corvee: 'Répondre aux mêmes messages', nom: 'Agents IA', h3: 'La réponse est prête, reste à la valider',
           p: "L'agent s'appuie sur l'IA générative : il lit vos messages, trie les demandes et rédige la réponse. Rien ne part sans votre accord. Vous seul payez et signez.",
           preuve: "Chez [Brow.X](/cas-clients/brow-x-professionnel), une boutique en ligne, l'agent de service après-vente est en test, en conditions réelles. Simon le corrige encore.",
@@ -64,7 +83,7 @@ export default {
         { corvee: 'Chercher seul comment faire', nom: 'Conseil et formation', h3: 'Vos équipes reprennent la main',
           p: "Nous cherchons où l'IA vous est utile avant de lancer un projet. Puis vos équipes se forment sur leurs propres tâches, avec Akigora, organisme certifié Qualiopi (la\u00a0certification qualité des formations).",
           prix: 'Dix heures : 2 000 € HT, vingt heures : 4 000 € HT, pour huit personnes au plus.',
-          preuve: 'À distance, ou sur site dans [dix villes en France](/implantations).',
+          preuve: `À distance, ou sur site dans [${L(VILLES)} villes en France](/implantations).`,
           liens: [['Conseil IA', '/services/consultant-ia-claude'], ['Formations IA', '/formations']] },
         { corvee: 'Appeler pour changer le site', nom: 'Sites web', h3: 'Rapides et reliés à votre CRM',
           p: 'WordPress, Shopify ou sur mesure, selon qui fera vivre le site. En option, chaque demande arrive dans votre CRM, le logiciel de suivi client.',
@@ -97,18 +116,9 @@ export default {
 
     { id: 'gare', fond: 'nuit', 
       h2: 'Par où commencer votre projet IA',
-      intro: 'Choisissez votre rôle : voici les trois pages à lire en premier.',
-      roles: ['Je dirige', 'Je tiens les comptes', 'Je gère les équipes', "Je m'occupe des outils"],
-      tetes: ['Page', 'Ce que vous y trouvez', 'Type'],
-      lignes: [
-        ['Cas client Amploi', 'Du formulaire à HubSpot en six semaines.', 'Cas client', '/cas-clients/amploi'],
-        ["Comment se passe l'audit", 'Le déroulé minute par minute, et ce que vous recevez.', 'Service', '/audit-ia-pme'],
-        ['Finance et comptabilité', "Ce que l'IA prend en charge, ce qui reste au comptable.", "Cas d'usage", '/cas-usages/finance-comptabilite'],
-        ['Ressources humaines', 'Arrivées, départs, rappels, paie et congés.', "Cas d'usage", '/cas-usages/rh'],
-        ['Formation automatisation', 'Relier vos logiciels vous-même, sans prestataire.', 'Formation', '/formations/automatisation'],
-        ['n8n ou Make', 'Facturation, hébergement, maintenance, puis un verdict par cas.', 'Comparatif', '/ressources/comparatifs/n8n-vs-make'],
-        ['Diagnostic de maturité IA', 'Votre niveau, et le point à traiter en premier.', 'Diagnostic', '/ressources/diagnostics/maturite-ia'],
-      ] },
+      intro: `Choisissez votre rôle : voici les ${CHOIX.every((l) => l.length === 3) ? 'trois ' : ''}pages à lire en premier.`,
+      roles: ROLES, choix: CHOIX,
+      lignes: LIGNES.map(([u, titre, dit]) => [titre, dit, TYPE[SERVIES.get(u)], u]) },
 
     { id: 'questions', fond: 'papier', ancres: [],
       h2: "Ce qu'on demande à une agence IA avant un premier appel",

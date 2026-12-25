@@ -1,4 +1,4 @@
-import CADRES, { neufs } from '../../donnees/cadrages.mjs'; import { theatre, tirage } from '../../kit-v15/theatre.mjs'; import { affichette } from '../../kit-v15/affichettes.mjs';
+import CADRES, { neufs } from '../../donnees/cadrages.mjs'; import { theatre, tirage } from '../../kit-v15/theatre.mjs'; import { affichette } from '../../kit-v15/affichettes.mjs'; import { titreAffiche } from '../../kit-v15/scenes/abribus.mjs';
 const encre = (nom, heure, role) => new RegExp(`--a-${role}:([^;]+)`).exec(tirage(nom, heure))[1];
 const bleus = { shape: encre('bleu', 'nuit', 'shape'), soft: 'var(--b64)', pale: 'var(--b76)' }, verts = { shape: encre('conseil', 'nuit', 'shape'), deep: encre('conseil', 'nuit', 'field'), mid: encre('conseil', 'nuit', 'field'), soft: 'var(--b64)', pale: 'var(--b76)' };
 export const ENCRES = { bleu: { ...bleus, mid: 'var(--champ)' }, agents: bleus, sites: bleus, apps: { shape: bleus.shape }, conseil: verts };
@@ -8,12 +8,12 @@ const SAUF = {
   'shadow:var(--b52)': 'claude-code-entreprise-nuit',
   'mid:var(--b58)': 'audit-seo-technique-portes ia-artisan-brouette integration-claude-v2-guichets portail-client-porte-cle refonte-logiciel-metier-grue-module',
   'deep:var(--b45)': 'risques-claude-apiculteur',
-  'light:var(--b90)': 'forward-deployed-engineer-passerelle',
+  'light:var(--b90)': 'agent-ia-24-7-pme-jour-nuit forward-deployed-engineer-passerelle',
   'light:var(--champ)': 'cout-claude-pme-sieges prospection-automatisee-v3-longue-vue rh-v3-entonnoir',
 };
 export const encres = (nom, slug) => { const e = { ...ENCRES[nom] }; for (const [cas, l] of Object.entries(SAUF)) if (l.split(' ').includes(slug)) { const [r, v] = cas.split(':'); if (v) e[r] = v; else delete e[r]; } return Object.entries(e).map(([k, v]) => `;--a-${k}:${v}`).join(''); };
 const PROFILS = {
-  'agent-ia-24-7-pme-jour-nuit': '0000000035677888jweagc8880129ooljjjjklvjjjjpwzzxtjjjjjjj', 'automatiser-veille-lentille-ardente': '0000000000000000000000134679bhptzpib646e0000000000000000',
+  'agent-ia-24-7-pme-jour-nuit': '00000000000000000kkkkkkkkkkkkkkkkkkkkkkkk000000000000000', 'automatiser-veille-lentille-ardente': '0000000000000000000000134679bhptzpib646e0000000000000000',
   'ia-artisan-brouette': '00000000000000000003tk32114tttzh0003aba99987650000000000', 'ia-cabinet-alambic': '0000000000000000000agpuc99afihb9412zwwk8a300ee0000000000',
   'ia-cabinet-classeurs': '0000000000000000000cc3qyxiuuxuztxpyuztxtzuzsxb1000000000', 'ia-e-studio-photo': '00000000000000000000000kd4d621dfgpuzrkllk600000000000000',
   'ia-editeur-semis': '000000000000000000006n94b4a8335gf644gria3byzjh0000000000', 'ia-equipe-boite-fiches': '00000000000000000000000000gd2agmztrssrrqod54000000000000',
@@ -43,12 +43,17 @@ export function regler(html, slugs, abri = false) {
     else if (PROFILS[slug] && (longe || large > fen - 40)) { const r = foyer(PROFILS[slug], x0, x1, fen); if (longe) pose(fen, r); else pose(fen, r, r, r); }
     return abri ? h.replace('<div class', '<div data-fond class') : h; }).join('');
 }
-export const vitre = (o) => regler(theatre(o), [o.slug]), carton = (o) => regler(affichette(o), o.slug ? [o.slug] : []);
+// un meuble étroit et haut monte jusque dans le titre de la couverture : la fenêtre s'élargit autour de lui jusqu'à ce qu'il tienne dessous
+const sousTitre = (h, { slug, court, ratio = .75 }) => { const c = CADRES[slug]; if (!c || !court || ratio > .9 || c[1] - c[0] > 408) return h; const H = 400 / ratio, t = titreAffiche(court, 344, H * .33, 68), f = Math.min(1456, (624 - c[2]) * 400 / (H - 48 - t.c * (t.li.length * .98 + .02))), v = pc((c[0] + c[1] - f) / 2); return f <= 624 * ratio ? h : h.replace(/--fen:[\d.]+/, `--fen:${+f.toFixed(1)}`).replace(/--a:[^;]+;--z:[^;]+;--r:[^;]+/g, `--a:${v};--z:${v};--r:${v}`); };
+export const vitre = (o) => regler(theatre(o), [o.slug]), carton = (o) => sousTitre(regler(affichette(o), o.slug ? [o.slug] : []), o);
 const BAS = (slug) => MONTE[slug] || 592, MONTE = { 'agent-ia-gratuit-velos-cote': 540, 'agent-ia-rails-sentier': 560, 'claude-chatgpt-trois-wagons': 548, 'formation-ia-velo-ecole': 566, 'forward-deployed-pilote': 520, 'ia-pme-cordee': 450, 'ai-act-pme-utilisatrice-conductrice': 514 }, LARGE = { 'ai-act-pme-utilisatrice-conductrice': [880, 732] };
 const plein = (p, x, f) => { let s = 0; for (let k = Math.floor(x / 26); k <= (x + f) / 26 - .001; k++) s += p[k]; return s; };
 const fenetre = (slug, f, loin, ecart = .7) => { const c = CADRES[slug], p = [...(PROFILS[slug] || c[5])].map((x) => parseInt(x, 36)), mil = (c[0] + c[1]) / 2; let b = null, m = -1e9; for (let x = 0; x <= 1456 - f; x += 13) { if (loin !== undefined && Math.abs(x - loin) < f * ecart) continue; const s = plein(p, x, f) - 1.8 * ((x > 6 ? p[Math.floor(x / 26)] : 0) + (x < 1450 - f ? p[Math.floor((x + f) / 26 - .001)] : 0)) - Math.abs(x + f / 2 - mil) / 90; if (s > m) { m = s; b = x; } } return b === null ? null : { x: b, plein: plein(p, b, f) }; };
 export { BAS };
 export const vues = (slug, f = LARGE[slug]?.[0] || 840, fm = LARGE[slug]?.[1] || 640) => { if (!CADRES[slug]) return []; const un = fenetre(slug, f), unm = fenetre(slug, fm), l = [{ x: un.x, xm: unm.x }], deux = fenetre(slug, f, un.x, .5), deuxm = fenetre(slug, fm, unm.x); if (deux && deuxm && deux.plein > un.plein * .6 && deuxm.plein > unm.plein * .6) l.push({ x: deux.x, xm: deuxm.x }); return l.map((v) => ({ ...v, f, fm })); };
+// Vus un par un au cadrage du détail : une tête coupée, un aplat vide ou un objet qu'on ne reconnaît plus. Ces dessins se montrent entiers ou pas du tout
+const ENTIERS = new Set('agents-ia-v3-vigie ai-caiq-grille aides-regionales-loupe audit-geo-pme-echo calendrier-claude-lunes centralisation-donnees-ecluse checklist-90-jours-claude-sentier claude-cowork-deux-rivieres claude-design-mur-maquette claude-in-chrome-entreprise-fauconniere claude-opus-aiguillage claude-platform-vs-openai-platform-v2-grues claude-ship-tampon cold-email-b2b-ecluse combien-coute-un-agent-ia-pme-compteur cout-claude-pme-sous-plancher donnees-reporting-v3-cadran donnees-reporting-v3-trois-mesures expertise-cse-loupe formation-make-v3-passerelle formation-n8n-v3-draisine guide-achat-claude-pme-balance ia-organisme-bassin ia-video-projecteur mistral-5-tapis-feuilles montpellier-v3-racines n8n-3-passerelle parapluie-cadre paris-v3-tyrolienne plafond-depense-vanne redaction-seo-contenu-etendoir relance-devis-sablier seo-phare sequences-de-suivi-v3-horloge social-selling-ia-flotteur tri-emails-portique-validation'.split(' '));
+export const vuesDe = (slug) => (ENTIERS.has(slug) ? [] : vues(slug));
 export const detail = ({ slug, nom, vue, pfx }) => { const v = vues(slug)[vue], z = (x) => `${+(-x / 14.56).toFixed(3)}%`, b = (f) => `${+(-(624 - BAS(slug)) / f * 100).toFixed(3)}cqw`; return vitre({ slug, pfx, ratio: 2.6, nom, heure: 'jour', cadre: 'foyer', zoom: 1 }).replace(/style="/, `style="--f:${v.f};--x:${z(v.x)};--b:${b(v.f)};--fm:${v.fm};--xm:${z(v.xm)};--bm:${b(v.fm)};`); };
 
 export const centre = (slug) => { const c = CADRES[slug]; return c ? Math.max(20, Math.min(80, Math.round((c[0] + c[1]) / 2 / 14.56))) : 50; };

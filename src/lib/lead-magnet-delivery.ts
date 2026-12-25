@@ -42,20 +42,21 @@ import { maskEmail } from "./mask-email";
 import { hasTiming, isBotSubmission } from "./honeypot";
 import { sendSuspectAlert } from "./suspect-alert";
 import { isValidPhone } from "./phone";
-import LeadMagnetDelivery from "./emails/LeadMagnetDelivery";
+import LeadMagnetDelivery, { deliverySubject, type DeliveryFile } from "./emails/LeadMagnetDelivery";
+import { texteRapport } from "./emails/rapports";
 import InternalLeadAlert, { internalLeadSubject } from "./emails/InternalLeadAlert";
 import { SITE } from "../site.config";
 import { LEAD_MAGNETS, AUDIT_BOOKING_HREF, type LeadMagnetEntry } from "../data/conversion";
+import { ENVOIS, PAGES_PDF } from "../data/ressources-envoi.generated";
 import { computeLeadTool, type LeadToolPayload, type LeadToolResult } from "./lead-tools";
 import { LeadToolPayloadSchema } from "./lead-tools/schema";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows } from "./lead-source";
 import { digestLeadTool, gmailComposeUrl, replyDraft } from "./lead-tools/digest";
-import { AUDIT_RDV_URL, CONTACT_MESSAGE_URL } from "./lead-tools/links";
 import { renderLeadToolPdf } from "./pdf";
 
 export const MSGS = {
   fr: {
-    invalid_email: "Email invalide.",
+    invalid_email: "Cette adresse e-mail n'est pas valide : vérifiez les accents et les espaces.",
     invalid_request: "Requête invalide.",
     send_failed: "Erreur lors de l'envoi. Veuillez réessayer.",
     too_many_requests: "Trop de tentatives. Veuillez patienter.",
@@ -231,6 +232,8 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
     return { status: 400, body: { ok: false, code: "unknown_resource", error: msg("invalid_request", lang) } };
   }
   const magnet = magnets[slug];
+  // Ce que l'e-mail dit du document : titre et promesse de sa couverture, texte, pages (français, comme les documents).
+  const envoi = Object.prototype.hasOwnProperty.call(ENVOIS, slug) ? ENVOIS[slug] : undefined;
 
   // 2 bis. Résultat d'outil : validation stricte, puis recalcul serveur (jamais le score du client).
   // Pour un slug d'outil, `result` est OBLIGATOIRE : sans lui, `headline` et `summary` (écrits par le
@@ -254,7 +257,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
 
   // 3. Pièces jointes : lues AVANT d'envoyer quoi que ce soit.
   const baseDirs = deps.baseDirs ?? defaultBaseDirs();
-  const attachments: { filename: string; content: string; sizeBytes: number }[] = [];
+  const attachments: (DeliveryFile & { content: string })[] = [];
   let total = 0;
   for (const att of magnet.attachments ?? []) {
     const buf = await readPrivateFile(att.file, baseDirs);
@@ -263,7 +266,10 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
       return { status: 503, body: { ok: false, code: "resource_unavailable", error: msg("resource_unavailable", lang) } };
     }
     total += buf.length;
-    attachments.push({ filename: att.filename, content: buf.toString("base64"), sizeBytes: buf.length });
+    const fiche = envoi && att.filename.endsWith(".pdf")
+      ? { pages: PAGES_PDF[slug as keyof typeof PAGES_PDF], ...(lang === "fr" ? { duree: envoi.duree, depart: envoi.depart } : {}) }
+      : lang === "fr" ? { depart: att.depart } : {};
+    attachments.push({ filename: att.filename, content: buf.toString("base64"), sizeBytes: buf.length, ...fiche });
   }
   if (total > MAX_TOTAL_BYTES) {
     console.error("[lead-magnet] resource_unavailable : pièces jointes trop lourdes", { slug, total });
@@ -272,30 +278,26 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
 
   // 3 bis. Rapport PDF de l'outil. Un échec n'est JAMAIS silencieux : l'e-mail part sans pièce
   // jointe et le dit, l'alerte interne l'indique en tête, la réponse porte `pdf: null` + `warning`.
-  let report: { filename: string; base64: string; sizeBytes: number } | null = null;
+  let report: { file: DeliveryFile; base64: string } | null = null;
   let pdfError: string | null = null;
   if (toolResult) {
     try {
       const render = deps.renderPdf ?? renderLeadToolPdf;
       const out = await render(toolResult, { email, date: new Date(deps.now ?? Date.now()), lang });
-      report = { filename: out.filename, base64: Buffer.from(out.bytes).toString("base64"), sizeBytes: out.bytes.length };
+      report = { file: { filename: out.filename, sizeBytes: out.bytes.length, pages: out.pages, depart: out.depart }, base64: Buffer.from(out.bytes).toString("base64") };
     } catch (err) {
       pdfError = err instanceof Error ? err.message : String(err);
       console.error("[lead-magnet] PDF non généré", { slug, error: pdfError });
     }
   }
-  // Digest APRÈS le PDF : le texte d'aperçu n'annonce une pièce jointe que si elle existe.
-  const digest = toolResult ? digestLeadTool(toolResult, { hasPdf: report !== null }) : null;
+  const digest = toolResult ? digestLeadTool(toolResult) : null;
+  const texte = toolResult ? texteRapport(toolResult) : null;
 
   const pageUrl = `${SITE.url}${magnet.path}`;
   const hasFiles = attachments.length > 0 || report !== null;
-  const subject = digest
-    ? digest.visitorSubject
-    : hasFiles
-    ? lang === "en"
-      ? `${magnet.title} · your file`
-      : `${magnet.title} · votre fichier en pièce jointe`
-    : `${magnet.title} · la version à garder`;
+  const title = envoi?.titre ?? magnet.title;
+  const texteEnvoi = lang === "fr" ? envoi?.email : undefined;
+  const subject = texte?.objet ?? deliverySubject({ title, lang, hasFiles, email: texteEnvoi });
 
   // 3 ter. Relance J+3 : planifiée AVANT l'e-mail de livraison, car le lien de refus porte son id.
   // Refusée au formulaire, adresse personnelle, sans secret, ou si la planification échoue : ni
@@ -306,8 +308,8 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
     try {
       const planned = await sendEmail({
         to: email,
-        subject: relanceSubject(magnet.title, lang),
-        html: RelanceJ3({ title: magnet.title, lang }),
+        subject: relanceSubject(title, lang),
+        html: RelanceJ3({ title, lang }),
         headers: relanceHeaders(),
         scheduledAt: new Date((deps.now ?? Date.now()) + RELANCE_DELAY_MS).toISOString(),
         tags: [
@@ -337,24 +339,25 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
       to: email,
       subject,
       html: LeadMagnetDelivery({
-        title: magnet.title,
+        title,
+        slug,
+        firstName,
+        promesse: lang === "fr" ? envoi?.promesse : undefined,
+        email: texteEnvoi,
         pageUrl,
-        attachments: attachments.map((a) => ({ filename: a.filename, sizeBytes: a.sizeBytes })),
+        attachments,
         lang,
         note: magnet.note?.[lang],
         summary: isToolSlug ? undefined : summary,
         auditUrl: `${SITE.url}${AUDIT_BOOKING_HREF}`,
         ...(refus ? { refusUrl: refus } : {}),
-        ...(digest
+        ...(texte && digest
           ? {
               report: {
-                toolLabel: digest.toolLabel,
+                texte,
                 metrics: digest.metrics,
-                preview: digest.preview,
-                pdf: report ? { filename: report.filename, sizeBytes: report.sizeBytes, pages: digest.pages } : null,
-                bookingUrl: AUDIT_RDV_URL,
-                ...(toolResult?.tool === "diagnostic-maturite-ia" && toolResult.level.noAudit ? { contactUrl: CONTACT_MESSAGE_URL } : {}),
-                ...(toolResult?.tool === "diagnostic-maturite-ia" && toolResult.level.level === 1 ? { levelNext: toolResult.level.next } : {}),
+                ...(toolResult?.tool === "diagnostic-maturite-ia" ? { niveau: { n: toolResult.level.level, sur: toolResult.levels.length, nom: toolResult.level.name } } : {}),
+                pdf: report?.file ?? null,
               },
             }
           : {}),
@@ -363,7 +366,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         ? {
             attachments: [
               ...attachments.map((a) => ({ filename: a.filename, content: a.content })),
-              ...(report ? [{ filename: report.filename, content: report.base64 }] : []),
+              ...(report ? [{ filename: report.file.filename, content: report.base64 }] : []),
             ],
           }
         : {}),
@@ -411,12 +414,12 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
             ...leadSourceRows(source, deps.page),
           ],
           sections: digest?.sections,
-          attachments: report ? [report.filename] : [],
+          attachments: report ? [report.file.filename] : [],
           angle: digest?.angle,
           replyUrl: draft ? gmailComposeUrl(email, draft.subject, draft.paragraphs) : undefined,
         }),
         // Le rapport PDF de l'outil est joint à l'alerte (les fichiers statiques, connus, non).
-        ...(report ? { attachments: [{ filename: report.filename, content: report.base64 }] } : {}),
+        ...(report ? { attachments: [{ filename: report.file.filename, content: report.base64 }] } : {}),
         tags: [
           { name: "event", value: "lead_magnet_downloaded" },
           { name: "kind", value: "internal" },
@@ -453,7 +456,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         relance: relanceId !== null,
         ...(toolResult
           ? {
-              pdf: report ? { filename: report.filename, base64: report.base64 } : null,
+              pdf: report ? { filename: report.file.filename, base64: report.base64 } : null,
               ...(report ? {} : { warning: "pdf_not_generated" }),
             }
           : {}),

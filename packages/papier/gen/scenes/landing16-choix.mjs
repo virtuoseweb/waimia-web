@@ -20,7 +20,7 @@ const I = [0, 1, 2, 3, 4, 5, 6, 7];
 const DENTS = [0, 9, 3, 13, 5, 11, 1, 12, 6, 14, 2, 10, 4], dent = (f) => DENTS.map((d, i) => f(d, +(i * 100 / (DENTS.length - 1)).toFixed(1)));
 export const cssChoix = `
 /* ── le choix */
-.lt-s.lt-fe{padding:0}.lt-fe .lt-note{margin:26px var(--marge) 0 calc(var(--marge) + var(--col))}
+.lt-s.lt-fe{padding:0}.lt-fe .lt-note{margin:0 var(--marge) 0 calc(var(--marge) + var(--col));padding-block:clamp(28px,4.4svh,42px)}
 .lt-fe-b{position:relative;z-index:2;background:var(--creux)}
 .lt-fe-h{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,2.75fr) minmax(0,1fr);gap:0 44px;align-items:end;padding:clamp(34px,5.4svh,56px) var(--marge) clamp(24px,3.6svh,34px);background:var(--bois);box-shadow:inset 0 3px 0 var(--h3),inset 0 -5px 0 var(--h1)}
 .lt-fe-h::before{content:"";position:absolute;inset:14px 16px 10px;border:2px solid var(--filet);opacity:.5;pointer-events:none}
@@ -37,7 +37,7 @@ export const cssChoix = `
 .lt-fi label:hover input:not(:checked){background:var(--encre);box-shadow:inset 0 0 0 7px var(--papier)}
 .lt-fi input:checked{border-width:9px}.lt-fi input:focus-visible{outline:0;border-radius:50%!important}
 .lt-fi label:has(input:focus-visible){outline:4px solid var(--papier);outline-offset:4px}.lt-doigt .lt-fi label{outline:0!important}
-.lt-fi-t{padding:14px 50px 0 clamp(12px,1.25vw,18px);min-height:46px;font-weight:800;font-size:clamp(17px,1.4vw,21px);line-height:1.12;letter-spacing:-.012em}
+.lt-fi-t{padding:14px 50px 0 clamp(12px,1.25vw,18px);min-height:46px;font-weight:800;font-size:clamp(17px,1.4vw,21px);line-height:1.12;letter-spacing:-.012em;text-wrap:balance}
 .lt-cac{justify-self:start;margin:9px 0 0 clamp(12px,1.25vw,18px);padding:4px clamp(7px,.76vw,11px) 5px;white-space:nowrap;border:2px solid var(--encre);font-weight:700;font-size:16px;line-height:1.2;color:var(--encre)}
 .lt-cac-s{background:var(--champ);border-color:var(--champ);color:var(--papier)}.lt-cac-t{border-width:2px 2px 2px 9px}
 .lt-fi-s{display:block;margin-top:18px;width:100%;height:auto;aspect-ratio:100/108;overflow:hidden}.lt-fi-s .lf-f,.lt-pa-m .lf-f{fill:none}

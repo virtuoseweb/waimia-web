@@ -58,6 +58,17 @@ const MD_EXCLUDED_PREFIXES = ['/admin', '/api', '/bienvenue', '/lp'];
 
 const liste = (blocs?: BlocLd | BlocLd[]): BlocLd[] => (blocs ? (Array.isArray(blocs) ? blocs : [blocs]) : []);
 
+/** Ce que l'image de partage annonce au-dessus du titre : la nature de la page. */
+const OG_KICKER: ReadonlyArray<readonly [prefixe: string, mots: string]> = [
+  ['/blog/', 'Article'],
+  ['/ressources/guides/', 'Guide'],
+  ['/ressources/comparatifs/', 'Comparatif'],
+  ['/ressources/outils/', 'Ressource gratuite'],
+  ['/ressources/diagnostics/', 'Diagnostic gratuit'],
+  ['/formations', 'Formation'],
+  ['/cas-clients/', 'Cas client'],
+];
+
 export function teteDe(props: TeteProps, pathname: string): Tete {
   const { title, description, ogImage, noindex = false, canonical, themeColor = SITE.themeColor, ogType = 'website' } = props;
   const lang = langFromPath(pathname);
@@ -81,8 +92,8 @@ export function teteDe(props: TeteProps, pathname: string): Tete {
   // `v` : à augmenter quand le dessin change. Réseaux sociaux et navigateurs gardent l'image par adresse,
   // et celle d'avant le 23/12/2026, sans aucun texte, était servie pour un an.
   const ogTitle = encodeURIComponent(title.split('·')[0].trim());
-  const ogKicker = encodeURIComponent(lang === 'fr' ? 'Studio IA pour PME' : 'AI studio for SMBs');
-  const finalOgImage = ogImage ?? `${SITE.url}/api/og.png?title=${ogTitle}&kicker=${ogKicker}&v=2`;
+  const ogKicker = encodeURIComponent(lang === 'fr' ? (OG_KICKER.find(([prefixe]) => pagePath.startsWith(prefixe))?.[1] ?? 'Agence IA pour PME') : 'AI agency for SMEs');
+  const finalOgImage = ogImage ?? `${SITE.url}/api/og.png?title=${ogTitle}&kicker=${ogKicker}&v=3`;
 
   // Lecture disque au build uniquement, d'où le garde-fou pour un éventuel rendu serverless.
   let lastmod: string | null = null;

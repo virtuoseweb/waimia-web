@@ -17,7 +17,7 @@ const hero = `<section class="soir sombre">
 ${colle('c-jour', `<div class="jour">${fenetre()}</div>`)}
 <div class="soir-texte" id="contenu" tabindex="-1"><div class="haut"><h1 class="titre"><span class="g"><span>${l1}</span> <span>${l2}<span class="deux">&nbsp;:</span></span></span> <span class="s">${s.replace(' et cabinet', ' et&nbsp;cabinet')}</span></h1></div>
 <div class="pli">${btn(b1, ' btn-p1 texte-haut')}<p class="lede">${lede1}</p><p class="lede-p">${lede2}</p><p class="roi-l"><a class="roi btn-2" href="${b2[1]}">${b2[0]}</a> <span>${T.heros.roi}</span></p>
-<p class="qui"><img src="${I.avatar}" alt="Simon Beros" width="58" height="58"><span class="qt">${T.heros.qui.map((x) => `<span>${x.replace(/(?<=>[^<]*)\bLes Carnets de Montpellier/, 'Les&nbsp;Carnets de&nbsp;Montpellier')}</span>`).join(' ')}</span></p></div></div>
+<p class="qui"><img src="${I.avatar}" alt="Simon Beros" width="58" height="58" sizes="58px" loading="eager"><span class="qt">${T.heros.qui.map((x) => `<span>${x.replace(/(?<=>[^<]*)\bLes Carnets de Montpellier/, 'Les&nbsp;Carnets de&nbsp;Montpellier')}</span>`).join(' ')}</span></p></div></div>
 ${colle('c-lampe', '<span class="lampe"></span>')}
 ${colle('c-ombres', `${ombre('g')}${ombre('d')}<span class="ordi-om"></span>${feuilles()}<span class="fac-om plat"></span><span class="tas"></span>`)}
 <div class="colle c-clair" aria-hidden="true"><div class="boite"><div class="jour"><svg class="fen" viewBox="0 0 1440 900" focusable="false"><use href="#fen-p"/><g clip-path="url(#fen-c)"><use href="#fen-b"/></g></svg></div><span class="ordi-om"></span>${feuilles()}</div></div>

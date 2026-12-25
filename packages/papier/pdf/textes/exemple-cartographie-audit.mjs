@@ -1,13 +1,17 @@
+// exemple-cartographie-audit.mjs : la cartographie d'exemple, feuilletée sur /audit-ia-pme. Entreprise inventée, prix de src/data/pricing.ts.
+import { duSite, euros } from '../../donnees/code.mjs';
+const { AUDIT_DURATION_MIN: MIN, PILOT_FLOOR_EUR, SCOPING_SPRINT_EUR } = await duSite();
+
 export default {
   slug: 'exemple-cartographie-audit', silo: 'conseil', modele: 'cartographie',
   titre: "Exemple de cartographie d'audit",
   promesse: "Ce que vous recevez sous trois jours ouvrés après l'audit gratuit : vos tâches, leur durée, et par laquelle commencer.",
   exemple: 'Exemple, entreprise inventée',
-  appels: { couverture: 'La vôtre ?', suite: '45 minutes en visio avec Simon.' },
+  appels: { couverture: 'La vôtre ?', suite: `${MIN} minutes en visio avec Simon.` },
 
   entendu: {
     titre: 'Ce que Simon a entendu',
-    texte: 'Un négoce de 25 personnes, 45 minutes en visio.',
+    texte: `Un négoce de 25 personnes, ${MIN} minutes en visio.`,
     voix: [
       { ligne: 'co', dit: "Je retape trente commandes par jour dans l'ERP. Les devis sans réponse ? On relance quand on y pense." },
       { ligne: 'cp', dit: "Cent vingt factures par mois. Je compare chacune à son bon de commande." },
@@ -42,10 +46,10 @@ export default {
   chantiers: {
     titre: 'Par où commencer',
     liste: [
-      { nom: 'La ressaisie des commandes', temps: "Aujourd'hui, 10 h par semaine", texte: "Une automatisation lit les bons reçus par e-mail, prépare la commande dans l'ERP et la présente pour validation. À vérifier : l'ERP accepte un import.", prix: 'Dès 2 000 € HT, sur devis' },
-      { nom: 'La relance des devis', temps: "Aujourd'hui, 4 h par semaine", texte: 'Un agent IA repère les devis sans réponse et rédige la relance. Le commercial relit et envoie.', prix: 'Dès 2 000 € HT, sur devis' },
+      { nom: 'La ressaisie des commandes', temps: "Aujourd'hui, 10 h par semaine", texte: "Une automatisation lit les bons reçus par e-mail, prépare la commande dans l'ERP et la présente pour validation. À vérifier : l'ERP accepte un import.", prix: `Dès ${euros(PILOT_FLOOR_EUR)} HT, sur devis` },
+      { nom: 'La relance des devis', temps: "Aujourd'hui, 4 h par semaine", texte: 'Un agent IA repère les devis sans réponse et rédige la relance. Le commercial relit et envoie.', prix: `Dès ${euros(PILOT_FLOOR_EUR)} HT, sur devis` },
     ],
-    cadrage: 'Un périmètre encore flou ? Le cadrage est facultatif : dix heures, 999 € HT, déduits du projet.',
+    cadrage: `Un périmètre encore flou ? Le cadrage est facultatif : dix heures, ${euros(SCOPING_SPRINT_EUR)} HT, déduits du projet.`,
     lien: ['Ce qui fait varier un devis', '/tarifs'],
   },
   reste: {
@@ -59,7 +63,7 @@ export default {
 
   fin: {
     titre: ['Ce négoce est inventé.', 'Votre semaine, non.'],
-    texte: ['Racontez-la à Simon, 45 minutes en visio.', 'Votre cartographie arrive par e-mail sous trois jours ouvrés.', "C'est gratuit."],
+    texte: [`Racontez-la à Simon, ${MIN} minutes en visio.`, 'Votre cartographie arrive par e-mail sous trois jours ouvrés.', "C'est gratuit."],
     direct: 'Appel direct avec Simon, sans commercial.',
     issues: { titre: 'Ensuite, vous choisissez', lignes: [
       ['Ne rien changer', 'le volume est trop faible.'],

@@ -42,8 +42,8 @@ export const SITE = {
   city: 'Bordeaux',
   region: 'Nouvelle-Aquitaine',
   country: 'FR',
-  /** Couleur thème navigateur (`<meta name="theme-color">`, défaut Base.astro). */
-  themeColor: '#F6F1E8',
+  /** Couleur de la barre du navigateur (`<meta name="theme-color">`) : le bleu nuit de l'en-tête. */
+  themeColor: '#0B194F',
   /** Profils sociaux (JSON-LD `sameAs`). */
   sameAs: [
     'https://www.linkedin.com/company/waimia',

@@ -501,7 +501,7 @@ const PAGES: Record<string, PageDef> = {
   '/secteurs/industrie-logistique': { label_fr: "IA et automatisation pour l'industrie et la logistique", label_en: 'AI and automation for industry and logistics', kind: 'secteur', topics: ['automatisation', 'agents'], emit: false },
 
   // ── Studio : qui, comment, où ──
-  '/agence': { label_fr: 'Le studio', label_en: 'The studio', kind: 'studio', topics: ['studio'], emit: false },
+  '/agence': { label_fr: "L'agence Waimia", label_en: 'The Waimia agency', kind: 'studio', topics: ['studio'], emit: false },
   '/agence/methode': { label_fr: 'La méthode', label_en: 'The method', kind: 'studio', topics: ['studio', 'conseil'], emit: false },
   '/equipe/simon-beros': { label_fr: 'Simon Beros, fondateur', label_en: 'Simon Beros, founder', kind: 'studio', topics: ['studio'], emit: false },
   '/technologies': { label_fr: 'Les technologies utilisées', label_en: 'Technologies used', kind: 'studio', topics: ['studio', 'automatisation'], emit: false },
@@ -528,7 +528,7 @@ const GROUPS: Array<{ kinds: Kind[]; label_fr: string; label_en: string }> = [
   { kinds: ['cas-client', 'cas-usage'], label_fr: 'Cas concrets', label_en: 'Real cases' },
   { kinds: ['secteur'], label_fr: 'Par secteur', label_en: 'By sector' },
   { kinds: ['article'], label_fr: 'À lire', label_en: 'Worth reading' },
-  { kinds: ['studio', 'implantation'], label_fr: 'Le studio', label_en: 'The studio' },
+  { kinds: ['studio', 'implantation'], label_fr: "L'agence", label_en: 'The agency' },
 ];
 
 // ───────────────────────────── Shape de sortie `related-links` ─────────────────────────────

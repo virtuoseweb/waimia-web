@@ -1,10 +1,12 @@
 // Ressource verrouillée : Grille de cadrage d'un premier agent IA.
-// Livrée uniquement par e-mail : private/telechargements/grille-cadrage-agent-ia.pdf (PDF A4, 9 pages).
-// Source : private/lead-magnets-src/grille-cadrage-agent-ia/index.html ; génération :
-// node scripts/gen-lead-pdf.mjs grille-cadrage-agent-ia --footer "Grille de cadrage d'un premier agent IA · waimia.com"
-// Faits : documentation d'éditeurs et sources publiques relevées dans les guides Waimia correspondants
-// (voir la liste des sources en fin de PDF) ; aucun prix ni chiffre de marché.
+// Livrée uniquement par e-mail : private/telechargements/grille-cadrage-agent-ia.pdf.
+// Texte du PDF : private/lead-magnets-src/grille-cadrage-agent-ia/texte.mjs ; génération : node scripts/gen-lead-pdf.mjs grille-cadrage-agent-ia
+// Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
+// Faits : Anthropic, OpenAI et CNIL (sources datées en fin de PDF) ; aucun chiffre de marché.
 import type { LeadMagnetPage } from './types';
+import { PAGES_PDF } from '../ressources-envoi.generated.ts';
+
+const pages = PAGES_PDF['grille-cadrage-agent-ia'];
 
 export const data: LeadMagnetPage = {
   slug: "grille-cadrage-agent-ia",
@@ -12,10 +14,10 @@ export const data: LeadMagnetPage = {
   title_en: "Scoping grid for a first AI agent",
   kicker_fr: "PDF · Dirigeants et responsables de PME",
   kicker_en: "PDF · SMB owners and managers",
-  promise_fr: "Avant de choisir un outil ou un prestataire, cadrez votre premier agent IA : le cas, les données, les droits, les garde-fous, la mesure. Cinq blocs à remplir avec la personne qui fait la tâche, puis une règle de décision : prêt, à retravailler, ou pas un agent.",
-  promise_en: "Before choosing a tool or a vendor, scope your first AI agent: the use case, the data, the permissions, the guardrails, the measurement. Five blocks to fill in with the person who does the task, then a decision rule: ready, rework, or not an agent.",
-  format_fr: "PDF A4 · 9 pages",
-  format_en: "A4 PDF · 9 pages",
+  promise_fr: "Avant de choisir un outil ou un prestataire, cadrez votre premier agent IA : le cas, les données, les garde-fous, les droits, la mesure. Une fiche à remplir avec la personne qui fait la tâche, cinq notes à donner, puis une règle de décision : un agent, une simple automatisation, ou attendre.",
+  promise_en: "Before choosing a tool or a vendor, scope your first AI agent: the use case, the data, the guardrails, the permissions, the measurement. A sheet to fill in with the person who does the task, five scores to give, then a decision rule: an agent, a simple automation, or wait.",
+  format_fr: `PDF · ${pages} pages`,
+  format_en: `PDF · ${pages} pages`,
   forWho_fr: [
     "Le dirigeant de PME à qui l'on propose un agent IA, et qui veut savoir si son cas s'y prête avant de signer.",
     "Le responsable d'équipe qui a repéré une tâche répétitive et doit la défendre par écrit.",
@@ -27,33 +29,33 @@ export const data: LeadMagnetPage = {
     "The digital lead preparing the brief for a first agent, with its data and limits.",
   ],
   inside_fr: [
-    { title: "Comment utiliser la grille", desc: "Le déroulé, les deux étiquettes Source et Pratique, et ce que la grille ne couvre pas." },
-    { title: "Bloc A : le cas d'usage", desc: "Workflow ou agent : qui décide des étapes ? Les cinq points à vérifier et la fiche du cas." },
-    { title: "Bloc B : les données", desc: "Sources, données personnelles, rôle de chacun, registre, analyse d'impact, conservation." },
-    { title: "Bloc C : outils et droits", desc: "Un tableau des actions, de la lecture seule à l'action autonome, avec qui valide." },
-    { title: "Blocs D et E : garde-fous et mesure", desc: "Limite d'étapes, périmètre, interrupteur, journal ; les relevés avant et après, et le seuil de décision." },
-    { title: "Décider", desc: "Une note par bloc, une règle de décision en cinq étapes et un exemple illustratif." },
+    { title: "Mon premier agent", desc: "La fiche à remplir : la tâche, les données, ce que l'agent a le droit de faire, ce que l'on mesure, et vos cinq notes." },
+    { title: "Ce que dit votre fiche", desc: "Une règle de décision en quatre lignes, de « rien à lancer pour l'instant » à « lancez l'agent en lecture seule »." },
+    { title: "Le cas : qui décide des étapes ?", desc: "Ce qui sépare une automatisation d'un agent, et quatre points à vérifier sur votre tâche." },
+    { title: "Les données", desc: "Le responsable de chaque source, les données personnelles, le contrat avec l'éditeur, le registre, la base légale." },
+    { title: "Les garde-fous et les droits", desc: "Un interrupteur, un journal, et trois droits : lire et préparer au départ, jamais agir seul." },
+    { title: "La mesure", desc: "Dix cas chronométrés avant de commencer, le même relevé un mois après, un seuil écrit d'avance, et un exemple." },
   ],
   inside_en: [
-    { title: "How to use the grid", desc: "The routine, the Source and Practice labels, and what the grid does not cover." },
-    { title: "Block A: the use case", desc: "Workflow or agent: who decides the steps? Five points to check and the case sheet." },
-    { title: "Block B: the data", desc: "Sources, personal data, each party's role, register, impact assessment, retention." },
-    { title: "Block C: tools and permissions", desc: "A table of actions, from read-only to autonomous, with who approves." },
-    { title: "Blocks D and E: guardrails and measurement", desc: "Step limit, scope, kill switch, log; before and after readings, and the decision threshold." },
-    { title: "Deciding", desc: "A score per block, a five-step decision rule and an illustrative example." },
+    { title: "My first agent", desc: "The sheet to fill in: the task, the data, what the agent is allowed to do, what is measured, and your five scores." },
+    { title: "What your sheet says", desc: "A decision rule in four lines, from \"nothing to launch for now\" to \"launch the agent in read-only mode\"." },
+    { title: "The case: who decides the steps?", desc: "What separates an automation from an agent, and four points to check on your task." },
+    { title: "The data", desc: "The owner of each source, personal data, the contract with the publisher, the register, the legal basis." },
+    { title: "Guardrails and permissions", desc: "A kill switch, a log, and three rights: read and prepare at first, never act alone." },
+    { title: "The measurement", desc: "Ten cases timed before you start, the same reading a month later, a threshold written in advance, and an example." },
   ],
-  extract_fr: "<p><strong>Extrait du bloc A : qui décide des étapes ?</strong> Selon Anthropic, un workflow suit un chemin écrit dans le code, alors que dans un agent le modèle dirige lui-même son déroulement et son usage des outils.</p><ul><li>Votre tâche suit toujours le même scénario : une automatisation avec une étape d'IA suffit.</li><li>Le chemin varie d'un cas à l'autre : un agent peut se justifier.</li></ul><p>La grille vous fait trancher avec cinq points concrets, pas avec une impression.</p>",
-  extract_en: "<p><strong>Extract from block A: who decides the steps?</strong> According to Anthropic, a workflow follows a path written in code, while in an agent the model directs its own process and tool use.</p><ul><li>Your task always follows the same scenario: an automation with one AI step is enough.</li><li>The path varies from case to case: an agent may be justified.</li></ul><p>The grid makes you decide with five concrete points, not a hunch.</p>",
+  extract_fr: "<p><strong>Extrait : qui décide des étapes ?</strong> Si le chemin est écrit d'avance, c'est une automatisation. Si le modèle choisit la suite, c'est un agent. Anthropic, l'éditeur de Claude, fait cette distinction.</p><ul><li>Votre tâche suit toujours le même chemin : une automatisation avec une étape d'IA suffit.</li><li>Le chemin change d'un cas à l'autre : un agent peut se justifier, en lecture seule au départ.</li></ul><p>La fiche vous fait trancher sur des cas réels, pas sur une impression.</p>",
+  extract_en: "<p><strong>Extract: who decides the steps?</strong> If the path is written in advance, it is an automation. If the model chooses what comes next, it is an agent. Anthropic, the maker of Claude, draws this distinction.</p><ul><li>Your task always follows the same path: an automation with one AI step is enough.</li><li>The path changes from case to case: an agent may be justified, in read-only mode at first.</li></ul><p>The sheet makes you decide on real cases, not on a hunch.</p>",
   faq_fr: [
-    { q: "Faut-il savoir programmer pour remplir la grille ?", a: "Non. Chaque bloc se remplit avec des mots, avec la personne qui fait la tâche aujourd'hui." },
+    { q: "Faut-il savoir programmer pour remplir la grille ?", a: "Non. Tout se remplit avec des mots, avec la personne qui fait la tâche aujourd'hui." },
     { q: "La grille dit-elle quel modèle ou quel outil choisir ?", a: "Non. Elle prépare la décision : le cas, les données, les droits, les limites. Le choix de la plateforme vient après." },
-    { q: "La grille remplace-t-elle une analyse de conformité ?", a: "Non. Le bloc B donne les questions à poser sur les données personnelles. Il ne constitue pas un avis juridique." },
+    { q: "La grille remplace-t-elle une analyse de conformité ?", a: "Non. La partie sur les données dit quoi vérifier : contrat, registre, base légale. Elle ne constitue pas un avis juridique." },
     { q: "Que devient mon adresse e-mail ?", a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic." },
   ],
   faq_en: [
-    { q: "Do I need to code to fill in the grid?", a: "No. Each block is filled in with plain words, with the person who does the task today." },
+    { q: "Do I need to code to fill in the grid?", a: "No. Everything is filled in with plain words, with the person who does the task today." },
     { q: "Does the grid say which model or tool to pick?", a: "No. It prepares the decision: the case, the data, the permissions, the limits. Choosing a platform comes after." },
-    { q: "Does the grid replace a compliance review?", a: "No. Block B gives the questions to ask about personal data. It is not legal advice." },
+    { q: "Does the grid replace a compliance review?", a: "No. The part on data says what to check: contract, register, legal basis. It is not legal advice." },
     { q: "What happens to my email address?", a: "It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click." },
   ],
   relatedPages: ["/ressources/guides/agent-ia-definition", "/ressources/guides/rgpd-agents-ia-checklist", "/services/agents-ia", "/ressources/outils/calculateur-roi-ia"],
@@ -62,5 +64,5 @@ export const data: LeadMagnetPage = {
   seoDescription_fr: "Grille de cadrage d'un premier agent IA en PDF : cas, données, droits, garde-fous, mesure, puis une règle de décision. Gratuit.",
   seoDescription_en: "Scoping grid for a first AI agent as a free PDF: use case, data, permissions, guardrails, measurement, then a decision rule.",
   publishedAt: '2026-12-14',
-  updatedAt: '2026-12-14',
+  updatedAt: '2026-12-25',
 };

@@ -8,7 +8,8 @@
  *   1. un lien vers le GUIDE PILIER de son silo (SILOS[silo].guide), sauf si la page est ce guide ;
  *   2. un lien vers la PAGE DE SERVICE du silo (le `pillar` de SILOS, sauf silo `claude` :
  *      MONEY_PAGE du maillage) ;
- *   3. une RESSOURCE GRATUITE : formulaire `lead-capture`, ou lien vers /ressources/outils/<x>
+ *   3. une RESSOURCE GRATUITE : formulaire qui poste vers /api/lead-magnet (ou l'ancien
+ *      `lead-capture`), ou lien vers /ressources/outils/<x>
  *      ou /ressources/diagnostics/<x> (une page d'outil est sa propre ressource) ;
  *   4. un lien d'AUDIT : /contact?offer=audit-ia-pme… ou /audit-ia-pme.
  * Le silo d'une page est le premier thème de sa route au registre du maillage
@@ -115,6 +116,7 @@ for (const file of walk(DIST)) {
   const hasResource =
     isTool ||
     /data-lead-capture\b/.test(main) ||
+    /<form\b[^>]*\saction="\/api\/lead-magnet"/.test(main) ||
     [...paths].some((p) => /^\/ressources\/(outils|diagnostics)\/[^/]+$/.test(p));
   if (!hasResource) lacks.push('ressource gratuite (formulaire ou lien outil/diagnostic)');
   const hasAudit = internal.some((h) => /^\/contact\?(?:[^#]*&)?offer=audit-ia-pme(?:&|$)/.test(h)) || paths.has('/audit-ia-pme');

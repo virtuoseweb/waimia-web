@@ -2,10 +2,11 @@ import { calque, pied, chaise, leChat } from './contact7-decor.mjs';
 export const plateau = ({ id, corps, classe = '', style = '' }) => `<section class="s s-papier ct-plateau ${classe}" id="${id}" aria-labelledby="t-${id}" style="${style}"><div class="ct-bascule"><div class="ct-vif" aria-hidden="true">${calque(`${pied()}${leChat({ x: 782, y: 726, sol: 850 })}${chaise(784)}`)}</div><div class="ct-plan"><div class="ct-nappe" aria-hidden="true"><span class="ct-disque"></span><span class="ct-dessus"></span></div><div class="ct-pose">${corps}</div></div></div></section>`;
 
 export const cssTable = `
-.page.ct{--hh:max(100vh,640px);--hh:max(100svh,640px);--u:min(100vw/1440,var(--hh)/900,1.25px);--rx:max(0px,(100vw - 1660px)/2);--fin:calc(var(--hh) - 76px);--ty:max(var(--hh)*.71,var(--hh) - 261*var(--u))}@media (min-height:1601px){.page.ct{--hh:900px}}
+.page.ct{--hh:max(100vh,640px);--hh:max(100svh,640px);--u:min(100vw/1440,var(--hh)/900,1.25px);--rx:max(0px,(100vw - 1660px)/2);--fin:calc(var(--hh) - 76px);--descend:calc(max(0px,100vw - 2*var(--marge) - 1312*var(--u))*.2);--ty:max(var(--hh)*.71,var(--hh) - 261*var(--u))}@media (min-height:1601px){.page.ct{--hh:900px}}
 /* le dessus de la table : un cercle si grand que son bord n'est plus qu'un arc en haut de la section */
 .ct-plateau{padding:0;background:var(--sol-t);overflow-x:clip;clip-path:inset(-220vh 0 0 0)}
-.ct-pose{position:relative;padding:calc(104*var(--u)) var(--marge) calc(64*var(--u))}
+/* fenêtre large et basse : le bord de la table descend plus vite que le titre n'est posé, il descend d'autant */
+.ct-pose{position:relative;padding:calc(104*var(--u) + var(--descend)) var(--marge) calc(64*var(--u))}
 .ct-nappe{position:absolute;inset:0;overflow:clip}.ct-disque,.ct-dessus{position:absolute;left:50%;top:0;width:calc(4826*var(--u));height:calc(4826*var(--u));margin-left:calc(-2413*var(--u));border-radius:50%;background:var(--champ)}.ct-dessus{top:calc(9*var(--u));background:var(--papier)}
 .ct-vif{display:none}
 @supports (animation-timeline:view()){@media (min-width:901px) and (max-height:1600px) and (prefers-reduced-motion:no-preference){

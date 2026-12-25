@@ -48,7 +48,7 @@ interface BuildOfferInput {
   nested?: boolean;
 }
 
-interface BuildArticleInput {
+export interface BuildArticleInput {
   /** `NewsArticle` pour les actualités datées à la minute ; `Article` par défaut. */
   type?: 'Article' | 'NewsArticle';
   headline: string;

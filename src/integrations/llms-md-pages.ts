@@ -37,29 +37,61 @@ function stripTags(html: string, ...tags: string[]): string {
   return html;
 }
 
-function htmlToMarkdown(html: string): string {
+const VIDES = /^(?:area|base|br|col|embed|hr|img|input|link|meta|source|track|wbr)$/i;
+
+/** Retire chaque élément masqué, contenu compris. Les balises de même nom se comptent : un <div> imbriqué se ferme au bon endroit. */
+function sansMasques(html: string): string {
+  const masque = /<([a-z][a-z0-9-]*)\b(?:[^>"']|"[^"]*"|'[^']*')*?\s(?:hidden(?=[\s>/=])|aria-hidden="true")(?:[^>"']|"[^"]*"|'[^']*')*>/gi;
+  let reste = '', debut = 0;
+  for (let m = masque.exec(html); m; m = masque.exec(html)) {
+    reste += html.slice(debut, m.index);
+    debut = m.index + m[0].length;
+    if (!VIDES.test(m[1]) && !m[0].endsWith('/>')) {
+      const paire = new RegExp(`<(/?)${m[1]}\\b(?:[^>"']|"[^"]*"|'[^']*')*>`, 'gi');
+      paire.lastIndex = debut;
+      for (let rang = 1, x = paire.exec(html); x; x = paire.exec(html)) {
+        if (!x[0].endsWith('/>')) rang += x[1] ? -1 : 1;
+        if (!rang) { debut = x.index + x[0].length; break; }
+      }
+    }
+    masque.lastIndex = debut;
+  }
+  return reste + html.slice(debut);
+}
+
+export function htmlToMarkdown(html: string): string {
   let md = html;
+
+  // Une liste avec sa recherche est un <form data-form-local> : rien n'en part, c'est du contenu.
+  md = md.replace(/<form\b(?=[^>]*\sdata-form-local\b)[^>]*>([\s\S]*?)<\/form>/gi, '$1');
 
   // Remove unwanted tags entirely (content included)
   md = stripTags(md, 'script', 'style', 'noscript', 'svg', 'iframe', 'audio', 'video', 'form', 'button', 'nav', 'picture');
 
-  // États masqués (hidden, aria-hidden) : message de succès ou d'erreur d'un formulaire, jamais
-  // du contenu. Balises feuilles seulement : une regex ne sait pas fermer un <div> imbriqué.
-  md = md.replace(/<(p|span|li|small|label)\b[^>]*\s(?:hidden|aria-hidden="true")(?=[\s>=/])[^>]*>[\s\S]*?<\/\1>/gi, '');
+  // Ce qui est masqué (hidden, aria-hidden) n'est jamais du contenu : message d'un formulaire, repère de lecture, dessin.
+  md = sansMasques(md);
 
   // Remove HTML comments
   md = md.replace(/<!--[\s\S]*?-->/g, '');
 
+  // Un titre dessiné lettre à lettre dit son texte entier dans son étiquette.
+  md = md.replace(/<(h[1-6])\b[^>]*\saria-label="([^"]+)"[^>]*>[\s\S]*?<\/\1>/gi, '<$1>$2</$1>');
+
   // Le nouveau design écrit ses blocs sans espace entre eux, et dessine avec des <b> et des <i> vides :
   // sans cela, deux blocs voisins se lisent d'un trait et chaque dessin laisse « **** ».
   md = md.replace(/<(b|i|strong|em)\b[^>]*>\s*<\/\1>/gi, '');
-  md = md.replace(/(<\/(?:div|figure|figcaption|dt|dd|label|a|time)>)(?=<(?:div|figure|figcaption|dt|dd|label|a|time|span)\b)/gi, '$1 ');
+  // Un exposant, un indice ou une ponctuation restent collés au mot qui les précède.
+  md = md.replace(/(<\/(?!su[pb]\b)[a-z][a-z0-9]*>)(?=<(?!su[pb]\b|w?br\b)[a-z][^>]*>(?![\s.,;:!?)\]]))/gi, '$1 ');
+
+  // la signature d'un article : le nom, puis les dates
+  md = md.replace(/<\/span>(?=<span class="dates">)/gi, '</span>. ');
 
   // Headings (h1-h6)
   for (let i = 6; i >= 1; i--) {
     const prefix = '#'.repeat(i);
     md = md.replace(new RegExp(`<h${i}[^>]*>([\\s\\S]*?)<\\/h${i}>`, 'gi'), (_m, content) => {
-      return `\n\n${prefix} ${cleanInline(content).trim()}\n\n`;
+      // un titre écrit sur plusieurs lignes à l'écran reste un seul titre
+      return `\n\n${prefix} ${cleanInline(content).replace(/\s+/g, ' ').trim()}\n\n`;
     });
   }
 
@@ -91,7 +123,9 @@ function htmlToMarkdown(html: string): string {
 
   // List items
   md = md.replace(/<li[^>]*>([\s\S]*?)<\/li>/gi, (_m, content) => {
-    return `\n- ${cleanInline(content).trim()}`;
+    // un prix ou une note écrits sous l'élément restent avec lui ; un titre, une liste ou un tableau y garde sa place
+    const dedans = cleanInline(content).trim();
+    return `\n- ${/\n\s*(?:[#>|`-])/.test(dedans) ? dedans : dedans.replace(/\s+/g, ' ')}`;
   });
 
   // Unordered/ordered lists wrapper
@@ -130,8 +164,8 @@ function htmlToMarkdown(html: string): string {
   md = decodeEntities(md);
 
   // Clean up whitespace
-  md = md.replace(/\n{3,}/g, '\n\n');
   md = md.replace(/[ \t]+$/gm, '');
+  md = md.replace(/\n{3,}/g, '\n\n');
   md = md.replace(/^[ \t]+/gm, (match) => {
     // Preserve indentation for list items
     return match;

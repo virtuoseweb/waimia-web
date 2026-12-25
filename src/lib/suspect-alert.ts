@@ -13,6 +13,9 @@ import { escapeHtml } from "./emails/_layout";
 const EMAIL_RE = /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/;
 const SKIPPED = new Set(["_t", "source"]);
 const MAX_VALUE = 2000;
+/** Le nom et le nombre des champs viennent aussi du visiteur : bornés comme leurs valeurs. */
+const MAX_LABEL = 60;
+const MAX_FIELDS = 60;
 
 const clean = (s: string) =>
   s.replace(/[\u0000-\u001F\u007F‪-‮⁦-⁩]+/g, " ").replace(/\s+/g, " ").trim();
@@ -27,13 +30,14 @@ export async function sendSuspectAlert(form: string, rawPayload: unknown, now: n
   const fields =
     rawPayload && typeof rawPayload === "object" ? Object.entries(rawPayload as Record<string, unknown>) : [];
   const rawEmail = fields.find(([k]) => k === "email")?.[1];
-  const email = typeof rawEmail === "string" ? rawEmail.trim() : "";
+  const email = typeof rawEmail === "string" ? rawEmail.slice(0, 320).trim() : "";
   const rows = fields
     .filter(([k, v]) => !SKIPPED.has(k) && v !== undefined && v !== null && String(v).trim() !== "")
+    .slice(0, MAX_FIELDS)
     .map(([k, v]) => {
       const value = typeof v === "string" ? v : JSON.stringify(v);
       const shown = value.length > MAX_VALUE ? `${value.slice(0, MAX_VALUE)}…` : value;
-      const label = k === "no_followup" ? "Relance refusée au formulaire" : k;
+      const label = k === "no_followup" ? "Relance refusée au formulaire" : k.slice(0, MAX_LABEL);
       return `<tr><td style="padding:4px 12px 4px 0;color:#6b6b6b;vertical-align:top">${escapeHtml(label)}</td><td style="padding:4px 0;white-space:pre-wrap">${escapeHtml(shown)}</td></tr>`;
     })
     .join("");

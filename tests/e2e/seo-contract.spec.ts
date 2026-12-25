@@ -66,7 +66,7 @@ test("page service : citable sans JavaScript", async ({ browser }) => {
   expect(await page.locator('meta[name="twitter:site"]').count()).toBe(0);
 
   // Auteur et date de mise à jour en HTML statique.
-  const updated = page.locator(".page-updated");
+  const updated = page.locator("main .aussi-maj");
   await expect(updated).toHaveCount(1);
   expect(await updated.locator("time").getAttribute("datetime")).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   expect(await updated.locator('a[rel="author"]').getAttribute("href")).toBe("/equipe/simon-beros");
@@ -81,8 +81,8 @@ test("page service : citable sans JavaScript", async ({ browser }) => {
   expect(JSON.stringify(service.areaServed)).toContain("Bordeaux");
   if (types.includes("FAQPage")) expect(await page.locator("main details").count()).toBeGreaterThan(0);
 
-  // Maillage : au moins 3 liens contextuels vers d'autres pages du site.
-  expect(await page.locator("main .related-links a").count()).toBeGreaterThanOrEqual(3);
+  // Maillage : « Sur le même sujet » donne au moins 3 pages du site (packages/papier/aussi.mjs).
+  expect(await page.locator('main .aussi li a[href^="/"]').count()).toBeGreaterThanOrEqual(3);
   await context.close();
 });
 

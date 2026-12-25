@@ -41,7 +41,7 @@ ${[0, 1, 2, 3].map((i) => `.tv-c1 .tv-po${i}{animation:tv-r${i} linear both,tv-l
 /* ── se dérouler : la facture. Le papier est dans le flux, la caisse attend au bas de la fenêtre ; la roue tourne tant qu'il sort, le rouleau maigrit */
 .tv-fw{timeline-scope:--tv-fac,--tv-tot,--tv-moi;--sf:150px;--rf:entry-crossing var(--sf) entry-crossing calc(100% + var(--sf));--rt:cover 330px cover 590px}.tv-fr{view-timeline:--tv-fac block}.tv-fl tfoot tr{view-timeline:--tv-tot block}.tv-moi{view-timeline:--tv-moi block}
 .tv-c2 .tv-rou{animation:tv-roue steps(8,end) 4 both;animation-timeline:--tv-fac;animation-range:var(--rf)}.tv-c2 .tv-bob{animation:tv-bobe steps(8,end) 4 both;animation-timeline:--tv-fac;animation-range:var(--rf)}
-.tv-cyl b{animation:tv-maigrit ${quand('--tv-fac', 'var(--rf)')}}@keyframes tv-maigrit{from{height:92%;background-position:0 0,0 0}to{height:46%;background-position:0 0,0 -960px}}
+/* le rouleau garde sa boîte : seule son échelle change */.tv-cyl b{height:92%;animation:tv-maigrit ${quand('--tv-fac', 'var(--rf)')}}@keyframes tv-maigrit{from{background-position:0 0,0 0}to{scale:1 .5;background-position:0 0,0 -960px}}
 ${[0, 1, 2, 3].map((i) => `.tv-c2 .tv-po${i}{animation:tv-f${i} ${quand('--tv-tot', 'var(--rt)')}}`).join('')}${vu('tv-f0', [0, 22])}${vu('tv-f1', [22, 46])}${vu('tv-f2', [46, 90])}${vu('tv-f3', [90, 100])}
 .tv-fl tfoot th::before{animation:tv-ftrait ${quand('--tv-tot', 'var(--rt)')}}@keyframes tv-ftrait{0%,46%{background-size:0 100%}90%,100%{background-size:100% 100%}}
 /* la ligne se vérifie, puis un trait de stylo ramène les 999 € du cadrage */

@@ -16,4 +16,6 @@ export const lignesDe = (s, corpsPx, largeur, graisse = 400) => {
   }
   return n;
 };
+// la largeur d'un mot, pour savoir s'il tient dans sa case
+export const chasse = (s, corpsPx, graisse = 400) => [...nu(s)].reduce((n, c) => n + signe(c, graisse), 0) * corpsPx;
 export const ht = (s, corpsPx, largeur, interligne, graisse) => lignesDe(s, corpsPx, largeur, graisse) * interligne;

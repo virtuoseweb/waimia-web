@@ -1,4 +1,3 @@
-export const CHOIX = [[0, 1, 6], [2, 1, 6], [3, 4, 6], [5, 4, 0]];
 const VERSANTS = { h: 'M4 4L253 12L216 216Z', v: 'M4 4L216 216L12 253Z' }, BORD = 'M4 4L253 12L216 216L12 253Z';
 const LIGNES = 'M96 34L226 38M118 62L222 64M34 96L38 226M62 118L64 222';
 const QUARTS = [['hg', '', ['c0', 'c2']], ['hd', 'translate(260 0) scale(-1 1)', ['c0', 'c1']], ['bg', 'translate(0 260) scale(1 -1)', ['c3', 'c2']], ['bd', 'translate(260 260) scale(-1 -1)', ['c3', 'c1']]];
@@ -7,7 +6,7 @@ export const cocotte = () => QUARTS.map(([k, t, [a, b]]) => `<g transform="trans
 export const roles = ({ T, lie }) => { const Q = T.gare;
 const html = `<section class="rl sombre" aria-labelledby="commencer"><div class="rl-t"><h2 class="titre gros" id="commencer">${lie(Q.h2)}</h2><p class="corps" id="rl-i">${Q.intro}</p></div>
 <fieldset class="co" aria-describedby="rl-i"><legend class="deux">Votre rôle</legend><svg class="co-fond" viewBox="0 0 520 520" aria-hidden="true" focusable="false"><path class="co-o" d="M4 4L516 4L516 516L4 516Z"/><path class="co-d" d="M12 12H508V508H12Z"/><path class="co-e" d="M260 12L260 260L12 260ZM260 508L260 260L508 260Z"/></svg>${QUARTS.map((q, i) => `<label class="co-q q-${q[0]}">${pointe(q)}<input type="radio" name="role" value="${i}"${i ? '' : ' checked'}><span>${lie(Q.roles[i])}</span></label>`).join('')}</fieldset>
-<ul class="rl-l">${Q.lignes.map(([t, q, g, h], i) => `<li class="${CHOIX.map((c, k) => (c.includes(i) ? `r${k}` : '')).filter(Boolean).join(' ')}"><a href="${h}"><b>${t}</b><span>${q}</span><small>${g}</small></a></li>`).join('')}</ul></section>`;
+<ul class="rl-l">${Q.lignes.map(([t, q, g, h], i) => `<li class="${Q.choix.map((c, k) => (c.includes(i) ? `r${k}` : '')).filter(Boolean).join(' ')}"><a href="${h}"><b>${t}</b><span>${q}</span><small>${g}</small></a></li>`).join('')}</ul></section>`;
 const css = `
 .rl{position:relative;z-index:4;display:grid;grid-template-columns:calc(560*var(--ux)) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:calc(92*var(--ux));row-gap:calc(38*var(--ux));padding:calc(92*var(--ux)) 0 calc(104*var(--ux)) var(--marge);background:var(--champ);color:var(--papier);overflow-x:clip}.rl .deux{position:absolute;clip-path:inset(50%)}
 .rl-t{grid-column:2;display:grid;gap:calc(14*var(--ux));padding-right:var(--marge)}.rl-t .gros{font-size:clamp(38px,calc(60*var(--ux)),74px)}

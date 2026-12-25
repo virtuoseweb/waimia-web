@@ -1,3 +1,7 @@
+import { duSite, euros } from '../donnees/code.mjs';
+import { jour } from '../gen/scenes/bibliotheque.mjs';
+const { PRICE_FLOOR_EUR: PREMIER } = await duSite();
+
 const MODELES = {
   'tri-emails-claude': { nom: 'Tri des e-mails entrants avec Claude', depart: 'message', main: 'vous', claude: true },
   'relance-devis': { nom: 'Relance automatique des devis', depart: 'heure', main: 'vous', claude: false },
@@ -29,9 +33,12 @@ const lignes = {
 };
 if (TOUS.some((s) => !lignes[s]) || Object.keys(lignes).length !== TOUS.length) throw new Error('une ligne manque ou est en trop');
 
-export default {
-  page: { modele: 'templates-n8n', route: '/ressources/templates-n8n', requete: 'templates n8n', title: 'Templates n8n : 10 workflows à télécharger (JSON)' },
+const MAJ = '2026-12-25'; // à changer avec le texte ou un des fichiers
 
+export default {
+  page: { modele: 'templates-n8n', route: '/ressources/templates-n8n', requete: 'templates n8n', title: 'Templates n8n : 10 workflows à télécharger (JSON)',
+    description: "Templates n8n pour PME : 10 workflows JSON à importer (tri d'e-mails, relances, factures, leads, veille, SAV), avec Claude. À adapter à vos comptes.",
+    publie: '2026-12-07', maj: MAJ },
 
   sections: [
     { id: 'heros', fond: 'apps, jour', 
@@ -47,7 +54,7 @@ export default {
     { id: 'liste', ancres: ['liste'], fond: 'apps, jour', 
       h2: `${M(TOUS.length)} templates n8n : ce qui entre, ce qui sort`,
       intro: "Ouvrez une ligne pour voir ses étapes et l'essai à faire. Vous préférez ne rien installer ? Notre [agence n8n](/services/automatisation-n8n) s'en charge.",
-      tetes: { nom: "Le modèle, et ce qu'il faut brancher", entre: 'Ce qui entre', sort: 'Ce qui sort', fichier: 'Le fichier' },
+      tetes: { entre: 'Ce qui entre', sort: 'Ce qui sort' },
       groupes: { vous: [`${M(n(vous))} attendent votre relecture`, "Avant l'envoi, vous relisez"], collegue: [`${M(n(collegue))} préviennent un collègue`, 'Un collègue est prévenu'] },
       compte: { un: '1 modèle sur dix pour « {mot} »', plusieurs: '{n} modèles sur dix pour « {mot} »', aucun: 'Aucun modèle pour « {mot} »' },
       libelles: { brancher: 'À brancher :', pousser: 'Poussez le train', piege: "L'essai à faire", noeud: "S'il échoue, ouvrez le nœud", faut: 'Il vous faut', etapes: 'Ses étapes', telecharger: 'Télécharger' },
@@ -80,8 +87,8 @@ export default {
       h2: 'Pas de compte n8n, une panne, pas le temps : que faire ?',
       sorties: [
         { h3: "Vous n'avez pas de compte n8n", p: ["Deux voies. L'abonnement n8n Cloud, pris au nom de votre entreprise. Ou votre serveur : suivez notre guide pour [installer n8n avec Docker](/ressources/guides/installer-n8n).", "Vous hésitez ? Lisez d'abord [n8n, c'est quoi](/blog/n8n-c-est-quoi)."] },
-        { h3: "Un modèle s'arrête", p: ['Relancez-le à la main et lisez la sortie du dernier nœud. Quand Claude échoue, le modèle vous dit pourquoi.', `Montez un [workflow d'erreur n8n](/blog/workflow-erreur-n8n-ia), un seul pour les ${L(TOUS.length)} : sinon, un nœud échoue sans bruit.`] },
-        { h3: 'Vous préférez nous le confier', p: ["Nous l'installons dès 2 000 € HT, sur devis, et nous formons la personne qui s'en servira. L'abonnement n8n reste payé par votre entreprise, au coût réel, sans marge. Vous avez déjà un compte ? Simon travaille dessus.", "Le prix monte avec le nombre de logiciels à relier. Notre [agence d'automatisation n8n](/services/automatisation-n8n) dit comment, [les tarifs](/tarifs) à quel prix.", 'Commencez par [15 min avec Simon](APPEL).'] },
+        { h3: "Un modèle s'arrête", p: ['Dans « Executions », lisez la sortie du dernier nœud, puis choisissez « Retry execution » : un e-mail déjà lu ne repasse pas tout seul. Quand Claude échoue, le modèle vous dit pourquoi.', `Montez un [workflow d'erreur n8n](/blog/workflow-erreur-n8n-ia), un seul pour les ${L(TOUS.length)} : sinon, un nœud échoue sans bruit.`] },
+        { h3: 'Vous préférez nous le confier', p: [`Nous l'installons dès ${euros(PREMIER)} HT, sur devis, et nous formons la personne qui s'en servira. L'abonnement n8n reste payé par votre entreprise, au coût réel, sans marge. Vous avez déjà un compte ? Simon travaille dessus.`, "Le prix monte avec le nombre de logiciels à relier. Notre [agence d'automatisation n8n](/services/automatisation-n8n) dit comment, [les tarifs](/tarifs) à quel prix.", 'Commencez par [15 min avec Simon](APPEL).'] },
       ] },
 
     { id: 'questions', fond: 'papier', 
@@ -99,6 +106,6 @@ export default {
       texte: "Il le devient quand il lit vos colonnes et que quelqu'un traite ce qu'il prépare. Lequel monter en premier ? Notre guide des [tâches à automatiser d'abord](/ressources/guides/taches-a-automatiser-pme) explique le choix, la grille le fait avec vous.",
       boutons: [['Classer mes tâches', '/ressources/outils/grille-taches-a-automatiser'], ['15 min avec Simon', 'APPEL']],
       mention: 'Dix minutes pour la grille, sans e-mail. Quinze pour un appel gratuit.',
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
+      maj: `Page mise à jour le ${jour(MAJ)} par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.` },
   ],
 };

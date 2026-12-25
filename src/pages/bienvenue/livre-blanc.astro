@@ -1,21 +1,13 @@
 ---
-// Page · /bienvenue/livre-blanc · Welcome post-download lead magnet
+// Route · /bienvenue/livre-blanc · la page qui remercie après la demande d'un document, dans le nouveau design. Jamais dans l'index.
+// Le texte est dans src/content/legal/bienvenue-livre-blanc.json.
 export const prerender = true;
 
-// Template-as-data (V5, 2026-07-19) : contenu en JSON (src/content/legal/bienvenue-livre-blanc.json).
 import { getEntry } from 'astro:content';
-import WelcomeTemplate from '../../components/templates/WelcomeTemplate.astro';
+import Papier from '../../layouts/Papier.astro';
+import { pagePapier } from '../../lib/papier';
 
-const entry = await getEntry('legal', 'bienvenue-livre-blanc');
-if (!entry) throw new Error('Collection "legal" · entrée "bienvenue-livre-blanc" introuvable.');
-const d = entry.data;
+const d = (await getEntry('legal', 'bienvenue-livre-blanc'))!.data;
+const { page, jsonLd } = await pagePapier('legal', 'bienvenue-livre-blanc');
 ---
-<WelcomeTemplate
-  title={d.title!}
-  description={d.description!}
-  kicker={d.kicker!}
-  nextSteps={d.nextSteps!}
->
-  <Fragment slot="headline" set:html={d.headlineHtml} />
-  <Fragment slot="lede" set:html={d.ledeHtml} />
-</WelcomeTemplate>
+<Papier title={d.title!} description={d.description!} jsonLd={jsonLd} noindex page={page} />

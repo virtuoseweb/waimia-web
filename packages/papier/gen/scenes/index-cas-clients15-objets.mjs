@@ -1,6 +1,6 @@
 export const n1 = (x) => +(+x).toFixed(1);
 export const PHOTO = { amploi: 'local-amploi-net', 'les-carnets-de-montpellier': 'local-carnets-page', 'desangles-peinture': 'local-desangles', balzeo: 'local-balzeo', createca: 'local-createca', 'inbound-value': 'local-inbound', 'sprinkable-airess': 'local-airess', 'brow-x-professionnel': 'local-browx', 'izakaya-marrakech': 'local-izakaya' };
-export const adresse = (slug) => (PHOTO[slug] ? `/_blob/${PHOTO[slug]}` : '');
+export const adresse = (slug) => (slug.startsWith('/') ? slug : PHOTO[slug] ? `/_blob/${PHOTO[slug]}` : '');
 export const etatDe = (t) => (/non r/.test(t) ? 'ailleurs' : /en cours/.test(t) ? 'cours' : /interne/.test(t) ? 'interne' : 'realise');
 export const tampon = (t, c = '') => `<span class="kct kct-${etatDe(t)}${c ? ` ${c}` : ''}">${t}</span>`;
 export const nomDe = (t) => t.split(/(?:&nbsp;|\u00a0|\s):/)[0];

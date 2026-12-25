@@ -1,6 +1,9 @@
 import cat from '../donnees/catalogue.mjs';
 import hub from './hub-services.mjs';
 import { typo } from '../kit-v15/textes.mjs';
+import { sujetDe } from '../gen/scenes/bibliotheque.mjs';
+
+// Le plan lie toutes les pages du sitemap, et elles seules (scripts/check-sitemap.mjs, règle 10). Les contenus y entrent seuls ; une page unique s'ajoute ici, dans `pages`.
 
 const net = (s) => s.replace(/[\u00a0\u202f\s]+/g, ' ').replace(/ ([.,])/g, '$1').replace(/(['’]) /g, '$1').trim().replace(/\.$/, '');
 const servies = cat.filter((c) => !c.noindex);
@@ -14,15 +17,18 @@ const CLAIRS = { 'integration-openclaw': 'OpenClaw, assistant open source dans v
 const lignes = (l, nom = (c) => net(c.h1), tri = parNom) => l.map((c) => ({ nom: CLAIRS[c.slug] || nom(c), date: c.publie || '', url: c.url })).sort(tri).map((x) => [typo(x.nom), x.url]);
 
 const NOMS = Object.fromEntries(hub.sections.flatMap((s) => s.problemes || []).flatMap((p) => [p.premier, ...p.services].filter(Boolean).map((x) => [x.slug, x.nom])));
-const rayon = (c) => (c.slug === 'maintenance-growth' ? 'web' : c.slug === 'agent-traitement-documents' ? 'automatisation' : c.theme === 'donnees' ? 'applications' : c.theme);
-const services = (r) => lignes(genre('services').filter((c) => rayon(c) === r), (c) => NOMS[c.slug] || net(c.h1));
 const RAYONS = [['Automatisation', 'automatisation'], ['Agents IA', 'agents'], ['Claude, ChatGPT et Mistral', 'claude'], ['Applications et données', 'applications'], ['Sites et boutiques', 'web'], ['Référencement et publicité', 'acquisition'], ['Prospection et CRM', 'commercial']];
+const AILLEURS = { 'maintenance-growth': 'web', 'agent-traitement-documents': 'automatisation' };
+// un service dont le thème n'a pas de rayon se range avec le conseil : aucun ne sort du plan
+const rayon = (c) => { const r = AILLEURS[c.slug] || (c.theme === 'donnees' ? 'applications' : c.theme); return RAYONS.some(([, x]) => x === r) ? r : 'conseil'; };
+const services = (r) => lignes(genre('services').filter((c) => rayon(c) === r), (c) => NOMS[c.slug] || net(c.h1));
+const METIERS = { juridique: 'Avocats et notaires', batiment: 'Bâtiment', conseil: 'Cabinets de conseil', comptabilite: 'Comptabilité', 'e-commerce': 'E-commerce', 'startup-logiciel': 'Éditeurs de logiciel et startups', esn: 'ESN', immobilier: 'Immobilier', 'industrie-logistique': 'Industrie et logistique', formation: 'Organismes de formation', 'liberal-independant': 'Professions libérales et indépendants', 'rh-recrutement': 'RH et recrutement', 'services-b2b': 'Services B2B', therapeutes: 'Thérapeutes' };
 
 const THEMES = { claude: 'Claude et assistants IA', agents: 'Agents IA', conformite: 'Conformité IA et RGPD', automatisation: 'Automatisation', conseil: 'Stratégie IA', acquisition: 'Acquisition et visibilité', applications: 'Applications métier', formation: 'Formation IA', commercial: 'Prospection et CRM', web: 'Site web et développement', donnees: 'Données et pilotage' };
 const RANGES = { 'choisir-agence-ia-pme': 'conseil', 'claude-rgpd-pme': 'conformite', 'devis-automatise': 'automatisation', 'exports-erp-assistant-ia': 'automatisation', 'automatisation-factures-fournisseurs-pme': 'automatisation', 'chatgpt-pro-ou-business-petite-equipe': 'claude', 'ia-editeur-saas': 'conseil' };
 const complet = (x) => /le guide complet \(\d{4}\)$/.test(x.nom), parGuide = (a, b) => complet(b) - complet(a) || parNom(a, b);
-const parTheme = (g, tri, mot) => Object.entries(THEMES).map(([k, h3]) => [h3, genre(g).filter((c) => (RANGES[c.slug] || c.theme) === k)]).filter(([, l]) => l.length).sort((a, b) => b[1].length - a[1].length)
-  .map(([h3, l]) => ({ h3, compte: combien(l.length, MOTS[g]), mots: MOTS[g], ...(l.length > 5 ? { toutVoir: `Voir les ${l.length} ${mot}` } : {}), auto: lignes(l, titre, tri) }));
+const parTheme = (g, tri) => Object.entries(THEMES).map(([k, h3]) => [h3, genre(g).filter((c) => (RANGES[c.slug] || sujetDe(c)) === k)]).filter(([, l]) => l.length).sort((a, b) => b[1].length - a[1].length)
+  .map(([h3, l]) => ({ h3, compte: combien(l.length, MOTS[g]), mots: MOTS[g], auto: lignes(l, titre, tri) }));
 
 const adresses = (o) => (typeof o === 'string' ? (/^\/(?!\/)/.test(o) ? [o] : [...o.matchAll(/\]\((\/[^)\s]*)\)/g)].map((m) => m[1])) : o && typeof o === 'object' ? Object.values(o).flatMap(adresses) : []);
 const RUBRIQUES = [
@@ -40,22 +46,7 @@ const RUBRIQUES = [
     aide: "Votre métier n'y est pas ? Partez de la tâche.",
     groupes: [
       { h3: 'Par tâche', mots: MOTS.taches, lien: ["Tous les cas d'usage", '/cas-usages'], auto: lignes(genre('cas-usages')) },
-      { h3: 'Par métier', mots: MOTS.metiers, pages: [
-        { nom: 'Avocats et notaires', slug: '/secteurs/juridique' },
-        { nom: 'Bâtiment', slug: '/secteurs/batiment' },
-        { nom: 'Cabinets de conseil', slug: '/secteurs/conseil' },
-        { nom: 'Comptabilité', slug: '/secteurs/comptabilite' },
-        { nom: 'E-commerce', slug: '/secteurs/e-commerce' },
-        { nom: 'Éditeurs de logiciel et startups', slug: '/secteurs/startup-logiciel' },
-        { nom: 'ESN', slug: '/secteurs/esn' },
-        { nom: 'Immobilier', slug: '/secteurs/immobilier' },
-        { nom: 'Industrie et logistique', slug: '/secteurs/industrie-logistique' },
-        { nom: 'Organismes de formation', slug: '/secteurs/formation' },
-        { nom: 'Professions libérales et indépendants', slug: '/secteurs/liberal-independant' },
-        { nom: 'RH et recrutement', slug: '/secteurs/rh-recrutement' },
-        { nom: 'Services B2B', slug: '/secteurs/services-b2b' },
-        { nom: 'Thérapeutes', slug: '/secteurs/therapeutes' },
-      ] },
+      { h3: 'Par métier', mots: MOTS.metiers, lien: ['Tous les métiers', '/secteurs'], auto: lignes(genre('secteurs'), (c) => METIERS[c.slug] || titre(c)) },
     ] },
 
   { id: 'clients', fond: 'papier', 
@@ -90,20 +81,20 @@ const RUBRIQUES = [
     h2: 'Guides, comparatifs et outils',
     aide: '[Toutes les ressources](/ressources) se filtrent aussi par type et par thème.',
     groupes: [
-      { h3: 'Guides', mots: MOTS.guides, aide: "Par thème : les guides complets d'abord, puis de A à Z.", lien: ['Tous les guides', '/ressources/guides'], themes: parTheme('guides', parGuide, 'guides') },
+      { h3: 'Guides', mots: MOTS.guides, aide: "Par thème : les guides complets d'abord, puis de A à Z.", lien: ['Tous les guides', '/ressources/guides'], themes: parTheme('guides', parGuide) },
       { h3: 'Comparatifs', mots: MOTS.comparatifs, lien: ['Tous les comparatifs', '/ressources/comparatifs'], auto: lignes(genre('comparatifs'), titre) },
       { h3: 'Outils et diagnostic', mots: MOTS.outils, lien: ['Tous les outils', '/ressources/outils'],
         auto: lignes(genre('outils', 'diagnostics'), titre) },
       { h3: 'Modèles et exemples', pages: [{ nom: 'Templates n8n à importer', slug: '/ressources/templates-n8n' }, { nom: 'Exemples de landing pages réelles', slug: '/ressources/exemples-landing-pages' },
-        { nom: 'Site web intelligent pour PME : la démonstration', slug: '/demonstrations/site-web-intelligent' }, { nom: 'Modèles IA : texte, image, vidéo, voix', slug: '/modeles-ia' }] },
+        { nom: 'Modèles IA : texte, image, vidéo, voix', slug: '/modeles-ia' }], auto: lignes(genre('demonstrations'), titre) },
     ] },
 
   { id: 'articles', ancres: ['actualites'], fond: 'clair', 
     h2: 'Articles et actualités',
     aide: "Les plus récents d'abord, comme sur [le blog](/blog).",
     groupes: [
-      ...parTheme('article', parDate, 'articles'),
-      { h3: 'Actualités', mots: MOTS.actualite, lien: ['Toutes les actualités', '/actualites'], toutVoir: `Voir les ${genre('actualite').length} actualités`, auto: lignes(genre('actualite'), titre, parDate) },
+      ...parTheme('article', parDate),
+      { h3: 'Actualités', mots: MOTS.actualite, lien: ['Toutes les actualités', '/actualites'], auto: lignes(genre('actualite'), titre, parDate) },
     ] },
 
   { id: 'legaux', fond: 'papier', 
@@ -118,8 +109,8 @@ const RUBRIQUES = [
 const TOTAL = new Set(RUBRIQUES.flatMap((r) => adresses([r.aide, r.groupes]))).size;
 
 export default {
-  page: { modele: 'plan-du-site', route: '/plan-du-site', requete: '', title: 'Plan du site · Waimia' },
-
+  page: { modele: 'plan-du-site', route: '/plan-du-site', requete: '', title: 'Plan du site · Waimia', noindex: true,
+    description: 'Toutes les pages de Waimia en un coup d’œil\u00a0: solutions, cas d’usage, réalisations, formations, ressources et le studio.' },
 
   sections: [
     { id: 'reperage', fond: 'rue', 

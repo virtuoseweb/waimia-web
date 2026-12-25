@@ -1,46 +1,12 @@
 ---
-// Page · /ressources/guides · vue filtrée du hub Ressources (rétablie 2026-10-12, ex-301 vers /ressources).
+// Route · /ressources/guides · tous les guides, rangés par étape : comprendre, chiffrer, déployer.
+// Texte : packages/papier/textes/index-guides.mjs. Dessin : packages/papier/gen/index-guides-v5.mjs.
 export const prerender = true;
 
-// Même composant que /ressources (ResourcesHub), HTML filtré côté serveur sur le type
-// « guides » : URL propre, canonical auto-référent, title/description/H1 uniques.
-// Indexation CALCULÉE (src/lib/seo/hub-index.ts) : indexée dès 3 items indexables.
-import Base from '../../../layouts/Base.astro';
-import ResourcesHub from '../../../components/ui/organisms/ResourcesHub.astro';
-import EditorialProse from '../../../components/sections/EditorialProse.astro';
-import ArticleGrid from '../../../components/sections/ArticleGrid.astro';
-import { SITE } from '../../../site.config';
-import { buildCollectionPage } from '../../../lib/seo/schema-builder';
-import { getResourceItems } from '../../../lib/resources-hub';
-import { hubNoindex } from '../../../lib/seo/hub-index';
-import { RESOURCE_VIEWS, g9Blocks } from '../../../data/ressources-hub-sections';
-import { langFromPath } from '../../../lib/i18n';
+import Papier from '../../../layouts/Papier.astro';
+import { pageUnique } from '../../../lib/papier';
+import { pageListe } from '../../../lib/papier-listes';
 
-const lang = langFromPath(Astro.url.pathname);
-const isFr = lang === 'fr';
-const v = RESOURCE_VIEWS.guides;
-const items = await getResourceItems();
-const shown = items.filter((i) => i.kind === 'guides');
-// Gabarit G9 : introduction, sélection de six, regroupement par sous-thème (ressources-hub-sections.ts).
-const g9 = g9Blocks('guides', items);
-
-const collectionLd = buildCollectionPage(
-  isFr ? v.collection_name_fr : v.collection_name_en,
-  isFr ? v.collection_desc_fr : v.collection_desc_en,
-  shown.map((i) => `${SITE.url}${i.href}`),
-);
+const { title, description, noindex, jsonLd, page } = pageListe(await pageUnique('index-guides'));
 ---
-<Base
-  title={isFr ? v.title_fr : v.title_en}
-  description={isFr ? v.description_fr : v.description_en}
-  jsonLd={collectionLd}
-  noindex={hubNoindex(shown.length)}
->
-  <ResourcesHub items={items} activeKind="guides">
-    <Fragment slot="after-list">
-      <EditorialProse data={g9.intro} lang={lang} />
-      <ArticleGrid data={g9.selection} lang={lang} srTitle="Sélection éditoriale" />
-      <EditorialProse data={g9.groups} lang={lang} />
-    </Fragment>
-  </ResourcesHub>
-</Base>
+<Papier title={title} description={description} noindex={noindex} jsonLd={jsonLd} page={page} />

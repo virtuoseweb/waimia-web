@@ -1,15 +1,7 @@
-// Email · DevisRecap · POST /api/devis
-// Récapitulatif devis configurateur (offre flagship, ex: site web IA).
-import {
-  wrapEmail,
-  escapeHtml,
-  h1Style,
-  pStyle,
-  mutedStyle,
-  buttonLinkStyle,
-  ACCENT,
-} from "./_layout";
-import { AUDIT_BOOKING_HREF, AUDIT_PROMISE } from "../../data/conversion";
+// Email · DevisRecap · récapitulatif d'une demande de devis : ce que Simon a noté, à corriger par retour d'e-mail.
+// Aucune route ne l'envoie aujourd'hui : /api/devis répond 410, une demande de devis passe par /contact.
+import { wrapEmail, escapeHtml, fr, suivi, salut, p, carte, lignes, citation, bouton, question, signature, eyebrowStyle, h1Style, pStyle, quiTient, OBJET_MAX } from "./_layout";
+import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL, AUDIT_DUREE, REPONSE_DELAI } from "../../data/conversion";
 import { SITE } from "../../site.config";
 
 interface Props {
@@ -21,38 +13,37 @@ interface Props {
   brief: string;
 }
 
+// Les tranches du configurateur, telles que la personne les a choisies.
 const budgetLabel: Record<Props["budget"], string> = {
-  starter: "Starter (≤ 10 k€)",
-  standard: "Standard (10-25 k€)",
-  custom: "Custom (sur devis)",
+  starter: "10 000 € au plus",
+  standard: "De 10 000 à 25 000 €",
+  custom: "À définir ensemble",
 };
 
-export default function DevisRecap({
-  firstName = "bonjour",
-  reference,
-  offerLabel,
-  budget,
-  brief,
-}: Props): string {
-  const fn = escapeHtml(firstName);
-  const refSafe = escapeHtml(reference);
-  const offerSafe = escapeHtml(offerLabel);
-  const briefSafe = escapeHtml(brief);
-  const budgetSafe = escapeHtml(budgetLabel[budget] ?? budget);
+/** Objet, 50 signes au plus. */
+export const devisSubject = (reference: string): string => quiTient(OBJET_MAX, `Votre demande de devis ${reference}, à vérifier`, `Votre demande de devis ${reference}`, "Votre demande de devis, à vérifier");
 
+export default function DevisRecap({ firstName, reference, offerLabel, budget, brief }: Props): string {
+  const message = (brief ?? "").trim();
   const content =
-    `<h1 style="${h1Style}">Devis reçu, ${fn}.</h1>` +
-    `<p style="${pStyle}">Voici le récapitulatif de votre demande. Notre équipe revient vers vous sous 24h ouvrées. L'audit est préalable à tout devis ferme. ${AUDIT_PROMISE.general.short.fr}</p>` +
-    `<div style="background:#EFEAE0;padding:22px;border-radius:8px;margin:20px 0;">` +
-    `<p style="font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:${ACCENT};margin:0 0 6px;">Référence · ${refSafe}</p>` +
-    `<p style="${pStyle}margin:0 0 14px;font-weight:500;font-size:18px;">${offerSafe}</p>` +
-    `<p style="${pStyle}margin:0 0 14px;"><strong>Budget visé :</strong> ${budgetSafe}</p>` +
-    `<p style="${pStyle}margin:0;font-style:italic;">« ${briefSafe} »</p>` +
-    `</div>` +
-    `<div style="text-align:center;padding:12px 0 24px;">` +
-    `<a href="${SITE.url}${AUDIT_BOOKING_HREF}" style="${buttonLinkStyle}">Réserver l'audit de 45 minutes →</a>` +
-    `</div>` +
-    `<p style="${mutedStyle}">Tous les chiffres sont indicatifs. Devis ferme après audit. Pas de frais cachés.</p>`;
-
-  return wrapEmail(content, `Devis ${reference} · récap envoyé`);
+    salut(firstName) +
+    p(fr(`Votre demande de devis est arrivée. Voici ce que j'ai noté, et je reviens vers vous sous ${REPONSE_DELAI.fr}.`)) +
+    carte(
+      `<p class="w-t" style="${h1Style}font-size:21px;margin:0 0 8px;">${escapeHtml(offerLabel)}</p>` +
+        lignes([
+          { label: "Référence", value: reference },
+          { label: "Budget visé", value: fr(budgetLabel[budget] ?? budget) },
+        ], 38) +
+        (message ? `<p class="w-t2" style="${eyebrowStyle}margin:14px 0 4px;">Votre message</p><p class="w-t" style="${pStyle}margin:0;word-break:break-word;">${citation(message)}</p>` : ""),
+    ) +
+    p(fr(`Le prix ferme se fixe après l'audit, qui est gratuit : ${AUDIT_DUREE.fr} en visio avec moi, puis une cartographie écrite. Elle dit ce qui vaut la peine d'être chiffré, et ce qui peut attendre.`)) +
+    bouton(suivi(`${SITE.url}${AUDIT_BOOKING_HREF}`, "contact", "devis", "bouton"), fr(AUDIT_BOOKING_LABEL.fr)) +
+    question("Une ligne de ce récapitulatif est-elle à corriger ?") +
+    signature();
+  return wrapEmail(content, quiTient(90, `${offerLabel} : ce que j’ai noté, et ce qui fixe le prix.`, "Ce que j’ai noté de votre demande, et ce qui fixe le prix."), undefined, {
+    bande: "contact",
+    famille: "contact",
+    campagne: "devis",
+    pourquoi: "Vous recevez cet e-mail parce que vous avez demandé un devis sur waimia.com. Aucune relance commerciale ne suit.",
+  });
 }

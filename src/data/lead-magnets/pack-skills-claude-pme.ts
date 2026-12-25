@@ -1,9 +1,13 @@
 // Ressource verrouillée : Pack de 8 skills Claude pour PME.
 // Livrés uniquement par e-mail : private/telechargements/pack-skills-claude-pme.zip (8 skills + LISEZ-MOI)
-// et private/telechargements/pack-skills-claude-pme.pdf (mode d'emploi).
-// Sources : private/lead-magnets-src/pack-skills-claude-pme/ (skills/<nom>/SKILL.md, index.html).
-// Faits produit : documentation Agent Skills, Claude Code et centre d'aide d'Anthropic, lus le 5 octobre 2026.
+// et private/telechargements/pack-skills-claude-pme.pdf (mode d'emploi). Skills : private/lead-magnets-src/pack-skills-claude-pme/skills/.
+// Texte du PDF : private/lead-magnets-src/pack-skills-claude-pme/texte.mjs ; génération : node scripts/gen-lead-pdf.mjs pack-skills-claude-pme
+// Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
+// Faits produit : aide et documentation d'Anthropic, relues le 24 décembre 2026.
 import type { LeadMagnetPage } from './types';
+import { PAGES_PDF } from '../ressources-envoi.generated.ts';
+
+const pages = PAGES_PDF['pack-skills-claude-pme'];
 
 export const data: LeadMagnetPage = {
   slug: 'pack-skills-claude-pme',
@@ -11,12 +15,10 @@ export const data: LeadMagnetPage = {
   title_en: 'Pack of 8 Claude skills for SMBs',
   kicker_fr: 'ZIP + PDF · Dirigeants et équipes',
   kicker_en: 'ZIP + PDF · Owners and teams',
-  promise_fr:
-    "Un pack de 8 skills Claude à adapter à votre entreprise, du devis au rapport mensuel, avec les fichiers à compléter et un zip par skill pour claude.ai. Le mode d'emploi couvre l'installation, le réglage sur vos prix et vos procédures, le test et les erreurs fréquentes.",
-  promise_en:
-    'Eight skills ready to adapt to your business, from quotes to the monthly report, with their fill-in files and one zip per skill for claude.ai. Plus a guide to install them, tune them to your prices and procedures, test them and avoid common mistakes.',
-  format_fr: 'ZIP (8 skills) · PDF A4 de 11 pages',
-  format_en: 'ZIP (8 skills) · 11-page A4 PDF',
+  promise_fr: "Un pack de 8 skills Claude à adapter à votre entreprise, du devis au rapport mensuel, avec les fichiers à compléter et un zip par skill. Le mode d'emploi vous aide à choisir le premier, puis à l'installer : remplir son fichier, l'ajouter à Claude, l'essayer trois fois.",
+  promise_en: "Eight Claude skills to adapt to your business, from quotes to the monthly report, with their fill-in files and one zip per skill. The guide helps you choose the first one, then install it: fill in its file, add it to Claude, try it three times.",
+  format_fr: `ZIP (8 skills) · PDF de ${pages} pages`,
+  format_en: `ZIP (8 skills) · ${pages}-page PDF`,
   forWho_fr: [
     "Le dirigeant d'une PME qui utilise déjà Claude et veut que les tâches répétées se fassent toujours de la même façon.",
     "Le responsable administratif, commercial ou RH qui rédige chaque semaine les mêmes devis, relances, comptes rendus ou annonces.",
@@ -36,7 +38,7 @@ export const data: LeadMagnetPage = {
     { title: 'rapport-mensuel-pilotage', desc: 'Indicateurs calculés par code depuis vos exports, écarts commentés, décisions à prendre, fichier de définitions à remplir.' },
     { title: 'charte-redactionnelle', desc: 'Votre ton, votre vocabulaire et vos mots interdits appliqués à tous les textes externes, en écriture comme en relecture.' },
     { title: 'tri-emails-entrants', desc: 'Tri par catégorie et urgence, isolement des messages suspects (dont les changements de RIB), brouillons de réponse.' },
-    { title: "Le mode d'emploi PDF", desc: 'Installer sur claude.ai et dans Claude Code, adapter chaque skill, trois essais de recette, erreurs fréquentes, sécurité, passage au plugin.' },
+    { title: "Le mode d'emploi PDF", desc: "Choisir le premier skill d'après le temps que prend chaque tâche, remplir son fichier, l'installer, l'essayer trois fois, corriger ce qui ne marche pas." },
   ],
   inside_en: [
     { title: 'devis-commercial', desc: "A draft quote from a free-text request, with your price list and template. Any price missing from the list comes out as 'off-list'." },
@@ -47,7 +49,7 @@ export const data: LeadMagnetPage = {
     { title: 'rapport-mensuel-pilotage', desc: 'KPIs calculated by code from your exports, commented variances, decisions to make, a definitions file to fill in.' },
     { title: 'charte-redactionnelle', desc: 'Your tone, vocabulary and banned words applied to every external text, for writing and reviewing.' },
     { title: 'tri-emails-entrants', desc: 'Triage by category and urgency, suspicious messages isolated (including bank detail changes), draft replies.' },
-    { title: 'The PDF guide', desc: 'Install on claude.ai and in Claude Code, adapt each skill, three acceptance tests, common mistakes, security, moving to a plugin.' },
+    { title: 'The PDF guide', desc: "Choose the first skill from the time each task takes, fill in its file, install it, try it three times, fix what does not work." },
   ],
   extract_fr:
     "<p><strong>Extrait du skill compte-rendu-reunion : ses règles.</strong> Le fichier complet contient aussi la procédure, le format de sortie et une variante e-mail de suivi.</p>" +
@@ -64,11 +66,11 @@ export const data: LeadMagnetPage = {
     '<li><strong>Short sentences.</strong> No mood adjectives.</li>' +
     '</ul>',
   body_fr:
-    "<h2>Un skill, c'est une procédure que Claude relit au bon moment</h2>\n<p>Un skill est un dossier. Il contient un fichier SKILL.md, qui porte les instructions, et parfois des fichiers de référence : votre grille de prix, vos modèles de courrier, vos indicateurs. Claude ne lit pas tout en permanence. Il charge d'abord le nom et la description de chaque skill, environ 100 tokens d'après Anthropic, puis le corps du fichier quand votre demande correspond à la description, puis les fichiers du dossier si la procédure les cite.</p>\n<p>La conséquence pratique : la description décide de tout. Vague, elle déclenche le skill à tort ou jamais. Les huit descriptions du pack disent ce que fait le skill et quand l'utiliser ; si vous les modifiez, gardez cette forme.</p>\n<h2>Deux skills prêts, six à compléter</h2>\n<p>Le compte rendu de réunion et la fiche de poste s'utilisent tels quels. Les six autres (devis, relance de facture impayée, veille concurrentielle, rapport mensuel de pilotage, charte rédactionnelle, tri des e-mails entrants) s'appuient sur un fichier à compléter. Tant qu'un champ reste vide, la procédure demande à Claude de le signaler au lieu d'inventer. Comptez 15 à 45 minutes par skill pour la première adaptation : c'est notre estimation, elle dépend de ce que vous avez déjà écrit.</p>\n<p>Commencez par un seul skill, celui qui vous fait gagner le plus de temps cette semaine. Adaptez-le, testez-le, servez-vous-en dix fois, puis passez au suivant. Huit skills installés et jamais adaptés font moins qu'un seul bien réglé.</p>\n<h2>Là où les skills s'installent</h2>\n<p>Les skills ne se synchronisent pas entre claude.ai, Claude Code et l'API : un skill téléversé sur claude.ai n'apparaît pas dans Claude Code, et l'inverse. Sur claude.ai, on téléverse un zip par skill ; dans Claude Code, on copie le dossier dans <code>.claude/skills</code>. Installez-les là où vos équipes travaillent.</p>\n<h2>Un garde-fou à garder</h2>\n<p>Les skills de devis et de relance rendent un brouillon, pas un envoi : une personne relit avant que le courrier parte. La relance de niveau trois est un courrier formel, à faire relire une fois par votre expert-comptable ou votre avocat. Pour diffuser à plusieurs équipes, la voie prévue par Anthropic est le plugin ; voir <a href=\"/ressources/guides/claude-pme\">Claude en PME</a> et notre offre <a href=\"/services/integration-claude\">intégration de Claude</a>.</p>",
+    "<h2>Un skill, c'est une procédure que Claude relit au bon moment</h2>\n<p>Un skill est un dossier. Il contient un fichier SKILL.md, qui porte les instructions, et parfois des fichiers de référence : votre grille de prix, vos modèles de courrier, vos indicateurs. Claude ne lit pas tout en permanence. Il charge d'abord le nom et la description de chaque skill, environ 100 tokens d'après Anthropic, puis le corps du fichier quand votre demande correspond à la description, puis les fichiers du dossier si la procédure les cite.</p>\n<p>La conséquence pratique : la description décide de tout. Vague, elle déclenche le skill à tort ou jamais. Les huit descriptions du pack disent ce que fait le skill et quand l'utiliser ; si vous les modifiez, gardez cette forme.</p>\n<h2>Deux skills prêts, six à compléter</h2>\n<p>Le compte rendu de réunion et la fiche de poste s'utilisent tels quels. Les six autres (devis, relance de facture impayée, veille concurrentielle, rapport mensuel de pilotage, charte rédactionnelle, tri des e-mails entrants) s'appuient sur un fichier à compléter. Tant qu'un champ reste vide, la procédure demande à Claude de le signaler au lieu d'inventer. Comptez 15 à 45 minutes par skill pour la première adaptation : c'est notre estimation, elle dépend de ce que vous avez déjà écrit.</p>\n<p>Commencez par un seul skill, celui de la tâche qui vous prend le plus d'heures par mois. Adaptez-le, testez-le, servez-vous-en dix fois, puis passez au suivant. Huit skills installés et jamais adaptés font moins qu'un seul bien réglé.</p>\n<h2>Là où les skills s'installent</h2>\n<p>Dans Claude, on ajoute un zip par skill. Une seule installation suffit : un skill activé dans Claude sert aussi dans ses modules pour Word, Excel, PowerPoint et Outlook, et se charge dans Claude Code avec le même compte. L'inverse n'est pas vrai : un skill copié dans le dossier <code>.claude/skills</code> d'un projet y reste.</p>\n<h2>Un garde-fou à garder</h2>\n<p>Les skills de devis et de relance rendent un brouillon, pas un envoi : une personne relit avant que le courrier parte. La relance de niveau trois est un courrier formel, à faire relire une fois par votre expert-comptable ou votre avocat. Pour donner un skill à toute l'équipe, un propriétaire l'ajoute dans les réglages de l'organisation ; voir <a href=\"/ressources/guides/claude-pme\">Claude en PME</a> et notre offre <a href=\"/services/integration-claude\">intégration de Claude</a>.</p>",
   faq_fr: [
     {
       q: 'Sur quelles offres Claude ces skills fonctionnent-ils ?',
-      a: "Sur claude.ai, les skills personnalisés demandent l'exécution de code activée. La documentation développeurs d'Anthropic les cite sur Pro, Max, Team et Enterprise, le centre d'aide ajoute l'offre gratuite. Dans Claude Code, il suffit de copier le dossier dans .claude/skills.",
+      a: "Anthropic les ouvre à toutes ses offres. Pour travailler, il vous faut pourtant Team ou Enterprise : en Europe, les conditions des comptes gratuits, Pro et Max excluent l'usage professionnel. Le mode d'emploi décrit l'installation dans un compte Team.",
     },
     {
       q: 'Faut-il savoir coder pour les installer ou les modifier ?',
@@ -80,25 +82,25 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'Puis-je les partager avec toute mon équipe ?',
-      a: "Sur claude.ai, chaque personne installe ses skills, sauf partage d'organisation sur Team et Enterprise selon les réglages d'un propriétaire. Dans Claude Code, un dossier .claude/skills versionné avec un projet suffit. Pour plusieurs équipes, la voie prévue par Anthropic est un plugin privé : le PDF explique quand passer à cette étape.",
+      a: "Oui, avec Team ou Enterprise. Un propriétaire ajoute le skill dans les réglages de l'organisation, et toute l'équipe le reçoit, déjà activé. Le mode d'emploi donne le chemin des menus.",
     },
     {
       q: 'Comment reçoit-on le pack ?',
       a: "Par e-mail, en deux pièces jointes : le ZIP des skills et le PDF du mode d'emploi. L'inscription à la lettre Waimia est facultative et séparée.",
     },
     {
-      q: "Par quel skill commencer ?",
-      a: "Par l'un des deux skills prêts à servir, le compte rendu de réunion ou la fiche de poste : rien à compléter avant, et vous jugez vite la qualité du résultat. Les six autres attendent d'abord votre fichier : grille de prix, conditions de paiement, indicateurs, charte.",
+      q: "Par quel skill commencer ?",
+      a: "Par celui de la tâche qui vous prend le plus d'heures par mois : le mode d'emploi contient une fiche pour les compter. En cas d'égalité, prenez la charte rédactionnelle, dont le tri des e-mails se sert aussi.",
     },
     {
       q: "Un skill remplace-t-il une relecture ?",
-      a: "Non. Le skill de devis sort « hors grille » tout prix absent de votre grille et la fiche de poste écarte les critères discriminatoires, mais un brouillon reste un brouillon : devis et relances d'impayés se relisent avant envoi. Le mode d'emploi décrit trois essais de recette à passer avant de diffuser un skill à l'équipe.",
+      a: "Non. Le skill de devis sort « hors grille » tout prix absent de votre grille et la fiche de poste écarte les critères discriminatoires, mais un brouillon reste un brouillon : devis et relances d'impayés se relisent avant envoi. Le mode d'emploi décrit trois essais à faire avant de donner un skill à l'équipe.",
     },
   ],
   faq_en: [
     {
       q: 'Which Claude plans do these skills work on?',
-      a: "On claude.ai, custom skills require code execution to be enabled; Anthropic's developer documentation lists Pro, Max, Team and Enterprise, and the help center also includes the free plan. In Claude Code, you just copy the folder into .claude/skills.",
+      a: "Anthropic opens them to all its plans. For work, though, you need Team or Enterprise: in Europe, the terms of the free, Pro and Max accounts exclude professional use. The guide describes the installation in a Team account.",
     },
     {
       q: 'Do I need to code to install or edit them?',
@@ -110,7 +112,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'Can I share them with my whole team?',
-      a: "On claude.ai, each person installs their skills, unless organisation sharing is enabled on Team and Enterprise by an owner. In Claude Code, a .claude/skills folder versioned with a project is enough. For several teams, Anthropic's intended route is a private plugin: the PDF explains when to take that step.",
+      a: "Yes, with Team or Enterprise. An owner adds the skill in the organisation settings, and the whole team receives it, already switched on. The guide gives the menu path.",
     },
     {
       q: 'How do I receive the pack?',
@@ -118,11 +120,11 @@ export const data: LeadMagnetPage = {
     },
     {
       q: "Which skill should I start with?",
-      a: "One of the two ready-to-use skills, minutes or job description: nothing to fill in first, and you judge the quality of the result quickly. The other six wait for your file first: price list, payment terms, KPIs, style guide.",
+      a: "The one for the task that takes you the most hours per month: the guide contains a sheet to count them. If two are equal, take the style guide, which the email triage also uses.",
     },
     {
       q: "Does a skill replace a review?",
-      a: "No. The quote skill flags any price missing from your list as off-list and the job description rules out discriminatory criteria, but a draft remains a draft: quotes and payment reminders are reviewed before sending. The guide describes three acceptance tests to run before rolling a skill out to the team.",
+      a: "No. The quote skill flags any price missing from your list as off-list and the job description rules out discriminatory criteria, but a draft remains a draft: quotes and payment reminders are reviewed before sending. The guide describes three tries to run before giving a skill to the team.",
     },
   ],
   relatedPages: [
@@ -139,5 +141,5 @@ export const data: LeadMagnetPage = {
   seoDescription_en:
     '8 Claude skills ready to adapt for an SMB: quotes, minutes, unpaid invoices, job descriptions, competitive watch, monthly report. With a PDF guide.',
   publishedAt: '2026-10-05',
-  updatedAt: '2026-11-11',
+  updatedAt: '2026-12-25',
 };

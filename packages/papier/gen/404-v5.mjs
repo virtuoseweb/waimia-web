@@ -1,6 +1,6 @@
-import fs from 'node:fs'; import path from 'node:path'; import { dc } from '../bin/dc.mjs'; import { textes } from '../kit-v15/textes.mjs'; import { P } from '../kit-v15/couleurs.mjs'; import { TEINTES } from '../kit-v15/teintes.mjs'; import { cssBase, jsAncres } from '../kit-v15/base.mjs';
+import fs from 'node:fs'; import path from 'node:path'; import { dc } from '../bin/dc.mjs'; import { textes, lire } from '../kit-v15/textes.mjs'; import { P } from '../kit-v15/couleurs.mjs'; import { TEINTES } from '../kit-v15/teintes.mjs'; import { cssBase, jsAncres } from '../kit-v15/base.mjs';
 import { entete, cssEntete5, jsEntete5 } from '../kit-v15/entete5.mjs'; import { pied, cssPied5, jsPied5 } from '../kit-v15/pied5.mjs'; import { cssSansEntete } from './scenes/nav5-monter.mjs';
-import { cssRegistre, onglets, griffes, traces } from './scenes/perdue5-registre.mjs'; import { chat5, cssChat5 } from './scenes/perdue5-chat.mjs'; import { champ, index, cssRecherche } from './scenes/perdue5-recherche.mjs'; import { tiroir, pages, vues, cssTiroir } from './scenes/perdue5-tiroir.mjs'; import { jsPerdue } from './scenes/perdue5-jeu.mjs';
+import { cssRegistre, onglets, griffes, traces } from './scenes/perdue5-registre.mjs'; import { chat5, cssChat5 } from './scenes/perdue5-chat.mjs'; import { champ, index, cssRecherche } from './scenes/perdue5-recherche.mjs'; import { tiroir, pages, vues, cssTiroir } from './scenes/perdue5-tiroir.mjs'; import { jsPerdue } from './scenes/perdue5-jeu.mjs'; import { perdus } from './scenes/adapte15.mjs';
 const V2 = path.dirname(path.dirname(new URL(import.meta.url).pathname)), T = await textes('404'), M = T.message, C = T.chercher, R = T.repartir;
 const EX = 'waimia.com/serivces', DIT = '(exemple)';
 const adresse = `<p class="ad" aria-hidden="true" data-t="${EX}" data-ex="${DIT}">${EX}<small>${DIT}</small></p>`;
@@ -28,10 +28,19 @@ ${cssTiroir}
 .h5:hover .h5-yeux,.t5[data-cherche]:not([data-trouve]) .h5-yeux{visibility:hidden}.h5:hover .h5-dort,.t5[data-cherche]:not([data-trouve]) .h5-dort{visibility:visible}
 @media (max-width:1100px){.ba{--cw:clamp(290px,85vw,560px)}.ba-d{min-height:calc(var(--cw)*.450);margin-top:22px}.bo{z-index:2;left:auto;right:-14px;top:calc(var(--cw)*-.275)}.page .lg{left:0;top:calc(var(--cw)*.350)}.page .ba h2{font-size:clamp(28px,7.850vw,46px)}}@media (max-width:900px){.page .lg{display:none}}
 ${cssPied5}`;
-const D = process.env.DOSSIER || path.join(V2, 'pages/404-v5/project'); fs.mkdirSync(D, { recursive: true });
-for (const [r, quoi] of [[/\u2014/, 'tiret cadratin'], [/<(i|em)\b/, 'balise italique']]) if (r.test(corps)) throw new Error(`${quoi} dans la page`);
 const ancres = jsAncres(), nav = jsEntete5() + jsPied5(), js = `${ancres.includes(nav) ? '' : nav}${ancres}${jsPerdue()}`;
-const sorties = process.env.SORTIES ? JSON.parse(process.env.SORTIES) : [{ nom: 'Page404V5', m: 0, h: 900 }, { nom: 'Page404V5Mobile', m: 1, h: 844 }];
-for (const o of sorties) { const f = path.join(D, `${o.nom}.dc.html`); let h = dc({ titre: T.page.title, liens: [P.police], css: `${css}${o.haut ? `\n.page{margin-top:-${o.haut}px}` : ''}`, corps, w: o.m ? 390 : 1440, h: o.h, classe: `class Component extends DCLogic { componentDidMount(){${js}} renderVals(){ return {}; } }` });
-  if (process.env.IMAGES) { const m = JSON.parse(process.env.IMAGES); h = h.replace(/\/_blob\/[\w-]+/g, (x) => { if (!m[x]) throw new Error('image absente du canevas : ' + x); return m[x]; }); }
-  fs.writeFileSync(f, h); console.log(`${o.nom}.dc.html ${Math.round(fs.statSync(f).size / 1024)} Ko, script ${Buffer.byteLength(js)} octets`); }
+for (const [r, quoi] of [[/\u2014/, 'tiret cadratin'], [/<(i|em)\b/, 'balise italique'], [/undefined|NaN/, 'valeur manquante']]) if (r.test(corps)) throw new Error(`404 : ${quoi}, ${corps.slice(Math.max(0, corps.search(r) - 60), corps.search(r) + 30)}`);
+
+// Pour le site : la page assemblée et ce qu'elle aurait perdu. Elle a sa propre feuille, plus légère que celle des autres pages, et ne passe donc pas par ecrire()
+export const auSite = async () => ({ page: { titre: T.page.title, css: [css], corps, script: js }, absents: perdus({ sections: (await lire('404')).sections }, { corps })[0] });
+
+// Lancé seul : la maquette, ordinateur et téléphone
+if (process.argv[1] === import.meta.filename) {
+  const D = process.env.DOSSIER || path.join(V2, 'pages/404-v5/project'); fs.mkdirSync(D, { recursive: true });
+  const sorties = process.env.SORTIES ? JSON.parse(process.env.SORTIES) : [{ nom: 'Page404V5', m: 0, h: 900 }, { nom: 'Page404V5Mobile', m: 1, h: 844 }];
+  for (const o of sorties) {
+    const f = path.join(D, `${o.nom}.dc.html`); let h = dc({ titre: T.page.title, liens: [P.police], css: `${css}${o.haut ? `\n.page{margin-top:-${o.haut}px}` : ''}`, corps, w: o.m ? 390 : 1440, h: o.h, classe: `class Component extends DCLogic { componentDidMount(){${js}} renderVals(){ return {}; } }` });
+    if (process.env.IMAGES) { const m = JSON.parse(process.env.IMAGES); h = h.replace(/\/_blob\/[\w-]+/g, (x) => { if (!m[x]) throw new Error('image absente du canevas : ' + x); return m[x]; }); }
+    fs.writeFileSync(f, h); console.log(`${o.nom}.dc.html ${Math.round(fs.statSync(f).size / 1024)} Ko, script ${Buffer.byteLength(js)} octets`);
+  }
+}

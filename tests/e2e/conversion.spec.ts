@@ -1,101 +1,75 @@
 // Parcours de conversion (refonte B, 4 octobre 2026) · tests de CONTRAT côté client.
 // Tournent contre le build servi (pas d'API) : on vérifie ce que la page fait des
 // paramètres d'URL, le calcul des outils et la présence des CTA, pas le texte ni le CSS.
-import { test, expect } from "@playwright/test";
+import { test, expect, type Page } from "@playwright/test";
 
 const AUDIT_BOOKING = "/contact?offer=audit-ia-pme&intent=audit";
 // Forme fragment des anciens liens (avant le 15 octobre 2026) et des PDF déjà envoyés.
 const AUDIT_BOOKING_FRAGMENT = "/contact#offer=audit-ia-pme&intent=audit";
 
 test.describe("contact · paramètres d'URL", () => {
-  test("?offer=audit-ia-pme&intent=audit : prise de RDV en premier, offre pré-sélectionnée", async ({ page }) => {
-    await page.goto(AUDIT_BOOKING);
-    const root = page.locator("[data-contact-root]");
-    await expect(root).toHaveAttribute("data-first", "rdv");
-    await expect(root.locator("[data-contact-subject]")).toHaveValue("audit");
-    await expect(root.locator("[data-contact-offer]")).toHaveValue("audit-ia-pme");
-    await expect(root.locator("[data-contact-intent]")).toHaveValue("audit");
-    // Le bloc calendrier démarre au-dessus de la ligne de flottaison.
-    const calTop = await page.locator("[data-cal-embed]").evaluate((el) => el.getBoundingClientRect().top);
-    expect(calTop).toBeLessThan(page.viewportSize()!.height);
-    // Le formulaire reste présent dessous pour les autres demandes.
-    await expect(page.locator('form[name="contact"]')).toHaveCount(1);
-    const rdvTop = await page.locator("#rdv").evaluate((el) => el.getBoundingClientRect().top);
-    const msgTop = await page.locator("#message").evaluate((el) => el.getBoundingClientRect().top);
-    expect(rdvTop).toBeLessThan(msgTop);
-  });
+  const formulaire = (page: Page) => page.locator('form[name="contact"]');
+  // La section demandée vient sous l'en-tête ; l'ordre de la page, lui, ne change pas.
+  const enHaut = (page: Page, id: string) =>
+    expect.poll(() => page.locator(id).evaluate((el) => Math.abs(el.getBoundingClientRect().top - 72))).toBeLessThan(40);
 
-  test("#offer=audit-ia-pme&intent=audit (ancien lien) : offre toujours pré-sélectionnée", async ({ page }) => {
-    await page.goto(AUDIT_BOOKING_FRAGMENT);
-    const root = page.locator("[data-contact-root]");
-    await expect(root).toHaveAttribute("data-first", "rdv");
-    await expect(root.locator("[data-contact-subject]")).toHaveValue("audit");
-    await expect(root.locator("[data-contact-offer]")).toHaveValue("audit-ia-pme");
-  });
+  for (const [forme, adresse] of [["?", AUDIT_BOOKING], ["#, forme des anciens liens et des PDF déjà envoyés", AUDIT_BOOKING_FRAGMENT]]) {
+    test(`audit demandé (${forme}) : le calendrier d'abord, l'offre pré-sélectionnée`, async ({ page }) => {
+      await page.goto(adresse);
+      await enHaut(page, "#rdv");
+      const form = formulaire(page);
+      await expect(form).toHaveCount(1);
+      await expect(form.locator("[data-contact-subject]")).toHaveValue("audit");
+      await expect(form.locator("[data-contact-offer]")).toHaveValue("audit-ia-pme");
+      await expect(form.locator("[data-contact-intent]")).toHaveValue("audit");
+    });
+  }
 
-  test("?intent=message : formulaire en premier", async ({ page }) => {
+  test("?intent=message : le formulaire d'abord", async ({ page }) => {
     await page.goto("/contact?intent=message");
-    await expect(page.locator("[data-contact-root]")).toHaveAttribute("data-first", "message");
-    const rdvTop = await page.locator("#rdv").evaluate((el) => el.getBoundingClientRect().top);
-    const msgTop = await page.locator("#message").evaluate((el) => el.getBoundingClientRect().top);
-    expect(msgTop).toBeLessThan(rdvTop);
+    await enHaut(page, "#message");
+    await expect(formulaire(page).locator('[name="email"]')).toBeVisible();
   });
 
   test("paramètre non conforme ignoré (pas d'injection dans les champs cachés)", async ({ page }) => {
     await page.goto("/contact?offer=%3Cscript%3Ealert(1)%3C/script%3E&intent=audit");
+    await expect(page.locator("[data-contact-intent]")).toHaveValue("audit");
     await expect(page.locator("[data-contact-offer]")).toHaveValue("");
   });
 
-  test("soumission vide : erreurs par champ, aucun appel réseau", async ({ page }) => {
+  test("e-mail obligatoire et vérifié, rien d'autre : ni nom, ni téléphone, aucun appel réseau avant", async ({ page }) => {
     let apiCalls = 0;
-    await page.goto(AUDIT_BOOKING);
-    await page.locator("[data-contact-submit]").click();
-    await expect(page.locator('form[name="contact"] [aria-invalid="true"]')).toHaveCount(4);
-    expect(apiCalls).toBe(0);
-  });
-
-  test("téléphone obligatoire : absent ou invalide, erreur sur ce seul champ, aucun appel réseau", async ({ page }) => {
-    let apiCalls = 0;
-    await page.route("**/api/contact", (route) => { apiCalls++; route.abort(); });
-    await page.goto(AUDIT_BOOKING);
-    const form = page.locator('form[name="contact"]');
-    await form.locator('[name="name"]').fill("Prospect Test");
-    await form.locator('[name="email"]').fill("prospect@example.com");
-    await form.locator('[name="brief"]').fill("Un besoin réel.");
-    await expect(form.locator('[name="phone"]')).toHaveAttribute("required", "");
-    for (const bad of ["", "abc", "12345"]) {
-      await form.locator('[name="phone"]').fill(bad);
-      await page.locator("[data-contact-submit]").click();
+    await page.route("**/api/contact", (route) => { apiCalls++; return route.abort(); });
+    await page.goto("/contact?intent=message");
+    const form = formulaire(page), email = form.locator('[name="email"]');
+    await expect(form.locator('[name="name"], [name="phone"]')).toHaveCount(0);
+    for (const bad of ["", "prospect", "prospect@exemple"]) {
+      await email.fill(bad);
+      await form.locator('button[type="submit"]').click();
       await expect(form.locator('[aria-invalid="true"]')).toHaveCount(1);
-      await expect(form.locator('[name="phone"]')).toHaveAttribute("aria-invalid", "true");
+      await expect(email).toHaveAttribute("aria-invalid", "true");
+      await expect(page.locator("#f-mail-e")).toBeVisible();
     }
     expect(apiCalls).toBe(0);
   });
 
-  test("lettre : case décochée, 24 px au moins, au clavier, envoyée seulement si elle est cochée", async ({ page }) => {
+  test("échec du serveur : la phrase se lit, le message reste, la demande repart entière", async ({ page }) => {
     const sent: Record<string, unknown>[] = [];
-    // Un 500 laisse la page en place : on lit ce que le formulaire envoie, sans et avec la case.
     await page.route("**/api/contact", (route) => {
       sent.push(route.request().postDataJSON());
       return route.fulfill({ status: 500, contentType: "application/json", body: '{"ok":false}' });
     });
-    await page.goto("/contact?intent=message");
-    const form = page.locator('form[name="contact"]');
-    const letter = form.getByLabel("Je veux aussi recevoir la lettre de Waimia, une fois par mois au plus.");
-    await expect(letter).not.toBeChecked();
-    const box = (await letter.boundingBox())!;
-    expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(24);
-    await form.locator('[name="name"]').fill("Prospect Test");
+    await page.goto("/contact?offer=formation-claude&intent=formation");
+    const form = formulaire(page), etat = form.locator('[role="status"]'), envoyer = form.locator('button[type="submit"]');
     await form.locator('[name="email"]').fill("prospect@example.com");
-    await form.locator('[name="phone"]').fill("06 12 34 56 78");
     await form.locator('[name="brief"]').fill("Un besoin réel.");
-    await page.locator("[data-contact-submit]").click();
-    await expect(page.locator("[data-contact-status]")).toBeVisible();
-    await letter.focus();
-    await page.keyboard.press("Space");
-    await expect(letter).toBeChecked();
-    await page.locator("[data-contact-submit]").click();
-    await expect.poll(() => sent.map((s) => s.newsletter)).toEqual([undefined, "on"]);
+    await envoyer.click();
+    await expect(etat).toContainText("contact@virtuoseweb.fr");
+    await expect(form.locator('[name="brief"]')).toHaveValue("Un besoin réel.");
+    await expect(envoyer).toBeInViewport();
+    await envoyer.click();
+    await expect.poll(() => sent.length).toBe(2);
+    for (const demande of sent) expect(demande).toMatchObject({ email: "prospect@example.com", brief: "Un besoin réel.", offer: "formation-claude", intent: "formation" });
   });
 });
 
@@ -104,100 +78,102 @@ test("audit-ia-pme : h1, exemple étiqueté, CTA vers la prise de RDV", async ({
   expect(resp?.status()).toBe(200);
   await expect(page.locator("h1")).toHaveCount(1);
   await expect(page.locator(`a[href="${AUDIT_BOOKING}"]`).first()).toBeVisible();
-  await expect(page.getByText("Exemple illustratif").first()).toBeVisible();
+  await expect(page.getByText("entreprise inventée").first()).toBeVisible();
   // Aucun CTA de la page ne mène à l'ancien positionnement.
   await expect(page.locator('main a[href*="audit-site-web-intelligent"]')).toHaveCount(0);
 });
 
-test("diagnostic maturité IA : questions → score → restitution → CTA audit", async ({ page }) => {
+/** Les dix questions passent une à une : la réponse choisie amène la suivante. */
+const repondre = async (page: Page, answers: number[]) => {
+  for (const [i, v] of answers.entries()) await page.locator(`.dg-fiche[data-q="${i}"] .dg-r`).nth(v).click();
+  await page.locator("[data-voir]").click();
+};
+
+test("diagnostic maturité IA : questions → score → restitution → audit", async ({ page }) => {
   await page.goto("/ressources/diagnostics/maturite-ia");
-  const result = page.locator("[data-md-result]");
+  const result = page.locator(".dg-mien").first();
+  const email = page.locator('#f-rapport input[name="email"]');
   await expect(result).toBeHidden();
-  await expect(page.locator('[data-lcb][data-slug="diagnostic-maturite-ia"]')).toBeHidden();
-  // Soumission incomplète : pas de résultat.
-  await page.locator("[data-md-form] button[type=submit]").click();
-  await expect(page.locator("[data-md-missing]")).toBeVisible();
-  await expect(result).toBeHidden();
+  await expect(email).toBeHidden();
+  // Sans réponse : la page le dit et ne passe pas à la question suivante.
+  await page.locator('.dg-cmd [data-va="1"]').click();
+  await expect(page.locator(".dg-outil [data-err]")).toContainText("Choisissez la réponse");
   // 10 réponses : total 7 → niveau 2 ; gouvernance (q7 + q8 = 0) = point faible.
-  const answers = [1, 2, 0, 1, 1, 1, 0, 0, 1, 0];
-  for (let i = 0; i < answers.length; i++) {
-    await page.locator(`input[name="q${i + 1}"][value="${answers[i]}"]`).check();
-  }
-  await page.locator("[data-md-form] button[type=submit]").click();
+  await repondre(page, [1, 2, 0, 1, 1, 1, 0, 0, 1, 0]);
   await expect(result).toBeVisible();
-  await expect(page.locator("[data-md-level]")).toHaveText("2");
-  await expect(page.locator("[data-md-score]")).toHaveText("7");
-  await expect(page.locator("[data-md-weak-name]")).toHaveText("Gouvernance");
-  await expect(result.locator(`a[href="${AUDIT_BOOKING}"]`)).toBeVisible();
-  // Le résultat s'affiche sans e-mail ; la bande de capture (lead-capture-band) n'apparaît
-  // qu'une fois le résultat calculé, champ vide.
-  const band = page.locator('[data-lcb][data-slug="diagnostic-maturite-ia"]');
-  await expect(band).toBeVisible();
-  await expect(band.locator('input[name="email"]')).toHaveValue("");
+  await expect(result.locator("[data-r=niveau]")).toContainText("Niveau 2 sur 5");
+  await expect(result.locator("[data-r=score]")).toContainText("7 sur 30");
+  await expect(page.locator(".dg-mien [data-r=point]")).toContainText("Gouvernance");
+  await expect(page.locator('.dg-mien [data-r=suite] a[href="/audit-ia-pme"]')).toBeVisible();
+  // Le résultat s'affiche sans e-mail ; le formulaire du rapport n'apparaît qu'une fois le
+  // résultat calculé, champ vide.
+  await expect(email).toBeVisible();
+  await expect(email).toHaveValue("");
 });
 
 test("diagnostic maturité IA au niveau 5 : ni point faible ni audit, le formulaire de contact à la place", async ({ page }) => {
   await page.goto("/ressources/diagnostics/maturite-ia");
-  for (let i = 1; i <= 10; i++) await page.locator(`input[name="q${i}"][value="3"]`).check();
-  await page.locator("[data-md-form] button[type=submit]").click();
-  const result = page.locator("[data-md-result]");
-  await expect(result.locator("[data-md-level]")).toHaveText("5");
-  await expect(result.locator("[data-md-weak-name]")).toHaveText("aucun");
-  await expect(result.locator("[data-md-order]")).toContainText("rien ne bloque");
-  await expect(result.locator(".is-weak")).toHaveCount(0);
-  await expect(result.locator(`a[href="${AUDIT_BOOKING}"]`)).toBeHidden();
-  await expect(result.locator('a[href="/contact?intent=message"]')).toBeVisible();
+  await repondre(page, Array(10).fill(3));
+  await expect(page.locator(".dg-mien [data-r=niveau]")).toContainText("Niveau 5 sur 5");
+  await expect(page.locator(".dg-mien [data-r=point]")).toBeHidden();
+  await expect(page.locator(".dg-mien [data-r=rien]")).toContainText("rien ne bloque");
+  await expect(page.locator('.dg-mien [data-r=suite] a[href="/audit-ia-pme"]')).toHaveCount(0);
+  await expect(page.locator('.dg-mien [data-r=suite] a[href="/contact?intent=message"]')).toBeVisible();
 });
 
 test("grille des tâches : calcul et classement", async ({ page }) => {
   await page.goto("/ressources/outils/grille-taches-a-automatiser");
-  await expect(page.locator("[data-tg-row]")).toHaveCount(3);
-  await page.locator("[data-tg-add]").click();
-  const row = page.locator("[data-tg-row]").last();
+  await expect(page.locator("[data-gr-l]")).toHaveCount(3);
+  await page.locator("[data-gr-ajouter]").click();
+  const row = page.locator("[data-gr-l]").last();
   await row.locator('[data-f="task"]').fill("Saisie des factures");
   await row.locator('[data-f="n"]').fill("200");
   await row.locator('[data-f="per"]').selectOption("month");
   await row.locator('[data-f="min"]').fill("9");
   // 200 × 9 min ÷ 60 = 30 h par mois, faisabilité 1 → priorité 30, premier du classement.
-  await expect(row.locator('[data-o="hours"]')).toHaveText("30 h");
-  await expect(row.locator('[data-o="score"]')).toHaveText("30");
-  await expect(page.locator("[data-tg-rank] li").first()).toContainText("Saisie des factures");
+  await expect(row.locator('[data-o="h"]')).toHaveText("30 h");
+  await expect(row.locator('[data-o="s"]')).toHaveText("30");
+  await expect(page.locator("[data-gr-rang] li").first()).toContainText("Saisie des factures");
 });
 
-test("calculateur ROI : hypothèses éditables, CTA audit", async ({ page }) => {
+test("calculateur ROI : hypothèses éditables, audit", async ({ page }) => {
   await page.goto("/ressources/outils/calculateur-roi-ia");
-  const values = page.locator("[data-result-value]");
+  const values = page.locator("output[data-cf]");
   await expect(values.nth(0)).toContainText("460"); // 20 h × 46 sem × 50 %
-  await page.locator("#tw-heuresTaches").fill("10");
-  await page.locator("#tw-partAuto").fill("30");
+  await page.locator('[data-ci="heuresTaches"]').fill("10");
+  await page.locator('[data-ci="partAuto"]').fill("30");
   await expect(values.nth(0)).toContainText("138"); // 10 × 46 × 30 %
-  await expect(page.locator(".tw-cta")).toHaveAttribute("href", AUDIT_BOOKING);
+  await expect(page.locator(`main a[href="${AUDIT_BOOKING}"]`).first()).toBeVisible();
 });
 
-test("charte IA : texte lisible, champs personnalisables, PDF verrouillé (e-mail requis)", async ({ page, request }) => {
+test("charte IA : texte lisible, champs personnalisables, Word sans e-mail, PDF verrouillé (e-mail requis)", async ({ page, request }) => {
   await page.goto("/ressources/outils/charte-ia-entreprise");
   await expect(page.locator("[data-charter-article]")).toHaveCount(9);
-  await page.locator("#ch-entreprise").fill("Menuiserie Durand");
-  await expect(page.locator(".ch-preamble")).toContainText("Menuiserie Durand");
+  await page.locator('[data-gb="entreprise"]').fill("Menuiserie Durand");
+  await expect(page.locator("[data-charter-preamble]")).toContainText("Menuiserie Durand");
+  // Le fichier Word se fabrique dans la page, au nom de l'entreprise.
+  const [word] = await Promise.all([page.waitForEvent("download"), page.getByRole("button", { name: "Télécharger en Word" }).click()]);
+  expect(word.suggestedFilename()).toBe("charte-ia-menuiserie-durand.doc");
   // Le PDF n'est plus servi : aucun lien de téléchargement direct, l'e-mail est requis.
   await expect(page.locator("a[download]")).toHaveCount(0);
-  await expect(page.locator('.ch-actions a[href="#recevoir-le-pdf"]')).toBeVisible();
+  await expect(page.locator('main a[href="#recevoir-le-pdf"]').first()).toBeVisible();
   const old = await request.get("/telechargements/charte-ia-pme-modele-waimia.pdf", { maxRedirects: 0 });
   expect(old.status()).not.toBe(200);
 });
 
 test("checklist 90 jours : cases cochables et conservées, PDF verrouillé (e-mail requis)", async ({ page, request }) => {
   await page.goto("/ressources/outils/checklist-90-jours-claude");
-  await expect(page.locator("[data-ck-sheet] h3")).toHaveCount(3);
+  // Les prérequis, les trois phases, puis les indicateurs et les alertes ; douze semaines.
+  await expect(page.locator("[data-ck-sheet] h3")).toHaveCount(6);
   await expect(page.locator("[data-ck-sheet] h4")).toHaveCount(12);
   const box = page.locator("#ck-p1");
   await page.locator('label[for="ck-p1"]').click();
   await expect(box).toBeChecked();
-  await expect(page.locator("[data-ck-done]")).toHaveText("1");
+  await expect(page.locator(".oc-1 [data-t]")).toHaveAttribute("data-t", "1 sur 49");
   await page.reload();
   await expect(page.locator("#ck-p1")).toBeChecked();
   await expect(page.locator("a[download]")).toHaveCount(0);
-  await expect(page.locator('.ck-actions a[href="#recevoir-le-pdf"]')).toBeVisible();
+  await expect(page.locator('main a[href="#recevoir-le-pdf"]').first()).toBeVisible();
   const old = await request.get("/telechargements/checklist-90-jours-claude-pme-waimia.pdf", { maxRedirects: 0 });
   expect(old.status()).not.toBe(200);
 });
@@ -213,12 +189,12 @@ const PAGES_A_BANDE = [
 for (const path of PAGES_A_BANDE) {
   test(`bande de capture : ${path}`, async ({ page }) => {
     await page.goto(path);
-    const band = page.locator("main [data-lcb]");
-    await expect(band).toHaveCount(1);
-    await band.scrollIntoViewIfNeeded();
-    await expect(band).toBeVisible();
-    await expect(band.locator("form[data-lead-form]")).toHaveAttribute("action", "/api/lead-magnet");
-    await expect(band.locator('input[name="email"][type="email"]')).toHaveValue("");
+    const form = page.locator('main form[data-envoi="ressource"]');
+    await expect(form).toHaveCount(1);
+    await form.scrollIntoViewIfNeeded();
+    await expect(form).toBeVisible();
+    await expect(form).toHaveAttribute("action", "/api/lead-magnet");
+    await expect(form.locator('input[name="email"][type="email"]')).toHaveValue("");
   });
 }
 const PAGES_VERS_OUTIL: Array<[string, string]> = [
@@ -240,13 +216,16 @@ for (const [path, outil] of PAGES_VERS_OUTIL) {
 // un triple clic ne fait partir qu'UN seul POST.
 // L'API est interceptée : aucun e-mail réel.
 const FORMULAIRES: Array<[string, string, string]> = [
-  ["/contact", "form[data-contact-form]", "/api/contact"],
-  ["/ressources/outils/grille-audit-site-internet", "main [data-lcb] form[data-lead-form]", "/api/lead-magnet"],
-  ["/conformite-ia", "footer form[data-nl-form]", "/api/newsletter"],
+  ["/contact", 'form[name="contact"]', "/api/contact"],
+  ["/ressources/outils/grille-audit-site-internet", 'main form[data-envoi="ressource"]', "/api/lead-magnet"],
+  ["/conformite-ia", "footer form.pied-lettre", "/api/newsletter"],
 ];
 for (const [path, selector, endpoint] of FORMULAIRES) for (const allersRetours of [0, 2]) {
   test(`envoi unique (${allersRetours} aller-retour) : ${path}`, async ({ page }) => {
     test.setTimeout(60_000);
+    // Le fondu entre deux pages du nouveau design (@view-transition, Papier.astro) fige le Chromium lancé par
+    // Playwright. Sans les réglages de Playwright, et bfcache coupé, le même navigateur anime la page.
+    await page.emulateMedia({ reducedMotion: "reduce" });
     const posts: string[] = [];
     const origin = new URL(page.url() === "about:blank" ? process.env.PLAYWRIGHT_BASE_URL ?? "http://localhost:4321" : page.url()).origin;
     await page.route((url) => url.origin === origin && url.pathname.startsWith("/api/"), (route) => {
@@ -256,9 +235,14 @@ for (const [path, selector, endpoint] of FORMULAIRES) for (const allersRetours o
     await page.goto(path);
     const refuser = page.getByRole("button", { name: /refuser/i });
     if (await refuser.isVisible()) await refuser.click();
-    // Attendre la fin de chaque échange de page (ClientRouter), pas seulement le changement d'URL.
+    // Attendre la fin de chaque changement de page, pas seulement celui de l'URL : `astro:page-load` quand
+    // ClientRouter échange le contenu, `load` quand la page se charge en entier (nouveau design).
     const pageLoad = () =>
-      page.evaluate(() => new Promise<void>((resolve) => document.addEventListener("astro:page-load", () => resolve(), { once: true })));
+      Promise.race([
+        page.waitForEvent("load"),
+        page.evaluate(() => new Promise<void>((resolve) => document.addEventListener("astro:page-load", () => resolve(), { once: true })))
+          .catch(() => new Promise<void>(() => {})), // la page est partie : `load` répondra
+      ]);
     for (let i = 0; i < allersRetours; i++) {
       let loaded = pageLoad();
       await page.locator('header a[href="/"]').first().click();
@@ -293,8 +277,8 @@ for (const [path, selector, endpoint] of FORMULAIRES) for (const allersRetours o
 // celle du 15 novembre) : e-mail obligatoire, entreprise facultative, aucun champ d'identité.
 // `_t` reste envoyé (l'API classe une demande sans `_t` en [Suspect]). API interceptée.
 const FORMULAIRES_LEAD: Array<[string, string, string]> = [
-  ["/ressources/outils/pack-skills-claude-pme", "main [data-lcb] form[data-lead-form]", "main [data-lcb] [data-lead-error]"],
-  ["/services/integration-claude", ".cta-form form[data-lead-magnet]", ".cta-form [data-nl-error]"],
+  ["/ressources/outils/pack-skills-claude-pme", 'main form[data-envoi="ressource"]', 'main form[data-envoi="ressource"] .fo-dit'],
+  ["/services/integration-claude", 'main form[data-envoi="ressource"]', 'main form[data-envoi="ressource"] .fo-dit'],
 ];
 for (const [path, selector, errorSel] of FORMULAIRES_LEAD) {
   test(`lead magnet : deux champs, e-mail obligatoire, aucune identité dans le POST (${path})`, async ({ page }) => {
@@ -327,3 +311,16 @@ for (const [path, selector, errorSel] of FORMULAIRES_LEAD) {
     for (const key of ["firstName", "lastName", "phone"]) expect(bodies[0]).not.toHaveProperty(key);
   });
 }
+
+// Chaque page se charge en entier : le site d'où l'on vient suit le visiteur dans l'adresse du lien, puis en disparaît.
+test("provenance : posée dès qu'on vise un lien, lue par la page suivante, absente de son adresse", async ({ page }) => {
+  await page.goto("/", { referer: "https://www.google.com/" });
+  const vise = "/services/automatisations";
+  const lien = page.locator(`main a[href*="${vise}"]`).first();
+  await lien.scrollIntoViewIfNeeded();
+  await lien.hover();
+  await expect(lien).toHaveAttribute("href", new RegExp(`${vise}\\?de=google\\.com$`));
+  await lien.click();
+  await page.waitForURL((u) => u.pathname === vise && !u.searchParams.has("de"));
+  expect(await page.evaluate(() => (window as unknown as { wmLeadSource(): { entry: string; prev: string } }).wmLeadSource())).toMatchObject({ entry: "google.com", prev: "/" });
+});

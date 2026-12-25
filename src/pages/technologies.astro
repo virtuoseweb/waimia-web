@@ -1,50 +1,22 @@
 ---
-// Page · /technologies · Stack & technologies Waimia
-// 100 % composable, sections cataloguees full-bleed (pattern manifesto.astro) : Base + Header/Footer +
-// sections importees directement. Données de sections extraites en module
-// `src/data/technologies-sections.ts` (vague V3, fiche 0027 D6) ; la page reste le SHELL.
-// Anti-orphelin : 0 markup de section inline (les 2 ex-blocs bespoke sont des composants catalogues).
+// Route · /technologies · les outils de la stack, étage par étage, et le cas où chacun est laissé de côté.
+// Texte : packages/papier/textes/technologies.mjs. Dessin : packages/papier/gen/technologies-v7.mjs.
 export const prerender = true;
 
-import Base from '../layouts/Base.astro';
-import MastheadBar from '../components/sections/MastheadBar.astro';
-import HeroCentered from '../components/sections/HeroCentered.astro';
-import SpecBar from '../components/sections/SpecBar.astro';
-import NumberedLayerList from '../sections/numbered-layer-list/Component.astro';
-import BrandedCallout from '../sections/branded-callout/Component.astro';
-import CtaFinal from '../components/sections/CtaFinal.astro';
-import { langFromPath } from '../lib/i18n';
+import Papier from '../layouts/Papier.astro';
+import { pageUnique } from '../lib/papier';
 import { SITE } from '../site.config';
-import { technologiesSections } from '../data/technologies-sections';
 
-const lang = langFromPath(Astro.url.pathname);
-
-// Données de sections (vague V3) → `src/data/technologies-sections.ts`. Shell inchangé.
-const { heroData, crumbs, layersData, specData, anchorData, ctaData } = technologiesSections(lang);
+const { contenu, page, jsonLd } = await pageUnique('technologies');
+const { title, description, route } = contenu.page;
 
 const techLd = {
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
   name: 'Stack et technologies · Waimia',
-  description: "La stack du studio Waimia par couches : n8n et Make pour l'automatisation, Claude et OpenAI pour les agents, vos outils métier branchés par API et MCP.",
-  url: `${SITE.url}${Astro.url.pathname}`,
+  description: "La stack du studio Waimia par couches : n8n et Make pour l'automatisation, Claude et OpenAI pour les agents, vos outils métier branchés par API et MCP.",
+  url: `${SITE.url}${route}`,
   author: { '@type': 'Organization', '@id': `${SITE.url}/#organization` },
 };
 ---
-<Base
-  title="Stack IA pour PME : n8n, Make, Claude, OpenAI, code remis"
-  description="Stack IA pour PME par couche : n8n et Make pour automatiser, Claude et OpenAI pour les agents, API et MCP pour brancher vos outils. Code remis. Audit gratuit."
-  jsonLd={techLd}
->
-  <MastheadBar lang={lang} items={crumbs} />
-
-  <HeroCentered data={heroData} lang={lang} wrapMaxWidth="var(--wrap-wide)" reveal={true} />
-
-  <SpecBar data={specData} lang={lang} />
-
-  <NumberedLayerList data={layersData} lang={lang} />
-
-  <BrandedCallout data={anchorData} lang={lang} />
-
-  <CtaFinal data={ctaData} lang={lang} />
-</Base>
+<Papier title={title} description={description} jsonLd={[...jsonLd, techLd]} page={page} />

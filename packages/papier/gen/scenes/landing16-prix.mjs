@@ -63,7 +63,7 @@ export const cssPrix = `
 .lt-ord>div{padding:28px 34px 30px}.lt-ord-b{border-left:3px dashed var(--trait);display:grid;gap:16px;justify-items:start;align-content:center}
 .lt-s .lt-ord-a p{font-size:21px;line-height:1.46;color:var(--t)}.lt-s .lt-ord-a p b{display:block;font-size:clamp(23px,2.1vw,30px);line-height:1.16;letter-spacing:-.018em;margin-bottom:8px}.lt-s .lt-ord-b p{font-size:18px;color:var(--t)}
 .lt-pc .lt-px-m{padding:10px}.lt-cartes{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:9px}
-.lt-carte{display:flex;flex-direction:column;gap:14px;background:var(--bois);padding:22px 20px 26px;box-shadow:inset 0 3px 0 var(--h3)}.lt-carte.lt-forte{background:var(--bois-2)}
+.lt-cartes .lt-tag small{max-width:none}.lt-carte{display:flex;flex-direction:column;gap:14px;background:var(--bois);padding:22px 20px 26px;box-shadow:inset 0 3px 0 var(--h3)}.lt-carte.lt-forte{background:var(--bois-2)}
 .lt-s .lt-carte p,.lt-carte li{color:var(--t);font-size:17px;line-height:1.45}.lt-carte ul{padding-left:1.1em}.lt-carte li+li{margin-top:6px}.lt-ca-l{margin-top:auto!important}.lt-s .lt-carte .lt-ca-l a{color:var(--lum)}
 @media (max-width:1240px) and (min-width:901px){.lt-s .lt-tag b{font-size:19px}.lt-s .lt-forte .lt-tag b{font-size:28px}.lt-tab .lt-tag{padding-right:16px}.lt-tab .lt-cn{width:27%}.lt-tab .lt-cp{width:36%}.px-ct th{padding-left:18px}}
 @media (max-width:900px){

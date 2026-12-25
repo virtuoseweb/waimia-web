@@ -12,7 +12,7 @@ import assert from 'node:assert/strict';
 import { readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { charger, courriel, departs, executer, fuseau, logo, pdf, SECRET, utiles } from './_moteur-n8n.mjs';
-import { TEMPLATES_N8N, templatesIntroHtml } from '../../src/data/templates-n8n.ts';
+import page from '../../packages/papier/textes/templates-n8n.mjs';
 
 const DOSSIER = process.env.MODELES_N8N_DIR ?? fileURLToPath(new URL('../../public/templates-n8n/', import.meta.url));
 const SLUGS = readdirSync(DOSSIER).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort();
@@ -941,33 +941,47 @@ for (const [slug, attendu] of [
 }
 
 // ─── fichiers ────────────────────────────────────────────────────────────────────────────
-/** Nom que la fiche de la page donne à chaque nœud. */
-const LIBELLE = {
-  gmailTrigger: () => 'Gmail Trigger', scheduleTrigger: () => 'Schedule Trigger', webhook: () => 'Webhook', code: () => 'Code',
-  if: () => 'IF', merge: () => 'Merge', splitInBatches: () => 'Loop Over Items', rssFeedRead: () => 'RSS Read', slack: () => 'Slack', extractFromFile: () => 'Extract From File (PDF)',
-  httpRequest: (p) => `HTTP Request (API ${p.url === CLAUDE ? 'Anthropic' : 'HubSpot'})`,
-  googleSheets: (p) => `Google Sheets (${{ read: 'Read', append: 'Append', update: 'Update' }[p.operation]})`,
-  gmail: (p) => `Gmail (${{ 'draft.create': 'Create a draft', 'thread.get': 'Get a thread', 'message.send': 'Send' }[`${p.resource}.${p.operation}`]})`,
-};
+/** Ce que la page écrit de chaque modèle (packages/papier/textes/templates-n8n.mjs), sans les espaces insécables. */
+const plat = (t) => t.replace(/[\u00a0\u202f]/g, ' ').replace(/’/g, "'");
+const FICHES = page.sections.find((s) => s.id === 'liste').lignes;
+const OUTILS = { gmail: 'Gmail', gmailTrigger: 'Gmail', slack: 'Slack', googleSheets: 'Google Sheets', webhook: 'un formulaire', rssFeedRead: 'RSS' };
 
-test('dix modèles, dix fiches', () => {
+test('dix modèles, dix fiches, un fichier à télécharger par fiche', () => {
   assert.equal(SLUGS.length, 10);
-  assert.deepEqual(TEMPLATES_N8N.map((t) => t.slug).sort(), SLUGS);
+  assert.deepEqual(Object.keys(FICHES).sort(), SLUGS);
+  for (const slug of SLUGS) assert.deepEqual(FICHES[slug].boutons, [[`${slug}.json`, `/templates-n8n/${slug}.json`]]);
 });
 for (const slug of SLUGS) {
   const modele = charger(DOSSIER, slug);
   const noeuds = utiles(modele);
-  test(`${slug} · la fiche de la page annonce les nœuds du fichier`, () => {
-    const fiche = TEMPLATES_N8N.find((t) => t.slug === slug);
-    const reels = [...new Set(noeuds.map((n) => LIBELLE[n.type.split('.')[1]](n.parameters)))];
-    assert.deepEqual([...fiche.noeuds].sort(), reels.sort());
+  const noms = noeuds.map((n) => plat(n.name));
+  test(`${slug} · chaque étape de la fiche est un nœud du fichier, dans l'ordre où il s'exécute`, () => {
+    const { gares, fin, noeud } = FICHES[slug];
+    // « Flux RSS 1 et Flux RSS 2 », « Ajouter à la feuille, « à valider » ou… » : une ligne peut nommer deux nœuds, ou dire la suite
+    const cites = (ligne) => noms.filter((nom) => plat(ligne).includes(nom));
+    for (const ligne of [...gares, ...fin]) assert.ok(cites(ligne).length, `« ${ligne} » n'est le nom d'aucun nœud`);
+    const suivants = (nom) => (modele.connections[noeuds.find((n) => plat(n.name) === nom).name]?.main ?? []).flat().map((x) => plat(x.node));
+    const apres = (nom, vus = new Set()) => { for (const x of suivants(nom)) if (!vus.has(x)) { vus.add(x); apres(x, vus); } return vus; };
+    for (let i = 1; i < gares.length; i++) for (const avant of cites(gares[i - 1])) for (const ici of cites(gares[i])) assert.ok(apres(avant).has(ici), `« ${ici} » ne suit pas « ${avant} »`);
+    assert.ok(typeof noeud === 'number' ? gares[noeud] : noms.includes(plat(noeud)), "le nœud à ouvrir en cas d'échec");
   });
-  test(`${slug} · la fiche nomme l'onglet du fichier, l'introduction nomme son modèle Claude`, () => {
-    const { prerequis } = TEMPLATES_N8N.find((t) => t.slug === slug);
-    const onglets = noeuds.filter((n) => n.type.endsWith('googleSheets')).map((n) => n.parameters.sheetName.value);
-    const cites = [...prerequis.join(' ').matchAll(/onglet « ([^»]+) »/g)].map((m) => m[1]);
-    assert.deepEqual([...new Set(cites)].sort(), [...new Set(onglets)].sort());
-    for (const [, claude] of JSON.stringify(modele).matchAll(/model: '([^']+)'/g)) assert.ok(templatesIntroHtml.includes(`<code>${claude}</code>`), claude);
+  test(`${slug} · la fiche nomme les outils à brancher, l'onglet et ses colonnes`, () => {
+    const { brancher, faut } = FICHES[slug];
+    const attendus = new Set(noeuds.map((n) => OUTILS[n.type.split('.')[1]]).filter(Boolean));
+    if (JSON.stringify(modele).includes(CLAUDE)) attendus.add('Claude');
+    if (JSON.stringify(modele).includes('api.hubapi.com')) attendus.add('HubSpot');
+    for (const outil of [...Object.values(OUTILS), 'Claude', 'HubSpot']) assert.equal(new RegExp(`(?<!sans )${outil}`).test(plat(brancher)), attendus.has(outil), outil);
+    const onglets = [...new Set(noeuds.filter((n) => n.type.endsWith('googleSheets')).map((n) => n.parameters.sheetName.value))];
+    assert.deepEqual([...plat(faut).matchAll(/feuille « ([^»]+) »/g)].map((m) => m[1]).sort(), onglets.sort());
+    const note = plat(modele.nodes.find((n) => n.type.endsWith('stickyNote')).parameters.content);
+    for (const [, colonnes] of plat(faut).matchAll(/ : ([a-z_]+(?:, [a-z_]+)+)/g)) for (const c of colonnes.split(', ')) assert.match(note, new RegExp(`\\b${c}\\b`), `la note cite la colonne ${c}`);
+  });
+  test(`${slug} · la page nomme le modèle Claude que le fichier appelle`, () => {
+    const dit = plat(JSON.stringify(page.sections.find((s) => s.id === 'questions')));
+    for (const [, claude] of JSON.stringify(modele).matchAll(/model: '([^']+)'/g)) {
+      const [, gamme, version] = /^claude-([a-z]+)-([\d-]+)$/.exec(claude);
+      assert.ok(dit.includes(`Claude ${gamme[0].toUpperCase()}${gamme.slice(1)} ${version.replace('-', '.')}`), claude);
+    }
   });
   test(`${slug} · structure : ids uniques, liens et références vers des nœuds présents, tout est relié`, () => {
     const noms = modele.nodes.map((n) => n.name);

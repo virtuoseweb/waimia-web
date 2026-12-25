@@ -1,5 +1,5 @@
 // @ts-check
-import { readdirSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
@@ -398,6 +398,21 @@ export default defineConfig({
         name: 'papier-externe',
         configEnvironment(/** @type {string} */ nom) {
           return nom === 'prerender' ? { resolve: { external: ['@waimia/papier'] } } : undefined;
+        },
+      },
+      {
+        // La fonction serveur ne répond qu'aux routes `prerender = false` : Vercel sert lui-même les pages construites et les
+        // redirections. Astro y range pourtant chaque page visée par une redirection, avec tout ce qu'elle importe : 303 Mo
+        // mesurés le 25/12/2026, pour 250 admis. Leur module est donc vide dans la fonction, et dans elle seule.
+        name: 'fonction-sans-pages',
+        enforce: 'pre',
+        apply: 'build',
+        applyToEnvironment: (/** @type {{ name: string }} */ env) => env.name === 'ssr',
+        load(/** @type {string} */ id) {
+          const [, module] = id.split('\0virtual:astro:page:');
+          if (!module?.startsWith('src/pages/')) return undefined;
+          const source = readFileSync(join(process.cwd(), module.replace(/@_@/g, '.')), 'utf8');
+          return /^\s*export\s+const\s+prerender\s*=\s*false/m.test(source) ? undefined : 'export const page = () => ({});';
         },
       },
     ],

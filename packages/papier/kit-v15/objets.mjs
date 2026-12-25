@@ -77,7 +77,8 @@ const MOTS = {
 };
 const sansAccent = (x) => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, ' ').replace(/sur mesure/g, 'sur-mesure');
 const compte = (x, m) => (sansAccent(x).match(new RegExp(`(?:^|[^a-z0-9])${m}`, 'g')) || []).length;
-export const objetPour = (texte, { titre = '', sauf = new Set(), prefere = [] } = {}) => { const s = OBJETS.filter((o) => !sauf.has(o)).map((o) => [o, MOTS[o].split(' ').reduce((q, m) => q + Math.min(3, compte(texte, m)) * (m.length > 4 ? 1.15 : .9) + compte(titre, m) * 3.4, 0) + (prefere.includes(o) ? 2.5 : 0)]).sort((a, b) => b[1] - a[1]); return s[0] ? { nom: s[0][0], poids: s[0][1] } : null; };
+// titre : celui de la section ; sujet : celui de la page, qui compte moitié moins. Sans lui, un agent qui lit des factures reçoit un téléphone
+export const objetPour = (texte, { titre = '', sujet = '', sauf = new Set(), prefere = [] } = {}) => { const s = OBJETS.filter((o) => !sauf.has(o)).map((o) => [o, MOTS[o].split(' ').reduce((q, m) => q + Math.min(3, compte(texte, m)) * (m.length > 4 ? 1.15 : .9) + compte(titre, m) * 3.4 + compte(sujet, m) * 1.7, 0) + (prefere.includes(o) ? 2.5 : 0)]).sort((a, b) => b[1] - a[1]); return s[0] ? { nom: s[0][0], poids: s[0][1] } : null; };
 
 const anim = '@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference)';
 const a = (sel, nom, de, au, plus = '') => `${sel}{animation:${nom} linear both;animation-timeline:--ob;animation-range:cover ${de}% cover ${au}%${plus}}`;
@@ -94,7 +95,7 @@ ${a('.ob-ec', 'ob-trace', 24, 56)}@keyframes ob-trace{from{stroke-dashoffset:640
 ${a('.ob-carnet .ob-cr', 'ob-glisse', 24, 56)}@keyframes ob-glisse{from{transform:translate(-164px,10px)}}
 ${a('.ob-le', 'ob-sort', 16, 56)}@keyframes ob-sort{from{transform:translateY(112px)}}
 ${a('.ob-fa0', 'ob-range0', 14, 48)}${a('.ob-fa1', 'ob-range1', 14, 48)}@keyframes ob-range0{from{transform:rotate(15deg)}}@keyframes ob-range1{from{transform:rotate(-14deg)}}.ob-fa{transform-origin:240px 330px}
-${a('.ob-tr', 'ob-prend', 44, 60)}@keyframes ob-prend{from{transform:translateY(-74px)}}
+${a('.ob-tr', 'ob-prend', 44, 60)}@keyframes ob-prend{from{transform:translateY(-22px);opacity:0}40%{opacity:1}}
 ${a('.ob-ta', 'ob-releve', 20, 58)}@keyframes ob-releve{0%{transform:translate(-150px,8px)}36%{transform:translate(-164px,52px)}46%{transform:translate(-164px,52px)}100%{transform:none}}
 ${a('.ob-em', 'ob-marque', 20, 58, ';animation-timing-function:steps(1,end)')}@keyframes ob-marque{0%{opacity:0}38%,100%{opacity:1}}
 ${a('.ob-ci', 'ob-avance', 14, 62)}@keyframes ob-avance{from{transform:translateY(96px)}}

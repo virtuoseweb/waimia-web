@@ -7,6 +7,7 @@ import { compose, versLeSite } from './kit-v15/page.mjs';
 import { remettre } from './kit-v15/compteurs.mjs';
 import LISTE, { ferme } from './donnees/catalogue.mjs';
 import CADRES from './donnees/cadrages.mjs';
+import { poseRelance } from './donnees/relance.mjs';
 import { monte } from './kit-v15/moteur.mjs';
 import { lire } from './kit-v15/textes.mjs';
 import { ouverturePapier } from './kit-v15/scenes/papiers.mjs';
@@ -22,6 +23,7 @@ import * as landing from './gen/scenes/landing16.mjs';
 import * as formation from './gen/scenes/formation15.mjs';
 import * as outil from './gen/scenes/outil15.mjs';
 import * as legal from './gen/scenes/legal15.mjs';
+import * as remerciement from './gen/scenes/remerciement16.mjs';
 import * as billet from './gen/scenes/billet15-modele.mjs';
 import * as guide from './gen/scenes/guide15-modele.mjs';
 import * as comparatif from './gen/scenes/comparatif15-modele.mjs';
@@ -39,14 +41,46 @@ const IMAGES = lis('images.json');
 const CATALOGUE = new Map(LISTE.map((p) => [p.url, p]));
 const COMMUNE = {};
 // un modèle sans scène propre prend l'ouverture commune. « service-autonome » aussi : l'ouverture dessinée pour l'agent vocal ne tient qu'avec ses mots
-const SCENES = { 'sous-service': sousService, 'service-autonome': COMMUNE, 'service-pilier': COMMUNE, secteur, 'cas-client': casClient, 'cas-usage': casUsage, demonstration, implantation, landing, formation, outil, legal, 'hub-formations': COMMUNE, 'agence-fond': COMMUNE, remerciement: COMMUNE };
+const SCENES = { 'sous-service': sousService, 'service-autonome': COMMUNE, 'service-pilier': COMMUNE, secteur, 'cas-client': casClient, 'cas-usage': casUsage, demonstration, implantation, landing, formation, outil, legal, 'hub-formations': COMMUNE, 'agence-fond': COMMUNE, remerciement };
 // un article n'a pas de scène : son modèle lit le texte entier et place lui-même ses images. [modèle, classe de la page]
 const ARTICLES = { billet: [billet, 'bi'], guide: [guide, 'bi gu'], comparatif: [comparatif, 'bi gu cq'], actualite: [actualite, 'bi gu jn'] };
 // le site distingue les outils à télécharger des calculateurs ; ces derniers n'ont pas encore leur modèle
 const ALIAS = { 'outil-document': 'outil' };
 export const MODELES = [...Object.keys(SCENES), ...Object.keys(ARTICLES), ...Object.keys(ALIAS)];
 // Une page unique n'a pas de contenu dans src/content : son texte est dans textes/, son dessin dans le module de sa maquette
-const UNIQUES = { 'index-secteurs': () => import('./gen/index-secteurs-v5.mjs'), 'modeles-ia': () => import('./gen/modeles-ia-v6.mjs') };
+const UNIQUES = {
+  'index-secteurs': () => import('./gen/index-secteurs-v5.mjs'),
+  'modeles-ia': () => import('./gen/modeles-ia-v6.mjs'),
+  'index-blog': () => import('./gen/index-blog-v5.mjs'),
+  'hub-ressources': () => import('./gen/hub-ressources-v8.mjs'),
+  'index-guides': () => import('./gen/index-guides-v5.mjs'),
+  'index-actualites': () => import('./gen/index-actualites-v6.mjs'),
+  'index-comparatifs': () => import('./gen/index-comparatifs-v4.mjs'),
+  'templates-n8n': () => import('./gen/templates-n8n-v7.mjs'),
+  'exemples-landing-pages': () => import('./gen/exemples-landing-pages-v4.mjs'),
+  'plan-du-site': () => import('./gen/plan-du-site-v9.mjs'),
+  accueil: () => import('./gen/accueil-v17.mjs'),
+  agence: () => import('./gen/agence-v10.mjs'),
+  methode: () => import('./gen/methode-v6.mjs'),
+  manifeste: () => import('./gen/manifeste-v10.mjs'),
+  technologies: () => import('./gen/technologies-v7.mjs'),
+  'sources-methodologie': () => import('./gen/sources-methodologie-v6.mjs'),
+  auteur: () => import('./gen/auteur-v9.mjs'),
+  'conformite-ia': () => import('./gen/conformite-ia-v1.mjs'),
+  'tarifs-marketing-digital': () => import('./gen/tarifs-marketing-digital-v1.mjs'),
+  'index-lp': () => import('./gen/index-lp-v1.mjs'),
+  contact: () => import('./gen/contact-v7.mjs'),
+  tarifs: () => import('./gen/tarifs-v12.mjs'),
+  audit: () => import('./gen/audit-v10.mjs'),
+  'hub-services': () => import('./gen/hub-services-v11.mjs'),
+  'index-formations': () => import('./gen/index-formations-v9.mjs'),
+  'index-implantations': () => import('./gen/index-implantations-v6.mjs'),
+  '404': () => import('./gen/404-v5.mjs'),
+  'index-cas-clients': () => import('./gen/index-cas-clients-v8.mjs'),
+  'index-cas-usages': () => import('./gen/index-cas-usages-v6.mjs'),
+  'index-outils': () => import('./gen/index-outils-v4.mjs'),
+  diagnostic: () => import('./gen/diagnostic-v12.mjs'),
+};
 export const PAGES_UNIQUES = Object.keys(UNIQUES);
 
 const ouvertureCommune = Object.assign((m) => ouverturePapier(m), { h: ouverturePapier.h });
@@ -102,22 +136,29 @@ const traits = (html) => {
   if (part) throw new Error('page mal fermée : un dessin ou une liste de choix reste ouvert');
   return r;
 };
+// L'ouverture d'un cas client montre le site livré : une vue pour l'ordinateur, une pour le téléphone. Ce sont les seules images du premier écran du
+// nouveau design ; le site les précharge, chacune pour son écran (src/integrations/responsive-images.mjs)
+const TETES = [['cc-im cc-bd', '(min-width:901px)'], ['cc-im cc-bm', '(max-width:900px)'], ['cc-im cc-seul', 'all']];
+const enTete = (corps) => TETES.reduce((c, [classe, media]) => c.replace(`<img class="${classe}"`, `<img data-tete="${media}" class="${classe}"`), corps);
 // enPage : ce que le site change à une page assemblée. Une page qui a déjà son <main> garde le sien
 export const enPage = ({ titre, css, corps, script }) => {
   const sien = /<main\b/.test(corps);
-  return { titre, css: `${image(sien ? css.join('\n') : cssMain(css.join('\n')))}.uni{white-space:nowrap}`, corps: traits(lien(image(sien ? corps : corpsMain(corps)))), script };
+  return { titre, css: `${image(sien ? css.join('\n') : cssMain(css.join('\n')))}.uni{white-space:nowrap}`, corps: enTete(traits(lien(image(sien ? corps : corpsMain(corps))))), script };
 };
 
+const FIN_D_ARTICLE = (await lire('billet-ressources')).sections.find((s) => s.id === 'cloture');
 async function article(modele, { page: p, sections }, donnees) {
   const [M, classe] = ARTICLES[modele], voir = [];
   if (modele === 'billet' && !donnees) throw new Error(`${p.route} : un article du blog se monte avec son contenu d'origine`);
   const texte = modele === 'billet' ? texteArticle(lisArticle(donnees), { title: p.title, theme: p.theme, publie: p.publie, maj: p.maj, ressource: p.ressource }) : texteGuide({ page: p, sections });
-  // sans dessin connu, la page prend celui de la plus proche de son thème : elle se monte, et le dit
-  if (!CADRES[texte.page.affiche]) {
-    const voisine = LISTE.find((x) => x.theme === texte.page.theme && CADRES[x.affiche]) || LISTE.find((x) => CADRES[x.affiche]);
-    voir.push(`pas de dessin pour cette page : celui de ${voisine.url} le remplace`);
-    texte.page.affiche = voisine.affiche;
+  // un article finit sur un appel de quinze minutes ; quand rien dans son texte ne mène à l'audit gratuit, la fin le propose aussi
+  if (/^(billet|actualite)$/.test(modele) && !/offer=audit-ia-pme|\/audit-ia-pme/.test(JSON.stringify(texte.sections))) {
+    const audit = ["Réserver l'audit gratuit", '/contact?offer=audit-ia-pme&intent=audit'], F = texte.sections.find((s) => s.id === 'cloture');
+    if (F?.boutons) F.boutons = [...F.boutons, audit].slice(0, 2); else texte.sections.push({ ...F, id: 'cloture', boutons: [...FIN_D_ARTICLE.boutons, audit] });
   }
+  // un dessin inconnu ne se remplace pas ici : le modèle prend celui que la liste des pages donne à cette adresse, sinon celui de la page
+  // la plus proche par le sujet, sans la légende, qui décrirait une autre image ; il le dit
+  if (!CADRES[texte.page.affiche]) delete texte.page.affiche;
   const y = await M.monter(texte, { dire: () => {}, ...(modele === 'billet' ? {} : { formes: FORMES_SITE, cotesDe: COTES_SITE, plus: cssSite(texte.sections) }) });
   return { page: compose({ titre: y.titre, sections: y.sections, css: y.css + (modele === 'billet' ? '' : ETAPES), script: y.script, classe }), voir: [...voir, ...y.voir] };
 }
@@ -138,14 +179,14 @@ const QUI = '.qui-s{--t:var(--encre);--t2:var(--encre-2);--fe-a:var(--pale)}';
 const ETAPES = '.bi-etapes{--voie:var(--champ)}';
 
 function scene(modele, M) {
-  const S = SCENES[modele], F = PAGES[modele] || {};
+  const S = SCENES[modele], F = PAGES[modele] || {}, place = 'placeSite' in S ? S.placeSite : S.place;
   M.page.theme ||= CATALOGUE.get(M.page.route)?.theme || '';
   if (F.teinte) M.page.teinte ??= F.teinte;
   // une page de campagne n'a ni menu ni pages voisines : un logo et un bouton. Il reprend celui de l'ouverture s'il tient à côté du logo sur un téléphone
   if (F.lp) { const b = M.sections[0].boutons?.[0]?.[0] || ''; M.page.lp ??= b && b.length <= 25 ? b : F.lp; }
   if (modele === 'landing') finirParLaDemande(M.sections);
   S.prepare?.(M);
-  const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
+  const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(place ? { place } : {}), photo: PHOTO, avatar: AVATAR });
   S.finir?.(y.sections, { M, mod: M });
   return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || '') + (S.cssSite || '') + QUI, script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
 }
@@ -176,9 +217,9 @@ export function rendUnique(nom, { ressources = {}, relance = false } = {}) {
   if (!UNIQUES[nom]) return Promise.reject(new Error(`page unique inconnue : ${nom}`));
   return aLaSuite(async () => {
     if (!gardees.has(nom)) {
-      const { default: texte } = await import(`./textes/${nom}.mjs`); let recue;
+      poseRelance(relance); const { default: texte } = await import(`./textes/${nom}.mjs`); let recue;
       versLeSite((x) => { recue = x; });
-      try { await UNIQUES[nom](); } finally { versLeSite(null); }
+      try { const module = await UNIQUES[nom](); recue ??= await module.auSite?.(); } finally { versLeSite(null); } // l'accueil a sa propre feuille : son module rend la page lui-même
       if (!recue) throw new Error(`${nom} : la maquette n'a rien rendu`);
       if (recue.absents.length) throw new Error(`${nom} : texte perdu au montage : ${recue.absents[0].join(' : ').slice(0, 200)}`);
       gardees.set(nom, { page: recue.page, contenu: { page: { ...texte.page }, sections: recue.contenu?.sections || texte.sections } });

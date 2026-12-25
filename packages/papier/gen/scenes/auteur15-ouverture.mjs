@@ -9,7 +9,7 @@ export const anneau = (r = 90.6, k = 2.9) => svg('0 0 200 200', Array.from({ len
 const joints = (id, w, h) => `<svg class="fd-app" aria-hidden="true" focusable="false"><defs><pattern id="${id}" width="${w}" height="${2 * h}" patternUnits="userSpaceOnUse"><path d="M0 1H${w}M0 ${h + 1}H${w}M${n(w * .28)} 1V${h}M${n(w * .78)} ${h + 1}V${2 * h}"/></pattern></defs><rect width="100%" height="100%" fill="url(#${id})"/></svg>`;
 export { joints };
 const bord = () => svg('0 0 1440 96', `${P('w2', 'M0 0H1440V72H0Z')}${P('w3', 'M0 58H1440V72H0Z')}${P('bas', 'M0 0H1440V26L1392 22L1358 31L1300 24L1246 33L1190 25L1121 30L1077 22L1012 34L948 27L902 31L840 21L786 29L731 24L664 35L602 26L548 30L496 22L431 33L372 25L318 31L262 23L204 34L148 26L96 30L44 22L0 29Z')}${Array.from({ length: 19 }, (_, i) => `<circle class="fd-clou" cx="${36 + i * 76}" cy="47" r="4"/>`).join('')}${P('n', 'M0 72H1440V96H0Z')}`, 'fd-bord', ' preserveAspectRatio="none"');
-export const rond = (photo, alt = H.h1) => `<div class="fd-rond">${anneau()}<div class="fd-trou">${devine()}<img class="fd-ph" src="${photo}" alt="${alt}" width="500" height="500"></div></div>`;
+export const rond = (photo, alt = H.h1) => `<div class="fd-rond">${anneau()}<div class="fd-trou">${devine()}<img class="fd-ph" src="${photo}" alt="${alt}" width="500" height="500" sizes="(max-width: 600px) 57vw, (max-width: 900px) 345px, 32vw" loading="eager"></div></div>`;
 export const ouvre = (m) => ({ signets: false, affiche: false, heros: `${m.entete.replace('sur-hero"', 'sur-hero sur-clair"')}<section class="heros claire fd-h" id="heros" style="${teinte('bleu', 'jour')}">
 <div class="fd-mur" aria-hidden="true">${joints('fd-j1', 260, 74)}</div><div class="fd-frise" aria-hidden="true"></div>
 <div class="fd-hc texte-haut" id="contenu" tabindex="-1">${m.fil}
@@ -43,7 +43,7 @@ export const css = `
 .fd-rep{color:var(--sur-champ);font-size:clamp(16px,min(1.320vw,2.120svh),20px);line-height:1.46;text-wrap:pretty;max-width:34em}
 .fd-agir .ctas{margin:0}.fd-agir .btn{width:100%;min-height:clamp(54px,7.200svh,66px);background:var(--btn);color:var(--btnt)!important;font-size:clamp(18px,1.400vw,21px)}
 .fd-men{margin-top:14px!important;color:var(--sur-champ);font-size:clamp(16px,1.200vw,18px);line-height:1.42;text-wrap:pretty}
-.fd-puis{color:var(--sur-champ);font-size:clamp(16px,1.200vw,18px);line-height:1.44}.fd-puis p{color:inherit}.fd-puis a{color:var(--sur-champ);text-underline-offset:5px;text-decoration-thickness:2px;font-weight:700}.fd-puis a:hover{text-decoration-thickness:4px}
+.fd-puis{color:var(--sur-champ);font-size:clamp(16px,1.200vw,18px);line-height:1.44}.fd-puis p{color:inherit}:is(.fd-rep,.fd-puis) a{color:var(--sur-champ);text-underline-offset:5px;text-decoration-thickness:2px;font-weight:700}.fd-puis a:hover{text-decoration-thickness:4px}
 .fd-acces{list-style:none;padding:0;margin-top:8px!important}.fd-acces a,.fd-pro a{display:inline-flex;align-items:center;min-height:34px}
 .fd-bord{position:relative;z-index:1;display:block;width:100%;height:96px}.fd-bas{fill:var(--champ)}.fd-clou{fill:var(--b45)}
 @media (min-height:1601px){.fd-hc{min-height:900px}}
