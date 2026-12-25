@@ -17,27 +17,28 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 
 ## Design et contenu
 
-- Design en artefact (décision de Simon du 12/12/2026, `docs/state/29-goal-excellence-pages.md` §13) :
-  chaque modèle de page se conçoit et s'itère dans un artefact Claude Design ; une version
-  publiée ne se remplace jamais, chaque itération est une nouvelle page du canevas (`-v2`, `-v3`).
-  L'outillage DS du site (DS Studio, catalogue, builder, atelier, prévisualisations) est retiré
-  (PR #384 et #385) : ne pas le recréer. Tokens de couleur et de typographie figés ;
-  aucun changement de page/template live hors lot dédié.
-- Source d'une section : `src/sections/<type>/` (`Component.astro`, `index.ts`), schéma dans
-  `packages/ds-kernel/src/sections/<type>/schema.ts`. Régénérer via `gen:section-aggregate` (REPLACE),
-  vérifier `check:section-modules`. Ne pas éditer les agrégats/god-files générés ni
-  prendre les composants legacy pour la source. Détail : `docs/audits/02-section-colocation-38.md`.
-- Apparence : éditer le composant source (section, organism, header/footer), jamais
-  du markup orphelin dans une page. Sections cataloguées et organisms bespoke sont distincts.
-  Dark `ink` et CTA globaux : `docs/directives/02-dark-variantes.md`, `global.css`.
-- Templates-as-data : `defineTemplate`/`resolveTemplate` dans `packages/ds-kernel/src/templates/`,
-  définitions `src/lib/templates/`, rendu `SectionsRenderer`. Respecter les adaptateurs
-  existants ; ne pas recréer un template à props pour contourner le moteur.
-- Contenu JSON sous `src/content/`, prose `body_sections`/`editorial-prose` (`html_fr`,
-  `html_en`). Pas de retour au MDX ; Markdown `dashboard-seo` = exception POC.
-  Source : `docs/audits/01-template-registry-migration.md`.
-- Contenu réutilisé : source partagée par ID/slug, override d'instance possible ;
-  aucune copie de valeur entre pages. La restriction du catalogue Amploi ne s'applique pas ici.
+- Tout le site est au nouveau design depuis le 25/12/2026. `packages/papier` dessine chaque page
+  (lire son `README.md`) : la route garde sa tête et ses données structurées, puis demande
+  `pagePapier(collection, slug)` ou `pageUnique(nom)` (`src/lib/papier.ts`), rendu par
+  `src/layouts/Papier.astro`. Un contenu ajouté dans `src/content/` se monte seul, sans toucher au design.
+- Avant de pousser un contenu : `node packages/papier/essai.mjs <collection>/<slug>` (0 à revoir). Phrase perdue,
+  image absente, ancre morte ou titre abîmé se corrige dans le contenu ; un défaut de dessin, dans la pièce.
+- Corriger la pièce, jamais une page : scènes dans `gen/scenes/`, pièces communes dans `kit-v15/` ; une pièce
+  commune changée se vérifie sur toutes les familles. Mots écrits par les modèles : `donnees/mots-du-site.json`.
+- Mouvement : `transform` et `opacity`, au défilement, arrêté hors de l'écran, complet sans animation ni script.
+  La feuille de style de chaque page est réduite à ce qu'elle emploie (`allege.mjs`) : ne pas la passer dans un
+  outil qui fusionne `animation` et `animation-timeline`, les dessins s'arrêteraient.
+- Un nouveau modèle se conçoit d'abord dans un artefact Claude Design (décision de Simon du 12/12/2026,
+  `docs/state/29-goal-excellence-pages.md` §13) ; une version publiée ne s'y remplace jamais. L'index des
+  prototypes suit chaque envoi.
+- Contenu JSON sous `src/content/`, schémas des sections dans `packages/ds-kernel/src/sections/<type>/schema.ts`,
+  prose `body_sections`/`editorial-prose` (`html_fr`, `html_en`). Pas de retour au MDX.
+- Contenu réutilisé : source partagée par ID/slug, override d'instance possible ; aucune copie de valeur entre
+  pages ; les prix viennent de `src/data/pricing.ts`.
+- Maillage : `src/lib/internal-mesh.ts` calcule « Sur le même sujet » (`packages/papier/aussi.mjs`), le service et la
+  ressource gratuite du thème ; toute page nouvelle entre dans son registre.
+- Les anciens composants (`src/sections/`, `src/components/sections/`, `Base.astro`, `global.css`) ne dessinent plus
+  de page publique : ne rien y ajouter.
 
 ## Vérifier et livrer, y compris sans configuration globale
 
@@ -67,9 +68,9 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 
 Le rôle fixe modèle et effort (socle Claude ou Codex).
 - `checker` : build, `astro check`, `check:*`, board ; `editor` : régénérations et patchs décidés.
-- `coder` : section, template, adaptateur ; `designer` : maquettes en artefact, rendu, variantes dark,
+- `coder` : route, convertisseur, scène ; `designer` : maquettes en artefact, scènes, rendu,
   preuve GF-1 visuelle ; `reviewer` avant merge vers `main`.
-- `analyst` : contenu JSON, SEO/GEO, rédaction, audit écrit ; `explorer` : cartographie du catalogue.
+- `analyst` : contenu JSON, SEO/GEO, rédaction, audit écrit ; `explorer` : cartographie du code.
 - Workflows `.claude/workflows/` : 3 workers lourds (build, navigateur) simultanés au plus.
 
 ## Pilotage et ressources
@@ -85,20 +86,19 @@ Le rôle fixe modèle et effort (socle Claude ou Codex).
 
 Une leçon nouvelle remplace ou ajoute une ligne ici (20 maximum) ; une leçon devenue garde-fou outillé est retirée. Historique : `docs/archive/lessons-2026-06-09.md`.
 
-Design system et catalogue
+Design
 
-- Composant catalogué : style en classes et `var(--token)`, jamais de `style=` littéral ; preuve : `rg -n "style=" <composant>` ne montre que des `data-*`.
-- Texte pouvant porter `<i>` ou `<br>` : `set:html={expr}` ou JSX, jamais `set:html="..."` en attribut ; preuve : HTML buildé sans `&lt;i&gt;`.
+- Changement de design d'une famille : comparer au site en ligne titres, métas, H1, types JSON-LD, ancres et liens entrants de chaque page ; le 25/12/2026, le nouveau design avait perdu 1 200 liens de maillage et la date de mise à jour de 90 pages sans qu'aucune porte ne le dise.
 - Décider alignement, densité et fond par rôle de section, pas par règle uniforme .
 - Un type de page = un template canonique ; sous-page : air de famille, pas copie de la home.
-- Effet ou section livré seulement si câblé au markup réel (`.reveal*`, `data-*`) et vu à l'écran.
+- Effet livré seulement s'il est vu à l'écran, aux deux tailles, sur une vraie page.
 - Hero : un seul lede (subtitle seulement si distinct) ; preuve : bas des CTA ≤ hauteur du viewport à 390×844.
 - Étalon désigné par Simon : le lire en entier et le mesurer avant de reproduire.
 
 Preuve visuelle
 
 - GF-1 visuel : ajouter un jugement (hiérarchie, équilibre, débordements) et une passe mobile 390×844 aux styles calculés.
-- `.reveal` : scroller et attendre la fin de l'animation avant de mesurer .
+- Animations au défilement : défiler jusqu'à la section et attendre la fin avant de mesurer ou de photographier.
 - Balayage GF-1 : en plus des pages touchées, un passage débordement horizontal sur tout le build aux deux tailles ; le guide OPCO débordait de 872 px en production, hors de tout périmètre de vague.
 - Servir le build, jamais le dev : `node scripts/serve-dist.mjs --root dist/client` ; e2e contre ce build.
 - Bug visible seulement en prod : lire la donnée servie (HTML, env, `iframe.src` après hydratation) avant de toucher le code, puis reproduire avec les mêmes variables. Exemple du 11/12/2026 : seul le build Vercel (`VERCEL=1`) glissait Umami dans le `<noscript>`, que ClientRouter activait ensuite à la navigation. `curl` sur waimia.com reçoit la page « Vercel Security Checkpoint » (200, sans H1) : un `grep -c` à 0 n'y prouve rien ; lire la prod dans Chrome (`fetch` avec `cache: 'no-store'`).
