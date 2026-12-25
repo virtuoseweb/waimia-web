@@ -93,7 +93,7 @@ test('chaque intention donne une fin et des lignes qui existent', () => {
 });
 
 test('chaque billet : toutes les cibles existent, /contact porte une offre connue', () => {
-  assert.equal(blog.length, 126);
+  assert.ok(blog.length >= 126); // la routine SEO en ajoute chaque semaine
   const seen = {};
   for (const b of blog) {
     const plan = planCta(b);
@@ -104,12 +104,12 @@ test('chaque billet : toutes les cibles existent, /contact porte une offre connu
     if (plan.end.href.startsWith('/contact')) assert.match(plan.end.href, /^\/contact\?offer=(audit-ia-pme&intent=audit|formation-(claude|formations)&intent=formation)$/);
   }
   for (const intent of CTA_INTENTS) assert.ok(seen[intent] > 0, `aucun billet en intention ${intent}`);
-  console.log('répartition des 126 billets :', JSON.stringify(seen));
+  console.log('répartition des billets :', JSON.stringify(seen));
 });
 
 test('S104 : les actualités Claude portent « Finançable selon votre OPCO » et /formations/claude', () => {
   const news = blog.filter((b) => b.category === 'claude' && b.type === 'actualite');
-  assert.equal(news.length, 9);
+  assert.ok(news.length >= 9);
   for (const b of news) {
     const plan = planCta(b);
     assert.equal(plan.intent, 'formation', b.id);

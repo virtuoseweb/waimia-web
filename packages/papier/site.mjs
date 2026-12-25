@@ -9,6 +9,7 @@ import { remplace } from './donnees/catalogue.mjs';
 import { donne } from './donnees/code.mjs';
 import { complete } from './donnees/cadrages.mjs';
 import { poseAussi } from './aussi.mjs';
+import { intentionDe, marque, suitesDe } from './suites.mjs';
 import { pose } from './donnees/du-site.mjs';
 export { COLLECTIONS };
 
@@ -30,6 +31,9 @@ export function gardeAncres(donnees, page) {
   return { ...page, corps, css: `${page.css}.anc{scroll-margin-top:96px}` };
 }
 
+// deux listes gardent le bloc que le maillage du site leur donnait : des lectures et des cas vers les services qui en répondent
+const LISTES = { 'index-blog': 'meshForBlogHub', 'index-cas-clients': 'meshForCasClientsHub' };
+
 // les pages qui portent leur date de mise à jour et leur auteur avant l'appel final
 const REVUES = new Set(['services', 'formations', 'cas-usages', 'cases', 'implantations', 'secteurs', 'demonstrations']);
 
@@ -44,12 +48,18 @@ export async function ouvre({ SITE, contenus, CODE, aimant, computeReadingTime, 
   const ressources = Object.fromEntries(Object.entries(LEAD_MAGNETS).map(([slug, r]) => [slug, { bouton: LEAD_CAPTURE_COPY[slug].fr.submit, fichier: Boolean(r.attachments?.length) }]));
   return {
     importe,
-    unique: (nom) => rendUnique(nom, { ressources, relance }),
+    async unique(nom) {
+      const { contenu, page } = await rendUnique(nom, { ressources, relance });
+      return { contenu, page: LISTES[nom] ? poseAussi(page, CODE[LISTES[nom]]()) : page };
+    },
     async page(collection, slug) {
       const contenu = await importe(collection, slug);
       const donnees = contenus(collection).find((e) => e.id === slug)?.data;
-      const page = gardeAncres(donnees, await rend(contenu.page.modele, contenu, donnees, { ressources, relance }));
-      return { contenu, page: poseAussi(page, CODE.meshForPath(contenu.page.route), REVUES.has(collection) && contenu.page.maj) };
+      const intention = collection === 'blog' ? intentionDe(CODE, slug, donnees) : null;
+      const page = gardeAncres(donnees, await rend(contenu.page.modele, contenu, donnees, { ressources, relance, fin: intention?.bouton }));
+      const suites = suitesDe({ CODE, contenus, collection, slug, donnees, intention, corps: page.corps }), maillage = CODE.meshForPath(contenu.page.route);
+      const finie = poseAussi(page, { ...maillage, groups: [...suites, ...(maillage?.groups ?? [])] }, REVUES.has(collection) && contenu.page.maj);
+      return { contenu, page: intention ? { ...finie, corps: marque(finie.corps, intention.intent) } : finie };
     },
   };
 }
