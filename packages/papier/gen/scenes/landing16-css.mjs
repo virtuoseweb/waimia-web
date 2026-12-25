@@ -74,6 +74,7 @@ const heros = `
 .lt-rep{grid-row:5;justify-self:end;align-self:start;position:relative;z-index:5;width:min(50vw,660px);margin-right:26px}
 .lt-rep-pli{display:block;height:58px;margin-top:-1px;background:var(--b90);clip-path:polygon(calc(100% - var(--li)) 0,100% 0,100% 100%,0 100%)}
 .lt-rep-f{background:var(--papier);color:var(--encre);padding:clamp(26px,3.8svh,40px) clamp(28px,3.2vw,46px) clamp(28px,4svh,44px);font-size:clamp(19px,1.6vw,23px);line-height:1.44;box-shadow:-12px 14px 0 var(--trou);text-wrap:pretty}
+.lt-rep .lt-rep-l{list-style:none;margin:clamp(18px,2.6svh,26px) 0 0;padding:0;font-size:.86em;font-weight:700;line-height:1.3}.lt-rep-l li{padding:9px 0 10px;border-top:1.5px solid var(--b76)}.lt-rep-l li:last-child{padding-bottom:0}
 .lt-socle{position:relative;z-index:1;height:64px;margin-top:10px;background:var(--sol-s);box-shadow:inset 0 12px 0 var(--trou)}
 .lt-piece{position:absolute;inset:0 0 0 auto;width:clamp(0px,14vw,280px);z-index:0}
 .lt-fen{position:absolute;top:92px;right:0;width:100%;height:auto}

@@ -37,6 +37,8 @@ export type LeadSource = z.infer<typeof LeadSourceSchema>;
 /* ───── Canal d'acquisition ───── */
 
 export const CANAUX = [
+  "email",
+  "pdf",
   "linkedin",
   "email-froid",
   "coworking",
@@ -63,6 +65,9 @@ export function deriveCanal(source: LeadSource): Canal {
   const entry = (source?.entry ?? "").trim().toLowerCase();
 
   if (s || m) {
+    // Nos propres envois : le lien d'un e-mail (src/lib/emails) ou d'un document reçu (src/lib/pdf, private/telechargements).
+    if (s === "email" && /^(ressource|contact|lettre|relance)$/.test(m)) return "email";
+    if (s === "pdf" && m === "ressource") return "pdf";
     if (/^(e-?mail|emailing|cold-?e-?mail|email-froid|mail-froid)$/.test(m) || /^(email-froid|cold-?email)$/.test(s)) return "email-froid";
     if (s.includes("coworking") || m.includes("coworking")) return "coworking";
     if (s.includes("annuaire") || m.includes("annuaire") || m === "directory") return "annuaire";

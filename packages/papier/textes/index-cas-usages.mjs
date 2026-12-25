@@ -1,8 +1,40 @@
 import cat from '../donnees/catalogue.mjs';
 
+// Derrière chaque porte, les cas d'usage servis. Une page publiée demain n'a pas encore sa ligne plus bas : elle prend son titre et sa description,
+// et la porte de sa famille (une page qui cite des entreprises d'un même service parle d'un service).
 const PORTE = { 'support-sav': 'service', 'finance-comptabilite': 'service', rh: 'service', 'generer-plus-de-leads': 'entre-deux', 'centraliser-donnees': 'entre-deux', 'standardiser-processus': 'entre-deux' };
-const CAS = cat.filter((c) => c.genre === 'cas-usages' && !c.noindex).map((c) => c.slug); const derriere = (p) => Object.keys(PORTE).filter((s) => PORTE[s] === p && CAS.includes(s)); const regle = (p) => `slug dans [${derriere(p).join(', ')}]`;
-const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix'][n] || String(n); const M = (n) => L(n)[0].toUpperCase() + L(n).slice(1); const rang = ['', 'première', 'deuxième', 'troisième', 'quatrième', 'cinquième', 'sixième', 'septième', 'huitième', 'neuvième', 'dixième'];
+const PAGES = cat.filter((c) => c.genre === 'cas-usages' && !c.noindex), CAS = [...Object.keys(PORTE).filter((s) => PAGES.some((c) => c.slug === s)), ...PAGES.map((c) => c.slug).filter((s) => !PORTE[s])];
+const porteDe = (slug) => PORTE[slug] || (PAGES.find((c) => c.slug === slug)?.marche?.length ? 'service' : 'entre-deux'), derriere = (p) => CAS.filter((s) => porteDe(s) === p), regle = (p) => `slug dans [${derriere(p).join(', ')}]`;
+const court = (c) => c.titre.split(/ : | · /)[0].trim(), phrase = (t) => (t.match(/^.{20,}?[.!?](?=\s|$)/) || [t])[0];
+const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix'][n] || String(n); const M = (n) => L(n)[0].toUpperCase() + L(n).slice(1); const rang = ['', 'première', 'deuxième', 'troisième', 'quatrième', 'cinquième', 'sixième', 'septième', 'huitième', 'neuvième', 'dixième', 'onzième', 'douzième', 'treizième'];
+const pese = (n) => `${L(n)} ${n > 1 ? 'pèsent' : 'pèse'} sur un service`, perdu = (n) => `${L(n)} se ${n > 1 ? 'perdent' : 'perd'} entre deux bureaux`;
+
+const ENTREES = {
+  'support-sav': ['Service client', 'Les mêmes questions, reposées tous les jours.'],
+  'finance-comptabilite': ['Comptabilité', 'Des pièces à réclamer avant chaque clôture.'],
+  rh: ['Ressources humaines', "L'arrivée d'un salarié, préparée la veille en courant."],
+  'generer-plus-de-leads': ['Suivi commercial', "Une demande que chacun croyait traitée par l'autre."],
+  'centraliser-donnees': ['Données', "Deux chiffres d'affaires pour le même mois."],
+  'standardiser-processus': ['Procédures', "Une manière de faire que seule une personne connaît."],
+};
+const LIGNES = {
+  'support-sav': { cas: '[Automatisation du service client](/cas-usages/support-sav)', premiere: 'Trier les messages qui arrivent.', erreur: "Un message atterrit dans la mauvaise pile. Le client n'a rien reçu.", reste: 'Rembourser, faire un geste, répondre à un litige.' },
+  'finance-comptabilite': { cas: '[IA pour expert-comptable et service comptable](/cas-usages/finance-comptabilite)', premiere: 'Réclamer les pièces qui manquent.', erreur: "Une relance de trop est dans la liste. Vous la rayez avant qu'elle parte.", reste: 'Valider, déclarer, payer.' },
+  rh: { cas: '[Automatisation RH](/cas-usages/rh)', premiere: "Préparer l'arrivée d'un salarié.", erreur: "Un accès manque le premier matin. Vous l'ouvrez.", reste: 'Choisir un candidat, évaluer un salarié.' },
+  'generer-plus-de-leads': { cas: '[Automatiser le suivi commercial](/cas-usages/generer-plus-de-leads)', premiere: 'Créer une fiche pour chaque demande.', erreur: 'Une demande part au mauvais commercial. Il la passe au bon.', reste: "Le prix, la priorité et l'envoi." },
+  'centraliser-donnees': { cas: '[Centraliser ses données pour le reporting](/cas-usages/centraliser-donnees)', premiere: 'Définir chaque chiffre, puis relier deux ou trois logiciels.', erreur: "Un même client est compté deux fois. L'écart se voit, vous corrigez la règle.", reste: 'Trancher entre deux définitions.' },
+  'standardiser-processus': { cas: '[Standardiser les procédés administratifs](/cas-usages/standardiser-processus)', premiere: 'Ouvrir un dossier avec un seul formulaire.', erreur: 'La même faute revient à chaque dossier. Une règle à corriger, une fois.', reste: 'Accorder une exception, valider un paiement.' },
+};
+const entrees = CAS.map((slug) => { const c = PAGES.find((x) => x.slug === slug), [nom, dit] = ENTREES[slug] || [court(c), phrase(c.meta || c.titre)]; return { slug, nom, dit }; });
+const lignes = Object.fromEntries(CAS.map((slug) => { const c = PAGES.find((x) => x.slug === slug); return [slug, LIGNES[slug] || { cas: `[${court(c)}](${c.url})` }]; }));
+
+// Trois projets à ouvrir. L'un d'eux dépublié, la section le perd et ne compte plus que les autres
+const PROJETS = [
+  { slug: 'amploi', etiquette: 'Projet réalisé', cas: 'Suivi commercial', p: "Chez [Amploi](/cas-clients/amploi), chaque demande du site va droit dans HubSpot, le fichier clients. Un agent rédige aussi les contenus : douze heures de publication tiennent en une heure d'échange." },
+  { slug: 'createca', etiquette: 'Projet réalisé', cas: 'Site internet', p: "Chez [Createca](/cas-clients/createca), un centre d'art-thérapie, l'équipe écrit ce qu'elle veut changer sur son site ; l'agent prépare, attend son accord, puis publie." },
+  { slug: 'les-carnets-de-montpellier', etiquette: 'Projet réalisé', cas: 'Documents', p: "Aux [Carnets de Montpellier](/cas-clients/les-carnets-de-montpellier), un agent cherche dans les documents de l'historien avant de répondre. Plus de six heures gagnées par semaine." },
+];
+const projets = PROJETS.filter((p) => cat.some((c) => c.genre === 'cases' && c.slug === p.slug && !c.noindex));
 
 const attentes = [
   ["Moins d'une dizaine de messages par semaine au service client", 'Une page de questions à jour et des réponses types font le travail.'],
@@ -14,7 +46,7 @@ const attentes = [
 ];
 
 export default {
-  page: { modele: 'index-cas-usages', route: '/cas-usages', requete: "cas d'usage ia", title: "Cas d'usage IA en TPE et PME : fonctions, limites, sources" },
+  page: { modele: 'index-cas-usages', route: '/cas-usages', requete: "cas d'usage ia", title: "Cas d'usage IA en TPE et PME : fonctions, limites, sources", description: "Cas d'usage IA pour TPE et PME, par problème et par fonction : administratif, données, suivi commercial, support, comptabilité, RH. Limites et sources." },
 
 
   sections: [
@@ -30,18 +62,11 @@ export default {
           ['Un service, chaque semaine', regle('service')],
           ['Personne, et ça se perd entre deux bureaux', regle('entre-deux')],
         ] }],
-        defaut: `${M(CAS.length)} cas : ${L(derriere('service').length)} pèsent sur un service, ${L(derriere('entre-deux').length)} se perdent entre deux bureaux. Cochez pour trier.`,
+        defaut: `${M(CAS.length)} cas : ${pese(derriere('service').length)}, ${perdu(derriere('entre-deux').length)}. Cochez pour trier.`,
         compte: ['un cas', 'cas'],
         toutVoir: `Revoir les ${L(CAS.length)} cas`,
       },
-      entrees: [
-        { slug: 'support-sav', nom: 'Service client', dit: 'Les mêmes questions, reposées tous les jours.' },
-        { slug: 'finance-comptabilite', nom: 'Comptabilité', dit: 'Des pièces à réclamer avant chaque clôture.' },
-        { slug: 'rh', nom: 'Ressources humaines', dit: "L'arrivée d'un salarié, préparée la veille en courant." },
-        { slug: 'generer-plus-de-leads', nom: 'Suivi commercial', dit: "Une demande que chacun croyait traitée par l'autre." },
-        { slug: 'centraliser-donnees', nom: 'Données', dit: "Deux chiffres d'affaires pour le même mois." },
-        { slug: 'standardiser-processus', nom: 'Procédures', dit: "Une manière de faire que seule une personne connaît." },
-      ] },
+      entrees },
 
     { id: 'choisir', fond: 'papier', 
       h2: "Commencez là où vous verrez l'erreur avant votre client",
@@ -59,14 +84,7 @@ export default {
         { h3: 'Un service en souffre', dit: "Ici, l'IA sert d'abord à gagner du temps.", slug: derriere('service') },
         { h3: 'Perdu entre deux bureaux', dit: "Ici, l'IA sert d'abord à améliorer la qualité : moins d'oublis, des chiffres qui s'accordent.", slug: derriere('entre-deux') },
       ],
-      lignes: {
-        'support-sav': { cas: '[Automatisation du service client](/cas-usages/support-sav)', premiere: 'Trier les messages qui arrivent.', erreur: "Un message atterrit dans la mauvaise pile. Le client n'a rien reçu.", reste: 'Rembourser, faire un geste, répondre à un litige.' },
-        'finance-comptabilite': { cas: '[IA pour expert-comptable et service comptable](/cas-usages/finance-comptabilite)', premiere: 'Réclamer les pièces qui manquent.', erreur: "Une relance de trop est dans la liste. Vous la rayez avant qu'elle parte.", reste: 'Valider, déclarer, payer.' },
-        rh: { cas: '[Automatisation RH](/cas-usages/rh)', premiere: "Préparer l'arrivée d'un salarié.", erreur: "Un accès manque le premier matin. Vous l'ouvrez.", reste: 'Choisir un candidat, évaluer un salarié.' },
-        'generer-plus-de-leads': { cas: '[Automatiser le suivi commercial](/cas-usages/generer-plus-de-leads)', premiere: 'Créer une fiche pour chaque demande.', erreur: 'Une demande part au mauvais commercial. Il la passe au bon.', reste: "Le prix, la priorité et l'envoi." },
-        'centraliser-donnees': { cas: '[Centraliser ses données pour le reporting](/cas-usages/centraliser-donnees)', premiere: 'Définir chaque chiffre, puis relier deux ou trois logiciels.', erreur: "Un même client est compté deux fois. L'écart se voit, vous corrigez la règle.", reste: 'Trancher entre deux définitions.' },
-        'standardiser-processus': { cas: '[Standardiser les procédés administratifs](/cas-usages/standardiser-processus)', premiere: 'Ouvrir un dossier avec un seul formulaire.', erreur: 'La même faute revient à chaque dossier. Une règle à corriger, une fois.', reste: 'Accorder une exception, valider un paiement.' },
-      },
+      lignes,
       apres: [
         "Le temps passé compte ensuite. La tâche la plus lourde fait d'ailleurs un mauvais début : c'est elle qui cache le plus d'exceptions. Notre guide classe [les tâches à automatiser en premier](/ressources/guides/taches-a-automatiser-pme) sur cinq critères.",
         "Quand la règle s'écrit sans exception, une automatisation simple suffit. S'il faut lire un texte libre, voyez [ce qu'est un agent IA](/ressources/guides/agent-ia-definition).",
@@ -78,13 +96,9 @@ export default {
       attentes },
 
     { id: 'preuve', fond: 'agents, nuit', 
-      h2: 'Trois de nos projets à ouvrir, dont un encore en test',
-      texte: `Amploi et Brow.X Professionnel se rangent dans le tableau. Les Carnets de Montpellier, non : c'est déjà une ${rang[CAS.length + 1]} idée.`,
-      projets: [
-        { slug: 'amploi', etiquette: 'Projet réalisé', cas: 'Suivi commercial', p: "Chez [Amploi](/cas-clients/amploi), chaque demande du site va droit dans HubSpot, le fichier clients. Un agent rédige aussi les contenus : douze heures de publication tiennent en une heure d'échange." },
-        { slug: 'brow-x-professionnel', etiquette: 'Projet en cours', cas: 'Service client', p: "Pour [Brow.X Professionnel](/cas-clients/brow-x-professionnel), un agent, en test, prépare la réponse dès que la commande est identifiée. L'équipe l'envoie." },
-        { slug: 'les-carnets-de-montpellier', etiquette: 'Projet réalisé', cas: 'Documents', p: "Aux [Carnets de Montpellier](/cas-clients/les-carnets-de-montpellier), un agent cherche dans les documents de l'historien avant de répondre. Plus de six heures gagnées par semaine." },
-      ],
+      h2: `${M(projets.length)} de nos projets à ouvrir`,
+      texte: projets.length === PROJETS.length ? 'Amploi se range dans la liste. Createca et Les Carnets de Montpellier, non : ce sont déjà deux autres idées.' : "Chaque page dit ce que fait l'IA, et ce qu'une personne garde.",
+      projets,
       mesure: "Ces heures gagnées sont notre estimation, décembre 2026. Nous n'avons encore rien livré en comptabilité ni en ressources humaines. Chez vous, tout commence par un comptage : combien de demandes en un mois, combien de minutes pour chacune. Les 45 minutes d'audit gratuit servent à choisir quoi compter, et la liste vous reste par écrit.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT']] },
 

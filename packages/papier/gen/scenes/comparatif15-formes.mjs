@@ -4,7 +4,16 @@ const n2 = (x) => +x.toFixed(3), OMBRE = 'color-mix(in srgb,var(--nuit) 26%,tran
 const fond = (h) => h.replace(/(<div class="cq-couches" aria-hidden="true">)(<span class="cq-a"><span class="cq-i">)([\s\S]*?)(<\/span><\/span><span class="cq-b">)/, '$1<span class="cq-base">$3</span>$2$3$4');
 export const camps15 = (b) => { const h = fond(camps(b)); if (!b.etats) return h; const E = Object.entries(b.etats), k = h.indexOf('<div class="cq-dit-z">'), l = h.slice(0, k).replace('<ul class="cq-fs puces">', `<div class="cq-dit" role="status"><p class="cq-dit-e">${b.etiquette}</p>${E.map(([e, x]) => `<p class="cq-dit-t" data-etat="${e}">${x.t}</p>`).join('')}</div><ul class="cq-fs puces">`); return `${l}<div class="cq-dit-p" aria-live="polite">${E.map(([e, x]) => `<p data-etat="${e}">${x.p}</p>`).join('')}</div></div></div>`; };
 
-export const face15 = (b) => { const h = face(b), g = b.gagne || []; if (b.de.length !== 2 || !g.some((x) => x?.length)) return h; const [a, z] = h.split('<tbody>'); let k = 0; return `${a}<tbody>${z.replace(/<\/th>/g, () => { const x = g[k++] || []; return `${niveau(x.length ? (x[0] ? ' cq-nv-d' : ' cq-nv-g') : '')}</th>`; })}`; };
+// une troisième voie répond comme les deux autres : ses réponses faisaient une note grise sous le nom du critère, elles prennent leur colonne. Une source, un mot, restent en note
+const troisVoies = (b) => (b.de.length === 2 && b.plus.length === 1 && som(b.lignes, (l) => nu(l[b.plus[0]]).length) > 30 * b.lignes.length ? { ...b, de: [b.de[0], b.plus[0], b.de[1]], plus: [] } : b);
+// au téléphone, chaque case porte le nom de sa colonne sur une étiquette ou sous une tête collée : quand toutes les cases d'une colonne commencent par ce nom, entier ou abrégé, il n'est pas affiché une seconde fois
+const CASE = /(<td data-t="([^"]*)"[^>]*>(?:<bdi>)?)([\s\S]*?)(?=<\/td>)/g;
+const redite = (h) => { const dit = {}; for (const [, , nom, x] of h.matchAll(CASE)) { const p = /^([^<:]{2,40})&nbsp;: /.exec(x)?.[1]; (dit[nom] ||= new Set()).add(p && `${nom} `.startsWith(`${p} `) ? p : ''); } return h.replace(CASE, (m, a, nom, x) => { const [p, autre] = dit[nom]; return p && autre === undefined ? `${a}<span class="cq-nomdit">${p}&nbsp;: </span>${x.slice(p.length + 8)}` : m; }); };
+// deux voies aux réponses longues : côte à côte au téléphone, elles n'auraient que quinze signes par ligne ; elles passent l'une sous l'autre, chacune sous son étiquette
+const longues = ({ lignes, de }) => { const c = lignes.flatMap((l) => de.map((k) => nu(l[k]).replace(/<[^>]+>/g, '').length)); return c.reduce((a, n) => a + n, 0) > 75 * c.length; };
+// au téléphone, le nom d'une ligne partage sa rangée avec la jauge : un mot balisé dans ce nom ferait une case de plus, il reste d'un seul morceau
+const nomEntier = (h) => h.replace(/(<th scope="row">)([\s\S]*?)(?=<\/th>)/g, '$1<bdi>$2</bdi>');
+export const face15 = (b0) => { const b = troisVoies(b0), h = nomEntier(redite(face(b))), g = b.gagne || []; if (b.de.length !== 2) return h; if (!g.some((x) => x?.length)) return longues(b) ? h.replace('cq-face cq-f2', 'cq-face cq-f2 cq-long') : h; const [a, z] = h.split('<tbody>'); let k = 0; return `${a}<tbody>${z.replace(/<\/th>/g, () => { const x = g[k++] || []; return `${niveau(x.length ? (x[0] ? ' cq-nv-d' : ' cq-nv-g') : '')}</th>`; })}`; };
 
 const valeurs = (b) => b.lignes.map((l) => +nu(l.at(-1)).replace(/&nbsp;|\s/g, '').replace(/[^\d]/g, ''));
 const pile = (x, c) => `<g class="cq-pi cq-pi-${c}">${Array.from({ length: 9 }, (_, i) => { const d = [0, 3, -2, 1, -3, 2, 0, -2, 1][i], y = 236 - i * 18; return `<path class="pi-t" d="M${x - 62 + d} ${y}h124v14h-124Z"/><path class="pi-f" d="M${x - 62 + d} ${y}h124v4.500h-124Z"/><path class="pi-o" d="M${x - 62 + d} ${y}h26v14h-26Z"/>`; }).join('')}</g>`;
@@ -19,7 +28,7 @@ export const finC = (etats, etiquette) => `<div class="cq-fin" data-visuel><div 
 
 const fixe = (f) => (b) => { const h = f(b); return /[€$]/.test(h) ? h.replace('class="bi-large ', 'class="bi-large cq-fixe ') : h; };
 export const FORMES_15C = { ...FORMES_C, camps: camps15, face: face15, somme: somme15, calendrier: calendrier15, feuillets: fixe(feuillets), cases: fixe(cases), duo: fixe(duo) };
-export const COTES_15C = { ...COTES_C,
+export const COTES_15C = { ...COTES_C, face: (b) => COTES_C.face(troisVoies(b)),
   camps: (b) => (b.etats ? cotes(34 + 60 + 84 + som(b.liste, (x) => 38 + Math.max(36, ht(x.t, 17, 280, 22.500))) + 150, 34, 0, 34 + 230 + som(b.liste, () => 58) + 120, 34, 0) : COTES_C.camps(b)),
   calendrier: (b) => cotes(34 + som(b.liste, (x) => 96 + ht(x.t, 21, 300, 25, 800) + ht(x.d, 17, 300, 24.6)), 34, 0, 34 + 250, 34, 0),
   somme: (b) => (b.pareil ? cotes(34 + 560, 300, 0, 34 + 300, 40, 0) : cotes(34 + 330, 60, 0, 34 + 260, 60, 0)) };
@@ -48,13 +57,16 @@ export const cssFormes15C = `
 .cq-prose .cq-es-q{font-weight:800;font-size:17px;line-height:1.3;color:var(--encre)}.cq-prose .cq-essai h3{margin:0!important;font-size:21px;line-height:1.18;color:var(--encre);padding-right:14px;text-wrap:balance}.cq-prose .cq-essai h3+p{font-size:17px;line-height:1.46;padding-right:16px}
 /* ---------- la fin ---------- */
 .cq .cq-fin{width:min(100%,400px);aspect-ratio:auto;margin:26px 0 0;container-type:normal;rotate:none;box-shadow:none}.cq-fin .rg{width:100%;height:auto}
+@media (max-width:600px){.cq-long thead{position:absolute;clip-path:inset(50%)}.cq-long tbody tr{grid-template-columns:minmax(0,1fr)}.cq-face.cq-long tbody td{padding:6px 0 12px}.cq-face.cq-long tbody td:last-child{padding-bottom:20px}.cq-face.cq-long tbody td::before{content:attr(data-t);position:static;display:block;width:fit-content;max-width:100%;margin-bottom:7px;padding:3px 24px 5px 12px;font-weight:700;font-size:16px;line-height:1.3;color:var(--papier);background:var(--cb);clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}.cq-face.cq-long tbody td.cq-fa-0::before{color:var(--encre);background:var(--ca)}}
+/* le titre des questions suit la largeur de sa colonne, comme dans les guides : plus de ligne d'un seul mot */
+@media (min-width:901px){.cq-faq .q-tete{container-type:inline-size}.cq .cq-faq .q-tete h2{font-size:min(clamp(28px,2.7vw,40px),9.5cqi)}}
 .cq-rappel{position:relative;display:grid;margin-top:14px;padding:30px 24px 20px;background:var(--papier);box-shadow:-7px 9px 0 ${OMBRE}}.cq-pale .cq-rappel,.cq-faq .cq-rappel{background:var(--b90)}.cq-rappel>p:first-child{position:absolute;left:18px;top:-16px;margin:0;padding:5px 22px 7px;background:var(--lum);font-size:16px;line-height:1.25;font-weight:700;color:var(--encre);rotate:-1.4deg}.cq .cq-rappel>.cq-ra-t{grid-area:1/1;position:absolute;visibility:hidden;margin:0;font:800 22px/1.18 var(--titre);letter-spacing:-.014em;color:var(--encre);text-wrap:balance}
 @media (max-width:1240px){.cq .cq-dit,.cq-prose .cq-dit-p{margin-inline:-48px}}
 @media (max-width:900px){
 .cq-jeu .cq-table{margin-top:calc(var(--gm)*.96*var(--gmk) + 18px);gap:10px}.cq .cq-jeu .cq-p{margin-top:24px}.cq-jeu .cq-fs>:first-child{margin-top:26px!important}.cq-jeu .cq-p label{padding:9px 12px 10px;gap:12px}.cq-jeu .cq-p label>span{font-size:17px}.cq .cq-p-r>p{padding-left:58px}
 .cq .cq-dit{top:calc(var(--bar) + 50px);margin:4px -8px 0;padding:40px 16px 13px;min-height:78px}.cq .cq-dit-e{left:8px;top:6px;translate:none;padding:3px 20px 5px;font-size:16px;rotate:-1deg}.cq .cq-dit-t{font-size:20.500px;line-height:1.16}.cq-prose .cq-dit-p{margin:14px -8px 0;padding:16px 16px 18px}.cq-prose .cq-dit-p p{font-size:17px;line-height:1.45}
 .cq .cq-jeu .cq-p :is(input,a){scroll-margin-block:calc(var(--bar) + 170px) 40px}
-.cq-face tbody th{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.cq-face tbody th .cq-nv{margin:0;--w:60px;--b:19px;height:18px}.cq-face tbody th .cq-nv>span{height:10px}.cq-face:not(.cq-f2) tbody th{display:block}
+.cq-face tbody th{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}.cq-face tbody th .cq-nv{margin:0;--w:60px;--b:19px;height:18px}.cq-face tbody th .cq-nv>span{height:10px}.cq-face:not(.cq-f2) tbody th{display:block}.cq-nomdit{display:none}
 .cq-so-p{grid-template-columns:minmax(0,1fr)}.cq-piles{width:min(100%,340px);justify-self:center}.cq-somme .cq-so-v{grid-column:1/-1}.cq .cq-so-v>.cq-so-b{margin-top:10px}
 .cq-prose ol.cq-essai{grid-template-columns:minmax(0,1fr);gap:26px}.cq-es-j{grid-auto-columns:46px;height:46px;margin-bottom:4px}.cq-prose .cq-essai h3{font-size:20px}
 .cq .cq-fin{width:min(100%,360px);margin:14px auto 6px}}
@@ -78,5 +90,5 @@ ${bouge(`
 .cq-prose .cq-res-v>*{animation:gu-place linear both;animation-timeline:view();animation-range:cover 40px cover 320px}.cq-prose .cq-res-v>span:first-child{--dr:0deg}.cq-prose .cq-res-v .affichette{--dx:46px;--dr:5deg}
 .cq-suites li{animation:cq-colle linear both;animation-timeline:view();animation-range:cover calc(10px + var(--k,0)*50px) cover calc(260px + var(--k,0)*50px)}.cq-suites li:nth-child(2){--k:1}.cq-suites li:nth-child(3){--k:2}@keyframes cq-colle{from{translate:0 70px;rotate:-3deg}}
 .cq-prose .bi-note{animation:gu-place linear both;animation-timeline:view();animation-range:cover 10px cover 220px;--dx:48px}`)}
-${bouge(`.cq-jeu .cq-p0 .cq-p-c,.cq-jeu .cq-p1 .cq-p-c{--dx:0px;--dy:100%;animation-range:cover 0px cover 70px}.cq-face:not(:has(.cq-nv)) tbody th::after{bottom:auto;top:-4px}.cq-es-j>span::before{animation-range:cover calc(40px + var(--i)*5px) cover calc(150px + var(--i)*9px)}.cq-duo>section{--dx:0px!important}.cq-prose .bi-note{--dx:0px;--dy:30px}.cq-cases{animation-name:cq-pose-b}@keyframes cq-pose-b{from{translate:0 44px;rotate:1.2deg}}`, ' and (max-width:900px)')}
+${bouge(`.cq-jeu .cq-p0 .cq-p-c,.cq-jeu .cq-p1 .cq-p-c{--dx:0px;--dy:100%;animation-range:cover 0px cover 70px}.cq-face:not(:has(.cq-nv)) tbody th::after{bottom:auto;top:-4px}.cq-es-j>span::before{animation-range:cover calc(40px + var(--i)*5px) cover calc(150px + var(--i)*9px)}.cq-duo>section{--dx:0px!important}.cq-ranges .cq-p{--dx:0px!important;--dy:30px}.cq-prose .bi-note{--dx:0px;--dy:30px}.cq-cases{animation-name:cq-pose-b}@keyframes cq-pose-b{from{translate:0 44px;rotate:1.2deg}}`, ' and (max-width:900px)')}
 `;

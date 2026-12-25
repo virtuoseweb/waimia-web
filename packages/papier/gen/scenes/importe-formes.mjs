@@ -1,20 +1,25 @@
 import { ht, som, cotes } from './billet-modele.mjs';
-import { COTES } from './guide-formes.mjs'; import { FORMES_15 } from './guide15-formes.mjs';
-const nu = (x) => x.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');
-const large = (v) => { const s = nu(v).trim(), m = /^([\d\s,.]*\d)(.*)$/.exec(s), mot = (x) => Math.max(0, ...x.trim().split(/\s+/).map((y) => y.length)); return m ? m[1].length + (m[2].trim() ? .4 + .5 * mot(m[2]) : 0) : Math.max(mot(s), s.length / 2); };
+import { COTES } from './guide-formes.mjs'; import { FORMES_15 } from './guide15-formes.mjs'; import { bouge } from './guide-classeur.mjs';
+const nu = (x) => x.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, '\u00a0').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+// la largeur d'une valeur, comptée en chiffres : le nombre et son signe, puis l'unité et le mot d'avant à la moitié du corps. Un blanc insécable ne se coupe pas
+const mot = (x) => Math.max(0, ...x.trim().split(' ').map((y) => y.length)), large = (v, avant = '') => { const s = nu(v).trim(), m = /^([<>~≈]?[\d\s,.]*\d)(.*)$/.exec(s); return (avant ? .4 + .5 * avant.length : 0) + (m ? m[1].length + (m[2].trim() ? .4 + .5 * mot(m[2]) : 0) : Math.max(mot(s), s.length / 2)); };
+const valeur = (v) => { const m = /^(dès|jusqu.à|environ)(?: |&nbsp;)(?=\d)/i.exec(v); return [m ? m[1] : '', (m ? v.slice(m[0].length) : v).replace(/^(&lt;|&gt;|[~≈]) /, '$1&nbsp;')]; };
 export const FORMES_SITE = {
-  chiffres: (b) => { const n = b.liste.length; return FORMES_15.chiffres(b).replace('class="bi-large ', 'class="bi-large gu-tient ').replace(`style="--n:${n}"`, `style="--n:${n > 6 ? 4 : n > 4 ? 3 : n};--c:${Math.max(...b.liste.map(([v]) => large(v))).toFixed(1)}"`); },
+  chiffres: (b) => { const n = b.liste.length, V = b.liste.map(([v]) => valeur(v)); let i = 0; return FORMES_15.chiffres({ ...b, liste: b.liste.map(([, x], k) => [V[k][1], x]) }).replace('class="bi-large ', 'class="bi-large gu-tient ').replace(`style="--n:${n}"`, `style="--n:${n > 6 ? 4 : n > 4 ? 3 : n};--c:${Math.max(...V.map(([a, v]) => large(v, a))).toFixed(1)}"`).replace(/<dt>/g, (m) => { const [a] = V[i++]; return a ? `${m}<span>${a}</span> ` : m; }); },
   film: (b) => `<figure class="bi-large gu-film" data-visuel><video src="${b.source}" poster="${b.img}"${b.l && b.h ? ` width="${b.l}" height="${b.h}"` : ''} aria-label="${b.alt}" controls muted playsinline preload="none"></video>${b.legende ? `<figcaption>${b.legende}</figcaption>` : ''}</figure>`,
+  encadre: (b) => `<aside class="bi-large gu-enc${b.fort ? ' gu-enc-f' : ''}${b.l.length ? '' : ' gu-enc-1'}"><p class="gu-enc-t">${b.t}</p>${b.l.length ? `<div>${b.l.map((y) => (Array.isArray(y) ? `<ul class="puces">${y.map((z) => `<li><p>${z}</p></li>`).join('')}</ul>` : `<p>${y}</p>`)).join('')}</div>` : ''}</aside>`,
   volets: (b) => `<div class="bi-large gu-chemises gu-volets" style="--n:${b.liste.length}" data-visuel>${b.liste.map((x) => `<section class="gu-ch"><h3>${x.t}</h3><div class="gu-vo">${x.sous ? `<p><b>${x.sous}</b></p>` : ''}<ul class="puces">${x.l.map((y) => `<li><p>${y}</p></li>`).join('')}</ul></div></section>`).join('')}</div>`,
 };
 export const COTES_SITE = {
   chiffres: (b) => { const n = b.liste.length; return n > 4 ? cotes(34 + 180 * Math.ceil(n / 2), 34, 0, 34 + 226 * Math.ceil(n / (n > 6 ? 4 : 3)), 34, 0) : COTES.chiffres(b); },
   film: (b) => { const l = b.legende || ''; return cotes(34 + 199 + 14 + ht(l, 17, 350, 24.6), 34, 14 + ht(l, 17, 350, 24.6), 34 + 562 + 14 + ht(l, 18, 720, 26), 34, 14 + ht(l, 18, 720, 26)); },
+  encadre: (b) => { const P = (c, w, i) => som(b.l.flat(), (y) => ht(y, c, w, i) + 12); return { h: 94 + ht(b.t, 20, 306, 25, 800) + P(17, 306, 25.2), H: 94 + Math.max(ht(b.t, 21, 296, 26, 800), P(18, 590, 27)) }; },
   volets: (b) => COTES.chemises({ liste: b.liste.map((x) => ({ t: x.t, l: [x.sous, ...x.l].filter(Boolean) })) }),
 };
 const CSS = {
   chiffres: '.gu-tient{row-gap:16px}.gu-tient>div{grid-template-columns:minmax(0,1fr)}.gu-tient dt{container-type:inline-size}.gu-tient dt>*{--fb:min(clamp(52px,5.4vw,80px),calc(100cqi/var(--c)/.6))}.gu-tient dt b{font-size:var(--fb)}.gu-tient dt span{font-size:clamp(15px,calc(var(--fb)*.5),24px)}@media (max-width:900px){.gu-tient{row-gap:12px}.gu-tient dt>*{--fb:min(52px,calc(100cqi/var(--c)/.6))}}',
   film: '.gu-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--nuit);box-shadow:-9px 11px 0 var(--b90)}.gu-film figcaption{margin-top:14px;max-width:40em;font-size:18px;line-height:1.45;color:var(--encre)}@media (max-width:900px){.gu-film figcaption{font-size:17px}}',
+  encadre: `.page{--enc:var(--pale)}.gu-p{--enc:var(--papier)}.gu-enc{display:flex;flex-wrap:wrap;gap:12px 40px;align-items:flex-start;padding:24px 30px 28px;background:var(--enc);border-top:8px solid var(--champ);box-shadow:-9px 11px 0 color-mix(in srgb,var(--nuit) 24%,transparent)}.gu-enc-f{background:var(--lum)}.gu-enc>div{flex:2 1 420px;min-width:0;display:grid;gap:12px}.gu .gu-enc p{max-width:38em;font-size:18px;line-height:1.5;color:var(--encre)}.gu .gu-enc .gu-enc-t{flex:1 1 240px;min-width:0;font:800 21px/1.24 var(--titre);letter-spacing:-.012em;text-wrap:balance}.gu .gu-enc-1 .gu-enc-t{max-width:none;font-size:24px;line-height:1.3;text-wrap:pretty}@media (max-width:900px){.gu-enc{gap:10px;padding:18px 18px 22px}.gu .gu-enc p{font-size:17px;line-height:1.48}.gu .gu-enc .gu-enc-t{font-size:20px}}${bouge('.gu-enc{--dy:34px;--dr:.8deg;animation:gu-place linear both;animation-timeline:view();animation-range:cover 10px cover 220px}')}`,
   volets: '.gu-prose .gu-vo{display:grid;gap:14px;align-content:start;background:var(--of);padding:20px 24px 28px}.gu-prose .gu-vo ul{background:none;padding:0}.gu-prose .gu-vo p{font-size:17.5px;line-height:1.42;color:var(--encre)}',
 };
 export const cssSite = (sections) => Object.keys(CSS).filter((k) => sections.some((s) => s.corps?.some((b) => b?.forme === k))).map((k) => CSS[k]).join('');

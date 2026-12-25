@@ -4,13 +4,13 @@
  *
  * Aucune police n'est demandée au système. Vercel n'en fournit pas : un <text> y sort vide, sans
  * erreur (constaté en production le 23/12/2026, l'image n'avait plus qu'un fond et un trait).
- * Chaque lettre est donc tracée en contour avec fontkit, depuis les polices du site déjà
- * embarquées dans la fonction pour les rapports PDF : rien à lire sur le disque à l'exécution.
+ * Chaque lettre est donc tracée en contour avec fontkit, depuis la police du site, embarquée
+ * dans la fonction : rien à lire sur le disque à l'exécution.
  * Conséquence utile : le SVG ne contient que des nombres, aucun texte de l'adresse n'y entre.
  */
 import fontkit, { type Font } from '@pdf-lib/fontkit';
 import { Resvg } from '@resvg/resvg-js';
-import { PDF_FONTS } from './pdf/assets.generated';
+import { OG_FONTS } from './og-fonts.generated';
 import { SITE } from '../site.config';
 
 export const OG_WIDTH = 1200;
@@ -18,31 +18,47 @@ export const OG_HEIGHT = 630;
 export const OG_TITLE_MAX = 140;
 export const OG_KICKER_MAX = 60;
 
-// Valeurs de packages/ds-tokens/tokens.css (un PNG ne lit pas les variables CSS).
-const PAPER = SITE.themeColor;
-const INK = '#0C0B09';
-const MUTED = '#67615D';
-const ACCENT = '#C94F2E';
-const ACCENT_TEXT = '#A83D20';
+// Les couleurs du nouveau design (packages/papier/kit-v15), un PNG ne lit pas les variables CSS.
+const CIEL = '#18368D';
+const LOIN = '#11276F';
+const BATI = '#0B194F';
+const SOL = '#06103B';
+const VITRE = '#21449D';
+const LUMIERE = '#FFE7A3';
+const PAPIER = '#FDFDFB';
+const ANIS = '#D2EE4A';
+const PALE = '#CFDFF1';
 
 const MARGIN = 80;
 const BOX_WIDTH = OG_WIDTH - 2 * MARGIN;
-const TITLE_TOP = 146;
-const TITLE_HEIGHT = 330;
-const TITLE_MAX_SIZE = 124;
-const TITLE_LEADING = 1.04;
-const TITLE_TRACKING = -0.015;
+const TITLE_TOP = 140;
+const TITLE_HEIGHT = 292;
+const TITLE_MAX_SIZE = 112;
+const TITLE_LEADING = 1.03;
+const TITLE_TRACKING = -0.022;
 const MAX_LINES = 4;
-const RULE_Y = 520;
-const FOOTER_Y = 584;
+const FOOTER_Y = 602;
 
-type FontKey = keyof typeof PDF_FONTS;
+/** La ville du soir, sous le titre : une seule fenêtre reste allumée, avec quelqu'un derrière. */
+function ville(): string {
+  // [gauche, haut, largeur, couleur]
+  const loin = [[0, 508, 130], [170, 486, 96], [330, 512, 150], [520, 494, 84], [650, 506, 170], [860, 482, 92], [1000, 504, 200]];
+  const pres = [[0, 532, 96], [118, 516, 118], [262, 536, 132], [420, 520, 104], [548, 538, 150], [724, 514, 112], [862, 526, 116], [992, 474, 142], [1134, 520, 66]];
+  const corps = (l: number[][], c: string) => l.map(([x, y, w]) => `<rect x="${x}" y="${y}" width="${w}" height="${560 - y}" fill="${c}"/>`).join('');
+  const toits = `<path d="M170 486L218 462L266 486ZM860 482L906 456L952 482Z" fill="${LOIN}"/><path d="M118 516L177 488L236 516ZM420 520H524L510 502H434Z" fill="${BATI}"/>`;
+  const vitres = [[24, 544], [56, 544], [290, 548], [338, 548], [572, 550], [612, 550], [652, 550], [748, 528], [886, 540], [926, 540], [1012, 490], [1156, 536]].map(([x, y]) => `<rect x="${x}" y="${y}" width="14" height="12" fill="${VITRE}"/>`).join('');
+  // la fenêtre allumée : la tête, l'épaule, l'écran
+  const allumee = `<rect x="1046" y="490" width="70" height="48" fill="${LUMIERE}"/><path d="M1060 538V526Q1060 515 1071 515Q1082 515 1082 526V538ZM1071 497A8 8 0 1 0 1071 513A8 8 0 1 0 1071 497ZM1088 538V533H1092V519H1108V533H1112V538Z" fill="${BATI}"/>`;
+  return `${corps(loin, LOIN)}${toits}${corps(pres, BATI)}${vitres}${allumee}<rect y="554" width="${OG_WIDTH}" height="${OG_HEIGHT - 554}" fill="${SOL}"/>`;
+}
+
+type FontKey = keyof typeof OG_FONTS;
 
 const fonts = new Map<FontKey, Font>();
 function font(key: FontKey): Font {
   let loaded = fonts.get(key);
   if (!loaded) {
-    loaded = fontkit.create(Buffer.from(PDF_FONTS[key], 'base64'));
+    loaded = fontkit.create(Buffer.from(OG_FONTS[key], 'base64'));
     fonts.set(key, loaded);
   }
   return loaded;
@@ -102,8 +118,8 @@ function outline(text: string, { key, x, y, size, fill, tracking = 0 }: TextStyl
 
 /** Coupe les mots en `count` lignes de longueurs proches (somme des carrés des largeurs minimale). */
 function balance(words: string[], count: number): string[] {
-  const widths = words.map((word) => widthOf(word, 'serif', TITLE_TRACKING));
-  const space = widthOf(' ', 'serif') + 2 * TITLE_TRACKING;
+  const widths = words.map((word) => widthOf(word, 'titre', TITLE_TRACKING));
+  const space = widthOf(' ', 'titre') + 2 * TITLE_TRACKING;
   const cost = (from: number, to: number): number =>
     (widths.slice(from, to).reduce((sum, width) => sum + width, 0) + space * (to - from - 1)) ** 2;
 
@@ -134,7 +150,7 @@ function fitTitle(title: string): { lines: string[]; size: number } {
   let best = { lines: [] as string[], size: 0 };
   for (let count = 1; count <= Math.min(MAX_LINES, words.length); count++) {
     const lines = balance(words, count);
-    const widest = Math.max(...lines.map((line) => widthOf(line, 'serif', TITLE_TRACKING)));
+    const widest = Math.max(...lines.map((line) => widthOf(line, 'titre', TITLE_TRACKING)));
     const size = Math.min(TITLE_MAX_SIZE, BOX_WIDTH / widest, TITLE_HEIGHT / (count * TITLE_LEADING));
     if (size > best.size + 1) best = { lines, size };
   }
@@ -146,51 +162,24 @@ export interface OgImageInput {
   kicker?: string | null;
 }
 
-/** SVG de l'image : fonds, filets et contours de lettres, aucun <text>. */
+/** SVG de l'image : aplats et contours de lettres, aucun <text>. */
 export function ogImageSvg({ title, kicker }: OgImageInput): string {
-  const { lines, size } = fitTitle(clean(title, OG_TITLE_MAX, 'serif') || SITE.name);
-  const kickerText = clean(kicker, OG_KICKER_MAX, 'sansMedium') || 'Intelligence artificielle';
+  const { lines, size } = fitTitle(clean(title, OG_TITLE_MAX, 'titre') || SITE.name);
+  const kickerText = clean(kicker, OG_KICKER_MAX, 'texte') || 'Agence IA pour PME';
   const leading = size * TITLE_LEADING;
-  // Bloc centré dans son cadre ; 0,72 = hauteur des capitales d'Instrument Serif.
-  const top = TITLE_TOP + (TITLE_HEIGHT - (leading * (lines.length - 1) + size * 0.72)) / 2 + size * 0.72;
-  const titleMarkup = lines.map((line, i) =>
-    outline(line, { key: 'serif', x: MARGIN, y: top + i * leading, size, fill: INK, tracking: TITLE_TRACKING }),
-  );
-
-  // Signature du menu (Header.astro, `.wm`) : i italique et point terracotta. Actif de marque, comme un logo.
-  const brand = { y: FOOTER_Y, size: 50, tracking: -0.018 };
-  let x = MARGIN;
-  const signature = (
-    [
-      ['Waim', 'serif', INK],
-      ['i', 'serifItalic', ACCENT_TEXT],
-      ['a', 'serif', INK],
-      ['.', 'serif', ACCENT_TEXT],
-    ] as const
-  ).map(([text, key, fill]) => {
-    const markup = outline(text, { key, x, fill, ...brand });
-    x += (widthOf(text, key, brand.tracking) + brand.tracking) * brand.size;
-    return markup;
-  });
-
+  // Bloc centré dans son cadre ; 0,71 = hauteur des capitales de Schibsted Grotesk.
+  const top = TITLE_TOP + (TITLE_HEIGHT - (leading * (lines.length - 1) + size * 0.71)) / 2 + size * 0.71;
   const address = new URL(SITE.url).host;
-  const addressSize = 28;
+  const addressSize = 27;
 
   return [
     `<svg xmlns="http://www.w3.org/2000/svg" width="${OG_WIDTH}" height="${OG_HEIGHT}" viewBox="0 0 ${OG_WIDTH} ${OG_HEIGHT}">`,
-    `<rect width="${OG_WIDTH}" height="${OG_HEIGHT}" fill="${PAPER}"/>`,
-    outline(kickerText, { key: 'sansMedium', x: MARGIN, y: 104, size: 32, fill: ACCENT_TEXT }),
-    ...titleMarkup,
-    `<rect x="${MARGIN}" y="${RULE_Y}" width="${BOX_WIDTH}" height="2" fill="${INK}" fill-opacity="0.18"/>`,
-    `<rect x="${MARGIN}" y="${RULE_Y - 1}" width="120" height="4" fill="${ACCENT}"/>`,
-    ...signature,
-    outline(address, {
-      key: 'sansMedium',
-      x: OG_WIDTH - MARGIN - widthOf(address, 'sansMedium') * addressSize,
-      y: FOOTER_Y,
-      size: addressSize,
-      fill: MUTED,
-    }),
+    `<rect width="${OG_WIDTH}" height="${OG_HEIGHT}" fill="${CIEL}"/>`,
+    ville(),
+    outline(kickerText, { key: 'texte', x: MARGIN, y: 102, size: Math.min(32, BOX_WIDTH / widthOf(kickerText, 'texte')), fill: ANIS }),
+    ...lines.map((line, i) => outline(line, { key: 'titre', x: MARGIN, y: top + i * leading, size, fill: PAPIER, tracking: TITLE_TRACKING })),
+    outline(SITE.name, { key: 'titre', x: MARGIN, y: FOOTER_Y, size: 40, fill: PAPIER, tracking: -0.02 }),
+    outline(address, { key: 'texte', x: OG_WIDTH - MARGIN - widthOf(address, 'texte') * addressSize, y: FOOTER_Y, size: addressSize, fill: PALE }),
     '</svg>',
   ].join('');
 }

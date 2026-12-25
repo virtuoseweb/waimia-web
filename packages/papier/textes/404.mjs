@@ -1,23 +1,26 @@
+// 404.mjs : la page que Vercel sert à une adresse inconnue. Les comptes et la recherche suivent les contenus du site.
 import cat from '../donnees/catalogue.mjs';
+import { duSite } from '../donnees/code.mjs';
 import plan from './plan-du-site.mjs';
+const { AUDIT_DURATION_MIN: MIN, SITE } = await duSite();
 
 const n = (...g) => cat.filter((c) => !c.noindex && g.includes(c.genre)).length;
 const ARTICLES = n('article'), GUIDES = n('guides'), OUTILS = n('outils', 'diagnostics'), COMPARATIFS = n('comparatifs'), TOUT = ARTICLES + GUIDES + OUTILS + COMPARATIFS + n('actualite');
 const PLAN = plan.sections[0].filtre.repos;
 
 export default {
-  page: { modele: '404', route: '/404', requete: '', title: "404 · Cette page n'existe pas (encore) · Waimia" },
-
+  page: { modele: '404', route: '/404', requete: '', title: "404 · Cette page n'existe pas (encore) · Waimia",
+    description: 'Page introuvable. Voici quelques pistes pour retrouver ce que vous cherchiez.' },
 
   sections: [
     { id: 'message', fond: 'rue', 
       surtitre: 'Erreur 404, page introuvable',
       h1: "Cette page n'existe pas (encore).",
-      reponse: "Cette adresse ne mène à aucune page de waimia.com. Elle contient une faute de frappe, ou la page a été retirée ou déplacée. Vous pouvez revenir à l'accueil, ouvrir la liste des services ou chercher dans les ressources. Si un lien de notre site vous a conduit ici, dites-le-nous : [contact@virtuoseweb.fr](mailto:contact@virtuoseweb.fr).",
+      reponse: `Cette adresse ne mène à aucune page de waimia.com. Elle contient une faute de frappe, ou la page a été retirée ou déplacée. Vous pouvez revenir à l'accueil, ouvrir la liste des services ou chercher dans les ressources. Si un lien de notre site vous a conduit ici, dites-le-nous : [${SITE.email}](mailto:${SITE.email}).`,
       chemins: [
         { pour: 'Pour explorer', lien: ["Revenir à l'accueil", '/'] },
         { pour: 'Pour chercher un service', lien: ['Voir les offres', '/services'] },
-        { pour: "Pour parler à quelqu'un", lien: ["Réserver l'audit gratuit", 'AUDIT'], mention: '45 minutes en visio, avec Simon.' }],
+        { pour: "Pour parler à quelqu'un", lien: ["Réserver l'audit gratuit", 'AUDIT'], mention: `${MIN} minutes en visio, avec Simon.` }],
       legende: "Le chat n'a rien vu." },
 
     { id: 'chercher', fond: 'papier', 

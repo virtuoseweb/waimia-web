@@ -1,97 +1,38 @@
 ---
+// Route · /implantations/<ville> · une page par ville, dans le nouveau design.
+// Le contenu reste dans src/content/implantations. @waimia/papier en tire la page.
 export const prerender = true;
 
-// Page SSG · /implantations/[slug] · rendu 100 % composable (registry) ·
-// mirror de ressources/diagnostics/[...slug].astro. MDX sans `sections:` = erreur de build (anti-orphelin).
-// Profondeur 2 niveaux (implantations/) → imports en `../../`.
-
-import { getCollection } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
-import MastheadBar from '../../components/sections/MastheadBar.astro';
-import { AREA_SERVED, buildArticle, buildCityService, buildLocalBusiness } from '../../lib/seo/schema-builder';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Papier from '../../layouts/Papier.astro';
+import { articleDe, pagePapier } from '../../lib/papier';
 import { HQ_CITY_SLUG } from '../../lib/seo/page-schema';
+import { AREA_SERVED, buildCityService, buildLocalBusiness } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
   const entries = await getCollection('implantations');
-  return entries.map((entry) => ({
-    params: { slug: entry.id },
-    props: { entry },
-  }));
+  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 
-const { entry } = Astro.props;
-const data = entry.data;
+type Props = { entry: CollectionEntry<'implantations'> };
+const { entry } = Astro.props as Props;
+const d = entry.data;
+const url = `${SITE.url}/implantations/${entry.id}`;
 
-const lang = Astro.url.pathname.startsWith('/en/') ? 'en' : 'fr';
-const title = lang === 'en' ? data.title_en : data.title_fr;
-// Titre SEO distinct du H1 quand `seoTitle_*` est renseigné (sinon titre de la page).
-const seoTitle = (lang === 'en' ? data.seoTitle_en : data.seoTitle_fr) ?? title;
-const description = lang === 'en' ? data.description_en : data.description_fr;
+// Le siège porte son adresse. Ailleurs, aucun bureau : le service est rendu par Waimia, avec la ville pour zone.
+const enSlug = (v: string) => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-');
+const ville = AREA_SERVED.find((a) => a['@type'] === 'City' && enSlug(String(a.name)) === entry.id);
+const localLd = entry.id === HQ_CITY_SLUG
+  ? [buildLocalBusiness()]
+  : ville ? [buildCityService({ city: String(ville.name), url, description: d.description_fr })] : [];
 
-if (!Array.isArray(data.sections) || data.sections.length === 0) {
-  throw new Error(`implantations/${entry.id} : frontmatter \`sections:\` requis (page composable, anti-orphelin)`);
-}
-
-// Sources déclarées au frontmatter : rendues en section `editorial-prose` (type catalogué),
-// juste avant `footer-cta-band`. Garde anti-doublon : une section qui porte déjà un
-// `<h2>Sources…` (liste écrite à la main) reste telle quelle.
-const escHtml = (v: string) =>
-  v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const sourcesList = (data.sources ?? [])
-  .map((s) => `<li><a href="${escHtml(s.url)}" rel="noopener" target="_blank">${escHtml(s.name)}</a></li>`)
-  .join('');
-const hasManualSources = data.sections!.some((s) =>
-  [(s as { html_fr?: unknown }).html_fr, (s as { html_en?: unknown }).html_en].some(
-    (h) => typeof h === 'string' && /<h2[^>]*>\s*Sources/i.test(h),
-  ),
-);
-const sectionsWithSources: typeof data.sections = (() => {
-  const base = data.sections!;
-  if (sourcesList === '' || hasManualSources) return base;
-  const html = `<h2 id="sources">Sources</h2><ul>${sourcesList}</ul>`;
-  const at = base.findIndex((s) => s.type === 'footer-cta-band');
-  // Fond opposé à la section qui précède le bloc : jamais deux bandes de même fond accolées.
-  const prev = base[(at === -1 ? base.length : at) - 1] as { background?: string } | undefined;
-  const background = (prev?.background ?? 'paper') === 'paper' ? 'paper-2' : 'paper';
-  const block = { type: 'editorial-prose', background, html_fr: html, html_en: html } as (typeof base)[number];
-  return at === -1 ? [...base, block] : [...base.slice(0, at), block, ...base.slice(at)];
-})();
-
-// JSON-LD métier · Article (GEO/AIO) + FAQPage depuis faq_fr/faq_en. BreadcrumbList émis par <MastheadBar>.
-const canonicalUrl = `${SITE.url}/implantations/${entry.id}`;
-const articleLd = buildArticle({
-  headline: title,
-  description,
-  datePublished: new Date(data.publishedAt).toISOString().slice(0, 10),
-  dateModified: data.updatedAt ? new Date(data.updatedAt).toISOString().slice(0, 10) : undefined,
-  mainEntityOfPage: canonicalUrl,
-});
-// FAQPage JSON-LD émis une seule fois par la section catalogue `faq-accordion`
-// (source canonique, cf docs/audits #56). La page ne le duplique plus ici.
-// Entité locale. Ville du siège : ProfessionalService avec son adresse postale (fiche Google
-// réelle). Autres villes desservies : aucun bureau, donc aucune adresse ; Service fourni par
-// l'Organization (`provider`) avec `areaServed` = la ville et la description de la page.
-const slugify = (v: string) => v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-');
-const servedCity = AREA_SERVED.find((a) => a['@type'] === 'City' && slugify(String(a.name)) === entry.id);
-const localLd =
-  entry.id === HQ_CITY_SLUG
-    ? buildLocalBusiness()
-    : servedCity
-      ? buildCityService({ city: String(servedCity.name), url: canonicalUrl, description })
-      : null;
-const pageLd = [articleLd, ...(localLd ? [localLd] : [])];
+const { page, jsonLd } = await pagePapier('implantations', entry.id);
 ---
-
-<Base title={seoTitle} description={description} jsonLd={pageLd} noindex={data.seo?.noindex}>
-  <MastheadBar
-    lang={lang}
-    items={[
-      { label: lang === 'fr' ? 'Accueil' : 'Home', href: lang === 'fr' ? '/' : '/en' },
-      { label: lang === 'fr' ? 'Implantations' : 'Locations', href: lang === 'fr' ? '/implantations' : '/en/implantations' },
-      { label: title.split(' · ')[0] },
-    ]}
-  />
-  <SectionsRenderer sections={sectionsWithSources!} lang={lang} />
-</Base>
+<Papier
+  title={d.seoTitle_fr ?? d.title_fr}
+  description={d.description_fr}
+  jsonLd={[articleDe(d, url), ...localLd, ...jsonLd]}
+  noindex={d.seo?.noindex}
+  page={page}
+/>

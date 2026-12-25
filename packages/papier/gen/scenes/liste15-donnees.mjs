@@ -44,4 +44,4 @@ export function saison(m) {
 
 export const valeurs = (entrees, c) => { const n = new Map(); for (const e of entrees) { const v = c.de(e); if (v !== null && v !== undefined && v !== '') n.set(v, (n.get(v) || 0) + 1); } const l = [...n]; return (c.forme === 'ligne' ? l.sort((a, b) => a[0] - b[0]) : l.sort((a, b) => b[1] - a[1])).map(([v, k]) => ({ v, n: k })); };
 export const pluriel = (n, mots) => `${n}&nbsp;${mots[n > 1 ? 1 : 0]}`;
-export const resume = (t, max = 190) => { const p = t.match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [t]; let r = p[0]; for (const x of p.slice(1)) { if ((r + x).replace(/&nbsp;/g, ' ').length > max) break; r += x; } return r.trim(); };
+export const resume = (t, max = 190) => { const p = t.trim().split(/(?<=[.!?])\s+/); let r = p[0]; for (const x of p.slice(1)) { if (`${r} ${x}`.replace(/&nbsp;/g, ' ').length > max) break; r += ` ${x}`; } return r; }; // un point suivi d'un chiffre (« GPT-6.3 ») ne finit pas la phrase

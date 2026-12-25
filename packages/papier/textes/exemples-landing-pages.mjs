@@ -1,10 +1,16 @@
+import { duSite, euros } from '../donnees/code.mjs';
+import { jour } from '../gen/scenes/bibliotheque.mjs';
+const { WEB_PRICING_EUR: { site: SITES, extra: OPTIONS, ads: CAMPAGNES } } = await duSite();
+const MAJ = '2026-12-25'; // à changer avec le texte
+
 const REPOND = { promesse: ['amploi', 'inbound-value'], bouton: ['izakaya-marrakech', 'balzeo'], preuve: [], conditions: ['createca'], ecran: ['amploi', 'inbound-value', 'createca', 'izakaya-marrakech', 'balzeo'] };
 const PAGES = ['amploi', 'inbound-value', 'createca', 'izakaya-marrakech', 'balzeo', 'brow-x'];
 const L = (n, f) => (f && n === 1 ? 'une' : ['aucune', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six'][n]); const M = (n, f) => L(n, f)[0].toUpperCase() + L(n, f).slice(1); const n = (r) => REPOND[r].length; const T = L(PAGES.length);
 
 export default {
-  page: { modele: 'exemples-landing-pages', route: '/ressources/exemples-landing-pages', requete: 'landing page exemple', title: 'Landing page exemple : 6 pages réelles analysées' },
-
+  page: { modele: 'exemples-landing-pages', route: '/ressources/exemples-landing-pages', requete: 'landing page exemple', title: 'Landing page exemple\u00a0: 6 pages réelles analysées',
+    description: "Un exemple de landing page par client\u00a0: six pages réelles, captures du 7 décembre 2026, ce qu'elles font bien et ce qu'on testerait ensuite.",
+    publie: '2026-12-07', maj: MAJ },
 
   sections: [
     { id: 'heros', fond: 'sites, jour', 
@@ -12,7 +18,7 @@ export default {
       lede: "Vous cherchez une page à copier. Voici six pages d'accueil de nos clients : elles vous diront surtout ce qui manque à la vôtre.",
       reponse: `Un bon exemple de landing page promet un résultat dans son titre, propose une seule action, cite une preuve et annonce ses conditions. Des ${T} pages réelles que Waimia analyse ici, aucune ne fait tout cela au premier écran, les nôtres comprises : pas un client nommé, pas un prix.`,
       boutons: [["Recevoir la grille d'audit", '/ressources/outils/grille-audit-site-internet'], ['15 min avec Simon', 'APPEL']],
-      mention: 'Huit axes à cocher, 10 pages, un geste ou un outil gratuit pour chaque point. Par e-mail.',
+      mention: 'Huit points à contrôler, 15 pages, un geste ou un outil gratuit pour chacun. Par e-mail.',
       reperes: {
         annonce: 'Où regarder, selon ce qui vous occupe :',
         l: [
@@ -97,18 +103,18 @@ export default {
       cas: [
         { h3: 'Vous payez des clics', p: "Reprenez dans le titre les mots de l'annonce. La [landing page Google Ads](/services/landing-page-google-ads) se construit campagne par campagne." },
         { h3: 'Tout le site a vieilli', p: "Si le problème tient à quelques pages, corrigez-les. Sinon, lisez comment mener une [refonte de site internet](/ressources/guides/refonte-site-internet) sans perdre vos visites de Google." },
-        { h3: "Vous partez d'une page blanche", p: "Écrivez ce qu'elle doit obtenir avant de demander un devis : notre [cahier des charges de site internet](/ressources/guides/cahier-des-charges-site-internet) tient en dix rubriques. Voyez aussi [ce que Google et un robot d'IA lisent](/demonstrations/site-web-intelligent) derrière la page d'Amploi." },
+        { h3: "Vous partez d'une page blanche", p: "Écrivez ce qu'elle doit obtenir avant de demander un devis : notre [cahier des charges de site internet](/ressources/guides/cahier-des-charges-site-internet) tient en dix rubriques." },
       ] },
 
     { id: 'prix', fond: 'papier', 
-      h2: 'Une page de plus sur votre site : 150 € HT, prix fixe',
+      h2: `Une page de plus sur votre site : ${euros(OPTIONS.page)} HT, prix fixe`,
       table: { legende: 'Nos prix pour une landing page', tetes: ['Ce que vous demandez', 'Le prix'], lignes: [
-        ['Une page ajoutée à votre site actuel', '150 € HT, prix fixe'],
-        ['Son formulaire relié à votre fichier clients (CRM)', '500 € HT en plus'],
-        ['Les pages et leurs tests, avec la gestion de vos campagnes', 'Dès 990 € HT par mois, budget publicitaire en plus'],
-        ["Pas encore de site : un site vitrine de cinq pages", "2 000 € HT, prix fixe"],
+        ['Une page ajoutée à votre site actuel', `${euros(OPTIONS.page)} HT, prix fixe`],
+        ['Son formulaire relié à votre fichier clients (CRM)', `${euros(OPTIONS.outil)} HT en plus`],
+        ['Les pages et leurs tests, avec la gestion de vos campagnes', `Dès ${euros(CAMPAGNES.essentiel)} HT par mois, budget publicitaire en plus`],
+        ["Pas encore de site : un site vitrine de cinq pages", `${euros(SITES.vitrine)} HT, prix fixe`],
       ] },
-      texte: "Les 150 € paient la page, publiée sur votre site et modifiable par votre équipe. Vous fournissez les textes et les photos ; le délai est écrit dans votre devis. Vous n'avez personne à y envoyer ? Gardez votre argent : sans visiteurs, une page de plus ne change rien. [Tout le détail](/services/landing-pages-tunnels)." },
+      texte: `Les ${euros(OPTIONS.page)} paient la page, publiée sur votre site et modifiable par votre équipe. Vous fournissez les textes et les photos ; le délai est écrit dans votre devis. Vous n'avez personne à y envoyer ? Gardez votre argent : sans visiteurs, une page de plus ne change rien. [Tout le détail](/services/landing-pages-tunnels).` },
 
     { id: 'questions', fond: 'clair', 
       h2: 'Vos questions sur les landing pages',
@@ -124,7 +130,7 @@ export default {
       h2: 'Et votre page, que vaut-elle ?',
       texte: "La grille va plus loin que le premier écran : vitesse, téléphone, référencement, mesure. Elle se termine par une décision, corriger le site ou le refaire.",
       boutons: [["Recevoir la grille d'audit", '/ressources/outils/grille-audit-site-internet'], ['15 min avec Simon', 'APPEL']],
-      mention: "La grille arrive par e-mail, en PDF de 10 pages. L'appel gratuit de 15 minutes porte sur votre page ; l'audit gratuit de 45 minutes, sur toute l'entreprise.",
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
+      mention: "La grille arrive par e-mail, en PDF de 15 pages. L'appel gratuit de 15 minutes porte sur votre page ; l'audit gratuit de 45 minutes, sur toute l'entreprise.",
+      maj: `Page mise à jour le ${jour(MAJ)} par [Simon Beros](/equipe/simon-beros).` },
   ],
 };

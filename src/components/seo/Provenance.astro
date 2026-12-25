@@ -5,8 +5,9 @@
 // confidentialité v1.1). Le même script compte les clics d'appel à l'action et la lecture dans Umami.
 //
 // Partagé par layouts/Base.astro et layouts/Papier.astro. Avec Base, ClientRouter garde la page en vie :
-// toute la visite est connue. Avec Papier, chaque page se charge en entier : on connaît la page précédente
-// et la campagne (utm_*), que les liens emportent ; plus la page d'arrivée ni le parcours.
+// toute la visite est connue. Avec Papier, chaque page se charge en entier : on connaît la page précédente,
+// et ce que les liens emportent, la campagne (utm_*) ou le site d'où l'on est venu (de=google.com, retiré de
+// l'adresse aussitôt lu) ; plus la page d'arrivée ni le parcours.
 ---
 <script is:inline>
       (() => {
@@ -16,7 +17,16 @@
           if (document.referrer) {
             const u = new URL(document.referrer);
             // Page chargée en entier depuis une autre page du site : la page d'arrivée n'est plus connue.
-            if (u.origin === location.origin) { state.entry = 'interne'; state.prev = u.pathname; state.landing = ''; }
+            if (u.origin === location.origin) {
+              state.entry = 'interne'; state.prev = u.pathname; state.landing = '';
+              // Le lien cliqué porte le site d'où vient la visite. Cru seulement depuis une page du site.
+              const ici = new URL(location.href), de = ici.searchParams.get('de') || '';
+              if (/^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(de) && de.length <= 80) {
+                state.entry = de;
+                ici.searchParams.delete('de');
+                history.replaceState(history.state, '', ici.href);
+              }
+            }
             else state.entry = u.hostname.replace(/^www\./, '');
           }
         } catch (_) { /* référent illisible : on garde « direct » */ }
@@ -33,12 +43,14 @@
         // dans l'adresse du lien, au moment du clic. Rien n'est écrit sur l'appareil.
         if (!document.querySelector('meta[name="astro-view-transitions-enabled"]')) {
           document.addEventListener('click', (e) => {
-            const a = state.utm_source && e.target instanceof Element ? e.target.closest('a[href]') : null;
+            const venu = /\./.test(state.entry) ? state.entry : '';
+            const a = (state.utm_source || venu) && e.target instanceof Element ? e.target.closest('a[href]') : null;
             if (!a) return;
             try {
               const u = new URL(a.href);
               if (u.origin !== location.origin || u.pathname === location.pathname || u.searchParams.has('utm_source')) return;
               ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => { if (state[k]) u.searchParams.set(k, state[k]); });
+              if (venu) u.searchParams.set('de', venu);
               a.href = u.href;
             } catch (_) { /* adresse illisible : le lien part tel quel */ }
           }, true);

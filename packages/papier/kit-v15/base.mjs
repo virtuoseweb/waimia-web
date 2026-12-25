@@ -22,6 +22,8 @@ const barreFixe = `.entete,.entete.sur-clair{position:sticky;top:0;height:56px;m
 const cssBase4 = `
 .page [id][tabindex="-1"]{outline:none;scroll-margin-top:72px}
 .page h1 .deux{position:absolute;clip-path:inset(50%)}
+/* un mot écrit dans un dessin qui bouge ou grandit : sans cette précision, Chrome garde la taille de son premier tracé et le mot sort de sa forme */
+:where(.page) svg text{text-rendering:geometricPrecision}
 .page,.page *{box-sizing:border-box}
 .page{--m0:clamp(20px,4.45vw,64px);--marge:max(var(--m0),calc((100vw - 1440px)/2 + 64px));--petit:17px;font-family:var(--texte);color:var(--encre);background:var(--papier);font-size:19px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
 .page :is(h1,h2,h3,p,ul,ol,figure,dl,dd,table){margin:0}.page a{color:inherit}

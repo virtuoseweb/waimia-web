@@ -1,0 +1,26 @@
+---
+// Route · /formations · toutes les formations, ce que l'équipe saura faire en sortant, et qui paie.
+// Texte : packages/papier/textes/index-formations.mjs. Dessin et scripts : packages/papier/gen/scenes/index-formations1*.mjs.
+// La liste suit le catalogue : une formation publiée dans src/content/formations y prend place seule. Durées et prix : src/data/pricing.ts.
+export const prerender = true;
+
+import Papier from '../../layouts/Papier.astro';
+import { listFormations } from '../../lib/formations';
+import { pageUnique } from '../../lib/papier';
+import { liensDe, questionsDe } from '../../lib/papier-montre';
+import { buildItemList, buildService } from '../../lib/seo/schema-builder';
+import { SITE } from '../../site.config';
+
+const { contenu, page, jsonLd } = await pageUnique('index-formations');
+const { title, description, route } = contenu.page;
+
+// La prestation, puis la liste des formations que la page montre, sous leur titre complet (page de synthèse attendue par Google pour une liste de cours).
+const nom = 'Formation IA et automatisation pour entreprises';
+const service = buildService({ name: nom, description, url: `${SITE.url}${route}`, serviceType: 'Formation IA et automatisation en entreprise' });
+const titres = new Map(listFormations().map(({ id, data }) => [`${route}/${id}`, data.title_fr.split(' · ')[0]]));
+const liste = buildItemList(
+  nom,
+  liensDe(page, /^\/formations\/./).map(({ name, url }) => ({ name: titres.get(url) ?? name, url: `${SITE.url}${url}` })),
+);
+---
+<Papier title={title} description={description} jsonLd={[service, liste, questionsDe(contenu), ...jsonLd]} page={page} />

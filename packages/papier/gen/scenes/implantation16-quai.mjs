@@ -14,7 +14,7 @@ export const nuit = (v, { s = .28, x = 26, libre = 0 } = {}) => `${plan('nl', su
 const lampadaire = `${p('cl', `M${LX - 34} 160L${LX - 192} 384H${LX + 192}L${LX + 34} 160Z`)}<path class="ig-lp" d="M${LX} 60V130M${LX - 34} 158L${LX - 20} 132H${LX + 20}L${LX + 34} 158Z"/>${p('la', `M${LX - 32} 158H${LX + 32}L${LX + 27} 165H${LX - 27}Z`)}${p('q1', 'M-900 372H2200V420H-900Z')}${p('q2', 'M-900 372H2200V378H-900Z')}<path class="ig-q3" d="M-900 390H2200"/><path class="ig-ql" d="M${LX - 188} 378H${LX + 188}L${LX + 214} 420H${LX - 214}Z"/>`;
 const vue = (v, gens, o) => `<div class="ip-q-vue" aria-hidden="true" style="${HEURE.soir}">${nuit(v, o)}<div class="ip-q-gare">${plan('nq', `${lampadaire}${gens}`, { ancre: 'd', w: 700 })}</div>${marquise()}</div>`;
 
-const etiquettes = (M, h, passe) => `<ul class="ip-bag">${M.liste.map((m) => `<li>${bagage(m.t)}<div class="ip-eti"><p class="ip-eti-t">${passe(m.t)}</p><${h}>${passe(m.tache)}</${h}><p>${passe(m.p)}</p><p>${passe(m.lien)}</p></div></li>`).join('')}</ul>`;
+const etiquettes = (M, h, passe) => `<ul class="ip-bag">${M.liste.map((m) => `<li>${bagage(m.objet || m.t)}<div class="ip-eti"><p class="ip-eti-t">${passe(m.t)}</p><${h}>${passe(m.tache)}</${h}><p>${passe(m.p)}</p><p>${passe(m.lien)}</p></div></li>`).join('')}</ul>`;
 
 export function quai(s, u, { v }) {
   const [mot, sens] = s.suite[0].split(/\s*:\s*/), C = s.clause, [quoi, ...reste] = s.suite[1].split(/(?<=\?)\s+/), nette = (t) => t[0].toUpperCase() + t.slice(1);

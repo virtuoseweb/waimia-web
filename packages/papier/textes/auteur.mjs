@@ -1,12 +1,19 @@
+import cat from '../donnees/catalogue.mjs';
+
+// Les articles du site, le plus récent d'abord. Leur date vient de leur page ; leur titre aussi, sauf ceux que nous raccourcissons plus bas.
+const enClair = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).replace(/^1 /, '1er ');
+const ARTICLES = cat.filter((c) => c.genre === 'article' && !c.noindex).sort((a, b) => b.publie.localeCompare(a.publie));
+const lien = (a, titre = a.titre) => `[${titre}](${a.url})`, article = (slug, titre) => ARTICLES.filter((a) => a.slug === slug).map((a) => [lien(a, titre), enClair(a.publie)]);
+const DERNIER = ARTICLES[0];
+
 export default {
   page: { modele: 'auteur', route: '/equipe/simon-beros', requete: 'simon beros', title: 'Simon Beros, ingénieur en systèmes IA · Waimia' },
-
 
   sections: [
     { id: 'heros', fond: 'rue, jour (clair)', img: '/images/simon/simon-beros.webp',
       fil: [['Accueil', '/'], ['Le studio', '/agence'], ['Simon Beros']],
       h1: 'Simon Beros, ingénieur en systèmes IA',
-      reponse: "Je suis Simon Beros, fondateur de Waimia. Je conçois et je construis des systèmes d'intelligence artificielle pour les TPE et PME : des automatisations, des agents IA, des applications métier, que je mets en production moi-même. Waimia est une agence IA basée à Bordeaux et active à distance partout en France.",
+      reponse: "Je suis Simon Beros, fondateur de [Waimia](/). Je conçois et je construis des systèmes d'intelligence artificielle pour les TPE et PME : des automatisations, des agents IA, des applications métier, que je mets en production moi-même. Waimia est une agence IA basée à Bordeaux et active à distance partout en France.",
       suite: "Vous venez sans doute d'un article que j'ai signé. Avant de me croire, lisez [ce que je vous déconseille de m'acheter](#contre).",
       boutons: [['15 min avec Simon', 'APPEL']],
       mention: 'Appel direct avec Simon, sans commercial. Gratuit, 15 minutes, pour une question précise.',
@@ -59,15 +66,15 @@ export default {
       h2: 'Mes articles, selon la question que vous vous posez',
       groupes: [
         { h3: 'Par où commencer ?', l: [
-          ['[IA pour PME : le guide complet](/blog/ia-pme-guide-complet-2026)', '16 mai 2026'],
-          ['[Agent IA ou automatisation : choisir étape par étape](/blog/agent-ia-vs-automatisation-classique-2026)', '11 juin 2026']] },
+          ...article('ia-pme-guide-complet-2026', 'IA pour PME : le guide complet'),
+          ...article('agent-ia-vs-automatisation-classique-2026', 'Agent IA ou automatisation : choisir étape par étape')] },
         { h3: 'Quel abonnement payer ?', l: [
-          ['[Claude Pro ou Team pour une équipe](/blog/claude-pro-vs-team)', '16 octobre 2026'],
-          ['[Microsoft 365 Copilot : prix, avis et limites](/blog/microsoft-365-copilot-avis-prix)', '7 décembre 2026']] },
+          ...article('claude-pro-vs-team', 'Claude Pro ou Team pour une équipe'),
+          ...article('microsoft-365-copilot-avis-prix', 'Microsoft 365 Copilot : prix, avis et limites')] },
         { h3: 'Ai-je le droit ?', l: [
-          ['[AI Act : vos obligations avec ChatGPT ou Claude](/blog/ai-act-pme-utilisatrice-ia)', '16 octobre 2026'],
-          ["[Transcrire une réunion avec l'IA : ce que l'employeur fait avant](/blog/transcription-reunions-ia-salaries)", '9 décembre 2026']] }],
-      suite: "Une autre question ? Cherchez dans [tous les articles](/blog)." },
+          ...article('ai-act-pme-utilisatrice-ia', 'AI Act : vos obligations avec ChatGPT ou Claude'),
+          ...article('transcription-reunions-ia-salaries', "Transcrire une réunion avec l'IA : ce que l'employeur fait avant")] }],
+      suite: `Une autre question ? Cherchez dans [tous les articles](/blog). Le dernier paru, le ${enClair(DERNIER.publie)} : ${lien(DERNIER)}.` },
 
     { id: 'questions', fond: 'papier', 
       h2: "Je décide avec vous ce que l'IA fera ou non",

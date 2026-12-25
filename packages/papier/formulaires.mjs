@@ -20,17 +20,21 @@ const entreprise = (dedans) => dedans.replace('name="entreprise"', 'name="compan
 
 const REGLES = [
   [/\bclass="pied-lettre"/, (a, d) => envoie(a, d, '/api/newsletter')],
-  [/\bclass="formulaire"/, (a, d, { slugDe, ressources, relance }) => {
-    const id = /\sid="([^"]+)"/.exec(a)?.[1] || '', slug = slugDe(id);
-    // le résultat d'un outil se calcule avec son outil : sans fichier à joindre, la page promettrait un document qui ne part pas
-    if (!ressources[slug]?.fichier) throw new Error(`formulaire « ${id} » : aucun fichier à envoyer pour « ${slug || 'aucune ressource'} »`);
+  [/\bclass="formulaire"/, (a, d, { slugDe, ressources, relance, joint }) => {
+    const id = /\sid="([^"]+)"/.exec(a)?.[1] || '', slug = slugDe(id), fichier = ressources[slug]?.fichier;
+    // le résultat d'un outil se calcule sur sa page, dont le script le joint à l'envoi. Sans fichier ni résultat, la page promettrait ce qui ne part pas
+    if (!fichier && !(ressources[slug] && joint)) throw new Error(`formulaire « ${id} » : aucun fichier à envoyer pour « ${slug || 'aucune ressource'} »`);
     const phrase = relance ? RELANCE : SANS_RELANCE, champs = entreprise(relance ? d : sansRelance(d)).replace(phrase, phrase + RESPONSABLE);
-    return envoie(`${a} data-envoi="ressource"`, `${champs}<p class="fo-dit" role="status" tabindex="-1"></p>`, '/api/lead-magnet', cache('slug', slug));
+    return envoie(`${a} data-envoi="ressource"${fichier ? '' : ' data-resultat'}`, `${champs}<p class="fo-dit" role="status" tabindex="-1"></p>`, '/api/lead-magnet', cache('slug', slug));
   }],
   // une page de campagne sans rien à choisir ne parle pas d'un choix ; son script laisse le navigateur juger l'adresse, qui accepterait « jean@gmail »
   [/\bclass="lt-fo"/, (a, d) => envoie(a, entreprise(d.includes('lt-fo-n0') ? d : d.replace(/<div class="lt-fo-ta">[\s\S]*?<\/div>/, '')).replace('type="email"', 'type="email" pattern="[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}"'), '/api/contact', cache('subject', 'audit') + cache('intent', 'audit'))],
+  // la page Contact : ses champs portent déjà les noms de la route, son script (gen/scenes/contact7-js.mjs) y met l'offre cliquée et appelle wmEnvoi
+  [/\bclass="ct-lettre"/, (a, d) => envoie(a, d, '/api/contact')],
   // une recherche ou un filtre dans la page : rien ne part
-  [/\brole="search"|\bclass="fi-f"/, (a, d) => `<form${a} data-form-local>${d}</form>`],
+  [/\brole="search"|\bclass="fi-f"|\sdata-l15="/, (a, d) => `<form${a} data-form-local>${d}</form>`],
+  // la lettre proposée sous une liste (blog, actualités) : son script (jsLettre, gen/scenes/bibliotheque.mjs) appelle wmEnvoi
+  [/\sid="f-lettre"/, (a, d) => envoie(a, `${d}<p class="fo-dit" role="status" tabindex="-1"></p>`, '/api/newsletter')],
 ];
 
 // L'envoi joué de la maquette, et ce qui le remplace. Le reste de son script ne change pas : ses états, son enveloppe, ses mots.
@@ -44,7 +48,8 @@ const SCENES = [
 // l'heure d'arrivée se note avec la page, pas quand le script d'envoi finit de charger : le serveur écarte un envoi parti en moins de deux secondes
 const ARRIVEE = "for(const c of document.querySelectorAll('[data-form-t]'))c.value=Date.now();";
 
-export function branche({ corps, script, ...page }, options) {
+export function branche({ corps, script, ...page }, choix) {
+  const options = { ...choix, joint: /'cv:collect'/.test(script) };
   const html = corps.replace(/<form\b([^>]*)>([\s\S]*?)<\/form>/g, (_, attributs, dedans) => {
     const regle = REGLES.find(([quoi]) => quoi.test(attributs));
     if (!regle) throw new Error(`formulaire sans destination : <form${attributs}>`);

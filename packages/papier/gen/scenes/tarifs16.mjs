@@ -76,5 +76,5 @@ const PIECES = { etapes, compris, facture, preuve, composer, abonnement, mainten
 export const propres = { ...Object.fromEntries(Object.entries(PIECES).flatMap(([k, f]) => [[k, dessin(f, [1200, 1000])], ...[2, 3, 4].map((i) => [`${k}-${i}`, vide])])), cloture: fin() };
 const ORDRE = ['heros', 'composer', 'compris', 'facture', 'etapes', 'preuve', 'abonnement', 'maintenance', 'autres', 'questions', 'audit'];
 export const finir = (S) => { for (const k of Object.keys(S)) if (/-\d$/.test(k)) delete S[k]; const reste = Object.keys(S).filter((k) => !ORDRE.includes(k)), L = [...ORDRE, ...reste].map((k) => [k, S[k]]); for (const [k, h] of L) { if (!h) throw new Error('section absente : ' + k); delete S[k]; } for (const [k, h] of L) S[k] = h; };
-const REGLE = { tache: 2000, agent: 2000, espace: 2000, outil: 4000, relier: 7000 };
+const REGLE = Object.fromEntries(C.choix.filter(({ id }) => ['tache', 'agent', 'espace', 'outil', 'relier'].includes(id)).map(({ id, prix }) => [id, PARIS(prix)]));
 export const css = leCss({ choix: C.choix.map((c) => c.id), regle: REGLE }), script = leScript;

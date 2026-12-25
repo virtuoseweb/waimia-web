@@ -1,78 +1,38 @@
 ---
+// Route · /formations/<slug> · une page par formation, dans le nouveau design ; la liste est dans index.astro.
+// Le contenu reste dans src/content/formations. @waimia/papier en tire la page.
+// Données structurées : Service et Course. Durée et prix viennent de TRAINING_FORMATS, que la page affiche.
 export const prerender = true;
 
-// Page SSG · /formations (hub) et /formations/[slug] · rendu 100 % composable (registry).
-// Route minimale : aucun markup propre, tout passe par <SectionsRenderer>.
-// Source : src/content/formations/*.json via src/lib/formations.ts (index.json = hub).
-// JSON-LD : Service + ItemList (les formations) sur le hub ; Service + Course (buildCourse)
-// sur chaque page de formation. Durée et prix des deux formats viennent de la source unique
-// (src/data/pricing.ts → TRAINING_FORMATS) et sont affichés sur la page ; Akigora est déclaré
-// comme organisme qui dispense la formation (provider), conformément à la mention affichée.
-
-import Base from '../../layouts/Base.astro';
-import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
-import MastheadBar from '../../components/sections/MastheadBar.astro';
-import { buildService, buildCourse, buildItemList } from '../../lib/seo/schema-builder';
+import Papier from '../../layouts/Papier.astro';
+import { listFormations } from '../../lib/formations';
+import { pagePapier } from '../../lib/papier';
+import { buildCourse, buildService } from '../../lib/seo/schema-builder';
 import { TRAINING_FORMATS } from '../../data/pricing';
 import { SITE } from '../../site.config';
-import { listFormations } from '../../lib/formations';
 
-export function getStaticPaths() {
-  return listFormations().map((entry) => ({
-    params: { slug: entry.id === 'index' ? undefined : entry.id },
-    props: { entry },
-  }));
-}
+export const getStaticPaths = () =>
+  listFormations().filter((entry) => entry.id !== 'index').map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 
 const { entry } = Astro.props;
-const data = entry.data;
-const isHub = entry.id === 'index';
-
-const lang = Astro.url.pathname.startsWith('/en/') ? 'en' : 'fr';
-const title = lang === 'en' ? data.title_en : data.title_fr;
-// Titre SEO distinct du H1 quand `seoTitle_*` est renseigné (sinon titre de la page).
-const seoTitle = (lang === 'en' ? data.seoTitle_en : data.seoTitle_fr) ?? title;
-const description = lang === 'en' ? data.description_en : data.description_fr;
-
-const pageUrl = `${SITE.url}/formations${isHub ? '' : `/${entry.id}`}`;
-const serviceLd = buildService({ name: title, description, url: pageUrl, serviceType: data.seo?.serviceType });
-// Modalités : balisées seulement si la page les affiche (« à distance ou sur site »).
-// Deux formats affichés (durée + prix) : une `CourseInstance` (courseWorkload) et une `Offer` chacun.
-const showsBothModes = /à distance ou sur site/i.test(JSON.stringify(data));
-const courseLd = isHub
-  ? null
-  : buildCourse({
-      name: title.split(' · ')[0],
-      description,
-      url: pageUrl,
-      ...(showsBothModes ? { modes: ['online', 'onsite'] as const } : {}),
-      formats: TRAINING_FORMATS,
-      // Mention affichée sur les pages : « Formations dispensées via Akigora, organisme certifié Qualiopi ».
-      deliveredBy: { name: 'Akigora', description: 'Organisme certifié Qualiopi' },
-    });
-// Hub : liste des pages de formation (page de synthèse attendue par Google pour une liste de cours).
-const listLd = isHub
-  ? buildItemList(
-      title.split(' · ')[0],
-      listFormations()
-        .filter((f) => f.id !== 'index')
-        .map((f) => ({
-          name: (lang === 'en' ? f.data.title_en : f.data.title_fr).split(' · ')[0],
-          url: `${SITE.url}/formations/${f.id}`,
-        })),
-    )
-  : null;
-const pageLd = courseLd ? [serviceLd, courseLd] : listLd ? [serviceLd, listLd] : [serviceLd];
-const hubLabel = lang === 'fr' ? 'Formations' : 'Training';
+const d = entry.data;
+const url = `${SITE.url}/formations/${entry.id}`;
+const serviceLd = buildService({ name: d.title_fr, description: d.description_fr, url, serviceType: d.seo?.serviceType });
+const courseLd = buildCourse({
+  name: d.title_fr.split(' · ')[0],
+  description: d.description_fr,
+  url,
+  // « à distance ou sur site » : balisé seulement quand la page le dit
+  ...(/à distance ou sur site/i.test(JSON.stringify(d)) ? { modes: ['online', 'onsite'] as const } : {}),
+  formats: TRAINING_FORMATS,
+  deliveredBy: { name: 'Akigora', description: 'Organisme certifié Qualiopi' },
+});
+const { page, jsonLd } = await pagePapier('formations', entry.id);
 ---
-
-<Base title={seoTitle} description={description} jsonLd={pageLd} noindex={data.seo?.noindex}>
-  <MastheadBar
-    lang={lang}
-    items={[
-      { label: lang === 'fr' ? 'Accueil' : 'Home', href: lang === 'fr' ? '/' : '/en' },
-      ...(isHub ? [{ label: hubLabel }] : [{ label: hubLabel, href: '/formations' }, { label: title.split(' · ')[0] }]),
-    ]}
-  />
-  <SectionsRenderer sections={data.sections} lang={lang} />
-</Base>
+<Papier
+  title={d.seoTitle_fr ?? d.title_fr}
+  description={d.description_fr}
+  jsonLd={[serviceLd, courseLd, ...jsonLd]}
+  noindex={d.seo?.noindex}
+  page={page}
+/>

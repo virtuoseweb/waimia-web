@@ -3,14 +3,13 @@ import { contenus, filtre, jsFiltre, cssFiltre, cssRangs, cssOuverture } from '.
 import { symbolesEtabli, cssEtabli } from './scenes/index-outils15-etabli.mjs'; import { heros, cssHeros } from './scenes/index-outils15-heros.mjs'; import { liste, jsEtabli, cssTri } from './scenes/index-outils15-tri.mjs'; import { suite, cssSuite } from './scenes/index-outils15-suite.mjs';
 const M = 'index-outils', T = await textes(M), brut = Object.fromEntries((await lire(M)).sections.map((s) => [s.id, s]));
 const I = { avatar: '/_blob/783a37e1c787f91a04c42ed89d31bd62' };
-const L = brut.liste.lignes, ordre = Object.keys(L), tous = [...contenus('outils'), ...contenus('diagnostics')];
+const L = T.liste.lignes, ordre = Object.keys(L), tous = [...contenus('outils'), ...contenus('diagnostics')], dans = (q) => q.slice(11, -1).split(', '), PAR_EMAIL = new Set(dans(brut.liste.parEmail));
 for (const e of tous) if (!L[e.slug]) throw new Error('outil sans ligne : ' + e.slug); for (const s of ordre) if (!tous.some((e) => e.slug === s)) throw new Error('ligne sans outil : ' + s);
-const besoin = (sortie) => { const i = brut.liste.filtre.criteres[0].choix.findIndex(([, q]) => q === `sortie=${sortie}`); if (i < 0) throw new Error('besoin sans choix : ' + sortie); return T.liste.filtre.criteres[0].choix[i][0]; };
-const E = tous.map((e) => { const { acces, sortie } = L[e.slug].source, l = T.liste.lignes[e.slug]; return { ...e, acces, sortie, l, raison: l.repart, affiche: '', mot: besoin(sortie) }; }).sort((a, b) => (a.acces === 'courriel') - (b.acces === 'courriel') || ordre.indexOf(a.slug) - ordre.indexOf(b.slug));
+const besoin = (slug) => T.liste.filtre.criteres[0].choix[brut.liste.filtre.criteres[0].choix.findIndex(([, q]) => dans(q).includes(slug))]?.[0] || '';
+const E = tous.map((e) => { const l = L[e.slug]; return { ...e, acces: PAR_EMAIL.has(e.slug) ? 'courriel' : 'sans', l, raison: l.repart, affiche: '', mot: besoin(e.slug) }; }).sort((a, b) => (a.acces === 'courriel') - (b.acces === 'courriel') || ordre.indexOf(a.slug) - ordre.indexOf(b.slug));
 const un = (slug) => { const e = E.find((x) => x.slug === slug); if (!e) throw new Error('outil absent : ' + slug); return e; };
 const F = filtre({ p: 'ot', brut: brut.liste.filtre, dit: T.liste.filtre, entrees: E });
 const hero = `${reserve(['grain'], symboles() + symbolesEtabli(E.map((e) => dessin(e.slug))))}${entete({ actif: 'Ressources', sur: 'clair' })}${heros({ H: T.heros, E, F, un, fil: fil([['Accueil', '/'], ['Ressources', '/ressources'], ['Outils gratuits']]) })}`;
-const RELANCE = true;
 const MOIS = /(\d{1,2}) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/g, dates = (o) => Object.fromEntries(Object.entries(o).map(([k, h]) => [k, h.replace(MOIS, '$1&nbsp;$2')]));
-const sections = { hero, liste: liste({ T: T.liste, E, F }), ...dates(suite({ T, E, un, I, relance: RELANCE })), pied: pied({ photo: I.avatar }) };
+const sections = { hero, liste: liste({ T: T.liste, E, F }), ...dates(suite({ T, E, un, I })), pied: pied({ photo: I.avatar }) };
 ecrire({ modele: M, version: 4, nom: 'IndexOutils', titre: T.page.title, classe: 'pg', sections, script: [jsFiltre(), jsEtabli], css: `${cssPapier}\n${cssChat}\n${cssFiltre}\n${cssRangs}\n${F.css}\n${cssOuverture}\n${cssDessin}\n${cssFormes}\n${cssEtabli}\n${cssHeros(F)}\n${cssTri(F, E.length)}\n${cssSuite()}` });

@@ -1,5 +1,5 @@
 export default {
-  page: { modele: 'diagnostic', route: '/ressources/diagnostics/maturite-ia', requete: 'diagnostic ia', title: 'Diagnostic IA gratuit : votre maturité IA en 10 questions' },
+  page: { modele: 'diagnostic', route: '/ressources/diagnostics/maturite-ia', requete: 'diagnostic ia', title: 'Diagnostic IA gratuit : votre maturité IA en 10 questions', description: 'Diagnostic IA gratuit pour PME : dix questions, un niveau de maturité de 1 à 5 et le point à traiter en premier. Résultat immédiat, sans e-mail.' },
 
 
   sections: [
@@ -11,7 +11,7 @@ export default {
       mention: "Quatre minutes, un niveau, une priorité. Si vous avez déjà un cas précis, prenez plutôt l'appel gratuit de 15 minutes.",
       reponse: "Le diagnostic IA situe votre entreprise sur cinq niveaux de maturité, de l'exploration à la transformation, à partir de cinq dimensions : données, process, compétences, gouvernance et direction. Dix questions, quatre minutes : vous obtenez un niveau de 1 à 5, une note par dimension et le point à traiter en premier.",
       franc: "Je suis [consultant IA indépendant pour PME](/services/consultant-ia-claude), et pourtant, au niveau 1, je vous dis de ne pas lancer de projet. Au niveau 5, de vous passer d'audit.",
-      signature: { nom: 'Simon Beros', maj: 'Mis à jour le 23 décembre 2026' },
+      signature: { nom: 'Simon Beros', maj: 'Mis à jour le 25 décembre 2026' },
       reperes: [['Le résultat', 'À l’écran, sans e-mail'], ['Le rapport en PDF', 'Par e-mail, si vous le demandez'], ['Vos réponses', 'Gardées dans votre navigateur']] },
 
     { id: 'questionnaire', fond: 'papier', 
@@ -62,7 +62,7 @@ export default {
         ordre: "Commencez par ce point. L'étape de votre niveau vient ensuite.",
         niveau1: "Aucun projet pour l'instant. Préparez d'abord ce point.",
         egalite: "D'autres points ont la même note : traitez-les dans l'ordre du questionnaire.",
-        rienDeFaible: 'Aucune note à 3 ou moins : rien ne bloque.' },
+        rienDeFaible: 'Aucune note à 2 ou moins : rien ne bloque.' },
       commandes: ['Modifier mes réponses'] },
 
     { id: 'rapport', fond: 'pâle', 
@@ -72,11 +72,9 @@ export default {
       etats: {
         avant: "Il s'écrit avec vos réponses : commencez par [les dix questions](#questionnaire).",
         pret: 'Vos dix réponses sont prêtes. Il ne manque que votre e-mail.' },
-      champs: ['E-mail professionnel', 'Entreprise (facultatif)'],
-      bouton: 'Recevoir mon rapport',
+      slug: 'diagnostic-maturite-ia', bouton: 'Recevoir mon rapport',
       mention: "PDF joint à l'e-mail.",
-      relance: "Simon vous écrit une fois, trois jours plus tard, sauf refus ici ou dans l'e-mail. Aucune liste sans votre accord.",
-      refus: "Je préfère que Simon ne m'écrive pas trois jours plus tard." },
+      incomplet: "Il manque des réponses : le rapport s'écrit avec les dix. Reprenez le diagnostic, puis demandez-le." },
 
     { id: 'niveaux', fond: 'papier', 
       h2: 'Que faire à chaque niveau de maturité IA ?',
@@ -92,7 +90,7 @@ export default {
         { t: 'Niveau 4, Intégration', points: '21 à 26 points', lecture: "L'IA est intégrée aux process principaux, avec une gouvernance, des équipes formées et une mesure régulière.",
           suite: "L'enjeu devient la fiabilité et le coût : supervision des agents, traçabilité des actions, revue des validations humaines. Passez en revue [les accès et les droits de chaque agent IA](/blog/acces-agent-ia-identifiants-pme), un par un." },
         { t: 'Niveau 5, Transformation', points: '27 à 30 points', lecture: "L'IA est présente dans toute l'activité, pilotée avec des objectifs et un budget.",
-          suite: "Vous n'avez pas besoin d'un audit de découverte. Si un sujet précis bloque, décrivez-le directement par [le formulaire de contact](/contact)." }] },
+          suite: "Vous n'avez pas besoin d'un audit de découverte. Si un sujet précis bloque, décrivez-le directement par [le formulaire de contact](/contact?intent=message)." }] },
 
     { id: 'conseils', fond: 'papier', 
       h2: 'Quel point faible traiter en premier ?',

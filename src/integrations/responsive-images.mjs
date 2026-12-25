@@ -16,6 +16,8 @@
  *      (les héros portent déjà eager ; la première img de <main> est, sur 22 pages, à 2 000 à
  *      8 000 px de haut, d'où ce critère), `loading="lazy"` sur toute img sans attribut
  *      loading, `decoding="async"` partout où il manque. Un eager existant n'est jamais retiré.
+ *   4. image d'ouverture : `data-tete="<media>"` sur une <img> demande son préchargement dans <head>, pour ces écrans
+ *      seulement. Une page qui en montre une autre au téléphone ne télécharge donc que la sienne.
  * Ne touche pas : SVG, img déjà munies de srcset, img dans <picture>, sources distantes.
  *
  * Variantes : /_astro/i/<empreinte>-<largeur>.webp (en-tête immutable déjà servi sur /_astro/),
@@ -234,7 +236,7 @@ export default function responsiveImages({ root = process.cwd() } = {}) {
           let html = doc.html;
           let highDone = scanImages(html).some((i) => has(i.attrs, 'fetchpriority'));
           // Fin → début : les index restent valides.
-          const edits = [];
+          const edits = [], tetes = [];
           for (const img of doc.imgs) {
             const src = attr(img.attrs, 'src');
             const s = sources.get(src);
@@ -275,10 +277,17 @@ export default function responsiveImages({ root = process.cwd() } = {}) {
               stats.high++;
             }
             if (!has(a, 'decoding')) add('decoding', 'async');
+            const media = attr(a, 'data-tete');
+            if (media) {
+              const srcset = attr(a, 'srcset');
+              tetes.push(`<link rel="preload" as="image" href="${src}"${srcset ? ` imagesrcset="${srcset}" imagesizes="${attr(a, 'sizes')}"` : ''}${media === 'all' ? '' : ` media="${media}"`} fetchpriority="high">`);
+              stats.high++;
+            }
             stats.imgs++;
             edits.push({ start: img.start, end: img.end, text: `<img${a}${img.selfClose ? ' /' : ''}>` });
           }
           for (const e of edits.reverse()) html = html.slice(0, e.start) + e.text + html.slice(e.end);
+          if (tetes.length) html = html.replace('</head>', () => `${tetes.join('')}</head>`);
           if (edits.length) {
             await fs.writeFile(doc.file, html);
             stats.pages++;

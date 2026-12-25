@@ -119,7 +119,7 @@ ${BANDE}{animation:ag-ab-p linear both;animation-timeline:--ag-fe}@keyframes ag-
 .ag-vif .ag-volet3 .ag-l{stroke-dasharray:1;transition:stroke-dashoffset .6s ease-out,visibility 0s}.ag-vif .ag-volet3 .ag-cp .ag-l{transition-delay:.18s}.ag-vif .ag-volet3 .ag-di .ag-l{transition-delay:.34s}.ag-vif .ag-volet3 .ag-sc .ag-l{transition-delay:.5s}.ag-vif .ag-volet3:not(.ag-la) .ag-l{stroke-dashoffset:1;visibility:hidden}.ag-vif .ag-volet3 .ag-p-d{transform-origin:50% 88.900%;transition:transform .45s steps(5) .7s}.ag-vif .ag-volet3:not(.ag-la) .ag-p-d{transform:scaleY(0)}.ag-vif .ag-volet3 .ag-oms{transition:opacity .4s .6s}.ag-vif .ag-volet3:not(.ag-la) .ag-oms{opacity:0}
 .ag-vif .ag-mini :is(.ag-mt,.ag-mv){transition:transform .8s cubic-bezier(.3,1.2,.4,1) .1s}.ag-vif .ag-volet:not(.ag-la) .ag-mini{--sk:34deg}.ag-vif .ag-s6 img{transition:translate .6s cubic-bezier(.3,1.2,.4,1) .3s}.ag-vif .ag-volet6:not(.ag-la) .ag-s6 img{translate:0 80%}
 @media (max-width:1179px){@keyframes ag-ab-p{from{--ab-p:0}to{--ab-p:${NB - 1}}}}
-@media (min-width:1180px){.ag-rp:nth-child(${NB}){display:none}}
+/* deux pages sont ouvertes à la fois : la dernière se montre avec l'avant-dernière, au même arrêt */@media (min-width:1180px){.ag-rp:nth-child(${NB}){left:calc(${NB - 2}*var(--ab-pas));scroll-snap-align:none}}
 }}
 @supports (animation-timeline:view()) and (width:mod(5px,2px)){@media (max-height:1600px) and (prefers-reduced-motion:no-preference){.ag-volet,.ag-volet::after,.ag-tn{animation:ag-ab-p linear both,ag-ab-o cubic-bezier(.3,.1,.3,1) both;animation-timeline:--ag-fe,--ag-do;animation-range:normal,cover 40px cover 470px}@keyframes ag-ab-o{from{--ab-o:0}to{--ab-o:1}}}}
 /* la pile de la saisie baisse, feuille après feuille : c'est ce que le chantier change */

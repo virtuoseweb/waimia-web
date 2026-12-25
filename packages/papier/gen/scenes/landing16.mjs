@@ -1,4 +1,4 @@
-import { teinte } from '../../kit-v15/teintes.mjs'; import { riche } from '../../kit-v15/textes.mjs';
+import { teinte } from '../../kit-v15/teintes.mjs'; import { riche, verbe } from '../../kit-v15/textes.mjs';
 import { n, JOURS, coupeTitre, coupeChapeau, corps, soude, papierDe, plaque, poignee, fenetre, chaussette, feuille } from './landing16-meuble.mjs';
 import { tasHeros, listing, fondTiroir, cartographie, lectrice, enveloppe, ton, svg } from './landing16-scenes.mjs';
 import { elle, POSES } from './landing16-elle.mjs';
@@ -19,9 +19,9 @@ export const ouvre = (m) => {
   const [ta, tb] = coupeTitre(m.h1), [ch, rep] = coupeChapeau(m.source.lede), T = enTrois(rep), dans = (t, l, a, b, c, d) => { const s = corps(t, l, 2, a, b); return s > b ? s : corps(t, l, 3, c, d); };
   const A = dans(ta, 730, 86, 56, 62, 44), B = dans(tb, 650, 56, 41, 46, 30), Am = dans(ta, 350, 40, 33, 36, 26), Bm = dans(tb, 350, 30, 25, 27, 22);
   const faits = (m.faits || []).map((f) => (Array.isArray(f) ? f : ['', f])).filter((f) => f[1]), fait = (f) => (f ? `<p class="lt-fait">${f[0] ? `<span>${f[0]}</span>` : ''}<b>${f[1]}</b></p>` : '');
-  const q = QUI.exec(m.qui || ''), portrait = m.photo || m.avatar;
+  const q = QUI.exec(m.qui || ''), portrait = m.photo || m.avatar, surPapier = !jours && quatre.length && rep ? faits : []; // un tiroir qui porte le nom d'une section n'annonce qu'elle : les faits s'impriment sur la feuille
   const reponse = T ? troisTiroirs(T, { b: Math.min(...T.trois.map((x) => corps(x, 590, 1, 62, 30))), m: Math.min(...T.trois.map((x) => corps(x, 186, 2, 36, 24))) })
-    : `<div class="lt-suite">${[3, 4, 5, 6].map((i, k) => `<div class="lt-f">${P.liens[i] ? plaque(P.mots[i], '', 'a', P.liens[i]) : poignee()}${fait(faits[k])}${i === 6 ? chaussette() : ''}</div>`).join('')}</div>${rep ? `<div class="lt-rep"><span class="lt-rep-pli" aria-hidden="true"></span><div class="lt-rep-f">${paras(rep)}</div></div>` : ''}`;
+    : `<div class="lt-suite">${[3, 4, 5, 6].map((i, k) => `<div class="lt-f">${P.liens[i] ? plaque(P.mots[i], '', 'a', P.liens[i]) : poignee()}${surPapier.length ? '' : fait(faits[k])}${i === 6 ? chaussette() : ''}</div>`).join('')}</div>${rep ? `<div class="lt-rep"><span class="lt-rep-pli" aria-hidden="true"></span><div class="lt-rep-f">${paras(rep)}${surPapier.length ? `<ul class="lt-rep-l">${surPapier.map((f) => `<li>${f[0] ? `${f[0]} : ` : ''}${f[1]}</li>`).join('')}</ul>` : ''}</div></div>` : ''}`;
   return { signets: false, heros: `${m.entete}<section class="lt-h lt-bo seuil sombre${T ? ' lt-tri' : ''}" id="heros" style="${bois()};--a:${n(A)};--av:${n(A / 14.4)}vw;--ah:${n(A / 8.7)}svh;--bv:${n(B / 14.4)}vw;--bh:${n(B / 8.7)}svh;--am:${n(Am / 3.9)}vw;--bm:${n(Bm / 3.9)}vw">
 <div class="lt-piece" aria-hidden="true">${fenetre()}</div><!--lieu-->
 <div class="lt-m"><span class="lt-fil texte-haut" aria-hidden="true"></span>
@@ -51,7 +51,7 @@ const prix = (s) => { const id = s.id, titre = s.h2 || s.titre || '', tab = s.bl
 
 const preuve = (s) => { const id = s.id; return sec(id, 'lt-pv', 'papier', `${tete(id, riche(s.h2 || s.titre), s.intro ? paras(s.intro) : '')}${clients(s.liste, bois())}<!--suite:${id}-->`); };
 
-const questions = (s) => { const id = s.id; return sec(id, 'lt-qu', 'pale', `<div class="lt-qu-t">${tete(id, riche(s.titre || s.h2), s.intro ? paras(s.intro) : '')}</div><div class="lt-ql lt-bo sombre" style="${bois()}">${s.liste.map((q, i) => { const ex = /«\s*(.+?)\s*»/.exec(q.r || ''), c = ex ? ex[1].split(/,\s+/) : []; return `<details${i ? '' : ' open'}><summary><span>${riche(q.q)}</span><span class="lt-qp" aria-hidden="true"></span></summary><div class="lt-qr"><div>${paras(q.r)}</div>${c.length > 3 ? cartographie(c.map((x) => riche(x))) : ''}</div></details>`; }).join('')}<div class="lt-pieds" aria-hidden="true"></div></div>${lectrice()}`); };
+const questions = (s) => { const id = s.id; return sec(id, 'lt-qu', 'pale', `<div class="lt-qu-t">${tete(id, riche(s.titre || s.h2), s.intro ? paras(s.intro) : '')}</div><div class="lt-ql lt-bo sombre" style="${bois()}">${s.liste.map((q, i) => { const ex = /«\s*(.+?)\s*»/.exec(q.r || ''), c = ex ? ex[1].split(/,\s+/) : []; return `<details${i ? '' : ' open'}><summary><span>${verbe(riche(q.q))}</span><span class="lt-qp" aria-hidden="true"></span></summary><div class="lt-qr"><div>${paras(q.r)}</div>${c.length > 3 ? cartographie(c.map((x) => riche(x))) : ''}</div></details>`; }).join('')}<div class="lt-pieds" aria-hidden="true"></div></div>${lectrice()}`); };
 
 const RENDUS = { fichier: feuilles, cocher: feuilles, coute: feuilles, plateau: crans, etapes: crans, montrer: preuve, questions, tableau: prix, prix }, ici = (fond, h) => ({ fond, rend: (s) => `<!--lt:${s.id}-->`, h, visuel: 1 }), vide = { fond: ['papier', 'pale', 'nuit'], rend: () => '', h: [0, 0] };
 export const propres = {
@@ -87,6 +87,8 @@ export const finir = (S, { M, mod }) => {
   if (par['prix-2']) suite('prix', `<div class="lt-ord"><div class="lt-ord-a"><p>${riche(par['prix-2'].corps[0].p)}</p></div><div class="lt-ord-b"><p>${riche(par['prix-3'].titre)}</p>${par['prix-3'].boutons.map(([t, a]) => `<a class="btn" href="${a}">${riche(t)}</a>`).join('')}</div></div>`);
   if (par['preuve-2']) { const attend = (g?.liste || []).map((c, i) => ({ i, c: c.cachet || '' })).filter((x) => /mod[èe]le/i.test(x.c)); suite('preuve', derriere({ h3: par['preuve-2'].titre, p: par['preuve-2'].texte, ...(({ label, bouton, mention } = {}) => ({ label, bouton, mention }))(M.sections.find((s) => s.id === 'preuve')?.simon), photo: P.photo, bois: bois() }, attend.map((x) => P.papiers[x.i]), attend.map((x) => ton(x.i)))); }
   for (const id of ['mardi-2', 'mardi-3', 'mardi-4', 'pieces-2', 'prix-2', 'prix-3', 'preuve-2']) if (par[id] && id in S) S[id] = '';
+  // une rubrique de deux mots ne vaut pas une colonne : elle passe sous le titre, qui retrouve la largeur
+  for (const s of mod.sections) if (s.intro?.length <= 24 && S[s.id]) S[s.id] = S[s.id].replace(/^(<section\b[^>]*\bclass="s s-\w+)\s*"/, '$1 t-dessus"');
   const C = mod.sections.findLast((s) => s.bloc === 'cloture'); S.audit = fin(C, M.sections.at(-1).etats, M.sections.at(-1).reponses);
   const ordre = M.sections.map((s) => s.id); for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--jour:([\w-]+)-->/g, (_, id) => plaque(P.mots[ordre.indexOf(id)] || '')).replace(/<!--suite:[\w-]+-->/g, '');
 };

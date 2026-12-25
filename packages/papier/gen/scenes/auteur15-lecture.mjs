@@ -9,7 +9,7 @@ const V0 = '0 0 120 104', objet = (ombre, corps, clous) => `${svg(V0, ombre)}${c
 const OBJETS = [
   objet(P('b76', 'M20 14H100V104H20Z'), svg(V0, `${P('pa', 'M26 14H94V94H26Z')}${P('ch', 'M26 14H94V34H26Z')}<circle class="fd-pa" cx="44" cy="24" r="4"/><circle class="fd-pa" cx="76" cy="24" r="4"/><text class="fd-dt" x="60" y="69" text-anchor="middle" font-size="35">15</text><text class="fd-dt" x="60" y="86" text-anchor="middle" font-size="13">oct. 2020</text>${P('b90', 'M94 94L78 94L94 80Z')}`), crochet(60, 14)),
   objet(P('b76', 'M14 10H106V100H14Z'), `<img class="fd-onum" src="${IMG.num[0]}" alt="" width="240" height="218" loading="lazy">`, crochet(60, 10)),
-  objet(P('b76', 'M6 16H114V98H6Z'), [IMG.amploi, IMG.createca, IMG.carnets].map((i, k) => `<img class="fd-ocap c${k}" src="${i[0]}" alt="" width="160" height="100" loading="lazy">`).join(''), crochet(60, 14)),
+  objet(P('b76', 'M6 16H114V98H6Z'), [IMG.amploi, IMG.createca, IMG.carnets].map((i, k) => `<img class="fd-ocap c${k}" src="${i[0]}" alt="" width="160" height="100" sizes="78px" loading="lazy">`).join(''), crochet(60, 14)),
   objet(P('b76', 'M12 20H112V40H12ZM34 44H98V104H34Z'), svg(V0, `${P('ap', 'M8 14H108V32H8Z')}<path class="fd-tic" d="${Array.from({ length: 13 }, (_, i) => `M${15 + i * 7.2} 32v${i % 3 ? -6 : -10}`).join('')}"/>${P('fil', 'M66 23C64 34 62 38 62 46')}${P('pa', 'M30 58L48 40H90V98H30Z')}<circle class="fd-b45" cx="50" cy="54" r="5"/>${P('fil', 'M42 72H78M42 84H66')}`), crochet(24, 14) + crochet(92, 14)),
   objet('<path class="fd-vide" d="M20 16H100V78H70L74 102L60 94L46 102L50 78H20Z"/>', '', crochet(60, 15)),
 ];
@@ -105,7 +105,7 @@ export const css = `
 @media (min-width:901px) and (max-width:1200px){
 .fd-mont{padding-left:176px}.fd-smv{left:calc(var(--marge)*-1 - 44px);width:340px}.fd-tv tbody th{padding:11px 14px 11px 162px}.fd-tv thead th:first-child{width:60%;padding-left:162px}.fd-tv tbody th::before{inset:0 0 0 146px}.fd-obj{left:14px}
 /* la scène passe à droite du titre, debout sur un plancher ; les quatre réponses dessous, deux par deux */
-.fd-dessous{--gq:clamp(28px,4vw,48px)}.fd-dessous::before{left:calc(var(--marge) + var(--gq) + (100% - 2*var(--marge) - var(--gq))*.94001);width:calc((100% - 2*var(--marge) - var(--gq))*.00507)}.fd-esu{max-width:none!important}
+.fd-dessous{--gq:clamp(28px,4vw,48px)}.fd-dessous::before{left:calc(var(--marge) + var(--gq) + (100% - 2*var(--marge) - var(--gq))*.94001);width:calc((100% - 2*var(--marge) - var(--gq))*.00507)}.fd-esu{max-width:calc(var(--gq) + (100% - var(--gq))*.94001 - 34px)!important}
 .fd-qu0{grid-template-columns:minmax(0,1fr)}.fd-qg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.100fr);column-gap:clamp(28px,4vw,48px);align-items:end}.fd-qg h2{align-self:center}.fd-cas{margin-top:0}
 .fd-qd{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,4vw,48px);margin:0 calc(var(--marge)*-1);padding:44px var(--marge) 56px;background:var(--papier);border-top:12px solid var(--fd-w1);box-shadow:inset 0 5px 0 var(--fd-w3)}.fd-qd article{margin-bottom:26px}.fd-qd article:nth-child(n+3){border:0;margin:0;padding:0}
 }

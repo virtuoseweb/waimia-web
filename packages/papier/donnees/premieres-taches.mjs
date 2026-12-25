@@ -1,0 +1,16 @@
+export default {
+  batiment: 'Relancer les devis déjà partis.',
+  'e-commerce': 'Préparer la réponse à « où est ma commande ? ».',
+  'industrie-logistique': 'Mettre au propre une non-conformité ou un mode opératoire.',
+  formation: "Préparer la convention et les convocations d'une session.",
+  therapeutes: 'Décrocher pendant la séance et proposer un rendez-vous.',
+  comptabilite: 'Réclamer les pièces qui manquent.',
+  conseil: "Écrire le premier jet d'une proposition, à partir des précédentes.",
+  esn: "Préparer la réponse à un appel d'offres.",
+  immobilier: "Vérifier les mentions d'une annonce avant de la publier.",
+  juridique: 'Trier la veille, sur des textes publics.',
+  'liberal-independant': 'Suivre un dossier et demander ce qui manque.',
+  'rh-recrutement': 'Accuser réception de chaque candidature.',
+  'services-b2b': 'Lire une demande et remplir la fiche client.',
+  'startup-logiciel': 'Répondre aux questions de prise en main, depuis votre aide en ligne.',
+};

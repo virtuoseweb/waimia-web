@@ -15,7 +15,7 @@ interface Props extends TeteProps {
   page: Pick<PagePapier, 'css' | 'corps' | 'script'>;
 }
 const { page, ...reste } = Astro.props;
-const tete = teteDe({ themeColor: '#0B194F', ...reste }, Astro.url.pathname);
+const tete = teteDe(reste, Astro.url.pathname);
 const onVercel = Boolean(process.env.VERCEL);
 
 const police = `@font-face{font-family:'Schibsted Grotesk';src:url(/fonts/schibsted-grotesk.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap}`;
@@ -31,6 +31,7 @@ const fondu = '@media (prefers-reduced-motion:no-preference){@view-transition{na
   <head>
     <Tete tete={tete}>
       <link slot="polices" rel="preload" as="font" type="font/woff2" href="/fonts/schibsted-grotesk.woff2" crossorigin />
+      <slot name="head" />
     </Tete>
     <style is:inline set:html={`${police}${fondu}${page.css}\n${bandeau}${formulaires}`}></style>
   </head>

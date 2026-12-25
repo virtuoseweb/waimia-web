@@ -8,7 +8,7 @@ export const fragment = (v, i, heure, niveau = 1, large = 0) => { const k = rout
 const SIEGE = `${p('w1', 'M-98 150V46C-98 15 -79 0 -52 0H52C79 0 98 15 98 46V150Z')}${p('w2', 'M-98 150V46C-98 15 -79 0 -52 0H-38C-64 4 -76 20 -76 46V150Z')}${p('w3', 'M-56 -3H56C60 14 62 34 64 52Q0 63 -64 52C-62 34 -60 14 -56 -3Z')}${p('w4', 'M-60 42Q0 52 60 42V46Q0 56 -60 46Z')}`;
 const sieges = () => svg('-1100 -104 2200 254', `<defs><g id="ip-sg">${SIEGE}</g></defs>${chat({ x: 172, y: 3, e: 1.6, sens: -1 })}${Array.from({ length: 11 }, (_, i) => `<use href="#ip-sg" x="${(i - 5) * 210}"/>`).join('')}`, 'ip-sieges', ' preserveAspectRatio="xMidYMax slice"');
 
-const VUES = [[/desangles/, 'desangles'], [/carnets/, 'carnets-page'], [/brow-x/, 'browx'], [/createca/, 'createca']];
+const VUES = [[/desangles/, 'desangles'], [/carnets/, 'carnets-page'], [/brow-x/, 'browx'], [/createca/, 'createca'], [/balzeo/, 'balzeo-page'], [/amploi/, 'amploi-bureau'], [/airess/, 'airess'], [/izakaya/, 'izakaya']];
 export function projets(s, u, { v }) {
   const nomme = (t) => { const i = t.indexOf(','); return i > 0 ? `<b>${u.passe(t.slice(0, i))}</b><span class="ip-hors">,</span> <span>${u.passe(t.slice(i + 1).trim())}</span>` : `<b>${u.passe(t)}</b>`; };
   const carte = (c, i) => { const h = /\]\(([^)]+)\)/.exec(c.lien)[1], img = VUES.find(([r]) => r.test(h))[1];

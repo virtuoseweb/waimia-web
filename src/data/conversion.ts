@@ -10,6 +10,10 @@
 // ni la plupart des outils de mesure. La page contact lit les deux formes (anciens liens,
 // PDF déjà envoyés) ; le canonical de /contact reste sans paramètre.
 
+// Extensions écrites : scripts/gen-lead-pdf.mjs charge ce fichier sous node seul, sans crochet.
+import { AUDIT_DURATION_MIN } from './pricing.ts';
+import { PAGES_PDF } from './ressources-envoi.generated.ts';
+
 export const AUDIT_BOOKING_HREF = '/contact?offer=audit-ia-pme&intent=audit';
 export const AUDIT_PAGE_HREF = '/audit-ia-pme';
 /** Formulaire de contact en premier (sans audit ni offre). */
@@ -61,6 +65,16 @@ export const AUDIT_PROMISE = {
     en: '45-min AI audit for SMBs: processes, website or software reviewed, a written map and one or two ranked projects. Free, by video call.',
   },
 } as const;
+/**
+ * Les faits de cette promesse, un par un, pour une phrase qui ne la reprend pas entière (e-mails, PDF).
+ * Durée : src/data/pricing.ts. scripts/tests/lead-magnet-delivery.test.mjs vérifie que la promesse dit la même chose.
+ */
+export const AUDIT_DUREE = { fr: `${AUDIT_DURATION_MIN} minutes`, en: `${AUDIT_DURATION_MIN} minutes` } as const;
+export const AUDIT_DELAI = { fr: 'trois jours ouvrés', en: 'three business days' } as const;
+/** Délai de réponse à une demande, annoncé sur /contact et dans l'accusé de réception. */
+export const REPONSE_DELAI = { fr: '24 heures ouvrées', en: '24 business hours' } as const;
+/** Rythme de la lettre, annoncé sous chaque case à cocher et dans l'e-mail de bienvenue. */
+export const LETTRE_RYTHME = { fr: 'une fois par mois au plus', en: 'once a month at most' } as const;
 /** Ancre de la section « site web et logiciel » de /audit-ia-pme. */
 export const AUDIT_WEB_ANCHOR = 'site-web-logiciel';
 export const DIAGNOSTIC_HREF = '/ressources/diagnostics/maturite-ia';
@@ -97,9 +111,12 @@ export type ContactSubject = (typeof CONTACT_SUBJECTS)[number]['value'];
 export interface LeadMagnetAttachment {
   file: string;
   filename: string;
+  /** Par où le prendre, en une phrase. Pour un PDF, l'e-mail le lit dans ./ressources-envoi.generated.ts. */
+  depart?: string;
 }
 
 export interface LeadMagnetEntry {
+  /** Nom de la ressource sur le site et dans l'alerte à l'équipe. L'e-mail, lui, dit le titre de la couverture du PDF. */
   title: string;
   path: string;
   attachments?: readonly LeadMagnetAttachment[];
@@ -161,7 +178,7 @@ export const LEAD_MAGNETS = {
     path: PACK_SKILLS_CLAUDE_HREF,
     attachments: [
       { file: 'private/telechargements/pack-skills-claude-pme.pdf', filename: 'pack-skills-claude-pme.pdf' },
-      { file: 'private/telechargements/pack-skills-claude-pme.zip', filename: 'pack-skills-claude-pme.zip' },
+      { file: 'private/telechargements/pack-skills-claude-pme.zip', filename: 'pack-skills-claude-pme.zip', depart: 'Les huit consignes. À ouvrir sur un ordinateur.' },
     ],
   },
   'kit-conformite-claude-entreprise': {
@@ -319,7 +336,7 @@ export function auditCtaBand(
  * fichier en pièce jointe pour les ressources verrouillées ; pour les outils, récapitulatif de ce
  * qui a été saisi et calculé, lien de retour vers la page, prochaine étape audit). Ne jamais y écrire
  * « un seul e-mail » : la relance J+3 peut suivre et ces textes ignorent son état (src/lib/relance.ts).
- * Comptes de pages mesurés sur les PDF de private/telechargements/ le 6 octobre 2026.
+ * Comptes de pages : PAGES_PDF, lu dans les PDF livrés à chaque génération.
  */
 export interface LeadCaptureCopyLang {
   kicker: string;
@@ -431,126 +448,126 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       body: `Vous recevez par e-mail le modèle vierge, en PDF. ${CHARTE_A_SIGNER.fr}`,
       benefits: [
         'Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer',
-        "Les notes d'adaptation pour l'ajuster à votre entreprise",
+        "Une fiche à remplir d'abord : une décision par article",
         'Envoyé par e-mail, sans inscription à une liste',
       ],
       submit: 'Recevoir le PDF',
-      cover: { kicker: 'Modèle PDF · A4', title: 'Charte IA pour PME', meta: '9 articles · 5 pages' },
+      cover: { kicker: 'Modèle PDF', title: 'Charte IA pour PME', meta: `9 articles · ${PAGES_PDF['charte-ia-entreprise']} pages` },
     },
     en: {
       kicker: 'PDF · sent by email',
-      h2: 'Get the AI policy template as a PDF, with its adaptation notes',
+      h2: 'Get the AI policy template as a PDF, with the decisions to make first',
       body: `You receive the blank template by email, as a PDF. ${CHARTE_A_SIGNER.en}`,
       benefits: [
         'The full template in nine articles, to complete in its Word version before you have it signed',
-        'Adaptation notes to fit it to your company',
+        'A sheet to fill in first: one decision per article',
         'Sent by email, no mailing list',
       ],
       submit: 'Get the PDF',
-      cover: { kicker: 'PDF template · A4', title: 'AI policy for SMBs', meta: '9 articles · 5 pages' },
+      cover: { kicker: 'PDF template', title: 'AI policy for SMBs', meta: `9 articles · ${PAGES_PDF['charte-ia-entreprise']} pages` },
     },
   },
   'checklist-90-jours-claude': {
     mode: 'required',
     fr: {
       kicker: 'PDF · envoyé par e-mail',
-      h2: "Suivez le déploiement semaine après semaine : recevez la checklist des 90 jours",
-      body: "Vous recevez la version vierge par e-mail, en PDF, prête à imprimer pour la réunion.",
+      h2: 'Suivez le déploiement semaine après semaine : recevez la checklist des 90 jours',
+      body: "Vous recevez la version vierge par e-mail, en PDF. Elle se remplit à l'écran ou s'imprime pour la réunion.",
       benefits: [
-        'Les six prérequis et les douze semaines, une case par action',
-        'Les indicateurs à suivre et les signaux d\'alerte',
-        'Une version vierge à imprimer et à distribuer en réunion',
+        'Les six préalables et les douze semaines, une case par étape',
+        'Votre étape de la semaine : la première case vide',
+        "Quatre signes qu'il faut s'arrêter",
         "Votre avancement sur la page, s'il y en a un, repris dans l'e-mail",
       ],
       submit: 'Recevoir le PDF',
-      cover: { kicker: 'Checklist PDF · A4', title: 'Déployer Claude en PME en 90 jours', meta: '6 prérequis · 12 semaines · 5 pages' },
+      cover: { kicker: 'Checklist PDF', title: 'Déployer Claude en PME en 90 jours', meta: `6 préalables · 12 semaines · ${PAGES_PDF['checklist-90-jours-claude']} pages` },
     },
     en: {
       kicker: 'PDF · sent by email',
       h2: 'Get the checklist as a PDF for your kick-off meeting',
-      body: 'You receive the blank version by email, as a PDF, ready to print for the meeting.',
+      body: 'You receive the blank version by email, as a PDF. Fill it in on screen or print it for the meeting.',
       benefits: [
-        'The six prerequisites and twelve weeks, one box per action',
-        'The indicators to track and the warning signs',
-        'A blank version to print and hand out in the meeting',
+        'The six prerequisites and twelve weeks, one box per step',
+        'Your step of the week: the first empty box',
+        'Four signs that you should stop',
         'Your progress on the page, if any, repeated in the email',
       ],
       submit: 'Get the PDF',
-      cover: { kicker: 'PDF checklist · A4', title: 'Rolling out Claude in an SMB in 90 days', meta: '6 prerequisites · 12 weeks · 5 pages' },
+      cover: { kicker: 'PDF checklist', title: 'Rolling out Claude in an SMB in 90 days', meta: `6 prerequisites · 12 weeks · ${PAGES_PDF['checklist-90-jours-claude']} pages` },
     },
   },
   'guide-achat-claude-pme': {
     mode: 'required',
     fr: {
-      kicker: 'PDF · 14 pages · envoyé par e-mail',
+      kicker: `PDF · ${PAGES_PDF['guide-achat-claude-pme']} pages · envoyé par e-mail`,
       h2: "Choisissez la formule et le nombre de sièges : recevez le guide d'achat Claude",
-      body: "Vous le recevez par e-mail, en PDF.",
+      body: 'Vous le recevez par e-mail, en PDF.',
       benefits: [
-        'La grille Claude en une page, prix en dollars',
-        'Trois budgets calculés pour 5, 15 et 40 personnes, formules comprises',
-        "Douze pièges d'achat et ce qu'ils coûtent",
-        'La configuration du jour 1, en douze étapes',
+        'Les prix de chaque formule, en euros et TVA comprise pour Team',
+        'Le budget calculé pour 5, 15 et 40 personnes, et la fiche pour faire le vôtre',
+        "Six erreurs d'achat qui coûtent cher",
+        "Les réglages du premier jour, dans l'ordre",
       ],
       submit: 'Recevoir le guide',
-      cover: { kicker: 'Guide PDF · A4', title: "Guide d'achat Claude pour PME", meta: 'Plan, coût, configuration · 14 pages' },
+      cover: { kicker: 'Guide PDF', title: "Guide d'achat Claude pour PME", meta: `Formule, sièges, budget · ${PAGES_PDF['guide-achat-claude-pme']} pages` },
     },
     en: {
-      kicker: 'PDF · 14 pages · sent by email',
+      kicker: `PDF · ${PAGES_PDF['guide-achat-claude-pme']} pages · sent by email`,
       h2: "Get the Claude buyer's guide in your inbox",
       body: 'You receive it by email, as a PDF.',
       benefits: [
-        'The Claude price list on one page, dollar prices',
-        'Three budgets worked out for 5, 15 and 40 people, formulas included',
-        'Twelve buying traps and what they cost',
-        'Day-one setup, in twelve steps',
+        'The price of each plan, in euros and VAT included for Team',
+        'The budget worked out for 5, 15 and 40 people, and the sheet to work out yours',
+        'Six buying mistakes that cost a lot',
+        'The settings for day one, in order',
       ],
       submit: 'Get the guide',
-      cover: { kicker: 'PDF guide · A4', title: "Claude buyer's guide for SMBs", meta: 'Plan, cost, setup · 14 pages' },
+      cover: { kicker: 'PDF guide', title: "Claude buyer's guide for SMBs", meta: `Plan, seats, budget · ${PAGES_PDF['guide-achat-claude-pme']} pages` },
     },
   },
   'grille-audit-site-internet': {
     mode: 'required',
     fr: {
-      kicker: 'PDF · 10 pages · envoyé par e-mail',
+      kicker: `PDF · ${PAGES_PDF['grille-audit-site-internet']} pages · envoyé par e-mail`,
       h2: "Décidez s'il faut corriger ou refaire votre site : recevez la grille d'audit",
-      body: "Vous la recevez par e-mail, en PDF.",
+      body: 'Vous la recevez par e-mail, en PDF.',
       benefits: [
-        'Huit axes à cocher, du formulaire de contact à la citabilité par les IA',
-        'Pour chaque point, le geste ou l\'outil gratuit pour le vérifier',
-        'Les signaux d\'alerte, et ce qui se corrige sans refonte',
+        'Une fiche à remplir, votre site ouvert sur un téléphone',
+        'Pour chaque point, comment le vérifier',
+        'Ce qui se corrige sans refonte, et ce qui vient de la plateforme',
         'Une règle de décision : corriger ou refaire',
       ],
       submit: 'Recevoir la grille',
-      cover: { kicker: 'Grille PDF · A4', title: "Grille d'audit de site internet", meta: 'Huit axes · corriger ou refaire · 10 pages' },
+      cover: { kicker: 'Grille PDF', title: "Grille d'audit de site internet", meta: `Corriger ou refaire · ${PAGES_PDF['grille-audit-site-internet']} pages` },
     },
     en: {
-      kicker: 'PDF · 10 pages · sent by email',
+      kicker: `PDF · ${PAGES_PDF['grille-audit-site-internet']} pages · sent by email`,
       h2: 'Get the website audit grid in your inbox',
       body: 'You receive it by email, as a PDF.',
       benefits: [
-        'Eight axes to tick, from the contact form to AI citability',
-        'For each point, the gesture or free tool to check it',
-        'The warning signs, and what can be fixed without a rebuild',
+        'A sheet to fill in, with your website open on a phone',
+        'For each point, how to check it',
+        'What can be fixed without a rebuild, and what comes from the platform',
         'A decision rule: fix it or rebuild it',
       ],
       submit: 'Get the grid',
-      cover: { kicker: 'PDF grid · A4', title: 'Website audit grid', meta: 'Eight axes · fix or rebuild · 10 pages' },
+      cover: { kicker: 'PDF grid', title: 'Website audit grid', meta: `Fix or rebuild · ${PAGES_PDF['grille-audit-site-internet']} pages` },
     },
   },
   'pack-skills-claude-pme': {
     mode: 'required',
     fr: {
       kicker: 'ZIP et PDF · envoyés par e-mail',
-      h2: "Installez une première consigne toute prête : recevez le pack de huit skills",
+      h2: 'Installez une première consigne toute prête : recevez le pack de huit skills',
       body: "Vous le recevez par e-mail : les skills en ZIP et le mode d'emploi en PDF.",
       benefits: [
         'Huit skills en ZIP : devis, compte rendu, relance de facture, fiche de poste, veille et trois autres',
-        "Le mode d'emploi PDF de 11 pages : installer, adapter, tester",
-        'Les erreurs fréquentes et les règles de sécurité',
+        `Le mode d'emploi PDF de ${PAGES_PDF['pack-skills-claude-pme']} pages : choisir la première, l'installer, l'essayer`,
+        "Quoi faire quand une consigne ne marche pas, et quoi lire avant de l'installer",
         'Envoyé par e-mail, sans inscription à une liste',
       ],
       submit: 'Recevoir le pack',
-      cover: { kicker: 'ZIP + PDF', title: 'Pack de 8 skills Claude pour PME', meta: "8 skills · mode d'emploi de 11 pages" },
+      cover: { kicker: 'ZIP + PDF', title: 'Pack de 8 skills Claude pour PME', meta: `8 skills · mode d'emploi de ${PAGES_PDF['pack-skills-claude-pme']} pages` },
     },
     en: {
       kicker: 'ZIP and PDF · sent by email',
@@ -558,215 +575,215 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       body: 'You receive it by email: the skills as a ZIP and the guide as a PDF.',
       benefits: [
         'Eight skills in a ZIP: quotes, meeting notes, invoice reminders, job descriptions, monitoring and three more',
-        'The 11-page PDF guide: install, adapt, test',
-        'Common mistakes and security rules',
+        `The ${PAGES_PDF['pack-skills-claude-pme']}-page PDF guide: choose the first one, install it, try it`,
+        'What to do when a skill does not work, and what to read before you install one',
         'Sent by email, no mailing list',
       ],
       submit: 'Get the pack',
-      cover: { kicker: 'ZIP + PDF', title: '8 Claude skills for SMBs', meta: '8 skills · 11-page guide' },
+      cover: { kicker: 'ZIP + PDF', title: '8 Claude skills for SMBs', meta: `8 skills · ${PAGES_PDF['pack-skills-claude-pme']}-page guide` },
     },
   },
   'kit-conformite-claude-entreprise': {
     mode: 'required',
     fr: {
-      kicker: 'PDF · 11 pages · envoyé par e-mail',
+      kicker: `PDF · ${PAGES_PDF['kit-conformite-claude-entreprise']} pages · envoyé par e-mail`,
       h2: "Vérifiez les réglages avant d'inviter l'équipe : recevez le kit d'administration de Claude",
-      body: "Vous le recevez par e-mail, en PDF.",
+      body: 'Vous le recevez par e-mail, en PDF.',
       benefits: [
-        "Les réglages d'administration à vérifier, avec la valeur par défaut et notre recommandation",
-        "Les points RGPD et une mini trame d'analyse d'impact",
-        "Un registre des usages et un modèle de politique d'usage d'une page",
-        'Douze questions à poser au fournisseur avant de signer',
+        "Six réglages d'administration à faire, avec leur menu",
+        'Quatre écrits à garder, dont un registre des usages à remplir',
+        'Une page de règles à adapter à votre entreprise',
+        'Huit questions avant un usage sensible, et cinq pour votre prestataire',
       ],
       submit: 'Recevoir le kit',
-      cover: { kicker: 'Kit PDF · A4', title: 'Conformité et administration de Claude', meta: 'Réglages, RGPD, registre · 11 pages' },
+      cover: { kicker: 'Kit PDF', title: 'Conformité et administration de Claude', meta: `Réglages, données, règles · ${PAGES_PDF['kit-conformite-claude-entreprise']} pages` },
     },
     en: {
-      kicker: 'PDF · 11 pages · sent by email',
+      kicker: `PDF · ${PAGES_PDF['kit-conformite-claude-entreprise']} pages · sent by email`,
       h2: 'Get the Claude compliance kit for your administrator',
       body: 'You receive it by email, as a PDF.',
       benefits: [
-        'The admin settings to check, with the default value and our recommendation',
-        'GDPR points and a short impact assessment frame',
-        'A usage register and a one-page usage policy template',
-        'Twelve questions to ask the vendor before signing',
+        'Six admin settings to make, with their menu',
+        'Four records to keep, including a usage register to fill in',
+        'A page of rules to adapt to your company',
+        'Eight questions before a sensitive use, and five for your provider',
       ],
       submit: 'Get the kit',
-      cover: { kicker: 'PDF kit · A4', title: 'Claude compliance and administration', meta: 'Settings, GDPR, register · 11 pages' },
+      cover: { kicker: 'PDF kit', title: 'Claude compliance and administration', meta: `Settings, data, rules · ${PAGES_PDF['kit-conformite-claude-entreprise']} pages` },
     },
   },
-  "grille-cadrage-agent-ia": {
+  'grille-cadrage-agent-ia': {
     mode: 'required',
     fr: {
-      kicker: "PDF · 9 pages · envoyé par e-mail",
+      kicker: `PDF · ${PAGES_PDF['grille-cadrage-agent-ia']} pages · envoyé par e-mail`,
       h2: "Écrivez ce que l'agent fait seul et ce que vous validez : recevez la grille de cadrage",
-      body: "Vous la recevez par e-mail, en PDF.",
+      body: 'Vous la recevez par e-mail, en PDF.',
       benefits: [
-        "Cinq blocs : le cas, les données, les droits, les garde-fous, la mesure",
+        'Cinq parties à noter : le cas, les données, les garde-fous, les droits, la mesure',
         "Le test qui distingue un agent d'une automatisation",
-        "Un tableau des droits, de la lecture seule à l'action autonome",
-        "Une règle de décision et un exemple illustratif",
+        'Les droits à donner au départ : lire, préparer, jamais agir seul',
+        'Une règle de décision et un exemple rempli',
       ],
-      submit: "Recevoir la grille",
-      cover: { kicker: "Grille PDF · A4", title: "Grille de cadrage d'un premier agent IA", meta: "Cinq blocs · prêt ou pas · 9 pages" },
+      submit: 'Recevoir la grille',
+      cover: { kicker: 'Grille PDF', title: "Grille de cadrage d'un premier agent IA", meta: `Agent, automatisation ou attendre · ${PAGES_PDF['grille-cadrage-agent-ia']} pages` },
     },
     en: {
-      kicker: "PDF · 9 pages · sent by email",
-      h2: "Get the first-AI-agent scoping grid in your inbox",
-      body: "You receive it by email, as a PDF.",
+      kicker: `PDF · ${PAGES_PDF['grille-cadrage-agent-ia']} pages · sent by email`,
+      h2: 'Get the first-AI-agent scoping grid in your inbox',
+      body: 'You receive it by email, as a PDF.',
       benefits: [
-        "Five blocks: use case, data, permissions, guardrails, measurement",
-        "The test that tells an agent from an automation",
-        "A permissions table, from read-only to autonomous",
-        "A decision rule and an illustrative example",
+        'Five parts to score: use case, data, guardrails, permissions, measurement',
+        'The test that tells an agent from an automation',
+        'The permissions to start with: read, prepare, never act alone',
+        'A decision rule and a filled-in example',
       ],
-      submit: "Get the grid",
-      cover: { kicker: "PDF grid · A4", title: "First AI agent scoping grid", meta: "Five blocks · ready or not · 9 pages" },
+      submit: 'Get the grid',
+      cover: { kicker: 'PDF grid', title: 'First AI agent scoping grid', meta: `Agent, automation or wait · ${PAGES_PDF['grille-cadrage-agent-ia']} pages` },
     },
   },
-  "modele-cahier-des-charges-application-metier": {
+  'modele-cahier-des-charges-application-metier': {
     mode: 'required',
     fr: {
-      kicker: "PDF · 8 pages · envoyé par e-mail",
-      h2: "Décrivez votre besoin avant de demander un devis : recevez le modèle de cahier des charges",
-      body: "Vous le recevez par e-mail, en PDF.",
+      kicker: `PDF · ${PAGES_PDF['modele-cahier-des-charges-application-metier']} pages · envoyé par e-mail`,
+      h2: 'Décrivez votre besoin avant de demander un devis : recevez le modèle de cahier des charges',
+      body: 'Vous le recevez par e-mail, en PDF.',
       benefits: [
-        "Dix rubriques à remplir avec les futurs utilisateurs",
-        "Le test pour acheter ou faire développer",
-        "Les exigences de propriété et de réversibilité",
-        "Neuf questions à poser au prestataire ou à l'éditeur",
+        'Une fiche à remplir avec les futurs utilisateurs',
+        'Trois cases pour choisir entre un logiciel du marché et un développement',
+        'Ce qui doit être écrit au contrat pour tout reprendre un jour',
+        'Six questions à poser au prestataire',
       ],
-      submit: "Recevoir le modèle",
-      cover: { kicker: "Modèle PDF · A4", title: "Cahier des charges d'une application métier", meta: "Dix rubriques · à remplir · 8 pages" },
+      submit: 'Recevoir le modèle',
+      cover: { kicker: 'Modèle PDF', title: "Cahier des charges d'une application métier", meta: `Une fiche à remplir · ${PAGES_PDF['modele-cahier-des-charges-application-metier']} pages` },
     },
     en: {
-      kicker: "PDF · 8 pages · sent by email",
-      h2: "Get the business app specification template in your inbox",
-      body: "You receive it by email, as a PDF.",
+      kicker: `PDF · ${PAGES_PDF['modele-cahier-des-charges-application-metier']} pages · sent by email`,
+      h2: 'Get the business app specification template in your inbox',
+      body: 'You receive it by email, as a PDF.',
       benefits: [
-        "Ten sections to fill in with the future users",
-        "The buy-or-build test",
-        "Ownership and reversibility requirements",
-        "Nine questions for the vendor or the publisher",
+        'A sheet to fill in with the future users',
+        'Three boxes to choose between off-the-shelf software and custom development',
+        'What must be written in the contract so that you can take everything back',
+        'Six questions to ask the provider',
       ],
-      submit: "Get the template",
-      cover: { kicker: "PDF template · A4", title: "Business app specification", meta: "Ten sections · to fill in · 8 pages" },
+      submit: 'Get the template',
+      cover: { kicker: 'PDF template', title: 'Business app specification', meta: `One sheet to fill in · ${PAGES_PDF['modele-cahier-des-charges-application-metier']} pages` },
     },
   },
-  "checklist-systeme-commercial-automatise": {
+  'checklist-systeme-commercial-automatise': {
     mode: 'required',
     fr: {
-      kicker: "PDF · 9 pages · envoyé par e-mail",
+      kicker: `PDF · ${PAGES_PDF['checklist-systeme-commercial-automatise']} pages · envoyé par e-mail`,
       h2: "Trouvez l'étape commerciale à réparer en premier : recevez la checklist",
-      body: "Vous la recevez par e-mail, en PDF.",
+      body: 'Vous la recevez par e-mail, en PDF.',
       benefits: [
-        "Cinq maillons : demandes, CRM, relances, devis, mesure",
+        'Cinq tests à faire sur vos vraies demandes : arrivée, suivi, relances, devis, mesure',
         "Pour chaque point, la vérification et le signal d'alerte",
-        "Les mentions obligatoires d'un devis, selon Service-Public",
-        "Une règle pour décider par où commencer",
+        'Combien de relances envoyer sur un devis, et quand arrêter',
+        'Une règle pour décider par où commencer',
       ],
-      submit: "Recevoir la checklist",
-      cover: { kicker: "Checklist PDF · A4", title: "Système commercial automatisé", meta: "Cinq maillons · à vérifier · 9 pages" },
+      submit: 'Recevoir la checklist',
+      cover: { kicker: 'Checklist PDF', title: 'Système commercial automatisé', meta: `Cinq tests · ${PAGES_PDF['checklist-systeme-commercial-automatise']} pages` },
     },
     en: {
-      kicker: "PDF · 9 pages · sent by email",
-      h2: "Get the automated sales system checklist in your inbox",
-      body: "You receive it by email, as a PDF.",
+      kicker: `PDF · ${PAGES_PDF['checklist-systeme-commercial-automatise']} pages · sent by email`,
+      h2: 'Get the automated sales system checklist in your inbox',
+      body: 'You receive it by email, as a PDF.',
       benefits: [
-        "Five links: requests, CRM, follow-ups, quotes, measurement",
-        "For each point, the check and the warning sign",
-        "Mandatory quote mentions, per Service-Public",
-        "A rule for deciding where to start",
+        'Five tests to run on your real requests: arrival, tracking, follow-ups, quotes, measurement',
+        'For each point, the check and the warning sign',
+        'How many follow-ups to send on a quote, and when to stop',
+        'A rule for deciding where to start',
       ],
-      submit: "Get the checklist",
-      cover: { kicker: "PDF checklist · A4", title: "Automated sales system", meta: "Five links · to check · 9 pages" },
+      submit: 'Get the checklist',
+      cover: { kicker: 'PDF checklist', title: 'Automated sales system', meta: `Five tests · ${PAGES_PDF['checklist-systeme-commercial-automatise']} pages` },
     },
   },
-  "modele-tableau-de-bord-pme": {
+  'modele-tableau-de-bord-pme': {
     mode: 'required',
     fr: {
-      kicker: "PDF · 7 pages · envoyé par e-mail",
-      h2: "Décidez quels chiffres suivre chaque semaine : recevez le modèle de tableau de bord",
-      body: "Vous le recevez par e-mail, en PDF.",
+      kicker: `PDF · ${PAGES_PDF['modele-tableau-de-bord-pme']} pages · envoyé par e-mail`,
+      h2: 'Décidez quels chiffres suivre chaque semaine : recevez le modèle de tableau de bord',
+      body: 'Vous le recevez par e-mail, en PDF.',
       benefits: [
-        "La fiche d'un indicateur en huit lignes",
-        "Sept indicateurs de départ, avec formule, source et décision",
-        "Les définitions communes à trancher par écrit",
-        "Un calendrier de lecture et le passage du papier à l'écran",
+        'Sept chiffres de départ : trois par semaine, quatre par mois',
+        "Pour chacun, la question à laquelle il répond, son calcul et l'outil où le prendre",
+        'Trois mots à définir par écrit avant de mesurer',
+        "Le passage du tableur à l'écran",
       ],
-      submit: "Recevoir le modèle",
-      cover: { kicker: "Modèle PDF · A4", title: "Tableau de bord PME", meta: "Sept indicateurs · fiches à remplir · 7 pages" },
+      submit: 'Recevoir le modèle',
+      cover: { kicker: 'Modèle PDF', title: 'Tableau de bord PME', meta: `Sept chiffres · une fiche à remplir · ${PAGES_PDF['modele-tableau-de-bord-pme']} pages` },
     },
     en: {
-      kicker: "PDF · 7 pages · sent by email",
-      h2: "Get the SMB dashboard template in your inbox",
-      body: "You receive it by email, as a PDF.",
+      kicker: `PDF · ${PAGES_PDF['modele-tableau-de-bord-pme']} pages · sent by email`,
+      h2: 'Get the SMB dashboard template in your inbox',
+      body: 'You receive it by email, as a PDF.',
       benefits: [
-        "The indicator sheet in eight lines",
-        "Seven starter indicators, with formula, source and decision",
-        "Shared definitions to settle in writing",
-        "A reading calendar and the move from paper to screen",
+        'Seven figures to start with: three a week, four a month',
+        'For each one, the question it answers, how to work it out and the tool to take it from',
+        'Three words to define in writing before you measure',
+        'The move from spreadsheet to screen',
       ],
-      submit: "Get the template",
-      cover: { kicker: "PDF template · A4", title: "SMB dashboard", meta: "Seven indicators · sheets to fill in · 7 pages" },
+      submit: 'Get the template',
+      cover: { kicker: 'PDF template', title: 'SMB dashboard', meta: `Seven figures · one sheet to fill in · ${PAGES_PDF['modele-tableau-de-bord-pme']} pages` },
     },
   },
-  "plan-montee-en-competence-ia-equipe": {
+  'plan-montee-en-competence-ia-equipe': {
     mode: 'required',
     fr: {
-      kicker: "PDF · 9 pages · envoyé par e-mail",
-      h2: "Décidez qui former, et sur quelle tâche : recevez le plan de montée en compétence",
-      body: "Vous le recevez par e-mail, en PDF.",
+      kicker: `PDF · ${PAGES_PDF['plan-montee-en-competence-ia-equipe']} pages · envoyé par e-mail`,
+      h2: 'Décidez qui former, et sur quelle tâche : recevez le plan de montée en compétence',
+      body: 'Vous le recevez par e-mail, en PDF.',
       benefits: [
-        "Un inventaire des tâches et quatre niveaux cibles par rôle",
-        "Un parcours en cinq temps et six questions pour choisir un organisme",
-        "Les sept étapes du dossier OPCO, avec Qualiopi et les délais",
-        "Les relevés à 30, 60 et 90 jours",
+        "Une fiche pour lister les tâches de l'équipe et choisir la première",
+        'Quatre niveaux, avec la preuve de chacun',
+        "Six questions à poser à l'organisme, et comment demander le financement à votre OPCO",
+        'Le temps passé au départ, à 30 et à 90 jours',
       ],
-      submit: "Recevoir le plan",
-      cover: { kicker: "Plan PDF · A4", title: "Montée en compétence IA d'une équipe", meta: "Sept chapitres · à remplir · 9 pages" },
+      submit: 'Recevoir le plan',
+      cover: { kicker: 'Plan PDF', title: "Montée en compétence IA d'une équipe", meta: `Une fiche à remplir · ${PAGES_PDF['plan-montee-en-competence-ia-equipe']} pages` },
     },
     en: {
-      kicker: "PDF · 9 pages · sent by email",
-      h2: "Get the team AI upskilling plan in your inbox",
-      body: "You receive it by email, as a PDF.",
+      kicker: `PDF · ${PAGES_PDF['plan-montee-en-competence-ia-equipe']} pages · sent by email`,
+      h2: 'Get the team AI upskilling plan in your inbox',
+      body: 'You receive it by email, as a PDF.',
       benefits: [
-        "A task inventory and four target levels per role",
-        "A five-step path and six questions to choose a provider",
-        "The seven OPCO file steps, with Qualiopi and deadlines",
-        "Readings at 30, 60 and 90 days",
+        "A sheet to list the team's tasks and choose the first one",
+        'Four levels, with the proof of each',
+        'Six questions to ask the training provider, and how to ask your OPCO for funding',
+        'Time spent at the start, at 30 and at 90 days',
       ],
-      submit: "Get the plan",
-      cover: { kicker: "PDF plan · A4", title: "Team AI upskilling", meta: "Seven chapters · to fill in · 9 pages" },
+      submit: 'Get the plan',
+      cover: { kicker: 'PDF plan', title: 'Team AI upskilling', meta: `One sheet to fill in · ${PAGES_PDF['plan-montee-en-competence-ia-equipe']} pages` },
     },
   },
-  "grille-audit-visibilite-ia-geo": {
+  'grille-audit-visibilite-ia-geo': {
     mode: 'required',
     fr: {
-      kicker: "PDF · 8 pages · envoyé par e-mail",
+      kicker: `PDF · ${PAGES_PDF['grille-audit-visibilite-ia-geo']} pages · envoyé par e-mail`,
       h2: "Vérifiez si les assistants vous citent : recevez la grille d'audit de visibilité",
-      body: "Vous la recevez par e-mail, en PDF.",
+      body: 'Vous la recevez par e-mail, en PDF.',
       benefits: [
-        "Trois blocs : accès des robots, contenu, réponses des assistants",
-        "Ce que dit chaque éditeur de ses robots, et six contrôles",
-        "Une feuille de relevé pour dix questions et quatre assistants",
-        "Un tableau pour lire les écarts et décider",
+        'Quatre réglages qui laissent les assistants lire votre site',
+        "Cinq choses que votre page d'offre doit dire",
+        'Dix questions de client à poser à ChatGPT, Claude, Perplexity et Google',
+        "Cinq signaux d'alerte chez un prestataire",
       ],
-      submit: "Recevoir la grille",
-      cover: { kicker: "Grille PDF · A4", title: "Visibilité dans les moteurs IA", meta: "Trois blocs · sans outil payant · 8 pages" },
+      submit: 'Recevoir la grille',
+      cover: { kicker: 'Grille PDF', title: 'Visibilité dans les moteurs IA', meta: `Trois contrôles · ${PAGES_PDF['grille-audit-visibilite-ia-geo']} pages` },
     },
     en: {
-      kicker: "PDF · 8 pages · sent by email",
-      h2: "Get the AI search visibility audit grid in your inbox",
-      body: "You receive it by email, as a PDF.",
+      kicker: `PDF · ${PAGES_PDF['grille-audit-visibilite-ia-geo']} pages · sent by email`,
+      h2: 'Get the AI search visibility audit grid in your inbox',
+      body: 'You receive it by email, as a PDF.',
       benefits: [
-        "Three blocks: crawler access, content, assistant answers",
-        "What each publisher says about its crawlers, and six checks",
-        "A reading sheet for ten questions and four assistants",
-        "A table to read the gaps and decide",
+        'Four settings that let assistants read your website',
+        'Five things your offer page must say',
+        'Ten customer questions to ask ChatGPT, Claude, Perplexity and Google',
+        'Five warning signs in a provider',
       ],
-      submit: "Get the grid",
-      cover: { kicker: "PDF grid · A4", title: "AI search visibility", meta: "Three blocks · no paid tool · 8 pages" },
+      submit: 'Get the grid',
+      cover: { kicker: 'PDF grid', title: 'AI search visibility', meta: `Three checks · ${PAGES_PDF['grille-audit-visibilite-ia-geo']} pages` },
     },
   },
 };

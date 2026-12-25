@@ -1,0 +1,26 @@
+// Les six questions : les cases de l'ouverture, à la taille d'une ligne, et cette fois c'est le visiteur qui peint. Sans script : une case est une vraie case, le compte est un compteur CSS.
+import { teinte } from '../../kit-v15/teintes.mjs'; import { riche } from '../../kit-v15/textes.mjs';
+import { n, plan, passage, caseAuSol, cap } from './conformite-sol.mjs';
+const P = plan(6, 94, { fuite: .28, haut: .74 }), A = [16, 60], C = [44, 26], F = [92, 128], [l1, a1] = cap(A, C), [l2, a2] = cap(C, F);
+const trait = (o, a, l, cl, g, de = 0) => `<g transform="translate(${o[0]} ${o[1]}) rotate(${n(a)}) translate(${de} 0)"><g class="${cl}">${passage(l, 11, { graine: g, sec: de ? 4 : 0, debut: de ? 0 : 5, manques: 0 })}</g></g>`;
+const boite = (i) => `<svg class="c6-b" viewBox="0 0 142 104" width="142" height="104" aria-hidden="true" focusable="false">${P.dans(`<path class="c6-f" d="M0 0H104V104H0Z"/>${caseAuSol(104, 104, 11)}${trait(A, a1, l1 + 11, 'c6-a', 3 + i)}${trait(C, a2, l2 + 11, 'c6-c', 9 + i, -11)}`)}</svg>`;
+/** « Pour quoi faire ? Une finalité… » : la question, puis ce qu'il faut savoir y répondre. */
+const coupe = (t) => { const m = /^(.+? \?)\s+(.+)$/s.exec(t); return m ? [m[1], m[2]] : [t, '']; };
+export const questions6 = { fond: 'nuit', h: [1700, 1300], rend: (s, { nom, paras }) => {
+  const k = s.corps.findIndex((b) => b.etapes), l = s.corps[k].etapes, avant = s.corps.slice(0, k).filter((b) => b.p), apres = s.corps.slice(k + 1).filter((b) => b.p), id = (i) => `${s.id}-${i + 1}`;
+  return `<section class="s sombre c6" id="${s.id}" aria-labelledby="t-${s.id}" style="${teinte(nom, 'nuit')}" data-visuel><div class="c6-t"><h2 class="titre" id="t-${s.id}">${riche(s.h2)}</h2>${avant.map((b) => paras(b.p)).join('')}</div>
+<div class="c6-l"><p class="c6-m">${riche(s.mots.geste)}</p><ol>${l.map((t, i) => { const [q, r] = coupe(t); return `<li><input class="c6-i" type="checkbox" id="${id(i)}"${r ? ` aria-describedby="${id(i)}-r"` : ''} autocomplete="off"><label for="${id(i)}">${boite(i)}<span>${riche(q)}</span></label>${r ? `<div class="c6-r" id="${id(i)}-r">${paras(r)}</div>` : ''}</li>`; }).join('')}</ol></div>
+<div class="c6-n"><div><p class="c6-c1" aria-hidden="true"><b></b><span>${riche(s.mots.sur)}&nbsp;${l.length}</span></p><p>${riche(s.mots.note)}</p></div></div>
+<div class="c6-s">${apres.map((b) => paras(b.p)).join('')}</div></section>`; } };
+export const cssQuestions6 = `
+.c6{--fs:var(--fond);--cf-sol:var(--detail);counter-reset:regle;display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;gap:0 clamp(40px,5.6vw,96px)}
+.c6-t{display:grid;gap:18px;align-content:start}.c6-t h2{font-size:calc(clamp(32px,3.3vw,52px)*var(--ech))}.c6-l{grid-column:2;grid-row:1/3}.c6-l ol{list-style:none;padding:0}.c6-m{font-weight:700;color:var(--detail)!important;padding-bottom:14px}
+.c6 li{position:relative;display:grid;grid-template-columns:142px minmax(0,1fr);gap:4px 26px;padding:20px 0;border-top:3px solid var(--bord)}.c6 li:last-child{border-bottom:3px solid var(--bord)}
+.c6-i{position:absolute;left:0;top:20px;width:142px;height:104px;margin:0;opacity:0;cursor:pointer}.c6 label{display:contents;cursor:pointer}.c6 label>span{align-self:end;font-family:var(--titre);font-weight:800;font-size:clamp(22px,1.75vw,27px);line-height:1.18;letter-spacing:-.012em;color:var(--t)}.c6 label>span::after{content:"";position:absolute;inset:0;z-index:1}.c6-b{grid-row:1/3;overflow:visible;align-self:center}.c6-r{grid-column:2;align-self:start}
+.c6-f{fill:var(--loin)}.c6 .cf-bande{fill:var(--papier);transition:fill .2s}.c6 li:hover .c6-f{fill:var(--objet)}.c6-i:focus-visible+label .c6-b{outline:3px solid var(--detail);outline-offset:5px;border-radius:3px}
+.c6-a,.c6-c{transform:scaleX(0);transform-origin:0 0;visibility:hidden}.c6-i:checked+label .c6-a,.c6-i:checked+label .c6-c{transform:none;visibility:visible}.c6-i:checked{counter-increment:regle}
+.c6-n{padding-top:clamp(40px,9vh,110px)}.c6-n>div{position:sticky;top:calc(100vh - clamp(230px,26vw,390px));display:grid;gap:18px}.c6-n p:last-child{font-size:var(--petit);max-width:22em}.c6-c1{display:flex;align-items:baseline;gap:18px;font-family:var(--titre);font-weight:800;letter-spacing:-.03em;color:var(--t)!important;font-size:clamp(30px,3vw,46px);line-height:1}.c6-c1 b{font-size:clamp(130px,15vw,230px);line-height:.74;letter-spacing:-.05em;color:var(--detail)!important;font-weight:800;font-variant-numeric:tabular-nums}.c6-c1 b::before{content:counter(regle)}
+.c6-s{grid-column:2;display:grid;gap:16px;padding-top:clamp(34px,6vh,60px)}
+@media (prefers-reduced-motion:no-preference){.c6-i:checked+label .c6-a{transition:transform .14s linear}.c6-i:checked+label .c6-c{transition:transform .3s cubic-bezier(.2,.7,.2,1) .13s}}
+@media (max-width:900px){.c6{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.c6-l,.c6-s{grid-column:1;grid-row:auto}.c6-l{padding-top:26px}.c6 li{grid-template-columns:92px minmax(0,1fr);gap:5px 16px;padding:18px 0}.c6-i{width:92px;height:68px;top:18px}.c6-b{width:92px;height:auto;align-self:start;grid-row:1}.c6 label>span{align-self:center}.c6-r{grid-column:1/-1}.c6-n{padding-top:26px}.c6-n>div{position:static;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:20px}.c6-c1{gap:10px;font-size:24px}.c6-c1 b{font-size:96px}.c6-s{padding-top:30px}}
+`;

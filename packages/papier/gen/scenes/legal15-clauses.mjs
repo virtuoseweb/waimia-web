@@ -11,7 +11,9 @@ const texte = (t) => cles(lies(riche(t)));
 
 export function clauses(mod) {
   const L = mod.sections, som = L.find((s) => s.id === 'sommaire'), Q = new Map(liens(som?.a?.corps).map(([t, u]) => [u.slice(1), t])); let k = 0;
-  const l = L.slice(1).filter((s) => s !== som && s.bloc !== 'cloture').map((s) => {
+  // un texte sans titre n'est pas une clause : ni numéro, ni ligne au sommaire, il finit celle d'avant
+  const parts = L.slice(1).filter((s) => s !== som && s.bloc !== 'cloture').reduce((a, s) => { const p = a.at(-1); if (!s.h2 && !s.titre && s.bloc === 'partie' && p?.bloc === 'partie') a[a.length - 1] = { ...p, corps: [...p.corps, ...s.corps] }; else a.push(s); return a; }, []);
+  const l = parts.map((s) => {
     const titre = s.h2 || s.titre || '', art = /^(Article) (\d+\.) (.+)$/.exec(titre), resume = s.bloc === 'tableau';
     const corps = resume ? [{ table: s }, ...(s.note ? [{ note: s.note }] : [])] : s.bloc === 'depliant' ? [s.a, s.b].flatMap((v) => [...(v.t ? [{ h3: v.t }] : []), { puces: v.l }]) : s.corps;
     if (!corps) throw new Error(`clause ${s.id} : bloc ${s.bloc} sans corps connu`);

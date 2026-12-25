@@ -1,37 +1,20 @@
 ---
-// Page · /ressources/outils · vue filtrée du hub Ressources (2026-10-11).
+// Route · /ressources/outils · les outils gratuits, rangés par ce qu'ils demandent. Vue « outils » de /ressources.
+// Texte : packages/papier/textes/index-outils.mjs. Dessin : packages/papier/gen/index-outils-v4.mjs.
+// Indexation CALCULÉE (src/lib/seo/hub-index.ts) : indexée dès 3 outils indexables.
 export const prerender = true;
 
-// Même composant que /ressources (ResourcesHub), HTML filtré côté serveur sur le type
-// « outils » : URL de la pastille de filtre, canonical auto-référent, title/description
-// propres ; la tête (H1, chapô) est celle de /ressources (décision Simon du 15/10/2026).
-// Indexation CALCULÉE (src/lib/seo/hub-index.ts) : indexée dès 3 items indexables.
-import Base from '../../../layouts/Base.astro';
-import ResourcesHub from '../../../components/ui/organisms/ResourcesHub.astro';
-import { SITE } from '../../../site.config';
-import { buildCollectionPage } from '../../../lib/seo/schema-builder';
+import Papier from '../../../layouts/Papier.astro';
+import { RESOURCE_VIEWS } from '../../../data/ressources-hub-sections';
+import { pageUnique } from '../../../lib/papier';
 import { getResourceItems } from '../../../lib/resources-hub';
 import { hubNoindex } from '../../../lib/seo/hub-index';
-import { RESOURCE_VIEWS } from '../../../data/ressources-hub-sections';
-import { langFromPath } from '../../../lib/i18n';
+import { buildCollectionPage } from '../../../lib/seo/schema-builder';
+import { SITE } from '../../../site.config';
 
-const lang = langFromPath(Astro.url.pathname);
-const isFr = lang === 'fr';
+const { page, jsonLd } = await pageUnique('index-outils');
 const v = RESOURCE_VIEWS.outils;
-const items = await getResourceItems();
-const shown = items.filter((i) => i.kind === 'outils');
-
-const collectionLd = buildCollectionPage(
-  isFr ? v.collection_name_fr : v.collection_name_en,
-  isFr ? v.collection_desc_fr : v.collection_desc_en,
-  shown.map((i) => `${SITE.url}${i.href}`),
-);
+const outils = (await getResourceItems()).filter((i) => i.kind === 'outils');
+const liste = buildCollectionPage(v.collection_name_fr, v.collection_desc_fr, outils.map((i) => `${SITE.url}${i.href}`));
 ---
-<Base
-  title={isFr ? v.title_fr : v.title_en}
-  description={isFr ? v.description_fr : v.description_en}
-  jsonLd={collectionLd}
-  noindex={hubNoindex(shown.length)}
->
-  <ResourcesHub items={items} activeKind="outils" />
-</Base>
+<Papier title={v.title_fr} description={v.description_fr} noindex={hubNoindex(outils.length)} jsonLd={[liste, ...jsonLd]} page={page} />

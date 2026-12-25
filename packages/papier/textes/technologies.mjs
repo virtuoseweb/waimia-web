@@ -1,6 +1,11 @@
-export default {
-  page: { modele: 'technologies', route: '/technologies', requete: 'stack ia pour pme', title: 'Stack IA pour PME : n8n, Make, Claude, OpenAI, code remis' },
+import n8n from './templates-n8n.mjs';
 
+// Le nombre de modèles n8n se lit sur leur page ; s'il n'y est pas, la phrase s'écrit sans lui.
+const NB = Object.keys(n8n.sections?.find((s) => s.id === 'liste')?.lignes ?? {}).length;
+const MODELES = `${NB ? `${['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize'][NB] ?? NB} ` : ''}modèles`;
+
+export default {
+  page: { modele: 'technologies', route: '/technologies', requete: 'stack ia pour pme', title: 'Stack IA pour PME\u00a0: n8n, Make, Claude, OpenAI, code remis', description: 'Stack IA pour PME par couche\u00a0: n8n et Make pour automatiser, Claude et OpenAI pour les agents, API et MCP pour brancher vos outils. Code remis. Audit gratuit.' },
 
   sections: [
     { id: 'heros', fond: 'nuit (sombre)', 
@@ -46,7 +51,7 @@ export default {
 
     { id: 'etages', fond: 'papier', 
       trajet: { h2: 'Un e-mail arrive : ce que n8n et Claude en font',
-        intro: "C'est l'un de nos dix modèles n8n. Tous ont tourné sur un vrai compte ; seul le message est inventé.",
+        intro: `C'est l'un de nos ${MODELES} n8n. Tous ont tourné sur un vrai compte ; seul le message est inventé.`,
         champs: ['De', 'Objet', 'Message'],
         message: { de: 'Claire Morel', objet: 'Fauteuils de bureau', corps: "Bonjour, pouvez-vous nous faire un devis pour dix fauteuils, livrés à Mérignac ? Merci d'avance." },
         resultat: { categorie: 'demande_devis', titre: 'Résumé', resume: 'Une cliente veut le prix de dix fauteuils, livraison à Mérignac.', brouillon: 'Bonjour Madame Morel, merci pour votre message. Quel modèle vous plaît, et à quel étage livrons-nous ?', envoyer: 'Envoyer' },
@@ -61,7 +66,7 @@ export default {
       intro: "Une [automatisation](/services/automatisations) avant un agent IA, si elle suffit. Un logiciel du marché avant du sur-mesure. Les dix outils sont dessinés.",
       table: { legende: "Étage par étage, de l'automatisation au site", tetes: ['Outil', 'Nous le prenons si', 'Nous le laissons si'], etages: [3, 3, 2, 2], lignes: [
         ['Make, [trier ses e-mails pas à pas](/ressources/guides/tutoriel-make-tri-emails-claude)', "Votre équipe veut corriger l'automatisation elle-même", 'Vos données ne doivent pas quitter votre serveur'],
-        ['n8n, [dix modèles à importer](/ressources/templates-n8n)', 'Dix étapes, des milliers de départs par mois, ou votre serveur', "Vous reliez deux logiciels : Make suffit"],
+        [`n8n, [${NB ? '' : 'des '}${MODELES} à importer](/ressources/templates-n8n)`, 'Dix étapes, des milliers de départs par mois, ou votre serveur', "Vous reliez deux logiciels : Make suffit"],
         ['du code', "La logique dépasse ce qu'une plateforme fait proprement", 'n8n ou Make le font déjà'],
         ["Claude, [l'intégrer dans votre entreprise](/services/integration-claude)", 'Vous partez de zéro, avec des logiciels à connecter', 'Vos équipes travaillent déjà avec ChatGPT'],
         ['OpenAI, [ChatGPT dans vos outils](/services/integration-chatgpt-openai)', "Vos équipes l'utilisent déjà", 'Vous partez de zéro : nous connaissons mieux Claude'],

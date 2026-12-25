@@ -1,100 +1,49 @@
 ---
-/**
- * Template loader · /equipe/[...slug] · CMS git-based phase auteurs
- *
- * SSG mode : getStaticPaths() injecte l'entry auteur en props.
- * Auto-jointure : récupère tous les contenus de cet auteur depuis blog,
- * cookbooks, livresBlancs (veille IA + field notes = blog.type). Filtre + tri par publishedAt desc.
- */
+// Route · /equipe/<slug> · la page d'une personne.
+// Fiche (nom, rôle, photo, profils) : src/content/authors. Texte : packages/papier/textes/auteur.mjs.
+// Dessin : packages/papier/gen/auteur-v9.mjs.
 export const prerender = true;
 
-import { getCollection } from 'astro:content';
-import { getLiveCollection } from '../../lib/live-collection';
-import type { CollectionEntry } from 'astro:content';
-import AuthorPageTemplate from '../../components/templates/AuthorPageTemplate.astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Papier from '../../layouts/Papier.astro';
+import { pageUnique } from '../../lib/papier';
+import { buildPerson, buildProfilePage, FRANCE_NUM_PROFILE } from '../../lib/seo/schema-builder';
 
 export async function getStaticPaths() {
   const entries = await getCollection('authors');
-  return entries
-    .filter((entry) => !entry.data.seo?.noindex)
-    .map((entry) => ({
-      params: { slug: entry.id },
-      props: { entry },
-    }));
+  return entries.filter((entry) => !entry.data.seo?.noindex).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 
-// SEO état final : collections cookbooks + livresBlancs supprimées ; il reste le blog in-silo.
-type AuthorLinkedEntry = CollectionEntry<'blog'>;
-
-type AuthorRef = string | { id?: string; slug?: string; name?: string };
 type Props = { entry: CollectionEntry<'authors'> };
-
 const { entry } = Astro.props as Props;
-const slug = entry.id;
+const d = entry.data;
 
-// Corps « Pourquoi Waimia » pré-rendu (décision nuit 0018) : le markdown MDX est devenu
-// une donnée (body_sections[0].html_fr), forwardé au slot par défaut → prose-aside.
-const bodyHtml = entry.data.body_sections?.[0]?.html_fr ?? '';
+// Le texte et le dessin sont ceux d'une personne : la suivante demande les siens, au lieu de recevoir ceux d'une autre.
+const { contenu, page, jsonLd } = await pageUnique('auteur');
+if (contenu.page.route !== `/equipe/${entry.id}`) throw new Error(`/equipe/${entry.id} : page à écrire dans packages/papier/textes`);
 
-// Auto-jointure : tous les contenus de cet auteur, triés par date desc.
-// SEO état final : cookbooks + livres-blancs supprimés ; il reste le blog in-silo.
-const [allBlog] = await Promise.all([
-  getLiveCollection('blog'),
-]);
+// Compétences balisées : celles que la page nomme. « Automatisation (n8n, Make) » donne trois mots, gardés s'ils s'y lisent.
+const nu = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '');
+const lisible = nu(page.corps.replace(/<(script|style|svg)\b[\s\S]*?<\/\1>|<[^>]+>/g, ' '));
+const knowsAbout = d.expertise
+  .flatMap((e) => e.split(/[(),·]| et /).map((mot) => mot.trim()))
+  .filter((mot, i, tous) => mot && lisible.includes(nu(mot)) && tous.findIndex((autre) => nu(autre) === nu(mot)) === i);
 
-// Filtre par auteur — la ref `author: reference('authors')` n'est pas encore appliquée
-// dans toutes les collections (B4 le fera). Pour l'instant, on tente plusieurs patterns
-// pour rester robuste : entry.data.author?.id (ref) ou entry.data.author?.slug ou
-// entry.data.author?.name === entry.data.title_fr (legacy string author).
-const getAuthor = (contentEntry: AuthorLinkedEntry): AuthorRef | undefined => {
-  if (!('author' in contentEntry.data)) return undefined;
-  return contentEntry.data.author as AuthorRef | undefined;
-};
-
-const matchAuthor = (contentEntry: AuthorLinkedEntry) => {
-  const author = getAuthor(contentEntry);
-  if (!author) return false;
-  // Pattern reference (post-B4)
-  if (typeof author === 'object' && author.id === slug) return true;
-  if (typeof author === 'object' && author.slug === slug) return true;
-  // Pattern legacy { name, url }
-  if (typeof author === 'object' && author.name === entry.data.title_fr) return true;
-  // Pattern string slug direct
-  if (typeof author === 'string' && author === slug) return true;
-  return false;
-};
-
-const sortByDate = <T extends { data: { publishedAt: Date } }>(items: T[]) =>
-  [...items].sort(
-    (a, b) =>
-      new Date(b.data.publishedAt).getTime() - new Date(a.data.publishedAt).getTime(),
-  );
-
-const blogByAuthor = sortByDate(allBlog.filter(matchAuthor));
-// Les types legacy-routés (field-note / veille-ia) ont leurs propres groupes
-// (hrefBase dédié dans AuthorPageTemplate) — exclus des groupes blog classiques.
-const isLegacy = (contentEntry: CollectionEntry<'blog'>) =>
-  contentEntry.data.type === 'field-note' || contentEntry.data.type === 'veille-ia';
-const essays = blogByAuthor.filter(
-  (contentEntry) => contentEntry.data.editorialType === 'Essay' && !isLegacy(contentEntry),
-);
-const shortPosts = blogByAuthor.filter(
-  (contentEntry) => contentEntry.data.editorialType === 'Field Note' && !isLegacy(contentEntry),
-);
-const fieldNotes = blogByAuthor.filter((contentEntry) => contentEntry.data.type === 'field-note');
-const veilleIA = blogByAuthor.filter((contentEntry) => contentEntry.data.type === 'veille-ia');
-const cookbooks: AuthorLinkedEntry[] = [];
-const livresBlancs: AuthorLinkedEntry[] = [];
+const { linkedin, x, github, website, bluesky, mastodon } = d.social ?? {};
+const profils = [linkedin, x, github, website, bluesky, mastodon, FRANCE_NUM_PROFILE].filter((u): u is string => Boolean(u));
+const personLd = buildPerson({
+  slug: entry.id,
+  name: d.title_fr,
+  jobTitle: d.role_fr,
+  description: d.description_fr,
+  image: d.photo,
+  sameAs: [...new Set(profils)],
+  knowsAbout,
+});
 ---
-
-<AuthorPageTemplate
-  author={entry.data}
-  essays={essays}
-  shortPosts={shortPosts}
-  cookbooks={cookbooks}
-  livresBlancs={livresBlancs}
-  veilleIA={veilleIA}
-  fieldNotes={fieldNotes}
->
-  <Fragment set:html={bodyHtml} />
-</AuthorPageTemplate>
+<Papier
+  title={d.seoTitle_fr ?? contenu.page.title}
+  description={d.description_fr}
+  jsonLd={[...jsonLd, personLd, buildProfilePage({ slug: entry.id, name: d.title_fr })]}
+  page={page}
+/>

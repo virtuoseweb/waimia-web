@@ -1,56 +1,13 @@
 ---
-// Route · /blog · vue « articles » du hub Ressources (ResourcesHub), 2026-10-26.
-//
-// Même composant que /ressources (recherche, filtres par type et par thème, cartes) : la page
-// ne porte plus que ce qui lui est propre, à savoir son title, sa description, son JSON-LD
-// CollectionPage et le maillage interne du blog (money pages et preuve). Les articles gardent
-// leur URL /blog/<slug>. Les actualités ont leur propre vue : /actualites.
+// Route · /blog · tous les articles, à trier par sujet et par durée de lecture.
+// Texte : packages/papier/textes/index-blog.mjs. Dessin : packages/papier/gen/index-blog-v5.mjs.
+// Les articles gardent leur adresse /blog/<slug> ; les actualités ont leur propre liste, /actualites.
 export const prerender = true;
 
-import Base from '../../layouts/Base.astro';
-import ResourcesHub from '../../components/ui/organisms/ResourcesHub.astro';
-import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
-import EditorialProse from '../../components/sections/EditorialProse.astro';
-import ArticleGrid from '../../components/sections/ArticleGrid.astro';
-import type { SectionData } from '@waimia/ds-kernel';
-import { SITE } from '../../site.config';
-import { langFromPath } from '../../lib/i18n';
-import { getResourceItems } from '../../lib/resources-hub';
-import { buildCollectionPage } from '../../lib/seo/schema-builder';
-import { hubNoindex } from '../../lib/seo/hub-index';
-import { meshForBlogHub } from '../../lib/internal-mesh';
-import { RESOURCE_VIEWS, g9Blocks } from '../../data/ressources-hub-sections';
+import Papier from '../../layouts/Papier.astro';
+import { pageUnique } from '../../lib/papier';
+import { pageListe } from '../../lib/papier-listes';
 
-const lang = langFromPath(Astro.url.pathname);
-const isFr = lang === 'fr';
-const v = RESOURCE_VIEWS.articles;
-const items = await getResourceItems();
-const shown = items.filter((i) => i.kind === 'articles');
-// Gabarit G9 : introduction, sélection de six, regroupement par sous-thème (ressources-hub-sections.ts).
-const g9 = g9Blocks('articles', items);
-
-const collectionLd = buildCollectionPage(
-  isFr ? v.collection_name_fr : v.collection_name_en,
-  isFr ? v.collection_desc_fr : v.collection_desc_en,
-  shown.map((i) => `${SITE.url}${i.href}`),
-);
-
-// Maillage interne dérivé (source unique internal-mesh, routes réelles, 0 self-link) :
-// hub blog → money pages (services ciblés par les billets) + preuve (hub cas clients).
-const meshSection = { ...meshForBlogHub(lang), background: 'paper-3' as const } as unknown as SectionData;
+const { title, description, noindex, jsonLd, page } = pageListe(await pageUnique('index-blog'));
 ---
-<Base
-  title={isFr ? v.title_fr : v.title_en}
-  description={isFr ? v.description_fr : v.description_en}
-  jsonLd={collectionLd}
-  noindex={hubNoindex(shown.length)}
->
-  <ResourcesHub items={items} activeKind="articles">
-    <Fragment slot="after-list">
-      <EditorialProse data={g9.intro} lang={lang} />
-      <ArticleGrid data={g9.selection} lang={lang} srTitle="Sélection éditoriale" />
-      <EditorialProse data={g9.groups} lang={lang} />
-      <SectionsRenderer sections={[meshSection]} lang={lang} />
-    </Fragment>
-  </ResourcesHub>
-</Base>
+<Papier title={title} description={description} noindex={noindex} jsonLd={jsonLd} page={page} />

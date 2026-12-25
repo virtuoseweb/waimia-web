@@ -11,7 +11,7 @@ import { upsertSubscriber } from "../../lib/mailerlite";
 import { sendLettreAlert } from "../../lib/lettre-alert";
 import { maskEmail } from "../../lib/mask-email";
 import { answerForm } from "../../lib/native-form";
-import WelcomeNewsletter from "../../lib/emails/WelcomeNewsletter";
+import WelcomeNewsletter, { welcomeSubject } from "../../lib/emails/WelcomeNewsletter";
 import { z } from "zod";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, refererPath } from "../../lib/lead-source";
 import { hasTiming, isBotSubmission } from "../../lib/honeypot";
@@ -168,7 +168,7 @@ const handle = async (request: Request): Promise<Response> => {
     try {
       await sendEmail({
         to: email,
-        subject: "Bienvenue · Waimia",
+        subject: welcomeSubject(),
         html: WelcomeNewsletter({ firstName }),
         tags: [{ name: "event", value: "newsletter_signup" }, leadCanalTag(source)],
       });

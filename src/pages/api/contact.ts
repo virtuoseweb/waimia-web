@@ -9,7 +9,7 @@ import { upsertSubscriber } from "../../lib/mailerlite";
 import { sendLettreAlert } from "../../lib/lettre-alert";
 import { maskEmail } from "../../lib/mask-email";
 import { answerForm } from "../../lib/native-form";
-import ContactConfirmation from "../../lib/emails/ContactConfirmation";
+import ContactConfirmation, { contactSubject } from "../../lib/emails/ContactConfirmation";
 import InternalLeadAlert, { internalLeadSubject } from "../../lib/emails/InternalLeadAlert";
 import { z } from "zod";
 import { hasTiming, isBotSubmission } from "../../lib/honeypot";
@@ -196,7 +196,7 @@ const handle = async (request: Request): Promise<Response> => {
     try {
       await sendEmail({
         to: email,
-        subject: `${brief ? "Votre message est arrivé" : "Votre demande est arrivée"} · Waimia`,
+        subject: contactSubject(),
         html: ContactConfirmation({ firstName, brief, tache }),
         tags: [{ name: "event", value: "contact_submitted" }],
         replyTo: EMAIL_INTERNAL_TO,

@@ -1,0 +1,26 @@
+---
+// Route · /lp · l'orientation des campagnes : un tiroir par page de src/content/lp. Ni menu ni fil d'Ariane, jamais dans l'index.
+// Le texte reste dans src/content/lp/hub.json. Mise en page : packages/papier/textes/index-lp.mjs. Dessin : packages/papier/gen/index-lp-v1.mjs.
+export const prerender = true;
+
+import { getEntry } from 'astro:content';
+import Papier from '../../layouts/Papier.astro';
+import { pageUnique } from '../../lib/papier';
+import { buildService } from '../../lib/seo/schema-builder';
+
+const entry = await getEntry('lp', 'hub');
+if (!entry) throw new Error('lp/hub.json introuvable');
+const d = entry.data;
+const { contenu, page, jsonLd } = await pageUnique('index-lp');
+// la description annonce le nombre de campagnes : il suit la liste affichée
+const description = contenu.page.description;
+const serviceLd = buildService({
+  name: d.title_fr,
+  description,
+  serviceType: d.seo?.serviceType,
+  priceRange: d.seo?.priceRange,
+  priceMin: d.seo?.priceMin,
+  priceMax: d.seo?.priceMax,
+});
+---
+<Papier title={d.title_fr} description={description} jsonLd={[serviceLd, ...jsonLd]} noindex page={page} />

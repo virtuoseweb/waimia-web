@@ -18,6 +18,10 @@ const lierTexte = (texte, max, bloc, suiteBalise) => {
   return r;
 };
 const NOMBRE = /(?<![\wÀ-ÿ-])(?:dix|vingt|trente|quarante|cinquante|soixante|quatre-vingt)(?:-(?:et|dix|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|onze|douze|treize|quatorze|quinze|seize))+(?![\wÀ-ÿ-])/gi;
+// « confieriez-vous », « attire-t-elle », « d'expert-comptable ? » : un titre ne se coupe pas au trait d'union. Le mot se lie avec ce qu'une insécable lui attache (une ligne se coupe devant un bloc, insécable ou pas), sauf si ce groupe devient trop long pour le téléphone ; jamais dans un groupe déjà lié, dont la largeur se mesurerait trop courte
+const COMPOSE = /(?<![\p{L}\p{N}’-])(?:[ldnscjmt]’|qu’)?\p{L}+(?:-\p{L}+)+(?![\p{L}\p{N}-])/iu;
+const tient = (m) => { const c = COMPOSE.exec(m); return !c || c[0].length > 19 || (em(m) > 8 && /\p{L}/u.test(m.slice(0, c.index).replace(/&nbsp;/g, ''))) ? m : `<bdi class="lie">${m}</bdi>`; };
+const tientTout = (t) => t.split(/(<bdi class="lie">[^<]*<\/bdi>)/).map((x, i) => (i % 2 ? x : x.replace(/[^ \n\t]+/g, tient))).join('');
 const entier = (t) => (t.includes('class="lie"') ? `<bdi class="lie-t">${t}</bdi>` : t);
 const BREF = /^(?:[ldnscjm]’|qu’)?\p{L}{1,3}[.?!]?$/u, sansBdi = (x) => x.replace(/<\/?bdi[^>]*>/g, '');
 const bouts = (t, max, debut, fin) => {
@@ -25,9 +29,9 @@ const bouts = (t, max, debut, fin) => {
   const joint = (a, b) => { const x = `${sansBdi(a)} ${sansBdi(b)}`; return em(x) <= max ? x.replace(/ /g, '&nbsp;') : `<bdi class="lie">${x}</bdi>`; };
   if (fin && BREF.test(T.at(-1)) && em(sansBdi(T.at(-2)) + ' ' + T.at(-1)) <= 8.2) T.splice(-2, 2, joint(T.at(-2), T.at(-1)));
   if (debut && T.length > 2 && BREF.test(T[0]) && /^<bdi|&nbsp;/.test(T[1]) && em(T[0] + ' ' + sansBdi(T[1])) <= 10) T.splice(0, 2, joint(T[0], T[1]));
-  return (/^\s/.test(t) ? ' ' : '') + T.join(' ') + (/\s$/.test(t) ? ' ' : '');
+  return (/^[ \n\t]/.test(t) ? ' ' : '') + T.join(' ') + (/[ \n\t]$/.test(t) ? ' ' : '');
 };
-const lierHtml = (html, max, bloc, rang = 0) => { const p = html.split(/(<svg[\s\S]*?<\/svg>|<[^>]+>)/); const mots = p.flatMap((x, i) => (i % 2 || !x.trim() ? [] : [i])); return p.map((x, i) => (i % 2 || !x.trim() || p[i - 1] === '<bdi class="lie">' ? x : entier(((y) => (rang ? bouts(y, max, rang === 1 && i === mots[0], i === mots.at(-1)) : y))(lierTexte(x, max, bloc, !!p[i + 1] && !/^<(?:br|svg|\/)/.test(p[i + 1]))).replace(NOMBRE, (n) => (bloc ? `<bdi class="lie">${n}</bdi>` : n))))).join(''); };
+const lierHtml = (html, max, bloc, rang = 0) => { const p = html.split(/(<svg[\s\S]*?<\/svg>|<[^>]+>)/); const mots = p.flatMap((x, i) => (i % 2 || !x.trim() ? [] : [i])); return p.map((x, i) => (i % 2 || !x.trim() || p[i - 1] === '<bdi class="lie">' ? x : entier((!bloc || /bi-un/.test(p[i - 1]) ? (y) => y : tientTout)(((y) => (rang ? bouts(y, max, rang === 1 && i === mots[0], i === mots.at(-1)) : y))(lierTexte(x, max, bloc, !!p[i + 1] && !/^<(?:br|svg|\/)/.test(p[i + 1]))).replace(NOMBRE, (n) => (bloc ? `<bdi class="lie">${n}</bdi>` : n)))))).join(''); };
 export const lier = (html) => html
   .replace(/(<h([123])\b[^>]*>)([\s\S]*?)(<\/h\2>)/g, (x, a, n, c, b) => a + lierHtml(c, n === '1' ? 5 : 3.4, true, n < 3 ? +n : 0) + b)
   .replace(/(<(a|button)\b[^>]*class="(?:[^"]* )?btn(?: [^"]*)?"[^>]*>)([\s\S]*?)(<\/\2>)/g, (x, a, n, c, b) => a + lierHtml(c, 11, false) + b)

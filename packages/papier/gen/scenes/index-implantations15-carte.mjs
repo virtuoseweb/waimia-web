@@ -17,7 +17,9 @@ const MAISON = `<path class="kio-o" d="M10 172L-34 158L-34 112L30 60L64 172Z"/><
 D.bordeaux = `<g transform="translate(-41 -99) scale(.576)">${MAISON}</g>`;
 export const maison = (c = '') => `<svg class="kic-ma ${c}" viewBox="-36 -8 188 182" ${cache}>${MAISON}</svg>`;
 export const BATEAU = `<path class="kio-2" d="M-40 -20H40L28 0H-28Z"/><path class="kio-7" d="M-3 -92H3V-20H-3Z"/><path class="kio-1" d="M7 -86L42 -28H7Z"/><path class="kio-3" d="M-7 -78V-28H-34Z"/>`;
-export const objet = (slug, c = '') => { if (!D[slug]) throw new Error('ville sans objet : ' + slug); return `<svg class="kio ${c}" viewBox="-66 -100 132 116" ${cache}>${D[slug]}</svg>`; };
+// une ville neuve a une maison, en attendant son objet
+const LOGIS = `${om(-38, 42)}<path class="kio-2" d="M-38 -54H42V0H-38Z"/><path class="kio-5" d="M22 -98H36V-70H22Z"/><path class="kio-6" d="M-50 -50L-28 -88H32L54 -50Z"/><path class="kio-7" d="M-22 -42H14V-10H-22Z"/><path class="kio-5" d="M23 -34H36V0H23Z"/>`;
+export const objet = (slug, c = '') => `<svg class="kio ${c}" viewBox="-66 -100 132 116" ${cache}>${D[slug] ?? LOGIS}</svg>`;
 export const dessin = (slug) => D[slug];
 export const feuille = (id) => `<g id="${id}"><path class="kic-me" d="${FEUILLE}"/><path class="kic-m2" d="${OMBRES}"/><path class="kic-ep" transform="translate(-7 9)" d="${TERRE}"/><path class="kic-te" d="${TERRE}"/><clipPath id="${id}c"><path d="${TERRE}"/></clipPath><path class="kic-t2" clip-path="url(#${id}c)" d="${OMBRES}"/></g>`;
 export const ombre = `<path class="kic-om" transform="translate(-22 28)" d="${FEUILLE}"/>`;

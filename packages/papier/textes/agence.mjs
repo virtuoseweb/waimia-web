@@ -1,9 +1,16 @@
+import cat from '../donnees/catalogue.mjs';
+
+// Les villes qui ont leur page, par ordre alphabétique ; le nom vient de l'adresse : « aix-en-provence » s'écrit « Aix-en-Provence »
+const nomDe = (slug) => slug.split('-').map((m) => (/^(?:en|sur|sous|la|le|les|de|du|des|aux?)$/.test(m) ? m : m[0].toUpperCase() + m.slice(1))).join('-');
+const VILLES = cat.filter((c) => c.genre === 'implantations' && !c.noindex).map((c) => [nomDe(c.slug), c.url]).sort(([a], [b]) => a.localeCompare(b, 'fr')).map(([nom, u]) => `[${nom}](${u})`).join(', ');
+
 export default {
-  page: { modele: 'agence', route: '/agence', requete: '', title: "Waimia, studio IA indépendant : de l'audit au code remis" },
+  page: { modele: 'agence', route: '/agence', requete: '', title: "Waimia, studio IA indépendant\u00a0: de l'audit au code remis", description: 'Waimia, studio de développement IA indépendant à Bordeaux\u00a0: Simon Beros audite, construit et transfère code et workflows. Audit gratuit de 45 min en visio.' },
 
 
   sections: [
     { id: 'heros', fond: 'rue, nuit (sombre)', img: '/images/simon/simon-beros.webp',
+      fil: [['Accueil', '/'], ['Le studio']],
       h1: 'Un studio de développement IA. Solo, et assumé.',
       reponse: "Waimia est une agence IA pour TPE et PME, basée à Bordeaux et active à distance partout en France. Simon Beros y travaille seul : il audite vos processus, construit vos outils d'intelligence artificielle et les met en production. **Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.**",
       suite: "Automatisations, agents IA et applications métier pour TPE et PME. Nous vous remettons les clés en cours de route.",
@@ -78,7 +85,7 @@ export default {
         { h3: 'Amploi publie sans nous', secteur: 'RH et santé au travail', p: "L'équipe confie un sujet à un agent Claude, il écrit, et le site se met à jour. Douze heures de publication tiennent en une heure d'échange (notre estimation, décembre 2026).", lien: "[Le cas Amploi](/cas-clients/amploi)" },
         { h3: "Createca demande en français, l'agent corrige", secteur: 'Art-thérapie et formation', p: "L'agent IA modifie le site, vérifie, puis attend l'accord de l'équipe. Un guide sans jargon dit comment annuler.", lien: '[Le site de Createca](/cas-clients/createca)' },
         { h3: "Inbound Value a l'outil chez elle", secteur: 'Agence B2B, cliente et partenaire', p: "La photo montre son site, fait par d'autres. Notre travail : une IA qui fabrique des pages de preuves.", lien: '[Le cas Inbound Value](/cas-clients/inbound-value)' }],
-      suite: "Sept projets livrés, à des clients nommés : [tous les cas clients](/cas-clients).",
+      suite: "Chaque projet livré porte le nom de son client : [tous les cas clients](/cas-clients).",
       avis: "Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation." },
 
     { id: 'questions', ancres: ['prix'], fond: 'papier', 
@@ -89,7 +96,7 @@ export default {
         ['Outils', 'n8n, Make, Claude et OpenAI : [la stack, couche par couche](/technologies)'],
         ['Référencé', "Activateur [France Num](https://www.francenum.gouv.fr/activateurs/beros-simon), portail de l'État pour le numérique des PME"],
       ] },
-      villes: ['Un bureau à Bordeaux, une page par ville', '[Bordeaux](/implantations/bordeaux), [Dijon](/implantations/dijon), [Lille](/implantations/lille), [Lyon](/implantations/lyon), [Marseille](/implantations/marseille), [Montpellier](/implantations/montpellier), [Nantes](/implantations/nantes), [Paris](/implantations/paris), [Strasbourg](/implantations/strasbourg), [Toulouse](/implantations/toulouse)'],
+      villes: ['Un bureau à Bordeaux, une page par ville', VILLES],
       questions: [
         { q: "Faut-il tout payer d'avance ?", r: ["Non. La moitié à la commande, l'autre moitié à la livraison."] },
         { q: 'Peut-on arrêter le forfait mensuel ?', r: ["Oui, quand vous voulez. Il comprend 30 € d'hébergement par mois : voir [les tarifs](/tarifs)."] },

@@ -1,31 +1,16 @@
 ---
+// Route · /tarifs · tous les prix du site, sur un seul ticket.
+// Texte : packages/papier/textes/tarifs.mjs. Dessin et scripts : packages/papier/gen/scenes/tarifs16*.mjs.
+// Chaque montant vient de src/data/pricing.ts, à l'écran comme dans le catalogue d'offres : les deux ne peuvent pas se contredire.
 export const prerender = true;
 
-// Page SSG · /tarifs · 100 % composable.
-// Source = JSON local `src/data/pages/tarifs.json`, rendu par SectionsRenderer.
-
-import Base from '../layouts/Base.astro';
-import SectionsRenderer from '../components/sections/SectionsRenderer.astro';
-import rawData from '../data/pages/tarifs.json';
-import { applyPricingTokens } from '../data/pricing';
+import Papier from '../layouts/Papier.astro';
+import { pageUnique } from '../lib/papier';
 import { buildPricingCatalog } from '../lib/seo/schema-builder';
 import { SITE } from '../site.config';
 
-// Jetons `{{prix.*}}` résolus depuis la source unique src/data/pricing.ts.
-const data = applyPricingTokens(rawData);
-
-const lang = Astro.url.pathname.startsWith('/en/') ? 'en' : 'fr';
-const title = lang === 'en' ? data.title_en : data.title_fr;
-const description = lang === 'en' ? data.description_en : data.description_fr;
-
-if (!Array.isArray(data.sections) || data.sections.length === 0) {
-  throw new Error('tarifs : `sections` requis (page composable, anti-orphelin).');
-}
-
-// JSON-LD · catalogue des offres, ligne pour ligne, depuis la source de prix (pricing.ts).
-const catalogLd = buildPricingCatalog(title.split(' · ')[0], `${SITE.url}/tarifs`);
+const { contenu, page, jsonLd } = await pageUnique('tarifs');
+const { title, description, route } = contenu.page;
+const catalogue = buildPricingCatalog(title.split(' · ')[0], `${SITE.url}${route}`);
 ---
-
-<Base title={title} description={description} alternate={false} jsonLd={catalogLd}>
-  <SectionsRenderer sections={data.sections as any} lang={lang} />
-</Base>
+<Papier title={title} description={description} jsonLd={[catalogue, ...jsonLd]} page={page} />

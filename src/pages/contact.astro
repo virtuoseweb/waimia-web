@@ -1,32 +1,20 @@
 ---
-// Page · /contact · prise de rendez-vous (audit IA, 45 min) + formulaire de demande.
-//
-// Décision Simon (4 octobre 2026) : le rendez-vous se prend ICI. Tous les boutons
-// « Réserver un audit » du site pointent vers /contact?offer=audit-ia-pme&intent=audit.
-// La lecture des paramètres d'URL et l'ordre des blocs vivent dans l'organism
-// ContactConversion (source unique du markup, règle anti-orphelin).
+// Route · /contact · réserver l'audit gratuit dans l'agenda, ou écrire.
+// Texte : packages/papier/textes/contact.mjs. Dessin et scripts : packages/papier/gen/scenes/contact7*.mjs.
+// L'agenda est celui de Cal.com (SITE.cal) ; la demande part vers /api/contact. Les boutons du site disent ce qu'on a
+// cliqué (/contact?offer=…&intent=…) : la page mène au calendrier ou au formulaire, et joint l'offre à la demande.
 export const prerender = true;
 
-import Base from '../layouts/Base.astro';
-import MastheadBar from '../components/sections/MastheadBar.astro';
-import ContactConversion from '../components/ui/organisms/conversion/ContactConversion.astro';
-import { SITE } from '../site.config';
+import Papier from '../layouts/Papier.astro';
+import { pageUnique } from '../lib/papier';
+import { questionsDe } from '../lib/papier-montre';
 import { buildContactPage } from '../lib/seo/schema-builder';
+import { SITE } from '../site.config';
+
+const { contenu, page, jsonLd } = await pageUnique('contact');
+const { title, description, route } = contenu.page;
 
 // L'entité contactée est l'Organization du site (nœud unique, avec son `contactPoint`).
-const contactLd = buildContactPage({ name: 'Contact Waimia', url: `${SITE.url}/contact` });
+const contact = buildContactPage({ name: 'Contact Waimia', url: `${SITE.url}${route}` });
 ---
-<Base
-  title="Contacter Waimia : audit ou message, réponse en 24 h ouvrées"
-  description="Réservez 45 minutes en visio pour l'audit IA gratuit, ou écrivez par formulaire. Simon Beros répond sous 24 h ouvrées."
-  jsonLd={contactLd}
->
-  <MastheadBar
-    lang="fr"
-    items={[
-      { label: 'Accueil', href: '/' },
-      { label: 'Contact' },
-    ]}
-  />
-  <ContactConversion />
-</Base>
+<Papier title={title} description={description} jsonLd={[contact, questionsDe(contenu), ...jsonLd]} page={page} />

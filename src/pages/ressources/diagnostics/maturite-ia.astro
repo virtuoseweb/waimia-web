@@ -1,71 +1,43 @@
 ---
+// Route · /ressources/diagnostics/maturite-ia · le diagnostic du site : dix questions, un niveau, un point à traiter,
+// puis le rapport par e-mail à qui le demande. Prioritaire sur [...slug].astro, qui exclut ce contenu.
+// Texte : packages/papier/textes/diagnostic.mjs. Dessin : packages/papier/gen/diagnostic-v12.mjs.
+// Titre, description, dates et indexation : src/content/diagnostics/maturite-ia.json.
 export const prerender = true;
 
-// Page SSG · /ressources/diagnostics/maturite-ia · LE diagnostic du site (route explicite,
-// prioritaire sur [...slug].astro qui exclut ce slug).
-//
-// Refonte 4 octobre 2026 : la page était un contenu de lecture sans questionnaire. Elle
-// porte désormais le diagnostic interactif de bout en bout (organism MaturityDiagnostic :
-// questions, score, restitution à l'écran, CTA audit, puis capture e-mail lead-capture-band), suivi du contenu
-// d'explication (niveaux, dimensions, FAQ) rendu depuis l'entrée `diagnostics/maturite-ia`.
-
 import { getEntry } from 'astro:content';
-import Base from '../../../layouts/Base.astro';
-import SectionsRenderer from '../../../components/sections/SectionsRenderer.astro';
-import MastheadBar from '../../../components/sections/MastheadBar.astro';
-import ToolIntro from '../../../components/ui/organisms/conversion/ToolIntro.astro';
-import MaturityDiagnostic from '../../../components/ui/organisms/conversion/MaturityDiagnostic.astro';
-import ResourceLinks from '../../../components/ui/organisms/conversion/ResourceLinks.astro';
-import { buildArticle } from '../../../lib/seo/schema-builder';
+import Papier from '../../../layouts/Papier.astro';
+import { dimensions, levels, PRIORITY } from '../../../data/diagnostic-maturite-ia';
+import { articleDe, pageUnique } from '../../../lib/papier';
 import { SITE } from '../../../site.config';
 
 const entry = await getEntry('diagnostics', 'maturite-ia');
 if (!entry) throw new Error('diagnostics/maturite-ia introuvable.');
-const data = entry.data;
-if (!Array.isArray(data.sections) || data.sections.length === 0) {
-  throw new Error('diagnostics/maturite-ia : `sections` requis (niveaux, dimensions, FAQ, bande finale).');
+const d = entry.data;
+const { contenu, page, jsonLd } = await pageUnique('diagnostic');
+
+// La page compte les points dans le navigateur ; le serveur les recompte pour le rapport, avec src/data/diagnostic-maturite-ia.ts.
+// Les deux posent donc les mêmes questions et suivent le même barème, sinon la page ne se construit pas.
+interface Bloc {
+  id?: string;
+  dimensions?: Array<{ t: string; pourquoi: string; items: Array<{ q: string; r: string[] }> }>;
+  niveaux?: Array<{ t: string; points: string }>;
+  etats?: { ordre: string; niveau1: string; egalite: string; rienDeFaible: string };
+}
+const bloc = (id: string) => (contenu.sections as Bloc[]).find((s) => s.id === id);
+const etats = bloc('resultat')?.etats;
+const pareil: Array<[string, unknown, unknown]> = [
+  ['les questions', bloc('questionnaire')?.dimensions, dimensions.map((x) => ({ t: x.name, pourquoi: x.why, items: x.questions.map((q) => ({ q: q.text, r: q.options.map((o) => o.label) })) }))],
+  ['les niveaux', bloc('niveaux')?.niveaux?.map(({ t, points }) => [t, points]), levels.map((l) => [`Niveau ${l.level}, ${l.name}`, `${l.min} à ${l.max} points`])],
+  ['la priorité', etats && [etats.ordre, etats.niveau1, etats.egalite, etats.rienDeFaible], [PRIORITY.first, PRIORITY.level1, PRIORITY.tie, PRIORITY.none]],
+];
+const mots = (x: unknown) => JSON.stringify(x)?.replace(/\u00a0/g, ' '); // une espace insécable ne change pas une question
+for (const [quoi, ici, serveur] of pareil) {
+  if (mots(ici) !== mots(serveur)) {
+    throw new Error(`diagnostic : ${quoi} de packages/papier/textes/diagnostic.mjs ne sont plus celles de src/data/diagnostic-maturite-ia.ts`);
+  }
 }
 
-const title = data.title_fr;
-const seoTitle = data.seoTitle_fr ?? title;
-const description = data.description_fr;
-const canonicalUrl = `${SITE.url}/ressources/diagnostics/maturite-ia`;
-
-const articleLd = buildArticle({
-  headline: title,
-  description,
-  datePublished: new Date(data.publishedAt).toISOString().slice(0, 10),
-  dateModified: data.updatedAt ? new Date(data.updatedAt).toISOString().slice(0, 10) : undefined,
-  mainEntityOfPage: canonicalUrl,
-});
-
-// Le questionnaire s'insère après la réponse directe (première section du JSON).
-const [first, ...rest] = data.sections!;
+const article = articleDe(d, `${SITE.url}/ressources/diagnostics/maturite-ia`);
 ---
-
-<Base title={seoTitle} description={description} jsonLd={articleLd} noindex={data.seo?.noindex}>
-  <MastheadBar
-    lang="fr"
-    items={[
-      { label: 'Accueil', href: '/' },
-      { label: 'Ressources', href: '/ressources' },
-      { label: 'Diagnostic de maturité IA' },
-    ]}
-  />
-  <ToolIntro
-    illustration={data.heroIllustration}
-    h1="Diagnostic IA gratuit : la maturité de votre entreprise en dix questions"
-    lede="Le diagnostic IA situe votre entreprise sur cinq niveaux de maturité, de l'exploration à la transformation, à partir de cinq dimensions : données, process, compétences, gouvernance et pilotage. Dix questions, quatre minutes : vous obtenez un niveau de 1 à 5, une note par dimension et le point à traiter en premier."
-    facts={[
-      { label: 'Durée', value: '4 minutes' },
-      { label: 'Résultat', value: "Affiché sur la page" },
-      { label: 'E-mail', value: 'Non requis pour voir le résultat' },
-      { label: 'Vos réponses', value: 'Restent dans votre navigateur' },
-    ]}
-  />
-  <MaturityDiagnostic />
-  <SectionsRenderer sections={[first]} lang="fr" />
-  <SectionsRenderer sections={rest.slice(0, -2)} lang="fr" />
-  <ResourceLinks exclude={['diagnostic']} background="paper-2" />
-  <SectionsRenderer sections={rest.slice(-2)} lang="fr" />
-</Base>
+<Papier title={d.seoTitle_fr ?? d.title_fr} description={d.description_fr} noindex={d.seo?.noindex} jsonLd={[article, ...jsonLd]} page={page} />

@@ -1,14 +1,22 @@
 {
-  "name": "Waimia — Systèmes IA pour PME",
+  "name": "Waimia, agence IA pour PME",
   "short_name": "Waimia",
-  "description": "Agence IA française. Audit, activation, transformation par agents Claude.",
+  "description": "Automatisation, agents IA, applications et sites pour les PME. Basés à Bordeaux, partout en France.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F6F1E8",
-  "theme_color": "#0C0B09",
+  "background_color": "#FDFDFB",
+  "theme_color": "#0B194F",
   "lang": "fr",
   "icons": [
-    { "src": "/favicon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/favicon-256.png", "sizes": "256x256", "type": "image/png" }
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
   ]
 }

@@ -12,7 +12,7 @@ const passerelle = `<span class="me-pl" aria-hidden="true">${svg('0 0 120 150', 
 export const erreur = () => S('erreur', 'me', `${rail()}<h2 class="titre mt" id="t-erreur">${lignes(E.h2, 2).map((l) => `<span class="mt-l">${l}</span>`).join(' ')}</h2><div class="me-fi pl b" aria-hidden="true">${fil}</div>
 <div class="me-m" data-visuel>${circuit}<div class="me-w" aria-hidden="true">${ecrans}${tr('tg', 'me-t')}${tr('th', 'me-t me-tt')}</div>${passerelle}${svg('-60 -250 330 262', `<g class="mf-p0">${pousse()}</g><g class="mf-p1">${pousse(1)}</g><g class="mf-p2" transform="translate(146 0)">${regarde()}</g>`, 'me-s')}</div>
 <div class="me-x pl c">${E.texte.map((t) => `<p>${t}</p>`).join('')}</div>
-<div class="me-y pl"><figure class="me-ph"><img src="${PHOTO}" alt="${E.signature}" width="480" height="560" loading="lazy"></figure><div class="me-si"><p>${E.suite.replace(/<a .*?<\/a>/, (m) => `<span class="me-pr">${m}${tr('te', 'me-pa')}</span>`)}</p><p class="me-no">${E.signature}</p></div></div>`);
+<div class="me-y pl"><figure class="me-ph"><img src="${PHOTO}" alt="${E.signature}" width="480" height="560" sizes="(max-width: 600px) 47vw, 17vw" loading="lazy"></figure><div class="me-si"><p>${E.suite.replace(/<a .*?<\/a>/, (m) => `<span class="me-pr">${m}${tr('te', 'me-pa')}</span>`)}</p><p class="me-no">${E.signature}</p></div></div>`);
 export const cssErreur = `
 .me>.rail{z-index:3}
 .me-fi{padding:0;height:calc(84*var(--v))}.me-fi{z-index:2}.me-fi svg{position:absolute;left:0;top:0;width:100vw;height:calc(170*var(--v));overflow:visible}.me-fp{display:none}

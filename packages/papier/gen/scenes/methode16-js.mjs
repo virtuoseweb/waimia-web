@@ -2,8 +2,10 @@ const jeu = () => {
   const d = document, H = innerHeight, tous = (s) => [...d.querySelectorAll(s)], un = (s) => d.querySelector(s);
   if (matchMedia('(prefers-reduced-motion:reduce)').matches || H > 1600 || !('IntersectionObserver' in window)) return;
   un('.page').classList.add('me-joue');
-  const oeil = new IntersectionObserver((l) => l.forEach((e) => { const c = e.target.classList; if (e.intersectionRatio >= .3 || e.boundingClientRect.top < 0) c.add('me-vu'); else if (!e.isIntersecting && e.boundingClientRect.top > innerHeight * .9) c.remove('me-vu'); }), { threshold: [0, .3], rootMargin: '0px 0px -6% 0px' });
-  tous('[data-jo]:not(.me-duo),.me-se').forEach((e) => oeil.observe(e));
+  // l'écran du premier système se regarde lui-même : il s'allume dès qu'il est entier, la piste n'a pas besoin d'être arrivée
+  const ecran = un('.me-ea'), piste = un('.me-zl');
+  const oeil = new IntersectionObserver((l) => l.forEach((e) => { const lui = e.target === ecran, c = (lui ? piste : e.target).classList; if (e.intersectionRatio >= (lui ? .9 : .3) || e.boundingClientRect.top < 0) c.add('me-vu'); else if (!e.isIntersecting && e.boundingClientRect.top > innerHeight * .9) c.remove('me-vu'); }), { threshold: [0, .3, .9], rootMargin: '0px 0px -6% 0px' });
+  tous('[data-jo]:not(.me-duo):not(.me-zl),.me-se,.me-ea').forEach((e) => oeil.observe(e));
   const duo = un('.me-duo'), rangs = tous('.me-rt tbody tr'), G = un('.me-sg'), sol = un('.me-ln'), N = +G.dataset.saut, grand = matchMedia('(min-width:901px)');
   let k = 0, but = 0, choisi = 0, vole = 0, parti = 0, prevu = 0;
   const saute = () => { vole = 0; G.classList.remove('me-vole'); if (k === but) return; const bond = k && but > k; k = bond ? k + 1 : but;

@@ -1,14 +1,19 @@
-export default {
-  page: { modele: 'audit', route: '/audit-ia-pme', requete: 'audit ia', title: 'Audit IA gratuit pour PME : 45 min, vos tâches classées' },
+// audit.mjs : la page /audit-ia-pme. Durée, prix et promesse viennent de src/data (pricing.ts, conversion.ts).
+// L'exemple de cartographie qu'on y feuillette est dans pdf/textes/exemple-cartographie-audit.mjs.
+import { duSite, euros } from '../donnees/code.mjs';
+const { AUDIT_DURATION_MIN: MIN, AUDIT_PROMISE, PILOT_FLOOR_EUR, MAINTENANCE_TIERS_EUR, TRAINING_FORMATS, WEB_PRICING_EUR: WEB } = await duSite();
+const ht = (n) => `${euros(n)} HT`;
 
+export default {
+  page: { modele: 'audit', route: '/audit-ia-pme', requete: 'audit ia', title: `Audit IA gratuit pour PME : ${MIN} min, vos tâches classées`, description: AUDIT_PROMISE.meta.fr },
 
   sections: [
     { id: 'heros', fond: 'conseil, nuit', 
-      h1: 'Audit IA pour PME : 45 minutes pour savoir quoi automatiser en premier',
+      h1: `Audit IA pour PME : ${MIN} minutes pour savoir quoi automatiser en premier`,
       lede: "Vous avez plusieurs idées d'usage de l'IA et vous ne savez pas laquelle traiter en premier. Nous comptons avec vous les heures que prend chaque tâche, puis nous vous disons par où commencer, **ou s'il vaut mieux ne rien changer.**",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ['Voir le déroulé', '#deroule']],
-      qui: '**Appel direct avec Simon, sans commercial.** Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.',
-      reperes: [['Avant', 'Rien à envoyer', '#preparer'], ['Pendant', 'Vos tâches, une par une', '#deroule'], ['Après', 'La cartographie écrite, un exemple à lire ici', '#livrable'], ['La suite', "Aucune relance. Premier système dès 2 000 € HT", '#apres']],
+      qui: `**Appel direct avec Simon, sans commercial.** Audit gratuit de ${MIN} minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.`,
+      reperes: [['Avant', 'Rien à envoyer', '#preparer'], ['Pendant', 'Vos tâches, une par une', '#deroule'], ['Après', 'La cartographie écrite, un exemple à lire ici', '#livrable'], ['La suite', `Aucune relance. Premier système dès ${ht(PILOT_FLOOR_EUR)}`, '#apres']],
       apercu: { titre: "Extrait d'une cartographie, entreprise inventée", tetes: ['Tâche', 'Temps passé', 'Verdict'], lignes: [
         ['Ressaisie des commandes', '10 h par semaine', "S'automatise"],
         ['Rapprochement des factures', '3 h 45 par semaine', "S'automatise en partie"],
@@ -17,12 +22,12 @@ export default {
 
     { id: 'reponse', fond: 'papier', 
       h2: 'Un audit IA gratuit avec Simon. Seule la suite se paie',
-      reponse: "Un audit IA (intelligence artificielle) passe les tâches d'une entreprise en revue, avec leur fréquence et leur durée. Il dit lesquelles s'automatisent, lesquelles seulement en partie, et lesquelles restent à un humain. **Chez Waimia, il est gratuit, dure 45 minutes en visio, et vous gardez la cartographie : ce tri, écrit, tâche par tâche.**",
+      reponse: `Un audit IA (intelligence artificielle) passe les tâches d'une entreprise en revue, avec leur fréquence et leur durée. Il dit lesquelles s'automatisent, lesquelles seulement en partie, et lesquelles restent à un humain. **Chez Waimia, il est gratuit, dure ${MIN} minutes en visio, et vous gardez la cartographie : ce tri, écrit, tâche par tâche.**`,
       simon: { h3: 'En face de vous, celui qui fera le travail', p: "Je mène l'audit et, si vous lancez un chantier, je le construis. Un projet livré : Createca, centre d'art-thérapie à Bordeaux, où [un agent met le site à jour](/cas-clients/createca) quand l'équipe le demande.", signe: 'Simon Beros, ingénieur en systèmes IA' },
       label: ['Activateur France Num', 'https://www.francenum.gouv.fr/activateurs/beros-simon'],
       vente: { h3: 'Rien à acheter ce jour-là', p: "Pas de présentation commerciale ni de questionnaire à remplir avant. [Nos services IA](/services) se lisent en ligne." },
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      mention: '45 minutes en visio, puis vos tâches classées, par écrit.' },
+      mention: `${MIN} minutes en visio, puis vos tâches classées, par écrit.` },
 
     { id: 'livrable', fond: 'clair', 
       h2: 'La cartographie reste à vous, même si vous ne signez rien',
@@ -45,7 +50,7 @@ export default {
       ], note: "4,33 semaines par mois, arrondi au quart d'heure." },
       attend: { h3: 'Quel jour vous arrange ?', p: 'Prenez un jour, puis une heure : vous recevez le lien de la visio.' },
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      mention: '45 minutes en visio, et votre cartographie arrive par écrit.' },
+      mention: `${MIN} minutes en visio, et votre cartographie arrive par écrit.` },
 
     { id: 'deroule', fond: 'conseil, nuit', 
       h2: 'Dix minutes sur vos outils, vingt sur vos tâches, quinze pour trancher',
@@ -71,14 +76,14 @@ export default {
       ] },
 
     { id: 'apres', fond: 'nuit', 
-      h2: "Vous pouvez en rester là. Sinon, un premier chantier commence à 2 000 € HT",
+      h2: `Vous pouvez en rester là. Sinon, un premier chantier commence à ${ht(PILOT_FLOOR_EUR)}`,
       intro: 'Une seule de ces issues nous rapporte quelque chose.',
       issues: [
         { h3: '« Ne changez rien »', p: "Volume trop faible ou données douteuses : la cartographie dit ce qu'il faut régler avant." },
         { h3: 'Vous continuez sans nous', p: "La cartographie sert à votre équipe, ou à l'un de nos concurrents. Nous ne vous relançons pas." },
         { h3: 'Vous nous confiez le chantier', p: 'Un devis écrit fixe le périmètre, le prix et le délai. Rien ne vous engage avant la signature.' },
       ],
-      prix: [['Premier système', 'Dès 2 000 € HT', "Sur devis, mise en service et formation d'une personne comprises."], ['Ensuite', 'Dès 99 € HT par mois', "Hébergement et maintenance d'un logiciel ou d'un agent, sans engagement de durée. Pour un site, dès 79 € HT."]],
+      prix: [['Premier système', `Dès ${ht(PILOT_FLOOR_EUR)}`, "Sur devis, mise en service et formation d'une personne comprises."], ['Ensuite', `Dès ${ht(MAINTENANCE_TIERS_EUR[0])} par mois`, `Hébergement et maintenance d'un logiciel ou d'un agent, sans engagement de durée. Pour un site, dès ${ht(WEB.maintenance.essentielle)}.`]],
       paiement: "La moitié à la commande, l'autre moitié à la livraison. Si vous arrêtez en route, vous ne devez que la première.",
       suite: 'Ce qui fait varier un devis : [nos tarifs](/tarifs).' },
 
@@ -87,10 +92,10 @@ export default {
       intro: "Il s'adresse aux TPE et PME, jusqu'à 250 personnes.",
       dire: "S'il ne vous sert à rien, je préfère le dire ici que dans un devis.",
       signe: 'Simon Beros',
-      table: { legende: 'Moins de cinq personnes et rien de répétitif : gardez vos 45 minutes', tetes: ['Votre situation', 'Où aller à la place'], lignes: [
+      table: { legende: `Moins de cinq personnes et rien de répétitif : gardez vos ${MIN} minutes`, tetes: ['Votre situation', 'Où aller à la place'], lignes: [
         ['Une petite équipe, peu de volume', 'Pour écrire et chercher, un abonnement suffit souvent, [Claude ou ChatGPT](/ressources/comparatifs/claude-vs-chatgpt-pme)'],
         ['Un cahier des charges déjà écrit', '[Envoyez-le par message](/contact?intent=message), réponse sous 24 heures ouvrées'],
-        ['Une équipe à former', '[Formations IA](/formations), 10 ou 20 heures par session'],
+        ['Une équipe à former', `[Formations IA](/formations), ${TRAINING_FORMATS.map((f) => f.hours).join(' ou ')} heures par session`],
         ["Un doute RGPD ou AI Act, la loi européenne sur l'IA", '[Conformité IA](/conformite-ia), calendrier et questions à régler'],
       ] } },
 
@@ -99,7 +104,7 @@ export default {
       intro: "Un agent IA ne rattrape pas un formulaire qui n'envoie rien. Nous suivons une demande, du formulaire à la personne qui la traite.",
       verdicts: [
         ['Corriger', 'La structure tient : nous réparons ce qui bloque, sans refaire le design.'],
-        ['Refaire', "Seulement si la structure bloque votre équipe. [Création de site](/services/site-web-ia) dès 2 000 € HT, à prix fixe."],
+        ['Refaire', `Seulement si la structure bloque votre équipe. [Création de site](/services/site-web-ia) dès ${ht(WEB.site.vitrine)}, à prix fixe.`],
         ['Développer', 'Aucun logiciel ne suit votre façon de travailler : il vous faut [une application sur mesure](/services/applications-internes).'],
         ['Acheter', "Un outil du marché suffit. C'est moins cher, et nous vous le disons."],
       ] },
@@ -109,16 +114,16 @@ export default {
       questions: [
         { q: "Mes données sont-elles en sécurité pendant l'audit ?", r: ["Vous décrivez votre travail à l'oral, sans envoyer de fichier ni ouvrir d'accès à vos logiciels. Si un chantier suit, le devis précise les données traitées et ce qui attend une validation humaine."] },
         { q: 'Combien coûte un audit IA pour une entreprise ?', r: ["Chez Waimia, il est gratuit. Une étude complète se paie : 6 000 € HT pour les 8 jours du [Diag Data IA de Bpifrance](https://www.bpifrance.fr/catalogue-offres/osez-lia-france-2030), subvention de 40 % déduite (page lue le 23 décembre 2026)."] },
-        { q: 'Que ne couvre pas un audit IA de 45 minutes ?', r: ["L'analyse de vos fichiers un par un, le cadrage technique, la conformité. Les durées sont celles que vos équipes déclarent : assez pour classer des priorités, trop peu pour annoncer un gain."] },
+        { q: `Que ne couvre pas un audit IA de ${MIN} minutes ?`, r: ["L'analyse de vos fichiers un par un, le cadrage technique, la conformité. Les durées sont celles que vos équipes déclarent : assez pour classer des priorités, trop peu pour annoncer un gain."] },
         { q: 'Quelle différence entre un audit IA et un diagnostic IA ?', r: ["[Le diagnostic de maturité IA](/ressources/diagnostics/maturite-ia), dix questions à remplir seul, vous situe sur cinq niveaux. L'audit part de votre semaine et vous dit par quoi commencer."] },
         { q: 'Audit gratuit, consultant ou cabinet : que choisir ?', r: ["L'audit, si vous avez plusieurs idées et aucune priorité. Un cabinet, si vous devez défendre une stratégie IA devant un comité. Entre les deux, [une mission de consultant IA, du conseil à la mise en œuvre](/services/consultant-ia-claude)."] },
       ] },
 
     { id: 'reserver', fond: 'conseil, nuit', 
-      h2: 'Vos tâches classées par priorité, après un appel de 45 minutes',
+      h2: `Vos tâches classées par priorité, après un appel de ${MIN} minutes`,
       texte: ["Demain, quelqu'un recopiera encore des commandes à la main. Autant savoir combien d'heures y passent."],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      mention: "45 minutes en visio, puis votre cartographie par écrit, même s'il ne faut rien changer.",
+      mention: `${MIN} minutes en visio, puis votre cartographie par écrit, même s'il ne faut rien changer.`,
       portes: [
         { metier: 'conseil', type: 'Outil', titre: 'Grille des tâches à automatiser', raison: 'À remplir seul, en dix minutes.', href: '/ressources/outils/grille-taches-a-automatiser' },
         { metier: 'agents', type: 'Agence', titre: 'La méthode en quatre étapes', raison: "L'audit est la première. Voici ce que les trois autres vous demandent.", href: '/agence/methode' },
