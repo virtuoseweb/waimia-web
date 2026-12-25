@@ -8,7 +8,7 @@
   "description_en": "Prompt engineering for SMBs: five elements of a good instruction and templates by function, from Anthropic and OpenAI guides. Checked on 16 October 2026.",
   "slug": "prompt-engineering-pme",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "formation",
   "lead_magnet": "plan-montee-en-competence-ia-equipe",
   "cluster": "formation",
@@ -37,7 +37,7 @@
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, Prompt optimizer (fonctionnement, relecture, calendrier d'abandon de la plateforme Evals), lu le 16 octobre 2026",
+      "name": "OpenAI, Prompt optimizer (fonctionnement, relecture, calendrier d'abandon de la plateforme Evals), lu le 25 décembre 2026",
       "url": "https://developers.openai.com/api/docs/guides/prompt-optimizer",
       "type": "enterprise"
     },
@@ -62,11 +62,15 @@
     },
     {
       "q": "Un prompt optimizer remplace-t-il la méthode ?",
-      "a": "Non. Un optimiseur réécrit une consigne selon des bonnes pratiques et corrige contradictions, format absent et désaccords avec les exemples. OpenAI demande pourtant d'évaluer et de relire la consigne optimisée, qui peut faire moins bien sur certaines entrées."
+      "a": "Non. Un optimiseur réécrit une consigne : il corrige les contradictions, le format absent, les désaccords avec les exemples. La version optimisée peut pourtant faire moins bien sur certaines entrées, d'après OpenAI : relisez-la et testez-la comme une autre."
     },
     {
       "q": "OpenAI arrête-t-il son prompt optimizer ?",
-      "a": "En partie. L'optimiseur adossé à des jeux de données relève de la plateforme Evals : passée en lecture seule le 31 octobre 2026, elle doit fermer le 30 novembre 2026. La page décrit aussi une interface de conversation d'optimisation dans le tableau de bord, sans date de retrait."
+      "a": "Oui. L'optimiseur du tableau de bord a fermé le 30 novembre 2026, avec la plateforme Evals. OpenAI renvoie désormais vers une autre méthode : garder ses consignes dans ses fichiers, en changer une partie à la fois, comparer sur les mêmes cas."
+    },
+    {
+      "q": "Quels prompts pour la gestion de projet ?",
+      "a": "Trois reviennent chaque semaine. Compte rendu : « Voici mes notes de réunion. Rends un tableau : décision, responsable, échéance, puis liste à part ce qui reste flou. » Avancement : « Compare ce planning et ces tâches. Donne les retards, leur cause écrite dans les notes et la décision à prendre. » Risques : « Lis ce cahier des charges. Liste les points qui peuvent déraper, avec la question à poser au client. » Relisez les noms et les dates avant d'envoyer."
     },
     {
       "q": "Combien d'exemples mettre dans une consigne ?",
@@ -113,9 +117,9 @@
       "background": "paper",
       "kicker_fr": "§ Guide",
       "kicker_en": "§ Guide",
-      "h1_fr": "Prompt engineering en PME : une méthode de <i class=\"acc\">consignes</i> en cinq éléments",
+      "h1_fr": "Comment faire un <i class=\"acc\">bon prompt IA</i> en PME : une méthode en cinq éléments",
       "h1_en": "Prompt engineering for SMBs: an <i class=\"acc\">instruction</i> method in five elements",
-      "lede_fr": "En PME, le prompt engineering commence par une consigne en cinq éléments : un rôle, le contexte, la tâche avec son format de sortie, un ou deux exemples, une vérification. Anthropic et OpenAI décrivent des structures voisines et demandent le même réflexe : tester sur vos cas réels. Un « prompt optimizer » aide à rédiger, il ne remplace pas ce test.",
+      "lede_fr": "Le prompt engineering, en PME, c'est écrire une consigne en cinq éléments et la tester sur vos cas réels avant de la donner à toute l'équipe. Anthropic et OpenAI décrivent des structures voisines et demandent ce même réflexe. Un « prompt optimizer » aide à rédiger, il ne remplace pas ce test.",
       "lede_en": "A good instruction comes down to five elements: a role, the context, the task with its output format, one or two examples, a check. Anthropic and OpenAI describe similar structures and ask for the same reflex: test on your real cases. A \"prompt optimizer\" helps with drafting, it does not replace that test. Checked on 16 October 2026.",
       "badges": [
         {
@@ -155,7 +159,7 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
@@ -168,7 +172,7 @@
       "question_en": "How do you write a good instruction for an AI?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Donnez un rôle, le contexte, la tâche et le format de sortie attendu, un ou deux exemples réels, puis une règle de vérification. Anthropic compare l'IA à un employé brillant qui ignore vos usages ; OpenAI recommande de séparer identité, instructions, exemples et contexte. Je vous conseille une consigne par livrable, testée sur cinq à dix cas dont vous connaissez la réponse, puis corrigée sur ce qui a échoué.",
+      "answer_fr": "Donnez un rôle, le contexte, la tâche avec son format de sortie, un ou deux exemples réels, une règle de vérification. Anthropic compare l'IA à un employé brillant qui ignore vos usages : plus vous précisez, mieux il répond. Écrivez une consigne par livrable, testez-la sur cinq à dix cas dont vous connaissez la réponse, puis corrigez ce qui a échoué.",
       "answer_en": "Give a role, the context, the task and the expected output format, one or two real examples, then a check rule. Anthropic compares the AI to a brilliant employee who does not know your ways; OpenAI recommends separating identity, instructions, examples and context. Write one instruction per deliverable, test it on five to ten cases whose answer you know, then fix what failed. Checked on 16 October 2026."
     },
     {
@@ -198,7 +202,7 @@
         },
         {
           "value": "30 nov. 2026",
-          "label_fr": "date de fermeture prévue par OpenAI de la plateforme Evals, qui porte l'optimiseur adossé à des jeux de données ; lecture seule depuis le 31 octobre",
+          "label_fr": "date à laquelle OpenAI a fermé sa plateforme Evals et, avec elle, l'optimiseur de consignes de son tableau de bord",
           "label_en": "scheduled shutdown date of OpenAI's Evals platform, which carries the dataset-backed optimizer; read-only from 31 October"
         }
       ]
@@ -487,7 +491,7 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Un prompt optimizer, pour quoi faire ?</h2>\n<p>Un optimiseur réécrit une consigne selon des bonnes pratiques. Chez OpenAI, c'est une interface de conversation du tableau de bord : vous y entrez une consigne, elle vous la renvoie optimisée (<a href=\"https://developers.openai.com/api/docs/guides/prompt-optimizer\" rel=\"noopener noreferrer\" target=\"_blank\">page « Prompt optimizer »</a>). Le <a href=\"https://developers.openai.com/cookbook/examples/gpt-5/prompt-optimization-cookbook\" rel=\"noopener noreferrer\" target=\"_blank\">cookbook d'OpenAI</a> liste ce qu'il corrige : les contradictions entre instructions, un format de sortie absent ou flou, les désaccords entre la consigne et les exemples.</p>\n<p>Il a deux limites. OpenAI écrit d'évaluer et de relire à la main une consigne optimisée avant la production, parce qu'elle peut faire moins bien que l'originale sur certaines entrées. Et la variante qui s'appuie sur des jeux de données, rattachée à la plateforme Evals, est en cours d'abandon : Evals est passée en lecture seule le 31 octobre 2026 et la plateforme doit fermer le 30 novembre 2026.</p>\n<p>Côté assistants, le guide de ChatGPT Enterprise décrit la méthode sans outil : coller vos notes dans ChatGPT, lui demander de vous poser des questions, puis de rédiger la consigne en trois sections (Context, Instructions, Additional information). Pour partir de zéro, la page d'Anthropic renvoie à la recette « metaprompt » de son Claude Cookbook. Dans les deux cas, la consigne produite est un brouillon.</p>\n<p>Selon moi, un optimiseur fait gagner du temps à la rédaction, mais il ne sait pas ce que vaut la réponse sur vos dossiers. Gardez la boucle consigne, cinq à dix cas, correction. Ces outils changent de nom et de périmètre : assurez-vous qu'ils existent encore le jour où vous en avez besoin.</p>",
+      "html_fr": "<h2>Un prompt optimizer, pour quoi faire ?</h2>\n<p>Un optimiseur réécrit une consigne selon des bonnes pratiques. OpenAI avait le sien dans son tableau de bord : il l'a <a href=\"https://developers.openai.com/api/docs/guides/prompt-optimizer\" rel=\"noopener noreferrer\" target=\"_blank\">fermé le 30 novembre 2026</a>, avec sa plateforme Evals. Le <a href=\"https://developers.openai.com/cookbook/examples/gpt-5/prompt-optimization-cookbook\" rel=\"noopener noreferrer\" target=\"_blank\">cookbook d'OpenAI</a> garde la liste de ce que l'outil corrigeait : les contradictions entre instructions, un format de sortie absent ou flou, les désaccords entre la consigne et les exemples. C'est une bonne liste de relecture.</p><p>La limite de l'outil vaut pour tous ceux du même genre : une consigne optimisée peut faire moins bien que l'originale sur certaines entrées. OpenAI conseille maintenant de garder ses consignes dans ses propres fichiers, d'en changer une partie à la fois et de comparer les résultats sur les mêmes cas.</p><p>Côté assistants, le guide de ChatGPT Enterprise décrit la méthode sans outil : coller vos notes dans ChatGPT, lui demander de vous poser des questions, puis de rédiger la consigne en trois sections (Context, Instructions, Additional information). Pour partir de zéro, la page d'Anthropic renvoie à la recette « metaprompt » de son Claude Cookbook. Dans les deux cas, la consigne produite est un brouillon.</p>\n<p>Selon moi, un optimiseur fait gagner du temps à la rédaction, mais il ne sait pas ce que vaut la réponse sur vos dossiers. Gardez la boucle consigne, cinq à dix cas, correction. Ces outils changent de nom et de périmètre : assurez-vous qu'ils existent encore le jour où vous en avez besoin.</p>",
       "html_en": "<h2>What is a prompt optimizer for?</h2>\n<p>An optimizer rewrites an instruction according to best practices. At OpenAI it is a chat interface in the dashboard: you enter an instruction and it sends it back optimized (<a href=\"https://developers.openai.com/api/docs/guides/prompt-optimizer\" rel=\"noopener noreferrer\" target=\"_blank\">\"Prompt optimizer\" page</a>, read on 16 October 2026). <a href=\"https://developers.openai.com/cookbook/examples/gpt-5/prompt-optimization-cookbook\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's cookbook</a> lists what it fixes: contradictions between instructions, a missing or vague output format, mismatches between the instruction and the examples.</p>\n<p><strong>Two limits.</strong> OpenAI writes to evaluate and manually review an optimized instruction before production, because it can do worse than the original on some inputs. And the variant that relies on datasets, tied to the Evals platform, is being phased out: Evals becomes read-only on 31 October 2026 and the platform is due to shut down on 30 November 2026.</p>\n<p><strong>The assistant-side equivalents.</strong> The ChatGPT Enterprise guide describes the method without a tool: paste your notes into ChatGPT, ask it to put questions to you, then to write the instruction in three sections (Context, Instructions, Additional information). To start from scratch, Anthropic's page points to the \"metaprompt\" recipe in its Claude Cookbook. In both cases, the instruction produced is a draft.</p>\n<p><strong>Our reading.</strong> An optimizer saves drafting time; it does not know what the answer is worth on your files. Keep the loop: instruction, five to ten cases, correction. These tools change name and scope: check they still exist the day you need them.</p>"
     },
     {
@@ -589,15 +593,21 @@
         },
         {
           "q_fr": "Un prompt optimizer remplace-t-il la méthode ?",
-          "a_fr": "Non. Un optimiseur réécrit une consigne selon des bonnes pratiques et corrige contradictions, format absent et désaccords avec les exemples. OpenAI demande pourtant d'évaluer et de relire la consigne optimisée, qui peut faire moins bien sur certaines entrées.",
+          "a_fr": "Non. Un optimiseur réécrit une consigne : il corrige les contradictions, le format absent, les désaccords avec les exemples. La version optimisée peut pourtant faire moins bien sur certaines entrées, d'après OpenAI : relisez-la et testez-la comme une autre.",
           "q_en": "Does a prompt optimizer replace the method?",
           "a_en": "No. An optimizer rewrites an instruction according to best practices and fixes contradictions, a missing format and mismatches with the examples. OpenAI still asks you to evaluate and review the optimized instruction, which can do worse on some inputs. Checked on 16 October 2026."
         },
         {
           "q_fr": "OpenAI arrête-t-il son prompt optimizer ?",
-          "a_fr": "En partie. L'optimiseur adossé à des jeux de données relève de la plateforme Evals : passée en lecture seule le 31 octobre 2026, elle doit fermer le 30 novembre 2026. La page décrit aussi une interface de conversation d'optimisation dans le tableau de bord, sans date de retrait.",
+          "a_fr": "Oui. L'optimiseur du tableau de bord a fermé le 30 novembre 2026, avec la plateforme Evals. OpenAI renvoie désormais vers une autre méthode : garder ses consignes dans ses fichiers, en changer une partie à la fois, comparer sur les mêmes cas.",
           "q_en": "Is OpenAI shutting down its prompt optimizer?",
           "a_en": "In part. The dataset-backed optimizer belongs to the Evals platform: read-only on 31 October 2026, shutdown scheduled for 30 November 2026. The page also describes an optimization chat interface in the dashboard, with no withdrawal date. Checked on 16 October 2026."
+        },
+        {
+          "q_fr": "Quels prompts pour la gestion de projet ?",
+          "a_fr": "Trois reviennent chaque semaine. Compte rendu : « Voici mes notes de réunion. Rends un tableau : décision, responsable, échéance, puis liste à part ce qui reste flou. » Avancement : « Compare ce planning et ces tâches. Donne les retards, leur cause écrite dans les notes et la décision à prendre. » Risques : « Lis ce cahier des charges. Liste les points qui peuvent déraper, avec la question à poser au client. » Relisez les noms et les dates avant d'envoyer.",
+          "q_en": "Quels prompts pour la gestion de projet ?",
+          "a_en": "Trois reviennent chaque semaine. Compte rendu : « Voici mes notes de réunion. Rends un tableau : décision, responsable, échéance, puis liste à part ce qui reste flou. » Avancement : « Compare ce planning et ces tâches. Donne les retards, leur cause écrite dans les notes et la décision à prendre. » Risques : « Lis ce cahier des charges. Liste les points qui peuvent déraper, avec la question à poser au client. » Relisez les noms et les dates avant d'envoyer."
         },
         {
           "q_fr": "Combien d'exemples mettre dans une consigne ?",

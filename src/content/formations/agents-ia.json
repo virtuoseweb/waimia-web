@@ -7,7 +7,7 @@
   "description_en": "In-company AI agents training: scope an agent, equip it (MCP, n8n, Agent SDK), secure it, supervise it. On your cases, via Akigora (Qualiopi).",
   "slug": "agents-ia",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "tags": [
     "formation-agents-ia",
     "formation-agent-ia",
@@ -132,11 +132,11 @@
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "À qui s'adresse la formation agents IA ?",
+      "question_fr": "Que faut-il apprendre pour construire un agent IA ?",
       "question_en": "Who is the AI agents training for?",
-      "term_fr": "Public",
+      "term_fr": "Réponse courte",
       "term_en": "Audience",
-      "answer_fr": "Aux responsables des opérations, chefs de projet digitaux, développeurs et responsables des systèmes d'information qui veulent confier des tâches entières à un agent sans perdre la main. Sans savoir coder, on suit le parcours n8n. Pour construire l'agent en Python ou en TypeScript, on suit le parcours code. Pour savoir si un agent est la bonne réponse, aucun prérequis : c'est le premier module.",
+      "answer_fr": "Construire un agent IA demande d'apprendre quatre choses : définir sa mission, lui donner les bons accès, poser des garde-fous, relire ce qu'il a fait. Waimia l'enseigne sur un cas de votre entreprise, sans code avec n8n, ou en Python ou TypeScript. Une session coûte {{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, {{prix.formation.f2}} € HT pour {{prix.formation.f2.heures}}, via Akigora, certifié Qualiopi.",
       "answer_en": "Operations managers, digital project leads, developers and IT leads who want to hand whole tasks to an agent without losing control. Without coding, follow the n8n path. To build the agent in Python or TypeScript, follow the code path. To find out whether an agent is the right answer, no prerequisite: it is the first module."
     },
     {
@@ -303,13 +303,13 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Une session de formation agents IA, du cadrage à l'atelier</h2>\n<p>Le cadrage fixe quatre choses : le cas à construire, le parcours (n8n ou code), le modèle utilisé et les accès que l'agent aura. Pour financer la formation, le circuit OPCO est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>. Les comptes, les clés et les droits sur vos outils se règlent avant la séance.</p>\n<p>Pour poser le vocabulaire avant de vous inscrire, lisez <a href=\"/ressources/guides/agent-ia-definition\">ce qu'est un agent IA</a> et <a href=\"/ressources/guides/rpa-ou-agent-ia\">le choix entre automatisation classique et agent</a>. Pour la conformité d'un agent qui parle à vos clients ou touche des données personnelles, voyez la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>.</p>",
+      "html_fr": "<h2>Une session de formation agents IA, du cadrage à l'atelier</h2>\n<p>Le cadrage fixe quatre choses : le cas à construire, le parcours (n8n ou code), le modèle utilisé et les accès que l'agent aura. Pour financer la formation, le circuit OPCO est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>. Les comptes, les clés et les droits sur vos outils se règlent avant la séance.</p>\n<p>Avant de vous inscrire, lisez <a href=\"/blog/agent-ia-vs-automatisation-classique-2026\">agent IA ou automatisation</a> : ce choix ouvre la première séance.</p>",
       "html_en": "<h2>An AI agents training session, from scoping to workshop</h2>\n<p>Scoping sets four things: the case to build, the path (n8n or code), the model used and the access the agent will have. To fund the training, the OPCO route is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>. Accounts, keys and rights on your tools are sorted out before the session.</p>\n<p>To set the vocabulary before you enrol, read <a href=\"/ressources/guides/agent-ia-definition\">what an AI agent is</a> and <a href=\"/ressources/guides/rpa-ou-agent-ia\">the choice between classic automation and an agent</a>. For compliance of an agent that talks to your customers or touches personal data, see the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Former ou confier : où passe la ligne</h2>\n<p>Si vous avez besoin d'un agent en production le mois prochain, ne passez pas par une formation : confiez-le à notre équipe d'<a href=\"/services/agents-ia\">agents IA</a>, puis formez les personnes qui le superviseront. La formation prend son sens quand la compétence doit rester chez vous. Pour l'assistant que vos équipes utilisent au quotidien, la <a href=\"/formations/claude\">formation Claude</a> et la <a href=\"/formations/chatgpt\">formation ChatGPT</a> viennent avant celle-ci, et la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a> pose le cadre pour toute l'entreprise.</p>\n<p>Je ne promets pas que vos équipes sortent avec un agent fiable : on sort avec un cadrage, un prototype et la méthode pour savoir s'il tient. Le reste, c'est du suivi dans la durée.</p>",
+      "html_fr": "<h2>Former ou confier : où passe la ligne</h2>\n<p>Si vous avez besoin d'un agent en production le mois prochain, ne passez pas par une formation : faites-le construire, avec nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>, puis formez les personnes qui le superviseront. La formation prend son sens quand la compétence doit rester chez vous. Pour l'assistant que vos équipes utilisent au quotidien, la <a href=\"/formations/claude\">formation Claude</a> et la <a href=\"/formations/chatgpt\">formation ChatGPT</a> viennent avant celle-ci, et la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a> pose le cadre pour toute l'entreprise.</p>\n<p>Je ne promets pas que vos équipes sortent avec un agent fiable : on sort avec un cadrage, un prototype et la méthode pour savoir s'il tient. Le reste, c'est du suivi dans la durée.</p>",
       "html_en": "<h2>Train or hand over: where the line sits</h2>\n<p>If you need an agent in production next month, do not go through a training: hand it to our <a href=\"/services/agents-ia\">AI agents</a> team, then train the people who will supervise it. Training makes sense when the skill must stay with you. For the assistant your teams use daily, the <a href=\"/formations/claude\">Claude training</a> and the <a href=\"/formations/chatgpt\">ChatGPT training</a> come before this one, and the <a href=\"/formations/ia-entreprise\">in-company AI training</a> sets the frame for the whole company.</p>\n<p>I do not promise that your teams leave with a reliable agent: you leave with a scope, a prototype and the method to know whether it holds. The rest is follow-up over time.</p>"
     },
     {
@@ -347,7 +347,7 @@
         ],
         [
           "Formateur",
-          "Simon Beros, fondateur de Waimia. Il construit et met en production des agents IA pour des PME : la formation part de cette pratique."
+          "Simon Beros, ingénieur en systèmes IA. Il construit et met en production des agents IA pour des PME : la formation part de cette pratique."
         ],
         [
           "Organisme",

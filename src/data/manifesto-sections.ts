@@ -27,11 +27,11 @@ import { AUDIT_BOOKING_LABEL } from './conversion';
 // Ancres descriptives : chaque note de terrain pointe vers l'article reel le plus proche
 // (fallback /blog si aucun billet dedie). Cle = texte EN de la note (stable) → route /blog/<slug>.
 export const FIELD_NOTE_LINKS: Record<string, string> = {
-  'Consulting firms: where the 8-week proposal-automation lever sits.': '/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil',
-  'HubSpot + Claude: the unglamorous pattern that actually ships.': '/blog/cabler-son-crm-en-10-jours',
+  'Consulting firms: where the 8-week proposal-automation lever sits.': '/services/sequences-de-suivi',
+  'HubSpot + Claude: the unglamorous pattern that actually ships.': '/services/crm-scoring-routing',
   'GEO: what Google documents, what the study suggests, what is not proven': '/blog/seo-geo-etre-cite-par-les-ia-generatives',
   'AI for SMBs in 2026: the complete guide': '/blog/ia-pme-guide-complet-2026',
-  'RevOps rebuild: reconnect site, CRM, follow-ups into one pipeline.': '/blog/cabler-son-crm-en-10-jours',
+  'RevOps rebuild: reconnect site, CRM, follow-ups into one pipeline.': '/services/crm-scoring-routing',
 };
 
 export function manifestoSections(lang: Lang) {

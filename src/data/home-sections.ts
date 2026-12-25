@@ -53,7 +53,7 @@ export const offerRail = {
           points_en: ['n8n or Make, depending on your constraints', 'Connected to your tools through API', 'Workflows documented and handed over'],
           link_label_fr: 'Voir l’automatisation des processus →',
           link_label_en: 'See process automation →',
-          link_href: '/services/automatisations',
+          link_href: '/services/systemes-operationnels-ia',
         },
         {
           tag_fr: 'Agents IA',
@@ -191,12 +191,12 @@ export const offerRail = {
           body_en: 'Automated prospecting, CRM with scoring and assignment, follow-ups triggered by behaviour. The same automation building blocks, applied to the pipeline.',
           link_label_fr: 'Voir les outils commerciaux →',
           link_label_en: 'See sales tooling →',
-          link_href: '/services/systeme-commercial',
+          link_href: '/services/prospection-automatisee',
         },
       ],
       panel_cta_label_fr: 'Voir le marketing digital →',
       panel_cta_label_en: 'See digital marketing →',
-      panel_cta_href: '/services/systeme-acquisition',
+      panel_cta_href: '/services/ia-marketing',
     },
   ],
 } as unknown as SectionData;

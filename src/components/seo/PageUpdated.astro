@@ -6,7 +6,6 @@
 // s'en servent pour dater et attribuer une citation. La date vient de la donnée de
 // contenu (cf src/lib/seo/lastmod.mjs), jamais de la date de build.
 // Rendu par Base.astro : une édition ici se propage à toutes les pages concernées.
-import { SITE } from '../../site.config';
 import { dayLabel } from '../../lib/seo/lastmod.mjs';
 
 interface Props {
@@ -19,7 +18,7 @@ const label = dayLabel(date);
 <div class="page-updated">
   <p class="wrap-wide">
     Page mise à jour le <time datetime={date}>{label}</time> par
-    <a href="/equipe/simon-beros" rel="author">Simon Beros</a>, fondateur de {SITE.name}.
+    <a href="/equipe/simon-beros" rel="author">Simon Beros</a>, ingénieur en systèmes IA.
   </p>
 </div>
 

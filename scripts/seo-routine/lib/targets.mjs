@@ -25,7 +25,7 @@ let CONTENT = null;
 let REDIRECTS = null;
 
 /** Redirections 301 de src/data/depublished.ts (REDIRECTED_PATHS) : chemin source → cible. */
-function redirectedPaths() {
+export function redirectedPaths() {
   const src = readFileSync(join(ROOT, 'src', 'data', 'depublished.ts'), 'utf8');
   const block = src.match(/export const REDIRECTED_PATHS[^=]*=\s*\{([\s\S]*?)\n\};/)?.[1] ?? '';
   return new Map([...block.matchAll(/^\s*'([^']+)':\s*'([^']+)'/gm)].map((m) => [m[1], m[2]]));

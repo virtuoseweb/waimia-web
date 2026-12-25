@@ -10,8 +10,8 @@ import type { CatalogService } from './schema-builder';
 /** Pages hub : chacune regroupe les pages qui la suivent dans sa colonne de menu. */
 export const SERVICE_HUB_PATHS = [
   '/services/systemes-operationnels-ia',
-  '/services/systeme-commercial',
-  '/services/systeme-acquisition',
+  '/services/prospection-automatisee',
+  '/services/ia-marketing',
 ] as const;
 
 const isHub = (href: string) => (SERVICE_HUB_PATHS as readonly string[]).includes(href);

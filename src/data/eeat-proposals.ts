@@ -110,12 +110,11 @@ const ds = (name: string) => ({
 const SERVICE_LINKS: Record<string, EeatLink> = {
   'seo-geo-contenu': { label: 'SEO, GEO et contenu', href: '/services/seo-geo-contenu', kicker: 'Service', media: ds('oh-men-boy') },
   'landing-pages-tunnels': { label: 'Landing pages et tunnels', href: '/services/landing-pages-tunnels', kicker: 'Service', media: ds('style-8') },
-  'systeme-acquisition': { label: "Système d'acquisition", href: '/services/systeme-acquisition', kicker: 'Service', media: ds('snow-movement') },
-  'systeme-commercial': { label: 'Système commercial', href: '/services/systeme-commercial', kicker: 'Service', media: ds('no-no-yes') },
+  'ia-marketing': { label: 'IA marketing', href: '/services/ia-marketing', kicker: 'Service', media: ds('snow-movement') },
   'prospection-automatisee': { label: 'Prospection automatisée', href: '/services/prospection-automatisee', kicker: 'Service', media: ds('band-showing-tv') },
+  'sequences-de-suivi': { label: 'Relances automatiques', href: '/services/sequences-de-suivi', kicker: 'Service', media: ds('no-no-yes') },
   'crm-scoring-routing': { label: 'CRM, scoring et routage', href: '/services/crm-scoring-routing', kicker: 'Service', media: ds('chess') },
-  'systemes-operationnels-ia': { label: 'Automatisation IA pour PME', href: '/services/systemes-operationnels-ia', kicker: 'Service', media: ds('style-st') },
-  'automatisations': { label: 'Automatisations', href: '/services/automatisations', kicker: 'Service', media: ds('gentleman-craftsman-go-work') },
+  'systemes-operationnels-ia': { label: "Agence d'automatisation IA", href: '/services/systemes-operationnels-ia', kicker: 'Service', media: ds('style-st') },
   'agents-ia': { label: 'Agents IA', href: '/services/agents-ia', kicker: 'Service', media: ds('its-x') },
   'consultant-ia-claude': { label: 'Consultant IA Claude', href: '/services/consultant-ia-claude', kicker: 'Service', media: ds('pretty-woman') },
   // Cluster site web (silo 'web') et logiciel sur mesure (silo 'apps') : libellés = requêtes
@@ -124,9 +123,10 @@ const SERVICE_LINKS: Record<string, EeatLink> = {
   'sur-mesure-headless': { label: 'Développement web sur mesure', href: '/services/sur-mesure-headless', kicker: 'Service', media: ds('sur-mesure-headless-tailleur-mannequin') },
   'wordpress': { label: 'Agence WordPress', href: '/services/wordpress', kicker: 'Service', media: ds('wordpress-coeur-et-extensions') },
   'applications-internes': { label: 'Logiciel sur mesure', href: '/services/applications-internes', kicker: 'Service', media: ds('applications-internes-v3-porte') },
+  'erp-crm-sur-mesure': { label: 'ERP et CRM sur mesure', href: '/services/erp-crm-sur-mesure', kicker: 'Service', media: ds('back-office-sur-mesure-chaine-validation') },
+  'automatisation-n8n': { label: 'Agence n8n', href: '/services/automatisation-n8n', kicker: 'Service', media: ds('gentleman-craftsman-go-work') },
+  'application-mobile': { label: 'Application mobile', href: '/services/application-mobile', kicker: 'Service', media: ds('portail-client-fenetre-suivi') },
   'mvp-saas': { label: 'Développement de MVP SaaS', href: '/services/mvp-saas', kicker: 'Service', media: ds('mvp-saas-etal-ouvert') },
-  'portail-client': { label: 'Portail client sur mesure', href: '/services/portail-client', kicker: 'Service', media: ds('portail-client-fenetre-suivi') },
-  'back-office-sur-mesure': { label: 'Back-office sur mesure', href: '/services/back-office-sur-mesure', kicker: 'Service', media: ds('back-office-sur-mesure-chaine-validation') },
 };
 
 // Intégration 2026-10 : seuls les secteurs encore publiés (les autres sont redirigés en 301
@@ -156,22 +156,22 @@ const ARTICLE_LINKS: Record<string, EeatLink> = {
     lead: "Le tour d'horizon : où l'IA crée vraiment de la valeur pour une PME.",
   },
   'crm-10-jours': {
-    label: 'Câbler son CRM en 10 jours',
-    href: '/blog/cabler-son-crm-en-10-jours',
-    kicker: 'Guide',
-    lead: 'La méthode pour brancher un CRM utile, scoring compris, en deux semaines.',
+    label: 'Quel CRM pour une PME',
+    href: '/ressources/comparatifs/meilleurs-crm-pme',
+    kicker: 'Comparatif',
+    lead: 'HubSpot, Pipedrive ou Salesforce, selon la taille de votre équipe commerciale.',
   },
   'n8n-zapier': {
-    label: 'n8n vs Zapier en 2026',
-    href: '/blog/avis-n8n-vs-zapier-2026',
+    label: 'n8n, Make ou Zapier',
+    href: '/ressources/comparatifs/n8n-vs-make',
     kicker: 'Comparatif',
     lead: "Quel orchestrateur d'automatisations selon votre stack et votre budget.",
   },
   'relances-b2b': {
-    label: 'Automatiser les relances B2B sans SDR',
-    href: '/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil',
-    kicker: 'Guide',
-    lead: 'Relancer chaque lead au bon moment sans recruter un commercial dédié.',
+    label: 'Relancer ses devis avec n8n',
+    href: '/blog/automatiser-relance-devis-n8n',
+    kicker: 'Article',
+    lead: "Relancer chaque devis à temps, et s'arrêter dès la réponse du client.",
   },
   'refonte-site': {
     label: 'Refonte de site internet',
@@ -179,14 +179,14 @@ const ARTICLE_LINKS: Record<string, EeatLink> = {
     kicker: 'Guide',
   },
   'build-vs-buy': {
-    label: 'Application interne : développer ou acheter ?',
-    href: '/blog/applications-internes-build-vs-buy-pme',
+    label: 'Application métier : acheter ou développer ?',
+    href: '/blog/application-metier-exemples-pme',
     kicker: 'Article',
   },
   'crm-sur-mesure': {
-    label: 'CRM sur mesure ou CRM du marché',
-    href: '/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche',
-    kicker: 'Comparatif',
+    label: 'Combien coûte un logiciel métier sur mesure',
+    href: '/blog/combien-coute-logiciel-metier-sur-mesure',
+    kicker: 'Article',
   },
 };
 
@@ -218,7 +218,7 @@ const art = (...ids: string[]): EeatLink[] => ids.map((id) => ARTICLE_LINKS[id])
 export const EEAT_PACK: EeatPack = {
   author: {
     name: 'Simon Beros',
-    role: 'Fondateur de Waimia · ingénieur en systèmes IA',
+    role: 'Ingénieur en systèmes IA',
     location: 'Bordeaux, France',
     profileHref: '/equipe/simon-beros',
     initials: 'SB',
@@ -248,11 +248,10 @@ export const EEAT_PACK: EeatPack = {
   // n'affiche que les 3 premiers en mode default, donc les étages priment sur agents/consultant/hubs.
   services: svc(
     'systemes-operationnels-ia',
-    'automatisations',
     'agents-ia',
     'consultant-ia-claude',
-    'systeme-commercial',
-    'systeme-acquisition',
+    'prospection-automatisee',
+    'ia-marketing',
     'seo-geo-contenu',
   ),
   hubs: {
@@ -286,19 +285,19 @@ export const EEAT_PACK: EeatPack = {
 // qui pointe vers la page hôte (anti-self-link) et n'en affiche que 3.
 export const EEAT_SILOS: Record<EeatSilo, EeatSiloSet> = {
   acquisition: {
-    services: svc('systeme-acquisition', 'seo-geo-contenu', 'landing-pages-tunnels'),
+    services: svc('ia-marketing', 'seo-geo-contenu', 'landing-pages-tunnels'),
     tool: TOOL_LINKS['calculateur-roi-ia'],
     sectors: sec('batiment', 'e-commerce', 'startup-logiciel'),
     articles: art('seo-geo', 'pillar-ia-pme', 'relances-b2b'),
   },
   commercial: {
-    services: svc('systeme-commercial', 'prospection-automatisee', 'crm-scoring-routing'),
+    services: svc('prospection-automatisee', 'crm-scoring-routing', 'sequences-de-suivi'),
     tool: TOOL_LINKS['calculateur-roi-ia'],
     sectors: sec('batiment', 'e-commerce', 'startup-logiciel'),
     articles: art('crm-10-jours', 'relances-b2b', 'pillar-ia-pme'),
   },
   ops: {
-    services: svc('systemes-operationnels-ia', 'automatisations', 'agents-ia'),
+    services: svc('systemes-operationnels-ia', 'automatisation-n8n', 'agents-ia'),
     tool: TOOL_LINKS['diagnostic-maturite-ia'],
     sectors: sec('batiment', 'e-commerce', 'startup-logiciel'),
     articles: art('n8n-zapier', 'pillar-ia-pme', 'crm-10-jours'),
@@ -306,13 +305,13 @@ export const EEAT_SILOS: Record<EeatSilo, EeatSiloSet> = {
   hub: {
     // 4 services : les 3 hubs système + site web intelligent. Le composant retire le lien
     // égal à la page hôte (un hub ne s'auto-lie pas) → 3 liens affichés.
-    services: svc('systemes-operationnels-ia', 'systeme-commercial', 'systeme-acquisition', 'automatisations'),
+    services: svc('systemes-operationnels-ia', 'prospection-automatisee', 'ia-marketing', 'site-web-ia'),
     tool: TOOL_LINKS['calculateur-roi-ia'],
     sectors: sec('batiment', 'e-commerce', 'startup-logiciel'),
     articles: art('pillar-ia-pme', 'seo-geo', 'crm-10-jours'),
   },
   generic: {
-    services: svc('systemes-operationnels-ia', 'automatisations', 'agents-ia'),
+    services: svc('systemes-operationnels-ia', 'agents-ia', 'consultant-ia-claude'),
     tool: TOOL_LINKS['calculateur-roi-ia'],
     sectors: sec('batiment', 'e-commerce', 'startup-logiciel'),
     articles: art('seo-geo', 'pillar-ia-pme', 'crm-10-jours'),
@@ -327,7 +326,7 @@ export const EEAT_SILOS: Record<EeatSilo, EeatSiloSet> = {
   },
   // Cluster logiciel sur mesure : pilier + 3 feuilles, même retrait de la page hôte.
   apps: {
-    services: svc('applications-internes', 'mvp-saas', 'portail-client', 'back-office-sur-mesure'),
+    services: svc('applications-internes', 'mvp-saas', 'erp-crm-sur-mesure', 'application-mobile'),
     tool: TOOL_LINKS['diagnostic-maturite-ia'],
     sectors: sec('esn', 'industrie'),
     articles: art('build-vs-buy', 'crm-sur-mesure'),

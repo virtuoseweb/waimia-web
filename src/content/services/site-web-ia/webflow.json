@@ -7,7 +7,7 @@
   "description_en": "Webflow agency for SMBs: build or redesign, content your team edits, account in your name. From €{{prix.web.site.vitrine.en}} excl. VAT; CRM connection, €{{prix.web.extra.outil.en}} more.",
   "slug": "webflow",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "web",
   "tags": [
     "webflow",
@@ -119,7 +119,7 @@
           "label_en": "schema.org markup"
         }
       ],
-      "cta_sub_fr": "Gratuit et en visio, l'audit de 45 minutes ouvre votre site, ses formulaires et ce qui se passe après l'envoi. Vous repartez avec les chantiers dans l'ordre.",
+      "cta_sub_fr": "Gratuit et en visio, l'audit de 45 minutes ouvre votre site, ses formulaires et ce qui se passe après l'envoi. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
       "cta_sub_en": "Free 45-minute audit by video call: we look at your site, its forms and what happens afterwards, and you leave with one or two ranked projects.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -172,9 +172,9 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Que fait une agence Webflow ?",
+      "kicker_fr": "§ Que fait une agence Webflow, et quand choisir autre chose ?",
       "kicker_en": "§ What does a Webflow agency do?",
-      "statement_fr": "Une <i class=\"acc\">agence Webflow</i> conçoit, construit et fait évoluer des sites dans Webflow, un outil visuel qui produit le code, héberge le site et donne un éditeur de contenu à l'équipe. Chez Waimia, le site est relié au reste : formulaires vers le CRM, balisage pour les moteurs et les assistants IA, mesure d'audience avec consentement.",
+      "statement_fr": "Une agence Webflow conçoit votre site dans un outil visuel, que votre équipe édite ensuite sans code. Waimia en livre un de cinq pages pour {{prix.web.site.vitrine}} € HT, prix fixe, sur un compte à votre nom ; l'abonnement Webflow se paie à part. Prenez plutôt WordPress si vous avez besoin de beaucoup d'extensions, Shopify si vous vendez en ligne.",
       "statement_en": "A <i class=\"acc\">Webflow agency</i> designs, builds and evolves sites in Webflow, a visual tool that produces the code, hosts the site and gives the team a content editor. At Waimia the site is connected to the rest: forms into the CRM, markup for search engines and AI assistants, audience measurement with consent.",
       "pills": [
         {
@@ -229,8 +229,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que Webflow fait bien</h2>\n<p>Webflow donne un contrôle fin de la mise en page sans écrire le code à la main. Un designer obtient le rendu qu'il a dessiné ; les collections (articles, références, équipe) alimentent des pages modèles ; votre équipe corrige un texte ou publie un article depuis l'éditeur. L'hébergement est inclus dans l'outil, donc la mise en ligne ne dépend de personne d'autre.</p>\n<h2>Ce que nous faisons dessus</h2>\n<p>Nous créons le site ou reprenons l'existant : structure des collections, pages modèles, redirections depuis l'ancien site, balisage. Si la connexion au CRM est prévue, nous branchons ensuite les formulaires par webhook ou par un scénario n8n, pour que chaque demande arrive avec sa page d'origine. Le site est l'entrée du <a href=\"/services/systeme-acquisition\">système d'acquisition</a> ; notre <a href=\"/services/site-web-ia\">offre agence site web</a> couvre aussi WordPress, Shopify et le sur mesure.</p>\n<h2>Quatre risques, et ce que nous faisons d'abord</h2>\n<ul>\n<li>Nous transférons le compte Webflow à votre nom avant de commencer : un compte resté chez l'ancien prestataire vous rend dépendant de lui.</li>\n<li>Nous construisons les contenus répétés en collections : sans elles, chaque article est une page unique, copiée à la main.</li>\n<li>Nous redirigeons chaque ancienne adresse : sans redirections, le référencement repart de zéro.</li>\n<li>Nous fixons dès le départ qui écrit quoi : des contenus qui n'arrivent pas bloquent la mise en ligne.</li>\n</ul>\n<p>Pour savoir lequel de ces risques touche votre site, l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a> commence par l'ouvrir.</p>",
-      "html_en": "<h2>What Webflow does well</h2>\n<p>Webflow gives fine control over layout without hand-writing the code. A designer gets a precise result, collections (articles, references, team) feed template pages, and your team fixes a text or publishes an article from the editor. Going live is quick because hosting is built into the tool.</p>\n<h2>What we do on it</h2>\n<p>We build the site or take over the existing one: collection structure, template pages, redirects from the old site, markup. If the CRM connection is planned, we then connect the forms through a webhook or an n8n scenario, so each request arrives with its source page. The site is the entry to the <a href=\"/services/systeme-acquisition\">acquisition system</a>; Webflow is only one of the platforms in our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>\n<h2>What can go wrong</h2>\n<p>A site built without collections: every article is a one-off page, copied by hand. An old site whose addresses are not redirected: search visibility restarts from zero. A Webflow account opened in the previous vendor's name: we transfer it before starting. Content that never arrives: we settle who writes what from day one.</p>\n<p>To look at your real site, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Ce que Webflow fait bien</h2>\n<p>Webflow donne un contrôle fin de la mise en page sans écrire le code à la main. Un designer obtient le rendu qu'il a dessiné ; les collections (articles, références, équipe) alimentent des pages modèles ; votre équipe corrige un texte ou publie un article depuis l'éditeur. L'hébergement est inclus dans l'outil, donc la mise en ligne ne dépend de personne d'autre.</p>\n<h2>Ce que nous faisons dessus</h2>\n<p>Nous créons le site ou reprenons l'existant : structure des collections, pages modèles, redirections depuis l'ancien site, balisage. Si la connexion au CRM est prévue, nous branchons ensuite les formulaires par webhook ou par un scénario n8n, pour que chaque demande arrive avec sa page d'origine. Une fois le site en ligne, y amener des visiteurs est l'affaire de notre <a href=\"/services/ia-marketing\">agence marketing IA</a>. Notre <a href=\"/services/site-web-ia\">offre de création de site internet</a> couvre aussi WordPress et Shopify ; quand les contournements s'empilent, mieux vaut un <a href=\"/services/sur-mesure-headless\">site codé sur mesure</a>.</p>\n<h2>Quatre risques, et ce que nous faisons d'abord</h2>\n<ul>\n<li>Nous transférons le compte Webflow à votre nom avant de commencer : un compte resté chez l'ancien prestataire vous rend dépendant de lui.</li>\n<li>Nous construisons les contenus répétés en collections : sans elles, chaque article est une page unique, copiée à la main.</li>\n<li>Nous redirigeons chaque ancienne adresse : sans redirections, le référencement repart de zéro.</li>\n<li>Nous fixons dès le départ qui écrit quoi : des contenus qui n'arrivent pas bloquent la mise en ligne.</li>\n</ul>\n<p>Pour savoir lequel de ces risques touche votre site, l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a> commence par l'ouvrir.</p>",
+      "html_en": "<h2>What Webflow does well</h2>\n<p>Webflow gives fine control over layout without hand-writing the code. A designer gets a precise result, collections (articles, references, team) feed template pages, and your team fixes a text or publishes an article from the editor. Going live is quick because hosting is built into the tool.</p>\n<h2>What we do on it</h2>\n<p>We build the site or take over the existing one: collection structure, template pages, redirects from the old site, markup. If the CRM connection is planned, we then connect the forms through a webhook or an n8n scenario, so each request arrives with its source page. The site is the entry to the <a href=\"/services/ia-marketing\">acquisition system</a>; Webflow is only one of the platforms in our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>\n<h2>What can go wrong</h2>\n<p>A site built without collections: every article is a one-off page, copied by hand. An old site whose addresses are not redirected: search visibility restarts from zero. A Webflow account opened in the previous vendor's name: we transfer it before starting. Content that never arrives: we settle who writes what from day one.</p>\n<p>To look at your real site, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
     },
     {
       "type": "tech-when-dual",
@@ -431,7 +431,7 @@
           "link_href": "/services/landing-pages-tunnels"
         },
         {
-          "label_fr": "L'offre agence site web",
+          "label_fr": "Création de site internet",
           "label_en": "The web agency offer",
           "meta_fr": "Les quatre plateformes comparées, la grille de prix, la méthode",
           "meta_en": "All platforms, the price grid and the method",

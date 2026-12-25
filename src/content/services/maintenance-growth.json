@@ -6,7 +6,7 @@
   "description_en": "Website and WordPress maintenance for SMEs: from €{{prix.web.maintenance.essentielle.en}} a month excl. VAT, no commitment. Updates, backups, security, small edits. Bordeaux.",
   "slug": "maintenance-growth",
   "publishedAt": "2026-06-22T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "acquisition",
   "tags": [
     "maintenance-growth",
@@ -22,50 +22,42 @@
     "priceMin": 79,
     "priceMax": 2290
   },
+  "sources": [
+    {
+      "name": "Cybermalveillance.gouv.fr, Comment sécuriser son site Internet ? (mis à jour le 6 mai 2026), lu le 25 décembre 2026",
+      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/securisation-sites-internet",
+      "type": "state"
+    },
+    {
+      "name": "Cybermalveillance.gouv.fr, alerte sur deux failles critiques de WordPress (23 juillet 2026, mise à jour le 23 novembre 2026), lue le 25 décembre 2026",
+      "url": "https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-wordpress-202607",
+      "type": "state"
+    }
+  ],
   "faq_fr": [
     {
-      "q": "C'est quoi la maintenance de site web chez Waimia ?",
-      "a": "C'est l'abonnement mensuel qui garde votre site sain et utile après la mise en ligne : mises à jour, sauvegardes, sécurité, supervision, certificat HTTPS et petites modifications. Trois formules sans engagement, selon ce que votre site porte : Essentielle, Boutique, Sérénité. Pour des chantiers plus lourds, un abonnement de développement prend le relais. Le site ne se fige pas à la livraison : il reste à jour pendant que vous l'utilisez."
+      "q": "Qu'est-ce qu'un contrat de maintenance de site web ?",
+      "a": "L'écrit qui dit qui met le site à jour, à quel rythme, et ce qui se passe quand il tombe. Le nôtre se paie au mois et se reconduit tant que vous ne dites pas stop. Avant d'en signer un, ici ou ailleurs, vérifiez trois lignes : les sauvegardes, le délai de réponse, la sortie."
     },
     {
-      "q": "Quelle différence avec la création du site ?",
-      "a": "La création est un chantier ponctuel, à prix fixe : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois avec un engagement de 24 mois."
+      "q": "Entretenez-vous un site WordPress, Shopify ou Webflow ?",
+      "a": "Oui. Le site garde alors son hébergeur, que vous continuez de payer, comme l'abonnement de l'outil. Nous suivons l'ensemble. Pour un site construit en code, nous tenons aussi l'hébergement, en Europe si vous le demandez."
     },
     {
-      "q": "Qu'est-ce qui est inclus dans la formule Essentielle, à {{prix.web.maintenance.essentielle}} € par mois ?",
-      "a": "Les mises à jour, les sauvegardes, la sécurité, la supervision du site et le certificat HTTPS, deux petites modifications par mois et le support par e-mail. C'est la base pour un site vitrine qui doit rester à jour et sûr : {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement."
+      "q": "Qu'est-ce qu'une petite modification ?",
+      "a": "Un texte, une photo, un horaire, un numéro de téléphone. Une page de plus, une langue ou un outil relié ont leur prix fixe. Des demandes qui s'enchaînent relèvent de l'abonnement de développement : une à la fois à {{prix.web.dev.standard}} € HT par mois, deux chantiers en parallèle à {{prix.web.dev.pro}} €. La première demande sert d'essai gratuit."
     },
     {
-      "q": "Quelles différences entre les trois formules ?",
-      "a": "Essentielle, {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois, support par e-mail. Boutique, {{prix.web.maintenance.boutique}} € HT par mois : tout cela, plus un suivi SEO mensuel (positions, Search Console, conseils écrits), le contrôle du paiement, des commandes et des formulaires, le suivi de la vitesse et des erreurs, quatre modifications par mois et le support sur WhatsApp. Sérénité, {{prix.web.maintenance.serenite}} € HT par mois : en plus, deux heures d'intervention comprises chaque mois, vos demandes revues sous 48 h ouvrées, du contenu à la demande jusqu'à 4 h par mois et un support prioritaire. Les trois sont sans engagement."
+      "q": "La maintenance comprend-elle le référencement ?",
+      "a": "Dès la formule Boutique, un suivi : vos positions sur Google, lues dans la Search Console, et des conseils écrits. Produire des pages et des articles est un autre travail, celui du pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois avec trois mois d'engagement. Nous ne promettons aucune position."
     },
     {
-      "q": "Vous gérez le SEO dans la durée, ou juste la technique ?",
-      "a": "Les deux, selon la formule. La maintenance technique (mises à jour, sécurité, sauvegardes, supervision) est la base de toutes. La formule Boutique ajoute un suivi SEO mensuel : positions, Search Console et conseils écrits. Pour produire du contenu et du référencement en continu, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois, engagement de 3 mois) réunit la maintenance Essentielle, trois pages optimisées et deux articles par mois. Le référencement se cultive, et nous ne promettons aucune position précise."
+      "q": "Peut-on payer au mois la création et l'entretien ?",
+      "a": "Oui. Le site par abonnement réunit la création, l'hébergement, l'entretien et les petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois, avec un engagement de 24 mois. Au-delà de ces deux ans, comparez avec un site payé une fois puis entretenu."
     },
     {
-      "q": "Comment je sais que l'abonnement sert à quelque chose ?",
-      "a": "Par ce que vous voyez chaque mois : les mises à jour et sauvegardes faites, les modifications traitées et, dès la formule Boutique, un suivi SEO avec vos positions et la Search Console, accompagné de conseils écrits. Vous pilotez sur la donnée, pas sur une impression. Et vous gardez la main : la maintenance est sans engagement, elle s'arrête quand vous voulez."
-    },
-    {
-      "q": "Et si j'ai besoin de plus que de petites modifications ?",
-      "a": "Deux voies, sans devis. Pour un ajout ponctuel, les options à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un flux continu de demandes, l'abonnement de développement : Standard à {{prix.web.dev.standard}} € HT par mois, une demande à la fois, avec WhatsApp et un point hebdomadaire sur Google Meet ; Pro à {{prix.web.dev.pro}} € HT par mois, deux chantiers en parallèle, applications mobile et SaaS, en priorité. L'essai est gratuit sur une première demande."
-    },
-    {
-      "q": "Vous traitez les demandes vite ?",
-      "a": "Selon la formule. En Sérénité, vos demandes sont revues sous 48 h ouvrées, avec un support prioritaire et deux heures d'intervention comprises chaque mois. En Essentielle et en Boutique, la supervision repère ce qui casse et le support passe par e-mail ou par WhatsApp. Nous ne promettons pas de délai que la formule ne prévoit pas."
-    },
-    {
-      "q": "Faut-il que vous ayez créé le site pour le maintenir ?",
-      "a": "Non, mais on commence par un audit. Si on a construit le site, on connaît déjà sa base et le suivi démarre vite. Sur un site existant qu'on reprend, on cartographie d'abord la base technique et SEO, on repère la dette, puis on choisit avec vous la formule qui correspond. On ne s'engage pas à l'aveugle."
-    },
-    {
-      "q": "Vous êtes basés où, et faut-il être à Bordeaux ?",
-      "a": "Le studio est à Bordeaux et accompagne des PME en local comme à distance. Le suivi, le reporting et les points réguliers se font en visio. À Bordeaux, le déplacement est compris ; ailleurs, une journée sur place est facturée en plus, à un prix écrit avant de commencer."
-    },
-    {
-      "q": "Vous gérez l'hébergement Vercel de mon site ?",
-      "a": "Oui, pour les sites déployés sur Vercel : mise en place, déploiements, domaine, redirections, clés d'accès et surveillance. Les trois formules de maintenance comprennent le suivi de l'hébergement et {{prix.hebergement}} € de frais d'hébergement par mois ; au-delà, vous payez le coût réel, sans marge. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € par mois, et nous en restons responsables. Un site WordPress ou Shopify garde son propre hébergeur : nous suivons alors celui-là. L'abonnement de votre outil (Webflow, Shopify) reste à votre charge."
+      "q": "Qui s'occupe du site, et faut-il être à Bordeaux ?",
+      "a": "Simon Beros, ingénieur en systèmes IA, à qui vous parlez directement. S'il est absent, un partenaire prend le relais. Tout peut se faire à distance. À Bordeaux, le déplacement est compris ; ailleurs, une journée sur place se facture au prix écrit dans votre devis."
     }
   ],
   "faq_en": [
@@ -119,29 +111,33 @@
       "type": "hero-masthead-card",
       "background": "paper",
       "media_src": "/images/line-art/dispositif-flow.svg",
-      "media_alt_fr": "Schéma : un site en ligne, surveillé et mis à jour chaque mois, ses petites modifications traitées au fil de l'eau.",
+      "media_alt_fr": "Schéma : un site en ligne, surveillé et mis à jour chaque mois.",
       "media_alt_en": "Diagram: a live site, monitored and updated every month, its small edits handled as they come.",
-      "kicker_fr": "§ Maintenance et growth",
+      "kicker_fr": "Maintenance de site internet",
       "kicker_en": "§ Maintenance and growth",
       "h1_fr": "Agence de maintenance de site web : la <i class=\"acc\">maintenance</i> qui fait vivre votre site internet.",
       "h1_en": "The <i class=\"acc\">maintenance</i> that keeps your website alive.",
-      "lede_fr": "Faire vivre votre site internet, dans la durée. Waimia en assure la maintenance : mises à jour, sauvegardes, sécurité et petites modifications chaque mois, suivi SEO selon la formule, pour qu'il reste sain au lieu de se dégrader.",
+      "lede_fr": "Le formulaire de contact casse un mardi. Personne ne s'en rend compte avant le client qui s'étonne, trois semaines plus tard, de ne pas avoir eu de réponse. Nous gardons votre site à jour et sous surveillance, et nous faisons les petites retouches, chaque mois.",
       "lede_en": "Keep your site alive, over time. Waimia keeps it current: updates, backups, security and small edits every month, SEO follow-up depending on the plan, so it stays healthy instead of decaying.",
       "badges": [
         {
-          "label_fr": "Abonnement mensuel · sans engagement",
-          "label_en": "Monthly subscription · no commitment"
+          "label_fr": "Dès {{prix.web.maintenance.essentielle}} € HT par mois",
+          "label_en": "Dès {{prix.web.maintenance.essentielle}} € HT par mois"
         },
         {
-          "label_fr": "Mises à jour, sauvegardes, sécurité",
-          "label_en": "Updates, backups, security"
+          "label_fr": "Sans engagement de durée",
+          "label_en": "Sans engagement de durée"
         },
         {
-          "label_fr": "Petites modifications · suivi SEO mensuel",
-          "label_en": "Small edits · monthly SEO follow-up"
+          "label_fr": "{{prix.hebergement}} € d'hébergement compris",
+          "label_en": "{{prix.hebergement}} € d'hébergement compris"
+        },
+        {
+          "label_fr": "Votre site actuel, même fait par un autre",
+          "label_en": "Votre site actuel, même fait par un autre"
         }
       ],
-      "cta_sub_fr": "Audit de 45 min, gratuit et sans engagement.",
+      "cta_sub_fr": "45 minutes en visio, gratuites. Donnez l'adresse du site en réservant : nous le regardons ensemble.",
       "cta_sub_en": "45-min audit, free and no commitment.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -150,772 +146,477 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir les capacités",
+        "label_fr": "Voir les trois formules",
         "label_en": "See the capabilities",
-        "href": "#capacites",
+        "href": "#formules",
         "variant": "ghost"
       }
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.maintenance.essentielle}} €",
-          "label_fr": "HT par mois, formule Essentielle ; Boutique à {{prix.web.maintenance.boutique}} €, Sérénité à {{prix.web.maintenance.serenite}} €",
-          "label_en": "excl. VAT per month, Essential plan; Shop at €{{prix.web.maintenance.boutique.en}}, Peace of Mind at €{{prix.web.maintenance.serenite.en}}",
-          "emphasis": true
+          "value": "Dès {{prix.web.maintenance.essentielle}} € HT par mois",
+          "emphasis": true,
+          "label_fr": "Un site internet",
+          "label_en": "Un site internet"
         },
         {
-          "value": "61 %",
-          "label_fr": "des TPE/PME ne suivent pas leur acquisition en ligne (Afnic 2025)",
-          "label_en": "of French SMBs don't track their online acquisition (Afnic 2025)"
+          "value": "Dès {{prix.maintenance.p1}} € HT par mois",
+          "emphasis": false,
+          "label_fr": "Un logiciel ou un agent IA",
+          "label_en": "Un logiciel ou un agent IA"
         },
         {
-          "value": "48 h",
-          "label_fr": "ouvrées pour revoir vos demandes, formule Sérénité",
-          "label_en": "business hours to review your requests, Peace of Mind plan"
+          "value": "{{prix.hebergement}} € par mois",
+          "emphasis": false,
+          "label_fr": "L'hébergement compris",
+          "label_en": "L'hébergement compris"
         },
         {
-          "value": "Sans",
-          "label_fr": "engagement de durée, vous gardez le site",
-          "label_en": "duration commitment, you keep the site"
+          "value": "Quand vous voulez",
+          "emphasis": false,
+          "label_fr": "Pour arrêter",
+          "label_en": "Pour arrêter"
         }
-      ],
-      "link_label_fr": "Source : Afnic 2025 →",
-      "link_label_en": "Source: Afnic 2025 →",
-      "link_href": "/sources-methodologie#source-afnic"
+      ]
     },
     {
-      "type": "definition-extract",
+      "type": "direct-answer",
       "background": "paper",
-      "kicker_fr": "§ Que comprend la maintenance d'un site web ?",
-      "kicker_en": "§ What does website maintenance include?",
-      "statement_fr": "La <i class=\"acc\">maintenance de site web</i> garde votre site sain dans la durée : mises à jour, sauvegardes, sécurité, supervision et petites modifications, plus un suivi SEO mensuel selon la formule. C'est l'abonnement mensuel, sans engagement, que Waimia opère pour les PME, pour que le site reste à jour au lieu de se dégrader.",
-      "statement_en": "<i class=\"acc\">Website maintenance</i> keeps your site healthy over time: updates, backups, security, monitoring and small edits, plus a monthly SEO follow-up depending on the plan. It is the monthly subscription, with no commitment, that Waimia runs for SMEs, so the site stays current instead of decaying.",
-      "pills": [
-        {
-          "label_fr": "Abonnement mensuel",
-          "label_en": "Monthly subscription"
-        },
-        {
-          "label_fr": "Suivi SEO mensuel",
-          "label_en": "Monthly SEO follow-up"
-        },
-        {
-          "label_fr": "Sauvegardes",
-          "label_en": "Backups"
-        },
-        {
-          "label_fr": "Petites modifications",
-          "label_en": "Small edits"
-        },
-        {
-          "label_fr": "Sans engagement",
-          "label_en": "No commitment"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "Mises à jour",
-          "label_en": "Updates"
-        },
-        {
-          "label_fr": "Sécurité et HTTPS",
-          "label_en": "Security and HTTPS"
-        },
-        {
-          "label_fr": "Supervision",
-          "label_en": "Monitoring"
-        },
-        {
-          "label_fr": "Suivi SEO",
-          "label_en": "SEO follow-up"
-        },
-        {
-          "label_fr": "Support e-mail ou WhatsApp",
-          "label_en": "Email or WhatsApp support"
-        }
-      ]
-    },
-    {
-      "type": "pain-severity-list",
-      "background": "ink",
-      "kicker_fr": "Pain points · par sévérité",
-      "kicker_en": "Pain points · by severity",
-      "h2_fr": "Là où un site meurt après la livraison.",
-      "h2_en": "Where a site dies after delivery.",
-      "items": [
-        {
-          "severity": "critical",
-          "title_fr": "Livré une fois, jamais entretenu",
-          "title_en": "Shipped once, never tended",
-          "desc_fr": "Le site est mis en ligne puis abandonné : les dépendances vieillissent, le contenu se fige, les positions SEO se dégradent et l'actif perd de la valeur chaque mois.",
-          "desc_en": "The site is deployed then abandoned: dependencies age, content freezes, SEO rankings decline and the asset loses value every month.",
-          "fix_fr": "Mises à jour, sauvegardes et sécurité chaque mois.",
-          "fix_en": "Updates, backups and security every month."
-        },
-        {
-          "severity": "high",
-          "title_fr": "Aucune lecture des chiffres",
-          "title_en": "No read of the figures",
-          "desc_fr": "Le site tourne mais personne ne lit ses KPI : impossible de savoir ce qui convertit ni où ça décroche, on pilote au ressenti.",
-          "desc_en": "The site runs but no one reads its KPIs: impossible to know what converts or where it slips, management runs on gut feel.",
-          "fix_fr": "Suivi SEO mensuel et conseils écrits.",
-          "fix_en": "Monthly SEO follow-up and written advice."
-        },
-        {
-          "severity": "medium",
-          "title_fr": "Un incident attend votre relance",
-          "title_en": "An incident waits on your chase",
-          "desc_fr": "Sans contrat de suivi ni délais définis, un formulaire cassé attend que vous le remarquiez, trouviez un prestataire et obteniez un devis, pendant que le site perd des leads.",
-          "desc_en": "With no follow-up contract or defined times, a broken form waits for you to notice, find a provider and get a quote, while the site loses leads.",
-          "fix_fr": "Supervision et modifications comprises.",
-          "fix_en": "Monitoring and edits included."
-        }
-      ]
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper-2",
-      "kicker_fr": "§ L'équation",
-      "kicker_en": "§ The equation",
-      "h2_fr": "Pourquoi un site <i class=\"acc\">entretenu</i> change l'équation",
-      "h2_en": "Why a <i class=\"acc\">tended</i> site changes the equation",
-      "without_label_fr": "Correctif à la demande",
-      "without_label_en": "On-demand fixing",
-      "without_title_fr": "Ce que ça laisse filer",
-      "without_title_en": "What it lets slip",
-      "without_items": [
-        {
-          "text_fr": "Le site n'est touché que quand il casse : entre deux pannes, il se dégrade tout seul.",
-          "text_en": "The site is only touched when it breaks: between two outages, it decays on its own."
-        },
-        {
-          "text_fr": "Aucune lecture des chiffres : impossible de savoir ce qui progresse ou décroche.",
-          "text_en": "No read of the figures: impossible to know what progresses or slips."
-        },
-        {
-          "text_fr": "Le SEO gagné au lancement s'érode, faute d'être entretenu.",
-          "text_en": "The SEO won at launch erodes, for lack of upkeep."
-        },
-        {
-          "text_fr": "Chaque petite demande repart en devis, et attend son tour.",
-          "text_en": "Every small request goes back to a quote, and waits its turn."
-        }
-      ],
-      "with_label_fr": "Maintenance mensuelle",
-      "with_label_en": "Monthly maintenance",
-      "with_title_fr": "Ce que ça met au travail",
-      "with_title_en": "What it puts to work",
-      "with_items": [
-        {
-          "text_fr": "Le site est tenu chaque mois : mises à jour, sauvegardes, sécurité et supervision.",
-          "text_en": "The site is kept every month: updates, backups, security and monitoring."
-        },
-        {
-          "text_fr": "Dès la formule Boutique, un suivi SEO mensuel lit vos positions et la Search Console.",
-          "text_en": "From the Shop plan, a monthly SEO follow-up reads your rankings and Search Console."
-        },
-        {
-          "text_fr": "Le référencement gagné au lancement est surveillé, avec des conseils écrits pour le garder.",
-          "text_en": "The ranking won at launch is watched, with written advice to keep it."
-        },
-        {
-          "text_fr": "Les petites modifications sont comprises, de 2 à 4 par mois selon la formule, sans devis.",
-          "text_en": "Small edits are included, 2 to 4 a month depending on the plan, with no quote."
-        }
-      ]
-    },
-    {
-      "type": "method-stepline",
-      "background": "paper-3",
-      "kicker_fr": "§ Maturité",
-      "kicker_en": "§ Maturity",
-      "h2_fr": "Les 6 niveaux d'un site entretenu",
-      "h2_en": "The 6 levels of a tended site",
-      "lede_fr": "Du site abandonné au système en amélioration continue, six paliers. On vous situe, puis on vous fait monter d'un cran.",
-      "lede_en": "From an abandoned site to a system in continuous improvement, six tiers. We place you, then move you up a notch.",
-      "steps": [
-        {
-          "title_fr": "Livré puis oublié",
-          "title_en": "Shipped then forgotten",
-          "sub_fr": "Le site se dégrade seul",
-          "sub_en": "The site decays on its own"
-        },
-        {
-          "title_fr": "Correctif à la demande",
-          "title_en": "On-demand fixing",
-          "sub_fr": "Touché quand il casse",
-          "sub_en": "Touched when it breaks"
-        },
-        {
-          "title_fr": "Maintenance technique",
-          "title_en": "Technical maintenance",
-          "sub_fr": "Stack à jour et sûre",
-          "sub_en": "Stack current and secure"
-        },
-        {
-          "title_fr": "Suivi mesuré",
-          "title_en": "Measured follow-up",
-          "sub_fr": "Positions et Search Console lues",
-          "sub_en": "Rankings and Search Console read"
-        },
-        {
-          "title_fr": "Growth en cadence",
-          "title_en": "Growth on cadence",
-          "sub_fr": "SEO et contenu poussés",
-          "sub_en": "SEO and content pushed"
-        },
-        {
-          "title_fr": "Amélioration continue",
-          "title_en": "Continuous improvement",
-          "sub_fr": "Le site monte de version",
-          "sub_en": "The site moves up versions"
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper",
-      "kicker_fr": "§ Livrables",
-      "kicker_en": "§ Deliverables",
-      "title_fr": "Ce qu'on dépose chaque mois",
-      "title_en": "What we deliver each month",
-      "lead_fr": "Un abonnement lisible, pas une boîte noire. Vous gardez le site et la main.",
-      "lead_en": "A readable subscription, not a black box. You keep the site and control.",
-      "items": [
-        {
-          "title_fr": "Suivi SEO mensuel",
-          "title_en": "Monthly SEO follow-up",
-          "body_fr": "Positions, Search Console et conseils écrits chaque mois, dès la formule Boutique.",
-          "body_en": "Rankings, Search Console and written advice every month, from the Shop plan.",
-          "format_fr": "SEO",
-          "format_en": "SEO"
-        },
-        {
-          "title_fr": "Contenu à la demande",
-          "title_en": "Content on demand",
-          "body_fr": "En formule Sérénité, jusqu'à 4 h de contenu par mois, à la demande. Pour un référencement produit en continu, le pack Visibilité prend le relais.",
-          "body_en": "In the Peace of Mind plan, up to 4 hours of content a month, on demand. For SEO produced continuously, the Visibility pack takes over.",
-          "format_fr": "CONTENU",
-          "format_en": "CONTENT"
-        },
-        {
-          "title_fr": "Journal des interventions",
-          "title_en": "Work log",
-          "body_fr": "Mises à jour, sauvegardes, correctifs et modifications du mois, tracés. Vous savez ce qui a été fait.",
-          "body_en": "The month's updates, backups, fixes and edits, logged. You know what was done.",
-          "format_fr": "JOURNAL",
-          "format_en": "LOG"
-        },
-        {
-          "title_fr": "Petites modifications",
-          "title_en": "Small edits",
-          "body_fr": "2 par mois en Essentielle, 4 en Boutique comme en Sérénité, qui ajoute 2 h d'intervention comprises chaque mois.",
-          "body_en": "2 a month in Essential, 4 in Shop as in Peace of Mind, which adds 2 hours of work included each month.",
-          "format_fr": "MODIFS",
-          "format_en": "EDITS"
-        },
-        {
-          "title_fr": "Maintenance technique",
-          "title_en": "Technical maintenance",
-          "body_fr": "Mises à jour, correctifs de sécurité, sauvegardes, supervision et certificat HTTPS, faits en silence pour garder le site sain.",
-          "body_en": "Updates, security fixes, backups, monitoring and HTTPS certificate, done quietly to keep the site healthy.",
-          "format_fr": "RUNBOOK",
-          "format_en": "RUNBOOK"
-        },
-        {
-          "title_fr": "Contrôles boutique",
-          "title_en": "Shop checks",
-          "body_fr": "Dès la formule Boutique : paiement, commandes et formulaires contrôlés, vitesse et erreurs suivies.",
-          "body_en": "From the Shop plan: payment, orders and forms checked, speed and errors tracked.",
-          "format_fr": "CONTRÔLE",
-          "format_en": "CHECKS"
-        }
-      ]
-    },
-    {
-      "type": "feature-grid",
-      "anchor": "capacites",
-      "background": "paper",
-      "kicker_fr": "§ Les briques",
-      "kicker_en": "§ The building blocks",
-      "h2_fr": "Les briques d'une maintenance qui fait vivre le site",
-      "h2_en": "The building blocks of maintenance that keeps the site alive",
-      "lede_fr": "Sept briques, trois formules lisibles. Vous choisissez celle que votre site réclame, sans ligne facturée pour rien.",
-      "lede_en": "Seven building blocks, three readable plans. You choose the one your site calls for, with no line billed for nothing.",
-      "columns": "4",
-      "fillMedia": "services-layer.svg",
-      "features": [
-        {
-          "icon": "contenu",
-          "title_fr": "Suivi SEO mensuel",
-          "title_en": "Monthly SEO follow-up",
-          "body_fr": "Positions, Search Console et conseils écrits chaque mois, dès la formule Boutique. Pour produire pages et articles en continu, le pack Visibilité.",
-          "body_en": "Rankings, Search Console and written advice every month, from the Shop plan. To produce pages and articles continuously, the Visibility pack."
-        },
-        {
-          "icon": "tracking",
-          "title_fr": "Supervision",
-          "title_en": "Monitoring",
-          "body_fr": "Le site est surveillé : disponibilité, certificat HTTPS, puis vitesse et erreurs dès la formule Boutique. Ce qui casse se voit avant que vos clients le signalent.",
-          "body_en": "The site is monitored: uptime, HTTPS certificate, then speed and errors from the Shop plan. What breaks shows up before your customers report it."
-        },
-        {
-          "icon": "pilotage",
-          "title_fr": "Contrôles boutique",
-          "title_en": "Shop checks",
-          "body_fr": "Paiement, commandes et formulaires contrôlés dès la formule Boutique : une vente perdue ne passe pas inaperçue.",
-          "body_en": "Payment, orders and forms checked from the Shop plan: a lost sale doesn't go unnoticed."
-        },
-        {
-          "icon": "ia",
-          "title_fr": "Petites modifications",
-          "title_en": "Small edits",
-          "body_fr": "Deux par mois en Essentielle, quatre en Boutique et en Sérénité : un texte, une image, un horaire, sans devis.",
-          "body_en": "Two a month in Essential, four in Shop and in Peace of Mind: a text, an image, opening hours, with no quote."
-        },
-        {
-          "icon": "design",
-          "title_fr": "Maintenance technique",
-          "title_en": "Technical maintenance",
-          "body_fr": "Mises à jour, correctifs de sécurité, sauvegardes et certificat HTTPS : la base reste saine et le site robuste, en silence.",
-          "body_en": "Updates, security fixes, backups and HTTPS certificate: the base stays healthy and the site robust, quietly."
-        },
-        {
-          "icon": "crm",
-          "title_fr": "Formule Sérénité",
-          "title_en": "Peace of Mind plan",
-          "body_fr": "Deux heures d'intervention comprises chaque mois, demandes revues sous 48 h ouvrées, contenu à la demande jusqu'à 4 h par mois, support prioritaire.",
-          "body_en": "Two hours of work included each month, requests reviewed within 48 business hours, content on demand up to 4 hours a month, priority support."
-        },
-        {
-          "icon": "qualif",
-          "title_fr": "Développement en abonnement",
-          "title_en": "Development subscription",
-          "body_fr": "Pour les chantiers plus lourds : Standard, une demande à la fois ; Pro, deux chantiers en parallèle, applications mobile et SaaS. Essai gratuit sur une première demande.",
-          "body_en": "For heavier work: Standard, one request at a time; Pro, two workstreams in parallel, mobile apps and SaaS. Free trial on a first request."
-        }
-      ]
-    },
-    {
-      "type": "feature-grid",
-      "anchor": "hebergement-vercel",
-      "background": "paper-3",
-      "kicker_fr": "§ Hébergement",
-      "kicker_en": "§ Hosting",
-      "h2_fr": "Votre site sur <i class=\"acc\">Vercel</i>, déployé et surveillé",
-      "h2_en": "Your site on <i class=\"acc\">Vercel</i>, deployed and monitored",
-      "lede_fr": "Pour un site construit en code, l'hébergement est un métier à part : déploiements, variables d'environnement, domaine, redirections. Nous l'opérons sur Vercel, par défaut sur nos comptes, ou sur un compte à votre nom si vous le demandez, au même prix. Les trois formules de maintenance comprennent ce suivi et {{prix.hebergement}} € de frais d'hébergement par mois.",
-      "lede_en": "For a site built in code, hosting is a craft of its own: deployments, environment variables, domain, redirects. We run it on Vercel, on our accounts by default, or on an account in your name if you ask, at the same price. All three maintenance plans include this follow-up and €{{prix.hebergement}} of hosting fees a month.",
-      "columns": "3",
-      "fillMedia": "services-layer.svg",
-      "features": [
-        {
-          "icon": "design",
-          "title_fr": "Mise en place du projet",
-          "title_en": "Project setup",
-          "body_fr": "Projet créé sur Vercel, dépôt GitHub branché, environnements de prévisualisation et de production séparés, variables d'environnement posées une fois, proprement.",
-          "body_en": "Project created on Vercel, GitHub repository connected, preview and production environments kept apart, environment variables set once, cleanly."
-        },
-        {
-          "icon": "pilotage",
-          "title_fr": "Déploiements maîtrisés",
-          "title_en": "Controlled deployments",
-          "body_fr": "Chaque mise en ligne passe par un déploiement tracé. Un build qui échoue se voit tout de suite, et revenir à la version précédente tient en un clic.",
-          "body_en": "Every release goes through a tracked deployment. A failing build shows up immediately, and going back to the previous version takes one click."
-        },
-        {
-          "icon": "tracking",
-          "title_fr": "Domaine et redirections",
-          "title_en": "Domain and redirects",
-          "body_fr": "Domaine, DNS, certificat HTTPS, redirections 301 et en-têtes de cache : tout ce qui coûte du trafic quand c'est mal posé, surtout après une refonte.",
-          "body_en": "Domain, DNS, HTTPS certificate, 301 redirects and cache headers: everything that costs traffic when it is set up badly, especially after a redesign."
-        },
-        {
-          "icon": "crm",
-          "title_fr": "Clés et accès rangés",
-          "title_en": "Keys and access kept tidy",
-          "body_fr": "Jetons, clés d'API et accès d'équipe vivent dans l'espace du projet, jamais dans le code. Si nous partons, le code et les accès vous sont transférés.",
-          "body_en": "Tokens, API keys and team access live in the project settings, never in the code. If we leave, the code and the access are transferred to you."
-        },
-        {
-          "icon": "qualif",
-          "title_fr": "Surveillance",
-          "title_en": "Monitoring",
-          "body_fr": "Déploiements, journaux et disponibilité sont suivis. Une anomalie remonte avant que vos clients vous l'écrivent.",
-          "body_en": "Deployments, logs and uptime are tracked. An anomaly surfaces before your customers write to you about it."
-        },
-        {
-          "icon": "contenu",
-          "title_fr": "Trois montages possibles",
-          "title_en": "Three possible setups",
-          "body_fr": "Nos comptes, par défaut ; un compte ouvert à votre nom ; ou le compte Vercel et GitHub que vous avez déjà. Le prix de la formule est le même dans les trois cas, et nous restons responsables des comptes.",
-          "body_en": "Our accounts, by default; an account opened in your name; or the Vercel and GitHub accounts you already have. The plan price is the same in all three cases, and we remain responsible for the accounts."
-        }
-      ]
-    },
-    {
-      "type": "hover-reveal-list",
-      "anchor": "declinaisons",
-      "background": "paper-3",
-      "reveal_mode": "cursor",
-      "kicker_fr": "§ Le dispositif",
-      "kicker_en": "§ The dispositif",
-      "h2_fr": "La maintenance est une <i>brique</i> du dispositif",
-      "h2_en": "Maintenance is one <i>block</i> of the dispositif",
-      "lede_fr": "Faire vivre un site n'a de sens que branché au reste : le site qu'on entretient, le contenu qu'on pousse, le système qui l'englobe. Ouvrez la brique voisine qui vous concerne.",
-      "lede_en": "Keeping a site alive only makes sense wired to the rest: the site we tend, the content we push, the system that holds it. Open the neighbouring block that concerns you.",
-      "items": [
-        {
-          "label_fr": "Création du site",
-          "label_en": "Site build",
-          "meta_fr": "Construire · l'actif qu'on fait ensuite vivre",
-          "meta_en": "Build · the asset we then keep alive",
-          "media_src": "/images/illustrations/ds/gentleman-craftsman-go-work-paper.webp",
-          "media_alt_fr": "Un homme en costume et casque de chantier tape sur un ordinateur portable devant des hommes en costume vus de dos.",
-          "media_alt_en": "A man in a suit and hard hat types on a laptop in front of men in suits seen from behind.",
-          "link_href": "/services/site-web-ia"
-        },
-        {
-          "label_fr": "Contenu SEO",
-          "label_en": "SEO content",
-          "meta_fr": "Produire · le référencement qu'on entretient",
-          "meta_en": "Produce · the ranking we maintain",
-          "media_src": "/images/illustrations/ds/computer-health-paper.webp",
-          "media_alt_fr": "Un ordinateur portable traversé par une ligne d'électrocardiogramme.",
-          "media_alt_en": "A laptop crossed by a heartbeat line.",
-          "link_href": "/services/seo-geo-contenu"
-        },
-        {
-          "label_fr": "Données et reporting",
-          "label_en": "Data and reporting",
-          "meta_fr": "Mesurer · les KPI qu'on lit chaque mois",
-          "meta_en": "Measure · the KPIs we read each month",
-          "media_src": "/images/illustrations/ds/woman-computer-paper.webp",
-          "media_alt_fr": "Une femme assise dans un fauteuil, un ordinateur portable sur les genoux, devant l'ombre agrandie d'une femme qui tape sur un portable.",
-          "media_alt_en": "A woman seated in an armchair with a laptop on her knees, in front of the enlarged shadow of a woman typing on a laptop.",
-          "link_href": "/services/donnees-reporting"
-        },
-        {
-          "label_fr": "Système d'acquisition",
-          "label_en": "Acquisition system",
-          "meta_fr": "Assembler · le dispositif complet",
-          "meta_en": "Assemble · the complete dispositif",
-          "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
-          "media_alt_fr": "Le portrait d'une femme qui lève les yeux, devant une foule en filigrane.",
-          "media_alt_en": "A portrait of a woman looking up, in front of a faded crowd.",
-          "link_href": "/services/systeme-acquisition"
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "reveal_mode": "cursor",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Cas clients",
-      "fig_title_en": "Client cases",
-      "spec_fr": "Cas clients · sites tenus dans la durée",
-      "spec_en": "Client cases · sites kept alive over time",
-      "h2_fr": "Tenus sur le terrain",
-      "h2_en": "Kept alive in the field",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée du projet",
-      "sector_label_en": "Sector · Project duration",
-      "impact_label_fr": "Impact",
-      "impact_label_en": "Impact",
-      "cases": [
-        {
-          "client": "Les Carnets de Montpellier",
-          "sector_fr": "Patrimoine et média local",
-          "sector_en": "Heritage and local media",
-          "duration": "6 sem.",
-          "stack": "SEO continu · Contenu · Reporting",
-          "impact_fr": "Site créé puis tenu en cadence éditoriale : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
-          "impact_en": "Built then kept on editorial cadence: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
-          "href": "/cas-clients/les-carnets-de-montpellier",
-          "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
-          "media_alt_fr": "Quatre personnes vues de dos regardent un téléviseur à antenne.",
-          "media_alt_en": "Four people seen from behind look at a TV set with an aerial."
-        },
-        {
-          "client": "Balzeo",
-          "sector_fr": "E-commerce écoresponsable",
-          "sector_en": "Eco-friendly e-commerce",
-          "duration": "8 sem.",
-          "stack": "WordPress · WooCommerce · Performance",
-          "impact_fr": "Migration vers WordPress : chargement mobile de 5,2 à 2,4 secondes, coût de maintenance mensuel de 500 à 80 euros.",
-          "impact_en": "WordPress migration: mobile load time from 5.2 to 2.4 seconds, monthly maintenance cost from 500 to 80 euros.",
-          "href": "/cas-clients/balzeo",
-          "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-ink.webp",
-          "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
-          "media_alt_en": "A shop in cross-section: the sales floor and stockroom of the rebuilt eco-friendly store."
-        },
-        {
-          "client": "Amploi · groupe Vigiscope",
-          "sector_fr": "RH et santé au travail",
-          "sector_en": "HR and occupational health",
-          "duration": "6 sem.",
-          "stack": "GEO · Maintenance · Évolutions",
-          "impact_fr": "Site livré avec ses formulaires branchés à HubSpot, un graphe schema.org et un fichier llm.md.",
-          "impact_en": "Site delivered with HubSpot-connected forms, a schema.org graph and an llm.md file.",
-          "href": "/cas-clients/amploi",
-          "media_src": "/images/illustrations/ds/super-girl-ink.webp",
-          "media_alt_fr": "Une femme en lunettes de soleil au milieu d'une foule d'hommes en costume, dont plusieurs portent des lunettes sombres.",
-          "media_alt_en": "A woman in sunglasses in the middle of a crowd of men in suits, several of them wearing dark glasses."
-        }
-      ],
-      "all_label_fr": "Voir tous les cas →",
-      "all_label_en": "See all cases →",
-      "all_href": "/cas-clients"
+      "question_fr": "Combien coûte la maintenance d'un site internet ?",
+      "question_en": "Combien coûte la maintenance d'un site internet ?",
+      "answer_fr": "La maintenance d'un site internet coûte dès {{prix.web.maintenance.essentielle}} € HT par mois chez Waimia, sans engagement, {{prix.hebergement}} € d'hébergement compris. Elle couvre les mises à jour, les sauvegardes, la sécurité, la surveillance et les petites modifications. Deux autres formules existent, à {{prix.web.maintenance.boutique}} et {{prix.web.maintenance.serenite}} € HT. Vous arrêtez quand vous voulez ; les comptes passent alors à votre nom.",
+      "answer_en": "La maintenance d'un site internet coûte dès {{prix.web.maintenance.essentielle}} € HT par mois chez Waimia, sans engagement, {{prix.hebergement}} € d'hébergement compris. Elle couvre les mises à jour, les sauvegardes, la sécurité, la surveillance et les petites modifications. Deux autres formules existent, à {{prix.web.maintenance.boutique}} et {{prix.web.maintenance.serenite}} € HT. Vous arrêtez quand vous voulez ; les comptes passent alors à votre nom."
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ Maintenance légère",
+      "kicker_fr": "Les formules",
       "kicker_en": "§ Light maintenance",
-      "h2_fr": "Combien coûte la maintenance de votre site",
+      "h2_fr": "Trois formules sans engagement, selon ce que porte votre site",
       "h2_en": "How much your site maintenance costs",
-      "lede_fr": "Trois formules mensuelles, sans engagement et sans devis : {{prix.web.maintenance.essentielle}}, {{prix.web.maintenance.boutique}} ou {{prix.web.maintenance.serenite}} € HT par mois. L'audit gratuit de 45 minutes en visio suffit à choisir.",
+      "lede_fr": "Une vitrine, une boutique, ou des demandes chaque semaine : la formule suit l'usage. Les prix sont fixes, sans devis.",
       "lede_en": "Three monthly plans, with no commitment and no quote: €{{prix.web.maintenance.essentielle.en}}, €{{prix.web.maintenance.boutique.en}} or €{{prix.web.maintenance.serenite.en}} excl. VAT a month. The free 45-minute audit by video call is enough to choose.",
       "tiers": [
         {
           "name_fr": "Essentielle",
           "name_en": "Essential",
-          "price": "{{prix.web.maintenance.essentielle}} €",
-          "period_fr": "/ mois · HT",
-          "period_en": "/ month · excl. VAT",
+          "price": "{{prix.web.maintenance.essentielle}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
           "features_fr": [
-            "Mises à jour, sauvegardes, sécurité",
-            "Supervision et certificat HTTPS",
+            "Pour un site vitrine",
+            "Tenu à jour, sauvegardé, surveillé",
             "2 petites modifications par mois",
             "Support par e-mail"
           ],
           "features_en": [
-            "Updates, backups, security",
-            "Monitoring and HTTPS certificate",
-            "2 small edits a month",
-            "Email support"
+            "Pour un site vitrine",
+            "Tenu à jour, sauvegardé, surveillé",
+            "2 petites modifications par mois",
+            "Support par e-mail"
           ],
           "cta": {
-            "label_fr": "Garder mon site en vie →",
+            "label_fr": "Choisir Essentielle →",
             "label_en": "Keep my site alive →",
             "href": "/contact?offer=maintenance-growth&intent=maintenance",
             "variant": "ghost"
-          },
-          "featured": false
+          }
         },
         {
           "name_fr": "Boutique",
           "name_en": "Shop",
-          "price": "{{prix.web.maintenance.boutique}} €",
-          "period_fr": "/ mois · HT",
-          "period_en": "/ month · excl. VAT",
+          "price": "{{prix.web.maintenance.boutique}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
           "features_fr": [
-            "Tout ce que comprend Essentielle",
-            "Suivi SEO mensuel : positions, Search Console, conseils écrits",
-            "Contrôle du paiement, des commandes et des formulaires",
-            "Vitesse et erreurs suivies",
+            "Pour une boutique en ligne",
+            "Paiement, commandes et formulaires contrôlés",
+            "Référencement suivi, avec des conseils écrits",
             "4 petites modifications par mois",
             "Support sur WhatsApp"
           ],
           "features_en": [
-            "Everything in Essential",
-            "Monthly SEO follow-up: rankings, Search Console, written advice",
-            "Checks on payment, orders and forms",
-            "Speed and errors tracked",
-            "4 small edits a month",
-            "Support on WhatsApp"
+            "Pour une boutique en ligne",
+            "Paiement, commandes et formulaires contrôlés",
+            "Référencement suivi, avec des conseils écrits",
+            "4 petites modifications par mois",
+            "Support sur WhatsApp"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=maintenance-growth&intent=palier-2",
             "variant": "primary"
-          },
-          "featured": true
+          }
         },
         {
           "name_fr": "Sérénité",
           "name_en": "Peace of Mind",
-          "price": "{{prix.web.maintenance.serenite}} €",
-          "period_fr": "/ mois · HT",
-          "period_en": "/ month · excl. VAT",
+          "price": "{{prix.web.maintenance.serenite}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
           "features_fr": [
-            "Tout ce que comprend la formule Boutique",
-            "2 h d'intervention comprises chaque mois",
-            "Demandes revues sous 48 h ouvrées",
-            "Contenu à la demande, jusqu'à 4 h par mois",
-            "Support prioritaire"
+            "Pour un site qui change chaque semaine",
+            "2 heures d'intervention par mois",
+            "Du contenu à la demande, jusqu'à 4 heures",
+            "Demandes revues sous 48 heures ouvrées"
           ],
           "features_en": [
-            "Everything in Shop",
-            "2 hours of work included each month",
-            "Requests reviewed within 48 business hours",
-            "Content on demand, up to 4 hours a month",
-            "Priority support"
+            "Pour un site qui change chaque semaine",
+            "2 heures d'intervention par mois",
+            "Du contenu à la demande, jusqu'à 4 heures",
+            "Demandes revues sous 48 heures ouvrées"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=maintenance-growth&intent=palier-3",
             "variant": "ghost"
-          },
-          "featured": false
+          }
         }
       ],
-      "footnote_fr": "Prix HT, sans engagement : la maintenance s'arrête quand vous le décidez et vous gardez le site. Vous avez aussi un agent IA suivi par nous ? Vous ne payez qu'un forfait, celui de l'agent. Au-delà des modifications comprises, des options à prix fixe : une page {{prix.web.extra.page}} €, une langue {{prix.web.extra.langue}} €, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Site que nous n'avons pas créé ? On commence par un audit, puis on choisit la formule avec vous.",
-      "footnote_en": "Prices excl. VAT, no commitment: maintenance stops when you decide and you keep the site. Do we also look after an AI agent for you? You pay for one plan only, the agent's. Beyond the included edits, fixed-price options: a page €{{prix.web.extra.page.en}}, a language €{{prix.web.extra.langue.en}}, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. A site we didn't build? We start with an audit, then choose the plan with you."
+      "footnote_fr": "Chaque formule comprend {{prix.hebergement}} € de frais d'hébergement par mois, assez pour la plupart des projets. Au-delà, vous payez le coût réel, sans marge. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables.",
+      "footnote_en": "Prices excl. VAT, no commitment: maintenance stops when you decide and you keep the site. Do we also look after an AI agent for you? You pay for one plan only, the agent's. Beyond the included edits, fixed-price options: a page €{{prix.web.extra.page.en}}, a language €{{prix.web.extra.langue.en}}, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. A site we didn't build? We start with an audit, then choose the plan with you.",
+      "anchor": "formules"
     },
     {
-      "type": "pricing-cards",
-      "background": "paper-3",
-      "kicker_fr": "§ Développement en abonnement",
-      "kicker_en": "§ Development subscription",
-      "h2_fr": "Quand il faut plus que de la maintenance",
-      "h2_en": "When you need more than maintenance",
-      "lede_fr": "Pour faire évoluer le site ou construire à côté, un abonnement de développement, sans devis. L'essai est gratuit sur une première demande.",
-      "lede_en": "To evolve the site or build alongside it, a development subscription, with no quote. The trial is free on a first request.",
-      "tiers": [
+      "type": "editorial-table-block",
+      "background": "paper",
+      "variant": "editorial",
+      "kicker_fr": "Chaque mois",
+      "kicker_en": "Chaque mois",
+      "heading_fr": "Ce que nous faisons chaque mois, ligne par ligne",
+      "heading_en": "Ce que nous faisons chaque mois, ligne par ligne",
+      "caption_fr": "Au-delà, des options à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié {{prix.web.extra.outil}} € HT.",
+      "caption_en": "Au-delà, des options à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié {{prix.web.extra.outil}} € HT.",
+      "columns_fr": [
+        "Chaque mois",
+        "Essentielle",
+        "Boutique",
+        "Sérénité"
+      ],
+      "columns_en": [
+        "Chaque mois",
+        "Essentielle",
+        "Boutique",
+        "Sérénité"
+      ],
+      "rows_fr": [
+        [
+          "Mises à jour et correctifs de sécurité",
+          "Oui",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Sauvegardes",
+          "Oui",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Surveillance du site et du certificat HTTPS, le cadenas du navigateur",
+          "Oui",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Petites modifications : un texte, une photo, un horaire",
+          "2",
+          "4",
+          "4"
+        ],
+        [
+          "Paiement, commandes et formulaires contrôlés",
+          "Non",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Vitesse et erreurs suivies",
+          "Non",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Positions sur Google et conseils écrits",
+          "Non",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Heures d'intervention comprises",
+          "Non",
+          "Non",
+          "2 heures"
+        ],
+        [
+          "Contenu à la demande",
+          "Non",
+          "Non",
+          "Jusqu'à 4 heures"
+        ],
+        [
+          "Pour nous joindre",
+          "E-mail",
+          "WhatsApp",
+          "En priorité"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Mises à jour et correctifs de sécurité",
+          "Oui",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Sauvegardes",
+          "Oui",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Surveillance du site et du certificat HTTPS, le cadenas du navigateur",
+          "Oui",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Petites modifications : un texte, une photo, un horaire",
+          "2",
+          "4",
+          "4"
+        ],
+        [
+          "Paiement, commandes et formulaires contrôlés",
+          "Non",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Vitesse et erreurs suivies",
+          "Non",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Positions sur Google et conseils écrits",
+          "Non",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Heures d'intervention comprises",
+          "Non",
+          "Non",
+          "2 heures"
+        ],
+        [
+          "Contenu à la demande",
+          "Non",
+          "Non",
+          "Jusqu'à 4 heures"
+        ],
+        [
+          "Pour nous joindre",
+          "E-mail",
+          "WhatsApp",
+          "En priorité"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"risques\">Sans mises à jour, un site se pirate par une faille déjà corrigée</h2>\n<p>La plupart des attaques passent par là : l'éditeur a publié le correctif, et personne ne l'a installé. C'est ce que rappelle <a href=\"https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/securisation-sites-internet\" rel=\"noopener noreferrer\" target=\"_blank\">Cybermalveillance.gouv.fr</a>, le service public d'aide aux victimes (mai 2026).</p>\n<p>Un exemple de cet été. En juillet 2026, <a href=\"https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-wordpress-202607\" rel=\"noopener noreferrer\" target=\"_blank\">deux failles critiques de WordPress</a> permettaient de prendre la main sur un site à distance. La version corrigée existait. Encore fallait-il que quelqu'un la pose.</p>\n<p>Le reste casse sans bruit :</p>\n<ul>\n<li>le formulaire n'envoie plus rien, et rien ne vous le dit ;</li>\n<li>le certificat expire, et le navigateur affiche « site non sécurisé » ;</li>\n<li>une extension abandonnée par son auteur bloque toutes les autres ;</li>\n<li>l'horaire de Noël est encore en ligne en mars.</li>\n</ul>",
+      "html_en": "<h2 id=\"risques\">Sans mises à jour, un site se pirate par une faille déjà corrigée</h2>\n<p>La plupart des attaques passent par là : l'éditeur a publié le correctif, et personne ne l'a installé. C'est ce que rappelle <a href=\"https://www.cybermalveillance.gouv.fr/tous-nos-contenus/bonnes-pratiques/securisation-sites-internet\" rel=\"noopener noreferrer\" target=\"_blank\">Cybermalveillance.gouv.fr</a>, le service public d'aide aux victimes (mai 2026).</p>\n<p>Un exemple de cet été. En juillet 2026, <a href=\"https://www.cybermalveillance.gouv.fr/tous-nos-contenus/actualites/alertecyber-failles-de-securite-critiques-dans-wordpress-202607\" rel=\"noopener noreferrer\" target=\"_blank\">deux failles critiques de WordPress</a> permettaient de prendre la main sur un site à distance. La version corrigée existait. Encore fallait-il que quelqu'un la pose.</p>\n<p>Le reste casse sans bruit :</p>\n<ul>\n<li>le formulaire n'envoie plus rien, et rien ne vous le dit ;</li>\n<li>le certificat expire, et le navigateur affiche « site non sécurisé » ;</li>\n<li>une extension abandonnée par son auteur bloque toutes les autres ;</li>\n<li>l'horaire de Noël est encore en ligne en mars.</li>\n</ul>"
+    },
+    {
+      "type": "case-card-grid",
+      "background": "paper",
+      "fig_num": "Fig. 01",
+      "reveal_mode": "cursor",
+      "fig_title_fr": "Cas client",
+      "fig_title_en": "Cas client",
+      "spec_fr": "Un entretien plus simple coûte moins cher",
+      "spec_en": "Un entretien plus simple coûte moins cher",
+      "h2_fr": "Balzeo : l'entretien est passé de 500 à 80 € par mois",
+      "h2_en": "Balzeo : l'entretien est passé de 500 à 80 € par mois",
+      "case_label_fr": "Cas",
+      "case_label_en": "Cas",
+      "sector_label_fr": "Secteur",
+      "sector_label_en": "Secteur",
+      "impact_label_fr": "Résultat",
+      "impact_label_en": "Résultat",
+      "cases": [
         {
-          "name_fr": "Standard",
-          "name_en": "Standard",
-          "price": "{{prix.web.dev.standard}} €",
-          "period_fr": "/ mois · HT",
-          "period_en": "/ month · excl. VAT",
-          "features_fr": [
-            "Une demande à la fois",
-            "Échanges sur WhatsApp",
-            "Point hebdomadaire sur Google Meet",
-            "Essai gratuit : une première demande"
-          ],
-          "features_en": [
-            "One request at a time",
-            "Exchanges on WhatsApp",
-            "Weekly check-in on Google Meet",
-            "Free trial: a first request"
-          ],
-          "cta": {
-            "label_fr": "Lancer une première demande →",
-            "label_en": "Start a first request →",
-            "href": "/contact?offer=maintenance-growth&intent=developpement",
-            "variant": "primary"
-          },
-          "featured": true
+          "client": "Balzeo",
+          "duration": "8 semaines",
+          "stack": "WordPress, WooCommerce",
+          "href": "/cas-clients/balzeo",
+          "media_src": "/images/cases/balzeo/home-full.webp",
+          "sector_fr": "Boutique de gourdes en ligne",
+          "sector_en": "Boutique de gourdes en ligne",
+          "media_alt_fr": "Page d'accueil de la boutique Balzeo",
+          "media_alt_en": "Page d'accueil de la boutique Balzeo",
+          "impact_fr": "La moindre retouche passait par un technicien. Depuis le passage sous WordPress, l'équipe, formée, change sa boutique elle-même, et la facture mensuelle a fondu, d'après le client. Ses mots : « Je gère tout moi-même. »",
+          "impact_en": "La moindre retouche passait par un technicien. Depuis le passage sous WordPress, l'équipe, formée, change sa boutique elle-même, et la facture mensuelle a fondu, d'après le client. Ses mots : « Je gère tout moi-même. »"
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"webmaster\">Webmaster freelance ou contrat de maintenance : comptez vos demandes</h2>\n<p>Un webmaster freelance se paie à la demande. Un contrat de maintenance couvre surtout ce que vous ne pensez jamais à demander : la sauvegarde, la faille, le certificat.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce qui convient</th><th>La question à poser</th></tr></thead><tbody>\n<tr><td>Un site simple, deux retouches par an</td><td>Un webmaster freelance, à la demande</td><td>Qui pose les correctifs entre deux retouches ?</td></tr>\n<tr><td>WordPress, des extensions, une boutique</td><td>Un contrat de maintenance</td><td>Quand la dernière sauvegarde a-t-elle été essayée ?</td></tr>\n<tr><td>Des changements chaque semaine</td><td>La formule Sérénité, ou un abonnement de développement</td><td>Combien de demandes le mois dernier ?</td></tr>\n<tr><td>Quelqu'un chez vous sait le faire</td><td>Personne de plus</td><td>Qui le remplace en août ?</td></tr>\n</tbody></table>",
+      "html_en": "<h2 id=\"webmaster\">Webmaster freelance ou contrat de maintenance : comptez vos demandes</h2>\n<p>Un webmaster freelance se paie à la demande. Un contrat de maintenance couvre surtout ce que vous ne pensez jamais à demander : la sauvegarde, la faille, le certificat.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce qui convient</th><th>La question à poser</th></tr></thead><tbody>\n<tr><td>Un site simple, deux retouches par an</td><td>Un webmaster freelance, à la demande</td><td>Qui pose les correctifs entre deux retouches ?</td></tr>\n<tr><td>WordPress, des extensions, une boutique</td><td>Un contrat de maintenance</td><td>Quand la dernière sauvegarde a-t-elle été essayée ?</td></tr>\n<tr><td>Des changements chaque semaine</td><td>La formule Sérénité, ou un abonnement de développement</td><td>Combien de demandes le mois dernier ?</td></tr>\n<tr><td>Quelqu'un chez vous sait le faire</td><td>Personne de plus</td><td>Qui le remplace en août ?</td></tr>\n</tbody></table>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "Reprise",
+      "kicker_en": "Reprise",
+      "h2_fr": "Un site fait par un autre : nous le regardons avant de dire oui",
+      "h2_en": "Un site fait par un autre : nous le regardons avant de dire oui",
+      "intro_fr": "WordPress, Shopify, Webflow ou du code : la marche est la même.",
+      "intro_en": "WordPress, Shopify, Webflow ou du code : la marche est la même.",
+      "steps": [
+        {
+          "title_fr": "Les accès",
+          "title_en": "Les accès",
+          "body_fr": "Nom de domaine, hébergeur, administration du site. S'il en manque un, c'est par là que nous commençons.",
+          "body_en": "Nom de domaine, hébergeur, administration du site. S'il en manque un, c'est par là que nous commençons."
         },
         {
-          "name_fr": "Pro",
-          "name_en": "Pro",
-          "price": "{{prix.web.dev.pro}} €",
-          "period_fr": "/ mois · HT",
-          "period_en": "/ month · excl. VAT",
-          "features_fr": [
-            "Deux chantiers en parallèle",
-            "Applications mobile et SaaS",
-            "Traitement prioritaire",
-            "Échanges sur WhatsApp, point hebdomadaire"
-          ],
-          "features_en": [
-            "Two workstreams in parallel",
-            "Mobile apps and SaaS",
-            "Priority handling",
-            "Exchanges on WhatsApp, weekly check-in"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=maintenance-growth&intent=developpement-pro",
-            "variant": "ghost"
-          },
-          "featured": false
+          "title_fr": "L'état réel",
+          "title_en": "L'état réel",
+          "body_fr": "Versions, extensions abandonnées, vitesse, formulaires. Et les sauvegardes : une copie que personne n'a jamais restaurée ne vaut rien.",
+          "body_en": "Versions, extensions abandonnées, vitesse, formulaires. Et les sauvegardes : une copie que personne n'a jamais restaurée ne vaut rien."
+        },
+        {
+          "title_fr": "La décision",
+          "title_en": "La décision",
+          "body_fr": "Le site est sain, une formule suffit. Ou une remise en état vient d'abord, chiffrée à part. Ou l'entretien coûterait plus que le site, et mieux vaut <a href=\"/ressources/guides/refonte-site-internet\">refaire le site</a>.",
+          "body_en": "Le site est sain, une formule suffit. Ou une remise en état vient d'abord, chiffrée à part. Ou l'entretien coûterait plus que le site, et mieux vaut <a href=\"/ressources/guides/refonte-site-internet\">refaire le site</a>."
         }
-      ],
-      "footnote_fr": "Prix HT, par mois. L'audit gratuit de 45 minutes en visio suffit à choisir entre maintenance légère et développement.",
-      "footnote_en": "Prices excl. VAT, per month. The free 45-minute audit by video call is enough to choose between light maintenance and development."
+      ]
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "acquisition"
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"panne\">En cas de panne, nous revenons d'abord à la version qui marchait</h2>\n<p>La surveillance signale l'arrêt. Un site construit en code retrouve sa version précédente en un clic, un site WordPress repart de sa sauvegarde. Nous cherchons la cause après.</p>\n<p>Le délai est celui de votre formule. En Sérénité, vos demandes sont revues sous 48 heures ouvrées. En Essentielle et en Boutique, le support répond par e-mail ou sur WhatsApp, sans délai garanti. Votre site vend la nuit et le dimanche ? Dites-le-nous avant de choisir.</p>\n<p>Une panne de l'hébergeur lui-même ne dépend pas de nous. Mieux vaut le savoir avant qu'après.</p>",
+      "html_en": "<h2 id=\"panne\">En cas de panne, nous revenons d'abord à la version qui marchait</h2>\n<p>La surveillance signale l'arrêt. Un site construit en code retrouve sa version précédente en un clic, un site WordPress repart de sa sauvegarde. Nous cherchons la cause après.</p>\n<p>Le délai est celui de votre formule. En Sérénité, vos demandes sont revues sous 48 heures ouvrées. En Essentielle et en Boutique, le support répond par e-mail ou sur WhatsApp, sans délai garanti. Votre site vend la nuit et le dimanche ? Dites-le-nous avant de choisir.</p>\n<p>Une panne de l'hébergeur lui-même ne dépend pas de nous. Mieux vaut le savoir avant qu'après.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "variant": "editorial",
+      "kicker_fr": "Logiciels et agents",
+      "kicker_en": "Logiciels et agents",
+      "heading_fr": "Un logiciel ou un agent IA : trois forfaits, dès {{prix.maintenance.p1}} € HT par mois",
+      "heading_en": "Un logiciel ou un agent IA : trois forfaits, dès {{prix.maintenance.p1}} € HT par mois",
+      "caption_fr": "Un site et un agent ? Vous ne payez qu'un forfait, celui de l'agent. L'usage du modèle d'intelligence artificielle s'ajoute, au coût réel, sans marge.",
+      "caption_en": "Un site et un agent ? Vous ne payez qu'un forfait, celui de l'agent. L'usage du modèle d'intelligence artificielle s'ajoute, au coût réel, sans marge.",
+      "columns_fr": [
+        "Forfait",
+        "HT par mois",
+        "Ce qu'il comprend"
+      ],
+      "columns_en": [
+        "Forfait",
+        "HT par mois",
+        "Ce qu'il comprend"
+      ],
+      "rows_fr": [
+        [
+          "Suivi",
+          "{{prix.maintenance.p1}} €",
+          "Un contrôle chaque mois, un compte rendu, les coûts surveillés. Une correction se paie {{prix.horaire}} € HT de l'heure"
+        ],
+        [
+          "Suivi et interventions",
+          "{{prix.maintenance.p2}} €",
+          "Le suivi, 2 heures d'intervention par mois, les demandes traitées sous 72 heures"
+        ],
+        [
+          "Optimisation continue",
+          "{{prix.maintenance.p3}} €",
+          "Jusqu'à 5 heures par mois, dimanche compris, de nouveaux scénarios, les problèmes pris en charge en moins de 24 heures"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Suivi",
+          "{{prix.maintenance.p1}} €",
+          "Un contrôle chaque mois, un compte rendu, les coûts surveillés. Une correction se paie {{prix.horaire}} € HT de l'heure"
+        ],
+        [
+          "Suivi et interventions",
+          "{{prix.maintenance.p2}} €",
+          "Le suivi, 2 heures d'intervention par mois, les demandes traitées sous 72 heures"
+        ],
+        [
+          "Optimisation continue",
+          "{{prix.maintenance.p3}} €",
+          "Jusqu'à 5 heures par mois, dimanche compris, de nouveaux scénarios, les problèmes pris en charge en moins de 24 heures"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"arreter\">Vous arrêtez quand vous voulez, et les comptes passent à votre nom</h2>\n<p>Depuis votre espace de paiement ou par un message écrit, à tout moment. Le forfait s'éteint à la fin du mois déjà réglé, et vous ne devez plus rien.</p>\n<p>Le passage des comptes à votre nom est compris. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Seul un déménagement chez un autre hébergeur peut se facturer, s'il demande du travail : vous en connaissez le prix avant.</p>\n<p>Votre site en code tourne déjà sur un compte Vercel à votre nom, que vous payez en direct ? Les {{prix.hebergement}} € compris sont déduits de votre forfait.</p>",
+      "html_en": "<h2 id=\"arreter\">Vous arrêtez quand vous voulez, et les comptes passent à votre nom</h2>\n<p>Depuis votre espace de paiement ou par un message écrit, à tout moment. Le forfait s'éteint à la fin du mois déjà réglé, et vous ne devez plus rien.</p>\n<p>Le passage des comptes à votre nom est compris. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Seul un déménagement chez un autre hébergeur peut se facturer, s'il demande du travail : vous en connaissez le prix avant.</p>\n<p>Votre site en code tourne déjà sur un compte Vercel à votre nom, que vous payez en direct ? Les {{prix.hebergement}} € compris sont déduits de votre forfait.</p>"
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked",
-      "h2_fr": "Ce que vous nous demandez",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Contrat, WordPress, référencement : vos questions",
       "h2_en": "What you ask us",
       "items": [
         {
-          "q_fr": "C'est quoi la maintenance de site web chez Waimia ?",
-          "q_en": "What is website maintenance at Waimia?",
-          "a_fr": "C'est l'abonnement mensuel qui garde votre site sain et utile après la mise en ligne : mises à jour, sauvegardes, sécurité, supervision, certificat HTTPS et petites modifications. Trois formules sans engagement, selon ce que votre site porte : Essentielle, Boutique, Sérénité. Pour des chantiers plus lourds, un abonnement de développement prend le relais. Le site ne se fige pas à la livraison : il reste à jour pendant que vous l'utilisez.",
-          "a_en": "It's the monthly subscription that keeps your site healthy and useful after launch: updates, backups, security, monitoring, HTTPS certificate and small edits. Three plans with no commitment, depending on what your site carries: Essential, Shop, Peace of Mind. For heavier work, a development subscription takes over. The site doesn't freeze at delivery: it stays current while you use it."
+          "q_fr": "Qu'est-ce qu'un contrat de maintenance de site web ?",
+          "q_en": "Qu'est-ce qu'un contrat de maintenance de site web ?",
+          "a_fr": "L'écrit qui dit qui met le site à jour, à quel rythme, et ce qui se passe quand il tombe. Le nôtre se paie au mois et se reconduit tant que vous ne dites pas stop. Avant d'en signer un, ici ou ailleurs, vérifiez trois lignes : les sauvegardes, le délai de réponse, la sortie.",
+          "a_en": "L'écrit qui dit qui met le site à jour, à quel rythme, et ce qui se passe quand il tombe. Le nôtre se paie au mois et se reconduit tant que vous ne dites pas stop. Avant d'en signer un, ici ou ailleurs, vérifiez trois lignes : les sauvegardes, le délai de réponse, la sortie."
         },
         {
-          "q_fr": "Quelle différence avec la création du site ?",
-          "q_en": "How is this different from building the site?",
-          "a_fr": "La création est un chantier ponctuel, à prix fixe : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois avec un engagement de 24 mois.",
-          "a_en": "The build is a one-off project, at a fixed price: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.vitrine.en}} excl. VAT a month with a 24-month commitment."
+          "q_fr": "Entretenez-vous un site WordPress, Shopify ou Webflow ?",
+          "q_en": "Entretenez-vous un site WordPress, Shopify ou Webflow ?",
+          "a_fr": "Oui. Le site garde alors son hébergeur, que vous continuez de payer, comme l'abonnement de l'outil. Nous suivons l'ensemble. Pour un site construit en code, nous tenons aussi l'hébergement, en Europe si vous le demandez.",
+          "a_en": "Oui. Le site garde alors son hébergeur, que vous continuez de payer, comme l'abonnement de l'outil. Nous suivons l'ensemble. Pour un site construit en code, nous tenons aussi l'hébergement, en Europe si vous le demandez."
         },
         {
-          "q_fr": "Qu'est-ce qui est inclus dans la formule Essentielle, à {{prix.web.maintenance.essentielle}} € par mois ?",
-          "q_en": "What's included in the Essential plan, at €{{prix.web.maintenance.essentielle.en}} a month?",
-          "a_fr": "Les mises à jour, les sauvegardes, la sécurité, la supervision du site et le certificat HTTPS, deux petites modifications par mois et le support par e-mail. C'est la base pour un site vitrine qui doit rester à jour et sûr : {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement.",
-          "a_en": "Updates, backups, security, site monitoring and the HTTPS certificate, two small edits a month and email support. It's the base for a showcase site that must stay current and safe: €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, no commitment."
+          "q_fr": "Qu'est-ce qu'une petite modification ?",
+          "q_en": "Qu'est-ce qu'une petite modification ?",
+          "a_fr": "Un texte, une photo, un horaire, un numéro de téléphone. Une page de plus, une langue ou un outil relié ont leur prix fixe. Des demandes qui s'enchaînent relèvent de l'abonnement de développement : une à la fois à {{prix.web.dev.standard}} € HT par mois, deux chantiers en parallèle à {{prix.web.dev.pro}} €. La première demande sert d'essai gratuit.",
+          "a_en": "Un texte, une photo, un horaire, un numéro de téléphone. Une page de plus, une langue ou un outil relié ont leur prix fixe. Des demandes qui s'enchaînent relèvent de l'abonnement de développement : une à la fois à {{prix.web.dev.standard}} € HT par mois, deux chantiers en parallèle à {{prix.web.dev.pro}} €. La première demande sert d'essai gratuit."
         },
         {
-          "q_fr": "Quelles différences entre les trois formules ?",
-          "q_en": "How do the three plans differ?",
-          "a_fr": "Essentielle, {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois, support par e-mail. Boutique, {{prix.web.maintenance.boutique}} € HT par mois : tout cela, plus un suivi SEO mensuel (positions, Search Console, conseils écrits), le contrôle du paiement, des commandes et des formulaires, le suivi de la vitesse et des erreurs, quatre modifications par mois et le support sur WhatsApp. Sérénité, {{prix.web.maintenance.serenite}} € HT par mois : en plus, deux heures d'intervention comprises chaque mois, vos demandes revues sous 48 h ouvrées, du contenu à la demande jusqu'à 4 h par mois et un support prioritaire. Les trois sont sans engagement.",
-          "a_en": "Essential, €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small edits a month, email support. Shop, €{{prix.web.maintenance.boutique.en}} excl. VAT a month: all of that, plus a monthly SEO follow-up (rankings, Search Console, written advice), checks on payment, orders and forms, speed and error tracking, four edits a month and support on WhatsApp. Peace of Mind, €{{prix.web.maintenance.serenite.en}} excl. VAT a month: on top, two hours of work included each month, your requests reviewed within 48 business hours, content on demand up to 4 hours a month and priority support. All three come with no commitment."
+          "q_fr": "La maintenance comprend-elle le référencement ?",
+          "q_en": "La maintenance comprend-elle le référencement ?",
+          "a_fr": "Dès la formule Boutique, un suivi : vos positions sur Google, lues dans la Search Console, et des conseils écrits. Produire des pages et des articles est un autre travail, celui du pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois avec trois mois d'engagement. Nous ne promettons aucune position.",
+          "a_en": "Dès la formule Boutique, un suivi : vos positions sur Google, lues dans la Search Console, et des conseils écrits. Produire des pages et des articles est un autre travail, celui du pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois avec trois mois d'engagement. Nous ne promettons aucune position."
         },
         {
-          "q_fr": "Vous gérez le SEO dans la durée, ou juste la technique ?",
-          "q_en": "Do you handle SEO over time, or just the technical side?",
-          "a_fr": "Les deux, selon la formule. La maintenance technique (mises à jour, sécurité, sauvegardes, supervision) est la base de toutes. La formule Boutique ajoute un suivi SEO mensuel : positions, Search Console et conseils écrits. Pour produire du contenu et du référencement en continu, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois, engagement de 3 mois) réunit la maintenance Essentielle, trois pages optimisées et deux articles par mois. Le référencement se cultive, et nous ne promettons aucune position précise.",
-          "a_en": "Both, depending on the plan. Technical maintenance (updates, security, backups, monitoring) is the base of all three. The Shop plan adds a monthly SEO follow-up: rankings, Search Console and written advice. To produce content and SEO continuously, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month, 3-month commitment) combines Essential maintenance, three optimised pages and two articles a month. Ranking is cultivated, and we promise no specific position."
+          "q_fr": "Peut-on payer au mois la création et l'entretien ?",
+          "q_en": "Peut-on payer au mois la création et l'entretien ?",
+          "a_fr": "Oui. Le site par abonnement réunit la création, l'hébergement, l'entretien et les petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois, avec un engagement de 24 mois. Au-delà de ces deux ans, comparez avec un site payé une fois puis entretenu.",
+          "a_en": "Oui. Le site par abonnement réunit la création, l'hébergement, l'entretien et les petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois, avec un engagement de 24 mois. Au-delà de ces deux ans, comparez avec un site payé une fois puis entretenu."
         },
         {
-          "q_fr": "Comment je sais que l'abonnement sert à quelque chose ?",
-          "q_en": "How do I know the subscription is worth it?",
-          "a_fr": "Par ce que vous voyez chaque mois : les mises à jour et sauvegardes faites, les modifications traitées et, dès la formule Boutique, un suivi SEO avec vos positions et la Search Console, accompagné de conseils écrits. Vous pilotez sur la donnée, pas sur une impression. Et vous gardez la main : la maintenance est sans engagement, elle s'arrête quand vous voulez.",
-          "a_en": "Through what you see each month: the updates and backups done, the edits handled and, from the Shop plan, an SEO follow-up with your rankings and Search Console, with written advice. You steer on data, not on a feeling. And you keep control: maintenance has no commitment, it stops whenever you want."
-        },
-        {
-          "q_fr": "Et si j'ai besoin de plus que de petites modifications ?",
-          "q_en": "What if I need more than small edits?",
-          "a_fr": "Deux voies, sans devis. Pour un ajout ponctuel, les options à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un flux continu de demandes, l'abonnement de développement : Standard à {{prix.web.dev.standard}} € HT par mois, une demande à la fois, avec WhatsApp et un point hebdomadaire sur Google Meet ; Pro à {{prix.web.dev.pro}} € HT par mois, deux chantiers en parallèle, applications mobile et SaaS, en priorité. L'essai est gratuit sur une première demande.",
-          "a_en": "Two routes, no quote. For a one-off addition, fixed-price options: a page €{{prix.web.extra.page.en}} excl. VAT, a language €{{prix.web.extra.langue.en}} excl. VAT, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. For a steady flow of requests, the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, one request at a time, with WhatsApp and a weekly Google Meet check-in; Pro at €{{prix.web.dev.pro.en}} excl. VAT a month, two workstreams in parallel, mobile apps and SaaS, with priority. The trial is free on a first request."
-        },
-        {
-          "q_fr": "Vous traitez les demandes vite ?",
-          "q_en": "Do you handle requests fast?",
-          "a_fr": "Selon la formule. En Sérénité, vos demandes sont revues sous 48 h ouvrées, avec un support prioritaire et deux heures d'intervention comprises chaque mois. En Essentielle et en Boutique, la supervision repère ce qui casse et le support passe par e-mail ou par WhatsApp. Nous ne promettons pas de délai que la formule ne prévoit pas.",
-          "a_en": "Depending on the plan. In Peace of Mind, your requests are reviewed within 48 business hours, with priority support and two hours of work included each month. In Essential and Shop, monitoring spots what breaks and support goes through email or WhatsApp. We don't promise a turnaround the plan doesn't include."
-        },
-        {
-          "q_fr": "Faut-il que vous ayez créé le site pour le maintenir ?",
-          "q_en": "Do you need to have built the site to maintain it?",
-          "a_fr": "Non, mais on commence par un audit. Si on a construit le site, on connaît déjà sa base et le suivi démarre vite. Sur un site existant qu'on reprend, on cartographie d'abord la base technique et SEO, on repère la dette, puis on choisit avec vous la formule qui correspond. On ne s'engage pas à l'aveugle.",
-          "a_en": "No, but we start with an audit. If we built the site, we already know its base and the follow-up starts quickly. On an existing site we take over, we first map the technical and SEO base, spot the debt, then choose the matching plan with you. We don't commit blindly."
-        },
-        {
-          "q_fr": "Vous êtes basés où, et faut-il être à Bordeaux ?",
-          "q_en": "Where are you based, and do we need to be in Bordeaux?",
-          "a_fr": "Le studio est à Bordeaux et accompagne des PME en local comme à distance. Le suivi, le reporting et les points réguliers se font en visio. À Bordeaux, le déplacement est compris ; ailleurs, une journée sur place est facturée en plus, à un prix écrit avant de commencer.",
-          "a_en": "The studio is in Bordeaux and supports SMBs locally and remotely. Follow-up, reporting and regular reviews happen by video. In Bordeaux, travel is included; elsewhere, a day on site is billed on top, at a price written before we start."
-        },
-        {
-          "q_fr": "Vous gérez l'hébergement Vercel de mon site ?",
-          "q_en": "Do you manage the Vercel hosting of my site?",
-          "a_fr": "Oui, pour les sites déployés sur Vercel : mise en place, déploiements, domaine, redirections, clés d'accès et surveillance. Les trois formules de maintenance comprennent le suivi de l'hébergement et {{prix.hebergement}} € de frais d'hébergement par mois ; au-delà, vous payez le coût réel, sans marge. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € par mois, et nous en restons responsables. Un site WordPress ou Shopify garde son propre hébergeur : nous suivons alors celui-là. L'abonnement de votre outil (Webflow, Shopify) reste à votre charge.",
-          "a_en": "Yes, for sites deployed on Vercel: setup, deployments, domain, redirects, access keys and monitoring. All three maintenance plans include hosting follow-up and €{{prix.hebergement}} of hosting fees a month; beyond that, you pay the actual cost, with no margin. By default, the site runs on our accounts, in Europe if you ask for it. Would you rather have accounts in your name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} a month, and we remain responsible for them. A WordPress or Shopify site keeps its own host: we then follow that one. Your tool subscription (Webflow, Shopify) remains at your expense."
+          "q_fr": "Qui s'occupe du site, et faut-il être à Bordeaux ?",
+          "q_en": "Qui s'occupe du site, et faut-il être à Bordeaux ?",
+          "a_fr": "Simon Beros, ingénieur en systèmes IA, à qui vous parlez directement. S'il est absent, un partenaire prend le relais. Tout peut se faire à distance. À Bordeaux, le déplacement est compris ; ailleurs, une journée sur place se facture au prix écrit dans votre devis.",
+          "a_en": "Simon Beros, ingénieur en systèmes IA, à qui vous parlez directement. S'il est absent, un partenaire prend le relais. Tout peut se faire à distance. À Bordeaux, le déplacement est compris ; ailleurs, une journée sur place se facture au prix écrit dans votre devis."
         }
       ]
     },
@@ -926,11 +627,11 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Prêt à faire vivre votre site ?",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Ready to keep your site alive?",
-      "h2_fr": "Donnez à votre site une seconde vie, chaque mois.",
+      "h2_fr": "À quand remonte la dernière mise à jour de votre site ?",
       "h2_en": "Give your site a second life, every month.",
-      "subtitle_fr": "Un audit de 45 min, gratuit et sans engagement : on regarde l'état de votre site et vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup, on vous le dit. En face, le fondateur, qui suit lui-même votre site.",
+      "subtitle_fr": "Si personne ne sait répondre, commençons par là. Nous regardons le site avec vous, et vous saurez quelle formule lui va, ou s'il peut s'en passer.",
       "subtitle_en": "A 45-min audit, free and with no commitment: we look at your site's state and within three business days you receive a written map and one or two ranked projects. If nothing is worth doing, we tell you. Across the table, the founder, who looks after your site himself.",
       "buttons": [
         {
@@ -940,7 +641,7 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Voir la création de site",
+          "label_fr": "Créer ou refaire un site",
           "label_en": "See website creation",
           "href": "/services/site-web-ia",
           "variant": "ghost"
@@ -948,5 +649,5 @@
       ]
     }
   ],
-  "seoTitle_fr": "Agence de maintenance site web et internet, dès {{prix.web.maintenance.essentielle}} €/mois"
+  "seoTitle_fr": "Maintenance de site internet : dès {{prix.web.maintenance.essentielle}} € HT par mois"
 }

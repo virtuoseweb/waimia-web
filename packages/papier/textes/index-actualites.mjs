@@ -49,26 +49,35 @@ const mois = [...new Set(BILLETS.map((e) => e.mois))], nomMois = (m) => jour(`${
 const marques = [...new Set(BILLETS.filter((e) => e.outil === 'autre').map((e) => e.marque || 'autre chose'))].sort((x, z) => /^(?:un|autre) /.test(x) - /^(?:un|autre) /.test(z) || (x === 'autre chose') - (z === 'autre chose'));
 const autres = marques.length > 1 ? `${marques.slice(0, -1).join(', ')} ou ${marques.at(-1)}` : marques[0] || 'autre chose';
 
-const SIX = ['gpt-6-3-astra-pme', 'n8n-3-stable-migration', 'claude-projets-coordinateur-team', 'claude-meetings-pme', 'cepd-interet-legitime-ia-lignes-directrices', 'fiche-entreprise-chatgpt-business-hub'];
-const avant = BILLETS.filter((e) => e !== dernier && !SIX.includes(e.slug)).slice(0, 3), copilot = BILLETS.find((e) => /copilot/.test(e.slug));
+// Le fil à reprendre : six billets au plus, parmi ceux qui sont en ligne. Un billet fondu dans un guide sort de la liste, le suivant prend sa place
+const FIL = Object.entries({
+  'gpt-6-3-astra-pme': ['Si votre équipe travaille dans ChatGPT', 'Un essai à faire sur un vrai livrable, et ce que nous laisserions fermé en attendant.'],
+  'n8n-3-stable-migration': ['Si vos automatisations tournent sur n8n', 'Migrer ou rester en 2.x : un avis par situation, puis la marche à suivre.'],
+  'claude-projets-coordinateur-team': ['Si vous payez Claude Team', "Laissez votre base commune dans un projet classique, puisqu'un nouveau projet ne se partage pas."],
+  'claude-meetings-pme': ['Si vos réunions passent par Google Meet', "Claude peut y prendre des notes devant un client. Décidez-le, et prévenez vos salariés d'abord."],
+  'cepd-interet-legitime-ia-lignes-directrices': ["Si l'IA lit des données de clients", 'Trois questions à écrire sur une page, avec la date et une signature.'],
+  'fiche-entreprise-chatgpt-business-hub': ['Si vous vendez en ligne', 'Réclamez votre fiche dans ChatGPT, et ne payez personne qui vous promet une meilleure place.'],
+  'claude-design-standalone-fermeture-14-decembre-2026': ["Si vous avez dessiné sur l'ancien site de Claude Design", "Il est fermé : sortez vos projets avant qu'Anthropic ne les efface."],
+}).filter(([slug]) => BILLETS.some((e) => e.slug === slug)).slice(0, 6).map(([slug, [pour, raison]]) => ({ slug, pour, raison }));
+const avant = BILLETS.filter((e) => e !== dernier && !FIL.some((x) => x.slug === e.slug)).slice(0, 3), copilot = BILLETS.find((e) => /copilot/.test(e.slug));
 
 // Ce qui change sans rien faire : le jour, le changement, ce qui reste à faire. `apres` : ce qui reste à faire une fois ce jour passé ; `attend` : la date peut encore bouger
 const DATES = [
-  ['2026-11-10', "**Claude Team** : [Sheets, Whiteboards et Data](/blog/claude-sheets-whiteboards-data) s'ouvrent à toute l'équipe", 'Choisir lesquels garder : tout couper casse les liens déjà partagés.'],
-  ['2026-11-12', '**Claude Team** : [Claude Meetings](/blog/claude-meetings-pme) peut entrer dans un appel avec un client', 'Passer, ou non, en « réunions internes uniquement ».'],
+  ['2026-11-10', "**Claude Team** : [Sheets, Whiteboards et Data](/ressources/guides/claude-ia#nouveautes-team) s'ouvrent à toute l'équipe", 'Choisir lesquels garder : tout couper casse les liens déjà partagés.'],
+  ['2026-11-12', '**Claude Team** : [Claude Meetings](/blog/transcription-reunions-ia-salaries#claude-meetings) peut entrer dans un appel avec un client', 'Passer, ou non, en « réunions internes uniquement ».'],
   ['2026-11-24', "**Claude Team** : [un outil fait dans Claude](/blog/claude-artefacts-applications-bureau) (artefact) s'installe sur l'ordinateur", 'Nommer qui peut le modifier : il change alors sur tous les postes.'],
   ['2026-12-01', "**n8n sur votre serveur** : [la version 3](/blog/n8n-3-stable-migration) a pu s'installer seule", 'Lire son numéro. Si c\'est la 3, contrôler vos automatisations planifiées.'],
   ['2026-12-14', "**Claude Design** : [l'ancien site](/blog/claude-design-standalone-fermeture-14-decembre-2026) a fermé, et ce qui y reste sera supprimé", "Sortir vos projets maintenant : Anthropic ne dit pas quand il effacera."],
-  ['2026-12-17', '**Claude Team** : [les nouveaux projets](/blog/claude-projets-coordinateur-team) travaillent même ordinateur fermé', 'Les garder ou les éteindre : ils usent votre forfait plus vite.', { note: 'peu à peu' }],
+  ['2026-12-17', '**Claude Team** : les nouveaux projets travaillent même ordinateur fermé', 'Les garder ou les éteindre : ils usent votre forfait plus vite.', { note: 'peu à peu' }],
   ['2026-12-18', '**Claude Team** : Claude peut lire [un code de vérification](/blog/acces-agent-ia-identifiants-pme) reçu, si vous acceptez', 'Le couper si un compte sensible envoie ses codes par e-mail.', { note: 'Enterprise le 19 janvier' }],
   ['2027-01-01', '**API de Google** : [Gemini 3.6 et 3.8 Flash](/blog/gemini-helium-pme) doublent de prix', 'Chercher aussi vos appels à Gemini 2.5 Pro : ils passent par la 3.8.'],
   ['2027-01-05', "**Claude Enterprise** : [l'accès aux modèles](/blog/claude-opus-5-6-sonnet-5-6) et le choix par défaut changent", 'Accepter, ou refuser avant cette date.', { apres: ['2027-01-05', 'Relire la liste des modèles ouverts, rubrique « Models ».'] }],
-  ['2027-01-06', "**Claude Enterprise** : [Sheets, Whiteboards](/blog/claude-sheets-whiteboards-data) et Motion s'activent d'office", 'Cliquer avant sur « Keep disabled », ou laisser venir.', { apres: ['2027-01-06', 'Garder ou couper chacun : les fichiers déjà créés restent.'] }],
+  ['2027-01-06', "**Claude Enterprise** : Sheets, Whiteboards et Motion s'activent d'office", 'Cliquer avant sur « Keep disabled », ou laisser venir.', { apres: ['2027-01-06', 'Garder ou couper chacun : les fichiers déjà créés restent.'] }],
   ['2027-01-14', '**ChatGPT Enterprise** : [les dots](/ressources/guides/chatgpt-dots), ses agents permanents, deviennent payants', "Choisir qui en garde un : tous y ont accès d'office depuis novembre."],
   ['2027-01-31', "**n8n 1.x** : le support s'arrête (l'article est celui du 1er décembre)", "Passer d'abord en 2.x : aucun chemin direct ne mène à la 3."],
   ['2027-02-01', '**Gmail et Drive** : [les agents IA externes](/blog/google-workspace-agents-ia-mcp) passent par les serveurs de Google', "Demander à votre éditeur s'il sera prêt. Sinon, gare aux lenteurs.", { apres: ['2027-02-01', "Demander à votre éditeur s'il a migré. Sinon, gare aux lenteurs."] }],
   ['2027-03-01', "**Google Workspace** : [les Gems](/blog/gems-gemini-competences-workspace), assistants réglés dans Gemini, s'arrêtent", 'Refaire ceux de Gmail et Docs : il n\'en restera que des brouillons.', { note: 'au plus tôt', attend: true }],
-  ['2027-04-30', "**API de Mistral** : [Large 3 et Medium 3.5](/blog/mistral-5-nano-flash-pme) s'arrêtent", 'Changer le nom du modèle dans vos automatisations, puis retester.'],
+  ['2027-04-30', "**API de Mistral** : [Large 3 et Medium 3.5](/ressources/guides/mistral-ai#mistral-5) s'arrêtent", 'Changer le nom du modèle dans vos automatisations, puis retester.'],
 ];
 const passee = ([d, , , o = {}]) => d <= JOUR && !o.attend, rangees = [...DATES.filter(passee), ...DATES.filter((x) => !passee(x))], faites = DATES.filter(passee).length;
 const reste = ([, , r, o = {}]) => (o.apres && JOUR >= o.apres[0] ? o.apres[1] : r);
@@ -102,15 +111,8 @@ export default {
       signature: 'Billets signés Simon Beros.' },
 
     { id: 'six', fond: 'clair', 
-      h2: 'Reprenez le fil en six billets',
-      choisis: [
-        { slug: SIX[0], pour: 'Si votre équipe travaille dans ChatGPT', raison: 'Un essai à faire sur un vrai livrable, et ce que nous laisserions fermé en attendant.' },
-        { slug: SIX[1], pour: 'Si vos automatisations tournent sur n8n', raison: 'Migrer ou rester en 2.x : un avis par situation, puis la marche à suivre.' },
-        { slug: SIX[2], pour: 'Si vous payez Claude Team', raison: "Laissez votre base commune dans un projet classique, puisqu'un nouveau projet ne se partage pas." },
-        { slug: SIX[3], pour: 'Si vos réunions passent par Google Meet', raison: "Claude peut y prendre des notes devant un client. Décidez-le, et prévenez vos salariés d'abord." },
-        { slug: SIX[4], pour: "Si l'IA lit des données de clients", raison: 'Trois questions à écrire sur une page, avec la date et une signature.' },
-        { slug: SIX[5], pour: 'Si vous vendez en ligne', raison: 'Réclamez votre fiche dans ChatGPT, et ne payez personne qui vous promet une meilleure place.' },
-      ] },
+      h2: `Reprenez le fil en ${Lettres(FIL.length).toLowerCase()} billets`,
+      choisis: FIL },
 
     { id: 'dates', fond: 'bleu, nuit', 
       h2: 'Ce qui change chez vous même si vous ne faites rien',
@@ -127,7 +129,7 @@ export default {
       filtre: {
         invitation: 'Quel outil utilisez-vous ? Triez les billets',
         criteres: [
-          { nom: 'Votre outil', choix: [['Claude', 'outil=claude'], ['ChatGPT', 'outil=chatgpt'], ['Gemini ou Google Workspace', 'outil=gemini'], ['n8n ou Make', 'outil=n8n-make'], [Maj(autres), 'outil=autre']] },
+          { nom: 'Votre outil', choix: [['Claude', 'outil=claude'], ['ChatGPT', 'outil=chatgpt'], ['Gemini ou Google Workspace', 'outil=gemini'], ['n8n ou Make', 'outil=n8n-make'], [Maj(autres), 'outil=autre']].filter(([, q]) => BILLETS.some((e) => `outil=${e.outil}` === q)) },
           { nom: 'Paru en', choix: mois.slice(0, 3).map((m) => [Maj(nomMois(m)), `mois=${m}`]) },
         ],
         defaut: `Les ${total} billets, le plus récent en haut.`,

@@ -1,5 +1,5 @@
 {
-  "$comment": "Plan de liens du rapport SEO chapitre 07 (7.3 par silo, 7.4 cas clients) en données, lu par scripts/check-maillage.mjs. Les URL sont résolues contre le build de production du 7 décembre 2026 (main 89a41f90) ; statut = présence dans ce build. ancreOrigine : rapport = ancre donnée par le rapport, proposee = ancre proposée ici, à valider avant pose. ancresExactes = requêtes de docs/seo/keywords.json dont target est le pilier ou ses équivalents, plus requete_cible de la carte thématique. Local (7.3, dernière ligne) et liens de menu : hors données, voir regles.",
+  "$comment": "Plan de liens du rapport SEO chapitre 07 (7.3 par silo, 7.4 cas clients) en données, lu par scripts/check-maillage.mjs. Les URL sont résolues contre le build de production du 7 décembre 2026 (main 89a41f90) ; statut = présence dans ce build. ancreOrigine : rapport = ancre donnée par le rapport, proposee = ancre proposée ici, à valider avant pose. ancresExactes = requêtes de docs/seo/keywords.json dont target est le pilier ou ses équivalents, plus requete_cible de la carte thématique. Local (7.3, dernière ligne) et liens de menu : hors données, voir regles. Fusions du 25 décembre 2026 : piliers, sources et cibles repointés vers la page qui reste ; une source fondue dans son propre pilier, ou déjà dans la liste, en sort.",
   "version": 1,
   "sourceRapport": "rapport SEO complet, chapitre 07, sections 7.3 et 7.4",
   "dateBuild": "2026-12-07",
@@ -59,7 +59,7 @@
           "statut": "presente"
         },
         {
-          "url": "/blog/cout-agent-ia-toujours-actif",
+          "url": "/blog/agents-ia-toujours-actifs-pme",
           "ancre": "déployer un agent IA",
           "ancreOrigine": "rapport",
           "statut": "presente"
@@ -80,14 +80,15 @@
       "carteSilos": [
         "S3"
       ],
-      "pilier": "/services/automatisations",
+      "pilier": "/services/systemes-operationnels-ia",
       "pilierStatut": "presente",
       "piliersEquivalents": [],
       "piliersComplementaires": [],
       "ancresExactes": [
+        "agence automatisation",
+        "agence automatisation ia",
         "automatisation ia",
-        "automatisation des processus",
-        "agence automatisation ia"
+        "automatisation des processus"
       ],
       "sources": [
         {
@@ -97,7 +98,7 @@
           "statut": "presente"
         },
         {
-          "url": "/ressources/guides/roi-automatisation",
+          "url": "/ressources/outils/calculateur-roi-ia",
           "ancre": "automatisation des processus",
           "ancreOrigine": "rapport",
           "statut": "presente",
@@ -300,38 +301,14 @@
       ],
       "sources": [
         {
-          "url": "/blog/formation-ia-cpf-qualiopi",
-          "ancre": "formation IA en entreprise",
-          "ancreOrigine": "proposee",
-          "statut": "presente"
-        },
-        {
           "url": "/ressources/guides/financement-formation-ia-opco",
           "ancre": "nos formations IA",
           "ancreOrigine": "proposee",
           "statut": "presente"
         },
         {
-          "url": "/blog/formation-ia-rh-pme",
+          "url": "/formations/ia-entreprise",
           "ancre": "formation IA pour vos équipes RH",
-          "ancreOrigine": "proposee",
-          "statut": "presente"
-        },
-        {
-          "url": "/blog/formation-ia-finance-pme",
-          "ancre": "formation IA pour la finance",
-          "ancreOrigine": "proposee",
-          "statut": "presente"
-        },
-        {
-          "url": "/blog/formation-ia-marketing-pme",
-          "ancre": "formation IA pour le marketing",
-          "ancreOrigine": "proposee",
-          "statut": "presente"
-        },
-        {
-          "url": "/blog/formation-ia-generative-pme",
-          "ancre": "se former à l'IA générative",
           "ancreOrigine": "proposee",
           "statut": "presente"
         },
@@ -420,7 +397,7 @@
           "note": "bloc formation de la page ville (rapport)"
         }
       ],
-      "note": "Le rapport vise aussi /formations/ia-entreprise (pilier à créer, absent du build) : liens vers /formations en attendant."
+      "note": "Le rapport vise aussi /formations/ia-entreprise, en ligne : les quatre articles de formation par fonction y ont été fondus le 25 décembre 2026."
     },
     {
       "id": "sur-mesure",
@@ -429,11 +406,9 @@
       "carteSilos": [
         "S5"
       ],
-      "pilier": "/services/developpement-sur-mesure",
-      "pilierStatut": "absente",
-      "piliersEquivalents": [
-        "/services/applications-internes"
-      ],
+      "pilier": "/services/applications-internes",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
       "piliersComplementaires": [],
       "ancresExactes": [
         "logiciel sur mesure",
@@ -452,28 +427,14 @@
           "note": "3 535 impressions selon le rapport"
         },
         {
-          "url": "/blog/applications-internes-build-vs-buy-pme",
-          "ancre": "développer une application interne sur mesure",
-          "ancreOrigine": "proposee",
-          "statut": "presente",
-          "cible": "/services/applications-internes"
-        },
-        {
-          "url": "/blog/poc-ou-mvp-differences-pme",
+          "url": "/services/mvp-saas",
           "ancre": "lancer votre MVP SaaS",
           "ancreOrigine": "proposee",
           "statut": "presente",
           "cible": "/services/mvp-saas"
         },
         {
-          "url": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
-          "ancre": "développement sur mesure",
-          "ancreOrigine": "proposee",
-          "statut": "presente",
-          "cible": "/services/applications-internes"
-        },
-        {
-          "url": "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
+          "url": "/services/erp-crm-sur-mesure",
           "ancre": "CRM et ERP sur mesure",
           "ancreOrigine": "proposee",
           "statut": "presente",
@@ -496,7 +457,7 @@
           "note": "cas cité dans la ligne Sur mesure du rapport"
         }
       ],
-      "note": "Pilier développement-sur-mesure absent du build : les liens visent le sous-pilier applications-internes (équivalent accepté)."
+      "note": "Pilier de la carte depuis les fusions du 25 décembre 2026 : back-office, portail client et logiciel sur mesure y sont réunis."
     },
     {
       "id": "conformite",
@@ -578,12 +539,6 @@
         {
           "url": "/ressources/guides/llm-rag-dirigeant",
           "ancre": "base de connaissance IA pour votre entreprise",
-          "ancreOrigine": "proposee",
-          "statut": "presente"
-        },
-        {
-          "url": "/ressources/guides/second-cerveau-entreprise",
-          "ancre": "mettre en place une base de connaissance IA",
           "ancreOrigine": "proposee",
           "statut": "presente"
         },
@@ -702,7 +657,7 @@
       "pilierStatut": "presente",
       "piliersEquivalents": [
         "/services/site-web-ia",
-        "/services/systeme-acquisition"
+        "/services/ia-marketing"
       ],
       "piliersComplementaires": [],
       "ancresExactes": [
@@ -724,13 +679,10 @@
         "cas": "/cas-clients/amploi",
         "cibles": [
           {
-            "url": "/services/developpement-sur-mesure",
+            "url": "/services/applications-internes",
             "ancre": "développement sur mesure",
             "ancreOrigine": "proposee",
-            "equivalents": [
-              "/services/applications-internes"
-            ],
-            "statut": "absente"
+            "statut": "presente"
           },
           {
             "url": "/formations/claude-code",

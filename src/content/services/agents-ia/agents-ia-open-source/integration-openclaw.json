@@ -4,11 +4,11 @@
   "seoTitle_fr": "OpenClaw en entreprise : installation et sécurisation",
   "title_en": "OpenClaw integration for business · Waimia",
   "seoTitle_en": "OpenClaw for business: installation and hardening",
-  "description_fr": "Intégration OpenClaw en entreprise : sandbox activé, Gateway protégée, droits minimaux, validation humaine, mises à jour testées. Cadrage à {{prix.sprint}} € HT.",
+  "description_fr": "Intégration OpenClaw en entreprise : sandbox activé, Gateway protégée, droits minimaux, validation humaine, mises à jour testées. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "OpenClaw integration for business: sandbox switched on, protected Gateway, minimal rights, human approval, tested updates. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "integration-openclaw",
   "publishedAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "category": "agents",
   "tags": [
     "integration-openclaw",
@@ -20,12 +20,12 @@
   ],
   "sources": [
     {
-      "name": "OpenClaw, dépôt GitHub (README), lu le 24 octobre 2026",
+      "name": "OpenClaw, dépôt GitHub (README), lu le 25 décembre 2026",
       "url": "https://github.com/openclaw/openclaw",
       "type": "enterprise"
     },
     {
-      "name": "OpenClaw, page des versions, lue le 24 octobre 2026",
+      "name": "OpenClaw, page des versions, lue le 25 décembre 2026",
       "url": "https://github.com/openclaw/openclaw/releases",
       "type": "enterprise"
     },
@@ -36,22 +36,26 @@
       "publishedAt": "2026-08-31"
     },
     {
-      "name": "OpenClaw, issue n° 7827, posture de sécurité par défaut (ouverte le 3 février, fermée le 7 mars 2026)",
-      "url": "https://github.com/openclaw/openclaw/issues/7827",
-      "type": "enterprise",
-      "publishedAt": "2026-02-03"
+      "name": "OpenClaw, documentation : modèle de confiance et accord sur les commandes, lue le 25 décembre 2026",
+      "url": "https://docs.openclaw.ai/gateway/security/trust-model",
+      "type": "enterprise"
     },
     {
-      "name": "OpenClaw, README du dépôt, lu le 11 novembre 2026",
-      "url": "https://github.com/openclaw/openclaw",
+      "name": "OpenClaw, documentation : guide de sécurité, lue le 25 décembre 2026",
+      "url": "https://docs.openclaw.ai/gateway/security",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenClaw, documentation : canaux de mise à jour, dont la branche extended-stable, lue le 25 décembre 2026",
+      "url": "https://docs.openclaw.ai/install/development-channels",
       "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
     "serviceType": "Intégration, sécurisation et exploitation d'OpenClaw pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -60,7 +64,7 @@
     },
     {
       "q": "Comment sécuriser OpenClaw ?",
-      "a": "En partant du principe que rien n'est actif par défaut. Nous installons OpenClaw sur une machine dédiée, sous un compte sans droits d'administration, avec un Node à jour. Nous activons le bac à sable et le vérifions, restreignons l'accès aux fichiers à l'espace de travail, gardons la Gateway hors d'Internet, limitons les extensions aux sources connues et posons une validation humaine. La commande openclaw security audit doit rendre un résultat sans alerte avant la mise en route."
+      "a": "En vérifiant chaque réglage, car les plus importants sont coupés à l'installation. Nous installons OpenClaw sur une machine dédiée, sous un compte sans droits d'administration, avec un Node à jour. Nous activons le bac à sable et le vérifions, restreignons l'accès aux fichiers à l'espace de travail, gardons la Gateway hors d'Internet, limitons les extensions aux sources connues et posons une validation humaine. La commande openclaw security audit doit rendre un résultat sans alerte avant la mise en route."
     },
     {
       "q": "Le sandbox d'OpenClaw est-il activé par défaut ?",
@@ -68,11 +72,11 @@
     },
     {
       "q": "Pouvez-vous installer OpenClaw pour nous ?",
-      "a": "Oui. Le démarrage tient en trois commandes (openclaw onboard --install-daemon, openclaw gateway status, openclaw dashboard), mais il faut d'abord un Node à jour des correctifs de sécurité. Nous installons la dernière version stable, jamais une bêta, sur une machine dédiée qui vous appartient, puis nous appliquons le durcissement. Accès, réglages et documentation vous sont remis."
+      "a": "Oui. Le démarrage tient en trois commandes (openclaw onboard --install-daemon, openclaw gateway status, openclaw dashboard), mais il faut d'abord un Node à jour des correctifs de sécurité. Nous installons la branche longue du projet, extended-stable, qui reçoit les corrections de sécurité, sur une machine dédiée qui vous appartient, puis nous appliquons le durcissement. Accès, réglages et documentation vous sont remis."
     },
     {
       "q": "Peut-on partager un agent OpenClaw entre plusieurs collègues ?",
-      "a": "Avec prudence. Les mainteneurs décrivent un assistant personnel avec un seul opérateur de confiance : chaque personne qui écrit à l'agent peut l'amener à agir avec les droits de cet opérateur. Nous recommandons une instance par frontière de confiance, par exemple une par équipe, jamais un agent commun à toute l'entreprise."
+      "a": "Oui, dans une équipe où tout le monde se fait confiance : c'est le cadre que le projet se donne. Chaque personne qui écrit à l'agent se sert de tous ses droits, et les messages privés partagent un même fil tant que nous ne les avons pas séparés. Nous installons donc une instance par groupe de confiance, par exemple une par équipe, jamais un agent commun à toute l'entreprise."
     },
     {
       "q": "Peut-on ouvrir OpenClaw à nos clients ?",
@@ -175,8 +179,8 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "10 h",
-          "label_fr": "de sprint de cadrage facultatif, à prix fixe : frontière de confiance fixée, installation durcie sur un premier périmètre",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "un premier agent en service, sur devis ; cadrage facultatif à {{prix.sprint}} € HT",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
@@ -205,7 +209,7 @@
       "background": "paper",
       "kicker_fr": "§ En quoi consiste l'intégration d'OpenClaw ?",
       "kicker_en": "§ What does OpenClaw integration involve?",
-      "statement_fr": "L'<i class=\"acc\">intégration d'OpenClaw</i> transforme cet assistant open source, pensé pour un seul opérateur de confiance, en outil d'entreprise : machine dédiée, bac à sable activé, Gateway non exposée, extensions contrôlées, droits minimaux, validation humaine, journal des actions, mises à jour testées, documentation remise.",
+      "statement_fr": "OpenClaw est un agent IA open source qui répond dans vos messageries, et que l'on installe soi-même. Son isolation est désactivée par défaut : en entreprise, on l'active, on limite ses droits et une personne valide ce qu'il envoie. Waimia l'installe et l'entretient dès {{prix.pilote}} € HT, sur devis, ou vous dit quand un autre moteur convient mieux.",
       "statement_en": "<i class=\"acc\">OpenClaw integration</i> is the service that turns this open source assistant, designed for a single trusted operator, into a business tool: dedicated machine, sandbox switched on, Gateway not exposed, controlled extensions, minimal rights, human approval, an action log, tested updates and handed-over documentation.",
       "pills": [
         {
@@ -231,7 +235,7 @@
           "label_en": "MIT licence, OpenClaw Foundation"
         },
         {
-          "label_fr": "Dernière version stable, jamais une bêta",
+          "label_fr": "Branche longue « extended-stable », jamais une bêta",
           "label_en": "Stable: 2026.10.7 (24 October 2026)"
         },
         {
@@ -256,8 +260,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce qu'OpenClaw fait, et ce qu'il laisse à votre charge</h2>\n<p>OpenClaw est un assistant IA open source (<a href=\"/ressources/guides/agent-ia-definition\">ce qu'est un agent IA</a>), gouverné par l'OpenClaw Foundation, une association indépendante. Il tourne sur votre propre matériel et vous répond là où vous écrivez déjà : Discord, iMessage, Slack, Teams, Telegram, WhatsApp et plus de vingt autres messageries, avec des applications natives pour macOS, iOS, Android, Windows et Linux. Son cœur est la <strong>Gateway</strong>, un service local qui gère les sessions, les outils et les connexions aux canaux ; le modèle est un plugin interchangeable. L'état, la mémoire et les identifiants restent sur votre matériel.</p>\n<p>Le projet fournit de vrais garde-fous. Les messages entrants sont traités comme non fiables, et un expéditeur inconnu en message privé doit être appairé avant d'être pris en compte. Depuis la version dite « 2.0 » (2026.8.1, 31 août 2026), l'agent peut demander un identifiant sans que sa valeur passe dans la conversation ni dans le contexte du modèle, et un plugin de source quelconque ne s'installe qu'avec l'option <code>--force</code>. La commande <code>openclaw security audit</code> signale les réglages à risque.</p>\n<h3>Ce qui reste à votre charge sans prestataire</h3>\n<ul>\n<li>Un <em>bac à sable</em> (sandbox) isole ce que l'agent exécute du reste de la machine. Chez OpenClaw, il est désactivé par défaut : les outils de la session principale tournent sur l'hôte, avec les droits de l'utilisateur. Activé, il ne couvre que l'exécution des outils, et la Gateway reste sur l'hôte.</li>\n<li><a href=\"https://github.com/openclaw/openclaw/issues/7827\">Les mainteneurs l'écrivent eux-mêmes</a> : OpenClaw suit un modèle d'assistant personnel avec un opérateur de confiance, pas une isolation entre plusieurs utilisateurs. Pour un usage partagé ou public, ils recommandent un durcissement supplémentaire.</li>\n<li>Le runtime Node doit rester à jour des correctifs de sécurité, et les versions d'OpenClaw se suivent vite : certaines cassent des configurations.</li>\n<li>La fondation ne propose pas d'offre payante, et le support officiel passe par la communauté du projet. L'exploitation repose sur vous, ou sur un prestataire.</li>\n</ul>\n<p>Le fonctionnement détaillé et la liste de contrôle de durcissement sont dans notre <a href=\"/ressources/guides/openclaw\">guide OpenClaw</a> ; la prestation les applique chez vous.</p>\n<p>Cette offre est la déclinaison OpenClaw de nos <a href=\"/services/agents-ia-open-source\">agents IA open source</a>, eux-mêmes rattachés à nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>. Pour voir le moteur de près avant de vous engager : <a href=\"/blog/securiser-openclaw-checklist\">Sécuriser OpenClaw : checklist avant production</a>, <a href=\"/blog/openclaw-2-0-migration-changements\">OpenClaw 2.0 : changements et migration</a>.</p>",
-      "html_en": "<h2>What OpenClaw does, and what it leaves to you</h2>\n<p>OpenClaw is an open source AI assistant, under the MIT licence, governed by the OpenClaw Foundation, an independent non-profit with no paid offer. It runs on your own hardware and answers you where you already write: Discord, iMessage, Slack, Teams, Telegram, WhatsApp and more than twenty other messaging apps, with native apps for macOS, iOS, Android, Windows and Linux. According to the repository read on 24 October 2026, its core is the <strong>Gateway</strong>, a local service that manages sessions, tools and channel connections; the model is an interchangeable plugin. State, memory and credentials stay on your hardware.</p>\n<p>The project provides real safeguards. Incoming messages are treated as untrusted, and an unknown sender in private messages must be paired before being taken into account. Since the so-called \"2.0\" release (2026.8.1, 31 August 2026), the agent can ask for a credential without its value passing through the conversation or the model's context, and a plugin from an arbitrary source only installs with the <code>--force</code> option. The <code>openclaw security audit</code> command flags risky settings.</p>\n<h3>What is left to you without a provider</h3>\n<ul>\n<li><strong>The sandbox.</strong> A <em>sandbox</em> isolates what the agent runs from the rest of the machine. In OpenClaw it is off by default: the main session's tools run on the host, with the user's rights. Once on, it only covers tool execution; the Gateway stays on the host.</li>\n<li><strong>The trust boundary.</strong> The maintainers wrote it in issue #7827, closed on 7 March 2026: OpenClaw follows a personal-assistant model with one trusted operator, not isolation between several users. For shared or public use, they recommend additional hardening.</li>\n<li><strong>Runtime and versions.</strong> Since 2026.10.6, dated 22 October 2026, OpenClaw requires Node 24.22.1 or later, or 26.12.1 or later, while the README still cites 24.16 or 26.1. Versions follow each other within days, and some break configurations.</li>\n<li><strong>Support.</strong> The foundation sells neither a hosted offer nor support. Operations rest on you, or on a provider.</li>\n</ul>\n<p><strong>Dated note, 24 October 2026.</strong> Stable version: 2026.10.7, released that same day; \"2.0\" is therefore no longer the latest. These markers change fast: we reread the releases page at scoping. The detailed workings and the hardening checklist are in our <a href=\"/ressources/guides/openclaw\">OpenClaw guide</a>; this page describes the service that applies them in your company.</p>\n<p>This offer is the OpenClaw version of our <a href=\"/services/agents-ia-open-source\">open source AI agents</a>, itself part of our <a href=\"/services/agents-ia\">AI agents for business</a>.</p>\n<p>To see the engine up close before committing: <a href=\"/blog/securiser-openclaw-checklist\">Securing OpenClaw: pre-production checklist</a>, <a href=\"/blog/openclaw-2-0-migration-changements\">OpenClaw 2.0: changes and migration</a>.</p>"
+      "html_fr": "<h2>Ce qu'OpenClaw fait, et ce qu'il laisse à votre charge</h2>\n<p>OpenClaw est un assistant IA open source, gouverné par l'OpenClaw Foundation, une association indépendante. Il tourne sur votre propre matériel et vous répond là où vous écrivez déjà : Discord, iMessage, Slack, Teams, Telegram, WhatsApp et plus de vingt autres messageries, avec des applications natives pour macOS, iOS, Android, Windows et Linux. Son cœur est la <strong>Gateway</strong>, un service local qui gère les sessions, les outils et les connexions aux canaux ; le modèle est un plugin interchangeable. L'état, la mémoire et les identifiants restent sur votre matériel.</p>\n<p>Le projet fournit de vrais garde-fous. Les messages entrants sont traités comme non fiables, et un expéditeur inconnu en message privé doit être appairé avant d'être pris en compte. Depuis la version dite « 2.0 » (2026.8.1, 31 août 2026), l'agent peut demander un identifiant sans que sa valeur passe dans la conversation ni dans le contexte du modèle, et un plugin de source quelconque ne s'installe qu'avec l'option <code>--force</code>. La commande <code>openclaw security audit</code> signale les réglages à risque.</p>\n<h3>Ce qui reste à votre charge sans prestataire</h3>\n<ul>\n<li>Un <em>bac à sable</em> (sandbox) isole ce que l'agent exécute du reste de la machine. Chez OpenClaw, il est désactivé par défaut : les commandes tournent sur l'hôte, avec les droits de l'utilisateur, et partent sans vous demander d'accord. Activé, il ne couvre que l'exécution des outils, et la Gateway reste sur l'hôte.</li>\n<li><a href=\"https://docs.openclaw.ai/gateway/security/trust-model\" target=\"_blank\" rel=\"noopener\">Le projet l'écrit lui-même</a> : une installation convient à une personne, ou à une équipe dont les membres se font confiance. Elle ne sépare pas des gens qui n'ont pas les mêmes droits, et leurs messages privés partagent un même fil tant que personne ne l'a réglé.</li>\n<li>Le runtime Node doit rester à jour des correctifs de sécurité, et les versions d'OpenClaw se suivent vite : certaines cassent des configurations.</li>\n<li>La fondation ne propose pas d'offre payante, et le support officiel passe par la communauté du projet. L'exploitation repose sur vous, ou sur un prestataire.</li>\n</ul>\n<p>Le fonctionnement détaillé et la liste de contrôle de durcissement sont dans notre <a href=\"/ressources/guides/openclaw\">guide OpenClaw</a> ; la prestation les applique chez vous.</p>\n<p>Cette offre est la déclinaison OpenClaw de nos <a href=\"/services/agents-ia-open-source\">agents IA open source</a>, eux-mêmes rattachés à nos <a href=\"/services/agents-ia\">agents IA pour entreprise</a>.</p>",
+      "html_en": "<h2>What OpenClaw does, and what it leaves to you</h2>\n<p>OpenClaw is an open source AI assistant, under the MIT licence, governed by the OpenClaw Foundation, an independent non-profit with no paid offer. It runs on your own hardware and answers you where you already write: Discord, iMessage, Slack, Teams, Telegram, WhatsApp and more than twenty other messaging apps, with native apps for macOS, iOS, Android, Windows and Linux. According to the repository read on 24 October 2026, its core is the <strong>Gateway</strong>, a local service that manages sessions, tools and channel connections; the model is an interchangeable plugin. State, memory and credentials stay on your hardware.</p>\n<p>The project provides real safeguards. Incoming messages are treated as untrusted, and an unknown sender in private messages must be paired before being taken into account. Since the so-called \"2.0\" release (2026.8.1, 31 August 2026), the agent can ask for a credential without its value passing through the conversation or the model's context, and a plugin from an arbitrary source only installs with the <code>--force</code> option. The <code>openclaw security audit</code> command flags risky settings.</p>\n<h3>What is left to you without a provider</h3>\n<ul>\n<li><strong>The sandbox.</strong> A <em>sandbox</em> isolates what the agent runs from the rest of the machine. In OpenClaw it is off by default: the main session's tools run on the host, with the user's rights. Once on, it only covers tool execution; the Gateway stays on the host.</li>\n<li><strong>The trust boundary.</strong> The maintainers wrote it in issue #7827, closed on 7 March 2026: OpenClaw follows a personal-assistant model with one trusted operator, not isolation between several users. For shared or public use, they recommend additional hardening.</li>\n<li><strong>Runtime and versions.</strong> Since 2026.10.6, dated 22 October 2026, OpenClaw requires Node 24.22.1 or later, or 26.12.1 or later, while the README still cites 24.16 or 26.1. Versions follow each other within days, and some break configurations.</li>\n<li><strong>Support.</strong> The foundation sells neither a hosted offer nor support. Operations rest on you, or on a provider.</li>\n</ul>\n<p><strong>Dated note, 24 October 2026.</strong> Stable version: 2026.10.7, released that same day; \"2.0\" is therefore no longer the latest. These markers change fast: we reread the releases page at scoping. The detailed workings and the hardening checklist are in our <a href=\"/ressources/guides/openclaw\">OpenClaw guide</a>; this page describes the service that applies them in your company.</p>\n<p>This offer is the OpenClaw version of our <a href=\"/services/agents-ia-open-source\">open source AI agents</a>, itself part of our <a href=\"/services/agents-ia\">AI agents for business</a>.</p>\n<p>To see the engine up close before committing: <a href=\"/ressources/guides/openclaw#liste\">Securing OpenClaw: pre-production checklist</a>, OpenClaw 2.0: changes and migration.</p>"
     },
     {
       "type": "comparison-duo",
@@ -276,7 +280,7 @@
           "text_en": "Installed on an employee's laptop, sandbox off: every tool runs on the host, with that person's rights."
         },
         {
-          "text_fr": "Plusieurs collègues écrivent au même agent, qui agit avec les droits d'un seul opérateur.",
+          "text_fr": "Plusieurs collègues écrivent au même agent : tous ont ses droits, et leurs messages privés arrivent dans le même fil.",
           "text_en": "Several colleagues write to the same agent, which acts with a single operator's rights."
         },
         {
@@ -298,7 +302,7 @@
       "with_title_en": "A company agent, inside a clear trust boundary",
       "with_items": [
         {
-          "text_fr": "Machine dédiée, compte sans droits d'administration, Node corrigé, dernière version stable.",
+          "text_fr": "Machine dédiée, compte sans droits d'administration, Node corrigé, branche longue « extended-stable ».",
           "text_en": "Dedicated machine, account without admin rights, patched Node, latest stable version."
         },
         {
@@ -342,7 +346,7 @@
           "title_en": "Prepare the machine",
           "meta_fr": "Mise en place",
           "meta_en": "Set-up",
-          "body_fr": "Machine dédiée, compte sans droits d'administration, Node à jour des correctifs de sécurité, dernière version stable, jamais une bêta. Installation par openclaw onboard --install-daemon, Gateway contrôlée avec openclaw gateway status.",
+          "body_fr": "Machine dédiée, compte sans droits d'administration, Node à jour des correctifs de sécurité, branche longue « extended-stable », jamais une bêta. Installation par openclaw onboard --install-daemon, Gateway contrôlée avec openclaw gateway status.",
           "body_en": "Dedicated machine, account without admin rights, Node 24.22.1+ or 26.12.1+, latest stable version, never a beta. Installation with openclaw onboard --install-daemon, Gateway checked with openclaw gateway status."
         },
         {
@@ -435,7 +439,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que coûte un OpenClaw exploité proprement</h2>\n<p>Le logiciel est gratuit et la fondation ne vend rien. Le coût réel tient en cinq postes, à poser avant de signer.</p>\n<ul>\n<li>Le modèle se paie à l'usage si vous passez par une API, en matériel si vous faites tourner un modèle local. Nous posons un plafond de dépense chez le fournisseur dès le premier jour.</li>\n<li>La machine : un ordinateur ou un serveur dédié, allumé en permanence si l'agent doit répondre à toute heure. Déplacer des sessions vers les workers cloud apparus avec la 2.0 ajoute leur hébergement.</li>\n<li>Les services connectés : messageries et outils reliés, en général déjà payés. Vérifiez que l'accès par API est inclus.</li>\n<li>L'exploitation : lire les notes, tester, mettre à jour, répondre aux alertes. Sans éditeur, ce temps est le vôtre ou celui d'un prestataire.</li>\n<li>Notre prestation : la mise en production au prix du devis, précédée d'un sprint de cadrage à prix fixe si le périmètre reste flou (détail plus bas).</li>\n</ul>\n<p>Pour comparer ces postes avec un agent sur mesure, lisez <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA pour une PME</a>.</p>\n<h2>Vos données : ce qui reste chez vous, ce qui sort</h2>\n<p>D'après le dépôt, l'état, la mémoire et les identifiants restent sur votre matériel, et la télémétrie se limite à une vérification quotidienne de version, sauf si vous acceptez davantage. Sortent en revanche le texte des demandes, avec une API de modèle ; les messages, qui passent par WhatsApp, Slack, Teams ou la messagerie choisie ; l'espace de travail d'une session déplacée vers un worker cloud. Le reste du dossier (base légale, registre, contrats, transferts hors de l'Union) suit notre <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>. Ce n'est pas un avis juridique.</p>\n<p>Nos règles tiennent en trois lignes : une machine dédiée, sans les comptes personnels de quiconque ; des extensions de source connue ; chaque réglage contrôlé plutôt que supposé.</p>\n<h2>Combien de temps</h2>\n<p>S'il a lieu, le sprint de cadrage installe déjà OpenClaw sur une machine dédiée, avec un bac à sable vérifié, un canal appairé et un connecteur en lecture seule. Vient ensuite le pilote, la mise en production du premier agent, chiffrée plus bas. Son délai est écrit dans votre devis : il dépend du nombre de canaux et d'outils. Le premier périmètre reste étroit : une instance, un canal, des connecteurs en lecture seule, un mois de journal relu avant d'ouvrir l'écriture.</p>\n<h2>OpenClaw, Hermes Agent ou un agent sur mesure</h2>\n<p>OpenClaw n'est pas toujours la bonne réponse. Vous cherchez un agent qui capitalise sa méthode, avec une mémoire consultable et des skills qu'il écrit après les tâches complexes, et un bac à sable mis en avant par le projet ? Regardez notre <a href=\"/services/integration-hermes-agent\">intégration Hermes Agent</a>. Hermes documente d'ailleurs une migration depuis OpenClaw : commencer sur OpenClaw n'est pas un cul-de-sac. Le <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">comparatif Hermes Agent ou OpenClaw</a> les départage critère par critère. Pour un agent qui répond à vos clients, je préfère un agent sur mesure construit sur l'API de Claude, avec notre <a href=\"/services/integration-claude\">intégration Claude</a> : il s'expose moins. Et si la règle est fixe, une <a href=\"/services/automatisation-n8n\">automatisation n8n</a> coûte moins cher. Le point de départ reste l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_fr": "<h2>Ce que coûte un OpenClaw exploité proprement</h2>\n<p>Le logiciel est gratuit et la fondation ne vend rien. Le coût réel tient en cinq postes, à poser avant de signer.</p>\n<ul>\n<li>Le modèle se paie à l'usage si vous passez par une API, en matériel si vous faites tourner un modèle local. Nous posons un plafond de dépense chez le fournisseur dès le premier jour.</li>\n<li>La machine : un ordinateur ou un serveur dédié, allumé en permanence si l'agent doit répondre à toute heure. Déplacer des sessions vers les workers cloud apparus avec la 2.0 ajoute leur hébergement.</li>\n<li>Les services connectés : messageries et outils reliés, en général déjà payés. Vérifiez que l'accès par API est inclus.</li>\n<li>L'exploitation : lire les notes, tester, mettre à jour, répondre aux alertes. Sans éditeur, ce temps est le vôtre ou celui d'un prestataire.</li>\n<li>Notre prestation : la mise en production au prix du devis, précédée d'un sprint de cadrage à prix fixe si le périmètre reste flou (détail plus bas).</li>\n</ul>\n<h2>Vos données : ce qui reste chez vous, ce qui sort</h2>\n<p>D'après le dépôt, l'état, la mémoire et les identifiants restent sur votre matériel, et la télémétrie se limite à une vérification quotidienne de version, sauf si vous acceptez davantage. Sortent en revanche le texte des demandes, avec une API de modèle ; les messages, qui passent par WhatsApp, Slack, Teams ou la messagerie choisie ; l'espace de travail d'une session déplacée vers un worker cloud. Le reste du dossier (base légale, registre, contrats, transferts hors de l'Union) se traite comme pour tout agent. Ce n'est pas un avis juridique.</p>\n<p>Nos règles tiennent en trois lignes : une machine dédiée, sans les comptes personnels de quiconque ; des extensions de source connue ; chaque réglage contrôlé plutôt que supposé.</p>\n<h2>Combien de temps</h2>\n<p>S'il a lieu, le sprint de cadrage installe déjà OpenClaw sur une machine dédiée, avec un bac à sable vérifié, un canal appairé et un connecteur en lecture seule. Vient ensuite le pilote, la mise en production du premier agent, chiffrée plus bas. Son délai est écrit dans votre devis : il dépend du nombre de canaux et d'outils. Le premier périmètre reste étroit : une instance, un canal, des connecteurs en lecture seule, un mois de journal relu avant d'ouvrir l'écriture.</p>\n<h2>OpenClaw, Hermes Agent ou un agent sur mesure</h2>\n<p>OpenClaw n'est pas toujours la bonne réponse. Vous cherchez un agent qui capitalise sa méthode, avec une mémoire consultable et des skills qu'il écrit après les tâches complexes, et des droits réglés outil par outil ? Regardez notre <a href=\"/services/integration-hermes-agent\">intégration Hermes Agent</a>. Hermes sait d'ailleurs reprendre une installation d'OpenClaw : commencer sur OpenClaw n'est pas un cul-de-sac. Le <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">comparatif Hermes Agent ou OpenClaw</a> les départage critère par critère. Pour un agent qui répond à vos clients, je préfère un agent sur mesure construit sur l'API de Claude : il s'expose moins. Et si la règle est fixe, une <a href=\"/services/automatisation-n8n\">automatisation n8n</a> coûte moins cher. Le point de départ reste l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
       "html_en": "<h2>What a properly run OpenClaw costs</h2>\n<p>The software is free and the foundation sells nothing: no hosted offer, no support. The real cost comes down to five items, to set out before signing.</p>\n<ul>\n<li><strong>The model.</strong> Pay-as-you-go through an API; hardware if you run a local model. We set a spending cap at the provider from day one.</li>\n<li><strong>The machine.</strong> A dedicated computer or server, always on if the agent must answer at any hour. If you move sessions to the cloud workers introduced with 2.0, their hosting comes on top.</li>\n<li><strong>Connected services.</strong> Messaging apps and connected tools, usually already paid for; check that API access is included.</li>\n<li><strong>Operations.</strong> Reading notes, testing, updating, responding to alerts: with no vendor, that time is yours or a provider's.</li>\n<li><strong>Our service.</strong> Going into production at the price on the quote, preceded by a fixed-price scoping sprint if the scope is still unclear (details below).</li>\n</ul>\n<p>To compare these items with a custom agent, read <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>.</p>\n<h2>Your data: what stays with you, what leaves</h2>\n<p>According to the repository, state, memory and credentials stay on your hardware, and telemetry is limited to a daily version check unless you opt in to more. Leaving, on the other hand: the text of requests, with a model API; messages, which pass through WhatsApp, Slack, Teams or the chosen app; the workspace of a session moved to a cloud worker. The rest of the file (legal basis, register, contracts, transfers outside the EU) follows our <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a>. This is not legal advice.</p>\n<h3>What third-party sources report, to be checked</h3>\n<p>According to the press (infoq.com, therundown.ai, decrypt.co), the 2.0 installer detects ChatGPT or Claude access already present on the machine: one more reason to install OpenClaw on a dedicated machine, without anyone's personal accounts. According to one article, the 2.0 shared session has neither a network nor a file boundary. According to third-party guides, malicious extensions were published on ClawHub, the extension marketplace, before the platform was hardened, and some protections ship switched off. We have no primary source on these points: they must be checked with the project, but they are enough to justify our rules (extensions from known sources, shared sessions left aside, every setting checked rather than assumed).</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: it depends on the number of channels and tools. The first scope is deliberately narrow: one instance, one paired channel, read-only connectors, a month of log reviewed before write access opens.</p>\n<h2>OpenClaw, Hermes Agent or a custom agent</h2>\n<p>OpenClaw is not always the right answer. If you want an agent that builds up its method (a searchable memory, skills it writes after complex tasks) and a sandbox the project puts forward, look at our <a href=\"/services/integration-hermes-agent\">Hermes Agent integration</a>. Since its v0.22.5, Hermes also announces a migration from OpenClaw: starting on OpenClaw is not a dead end. The <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent vs OpenClaw comparison</a> weighs them criterion by criterion. For an agent that answers your customers, a custom agent built on the Claude API, through our <a href=\"/services/integration-claude\">Claude integration</a>, is safer. And if the rule is fixed, an <a href=\"/services/automatisation-n8n\">n8n automation</a> costs less. The starting point remains the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
@@ -447,7 +451,7 @@
       "heading_en": "OpenClaw is not the right engine if",
       "items": [
         {
-          "label_fr": "L'agent doit répondre à vos clients ou au public : c'est hors du modèle de confiance à un opérateur que décrivent les mainteneurs.",
+          "label_fr": "L'agent doit répondre à vos clients ou au public : c'est hors du cadre que le projet se donne, une personne ou une équipe de confiance.",
           "label_en": "The agent must answer your customers or the public: that falls outside the single-operator trust model the maintainers describe."
         },
         {
@@ -481,9 +485,35 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix de l'intégration d'OpenClaw",
       "h2_en": "Price of an OpenClaw integration",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : la frontière de confiance fixée, le choix du moteur confirmé, OpenClaw installé et durci pour un premier usage. Vient ensuite le pilote.",
+      "lede_fr": "Le projet s'ouvre par un pilote : un premier agent en service, au prix du devis. Si le périmètre reste flou, un cadrage facultatif passe avant : la frontière de confiance fixée, le choix du moteur confirmé, OpenClaw installé et durci pour un premier usage.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: the trust boundary set, the engine choice confirmed, and OpenClaw installed and hardened for a first use. The project is quoted: we work out the price with you, you approve it, then we work in sprints. Your agent, your access and the documentation stay yours.",
       "tiers": [
+        {
+          "name_fr": "Pilote, puis la suite",
+          "name_en": "Pilot, then the rest",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Pilote : mise en production du premier agent",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
+            "Canaux et connecteurs ajoutés, mises à jour testées sur preuve",
+            "Vous gardez l'agent, les accès et la documentation"
+          ],
+          "features_en": [
+            "Pilot: the first agent goes into production, from €{{prix.pilote.en}} excl. VAT",
+            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
+            "Channels and connectors added, updates tested on proof",
+            "You keep the agent, access and documentation"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=integration-openclaw&intent=suite",
+            "variant": "primary"
+          },
+          "featured": true
+        },
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
@@ -506,32 +536,6 @@
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Pilote, puis la suite",
-          "name_en": "Pilot, then the rest",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
-          "features_fr": [
-            "Pilote : mise en production du premier agent, dès {{prix.pilote}} € HT",
-            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
-            "Canaux et connecteurs ajoutés, mises à jour testées sur preuve",
-            "Vous gardez l'agent, les accès et la documentation"
-          ],
-          "features_en": [
-            "Pilot: the first agent goes into production, from €{{prix.pilote.en}} excl. VAT",
-            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
-            "Channels and connectors added, updates tested on proof",
-            "You keep the agent, access and documentation"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=integration-openclaw&intent=suite",
             "variant": "ghost"
           }
         }
@@ -574,7 +578,7 @@
         },
         {
           "q_fr": "Comment sécuriser OpenClaw ?",
-          "a_fr": "En partant du principe que rien n'est actif par défaut. Nous installons OpenClaw sur une machine dédiée, sous un compte sans droits d'administration, avec un Node à jour. Nous activons le bac à sable et le vérifions, restreignons l'accès aux fichiers à l'espace de travail, gardons la Gateway hors d'Internet, limitons les extensions aux sources connues et posons une validation humaine. La commande openclaw security audit doit rendre un résultat sans alerte avant la mise en route.",
+          "a_fr": "En vérifiant chaque réglage, car les plus importants sont coupés à l'installation. Nous installons OpenClaw sur une machine dédiée, sous un compte sans droits d'administration, avec un Node à jour. Nous activons le bac à sable et le vérifions, restreignons l'accès aux fichiers à l'espace de travail, gardons la Gateway hors d'Internet, limitons les extensions aux sources connues et posons une validation humaine. La commande openclaw security audit doit rendre un résultat sans alerte avant la mise en route.",
           "q_en": "How do you secure OpenClaw?",
           "a_en": "By assuming nothing is on by default. We install OpenClaw on a dedicated machine, under an account without admin rights, with an up-to-date Node. We switch the sandbox on and check it, restrict file access to the workspace, keep the Gateway off the internet, limit extensions to known sources and set up human approval. The openclaw security audit command must return no alert before go-live."
         },
@@ -586,13 +590,13 @@
         },
         {
           "q_fr": "Pouvez-vous installer OpenClaw pour nous ?",
-          "a_fr": "Oui. Le démarrage tient en trois commandes (openclaw onboard --install-daemon, openclaw gateway status, openclaw dashboard), mais il faut d'abord un Node à jour des correctifs de sécurité. Nous installons la dernière version stable, jamais une bêta, sur une machine dédiée qui vous appartient, puis nous appliquons le durcissement. Accès, réglages et documentation vous sont remis.",
+          "a_fr": "Oui. Le démarrage tient en trois commandes (openclaw onboard --install-daemon, openclaw gateway status, openclaw dashboard), mais il faut d'abord un Node à jour des correctifs de sécurité. Nous installons la branche longue du projet, extended-stable, qui reçoit les corrections de sécurité, sur une machine dédiée qui vous appartient, puis nous appliquons le durcissement. Accès, réglages et documentation vous sont remis.",
           "q_en": "Can you install OpenClaw for us?",
           "a_en": "Yes. Getting started takes three commands (openclaw onboard --install-daemon, openclaw gateway status, openclaw dashboard), but first you need a patched Node: 24.22.1 or later, or 26.12.1 or later since version 2026.10.6. We install the latest stable version, never a beta, on a dedicated machine that belongs to you, then apply the hardening. Access, settings and documentation are handed over."
         },
         {
           "q_fr": "Peut-on partager un agent OpenClaw entre plusieurs collègues ?",
-          "a_fr": "Avec prudence. Les mainteneurs décrivent un assistant personnel avec un seul opérateur de confiance : chaque personne qui écrit à l'agent peut l'amener à agir avec les droits de cet opérateur. Nous recommandons une instance par frontière de confiance, par exemple une par équipe, jamais un agent commun à toute l'entreprise.",
+          "a_fr": "Oui, dans une équipe où tout le monde se fait confiance : c'est le cadre que le projet se donne. Chaque personne qui écrit à l'agent se sert de tous ses droits, et les messages privés partagent un même fil tant que nous ne les avons pas séparés. Nous installons donc une instance par groupe de confiance, par exemple une par équipe, jamais un agent commun à toute l'entreprise.",
           "q_en": "Can an OpenClaw agent be shared between several colleagues?",
           "a_en": "With care. The maintainers describe a personal assistant with a single trusted operator (issue #7827): anyone who writes to the agent can get it to act with that operator's rights. We recommend one instance per trust boundary, for example one per team. According to a press article, the 2.0 shared session has neither a network nor a file boundary: we do not switch it on without checking."
         },
@@ -670,12 +674,6 @@
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
-        },
-        {
-          "label_fr": "Agents IA open source",
-          "label_en": "Open source AI agents",
-          "href": "/services/agents-ia-open-source",
-          "variant": "ghost"
         }
       ]
     }

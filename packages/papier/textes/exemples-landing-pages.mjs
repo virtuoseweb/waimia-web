@@ -101,7 +101,7 @@ export default {
       h2: "Les cinq questions valent aussi pour votre métier",
       texte: "La preuve change avec le métier. Un couvreur montre un toit terminé, la ville et le mois. Un éditeur de logiciels nomme un client qui s'en sert. Un cabinet présente la personne qui vous recevra. Reste votre point de départ :",
       cas: [
-        { h3: 'Vous payez des clics', p: "Reprenez dans le titre les mots de l'annonce. La [landing page Google Ads](/services/landing-page-google-ads) se construit campagne par campagne." },
+        { h3: 'Vous payez des clics', p: "Reprenez dans le titre les mots de l'annonce. La landing page Google Ads se construit campagne par campagne." },
         { h3: 'Tout le site a vieilli', p: "Si le problème tient à quelques pages, corrigez-les. Sinon, lisez comment mener une [refonte de site internet](/ressources/guides/refonte-site-internet) sans perdre vos visites de Google." },
         { h3: "Vous partez d'une page blanche", p: "Écrivez ce qu'elle doit obtenir avant de demander un devis : notre [cahier des charges de site internet](/ressources/guides/cahier-des-charges-site-internet) tient en dix rubriques." },
       ] },

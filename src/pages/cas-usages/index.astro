@@ -12,9 +12,9 @@ import { SITE } from '../../site.config';
 const { contenu, page, jsonLd } = await pageUnique('index-cas-usages');
 const { title, description } = contenu.page;
 
-// La liste balisée suit l'ordre de la page, sous le titre de chaque cas d'usage
-const { entrees } = contenu.sections.find((s) => s.id === 'heros') as unknown as { entrees: Array<{ slug: string }> };
-const titres = new Map((await getLiveCollection('cas-usages')).map((e) => [e.data.slug ?? e.id, e.data.title_fr.split(' · ')[0].trim()]));
-const cas = entrees.map(({ slug }) => ({ '@type': 'WebPage', name: titres.get(slug), url: `${SITE.url}/cas-usages/${slug}` }));
+// La liste balisée suit la page : un usage par ligne, avec l'adresse que la page lui donne. Celui dont la page a rejoint un service ou un métier y mène.
+const { entrees } = contenu.sections.find((s) => s.id === 'heros') as unknown as { entrees: Array<{ nom: string; ou: string }> };
+const titres = new Map((await getLiveCollection('cas-usages')).map((e) => [`/cas-usages/${e.data.slug ?? e.id}`, e.data.title_fr.split(' · ')[0].trim()]));
+const cas = entrees.map(({ nom, ou }) => ({ '@type': 'WebPage', name: titres.get(ou) ?? nom, url: `${SITE.url}${ou}` }));
 ---
 <Papier title={title} description={description} jsonLd={[buildCollectionPage("Cas d'usage IA pour PME · Waimia", "Cas d'usage IA pour PME, par problème et par fonction : administratif, données, suivi commercial, support, comptabilité, RH.", cas), ...jsonLd]} page={page} />

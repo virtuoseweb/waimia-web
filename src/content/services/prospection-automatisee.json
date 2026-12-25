@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Prospection automatisée par l'IA pour PME B2B · Waimia",
-  "seoTitle_fr": "Prospection automatisée par l'IA : {{prix.commercial}} € HT/mois",
+  "title_fr": "Agence de prospection B2B pour PME · Waimia",
+  "seoTitle_fr": "Agence de prospection B2B : {{prix.commercial.essai}} contacts gratuits",
   "title_en": "AI-automated prospecting for B2B SMEs · Waimia",
-  "description_fr": "Prospection automatisée B2B : e-mails envoyés, LinkedIn préparé et validé par une personne, réponses au CRM. Essai de {{prix.commercial.essai}} leads gratuits, puis {{prix.commercial}} € HT/mois.",
+  "description_fr": "Agence de prospection B2B pour PME : e-mails ciblés, LinkedIn préparé puis validé, réponses dans votre CRM. {{prix.commercial.essai}} contacts offerts, puis {{prix.commercial}} € HT par mois.",
   "description_en": "Automated B2B prospecting: emails sent, LinkedIn prepared and approved by a person, replies in the CRM. Free trial of {{prix.commercial.essai}} leads, then €{{prix.commercial}} excl. VAT/month.",
   "slug": "prospection-automatisee",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "prospection-automatisee",
@@ -18,34 +18,34 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Prospection outbound automatisée pour PME B2B",
-    "priceRange": "{{prix.commercial}}€/mois",
+    "serviceType": "Prospection B2B par e-mail et sur LinkedIn pour PME",
+    "priceRange": "{{prix.commercial}} € HT par mois",
     "priceMin": 790
   },
   "faq_fr": [
     {
-      "q": "Combien coûte la prospection automatisée ?",
-      "a": "Un seul abonnement, Prospection, à {{prix.commercial}} € HT par mois : environ 10 recherches de prospects par jour ouvré avec Apollo et Pharow, jusqu'à 400 contacts qualifiés par mois et 4 séquences d'e-mails rédigées et suivies. Engagement de 3 mois, puis résiliation à tout moment. Les crédits supplémentaires et les envois au-delà du forfait sont refacturés au coût réel. L'essai gratuit, c'est une visio et {{prix.commercial.essai}} leads pour 0 €."
+      "q": "Comment construire un entonnoir de prospection ?",
+      "a": "Partez de la fin. Exemple : vous voulez deux clients de plus par mois. Si un rendez-vous sur quatre signe, il en faut huit. Si une réponse intéressée sur deux donne un rendez-vous, il en faut seize. Le nombre de messages dépend ensuite de votre taux de réponse, que seul un premier mois d'envois vous apprendra."
     },
     {
-      "q": "La prospection automatisée est-elle légale au regard du RGPD ?",
-      "a": "Oui entre professionnels, sous conditions. La CNIL admet la prospection B2B par e-mail sans consentement préalable quand le message concerne la fonction de la personne, qu'elle a été informée de l'usage de son adresse et qu'elle peut s'y opposer simplement. D'où, dans chaque message, l'expéditeur identifié et un lien de désinscription."
+      "q": "Un agent IA peut-il prospecter tout seul ?",
+      "a": "Techniquement, oui. Nous ne le faisons pas. Chez nous, l'IA sert à trois endroits : trier les entreprises d'après leurs informations publiques, écrire la phrase propre à chacune, ranger les réponses. La cible, le message de fond et la conversation restent humains : c'est votre nom qui signe."
     },
     {
-      "q": "Prospection IA : qu'est-ce que l'IA fait vraiment ?",
-      "a": "L'IA intervient à trois endroits : qualifier les comptes d'après des informations publiques, écrire la phrase de personnalisation de chaque message, trier les réponses (intéressé, pas maintenant, désinscription). Le ciblage, le message de fond et la conversation restent humains."
+      "q": "Un logiciel de prospection automatisée ne suffit-il pas ?",
+      "a": "Il envoie. Il ne choisit pas la cible, n'écrit pas votre offre et ne répond à personne. Si quelqu'un chez vous a une demi-journée par semaine pour s'en occuper, prenez le logiciel seul : notre abonnement ne se justifie pas."
     },
     {
-      "q": "Combien de temps avant les premiers rendez-vous ?",
-      "a": "La première séquence part quand les listes sont prêtes et les adresses d'envoi chauffées. Les premières réponses tombent ensuite. Le nombre de rendez-vous, lui, dépend de votre offre et de votre marché : nous ne promettons pas de chiffre."
+      "q": "Vous occupez-vous de la prise de rendez-vous ?",
+      "a": "Non, et nous préférons le dire avant. Quand un prospect se montre intéressé, sa réponse arrive dans votre CRM avec tout l'échange. Vous répondez, avec un lien vers votre agenda si vous voulez. Personne ne parle à votre place."
     },
     {
-      "q": "Prospection automatisée ou commercial dédié : que choisir ?",
-      "a": "Les deux ne font pas le même travail. Un commercial dédié apporte la conversation et la relation ; le système apporte la régularité et le volume de premiers contacts. Pour une PME sans équipe de prospection, mon conseil est le système d'abord : il prépare le terrain, et vos commerciaux prennent les conversations."
+      "q": "D'où viennent les adresses ?",
+      "a": "De bases professionnelles, Apollo et Pharow, où nous appliquons vos critères. Chaque contact garde sa source. Nous refusons les fichiers achetés en bloc dont personne ne connaît l'origine."
     },
     {
-      "q": "Mon nom de domaine risque-t-il d'être classé en spam ?",
-      "a": "Non : votre domaine n'envoie rien. La prospection part de noms de domaine dédiés, distincts du domaine principal, authentifiés et mis en chauffe progressivement, avec des volumes plafonnés par adresse. Votre messagerie habituelle reste hors de cause."
+      "q": "Nos e-mails habituels risquent-ils de finir en spam ?",
+      "a": "Non, puisque rien ne part de votre nom de domaine. Sur les domaines d'envoi, nous réglons SPF, DKIM et DMARC, trois preuves que le message vient bien de l'expéditeur affiché. Et nous suivons les signalements : Google demande de rester sous 0,3 % de messages déclarés comme spam."
     }
   ],
   "faq_en": [
@@ -84,27 +84,27 @@
         "alt_en": "Illustration: a person pushes a wheeled seeder along even furrows, sprouts coming up behind",
         "side": "right"
       },
-      "kicker_fr": "§ Prospection automatisée",
+      "kicker_fr": "§ Prospection B2B",
       "kicker_en": "§ Automated prospecting",
-      "h1_fr": "Prospection <i class=\"acc\">automatisée</i> par l'IA",
+      "h1_fr": "Agence de prospection B2B : vous ne parlez qu'à ceux qui répondent",
       "h1_en": "AI-<i class=\"acc\">automated</i> prospecting",
-      "lede_fr": "Pour une prospection automatisée, nous installons et opérons un système qui cible vos comptes, envoie e-mails et relances, prépare LinkedIn et remonte les réponses au CRM. Vos commerciaux reprennent dès qu'un prospect répond. Essai de {{prix.commercial.essai}} leads gratuits, puis {{prix.commercial}} € HT par mois.",
+      "lede_fr": "Le mois est plein, alors personne ne prospecte. Deux mois plus tard, le carnet est vide et vous rappelez d'anciens clients. Nous cherchons les bons contacts et nous leur écrivons pendant que vous travaillez. Vous reprenez quand l'un d'eux répond.",
       "lede_en": "Automated prospecting hands the repetitive tasks of B2B prospecting to a system: targeting, email sequences, follow-ups, replies pushed into the CRM. Waimia sets it up and runs it for B2B SMBs; your salespeople take over once a prospect replies.",
       "badges": [
         {
-          "label_fr": "Ciblage par critères",
+          "label_fr": "{{prix.commercial.essai}} contacts offerts, sans carte",
           "label_en": "Criteria-based targeting"
         },
         {
-          "label_fr": "E-mail automatisé, LinkedIn validé",
+          "label_fr": "{{prix.commercial}} € HT par mois ensuite",
           "label_en": "Automated email, approved LinkedIn"
         },
         {
-          "label_fr": "Réponses dans le CRM",
+          "label_fr": "Messages relus avant le départ",
           "label_en": "Replies in the CRM"
         },
         {
-          "label_fr": "3 mois, puis résiliable",
+          "label_fr": "Trois mois, puis vous arrêtez quand vous voulez",
           "label_en": "3 months, then cancel anytime"
         }
       ],
@@ -128,185 +128,218 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.commercial}} € HT / mois",
-          "label_fr": "formule unique Prospection, jusqu'à 400 contacts qualifiés par mois",
+          "value": "{{prix.commercial.essai}} contacts, 0 €",
+          "label_fr": "L'essai, avant de payer",
           "label_en": "single Prospecting plan, up to 400 qualified contacts per month",
           "emphasis": true
         },
         {
-          "value": "Mise en chauffe",
-          "label_fr": "la première séquence part une fois les adresses d'envoi chauffées",
+          "value": "{{prix.commercial}} € HT par mois",
+          "label_fr": "L'abonnement, trois mois au moins",
           "label_en": "the first sequence goes out once the sending addresses are warmed up",
           "emphasis": false
         },
         {
-          "value": "Domaines dédiés",
-          "label_fr": "votre domaine principal n'envoie pas la prospection",
+          "value": "Jusqu'à 400 par mois",
+          "label_fr": "Contacts trouvés avec vos critères",
           "label_en": "your main domain does not send the prospecting",
           "emphasis": false
         },
         {
-          "value": "3 mois",
-          "label_fr": "d'engagement minimum, puis résiliation à tout moment",
+          "value": "Des domaines à part",
+          "label_fr": "Votre messagerie habituelle n'envoie rien",
           "label_en": "minimum term, then cancel at any time",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Que fait une agence de prospection B2B, et combien coûte-t-elle ?",
+      "question_en": "Que fait une agence de prospection B2B, et combien coûte-t-elle ?",
+      "answer_fr": "Une agence de prospection B2B cherche vos futurs clients, leur écrit et vous passe ceux qui répondent. Waimia prépare les listes et les messages avec l'intelligence artificielle, et une personne relit avant le départ. Vous essayez avec {{prix.commercial.essai}} contacts gratuits ; l'abonnement coûte ensuite {{prix.commercial}} € HT par mois, avec trois mois d'engagement.",
+      "answer_en": "Une agence de prospection B2B cherche vos futurs clients, leur écrit et vous passe ceux qui répondent. Waimia prépare les listes et les messages avec l'intelligence artificielle, et une personne relit avant le départ. Vous essayez avec {{prix.commercial.essai}} contacts gratuits ; l'abonnement coûte ensuite {{prix.commercial}} € HT par mois, avec trois mois d'engagement."
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Qu'est-ce que la prospection automatisée ?",
-      "kicker_en": "§ What is automated prospecting?",
-      "statement_fr": "La <i class=\"acc\">prospection automatisée</i> est une prospection sortante B2B où un système exécute le ciblage, l'enrichissement, l'envoi des e-mails et leurs relances. Sur LinkedIn, il prépare et séquence, une personne valide et envoie ; la conversation avec le prospect qui répond reste humaine. Elle vise des professionnels, sur leur adresse professionnelle, pour une offre en rapport avec leur fonction.",
-      "statement_en": "<i class=\"acc\">Automated prospecting</i> is outbound B2B prospecting whose targeting, enrichment, email sending and email follow-ups are run by a system. On LinkedIn, the system prepares and sequences, and a person approves and sends; the conversation with the prospect who replies stays human. It targets professionals, at their work address, for an offer related to their role.",
-      "pills": [
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"chaque-semaine\">Ce que nous faisons chaque semaine, et ce qu'il vous reste à faire</h2>\n<p>B2B veut dire que vous vendez à d'autres entreprises. C'est la seule prospection que nous faisons.</p>\n<table><thead><tr><th>L'étape</th><th>Ce que nous faisons</th><th>Ce que vous faites</th></tr></thead><tbody>\n<tr><td>La cible</td><td>Nous écrivons vos critères : le secteur, la taille, le poste, un événement récent</td><td>Vous nous parlez de vos trois meilleurs clients, et du pire</td></tr>\n<tr><td>La recherche</td><td>Environ dix recherches par jour ouvré dans Apollo et Pharow, deux bases de contacts professionnels</td><td>Rien</td></tr>\n<tr><td>Les messages</td><td>Quatre séquences d'e-mails : un premier message, puis ses rappels. L'IA ajoute une phrase propre à chaque entreprise, relue avant le départ</td><td>Vous lisez les premiers et vous corrigez ce qui ne vous ressemble pas</td></tr>\n<tr><td>L'envoi</td><td>Depuis des noms de domaine à part, par petits paliers</td><td>Rien</td></tr>\n<tr><td>LinkedIn</td><td>Nous préparons les invitations et les messages</td><td>Vous les envoyez, depuis votre compte</td></tr>\n<tr><td>Les réponses</td><td>Triées (intéressé, plus tard, ne plus écrire), puis rangées dans votre CRM, le logiciel qui garde vos contacts</td><td>Vous répondez à ceux qui veulent vous parler</td></tr>\n</tbody></table>\n<p>Pas encore d'outil pour les ranger ? Les réponses finiront dans une boîte mail : choisissez d'abord un <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">CRM pour PME</a>. Et si des demandes y attendent déjà, vérifiez votre <a href=\"/ressources/outils/checklist-systeme-commercial-automatise\">suivi des demandes</a> avant d'en chercher de nouvelles.</p>",
+      "html_en": "<h2 id=\"chaque-semaine\">Ce que nous faisons chaque semaine, et ce qu'il vous reste à faire</h2>\n<p>B2B veut dire que vous vendez à d'autres entreprises. C'est la seule prospection que nous faisons.</p>\n<table><thead><tr><th>L'étape</th><th>Ce que nous faisons</th><th>Ce que vous faites</th></tr></thead><tbody>\n<tr><td>La cible</td><td>Nous écrivons vos critères : le secteur, la taille, le poste, un événement récent</td><td>Vous nous parlez de vos trois meilleurs clients, et du pire</td></tr>\n<tr><td>La recherche</td><td>Environ dix recherches par jour ouvré dans Apollo et Pharow, deux bases de contacts professionnels</td><td>Rien</td></tr>\n<tr><td>Les messages</td><td>Quatre séquences d'e-mails : un premier message, puis ses rappels. L'IA ajoute une phrase propre à chaque entreprise, relue avant le départ</td><td>Vous lisez les premiers et vous corrigez ce qui ne vous ressemble pas</td></tr>\n<tr><td>L'envoi</td><td>Depuis des noms de domaine à part, par petits paliers</td><td>Rien</td></tr>\n<tr><td>LinkedIn</td><td>Nous préparons les invitations et les messages</td><td>Vous les envoyez, depuis votre compte</td></tr>\n<tr><td>Les réponses</td><td>Triées (intéressé, plus tard, ne plus écrire), puis rangées dans votre CRM, le logiciel qui garde vos contacts</td><td>Vous répondez à ceux qui veulent vous parler</td></tr>\n</tbody></table>\n<p>Pas encore d'outil pour les ranger ? Les réponses finiront dans une boîte mail : choisissez d'abord un <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">CRM pour PME</a>. Et si des demandes y attendent déjà, vérifiez votre <a href=\"/ressources/outils/checklist-systeme-commercial-automatise\">suivi des demandes</a> avant d'en chercher de nouvelles.</p>"
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Prix",
+      "h2_fr": "Trente contacts pour juger, puis {{prix.commercial}} € HT par mois",
+      "h2_en": "Trente contacts pour juger, puis {{prix.commercial}} € HT par mois",
+      "lede_fr": "Nous n'avons pas de campagne à vous montrer chez un client. L'essai sert à cela : vous lisez trente noms, et vous dites si ce sont les bons.",
+      "lede_en": "Nous n'avons pas de campagne à vous montrer chez un client. L'essai sert à cela : vous lisez trente noms, et vous dites si ce sont les bons.",
+      "tiers": [
         {
-          "label_fr": "Sortant B2B",
-          "label_en": "B2B outbound"
+          "name_fr": "L'essai",
+          "name_en": "L'essai",
+          "price": "{{prix.commercial.essai}} contacts",
+          "period_fr": "offerts · ni carte ni engagement",
+          "period_en": "offerts · ni carte ni engagement",
+          "features_fr": [
+            "Une visio pour écrire votre cible",
+            "Trente contacts trouvés avec ces critères",
+            "Notre avis : prospecter, ou régler autre chose d'abord"
+          ],
+          "features_en": [
+            "Une visio pour écrire votre cible",
+            "Trente contacts trouvés avec ces critères",
+            "Notre avis : prospecter, ou régler autre chose d'abord"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
         },
         {
-          "label_fr": "Séquences multicanal",
-          "label_en": "Multichannel sequences"
-        },
-        {
-          "label_fr": "Désinscription en un clic",
-          "label_en": "One-click opt-out"
-        },
-        {
-          "label_fr": "Conversation humaine",
-          "label_en": "Human conversation"
+          "name_fr": "L'abonnement Prospection",
+          "name_en": "L'abonnement Prospection",
+          "price": "{{prix.commercial}} €",
+          "period_fr": "HT par mois · trois mois au moins",
+          "period_en": "HT par mois · trois mois au moins",
+          "features_fr": [
+            "Jusqu'à 400 contacts qualifiés par mois",
+            "Quatre séquences d'e-mails, rédigées et suivies",
+            "Les noms de domaine et les adresses d'envoi, réglés pour vous",
+            "Les mentions d'information et la désinscription, aux règles de la CNIL",
+            "Les invitations et les messages LinkedIn, préparés",
+            "Un compte rendu chaque mois, un rendez-vous si vous le souhaitez, une messagerie Slack pour vos questions"
+          ],
+          "features_en": [
+            "Jusqu'à 400 contacts qualifiés par mois",
+            "Quatre séquences d'e-mails, rédigées et suivies",
+            "Les noms de domaine et les adresses d'envoi, réglés pour vous",
+            "Les mentions d'information et la désinscription, aux règles de la CNIL",
+            "Les invitations et les messages LinkedIn, préparés",
+            "Un compte rendu chaque mois, un rendez-vous si vous le souhaitez, une messagerie Slack pour vos questions"
+          ],
+          "cta": {
+            "label_fr": "Parler de votre cible",
+            "label_en": "Parler de votre cible",
+            "href": "/contact?offer=prospection-automatisee&intent=prospection",
+            "variant": "ghost"
+          },
+          "featured": false
         }
       ],
-      "specs": [
+      "footnote_fr": "Après trois mois, vous arrêtez quand vous voulez. Au-delà du forfait, les recherches et les envois de plus sont facturés au coût réel. Le téléphone n'est pas compris.",
+      "footnote_en": "Après trois mois, vous arrêtez quand vous voulez. Au-delà du forfait, les recherches et les envois de plus sont facturés au coût réel. Le téléphone n'est pas compris."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"par-ou-commencer\">Développement commercial B2B : par où commencer chez vous</h2>\n<p>Chercher de nouveaux clients n'est pas toujours la première chose à faire. Un devis déjà envoyé est plus près d'une signature qu'un inconnu.</p>\n<table><thead><tr><th>Votre situation</th><th>Commencez par</th><th>Prix</th></tr></thead><tbody>\n<tr><td>Personne ne vous contacte, ou presque</td><td>La prospection</td><td>{{prix.commercial}} € HT par mois</td></tr>\n<tr><td>Des demandes arrivent, et se perdent</td><td>Un <a href=\"/services/crm-scoring-routing\">CRM remis en ordre</a>, qui les range et les confie à quelqu'un</td><td>Dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Vos devis mettent des jours à partir</td><td>Le <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>, que vous pouvez monter vous-même avec notre guide</td><td>Souvent rien : votre logiciel sait déjà le faire</td></tr>\n<tr><td>Vos devis partent, personne ne les relance</td><td>La <a href=\"/services/sequences-de-suivi\">relance automatique des devis</a></td><td>Dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Chaque ligne se prend seule. Ensemble, elles se suivent : la prospection ouvre la conversation, le CRM la garde, la relance la finit.</p>\n<h2 id=\"canaux\">E-mail, LinkedIn ou téléphone : commencez là où vos clients répondent</h2>\n<table><thead><tr><th>Le canal</th><th>Quand le choisir</th><th>Dans l'abonnement ?</th></tr></thead><tbody>\n<tr><td>E-mail</td><td>Beaucoup d'entreprises à viser, une offre qui tient en trois phrases</td><td>Oui : rédigé, envoyé, relancé</td></tr>\n<tr><td>LinkedIn</td><td>Peu d'entreprises, et un poste précis à joindre</td><td>Oui : nous préparons, vous envoyez. Les règles sont sur la page <a href=\"/services/prospection-linkedin\">prospection LinkedIn</a></td></tr>\n<tr><td>Téléphone</td><td>Quelques dizaines d'entreprises, et un panier élevé</td><td>Non. Appelez vous-même : personne ne connaît mieux votre métier</td></tr>\n</tbody></table>\n<p>Les deux premiers vont bien ensemble, à une condition : ne pas écrire à la même personne sur les deux le même jour.</p>",
+      "html_en": "<h2 id=\"par-ou-commencer\">Développement commercial B2B : par où commencer chez vous</h2>\n<p>Chercher de nouveaux clients n'est pas toujours la première chose à faire. Un devis déjà envoyé est plus près d'une signature qu'un inconnu.</p>\n<table><thead><tr><th>Votre situation</th><th>Commencez par</th><th>Prix</th></tr></thead><tbody>\n<tr><td>Personne ne vous contacte, ou presque</td><td>La prospection</td><td>{{prix.commercial}} € HT par mois</td></tr>\n<tr><td>Des demandes arrivent, et se perdent</td><td>Un <a href=\"/services/crm-scoring-routing\">CRM remis en ordre</a>, qui les range et les confie à quelqu'un</td><td>Dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Vos devis mettent des jours à partir</td><td>Le <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>, que vous pouvez monter vous-même avec notre guide</td><td>Souvent rien : votre logiciel sait déjà le faire</td></tr>\n<tr><td>Vos devis partent, personne ne les relance</td><td>La <a href=\"/services/sequences-de-suivi\">relance automatique des devis</a></td><td>Dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Chaque ligne se prend seule. Ensemble, elles se suivent : la prospection ouvre la conversation, le CRM la garde, la relance la finit.</p>\n<h2 id=\"canaux\">E-mail, LinkedIn ou téléphone : commencez là où vos clients répondent</h2>\n<table><thead><tr><th>Le canal</th><th>Quand le choisir</th><th>Dans l'abonnement ?</th></tr></thead><tbody>\n<tr><td>E-mail</td><td>Beaucoup d'entreprises à viser, une offre qui tient en trois phrases</td><td>Oui : rédigé, envoyé, relancé</td></tr>\n<tr><td>LinkedIn</td><td>Peu d'entreprises, et un poste précis à joindre</td><td>Oui : nous préparons, vous envoyez. Les règles sont sur la page <a href=\"/services/prospection-linkedin\">prospection LinkedIn</a></td></tr>\n<tr><td>Téléphone</td><td>Quelques dizaines d'entreprises, et un panier élevé</td><td>Non. Appelez vous-même : personne ne connaît mieux votre métier</td></tr>\n</tbody></table>\n<p>Les deux premiers vont bien ensemble, à une condition : ne pas écrire à la même personne sur les deux le même jour.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"bon-e-mail\">Un bon e-mail de prospection tient en six lignes</h2>\n<p>Exemple inventé : un éditeur de logiciel écrit à la directrice d'une société de transport.</p>\n<table><thead><tr><th>Ce qu'il écrit</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>« Vous ouvrez un deuxième dépôt à Libourne en mars. »</td><td>Un fait vrai, lu sur son site. Elle voit que le message est pour elle</td></tr>\n<tr><td>« C'est souvent là que le planning ne tient plus dans un tableur. »</td><td>Son problème, dans ses mots</td></tr>\n<tr><td>« Nous éditons un logiciel de planning pour les transporteurs de 10 à 50 camions. »</td><td>Ce qu'il vend, et à qui</td></tr>\n<tr><td>« Qui s'en occupe chez vous ? »</td><td>Une seule question. Elle y répond en un mot</td></tr>\n<tr><td>« Paul Martin », puis le nom de sa société</td><td>Qui écrit. La CNIL l'exige, et la confiance aussi</td></tr>\n<tr><td>« Vous ne voulez plus de mes messages ? Un clic ici suffit. »</td><td>La sortie, dans chaque e-mail</td></tr>\n</tbody></table>\n<h3>La consigne à copier, pour l'écrire avec Claude ou ChatGPT</h3>\n<blockquote><p>Écris un premier e-mail de 120 mots au plus à [poste] chez [entreprise]. Le sujet touche son métier : [sujet]. N'utilise que ces faits : [offre, preuves]. Aucun chiffre, aucune promesse, aucun nom de client absents de cette liste. Termine par une seule question, ma signature [nom, société], puis la phrase qui permet de refuser les prochains messages.</p></blockquote>\n<h3>Et celle qui prépare votre rendez-vous, une fois qu'il a répondu</h3>\n<blockquote><p>Voici ce que nous savons de [entreprise] : [site, échanges]. Voici notre offre : [texte]. Prépare une page : ce qu'elle fait, trois besoins possibles avec l'indice qui les justifie, cinq questions à poser. Sépare ce qui vient de mes textes de ce que tu supposes. N'invente aucun chiffre.</p></blockquote>\n<p>Relisez avant d'envoyer, et n'y collez jamais le prix négocié d'un autre client.</p>\n<h2 id=\"cnil\">Cold email : la CNIL l'accepte entre professionnels, à trois conditions</h2>\n<p>Un cold email est un premier message à quelqu'un qui ne vous connaît pas. Entre professionnels, son accord préalable n'est pas exigé. La CNIL, qui veille sur les données personnelles, <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique\" rel=\"noopener noreferrer\" target=\"_blank\">demande trois choses</a> :</p>\n<ul><li>le message touche son métier : un logiciel, présenté au directeur informatique ;</li><li>la personne a été informée que son adresse pouvait servir à cela ;</li><li>chaque message dit qui écrit, et permet simplement de refuser les suivants.</li></ul>\n<p>La deuxième est la plus difficile à tenir. Nos messages portent donc une mention qui explique l'usage de l'adresse, et nous gardons son origine pour la donner à qui la demande. Une <a href=\"/blog/cnil-email-professionnel-devine-prospection\">adresse devinée à partir d'un nom</a> réclame encore plus de précautions.</p>\n<p>Qui refuse sort de toutes les listes, pour de bon. Les particuliers, eux, doivent avoir dit oui avant : nous ne prospectons pas auprès d'eux. Et les adresses comme contact@ échappent à ces règles, mais personne de précis ne les lit.</p>",
+      "html_en": "<h2 id=\"bon-e-mail\">Un bon e-mail de prospection tient en six lignes</h2>\n<p>Exemple inventé : un éditeur de logiciel écrit à la directrice d'une société de transport.</p>\n<table><thead><tr><th>Ce qu'il écrit</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>« Vous ouvrez un deuxième dépôt à Libourne en mars. »</td><td>Un fait vrai, lu sur son site. Elle voit que le message est pour elle</td></tr>\n<tr><td>« C'est souvent là que le planning ne tient plus dans un tableur. »</td><td>Son problème, dans ses mots</td></tr>\n<tr><td>« Nous éditons un logiciel de planning pour les transporteurs de 10 à 50 camions. »</td><td>Ce qu'il vend, et à qui</td></tr>\n<tr><td>« Qui s'en occupe chez vous ? »</td><td>Une seule question. Elle y répond en un mot</td></tr>\n<tr><td>« Paul Martin », puis le nom de sa société</td><td>Qui écrit. La CNIL l'exige, et la confiance aussi</td></tr>\n<tr><td>« Vous ne voulez plus de mes messages ? Un clic ici suffit. »</td><td>La sortie, dans chaque e-mail</td></tr>\n</tbody></table>\n<h3>La consigne à copier, pour l'écrire avec Claude ou ChatGPT</h3>\n<blockquote><p>Écris un premier e-mail de 120 mots au plus à [poste] chez [entreprise]. Le sujet touche son métier : [sujet]. N'utilise que ces faits : [offre, preuves]. Aucun chiffre, aucune promesse, aucun nom de client absents de cette liste. Termine par une seule question, ma signature [nom, société], puis la phrase qui permet de refuser les prochains messages.</p></blockquote>\n<h3>Et celle qui prépare votre rendez-vous, une fois qu'il a répondu</h3>\n<blockquote><p>Voici ce que nous savons de [entreprise] : [site, échanges]. Voici notre offre : [texte]. Prépare une page : ce qu'elle fait, trois besoins possibles avec l'indice qui les justifie, cinq questions à poser. Sépare ce qui vient de mes textes de ce que tu supposes. N'invente aucun chiffre.</p></blockquote>\n<p>Relisez avant d'envoyer, et n'y collez jamais le prix négocié d'un autre client.</p>\n<h2 id=\"cnil\">Cold email : la CNIL l'accepte entre professionnels, à trois conditions</h2>\n<p>Un cold email est un premier message à quelqu'un qui ne vous connaît pas. Entre professionnels, son accord préalable n'est pas exigé. La CNIL, qui veille sur les données personnelles, <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique\" rel=\"noopener noreferrer\" target=\"_blank\">demande trois choses</a> :</p>\n<ul><li>le message touche son métier : un logiciel, présenté au directeur informatique ;</li><li>la personne a été informée que son adresse pouvait servir à cela ;</li><li>chaque message dit qui écrit, et permet simplement de refuser les suivants.</li></ul>\n<p>La deuxième est la plus difficile à tenir. Nos messages portent donc une mention qui explique l'usage de l'adresse, et nous gardons son origine pour la donner à qui la demande. Une <a href=\"/blog/cnil-email-professionnel-devine-prospection\">adresse devinée à partir d'un nom</a> réclame encore plus de précautions.</p>\n<p>Qui refuse sort de toutes les listes, pour de bon. Les particuliers, eux, doivent avoir dit oui avant : nous ne prospectons pas auprès d'eux. Et les adresses comme contact@ échappent à ces règles, mais personne de précis ne les lit.</p>"
+    },
+    {
+      "type": "pain-severity-list",
+      "background": "paper",
+      "kicker_fr": "§ Les spams",
+      "kicker_en": "§ Les spams",
+      "h2_fr": "Pourquoi un e-mail de prospection finit dans les spams",
+      "h2_en": "Pourquoi un e-mail de prospection finit dans les spams",
+      "items": [
         {
-          "label_fr": "Listes enrichies et dédoublonnées",
-          "label_en": "Enriched, deduplicated lists"
+          "severity": "critical",
+          "title_fr": "Il part de votre adresse habituelle",
+          "title_en": "Il part de votre adresse habituelle",
+          "desc_fr": "Les plaintes retombent alors sur vos devis et vos factures, qui n'arrivent plus non plus.",
+          "desc_en": "Les plaintes retombent alors sur vos devis et vos factures, qui n'arrivent plus non plus.",
+          "fix_fr": "Des noms de domaine à part, proches du vôtre.",
+          "fix_en": "Des noms de domaine à part, proches du vôtre."
         },
         {
-          "label_fr": "SPF, DKIM, DMARC",
-          "label_en": "SPF, DKIM, DMARC"
+          "severity": "high",
+          "title_fr": "La liste n'a jamais été vérifiée",
+          "title_en": "La liste n'a jamais été vérifiée",
+          "desc_fr": "Les adresses mortes reviennent en erreur, et les messageries se méfient de l'expéditeur.",
+          "desc_en": "Les adresses mortes reviennent en erreur, et les messageries se méfient de l'expéditeur.",
+          "fix_fr": "Chaque adresse est vérifiée avant le premier envoi.",
+          "fix_en": "Chaque adresse est vérifiée avant le premier envoi."
         },
         {
-          "label_fr": "Personnalisation par IA",
-          "label_en": "AI personalisation"
+          "severity": "high",
+          "title_fr": "Trop de messages d'un coup",
+          "title_en": "Trop de messages d'un coup",
+          "desc_fr": "Une boîte neuve qui écrit à mille personnes ressemble à une arnaque.",
+          "desc_en": "Une boîte neuve qui écrit à mille personnes ressemble à une arnaque.",
+          "fix_fr": "Le volume monte par paliers, avec un plafond par adresse.",
+          "fix_en": "Le volume monte par paliers, avec un plafond par adresse."
         },
         {
-          "label_fr": "Branchée à votre CRM",
-          "label_en": "Wired to your CRM"
+          "severity": "medium",
+          "title_fr": "Aucune sortie visible",
+          "title_en": "Aucune sortie visible",
+          "desc_fr": "Celui qui ne trouve pas comment se désinscrire clique sur « spam ».",
+          "desc_en": "Celui qui ne trouve pas comment se désinscrire clique sur « spam ».",
+          "fix_fr": "Un lien de désinscription dans chaque message.",
+          "fix_en": "Un lien de désinscription dans chaque message."
         }
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/prospection-automatisee-v3-longue-vue-paper.webp",
-          "alt_fr": "Illustration : depuis une colline, une personne observe à la longue-vue une vallée de maisons dont trois sont bleues",
-          "alt_en": "Illustration: from a hill, a person looks through a telescope at a valley of houses, three of them blue",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Ce que le système fait, étape par étape</h2>\n<p>Le système avance en cinq temps. Le ciblage vient d'abord : nous écrivons avec vous les critères du client idéal (secteur, taille, fonction, signal d'achat) et dressons une liste dédoublonnée. L'infrastructure d'envoi suit : noms de domaine et adresses dédiés, authentifiés (SPF, DKIM, DMARC), mis en chauffe, sans jamais toucher votre domaine principal. Les séquences se rédigent ensuite : quelques messages courts, personnalisés par un modèle d'IA à partir d'informations publiques sur l'entreprise visée, et relus avant le lancement. Les e-mails partent seuls ; sur LinkedIn, le système prépare et séquence, une personne valide et envoie. Chaque réponse remonte enfin dans votre CRM avec son historique.</p>\n<p>La prospection est le volet sortant du <a href=\"/services/systeme-commercial\">système commercial</a>. Elle suppose la suite : un <a href=\"/services/crm-scoring-routing\">CRM automatisé</a> pour que chaque réponse soit suivie, des <a href=\"/services/sequences-de-suivi\">relances</a> pour les devis qui en découlent, et un devis qui ne se refait pas à la main. Notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> en donne la méthode.</p>\n<h2>Une page par canal</h2>\n<p>La prospection automatisée se décline par canal et par moment du parcours. Chaque page a sa propre intention, ses règles et ses limites.</p>\n<ul>\n<li><a href=\"/services/cold-email-b2b\">Cold email B2B</a> : le canal e-mail, ses domaines dédiés, sa délivrabilité et le cadre RGPD.</li>\n<li><a href=\"/services/prospection-linkedin\">Prospection LinkedIn B2B</a> : ciblage et brouillons préparés par le système, envoi validé par une personne, dans le respect des conditions de LinkedIn.</li>\n<li><a href=\"/services/social-selling-ia\">Social selling assisté par l'IA</a> : veille de signaux, fiches de compte et préparation du premier message ou de l'appel.</li>\n<li><a href=\"/services/automatisation-reseaux-sociaux\">Automatisation des réseaux sociaux</a> : calendrier éditorial, déclinaison et planification de vos propres contenus.</li>\n</ul>\n<h2>Ce que dit la CNIL sur la prospection B2B par e-mail</h2>\n<p>Selon <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique\" rel=\"noopener\" target=\"_blank\">la CNIL</a>, écrire à un professionnel sans son consentement préalable suppose trois conditions : le message concerne sa fonction, la personne a été informée que son adresse pourrait servir à de la prospection, et elle peut s'y opposer simplement. Les adresses génériques d'entreprise (contact@, info@) ne sont pas concernées. Chaque message porte donc l'identité de l'expéditeur et un lien de désinscription, et toute opposition est enregistrée et respectée. Pour les particuliers, le consentement préalable est la règle, sauf client existant et produits analogues : nous ne faisons pas de prospection B2C.</p>\n<h2>Quand arrivent les premières réponses</h2>\n<p>La première séquence part quand les listes sont constituées et les adresses d'envoi chauffées. Nous ne promettons pas de nombre de rendez-vous, il dépend de votre offre, de votre marché et de la précision du ciblage. Chaque mois, nous vous montrons ce qui se mesure : messages délivrés, réponses, réponses positives, rendez-vous pris.</p>\n<h2>Ce qui fait tomber une prospection</h2>\n<p>Un ciblage trop large, qui produit du volume et aucune réponse. Des messages génériques : la personnalisation par IA ne compense pas une offre floue, et je préfère refuser une mission dont l'offre ne tient pas en trois phrases plutôt que d'envoyer du volume pour rien. Une réputation d'envoi dégradée par des volumes trop élevés : nous plafonnons les envois par adresse. Enfin des réponses positives que personne ne rappelle.</p>\n<p>Pour vérifier que votre offre se prête à la prospection sortante, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>, ou lisez l'article <a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">automatiser les relances B2B sans SDR</a>.</p>",
-      "html_en": "<h2>What the system does, step by step</h2>\n<p>First, targeting: we write the ideal customer criteria with you (sector, size, role, buying signal) and build a deduplicated list. Then the sending infrastructure: dedicated domains and addresses, authenticated (SPF, DKIM, DMARC) and warmed up. Your main domain never sends prospecting. Then the sequences: a few short messages, personalised by an AI model from public information on the target company, reviewed before launch. Emails then go out automatically; on LinkedIn, the system prepares and sequences, and a person approves and sends. Finally, the feed: every reply lands in your CRM with its history.</p>\n<p>Prospecting is the outbound part of the <a href=\"/services/systeme-commercial\">sales system</a>. It assumes what follows: an <a href=\"/services/crm-scoring-routing\">automated CRM</a> so every reply is followed up, and <a href=\"/services/sequences-de-suivi\">follow-ups</a> for the quotes that come after.</p>\n<h2>The variations</h2>\n<p>Automated prospecting comes in variations by channel and by stage of the journey. Each page has its own intent, rules and limits.</p>\n<ul>\n<li><a href=\"/services/cold-email-b2b\">B2B cold email</a>: the email channel, its dedicated domains, deliverability and GDPR framework.</li>\n<li><a href=\"/services/prospection-linkedin\">B2B LinkedIn prospecting</a>: targeting and drafts prepared by the system, sending approved by a person, within LinkedIn's terms.</li>\n<li><a href=\"/services/social-selling-ia\">AI-assisted social selling</a>: signal monitoring, account briefs and preparation of the first message or call.</li>\n<li><a href=\"/services/automatisation-reseaux-sociaux\">Social media automation</a>: editorial calendar, adaptation and scheduling of your own content.</li>\n</ul>\n<p>For what comes next, see the <a href=\"/services/crm-scoring-routing\">CRM with scoring and routing</a> that receives replies, and the <a href=\"/services/sequences-de-suivi\">follow-up sequences</a> that keep accounts open.</p>\n<h2>What the CNIL says about B2B email prospecting</h2>\n<p>The <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique\" rel=\"noopener\" target=\"_blank\">CNIL</a> page on email prospecting (updated 10 June 2026) sets three conditions for writing to a professional without prior consent: the message relates to their role, they were told their address could be used for prospecting, and they can easily object. Generic company addresses (contact@, info@) are outside these rules. Each message therefore includes the sender's identity and an opt-out link, and every objection is recorded and honoured. For consumers, prior consent is the rule, except existing customers and similar products: we do not do B2C prospecting.</p>\n<h2>How long before results</h2>\n<p>The first sequence goes out once the lists are built and the sending addresses warmed up. We do not promise a number of meetings: it depends on your offer, your market and targeting precision. What we measure and show you each month: messages delivered, replies, positive replies, meetings booked.</p>\n<h2>What can go wrong</h2>\n<p>Targeting that is too broad, producing volume and no replies. Generic messages: AI personalisation does not make up for a vague offer. A sender reputation damaged by excessive volume: we cap sends per address. And positive replies nobody calls back.</p>\n<p>To check that your offer suits outbound prospecting, start with the <a href=\"/audit-ia-pme\">free AI audit</a> or read <a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">automating B2B follow-ups without an SDR</a>.</p>"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple type : un éditeur de logiciel B2B sans équipe de prospection",
-      "h2_en": "Typical example: a B2B software vendor with no prospecting team",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "La prospection « quand on a le temps »",
-      "without_title_en": "Prospecting \"when there is time\"",
-      "without_items": [
-        {
-          "text_fr": "Le dirigeant envoie quelques messages LinkedIn entre deux rendez-vous.",
-          "text_en": "The founder sends a few LinkedIn messages between meetings."
-        },
-        {
-          "text_fr": "Les contacts sont notés dans un tableur, sans suivi.",
-          "text_en": "Contacts are noted in a spreadsheet, with no follow-up."
-        },
-        {
-          "text_fr": "Aucune relance n'est faite après le premier message.",
-          "text_en": "No follow-up is sent after the first message."
-        },
-        {
-          "text_fr": "Les mois chargés, la prospection s'arrête complètement.",
-          "text_en": "In busy months, prospecting stops entirely."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Un flux régulier, des réponses traitées",
-      "with_title_en": "A steady flow, replies handled",
-      "with_items": [
-        {
-          "text_fr": "Une liste de comptes cibles est constituée selon des critères écrits.",
-          "text_en": "A target account list is built from written criteria."
-        },
-        {
-          "text_fr": "Une séquence de quatre messages part chaque semaine, depuis des domaines dédiés.",
-          "text_en": "A four-message sequence goes out every week, from dedicated domains."
-        },
-        {
-          "text_fr": "Chaque message est personnalisé à partir d'un fait public sur l'entreprise.",
-          "text_en": "Each message is personalised from a public fact about the company."
-        },
-        {
-          "text_fr": "Les réponses arrivent dans le CRM ; le dirigeant ne traite que celles-là.",
-          "text_en": "Replies land in the CRM; the founder only handles those."
-        },
-        {
-          "text_fr": "Les désinscriptions sont enregistrées et exclues des envois suivants.",
-          "text_en": "Opt-outs are recorded and excluded from later sends."
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"soi-meme-ou-confier\">Prospection commerciale : faire soi-même, recruter ou confier</h2>\n<table><thead><tr><th>Qui prospecte</th><th>Le bon choix si</th><th>Ce que vous gardez</th><th>La limite</th></tr></thead><tbody>\n<tr><td>Vous</td><td>Vous visez moins de cinquante entreprises</td><td>La relation, dès le premier appel</td><td>Tout s'arrête les mois chargés</td></tr>\n<tr><td>Un commercial recruté</td><td>Votre vente demande plusieurs rendez-vous</td><td>Quelqu'un qui connaît vos clients</td><td>Un salaire, et du temps pour le former</td></tr>\n<tr><td>Un commercial externalisé</td><td>Il faut des appels, vite</td><td>À demander avant de signer : à qui sont les listes et les comptes ?</td><td>Une voix qui parle aussi pour d'autres</td></tr>\n<tr><td>Un abonnement comme le nôtre</td><td>Votre offre tient en trois phrases, et personne ne prospecte chaque semaine</td><td>Les listes, les messages, les domaines d'envoi</td><td>Il ouvre la conversation. La vente reste votre travail</td></tr>\n</tbody></table>\n<h2 id=\"combien-de-contacts\">Agence de génération de leads : 400 contacts, zéro rendez-vous promis</h2>\n<p>Un lead est un contact qui peut devenir client. Nous en cherchons jusqu'à 400 par mois. Combien vous donneront rendez-vous ? Cela dépend de votre offre, de votre marché et de la cible. Si l'on vous promet un chiffre avant d'avoir envoyé un seul message, demandez d'où il sort.</p>\n<p>La première séquence part quand les adresses d'envoi sont prêtes : il faut les chauffer, c'est-à-dire augmenter le volume peu à peu. Ensuite, chaque mois, vous lisez quatre chiffres : messages arrivés, réponses, réponses intéressées, rendez-vous pris. Votre vrai taux de réponse est là, et c'est lui qui dit s'il faut continuer.</p>",
+      "html_en": "<h2 id=\"soi-meme-ou-confier\">Prospection commerciale : faire soi-même, recruter ou confier</h2>\n<table><thead><tr><th>Qui prospecte</th><th>Le bon choix si</th><th>Ce que vous gardez</th><th>La limite</th></tr></thead><tbody>\n<tr><td>Vous</td><td>Vous visez moins de cinquante entreprises</td><td>La relation, dès le premier appel</td><td>Tout s'arrête les mois chargés</td></tr>\n<tr><td>Un commercial recruté</td><td>Votre vente demande plusieurs rendez-vous</td><td>Quelqu'un qui connaît vos clients</td><td>Un salaire, et du temps pour le former</td></tr>\n<tr><td>Un commercial externalisé</td><td>Il faut des appels, vite</td><td>À demander avant de signer : à qui sont les listes et les comptes ?</td><td>Une voix qui parle aussi pour d'autres</td></tr>\n<tr><td>Un abonnement comme le nôtre</td><td>Votre offre tient en trois phrases, et personne ne prospecte chaque semaine</td><td>Les listes, les messages, les domaines d'envoi</td><td>Il ouvre la conversation. La vente reste votre travail</td></tr>\n</tbody></table>\n<h2 id=\"combien-de-contacts\">Agence de génération de leads : 400 contacts, zéro rendez-vous promis</h2>\n<p>Un lead est un contact qui peut devenir client. Nous en cherchons jusqu'à 400 par mois. Combien vous donneront rendez-vous ? Cela dépend de votre offre, de votre marché et de la cible. Si l'on vous promet un chiffre avant d'avoir envoyé un seul message, demandez d'où il sort.</p>\n<p>La première séquence part quand les adresses d'envoi sont prêtes : il faut les chauffer, c'est-à-dire augmenter le volume peu à peu. Ensuite, chaque mois, vous lisez quatre chiffres : messages arrivés, réponses, réponses intéressées, rendez-vous pris. Votre vrai taux de réponse est là, et c'est lui qui dit s'il faut continuer.</p>"
     },
     {
       "type": "deliverables-grid",
       "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste si vous arrêtez",
-      "title_en": "What you keep if you stop",
-      "lead_fr": "Après les 3 premiers mois, l'abonnement se résilie à tout moment. Ce qui a été construit vous est transféré.",
-      "lead_en": "After the first 3 months, you can cancel the subscription at any time. What was built is transferred to you.",
+      "kicker_fr": "§ Si vous arrêtez",
+      "kicker_en": "§ Si vous arrêtez",
+      "title_fr": "Vous arrêtez ? Ce qui a été construit vous reste",
+      "title_en": "Vous arrêtez ? Ce qui a été construit vous reste",
       "items": [
         {
-          "title_fr": "Les listes et les critères",
-          "title_en": "Lists and criteria",
-          "body_fr": "Le ciblage écrit et les listes de comptes constituées pour vous.",
-          "body_en": "The written targeting and the account lists built for you.",
-          "format_fr": "CIBLAGE",
-          "format_en": "CIBLAGE"
+          "title_fr": "Les listes et vos critères",
+          "title_en": "Les listes et vos critères",
+          "body_fr": "La cible par écrit, les entreprises trouvées, et l'origine de chaque contact.",
+          "body_en": "La cible par écrit, les entreprises trouvées, et l'origine de chaque contact.",
+          "format_fr": "Tableur",
+          "format_en": "Tableur"
         },
         {
-          "title_fr": "Les séquences",
-          "title_en": "The sequences",
-          "body_fr": "Les messages, leurs variantes et les résultats de chacune.",
-          "body_en": "The messages, their variants and each one's results.",
-          "format_fr": "SÉQUENCES",
-          "format_en": "SÉQUENCES"
+          "title_fr": "Les messages",
+          "title_en": "Les messages",
+          "body_fr": "Chaque séquence, ses variantes, et ce que chacune a donné.",
+          "body_en": "Chaque séquence, ses variantes, et ce que chacune a donné.",
+          "format_fr": "Textes",
+          "format_en": "Textes"
         },
         {
           "title_fr": "Les domaines d'envoi",
-          "title_en": "Sending domains",
-          "body_fr": "Les noms de domaine et adresses dédiés, transférables sur vos comptes.",
-          "body_en": "The dedicated domains and addresses, transferable to your accounts.",
-          "format_fr": "INFRA",
-          "format_en": "INFRA"
+          "title_en": "Les domaines d'envoi",
+          "body_fr": "Les noms de domaine et leurs adresses passent sur vos comptes.",
+          "body_en": "Les noms de domaine et leurs adresses passent sur vos comptes.",
+          "format_fr": "Accès",
+          "format_en": "Accès"
         },
         {
-          "title_fr": "L'historique dans le CRM",
-          "title_en": "History in the CRM",
-          "body_fr": "Chaque contact, chaque réponse, chaque opposition enregistrée.",
-          "body_en": "Every contact, every reply, every recorded objection.",
+          "title_fr": "L'historique",
+          "title_en": "L'historique",
+          "body_fr": "Chaque échange et chaque refus restent dans votre CRM. Un successeur saura à qui ne plus écrire.",
+          "body_en": "Chaque échange et chaque refus restent dans votre CRM. Un successeur saura à qui ne plus écrire.",
           "format_fr": "CRM",
           "format_en": "CRM"
         }
@@ -316,167 +349,109 @@
       "type": "decision-list",
       "background": "paper",
       "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "La prospection automatisée ne convient pas si",
-      "heading_en": "Automated prospecting does not fit if",
+      "kicker_en": "§ Quand ne pas le faire",
+      "heading_fr": "Ne prenez pas cet abonnement si",
+      "heading_en": "Ne prenez pas cet abonnement si",
       "items": [
         {
-          "label_fr": "Vous vendez à des particuliers : le consentement préalable est requis.",
-          "label_en": "You sell to consumers: prior consent is required."
+          "label_fr": "Vous vendez à des particuliers.",
+          "label_en": "Vous vendez à des particuliers."
         },
         {
-          "label_fr": "Votre marché compte quelques dizaines de comptes : un appel direct vaut mieux.",
-          "label_en": "Your market has a few dozen accounts: a direct call is better."
+          "label_fr": "Votre marché tient en quelques dizaines d'entreprises : appelez-les.",
+          "label_en": "Votre marché tient en quelques dizaines d'entreprises : appelez-les."
         },
         {
-          "label_fr": "Votre offre ne s'explique pas en trois phrases.",
-          "label_en": "Your offer cannot be explained in three sentences."
+          "label_fr": "Votre offre ne tient pas en trois phrases. Je préfère refuser plutôt que d'envoyer des messages pour rien.",
+          "label_en": "Votre offre ne tient pas en trois phrases. Je préfère refuser plutôt que d'envoyer des messages pour rien."
         },
         {
-          "label_fr": "Personne ne pourra répondre sous 24 heures à un prospect intéressé.",
-          "label_en": "Nobody can reply within 24 hours to an interested prospect."
+          "label_fr": "Un client de plus vous rapporte moins que trois mois d'abonnement.",
+          "label_en": "Un client de plus vous rapporte moins que trois mois d'abonnement."
+        },
+        {
+          "label_fr": "Personne ne peut répondre dans la journée à un prospect intéressé.",
+          "label_en": "Personne ne peut répondre dans la journée à un prospect intéressé."
         }
       ]
-    },
-    {
-      "type": "pricing-cards",
-      "background": "paper",
-      "kicker_fr": "§ La gamme",
-      "kicker_en": "§ The range",
-      "h2_fr": "Un essai gratuit, puis une seule formule : Prospection",
-      "h2_en": "A free trial, then a single plan: Prospecting",
-      "lede_fr": "L'essai gratuit ouvre la porte : {{prix.commercial.essai}} leads, 0 €, une visio et des conseils concrets. Si le ciblage vous convainc, l'abonnement Prospection prend le relais à {{prix.commercial}} € HT par mois, avec 3 mois d'engagement puis résiliation à tout moment. Elle se prend seule ou s'ajoute à un pack marketing digital.",
-      "lede_en": "Start with the free trial: {{prix.commercial.essai}} leads, 0 €, a video call and concrete advice. If the targeting convinces you, the Prospecting subscription takes over at €{{prix.commercial}} excl. VAT per month, with a 3-month minimum term, then cancel at any time. Take it on its own or add it to a digital marketing pack.",
-      "tiers": [
-        {
-          "name_fr": "Essai gratuit",
-          "name_en": "Free trial",
-          "price": "{{prix.commercial.essai}} leads",
-          "period_fr": "offerts · 0 € · un essai",
-          "period_en": "on us · 0 € · a trial",
-          "features_fr": [
-            "Un échange en visio pour voir comment on peut vous aider.",
-            "Une liste de {{prix.commercial.essai}} leads offerts, pour tester le ciblage",
-            "Conseils pratiques sur votre stratégie"
-          ],
-          "features_en": [
-            "A video call to see how we can help you.",
-            "A list of {{prix.commercial.essai}} leads on us, to test the targeting",
-            "Practical advice on your strategy"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Prospection",
-          "name_en": "Prospecting",
-          "price": "{{prix.commercial}} €",
-          "period_fr": "HT / mois · 3 mois minimum",
-          "period_en": "ex VAT / month · 3-month minimum",
-          "features_fr": [
-            "Environ 10 recherches de prospects par jour ouvré, avec Apollo et Pharow",
-            "Jusqu'à 400 contacts qualifiés par mois",
-            "4 séquences d'e-mails de prospection B2B, rédigées et suivies",
-            "Personnalisation IA, relue avant le départ",
-            "Noms de domaine et adresses e-mail dédiés",
-            "SPF, DKIM, DMARC et mise en chauffe progressive",
-            "Mentions d'information et désinscription conformes aux règles de la CNIL",
-            "LinkedIn : invitations et messages envoyés à la main, par vous ou sur votre validation",
-            "Reporting, 1 RDV / mois sur demande, hotline Slack",
-            "Crédits supplémentaires et envois au-delà du forfait refacturés au coût réel",
-            "Engagement de 3 mois, puis résiliation à tout moment"
-          ],
-          "features_en": [
-            "About 10 prospect searches per working day, with Apollo and Pharow",
-            "Up to 400 qualified contacts per month",
-            "4 B2B prospecting email sequences, written and monitored",
-            "AI personalisation, reviewed before sending",
-            "Dedicated domain names and email addresses",
-            "SPF, DKIM, DMARC and gradual warm-up",
-            "Information notices and opt-out compliant with CNIL rules",
-            "LinkedIn: invitations and messages sent by hand, by you or on your approval",
-            "Reporting, 1 call / month on request, Slack hotline",
-            "Extra credits and sends beyond the plan rebilled at actual cost",
-            "3-month minimum term, then cancel at any time"
-          ],
-          "cta": {
-            "label_fr": "Démarrer aujourd'hui →",
-            "label_en": "Start today →",
-            "href": "/contact?offer=prospection-automatisee&intent=prospection",
-            "variant": "primary"
-          },
-          "featured": true
-        }
-      ],
-      "footnote_fr": "Essai : une visio et {{prix.commercial.essai}} leads, à 0 €. C'est une porte d'entrée, pas une formule. Prospection est un abonnement mensuel HT, engagé 3 mois puis résiliable à tout moment. Les crédits supplémentaires et les envois au-delà du forfait sont refacturés au coût réel. Sur LinkedIn, rien ne part sans une personne : LinkedIn interdit les robots.",
-      "footnote_en": "Trial: a video call and {{prix.commercial.essai}} leads on us, at 0 €. It is a way in, not a plan. Prospecting is a monthly ex-VAT subscription, with a 3-month minimum term, then cancel at any time. Extra credits and sends beyond the plan are rebilled at actual cost. On LinkedIn, nothing goes out without a person: LinkedIn forbids bots."
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "commercial"
-    },
-    {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Classez vos tâches avant de choisir le premier cas",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Dix minutes suffisent : la grille classe vos tâches par priorité, en heures par mois, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Classer mes tâches",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
       "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Prospection automatisée : vos questions",
-      "h2_en": "Automated prospecting: your questions",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "Entonnoir, IA, rendez-vous : vos autres questions",
+      "h2_en": "Entonnoir, IA, rendez-vous : vos autres questions",
       "items": [
         {
-          "q_fr": "Combien coûte la prospection automatisée ?",
-          "a_fr": "Un seul abonnement, Prospection, à {{prix.commercial}} € HT par mois : environ 10 recherches de prospects par jour ouvré avec Apollo et Pharow, jusqu'à 400 contacts qualifiés par mois et 4 séquences d'e-mails rédigées et suivies. Engagement de 3 mois, puis résiliation à tout moment. Les crédits supplémentaires et les envois au-delà du forfait sont refacturés au coût réel. L'essai gratuit, c'est une visio et {{prix.commercial.essai}} leads pour 0 €.",
-          "q_en": "How much does automated prospecting cost?",
-          "a_en": "One subscription, Prospecting, at €{{prix.commercial}} excl. VAT per month: about 10 prospect searches per working day with Apollo and Pharow, up to 400 qualified contacts per month and 4 email sequences written and monitored. 3-month minimum term, then cancel at any time. Extra credits and sends beyond the plan are rebilled at actual cost. The free trial includes a video call and {{prix.commercial.essai}} leads, for 0 €."
+          "q_fr": "Comment construire un entonnoir de prospection ?",
+          "a_fr": "Partez de la fin. Exemple : vous voulez deux clients de plus par mois. Si un rendez-vous sur quatre signe, il en faut huit. Si une réponse intéressée sur deux donne un rendez-vous, il en faut seize. Le nombre de messages dépend ensuite de votre taux de réponse, que seul un premier mois d'envois vous apprendra.",
+          "q_en": "Comment construire un entonnoir de prospection ?",
+          "a_en": "Partez de la fin. Exemple : vous voulez deux clients de plus par mois. Si un rendez-vous sur quatre signe, il en faut huit. Si une réponse intéressée sur deux donne un rendez-vous, il en faut seize. Le nombre de messages dépend ensuite de votre taux de réponse, que seul un premier mois d'envois vous apprendra."
         },
         {
-          "q_fr": "La prospection automatisée est-elle légale au regard du RGPD ?",
-          "a_fr": "Oui entre professionnels, sous conditions. La CNIL admet la prospection B2B par e-mail sans consentement préalable quand le message concerne la fonction de la personne, qu'elle a été informée de l'usage de son adresse et qu'elle peut s'y opposer simplement. D'où, dans chaque message, l'expéditeur identifié et un lien de désinscription.",
-          "q_en": "Is automated prospecting legal under GDPR?",
-          "a_en": "Yes between professionals, under conditions. The CNIL (page updated 10 June 2026) allows B2B email prospecting without prior consent if the message relates to the person's role, they were told how their address may be used, and they can easily object. Each message therefore names the sender and includes an opt-out link."
+          "q_fr": "Un agent IA peut-il prospecter tout seul ?",
+          "a_fr": "Techniquement, oui. Nous ne le faisons pas. Chez nous, l'IA sert à trois endroits : trier les entreprises d'après leurs informations publiques, écrire la phrase propre à chacune, ranger les réponses. La cible, le message de fond et la conversation restent humains : c'est votre nom qui signe.",
+          "q_en": "Un agent IA peut-il prospecter tout seul ?",
+          "a_en": "Techniquement, oui. Nous ne le faisons pas. Chez nous, l'IA sert à trois endroits : trier les entreprises d'après leurs informations publiques, écrire la phrase propre à chacune, ranger les réponses. La cible, le message de fond et la conversation restent humains : c'est votre nom qui signe."
         },
         {
-          "q_fr": "Prospection IA : qu'est-ce que l'IA fait vraiment ?",
-          "a_fr": "L'IA intervient à trois endroits : qualifier les comptes d'après des informations publiques, écrire la phrase de personnalisation de chaque message, trier les réponses (intéressé, pas maintenant, désinscription). Le ciblage, le message de fond et la conversation restent humains.",
-          "q_en": "AI prospecting: what does the AI really do?",
-          "a_en": "Three things: it helps qualify accounts from public information, writes each message's personalisation line, and classifies replies (interested, not now, opt-out). Targeting, the core message and the conversation stay human."
+          "q_fr": "Un logiciel de prospection automatisée ne suffit-il pas ?",
+          "a_fr": "Il envoie. Il ne choisit pas la cible, n'écrit pas votre offre et ne répond à personne. Si quelqu'un chez vous a une demi-journée par semaine pour s'en occuper, prenez le logiciel seul : notre abonnement ne se justifie pas.",
+          "q_en": "Un logiciel de prospection automatisée ne suffit-il pas ?",
+          "a_en": "Il envoie. Il ne choisit pas la cible, n'écrit pas votre offre et ne répond à personne. Si quelqu'un chez vous a une demi-journée par semaine pour s'en occuper, prenez le logiciel seul : notre abonnement ne se justifie pas."
         },
         {
-          "q_fr": "Combien de temps avant les premiers rendez-vous ?",
-          "a_fr": "La première séquence part quand les listes sont prêtes et les adresses d'envoi chauffées. Les premières réponses tombent ensuite. Le nombre de rendez-vous, lui, dépend de votre offre et de votre marché : nous ne promettons pas de chiffre.",
-          "q_en": "How long before the first meetings?",
-          "a_en": "The first sequence goes out once the lists are ready and the sending addresses warmed up. First replies come after that. The number of meetings depends on your offer and market: we do not commit to a number."
+          "q_fr": "Vous occupez-vous de la prise de rendez-vous ?",
+          "a_fr": "Non, et nous préférons le dire avant. Quand un prospect se montre intéressé, sa réponse arrive dans votre CRM avec tout l'échange. Vous répondez, avec un lien vers votre agenda si vous voulez. Personne ne parle à votre place.",
+          "q_en": "Vous occupez-vous de la prise de rendez-vous ?",
+          "a_en": "Non, et nous préférons le dire avant. Quand un prospect se montre intéressé, sa réponse arrive dans votre CRM avec tout l'échange. Vous répondez, avec un lien vers votre agenda si vous voulez. Personne ne parle à votre place."
         },
         {
-          "q_fr": "Prospection automatisée ou commercial dédié : que choisir ?",
-          "a_fr": "Les deux ne font pas le même travail. Un commercial dédié apporte la conversation et la relation ; le système apporte la régularité et le volume de premiers contacts. Pour une PME sans équipe de prospection, mon conseil est le système d'abord : il prépare le terrain, et vos commerciaux prennent les conversations.",
-          "q_en": "Automated prospecting or a dedicated sales rep: which to choose?",
-          "a_en": "A dedicated prospecting rep brings conversation and relationship. The system brings regularity and volume of first contacts. For an SMB with no prospecting team, the system prepares the ground and your salespeople take the conversations."
+          "q_fr": "D'où viennent les adresses ?",
+          "a_fr": "De bases professionnelles, Apollo et Pharow, où nous appliquons vos critères. Chaque contact garde sa source. Nous refusons les fichiers achetés en bloc dont personne ne connaît l'origine.",
+          "q_en": "D'où viennent les adresses ?",
+          "a_en": "De bases professionnelles, Apollo et Pharow, où nous appliquons vos critères. Chaque contact garde sa source. Nous refusons les fichiers achetés en bloc dont personne ne connaît l'origine."
         },
         {
-          "q_fr": "Mon nom de domaine risque-t-il d'être classé en spam ?",
-          "a_fr": "Non : votre domaine n'envoie rien. La prospection part de noms de domaine dédiés, distincts du domaine principal, authentifiés et mis en chauffe progressivement, avec des volumes plafonnés par adresse. Votre messagerie habituelle reste hors de cause.",
-          "q_en": "Could my domain end up in spam?",
-          "a_en": "No, because it sends nothing. Sends go out from dedicated domains, separate from your main domain, authenticated and warmed up gradually. Volume per address is capped. Your regular mail is not affected."
+          "q_fr": "Nos e-mails habituels risquent-ils de finir en spam ?",
+          "a_fr": "Non, puisque rien ne part de votre nom de domaine. Sur les domaines d'envoi, nous réglons SPF, DKIM et DMARC, trois preuves que le message vient bien de l'expéditeur affiché. Et nous suivons les signalements : <a href=\"https://support.google.com/a/answer/81126\" rel=\"noopener noreferrer\" target=\"_blank\">Google demande</a> de rester sous 0,3 % de messages déclarés comme spam.",
+          "q_en": "Nos e-mails habituels risquent-ils de finir en spam ?",
+          "a_en": "Non, puisque rien ne part de votre nom de domaine. Sur les domaines d'envoi, nous réglons SPF, DKIM et DMARC, trois preuves que le message vient bien de l'expéditeur affiché. Et nous suivons les signalements : <a href=\"https://support.google.com/a/answer/81126\" rel=\"noopener noreferrer\" target=\"_blank\">Google demande</a> de rester sous 0,3 % de messages déclarés comme spam."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "kicker_fr": "§ Juste à côté",
+      "kicker_en": "§ Juste à côté",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Prospection LinkedIn B2B",
+          "title_en": "Prospection LinkedIn B2B",
+          "lead_fr": "Peu de comptes, un message à la fois, dans les règles du réseau.",
+          "lead_en": "Peu de comptes, un message à la fois, dans les règles du réseau.",
+          "href": "/services/prospection-linkedin"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Relance automatique des devis",
+          "title_en": "Relance automatique des devis",
+          "lead_fr": "Le devis est parti, et le client ne dit plus rien.",
+          "lead_en": "Le devis est parti, et le client ne dit plus rien.",
+          "href": "/services/sequences-de-suivi"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Intégrateur CRM pour PME",
+          "title_en": "Intégrateur CRM pour PME",
+          "lead_fr": "Pour que chaque réponse trouve sa fiche, et quelqu'un.",
+          "lead_en": "Pour que chaque réponse trouve sa fiche, et quelqu'un.",
+          "href": "/services/crm-scoring-routing"
         }
       ]
     },
@@ -491,7 +466,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Votre prospection s'arrête-t-elle quand vous êtes occupés ?",
       "h2_en": "Does your prospecting stop when you are busy?",
-      "subtitle_fr": "Gratuit, 45 minutes : nous passons en revue votre offre, votre marché et vos outils, puis nous vous disons si la prospection sortante vaut le coup chez vous.",
+      "subtitle_fr": "Donnez-nous le nom de vos trois meilleurs clients. Pendant 45 minutes, nous cherchons ce qu'ils ont en commun et qui leur ressemble. Vous recevez notre avis par écrit, même quand il dit de ne pas prospecter.",
       "subtitle_en": "In 45 minutes, we look at your offer, market and tools, and tell you whether outbound prospecting is worth it for you.",
       "buttons": [
         {
@@ -501,9 +476,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Le système commercial",
-          "label_en": "The sales system",
-          "href": "/services/systeme-commercial",
+          "label_fr": "Voir tous les tarifs",
+          "label_en": "Voir tous les tarifs",
+          "href": "/tarifs",
           "variant": "ghost"
         }
       ]
@@ -511,10 +486,15 @@
   ],
   "sources": [
     {
-      "name": "CNIL, La prospection commerciale par courrier électronique (mise à jour le 10 juin 2026, lue le 6 octobre 2026)",
+      "name": "CNIL, La prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10 juin 2026), lue le 25 décembre 2026",
       "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique",
       "type": "state",
       "publishedAt": "2026-06-10"
+    },
+    {
+      "name": "Google, Consignes relatives aux expéditeurs d'e-mails vers Gmail : authentification et taux de spam, lues le 25 décembre 2026",
+      "url": "https://support.google.com/a/answer/81126",
+      "type": "enterprise"
     }
   ]
 }

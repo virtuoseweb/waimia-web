@@ -102,7 +102,7 @@ export default {
     { id: 'questions', fond: 'papier', 
       h2: 'Abonnement, données, code : six réponses avant de vous lancer',
       questions: [
-        { q: 'Faut-il un abonnement payant à Claude ?', r: ["Oui. En Europe, les conditions de Free, Pro et Max [excluent l'usage professionnel](/ressources/guides/claude-gratuit) : une entreprise prend Team ou Enterprise. Claude Code, au niveau 3, n'est pas compris dans l'offre gratuite."] },
+        { q: 'Faut-il un abonnement payant à Claude ?', r: ["Oui. En Europe, les conditions de Free, Pro et Max [excluent l'usage professionnel](/ressources/guides/claude-gratuit) : une entreprise prend Team ou Enterprise. Vos [licences](/services/licences-claude-team-enterprise) ne sont pas réglées ? Commençons par là. Claude Code, au niveau 3, n'est pas compris dans l'offre gratuite."] },
         { q: 'Quelles données utiliser pendant la formation ?', r: ["De vrais documents, sans rien de sensible ou rendus anonymes. Par défaut, ni santé, ni paie, ni clients nommés. Le reste se décide avec vous avant la première séance."] },
         { q: 'La formation couvre-t-elle Claude Cowork ?', r: ["Oui, au niveau 2. Cowork, réuni à Claude en septembre 2026, lui confie une tâche entière dans les dossiers que vous autorisez. Nous travaillons sur l'écran que vos équipes ont le jour de la séance."] },
         { q: 'Aurons-nous un agent IA en service à la fin ?', r: ["Non, et c'est voulu. Au niveau 3, vous gardez un prototype. Le mettre en service demande des tests et un suivi : c'est un projet, celui de [l'intégration de Claude en entreprise](/services/integration-claude)."] },

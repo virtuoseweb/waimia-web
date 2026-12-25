@@ -1,5 +1,5 @@
 export default {
-  page: { modele: 'service-autonome', route: '/services/agent-vocal-ia', requete: 'agent vocal ia', title: "Agent vocal IA en PME : ce qu'il fait, cadre légal" },
+  page: { modele: 'service-autonome', route: '/services/agent-vocal-ia', requete: 'agent vocal ia', title: 'Agent vocal IA pour PME : prix, limites, cadre légal' },
 
 
   sections: [
@@ -112,9 +112,9 @@ export default {
       h2: 'Standard, chatbot, cabinet de santé : vos autres questions',
       qui: 'Simon écrit les scénarios avec vous, branche l’agent, puis relit son journal.',
       questions: [
-        { q: 'Un agent vocal remplace-t-il mon standard téléphonique ?', r: ["Il le décharge des appels répétitifs. Litiges, urgences et questions imprévues restent à votre équipe."] },
+        { q: 'Un agent vocal remplace-t-il mon standard téléphonique ?', r: ["Il le décharge des appels répétitifs. Litiges, urgences et questions imprévues restent à votre équipe. Un abonnement tout prêt, comme [Limova](/blog/limova-avis-alternative), peut suffire : lisez d'abord ses limites."] },
         { q: 'Agent vocal, agent téléphonique, chatbot : quelle différence ?', r: ["« Agent téléphonique IA » et « agent conversationnel téléphonique » désignent l'agent vocal. Un chatbot puise aux mêmes sources et répond par écrit. [Agent IA : définition, coût et limites](/ressources/guides/agent-ia-definition)"] },
-        { q: "Que devient un appel la nuit, ou quand la ligne est occupée ?", r: ["Il prend le rendez-vous ou le message, et la fiche attend votre équipe. Une urgence sonne chez la personne d'astreinte."] },
+        { q: "Que devient un appel la nuit, ou quand la ligne est occupée ?", r: ["Il prend le rendez-vous ou le message, et la fiche attend votre équipe. Une urgence sonne chez la personne d'astreinte. Une [agence immobilière](/secteurs/immobilier) ouvrirait plutôt l'agent le samedi, quand tout le monde est en visite."] },
         { q: 'Est-ce possible dans un cabinet de santé ?', r: ["À vérifier d'abord. Le motif d'une consultation est très probablement une donnée de santé : sans hébergeur certifié pour ces données (HDS), nous ne le branchons pas. [Assistant téléphonique IA pour thérapeute](/secteurs/therapeutes)"] },
         { q: 'En combien de temps est-il en service ?', r: ["Le délai est écrit dans votre devis. D'abord vos réponses écrites, puis vos appels d'essai, puis un seul type d'appel."] }] },
 

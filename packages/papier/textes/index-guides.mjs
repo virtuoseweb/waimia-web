@@ -78,7 +78,7 @@ export const GUIDES = entrees('guides').map((e) => { const l = lignes[e.slug]; r
 const n = GUIDES.length, tous = GUIDES.every((e) => e.ligne), minutes = entrees('article').map((e) => e.minutes).filter(Boolean).sort((x, z) => x - z);
 
 export default {
-  page: { modele: 'index-guides', route: '/ressources/guides', requete: 'guides pratiques ia pme', title: 'Guides pratiques IA pour PME\u00a0: Claude, agents, n8n · Waimia',
+  page: { modele: 'index-guides', route: '/ressources/guides', requete: 'guides pratiques ia pme', title: 'Guides pratiques IA pour PME\u00a0: Claude, agents, n8n',
     description: "Guides pratiques IA pour PME\u00a0: Claude, agents, n8n, coûts, RGPD et AI Act. Des étapes concrètes, des chiffres sourcés et les pièges à éviter.",
     collection: { nom: 'Guides pratiques IA pour PME · Waimia', dit: "Guides pratiques pour comprendre, chiffrer et déployer l'IA en PME\u00a0: Claude, agents, automatisation, conformité." } },
 
@@ -101,11 +101,11 @@ export default {
       intro: "Un abonnement payé pour personne, une surveillance oubliée du devis : six phrases de nos guides, citées mot pour mot.",
       citations: [
         { ou: 'Dans le devis : qui surveillera ensuite ?', q: '« La supervision est le poste que les devis oublient »', guide: "[Coût d'un projet IA](/ressources/guides/cout-projet-ia-pme)" },
-        { ou: 'Dans le calcul du gain', q: '« Ce calcul oublie ce que je regarde en premier : les exceptions. »', guide: '[Factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)' },
+        { ou: 'Dans le calcul du gain', q: "« Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. »", guide: '[Factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)' },
         { ou: 'Des mois plus tard', q: '« une automatisation casse quand un outil connecté change »', guide: "[Retour sur investissement (ROI) d'une automatisation](/ressources/guides/roi-automatisation)" },
         { ou: "Sur l'abonnement d'équipe de Claude (Team)", q: '« Les sièges vides. Team se facture par siège, ouvert ou non. »', guide: "[Coût d'une intégration Claude](/ressources/guides/cout-integration-claude-pme)" },
         { ou: "Combien de temps l'agent garde les conversations", q: "« C'est un oubli facile, parce que ces traces naissent sans que personne les ait décidées. »", guide: '[RGPD et agents IA](/ressources/guides/rgpd-agents-ia-checklist)' },
-        { ou: 'Le nouveau site, encore caché à Google', q: '« Cet oubli fait partie des pannes les plus bêtes, et il se vérifie en trente secondes. »', guide: '[Refonte de site internet](/ressources/guides/refonte-site-internet)' },
+        { ou: 'Le nouveau site, encore caché à Google', q: "« L'oubli le plus bête : laisser en ligne le réglage qui interdit au moteur de lire le site, posé pendant les essais. »", guide: '[Refonte de site internet](/ressources/guides/refonte-site-internet)' },
       ] },
 
     { id: 'six', fond: 'clair', 
@@ -172,7 +172,7 @@ export default {
     { id: 'faire', fond: 'papier', 
       h2: 'Le guide est lu, il vous manque des bras',
       lignes: [
-        { t: 'La tâche est choisie, mais qui s’en charge ?', p: 'Nous pouvons [automatiser vos processus](/services/automatisations), avec une alerte le jour où ça casse.' },
+        { t: 'La tâche est choisie, mais qui s’en charge ?', p: "Notre [agence d'automatisation IA](/services/systemes-operationnels-ia) la construit, avec une alerte le jour où ça casse." },
         { t: "Claude est ouvert, chacun s'en sert dans son coin", p: 'Nous pouvons [intégrer Claude](/services/integration-claude) : la bonne offre, des consignes partagées, une charte.' },
         { t: 'Il vous faut un agent, et de quoi le surveiller', p: "Nous construisons des [agents IA pour PME](/services/agents-ia), un par mission. Chaque action s'écrit dans un journal." },
       ],

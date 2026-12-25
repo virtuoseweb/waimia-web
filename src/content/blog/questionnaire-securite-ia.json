@@ -6,7 +6,7 @@
   "h1_fr": "Questionnaire de sécurité client : y répondre avec l'IA sans rien inventer",
   "description_fr": "Répondre au questionnaire de sécurité d'un client avec Claude ou ChatGPT : documents sources, consigne à copier, statuts, relecture et ce qui ne se délègue pas.",
   "description_en": "Answering a customer security questionnaire with Claude or ChatGPT: source documents, a prompt to copy, statuses, review, and what never to delegate.",
-  "excerpt_fr": "Une PME peut répondre au questionnaire de sécurité d'un client avec un assistant IA si celui-ci ne répond qu'à partir de ses documents, cite sa source et marque « à confirmer » le reste. La méthode en six étapes, la consigne à copier, et ce qui reste à la direction.",
+  "excerpt_fr": "Un client vous envoie son questionnaire de sécurité : la base de réponses à préparer, la consigne à copier, ce que l'IA peut écrire et ce qu'une personne vérifie, le cas des portails d'achat et celui de l'AI-CAIQ.",
   "excerpt_en": "A small business can answer a customer security questionnaire with an AI assistant if it answers only from its documents, cites sources and flags the rest. Six steps and a prompt.",
   "publishedAt": "2026-11-07",
   "editorialType": "Essay",
@@ -21,111 +21,128 @@
     "chatgpt",
     "b2b"
   ],
-  "readingTime": 9,
-  "updatedAt": "2026-11-11",
+  "readingTime": 11,
+  "updatedAt": "2026-12-25",
   "lead_magnet": "charte-ia-entreprise",
   "sources": [
     {
-      "name": "Cloud Security Alliance, CAIQ v4.1 (27 janvier 2026), lu le 7 novembre 2026",
-      "url": "https://cloudsecurityalliance.org/artifacts/star-level-1-security-questionnaire-caiq-v4-1",
-      "type": "enterprise"
+      "name": "Sénat, loi n° 2026-1234 du 23 décembre 2026, dossier législatif et publication au Journal officiel du 24 décembre 2026, lu le 25 décembre 2026",
+      "url": "https://www.senat.fr/dossier-legislatif/pjl24-033.html",
+      "type": "state"
     },
     {
-      "name": "Cloud Security Alliance, What is CAIQ (1er septembre 2021), lu le 7 novembre 2026",
-      "url": "https://cloudsecurityalliance.org/blog/2021/09/01/what-is-caiq",
-      "type": "enterprise"
+      "name": "Vie publique, loi du 23 décembre 2026 relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité, lu le 25 décembre 2026",
+      "url": "https://www.vie-publique.fr/loi/295752-loi-resilience-infrastructures-critiques-cybersecurite-23-decembre-2026",
+      "type": "state"
     },
     {
-      "name": "Cloud Security Alliance, AI-CAIQ (16 octobre 2025), lu le 7 novembre 2026",
-      "url": "https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq",
-      "type": "enterprise"
+      "name": "Loi n° 2026-1234, articles 11 et 16, texte reproduit par Jurisfac d'après les données de la DILA, lu le 25 décembre 2026",
+      "url": "https://droit.jurisfac.org/sources/legi/LEGITEXT000055335247/loi-n-2026-1234-du-23-decembre-2026-relative-a-la-resilience-des/",
+      "type": "state"
     },
     {
-      "name": "Shared Assessments, About SIG, lu le 7 novembre 2026",
-      "url": "https://sharedassessments.org/about-sig/",
-      "type": "enterprise"
-    },
-    {
-      "name": "Shared Assessments, 2026 SIG workbook updates (19 septembre 2025), lu le 7 novembre 2026",
-      "url": "https://sharedassessments.org/blog/2026-sig-workbook-updates/",
-      "type": "enterprise"
-    },
-    {
-      "name": "ANSSI, Guide d'hygiène informatique, lu le 7 novembre 2026",
+      "name": "ANSSI, Guide d'hygiène informatique, lu le 25 décembre 2026",
       "url": "https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique",
       "type": "state"
     },
     {
-      "name": "CNIL, Guide de la sécurité des données personnelles, édition 2024, lu le 7 novembre 2026",
+      "name": "CNIL, Guide de la sécurité des données personnelles, édition 2024, lu le 25 décembre 2026",
       "url": "https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles-nouvelle-edition-2024",
       "type": "state"
     },
     {
-      "name": "Directive (UE) 2022/2555, article 21, reproduite par Springlex, lu le 7 novembre 2026",
-      "url": "https://www.springlex.eu/fr/packages/nis2/nis2-directive/article-21/",
-      "type": "state"
-    },
-    {
-      "name": "Assemblée nationale, projet de loi résilience des infrastructures critiques et cybersécurité, lu les 7 et 11 novembre 2026",
-      "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731",
-      "type": "state"
-    },
-    {
-      "name": "ANSSI, MonEspaceNIS2, avancement de la transposition, lu le 7 novembre 2026",
-      "url": "https://aide.monespacenis2.cyber.gouv.fr/fr/article/avancement-de-la-transposition-de-la-directive-nis-2-1b3j1da/",
-      "type": "state"
-    },
-    {
-      "name": "Tensoria, répondre aux questionnaires de sécurité avec l'IA (page commerciale), lu le 7 novembre 2026",
-      "url": "https://tensoria.fr/cas-usage/repondre-questionnaires-securite-ia",
+      "name": "Cloud Security Alliance, CAIQ v4.1 (27 janvier 2026), lu le 25 décembre 2026",
+      "url": "https://cloudsecurityalliance.org/artifacts/star-level-1-security-questionnaire-caiq-v4-1",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Qu'est-ce que les projets, lu le 7 novembre 2026",
-      "url": "https://support.claude.com/fr/articles/9517075-qu-est-ce-que-les-projets",
+      "name": "Cloud Security Alliance, AI-CAIQ v1.1 (23 juin 2026), lu le 25 décembre 2026",
+      "url": "https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq-v1-1",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Mes données sont-elles utilisées pour l'entraînement du modèle, lu le 7 novembre 2026",
+      "name": "Cloud Security Alliance, AI Controls Matrix v1.1 (14 juillet 2026), lu le 25 décembre 2026",
+      "url": "https://cloudsecurityalliance.org/blog/2026/07/14/ai-controls-matrix-v1-1-strengthening-the-foundation-for-trustworthy-ai",
+      "type": "enterprise"
+    },
+    {
+      "name": "Registre STAR de la CSA, fiche Anthropic, lu le 25 décembre 2026",
+      "url": "https://cloudsecurityalliance.org/star/registry/anthropic",
+      "type": "enterprise"
+    },
+    {
+      "name": "Registre STAR de la CSA, fiche OpenAI, lu le 25 décembre 2026",
+      "url": "https://cloudsecurityalliance.org/star/registry/openai/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shared Assessments, SIG, lu le 25 décembre 2026",
+      "url": "https://sharedassessments.org/sig-excel/",
+      "type": "enterprise"
+    },
+    {
+      "name": "SAP, Participating in Sourcing Events, version 2511, lu le 25 décembre 2026",
+      "url": "https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf",
+      "type": "enterprise"
+    },
+    {
+      "name": "Coupa, Participate in a Sourcing Event, lu le 25 décembre 2026",
+      "url": "https://docs.coupa.com/en/supplier-documentation/coupa-for-suppliers/the-coupa-supplier-portal-or-csp/features-and-processes-in-the-coupa-supplier-portal/sourcing/participate-in-a-sourcing-event",
+      "type": "enterprise"
+    },
+    {
+      "name": "CyberVadis, What does the assessment process look like?, lu le 25 décembre 2026",
+      "url": "https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like",
+      "type": "enterprise"
+    },
+    {
+      "name": "CyberVadis, Tips before you start, lu le 25 décembre 2026",
+      "url": "https://help.cybervadis.com/en/articles/15328057-tips-before-you-start-how-to-prepare-for-the-assessment",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Mes données sont-elles utilisées pour l'entraînement du modèle, lu le 25 décembre 2026",
       "url": "https://privacy.claude.com/fr/articles/7996868-mes-donnees-sont-elles-utilisees-pour-l-entrainement-du-modele",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, Business data privacy, lu le 7 novembre 2026",
+      "name": "OpenAI, Business data privacy, lu le 25 décembre 2026",
       "url": "https://openai.com/business-data/",
       "type": "enterprise"
     }
   ],
   "relatedPosts": [
-    "risques-claude-pme",
-    "ia-editeur-saas",
-    "ia-esn"
+    "risques-claude-pme"
   ],
   "slug": "questionnaire-securite-ia",
   "faq_fr": [
     {
       "q": "Peut-on répondre à un questionnaire de sécurité avec ChatGPT ou Claude ?",
-      "a": "Oui, si l'assistant travaille dans un projet qui contient vos documents, cite sa source pour chaque réponse et marque « à confirmer » ce qu'il ne trouve pas. Utilisez une offre d'équipe (Claude Team ou Enterprise, ChatGPT Business), pas un compte personnel. Une personne nommée valide chaque réponse avant envoi."
+      "a": "Oui, dans une offre d'équipe (ChatGPT Business, Claude Team ou Enterprise), avec vos documents déposés dans un projet. L'assistant doit citer sa source à chaque ligne et écrire « à confirmer » quand il ne trouve rien. Un compte gratuit ou personnel ne convient pas à un document que votre client vous a confié."
     },
     {
-      "q": "L'IA peut-elle inventer une mesure de sécurité, et qui est responsable ?",
-      "a": "Oui, un assistant peut produire une réponse plausible sans fondement si on ne lui interdit pas. La réponse envoyée engage votre entreprise, pas l'outil. C'est pourquoi la consigne impose une source par réponse et réserve à la direction les certifications, délais et pénalités."
+      "q": "Que répondre quand on n'a pas la mesure demandée ?",
+      "a": "« Non », ou « partiel » en disant quelle partie existe, avec la date prévue si la mesure est décidée. Un « non » daté se discute avec l'acheteur. Un « oui » sur une mesure en projet devient un engagement qu'il peut vérifier."
     },
     {
-      "q": "Quels documents réunir avant de commencer ?",
-      "a": "Vos politiques écrites, la liste des sous-traitants et outils en ligne, un schéma de votre informatique, les preuves réelles (sauvegarde, test, assurance) et les questionnaires déjà validés. Sans politique écrite, partez du guide d'hygiène informatique de l'ANSSI et du guide sécurité de la CNIL, en cochant ce que vous faites vraiment."
+      "q": "NIS 2 concerne-t-elle une PME de moins de 50 personnes ?",
+      "a": "Rarement de façon directe. Dans les secteurs qu'elle liste, la loi du 23 décembre 2026 vise les entreprises d'au moins 50 personnes. Elle vise aussi celles dont le chiffre d'affaires et le bilan dépassent chacun 10 millions d'euros. Les opérateurs télécoms et les prestataires de services de confiance y entrent sans seuil. Les autres la rencontrent par leurs clients, avec un questionnaire et un contrat."
     },
     {
-      "q": "Qu'est-ce que le CAIQ et le SIG ?",
-      "a": "Le CAIQ est un questionnaire de la Cloud Security Alliance, en questions oui ou non sur les contrôles d'un service cloud ; la version 4.1 date du 27 janvier 2026 et se télécharge sans compte. Le SIG, de Shared Assessments, couvre 19 domaines de risque ; son édition 2023 compte 126 questions en version Lite et 855 en version Core, et il n'est pas gratuit."
+      "q": "Peut-on remplir un questionnaire SAP Ariba dans Excel ?",
+      "a": "Oui, quand il fait partie d'un événement Ariba. « Download Content » exporte les questions, « Excel Import » recharge les réponses. Importez avant de saisir quoi que ce soit à l'écran, car l'import remplace les valeurs enregistrées. Les pièces jointes ne passent pas par le fichier."
     },
     {
-      "q": "NIS 2 oblige-t-il une PME à répondre à ces questionnaires ?",
-      "a": "NIS 2 oblige les entités qu'elle couvre à traiter la sécurité de leur chaîne d'approvisionnement, donc à interroger leurs fournisseurs ; une PME prestataire qui n'est pas elle-même couverte y répond par contrat. Certaines PME relèvent de NIS 2 selon leur secteur et leur taille : à vérifier sur MonEspaceNIS2. Au 11 novembre 2026, la loi de transposition n'est pas promulguée en France ; à l'Assemblée nationale, la discussion en séance publique est datée du 9 novembre 2026 et le dossier n'affiche pas d'adoption."
+      "q": "Combien de temps prévoir pour une évaluation CyberVadis ?",
+      "a": "CyberVadis demande d'envoyer le questionnaire dans les 20 jours, sauf autre date convenue avec votre client. Son aide en ligne annonce deux à trois jours de saisie si vos documents sont prêts, puis trois à six semaines de vérification."
     },
     {
-      "q": "Nos documents de sécurité servent-ils à entraîner le modèle ?",
-      "a": "Sur Claude Team, Enterprise et l'API, Anthropic écrit ne pas utiliser les entrées et sorties pour l'entraînement par défaut, sauf les retours envoyés par l'utilisateur, que les propriétaires peuvent désactiver. OpenAI écrit ne pas entraîner ses modèles sur les données de l'organisation par défaut pour ChatGPT Business, Enterprise et l'API. Sur un compte personnel, cela dépend du réglage de chaque utilisateur."
+      "q": "Une PME qui utilise ChatGPT doit-elle remplir l'AI-CAIQ en entier ?",
+      "a": "Non. Elle répond pour sa part : outils et offres utilisés, données interdites, relecture humaine, accès, incidents, formation. Le reste relève du fournisseur du modèle. Avant de commencer, demandez à votre client quelles sections il attend, et pour quelle prestation."
+    },
+    {
+      "q": "Quelle différence entre le CAIQ et l'AI-CAIQ ?",
+      "a": "Le CAIQ porte sur les contrôles de sécurité d'un service en ligne. L'AI-CAIQ en est l'extension pour les systèmes d'IA, avec ses propres questions sur la gouvernance, la sécurité et la vie privée. Les deux viennent de la Cloud Security Alliance et se téléchargent sans compte."
     }
   ],
   "faq_en": [
@@ -142,49 +159,49 @@
     {
       "depth": 2,
       "slug": "en-bref",
-      "text": "Répondre à un questionnaire de sécurité avec l'IA : oui, à une condition"
+      "text": "En bref : une base de réponses, l'IA, puis une signature"
     },
     {
       "depth": 2,
       "slug": "definition",
-      "text": "Qu'est-ce qu'un questionnaire de sécurité fournisseur ?"
+      "text": "Un questionnaire de sécurité demande ce que vous faites vraiment"
     },
     {
       "depth": 2,
-      "slug": "pourquoi",
-      "text": "Pourquoi vous en recevez de plus en plus"
+      "slug": "base",
+      "text": "Préparez votre base de réponses avant d'ouvrir l'IA"
     },
     {
       "depth": 2,
       "slug": "partage",
-      "text": "Ce que l'IA peut faire, et ce qui ne se délègue pas"
-    },
-    {
-      "depth": 2,
-      "slug": "documents",
-      "text": "Avant de commencer : les documents sources"
+      "text": "Ce que l'IA peut écrire, et ce qu'une personne vérifie"
     },
     {
       "depth": 2,
       "slug": "methode",
-      "text": "La méthode en six étapes"
+      "text": "La consigne à copier, et les cinq étapes autour"
     },
     {
       "depth": 2,
-      "slug": "confidentialite",
-      "text": "La confidentialité du questionnaire de votre client"
+      "slug": "portail",
+      "text": "Questionnaire dans un portail fournisseur : préparez hors du portail"
     },
     {
       "depth": 2,
-      "slug": "position",
-      "text": "Ce que je recommande"
+      "slug": "ai-caiq",
+      "text": "AI-CAIQ : 320 questions sur l'IA, et votre part en six points"
+    },
+    {
+      "depth": 2,
+      "slug": "signature",
+      "text": "Qui signe ? Une personne nommée, après relecture"
     }
   ],
   "body_sections": [
     {
       "type": "editorial-prose",
-      "html_fr": "<h2 id=\"en-bref\">Répondre à un questionnaire de sécurité avec l'IA : oui, à une condition</h2>\n<p>Oui, une PME peut répondre au questionnaire de sécurité d'un client avec Claude ou ChatGPT, à une condition : l'assistant ne répond qu'à partir de vos documents, cite le document pour chaque réponse et écrit « à confirmer » quand il ne trouve rien. Une personne nommée valide chaque réponse avant l'envoi.</p>\n<p>Le risque est contractuel. Un « oui » à « chiffrez-vous les sauvegardes ? » devient un engagement envers le client, et une mesure inventée par l'IA, c'est votre entreprise qui la déclare. Le questionnaire est aussi confidentiel : il peut décrire l'organisation du client et arriver sous accord de confidentialité, donc il se traite dans une offre d'équipe (Claude Team ou Enterprise, ChatGPT Business), jamais dans un compte personnel.</p>\n<p>La méthode tient en six étapes : réunir les documents sources, créer un projet, poser la consigne plus bas, faire pré-remplir avec des statuts, relire par domaine, réinjecter les réponses validées pour le questionnaire suivant. Votre client vous demandera peut-être aussi comment vous utilisez l'IA vous-même : le cadre est dans notre <a href=\"/blog/ai-act-pme-utilisatrice-ia\">guide du calendrier de l'AI Act pour les PME</a>, et nos autres repères sont réunis sur la page <a href=\"/conformite-ia\">conformité IA</a>.</p>\n\n<h2 id=\"definition\">Qu'est-ce qu'un questionnaire de sécurité fournisseur ?</h2>\n<p>Un questionnaire de sécurité fournisseur est la liste de questions qu'un client envoie à un prestataire avant de lui confier des données ou un accès, pour savoir quelles mesures de sécurité il a réellement en place : contrôle des accès, sauvegardes, chiffrement, gestion des incidents, sous-traitants. Il prend la forme d'un tableur maison, d'un portail d'achat ou d'un référentiel standard.</p>\n<table>\n<thead><tr><th>Référentiel</th><th>Éditeur</th><th>Ce que c'est</th><th>Accès</th></tr></thead>\n<tbody>\n<tr><td><a href=\"https://cloudsecurityalliance.org/artifacts/star-level-1-security-questionnaire-caiq-v4-1\" rel=\"noopener noreferrer\" target=\"_blank\">CAIQ v4.1</a></td><td>Cloud Security Alliance</td><td>« a set of Yes/No questions » sur les contrôles d'un service cloud, publié le 27 janvier 2026 ; la v4 de 2021 comptait <a href=\"https://cloudsecurityalliance.org/blog/2021/09/01/what-is-caiq\" rel=\"noopener noreferrer\" target=\"_blank\">261 questions</a></td><td>Téléchargeable sans compte</td></tr>\n<tr><td><a href=\"https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq\" rel=\"noopener noreferrer\" target=\"_blank\">AI-CAIQ</a></td><td>Cloud Security Alliance</td><td>Extension du CAIQ « designed specifically for AI systems », publiée le 16 octobre 2025</td><td>Page publique</td></tr>\n<tr><td><a href=\"https://sharedassessments.org/about-sig/\" rel=\"noopener noreferrer\" target=\"_blank\">SIG Lite et SIG Core</a></td><td>Shared Assessments</td><td>Questionnaire de risque fournisseur en 19 domaines ; l'édition 2026 référence ISO 42001 (IA), selon les <a href=\"https://sharedassessments.org/blog/2026-sig-workbook-updates/\" rel=\"noopener noreferrer\" target=\"_blank\">mises à jour du SIG 2026</a>. Édition 2023 : 126 questions en Lite, 855 en Core</td><td>« not free to download » (membres ou abonnement)</td></tr>\n<tr><td>Tableur maison</td><td>Le client</td><td>Questions reprises de ces référentiels ou de sa propre politique</td><td>Envoyé sous confidentialité</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"pourquoi\">Pourquoi vous en recevez de plus en plus</h2>\n<p>La directive NIS 2 (directive (UE) 2022/2555) demande aux entités qu'elle couvre de traiter, parmi leurs mesures de sécurité, « la sécurité de la chaîne d'approvisionnement, y compris les aspects liés à la sécurité concernant les relations » avec leurs fournisseurs directs, et de tenir compte des vulnérabilités propres à chacun et de la qualité de leurs pratiques de cybersécurité (article 21, paragraphes 2 d) et 3, <a href=\"https://www.springlex.eu/fr/packages/nis2/nis2-directive/article-21/\" rel=\"noopener noreferrer\" target=\"_blank\">texte reproduit par Springlex</a>). C'est ce qui pousse les grands clients à interroger leurs prestataires, même petits.</p>\n<p>Au 11 novembre 2026, la loi de transposition n'est pas promulguée en France. Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité a été adopté par le Sénat le 12 mars 2025 ; à l'Assemblée nationale, la discussion en séance publique est datée du 9 novembre 2026 et le dossier n'affiche pas d'adoption (<a href=\"https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N50731\" rel=\"noopener noreferrer\" target=\"_blank\">dossier législatif de l'Assemblée nationale</a>). L'ANSSI indique que NIS 2 s'appliquera quand « l'ensemble des textes de transposition (loi, décrets, arrêtés) auront été promulgués » (<a href=\"https://aide.monespacenis2.cyber.gouv.fr/fr/article/avancement-de-la-transposition-de-la-directive-nis-2-1b3j1da/\" rel=\"noopener noreferrer\" target=\"_blank\">MonEspaceNIS2</a>). Si un site vous annonce la loi publiée au Journal officiel, vérifiez sur le dossier de l'Assemblée avant de le croire. De toute façon, vos clients n'attendent pas la loi pour envoyer leurs questionnaires.</p>\n\n<h2 id=\"partage\">Ce que l'IA peut faire, et ce qui ne se délègue pas</h2>\n<table>\n<thead><tr><th>Tâche</th><th>Assistant IA</th><th>Personne nommée</th></tr></thead>\n<tbody>\n<tr><td>Retrouver la réponse déjà validée dans un ancien questionnaire</td><td>Oui</td><td>Vérifie qu'elle est encore vraie</td></tr>\n<tr><td>Reformuler une politique interne en réponse courte, traduire en anglais</td><td>Oui</td><td>Relit</td></tr>\n<tr><td>Classer les questions par domaine et par responsable</td><td>Oui</td><td>Répartit</td></tr>\n<tr><td>Signaler les questions sans source</td><td>Oui, c'est son rôle principal</td><td>Répond ou décide de répondre « non »</td></tr>\n<tr><td>Déclarer une certification, un audit, un test d'intrusion</td><td>Non</td><td>Répond, preuve à l'appui</td></tr>\n<tr><td>Délais de notification d'incident, durées de reprise, pénalités</td><td>Non</td><td>Direction, après lecture du contrat</td></tr>\n<tr><td>Répondre « oui » à une mesure en projet</td><td>Non</td><td>Répond « partiel » ou « prévu le… »</td></tr>\n<tr><td>Signer et envoyer</td><td>Non</td><td>Dirigeant ou responsable sécurité</td></tr>\n</tbody>\n</table>\n<p>Tensoria, qui vend un agent pour cette tâche, résume le risque ainsi : « Déclarer un chiffrement, une certification ou un test d'intrusion qui n'existe pas engage l'entreprise » (<a href=\"https://tensoria.fr/cas-usage/repondre-questionnaires-securite-ia\" rel=\"noopener noreferrer\" target=\"_blank\">page cas d'usage</a>). Je vais plus loin : même relue, une réponse sur une certification ou un test d'intrusion se vérifie contre le certificat ou le rapport lui-même, pas contre la mémoire de celui qui relit.</p>\n\n<h2 id=\"documents\">Avant de commencer : les documents sources</h2>\n<p>L'assistant ne vaut que ce que valent vos documents. Réunissez, dans un dossier daté, vos politiques écrites (sécurité, mots de passe, sauvegarde, télétravail), même courtes ; la liste de vos sous-traitants et outils en ligne, avec le pays d'hébergement quand vous le connaissez, et vos contrats de traitement des données ; le schéma de votre informatique (postes, serveurs, services en ligne, qui administre quoi) ; les preuves réelles, comme l'attestation de sauvegarde, un rapport de test ou la police d'assurance cyber si vous en avez une ; et les questionnaires déjà envoyés et validés, avec leur date.</p>\n<p>Si vous partez de rien, le <a href=\"https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique\" rel=\"noopener noreferrer\" target=\"_blank\">guide d'hygiène informatique de l'ANSSI</a> (42 mesures) et le <a href=\"https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles-nouvelle-edition-2024\" rel=\"noopener noreferrer\" target=\"_blank\">guide de la sécurité des données personnelles de la CNIL</a> (édition 2024, 25 fiches) servent de liste de contrôle. Cochez ce que vous faites vraiment : c'est ce document coché qui devient une source, pas le guide.</p>\n\n<h2 id=\"methode\">La méthode en six étapes</h2>\n<ol>\n<li>Créez un projet dans une offre d'équipe. Dans Claude, un projet est un espace de travail avec « leurs propres historiques de chat et bases de connaissances » ; sur Team et Enterprise, il se partage avec des droits « Peut afficher » ou « Peut modifier » (<a href=\"https://support.claude.com/fr/articles/9517075-qu-est-ce-que-les-projets\" rel=\"noopener noreferrer\" target=\"_blank\">centre d'aide de Claude</a>). ChatGPT propose des projets comparables.</li>\n<li>Déposez les documents sources de la section précédente, avec leur date dans le nom du fichier.</li>\n<li>Posez la consigne du projet, à copier et à adapter :</li>\n</ol>\n<pre><code>Tu prépares les réponses de [nom de l'entreprise] à un questionnaire de sécurité client.\nRègles :\n1. Réponds uniquement à partir des documents du projet. Pour chaque réponse, cite le document et la section.\n2. Si aucun document ne répond, écris « À CONFIRMER » et la question à poser en interne. N'invente jamais une mesure, une certification, un délai ou un chiffre.\n3. Donne un statut par question : Oui, Partiel, Non, Non applicable, À confirmer.\n4. « Partiel » si la mesure existe pour une partie du périmètre ; dis laquelle.\n5. Signale à part toute question qui engage un délai, une pénalité, une certification ou un audit : elle sera traitée par la direction.\n6. Réponse en 3 phrases au plus, dans la langue du questionnaire.\nRends un tableau : n° de question, statut, réponse proposée, source, remarque.</code></pre>\n<ol start=\"4\">\n<li>Faites pré-remplir par blocs de 30 à 50 questions plutôt que d'un coup, pour que la relecture reste possible. Si le questionnaire vit dans un portail d'achat, exportez ou copiez les questions par bloc et recollez les réponses validées à la main ; ne donnez pas à un agent l'accès au portail.</li>\n<li>Relisez par domaine : la personne qui administre l'informatique relit les accès et les sauvegardes, la direction relit tout ce qui engage. Chaque « Oui » doit avoir une source que le relecteur a ouverte, parce que l'erreur la plus probable n'est pas l'absence de source, c'est une source citée qui ne dit pas ce que la réponse affirme.</li>\n<li>Réinjectez les réponses validées dans le projet, datées, avec le nom du validateur. Une réponse plus ancienne que la dernière révision de la politique concernée se revérifie avant réemploi. Quand ces réponses s'accumulent, une <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a> les range une fois pour toutes et chaque questionnaire repart de là.</li>\n</ol>\n<p>Exemple : un éditeur de logiciel de 15 personnes reçoit un tableur de 120 questions d'un client bancaire. L'assistant en documente une partie à partir de la politique de sécurité et de deux questionnaires passés, et en marque une autre « à confirmer ». Le travail humain se concentre sur ces questions et sur celles qui engagent un délai ou une pénalité.</p>\n\n<h2 id=\"confidentialite\">La confidentialité du questionnaire de votre client</h2>\n<p>Le questionnaire décrit souvent l'organisation et les exigences du client, et arrive sous accord de confidentialité. Relisez cet accord avant de déposer le fichier dans un outil en ligne.</p>\n<ul>\n<li>Claude Team, Enterprise et l'API : « Par défaut, nous n'utiliserons pas vos entrées ou sorties de nos produits commerciaux » pour l'entraînement, écrit Anthropic, sauf les retours que l'utilisateur envoie ; les propriétaires peuvent désactiver « Évaluer les conversations » (<a href=\"https://privacy.claude.com/fr/articles/7996868-mes-donnees-sont-elles-utilisees-pour-l-entrainement-du-modele\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité</a>).</li>\n<li>ChatGPT Business, Enterprise et l'API : « We don't train our models on your organization's data by default » (<a href=\"https://openai.com/business-data/\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI, données des entreprises</a>).</li>\n<li>Comptes personnels (Claude Free, Pro, Max ; ChatGPT gratuit ou Plus) : à exclure pour ce travail. Leurs autres risques sont détaillés dans l'article <a href=\"/blog/risques-claude-pme\">Risques de Claude en PME</a>.</li>\n</ul>\n<p>Le questionnaire vous demandera sans doute à son tour si vous utilisez l'IA et avec quel fournisseur. Répondez avec la même méthode, à partir du contrat de l'offre que vous utilisez.</p>\n\n<p>Si le questionnaire arrive dans le portail de l'acheteur (SAP Ariba, Coupa, CyberVadis), la même méthode s'applique hors du portail ; ce qui change, export, import et pièces jointes, est détaillé dans <a href=\"/blog/questionnaire-securite-portail-achat\">notre article sur le questionnaire de sécurité dans un portail fournisseur</a>.</p>\n\n<h2 id=\"position\">Ce que je recommande</h2>\n<p>Un assistant d'équipe suffit tant que les questionnaires restent ponctuels et qu'une personne tient la bibliothèque de réponses. Je ne propose un logiciel dédié que lorsque plusieurs personnes répondent en même temps à plusieurs clients et qu'il faut suivre qui a validé quoi.</p>\n<p>Ne répondez jamais « oui » pour passer l'étape d'achat. Un « partiel » argumenté, avec la date à laquelle la mesure sera en place, se défend devant un client ; un « oui » faux se découvre à l'audit. Et si vous n'avez aucune politique écrite, ne commencez pas par l'outil : l'IA ne fera que reformuler du vide, et c'est ce vide que le client cherche.</p>\n<p>Pour savoir si ce travail vaut un outil chez vous, <a href=\"/audit-ia-pme\">l'audit gratuit de Waimia</a> dure 45 minutes : <a href=\"/contact?offer=audit-ia-pme&amp;intent=audit\">prendre rendez-vous</a>. Les éditeurs de logiciel trouveront d'autres usages dans l'article <a href=\"/blog/ia-editeur-saas\">IA pour éditeur SaaS</a>.</p>",
-      "html_en": "<h2 id=\"en-bref\">In short</h2>\n<p>A small business can answer a customer's security questionnaire with Claude or ChatGPT if the assistant answers only from the company's own documents, cites the source for each answer, marks \"to confirm\" when nothing supports it, and a named person validates every answer before sending. The real risk is contractual: an invented control becomes the company's commitment. The customer's questionnaire is itself confidential and belongs in a team plan, not a personal account.</p>\n<p>The French article explains the CAIQ (Cloud Security Alliance) and SIG (Shared Assessments) formats, why NIS 2 drives these questionnaires (French transposition not adopted as of 7 November 2026), a six-step method with a copyable project prompt, and what must never be delegated to AI.</p>\n<p>If the questionnaire arrives in the buyer's portal (SAP Ariba, Coupa, CyberVadis), the same method applies outside the portal; what changes, export, import and attachments, is covered in <a href=\"/blog/questionnaire-securite-portail-achat\">our article on security questionnaires in a supplier portal</a>.</p>"
+      "html_fr": "<h2 id=\"en-bref\">En bref : une base de réponses, l'IA, puis une signature</h2>\n<p>Répondez à un questionnaire de sécurité à partir d'une base de réponses déjà validées, pas d'une page blanche. L'IA retrouve la bonne réponse, la reformule et signale ce qui manque ; une personne vérifie et signe. N'écrivez jamais une mesure que vous n'avez pas : le client peut la contrôler.</p>\n<p>Un « oui » à « chiffrez-vous vos sauvegardes ? » devient un engagement envers votre client. Si l'IA l'a inventé, c'est quand même votre entreprise qui l'a déclaré. Toute la méthode sert à rendre cette erreur visible avant l'envoi.</p>\n<p>Deux cas ont leur partie, plus bas. Le questionnaire arrive <a href=\"#portail\">dans un portail fournisseur</a>, comme SAP Ariba ou Coupa. Ou il porte sur vos usages de l'IA, et s'appelle <a href=\"#ai-caiq\">AI-CAIQ</a>.</p>\n\n<h2 id=\"definition\">Un questionnaire de sécurité demande ce que vous faites vraiment</h2>\n<p>Un questionnaire de sécurité fournisseur est la liste de questions qu'un client envoie avant de confier des données ou un accès. Qui peut se connecter à quoi ? Où sont les sauvegardes, et les avez-vous déjà testées ? Que faites-vous le jour d'un incident ? Quels sous-traitants verront ses données ?</p>\n<p>Une <a href=\"/secteurs/esn\">ESN</a>, une entreprise de services du numérique, le reçoit souvent avec un appel d'offres. Un éditeur de logiciel le reçoit quand un grand compte veut signer. Vous le verrez sous cinq formes :</p>\n<table>\n<thead><tr><th>Ce que vous recevez</th><th>Qui l'a écrit</th><th>Ce qu'il contient</th></tr></thead>\n<tbody>\n<tr><td>Un tableur maison</td><td>Votre client</td><td>Ses propres questions, dans son ordre</td></tr>\n<tr><td><a href=\"https://cloudsecurityalliance.org/artifacts/star-level-1-security-questionnaire-caiq-v4-1\" rel=\"noopener noreferrer\" target=\"_blank\">CAIQ v4.1</a></td><td>Cloud Security Alliance (CSA), janvier 2026</td><td>Des questions oui ou non sur un service en ligne ; téléchargeable sans compte</td></tr>\n<tr><td>AI-CAIQ v1.1</td><td>La même association, juin 2026</td><td>320 questions sur les systèmes d'IA</td></tr>\n<tr><td><a href=\"https://sharedassessments.org/sig-excel/\" rel=\"noopener noreferrer\" target=\"_blank\">SIG</a></td><td>Shared Assessments</td><td>Le risque fournisseur en 21 domaines ; il s'utilise sous licence payante</td></tr>\n<tr><td>Un portail d'achat</td><td>SAP Ariba, Coupa, CyberVadis</td><td>L'un des précédents, à remplir en ligne</td></tr>\n</tbody>\n</table>\n<p>Vous allez en recevoir davantage. La loi qui transpose la directive européenne NIS 2 a été <a href=\"https://www.senat.fr/dossier-legislatif/pjl24-033.html\" rel=\"noopener noreferrer\" target=\"_blank\">promulguée le 23 décembre 2026</a>. En France, le nombre d'organisations soumises à ces règles de cybersécurité passe de 500 à près de 15 000, selon <a href=\"https://www.vie-publique.fr/loi/295752-loi-resilience-infrastructures-critiques-cybersecurite-23-decembre-2026\" rel=\"noopener noreferrer\" target=\"_blank\">Vie publique</a>. Son article 16 leur demande de rester protégées quand elles font appel à la sous-traitance, et de préciser à l'avance qui est responsable de quoi. Le sous-traitant, c'est vous. Un décret doit encore fixer les objectifs précis. Vos clients n'ont pas de raison de l'attendre.</p>\n\n<h2 id=\"base\">Préparez votre base de réponses avant d'ouvrir l'IA</h2>\n<p>L'assistant ne vaut que ce que valent vos documents. Rangez-les dans un même dossier, avec la date dans chaque nom de fichier :</p>\n<ul>\n<li>vos règles écrites, même courtes : mots de passe, sauvegardes, télétravail, départ d'un salarié ;</li>\n<li>la liste de vos sous-traitants et de vos outils en ligne, avec le pays d'hébergement ;</li>\n<li>un schéma de votre informatique : postes, serveurs, services en ligne, et qui administre quoi ;</li>\n<li>vos preuves : attestation de sauvegarde, rapport de test, police d'assurance ;</li>\n<li>les questionnaires déjà envoyés et validés.</li>\n</ul>\n<p>Chaque réponse validée devient ensuite une ligne : la question, la réponse, le document qui la prouve, la date et le nom de la personne qui l'a validée. Si le document a changé depuis, la réponse se relit avant de resservir. Quand les lignes s'accumulent, une <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a> retrouve la bonne et montre sa source.</p>\n<p>Vous partez de rien ? Le <a href=\"https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique\" rel=\"noopener noreferrer\" target=\"_blank\">guide d'hygiène informatique de l'ANSSI</a>, l'agence de l'État pour la cybersécurité, tient en 42 mesures. La <a href=\"https://www.cnil.fr/fr/guide-de-la-securite-des-donnees-personnelles-nouvelle-edition-2024\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL a le sien</a> pour les données personnelles. Cochez seulement ce que vous faites déjà : la liste cochée devient votre source.</p>\n\n<h2 id=\"partage\">Ce que l'IA peut écrire, et ce qu'une personne vérifie</h2>\n<table>\n<thead><tr><th>Tâche</th><th>L'IA</th><th>Une personne</th></tr></thead>\n<tbody>\n<tr><td>Retrouver une réponse dans un ancien questionnaire</td><td>Oui</td><td>Vérifie qu'elle est encore vraie</td></tr>\n<tr><td>Reformuler une règle interne, traduire en anglais</td><td>Oui</td><td>Relit</td></tr>\n<tr><td>Trier les questions par domaine</td><td>Oui</td><td>Les répartit</td></tr>\n<tr><td>Signaler une question sans source</td><td>Oui, c'est son premier rôle</td><td>Répond, ou décide de répondre « non »</td></tr>\n<tr><td>Déclarer une certification, un audit, un test d'intrusion</td><td>Non</td><td>Répond, le certificat ou le rapport sous les yeux</td></tr>\n<tr><td>S'engager sur un délai ou une pénalité</td><td>Non</td><td>La direction, contrat en main</td></tr>\n<tr><td>Répondre sur une mesure encore en projet</td><td>Non</td><td>Écrit « partiel » ou « non », avec la date prévue</td></tr>\n</tbody>\n</table>\n<p>L'erreur que je crains le plus n'est pas la réponse sans source : celle-là se voit. C'est la source citée qui ne dit pas ce que la réponse affirme. À chaque « oui », la personne qui relit ouvre donc le document.</p>\n\n<h2 id=\"methode\">La consigne à copier, et les cinq étapes autour</h2>\n<ol>\n<li><strong>Relisez l'accord de confidentialité.</strong> Le questionnaire décrit parfois l'organisation de votre client, et l'accord peut interdire de le déposer dans un outil en ligne.</li>\n<li><strong>Ouvrez un projet dans une offre d'équipe</strong>, comme Claude Team ou ChatGPT Business, et déposez-y votre base. <a href=\"https://privacy.claude.com/fr/articles/7996868-mes-donnees-sont-elles-utilisees-pour-l-entrainement-du-modele\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> et <a href=\"https://openai.com/business-data/\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI</a> écrivent ne pas entraîner leurs modèles sur ces données par défaut. Un compte personnel n'a pas sa place ici : <a href=\"/blog/risques-claude-pme\">les risques de Claude en PME</a> disent pourquoi.</li>\n<li><strong>Collez la consigne</strong>, puis faites remplir par blocs de 30 à 50 questions, pour que la relecture reste possible.</li>\n<li><strong>Relisez par domaine.</strong> La personne qui gère l'informatique relit les accès et les sauvegardes. La direction relit tout ce qui engage.</li>\n<li><strong>Remettez les réponses validées dans la base</strong>, avec la date et le nom du relecteur. Le questionnaire suivant repart de là.</li>\n</ol>\n<pre><code>Tu prépares les réponses de [nom de l'entreprise] à un questionnaire de sécurité client.\nRègles :\n1. Réponds uniquement à partir des documents du projet. Pour chaque réponse, cite le document et la section.\n2. Si aucun document ne répond, écris « À CONFIRMER » et la question à poser en interne. N'invente jamais une mesure, une certification, un délai ou un chiffre.\n3. Donne un statut par question : Oui, Partiel, Non, Non applicable, À confirmer.\n4. « Partiel » si la mesure existe pour une partie du périmètre ; dis laquelle.\n5. Signale à part toute question qui engage un délai, une pénalité, une certification ou un audit : la direction la traitera.\n6. Réponse en 3 phrases au plus, dans la langue du questionnaire.\nRends un tableau : n° de question, statut, réponse proposée, source, remarque.</code></pre>\n<p>Prenons un exemple : un éditeur de 15 personnes reçoit un tableur de 120 questions d'un client bancaire. L'IA remplit les lignes que la politique de sécurité et deux anciens questionnaires couvrent, et marque les autres « à confirmer ». L'équipe passe son temps sur ces lignes-là, et sur celles qui engagent un délai ou une pénalité.</p>\n\n<h2 id=\"portail\">Questionnaire dans un portail fournisseur : préparez hors du portail</h2>\n<p>Un portail est un mauvais endroit pour rédiger. Sortez les questions dans un tableur, faites préparer et valider les réponses, puis recollez-les en une fois. Le compte est souvent au nom d'une seule personne, alors que les réponses viennent de plusieurs.</p>\n<table>\n<thead><tr><th>Portail</th><th>Sortir, puis recoller</th><th>À savoir avant</th></tr></thead>\n<tbody>\n<tr><td><a href=\"https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">SAP Ariba</a></td><td>« Download Content », puis « Excel Import »</td><td>L'import remplace ce qui était déjà enregistré. D'autres questions peuvent apparaître après un premier import : exportez une seconde fois</td></tr>\n<tr><td><a href=\"https://docs.coupa.com/en/supplier-documentation/coupa-for-suppliers/the-coupa-supplier-portal-or-csp/features-and-processes-in-the-coupa-supplier-portal/sourcing/participate-in-a-sourcing-event\" rel=\"noopener noreferrer\" target=\"_blank\">Coupa</a></td><td>« Export to Excel », puis « Import from Excel »</td><td>Les questionnaires sont dans le deuxième onglet. Gardez exactement le nom du fichier. Les fichiers .zip sont refusés</td></tr>\n<tr><td><a href=\"https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like\" rel=\"noopener noreferrer\" target=\"_blank\">CyberVadis</a></td><td>Tout se remplit en ligne, avec enregistrement automatique</td><td>Une preuve par réponse, 20 jours pour envoyer, puis trois à six semaines de vérification par des analystes</td></tr>\n</tbody>\n</table>\n<p>Les pièces jointes se déposent à la main. Et la consigne gagne trois phrases :</p>\n<blockquote><p>Ne change ni l'ordre des lignes, ni les identifiants, ni le libellé des questions. Quand des valeurs sont imposées, choisis l'une d'elles, écrite exactement comme dans la liste. Quand un document est demandé, écris son nom dans la colonne « pièce jointe à déposer ».</p></blockquote>\n<p>Chaque acheteur règle son portail à sa façon : les instructions de votre client passent avant les miennes. Et ne confiez pas le portail à un agent IA. Il utiliserait vos identifiants sur l'application de votre client, et c'est votre entreprise qui déclare. J'explique où poser la limite dans <a href=\"/blog/acces-agent-ia-identifiants-pme\">donner accès à un agent IA</a>.</p>\n\n<h2 id=\"ai-caiq\">AI-CAIQ : 320 questions sur l'IA, et votre part en six points</h2>\n<p>L'AI-CAIQ est le questionnaire de la Cloud Security Alliance consacré aux systèmes d'intelligence artificielle. Sa <a href=\"https://cloudsecurityalliance.org/artifacts/ai-consensus-assessments-initiative-questionnaire-ai-caiq-v1-1\" rel=\"noopener noreferrer\" target=\"_blank\">version 1.1</a>, du 23 juin 2026, compte <a href=\"https://cloudsecurityalliance.org/blog/2026/07/14/ai-controls-matrix-v1-1-strengthening-the-foundation-for-trustworthy-ai\" rel=\"noopener noreferrer\" target=\"_blank\">320 questions</a>. L'association distingue cinq rôles, du fournisseur de modèle au client de l'IA. Si vous utilisez Claude ou ChatGPT pour travailler, vous êtes le client de l'IA. Ne répondez pas comme si vous aviez conçu le modèle.</p>\n<p>Votre part tient en six points :</p>\n<ul>\n<li>les outils d'IA qui touchent les données de votre client, et l'offre exacte de chacun ;</li>\n<li>les données que vous vous interdisez d'y mettre, et la règle écrite qui le dit ;</li>\n<li>la personne qui relit avant que le travail parte chez lui ;</li>\n<li>les comptes : qui y accède, et ce qui se passe au départ d'un salarié ;</li>\n<li>la façon dont vous le prévenez d'un incident ;</li>\n<li>la formation de ceux qui utilisent ces outils, et sa trace.</li>\n</ul>\n<p>Pour le reste, écrivez « non applicable à notre rôle » avec la raison, ou « assuré par le fournisseur » avec le lien vers sa preuve. Le registre public de la CSA montre un <a href=\"https://cloudsecurityalliance.org/star/registry/anthropic\" rel=\"noopener noreferrer\" target=\"_blank\">certificat ISO/IEC 42001</a>, la norme de gestion de l'IA, pour Anthropic, et un <a href=\"https://cloudsecurityalliance.org/star/registry/openai/\" rel=\"noopener noreferrer\" target=\"_blank\">CAIQ</a> pour OpenAI. Ces preuves restent les leurs. « Notre fournisseur est certifié » est vrai, « nous sommes certifiés » ne l'est pas.</p>\n<p>Si votre logiciel embarque un modèle, la plupart des questions vous concernent, et votre client a raison de les poser. La page <a href=\"/secteurs/startup-logiciel\">intégrer l'IA dans son logiciel en ligne</a> part de ce cas.</p>\n\n<h2 id=\"signature\">Qui signe ? Une personne nommée, après relecture</h2>\n<p>Le dirigeant ou le responsable de la sécurité signe, une fois chaque domaine relu par la personne qui le connaît. Selon votre contrat, chaque « oui » peut vous engager.</p>\n<p>Ne répondez jamais « oui » pour passer l'étape d'achat. Un « partiel » daté se discute avec l'acheteur. Un « oui » faux se découvre le jour de l'audit, ou le jour de l'incident.</p>\n<p>Si vous n'avez aucune règle écrite, ne commencez pas par l'IA : elle reformulerait du vide, et c'est ce vide que votre client cherche. Écrivez d'abord deux ou trois pages vraies sur ce que vous faites déjà. Les autres documents attendus, du registre à la charte, sont décrits dans la page <a href=\"/conformite-ia\">conformité IA</a>.</p>\n<p>Un assistant d'équipe suffit tant que les questionnaires restent rares. Quand plusieurs personnes répondent à plusieurs clients en même temps, un outil fait pour cela se discute. L'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert à trancher : 45 minutes en visio, puis une cartographie écrite sous trois jours ouvrés.</p>",
+      "html_en": "<h2 id=\"en-bref\">In short</h2>\n<p>A small business can answer a customer's security questionnaire with Claude or ChatGPT if the assistant answers only from the company's own documents, cites the source for each answer, marks \"to confirm\" when nothing supports it, and a named person validates every answer before sending. The real risk is contractual: an invented control becomes the company's commitment. The customer's questionnaire is itself confidential and belongs in a team plan, not a personal account.</p>\n<p>The French article explains the CAIQ (Cloud Security Alliance) and SIG (Shared Assessments) formats, why NIS 2 drives these questionnaires (French transposition not adopted as of 7 November 2026), a six-step method with a copyable project prompt, and what must never be delegated to AI.</p>\n<p>If the questionnaire arrives in the buyer's portal (SAP Ariba, Coupa, CyberVadis), the same method applies outside the portal; what changes, export, import and attachments, is covered in our article on security questionnaires in a supplier portal.</p>"
     }
   ],
   "heroIllustration": {

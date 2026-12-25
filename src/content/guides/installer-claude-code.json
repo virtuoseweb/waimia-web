@@ -8,7 +8,7 @@
   "description_en": "Install Claude Code with one line on macOS, Windows or Linux: requirements, sign-in, first session, checking, updating and uninstalling.",
   "slug": "installer-claude-code",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-25",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "tags": [
@@ -47,6 +47,16 @@
     {
       "name": "Anthropic, Claude Code, Overview, lu le 6 décembre 2026",
       "url": "https://code.claude.com/docs/en/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, CLI reference, lu le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/cli-reference",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Commands, lu le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/commands",
       "type": "enterprise"
     }
   ],
@@ -113,7 +123,7 @@
       "kicker_en": "§ Guide · Claude Code",
       "h1_fr": "Comment installer Claude Code : <i class=\"acc\">macOS, Windows, Linux</i>",
       "h1_en": "How to install Claude Code: <i class=\"acc\">macOS, Windows, Linux</i>",
-      "lede_fr": "Pour installer Claude Code, l'assistant d'intelligence artificielle d'Anthropic, ouvrez un terminal et collez la ligne du programme d'installation natif, la méthode recommandée sur macOS, Windows et Linux. Tapez ensuite claude, connectez-vous dans le navigateur avec votre compte, puis vérifiez avec claude --version.",
+      "lede_fr": "Claude Code est l'assistant d'intelligence artificielle d'Anthropic pour écrire du code depuis votre terminal. Une fois installé, tapez claude, connectez-vous dans le navigateur avec votre compte, puis vérifiez avec claude --version.",
       "lede_en": "To install Claude Code, Anthropic's artificial intelligence assistant, open a terminal and paste the line for the native installer, the recommended method on macOS, Windows and Linux. Then type claude, sign in with your account in the browser, and check with claude --version.",
       "badges": [
         {
@@ -149,7 +159,7 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_fr": "Ingénieur en systèmes IA",
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 décembre 2026",
@@ -162,13 +172,13 @@
       "question_en": "How do you install Claude Code?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Au 6 décembre 2026, Anthropic recommande le programme d'installation natif : une ligne à coller dans le terminal, qui se met ensuite à jour tout seul. Il faut un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Console : l'offre gratuite de claude.ai ne donne pas accès à Claude Code.",
+      "answer_fr": "Avec le programme d'installation d'Anthropic : une ligne à coller dans le terminal, sur Mac, Windows ou Linux, et il se met ensuite à jour tout seul. Il faut un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Console, facturé à l'usage : l'offre gratuite de claude.ai ne donne pas accès à Claude Code.",
       "answer_en": "As of 6 December 2026, Anthropic recommends the native installer: one line to paste into the terminal, which then keeps itself up to date. You need a Pro, Max, Ultra, Team or Enterprise subscription, or a Console account: the free claude.ai plan does not include Claude Code."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Ce qu'il faut avoir avant de commencer</h2><p>Claude Code est l'assistant de programmation de <a href=\"/ressources/guides/claude-ia\">Claude d'Anthropic</a> qui travaille dans vos fichiers : il lit un dossier, modifie des fichiers et lance des commandes.</p><p>Côté machine, la <a href=\"https://code.claude.com/docs/en/setup\" rel=\"noopener noreferrer\" target=\"_blank\">page d'installation d'Anthropic</a> demande :</p><ul><li>macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10 ou Alpine Linux 3.19, ou plus récent ;</li><li>4 Go de mémoire vive et un processeur x64 ou ARM64 ;</li><li>une connexion internet, depuis un pays pris en charge par Anthropic ;</li><li>un shell : Bash, Zsh, PowerShell ou CMD.</li></ul><p>Côté compte : un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Claude Console. L'offre gratuite de claude.ai n'en fait pas partie. Les abonnements sont comparés dans notre <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des fonctionnalités de Claude pour une PME</a>.</p><p>Node.js ne figure pas dans les prérequis, et Git y est facultatif. Node.js 22 ou plus n'est exigé que par l'installation avec npm : inutile de l'installer d'abord. Sur un poste de PME, je recommande le programme natif : il se met à jour seul et n'exige rien d'installé avant.</p>",
+      "html_fr": "<h2>Ce qu'il faut avoir avant de commencer</h2><p>Claude Code est l'assistant de programmation de <a href=\"/ressources/guides/claude-ia\">Claude d'Anthropic</a> qui travaille dans vos fichiers : il lit un dossier, modifie des fichiers et lance des commandes.</p><p>Côté machine, la <a href=\"https://code.claude.com/docs/en/setup\" rel=\"noopener noreferrer\" target=\"_blank\">page d'installation d'Anthropic</a> demande :</p><ul><li>macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10 ou Alpine Linux 3.19, ou plus récent ;</li><li>4 Go de mémoire vive et un processeur x64 ou ARM64 ;</li><li>une connexion internet, depuis un pays pris en charge par Anthropic ;</li><li>un shell : Bash, Zsh, PowerShell ou CMD.</li></ul><p>Côté compte : un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Claude Console. L'offre gratuite de claude.ai n'en fait pas partie. Les abonnements sont comparés dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des fonctionnalités de Claude pour une PME</a>.</p><p>Node.js ne figure pas dans les prérequis, et Git y est facultatif. Node.js 22 ou plus n'est exigé que par l'installation avec npm : inutile de l'installer d'abord. Sur un poste de PME, je recommande le programme natif : il se met à jour seul et n'exige rien d'installé avant.</p>",
       "html_en": "<h2>What you need before you start</h2><p>Claude Code is the coding assistant of <a href=\"/ressources/guides/claude-ia\">Anthropic's Claude</a> that works in your files: it reads a folder, edits files and runs commands.</p><p>On the machine side, <a href=\"https://code.claude.com/docs/en/setup\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's setup page</a> asks for:</p><ul><li>macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10 or Alpine Linux 3.19, or later;</li><li>4 GB of RAM and an x64 or ARM64 processor;</li><li>an internet connection, from a country Anthropic supports;</li><li>a shell: Bash, Zsh, PowerShell or CMD.</li></ul><p>On the account side: a Pro, Max, Ultra, Team or Enterprise subscription, or a Claude Console account. The free claude.ai plan is not included. Subscriptions are compared in our <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide to Claude features for an SMB</a>.</p><p>Node.js is not in the requirements, and Git is optional there. Node.js 22 or later is only required for installing with npm: no need to install it first. On an SMB machine, I recommend the native installer: it updates itself and needs nothing installed beforehand.</p>"
     },
     {
@@ -255,7 +265,7 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Vérifier que l'installation a fonctionné</h2><p>Ouvrez une nouvelle fenêtre de terminal, puis lancez :</p><pre><code>claude --version</code></pre><p>Une installation qui marche affiche un numéro de version suivi de « (Claude Code) ». Pour un contrôle plus fin, <code>claude doctor</code> affiche en lecture seule l'état de l'installation et des réglages, avec les avertissements et leurs correctifs :</p><pre><code>claude doctor</code></pre><h2>Se connecter et lancer une première session</h2><p>Placez-vous dans le dossier à travailler et lancez Claude Code, en remplaçant le chemin par le vôtre :</p><pre><code>cd /path/to/your/project\nclaude</code></pre><p>Au premier lancement, un navigateur s'ouvre pour vous connecter. Sinon, la touche c copie l'adresse de connexion à coller dans le navigateur. Si la page affiche un code, collez-le en entier, dièse du milieu compris, à l'invite « Paste code here if prompted ». Le terminal affiche alors « Login successful ». Pour changer de compte, tapez <code>/login</code>.</p><p>Posez ensuite une question sur le dossier, par exemple « what does this project do? », l'exemple de la documentation. Claude Code lit seul les fichiers dont il a besoin. <code>/help</code> liste les commandes. Pour une première session, prenez un dossier de test : Claude Code demande d'ordinaire avant de modifier un fichier, mais autant apprendre sans enjeu. Le terminal vous rebute ? Anthropic propose aussi une application de bureau, pour macOS et Windows.</p>",
+      "html_fr": "<h2>Vérifier que l'installation a fonctionné</h2><p>Ouvrez une nouvelle fenêtre de terminal, puis lancez :</p><pre><code>claude --version</code></pre><p>Une installation qui marche affiche un numéro de version suivi de « (Claude Code) ». Pour un contrôle plus fin, <code>claude doctor</code> affiche en lecture seule l'état de l'installation et des réglages, avec les avertissements et leurs correctifs :</p><pre><code>claude doctor</code></pre><h2>Se connecter et lancer une première session</h2><p>Placez-vous dans le dossier à travailler et lancez Claude Code, en remplaçant le chemin par le vôtre :</p><pre><code>cd /path/to/your/project\nclaude</code></pre><p>Au premier lancement, un navigateur s'ouvre pour vous connecter. Sinon, la touche c copie l'adresse de connexion à coller dans le navigateur. Si la page affiche un code, collez-le en entier, dièse du milieu compris, à l'invite « Paste code here if prompted ». Le terminal affiche alors « Login successful ». Pour changer de compte, tapez <code>/login</code>.</p><p>Posez ensuite une question sur le dossier, par exemple « what does this project do? », l'exemple de la documentation. Claude Code lit seul les fichiers dont il a besoin. <code>/help</code> liste les commandes. Pour une première session, prenez un dossier de test : Claude Code demande d'ordinaire avant de modifier un fichier, mais autant apprendre sans enjeu. Le terminal vous rebute ? Anthropic propose aussi une application de bureau, pour macOS et Windows.</p><h2>Claude CLI : les commandes pour commencer</h2><p>« Claude CLI » désigne Claude Code dans le terminal, CLI voulant dire interface en ligne de commande. Douze commandes suffisent au début. Les quatre premières se tapent dans le terminal ; celles qui commencent par une barre oblique, dans une session ouverte.</p><table><thead><tr><th>Commande</th><th>Ce qu'elle fait</th></tr></thead><tbody><tr><td><code>claude</code></td><td>Ouvre une session dans le dossier où vous êtes</td></tr><tr><td><code>claude \"explique ce projet\"</code></td><td>Ouvre une session avec une première demande</td></tr><tr><td><code>claude -c</code></td><td>Reprend la dernière conversation de ce dossier</td></tr><tr><td><code>claude -p \"résume ce fichier\"</code></td><td>Répond une fois et sort : utile dans un script</td></tr><tr><td><code>/help</code></td><td>Liste les commandes</td></tr><tr><td><code>/init</code></td><td>Écrit un fichier CLAUDE.md, où vous notez les règles du projet</td></tr><tr><td><code>/plan</code></td><td>Demande un plan avant toute modification</td></tr><tr><td><code>/clear</code></td><td>Repart d'une conversation vide</td></tr><tr><td><code>/compact</code></td><td>Résume la conversation pour libérer de la place</td></tr><tr><td><code>/rewind</code></td><td>Revient en arrière, dans la conversation ou dans les fichiers</td></tr><tr><td><code>/usage</code></td><td>Montre ce que vous avez consommé</td></tr><tr><td><code>/exit</code></td><td>Quitte la session</td></tr></tbody></table><p>La liste complète, avec les options, est dans la <a href=\"https://code.claude.com/docs/en/cli-reference\" rel=\"noopener noreferrer\" target=\"_blank\">référence d'Anthropic</a>.</p>",
       "html_en": "<h2>Checking that the installation worked</h2><p>Open a new terminal window, then run:</p><pre><code>claude --version</code></pre><p>A working installation prints a version number followed by \"(Claude Code)\". For a finer check, <code>claude doctor</code> prints, read-only, the state of the installation and settings, with warnings and their fixes:</p><pre><code>claude doctor</code></pre><h2>Signing in and starting a first session</h2><p>Go to the folder you want to work on and start Claude Code, replacing the path with your own:</p><pre><code>cd /path/to/your/project\nclaude</code></pre><p>On first launch, a browser opens for you to sign in. Otherwise, the c key copies the sign-in address to paste into your browser. If the page shows a code, paste it in full, including the hash in the middle, at the \"Paste code here if prompted\" prompt. The terminal then prints \"Login successful\". To switch accounts, type <code>/login</code>.</p><p>Then ask a question about the folder, for example \"what does this project do?\", the documentation's own example. Claude Code reads the files it needs by itself. <code>/help</code> lists the commands. For a first session, pick a test folder: Claude Code usually asks before changing a file, but you might as well learn with nothing at stake. Not keen on the terminal? Anthropic also offers a desktop app, for macOS and Windows.</p>"
     },
     {
@@ -338,7 +348,7 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Après l'installation : équipes, extensions, formation</h2><p>Un poste installé n'est pas un déploiement. Dès que plusieurs personnes s'y mettent, droits, permissions et politique d'usage comptent : voir <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Pour l'étendre avec du code, voyez les <a href=\"/ressources/guides/claude-code-mods\">mods Claude Code</a>. Entre Claude Code et un éditeur assisté, le <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">comparatif Claude Code et Cursor</a> tranche. Pour que vos équipes l'utilisent sans tâtonner, y compris sans formation de développeur, notre <a href=\"/formations/claude-code\">formation Claude Code</a> part de leurs propres tâches.</p>",
+      "html_fr": "<h2>Après l'installation : équipes, extensions, formation</h2><p>Un poste installé n'est pas un déploiement. Dès que plusieurs personnes s'y mettent, droits, permissions et politique d'usage comptent : voir <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Vous hésitez encore entre plusieurs outils ? Le <a href=\"/ressources/comparatifs/claude-code-vs-codex-vs-vibe\">comparatif Claude Code, Codex et Vibe</a> tranche. Pour que vos équipes l'utilisent sans tâtonner, y compris sans formation de développeur, la <a href=\"/formations/claude-code\">formation Claude Code</a> part de leurs propres tâches.</p>",
       "html_en": "<h2>After the install: teams, extensions, training</h2><p>One installed machine is not a rollout. Once several people use it, rights, permissions and the usage policy matter: see <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code for business</a>. To extend it with code, see the <a href=\"/ressources/guides/claude-code-mods\">Claude Code mods</a>. Between Claude Code and an AI-assisted editor, the <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">Claude Code vs Cursor comparison</a> settles it. For your teams to use it without fumbling, including without developer training, our <a href=\"/formations/claude-code\">Claude Code training</a> starts from their own tasks.</p>"
     },
     {
@@ -359,11 +369,11 @@
         {
           "kicker_fr": "Comparatif",
           "kicker_en": "Comparison",
-          "title_fr": "Terminal ou éditeur assisté",
+          "title_fr": "Claude Code, Codex ou Vibe",
           "title_en": "Terminal or AI editor",
-          "lead_fr": "Un agent dans le terminal ou un éditeur assisté.",
+          "lead_fr": "Trois agents de code comparés avant d'équiper une équipe.",
           "lead_en": "A terminal agent or an AI-assisted editor.",
-          "href": "/ressources/comparatifs/claude-code-vs-cursor"
+          "href": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe"
         },
         {
           "kicker_fr": "Service",
@@ -428,7 +438,7 @@
       "kicker_en": "§ Claude Code",
       "h2_fr": "Installer Claude Code sur dix postes, avec les bons réglages.",
       "h2_en": "Install Claude Code on ten machines, with the right settings.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. On regarde qui doit utiliser Claude Code chez vous et avec quels réglages, et vous repartez avec un plan de déploiement.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit. Nous regardons qui doit utiliser Claude Code chez vous et avec quels réglages. Vous recevez sous trois jours ouvrés un ou deux chantiers classés.",
       "subtitle_en": "The 45-minute audit is free. We look at who should use Claude Code in your company and with which settings, and you leave with a rollout plan.",
       "buttons": [
         {

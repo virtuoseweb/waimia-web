@@ -19,9 +19,9 @@ export const aLaUne = {
       label_en: 'Services and training',
       links: [
         {
-          label_fr: 'Automatisation des processus',
-          label_en: 'Process automation',
-          href: '/services/automatisations',
+          label_fr: "Agence d'automatisation IA",
+          label_en: 'AI automation agency',
+          href: '/services/systemes-operationnels-ia',
           desc_fr: 'Supprimer la ressaisie entre vos outils.',
           desc_en: 'Remove re-keying between your tools.',
         },
@@ -73,7 +73,7 @@ export const aLaUne = {
         {
           label_fr: 'IA et automatisation pour la finance et la comptabilité',
           label_en: 'AI and automation for finance and accounting',
-          href: '/cas-usages/finance-comptabilite',
+          href: '/secteurs/comptabilite',
         },
       ],
     },

@@ -28,7 +28,7 @@ export type BiText = Record<Lang, string>;
 export const SILOS = {
   automatisation: {
     label: { fr: 'Automatisation', en: 'Automation' },
-    pillar: '/services/automatisations',
+    pillar: '/services/systemes-operationnels-ia',
     guide: '/ressources/guides/taches-a-automatiser-pme',
     leadMagnet: 'grille-taches-a-automatiser',
     question: { fr: 'Quelles tâches automatiser en premier chez vous ?', en: 'Which tasks should you automate first?' },
@@ -69,7 +69,7 @@ export const SILOS = {
   },
   commercial: {
     label: { fr: 'Prospection et CRM', en: 'Prospecting and CRM' },
-    pillar: '/services/systeme-commercial',
+    pillar: '/services/prospection-automatisee',
     guide: '/ressources/guides/devis-automatise',
     leadMagnet: 'checklist-systeme-commercial-automatise',
     question: { fr: 'Combien de relances et de devis vous échappent chaque mois ?', en: 'How many follow-ups and quotes slip through each month?' },
@@ -77,7 +77,7 @@ export const SILOS = {
   },
   acquisition: {
     label: { fr: 'Acquisition et visibilité', en: 'Acquisition and visibility' },
-    pillar: '/services/systeme-acquisition',
+    pillar: '/services/ia-marketing',
     guide: '/ressources/guides/audit-geo-pme',
     leadMagnet: 'grille-audit-visibilite-ia-geo',
     question: { fr: 'Google et les assistants IA vous citent-ils quand on cherche votre métier ?', en: 'Do Google and AI assistants cite you when people search for what you do?' },

@@ -35,7 +35,7 @@ globalThis.fetch = async (url, init = {}) => {
 beforeEach(() => { appels = []; panne = false; statut = 'active'; });
 const chez = (adresse) => appels.filter((a) => a.chemin === '/emails' && a.corps.to[0] === adresse).map((a) => a.corps);
 
-const { papier } = await import('../../packages/papier/hors-build.mjs');
+const { papier, contenus } = await import('../../packages/papier/hors-build.mjs');
 const { branche } = await import('../../packages/papier/formulaires.mjs');
 const { LEAD_MAGNETS } = await import(src('data/conversion.ts'));
 const routes = Object.fromEntries(await Promise.all(['contact', 'lead-magnet', 'newsletter'].map(async (n) => [`/api/${n}`, (await import(src(`pages/api/${n}.ts`))).ALL])));
@@ -275,6 +275,21 @@ test('demande tenue pour suspecte : l’équipe la reçoit, et la page ne promet
     await attend(() => /bien arrivée/.test(document.querySelector(dit).textContent), `${slug} : la phrase`);
     assert.doesNotMatch(document.querySelector(dit).textContent, /pièce jointe|Redirection/);
     assert.deepEqual([chez(VISITEUR).length, appels.filter((a) => /^\[Suspect\]/.test(a.corps?.subject)).length], [0, 1], slug);
+  }
+});
+
+test('estimateur : trois réponses changent un prix, sans une heure affichée ; le MVP SaaS, à prix fixe, ne s’y choisit pas', async () => {
+  const pages = contenus('services').filter(({ data }) => data.sections?.some((s) => s.type === 'project-estimator'));
+  assert.ok(pages.length, 'aucune page ne porte l’estimateur');
+  for (const { id } of pages) {
+    const { window, document, erreurs } = await ouvre('services', id), z = document.querySelector('[data-estime]'), dit = () => z.querySelector('.es-r').textContent.replace(/\s/g, ' ');
+    assert.equal(z.querySelectorAll('dd').length, 1, id);
+    assert.match(dit(), /^Fourchette par défaut.*2 772 € à 5 940 € HT$/, id);
+    const choix = [...z.querySelectorAll('label')]; assert.ok(!choix.some((l) => /MVP/.test(l.textContent)), id);
+    for (const debut of ['Back-office', '3 ou plus', 'Plus de 50']) { const i = choix.find((l) => l.textContent.startsWith(debut)).querySelector('input'); i.checked = true; i.dispatchEvent(new window.Event('change', { bubbles: true })); }
+    assert.match(dit(), /^Votre estimation.*9 108 € à 19 800 € HT$/, id);
+    assert.doesNotMatch(z.textContent + z.dataset.estime, /\d\s*h\b|Temps de projet/, id);
+    assert.deepEqual(erreurs, [], id);
   }
 });
 

@@ -30,7 +30,7 @@ const ROUTES = [
   "/services/base-de-connaissance-ia",
   "/ressources/comparatifs/n8n-vs-make",
   "/ressources/guides/claude-cowork",
-  "/blog/forward-deployed-engineer",
+  "/blog/creer-agent-ia-claude",
   "/formations",
   "/formations/automatisation",
   "/formations/n8n",
@@ -50,17 +50,17 @@ const ROUTES = [
   // Cas d'usage par fonction + études de cas du marché + page ville Paris (2026-10-05).
   "/cas-usages",
   "/cas-usages/support-sav",
-  "/cas-usages/finance-comptabilite",
+  "/secteurs/comptabilite",
   "/cas-usages/rh",
   "/implantations/paris",
   // Réalisations IA (2026-10-05) : nouveaux cas clients et projets internes.
   "/cas-clients/brow-x-professionnel",
   "/cas-clients/inbound-value",
   "/cas-clients/waimia-os",
-  "/cas-clients/virtuoseos",
-  "/cas-clients/prototypes-internes",
+  "/cas-clients/createca",
+  "/cas-clients/balzeo",
   // Articles de fond (2026-10-05) : quatre guides et un comparatif.
-  "/ressources/guides/roi-automatisation",
+  "/ressources/guides/cout-projet-ia-pme",
   "/ressources/guides/taches-a-automatiser-pme",
   "/ressources/guides/mcp-claude",
   // ai-act-pme-calendrier fusionné dans cet article (301, P3, 7 décembre 2026).

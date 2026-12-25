@@ -31,7 +31,7 @@ avons lu une page ne compte pas pour lui.
 ## 2. Le rédacteur : Simon Beros, pas « la marque »
 
 Le lecteur doit pouvoir se mettre dans la peau de celui qui écrit. Les contenus éditoriaux
-sont signés Simon Beros, fondateur de Waimia, qui conçoit et déploie lui-même les
+sont signés Simon Beros, ingénieur en systèmes IA, qui conçoit et déploie lui-même les
 automatisations, agents et intégrations Claude chez des PME, depuis Bordeaux.
 
 - **« Je » pour l'avis et le métier** : « je déconseille de commencer par un agent »,

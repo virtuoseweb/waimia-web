@@ -294,19 +294,13 @@ const AGENTS_IA: MegaMenuSection = {
 const AUTOMATISATION: MegaMenuSection = {
   parent: 'automatisation',
   label: { fr: 'Automatisation', en: 'Automation' },
-  parentHref: '/services/automatisations',
+  parentHref: '/services/systemes-operationnels-ia',
   matchPrefixes: [
-    '/services/systemes-operationnels-ia',
     '/services/automatisation-n8n',
     '/services/automatisation-make',
-    '/services/implementation-ia-pme',
     '/services/ia-marketing',
-    '/services/systeme-commercial',
     '/services/prospection-automatisee',
     '/services/prospection-linkedin',
-    '/services/social-selling-ia',
-    '/services/automatisation-reseaux-sociaux',
-    '/services/cold-email-b2b',
     '/services/crm-scoring-routing',
     '/cas-usages',
     '/formations/automatisation',
@@ -322,10 +316,9 @@ const AUTOMATISATION: MegaMenuSection = {
       kicker: { fr: 'AUTOMATISATION DES PROCESSUS', en: 'PROCESS AUTOMATION' },
       title: { fr: 'Automatisation des processus', en: 'Process automation' },
       links: [
-        { label: { fr: 'Automatisation IA pour PME', en: 'AI automation for SMEs' }, href: '/services/systemes-operationnels-ia' },
+        { label: { fr: 'Agence d\'automatisation IA', en: 'AI automation agency' }, href: '/services/systemes-operationnels-ia' },
         { label: { fr: 'Agence n8n', en: 'n8n agency' }, href: '/services/automatisation-n8n' },
         { label: { fr: 'Agence Make', en: 'Make agency' }, href: '/services/automatisation-make' },
-        { label: { fr: 'Implémentation IA en PME', en: 'AI implementation for SMEs' }, href: '/services/implementation-ia-pme' },
         { label: { fr: 'Formation automatisation', en: 'Automation training' }, href: '/formations/automatisation' },
         { label: { fr: 'Formation n8n', en: 'n8n training' }, href: '/formations/n8n' },
         { label: { fr: 'Formation Make', en: 'Make training' }, href: '/formations/make' },
@@ -335,12 +328,8 @@ const AUTOMATISATION: MegaMenuSection = {
       kicker: { fr: 'OUTILS COMMERCIAUX', en: 'SALES TOOLING' },
       title: { fr: 'Outils commerciaux', en: 'Sales tooling' },
       links: [
-        { label: { fr: 'Outils commerciaux', en: 'Sales tooling' }, href: '/services/systeme-commercial' },
         { label: { fr: 'Prospection automatisée, vue d\'ensemble', en: 'Automated prospecting, overview' }, href: '/services/prospection-automatisee' },
         { label: { fr: 'Prospection LinkedIn', en: 'LinkedIn prospecting' }, href: '/services/prospection-linkedin' },
-        { label: { fr: 'Social selling avec l\'IA', en: 'Social selling with AI' }, href: '/services/social-selling-ia' },
-        { label: { fr: 'Réseaux sociaux', en: 'Social media' }, href: '/services/automatisation-reseaux-sociaux' },
-        { label: { fr: 'Cold email B2B', en: 'B2B cold email' }, href: '/services/cold-email-b2b' },
         { label: { fr: 'CRM, scoring et routing', en: 'CRM, scoring and routing' }, href: '/services/crm-scoring-routing' },
         { label: { fr: 'IA marketing', en: 'AI marketing' }, href: '/services/ia-marketing' },
       ],
@@ -358,16 +347,12 @@ const AUTOMATISATION: MegaMenuSection = {
     image: '/images/editorial/image-style-12.webp',
     imageSize: [1456, 624],
   },
-  // Cas d'usage (ancienne entrée de premier niveau) : par problème puis par fonction, comme
-  // sur le hub /cas-usages, lui-même lié depuis le pied de page.
+  // Cas d'usage (ancienne entrée de premier niveau) : les fonctions qui ont leur page. Les autres usages
+  // sont sur la page du service qui s'en charge ; le hub /cas-usages, lié depuis le pied, y mène.
   problemBand: {
     label: { fr: 'Cas d\'usage', en: 'Use cases' },
     links: [
-      { label: { fr: "Automatiser l'administratif", en: 'Automate admin work' }, href: '/cas-usages/standardiser-processus' },
-      { label: { fr: 'Centraliser données et reporting', en: 'Centralise data and reporting' }, href: '/cas-usages/centraliser-donnees' },
-      { label: { fr: 'Automatiser le suivi commercial', en: 'Automate sales follow-up' }, href: '/cas-usages/generer-plus-de-leads' },
       { label: { fr: 'Service client et SAV', en: 'Customer service and after-sales' }, href: '/cas-usages/support-sav' },
-      { label: { fr: 'Finance et comptabilité', en: 'Finance and accounting' }, href: '/cas-usages/finance-comptabilite' },
       { label: { fr: 'Ressources humaines', en: 'Human resources' }, href: '/cas-usages/rh' },
     ],
   },
@@ -429,13 +414,9 @@ const SUR_MESURE: MegaMenuSection = {
   label: { fr: 'Sur mesure', en: 'Custom build' },
   parentHref: '/services/applications-internes',
   matchPrefixes: [
-    '/services/developpement-sur-mesure',
     '/services/erp-crm-sur-mesure',
     '/services/mvp-saas',
-    '/services/portail-client',
-    '/services/back-office-sur-mesure',
     '/services/donnees-reporting',
-    '/services/centralisation-donnees',
     '/services/site-web-ia',
     '/services/referencement-ia',
     '/services/seo-geo-contenu',
@@ -451,11 +432,9 @@ const SUR_MESURE: MegaMenuSection = {
       kicker: { fr: 'APPLICATIONS MÉTIER', en: 'BUSINESS APPLICATIONS' },
       title: { fr: 'Applications métier', en: 'Business applications' },
       links: [
-        { label: { fr: 'Développement sur mesure', en: 'Custom software development' }, href: '/services/developpement-sur-mesure' },
         { label: { fr: 'ERP et CRM sur mesure', en: 'Custom ERP and CRM' }, href: '/services/erp-crm-sur-mesure' },
         { label: { fr: 'MVP SaaS', en: 'SaaS MVP' }, href: '/services/mvp-saas' },
-        { label: { fr: 'Portail client', en: 'Client portal' }, href: '/services/portail-client' },
-        { label: { fr: 'Back-office sur mesure', en: 'Custom back office' }, href: '/services/back-office-sur-mesure' },
+        { label: { fr: 'Application mobile', en: 'Mobile app' }, href: '/services/application-mobile' },
       ],
     },
     {
@@ -463,7 +442,6 @@ const SUR_MESURE: MegaMenuSection = {
       title: { fr: 'Données et reporting', en: 'Data and reporting' },
       links: [
         { label: { fr: 'Données et reporting', en: 'Data and reporting' }, href: '/services/donnees-reporting' },
-        { label: { fr: 'Centralisation des données', en: 'Data centralisation' }, href: '/services/centralisation-donnees' },
       ],
     },
     {
@@ -486,7 +464,7 @@ const SUR_MESURE: MegaMenuSection = {
       en: 'Before building, we check that an off-the-shelf tool does not already do the job. The decision grid is public.',
     },
     cta: { fr: 'Lire la grille de décision →', en: 'Read the decision grid →' },
-    href: '/blog/applications-internes-build-vs-buy-pme',
+    href: '/blog/application-metier-exemples-pme',
     image: '/images/besoins/besoin-piloter.webp',
   },
 };
@@ -524,7 +502,7 @@ const MODELES_IA: MegaMenuSection = {
       links: [
         { label: { fr: 'IA image en entreprise', en: 'Image AI at work' }, href: '/ressources/guides/ia-image-entreprise', description: { fr: 'Outils, prix, droits et marquage', en: 'Tools, pricing, rights and labelling' } },
         { label: { fr: 'IA marketing', en: 'AI marketing' }, href: '/services/ia-marketing', description: { fr: 'Contenus et visuels, avec relecture', en: 'Content and visuals, with review' } },
-        { label: { fr: 'Image publicitaire IA : quelle mention', en: 'AI ad images: which label' }, href: '/blog/ai-act-article-50-images-publicitaires', description: { fr: 'L\'article 50 de l\'AI Act', en: 'Article 50 of the AI Act' } },
+        { label: { fr: 'Image publicitaire IA : quelle mention', en: 'AI ad images: which label' }, href: '/ressources/guides/chatbot-transparence-article-50', description: { fr: 'L\'article 50 de l\'AI Act', en: 'Article 50 of the AI Act' } },
       ],
     },
     {
@@ -533,7 +511,7 @@ const MODELES_IA: MegaMenuSection = {
       links: [
         { label: { fr: 'IA vidéo en entreprise', en: 'Video AI at work' }, href: '/ressources/guides/ia-video-entreprise', description: { fr: 'Génération, avatars, consentement', en: 'Generation, avatars, consent' } },
         { label: { fr: 'Publicité en ligne', en: 'Online advertising' }, href: '/services/publicite-en-ligne', description: { fr: 'Google Ads et Meta Ads, au ROI', en: 'Google Ads and Meta Ads, ROI-driven' } },
-        { label: { fr: 'Formation IA marketing', en: 'AI marketing training' }, href: '/blog/formation-ia-marketing-pme', description: { fr: 'Le programme à exiger', en: 'The curriculum to demand' } },
+        { label: { fr: 'Formation IA en entreprise', en: 'In-company AI training' }, href: '/formations/ia-entreprise', description: { fr: 'Dix heures, sur vos propres tâches', en: 'Ten hours, on your own tasks' } },
       ],
     },
     {
@@ -542,7 +520,6 @@ const MODELES_IA: MegaMenuSection = {
       links: [
         { label: { fr: 'Agent vocal IA', en: 'AI voice agent' }, href: '/services/agent-vocal-ia', description: { fr: 'Répondre au téléphone, qualifier, transférer', en: 'Answer calls, qualify, hand over' } },
         { label: { fr: 'Transcrire les réunions avec l\'IA', en: 'Transcribing meetings with AI' }, href: '/blog/transcription-reunions-ia-salaries', description: { fr: 'Ce que l\'employeur doit faire avant', en: 'What the employer must do first' } },
-        { label: { fr: 'Claude Meetings en PME', en: 'Claude Meetings in an SME' }, href: '/blog/claude-meetings-pme', description: { fr: 'Réglages et information à prévoir', en: 'Settings and notice to plan' } },
       ],
     },
   ],

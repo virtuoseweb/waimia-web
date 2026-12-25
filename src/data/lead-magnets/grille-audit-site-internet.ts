@@ -4,6 +4,7 @@
 // Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
 // Faits : web.dev, Google, OpenAI, Service-Public et CNIL (sources datées en fin de PDF) ; prix Waimia : src/data/pricing.ts.
 import type { LeadMagnetPage } from './types';
+import { PRICING_TOKENS } from '../pricing.ts';
 import { PAGES_PDF } from '../ressources-envoi.generated.ts';
 
 const pages = PAGES_PDF['grille-audit-site-internet'];
@@ -14,14 +15,14 @@ export const data: LeadMagnetPage = {
   title_en: 'Website audit grid: fix it or rebuild it',
   kicker_fr: 'PDF · Dirigeants et responsables de PME',
   kicker_en: 'PDF · SMB owners and managers',
-  promise_fr: "Corriger votre site internet ou le refaire : cette grille d'audit vous le fait trancher en 45 minutes. Huit points à contrôler, avec le geste ou l'outil gratuit qui les vérifie et le signal d'alerte à repérer, puis trois questions qui décident de la refonte.",
+  promise_fr: "Un audit de site web passe huit points en revue : le bouton de contact, l'arrivée des demandes, la vitesse, la lecture sur téléphone, la présence dans Google, les contenus, le texte que les IA savent lire, le nom de domaine et la sauvegarde. Comptez 45 minutes, votre site ouvert sur un téléphone. Trois questions décident ensuite : corriger, ou refaire.",
   promise_en: "Fix your website or rebuild it: this audit grid helps you decide in 45 minutes. Eight points to check, with the gesture or free tool that verifies them and the warning sign to look for, then three questions that decide on the rebuild.",
   format_fr: `PDF · ${pages} pages`,
   format_en: `PDF · ${pages} pages`,
   forWho_fr: [
-    "Le dirigeant de PME dont le site date, et qui veut savoir s'il faut le corriger ou le refaire avant de demander des devis.",
-    "Le responsable marketing ou commercial qui se demande pourquoi le site produit si peu de demandes.",
-    "Le référent web qui mène l'audit interne du site avant le cahier des charges, et doit justifier une refonte ou l'écarter.",
+    "Vous dirigez une petite entreprise, votre site date, et on vous propose de tout refaire.",
+    "Vous vous occupez du marketing ou des ventes, et le site amène trop peu de demandes.",
+    "Vous préparez l'audit interne du site, puis son cahier des charges, et vous devez justifier une refonte ou l'écarter.",
   ],
   forWho_en: [
     'The SMB owner whose site is ageing and who wonders whether to fix it or rebuild it before asking for quotes.',
@@ -45,13 +46,7 @@ export const data: LeadMagnetPage = {
     { title: "Before rebuilding, protect what works", desc: "The figures to note, the redirects to prepare, and the fixed price of Waimia's three websites." },
   ],
   extract_fr:
-    "<p><strong>Extrait : la vitesse.</strong> Trois seuils à relever sur mobile, selon web.dev :</p>" +
-    '<ul>' +
-    '<li><strong>Chargement du plus grand élément (LCP)</strong> : 2,5 secondes au plus.</li>' +
-    '<li><strong>Réactivité (INP)</strong> : 200 millisecondes au plus.</li>' +
-    '<li><strong>Décalage visuel (CLS)</strong> : 0,1 au plus.</li>' +
-    '</ul>' +
-    '<p>Le seuil se mesure au 75e centile des chargements, séparément sur mobile et sur ordinateur. Respecter ces seuils ne garantit aucune position.</p>',
+    "<p><strong>Extrait : ce qui se corrige, et ce qui vient de l'outil.</strong> Trois sujets sur cinq :</p><ul><li><strong>Les demandes.</strong> Un bouton se déplace, un envoi se répare. Un modèle de page qui impose le parcours, non.</li><li><strong>Google.</strong> Un blocage oublié se lève. Des adresses que l'outil refuse de modifier, non.</li><li><strong>Les contenus.</strong> Un texte se réécrit. S'il faut un développeur à chaque fois, c'est l'outil qui bloque.</li></ul>",
   extract_en:
     '<p><strong>Extract: speed.</strong> Three thresholds to read on mobile, according to web.dev:</p>' +
     '<ul>' +
@@ -60,22 +55,28 @@ export const data: LeadMagnetPage = {
     '<li><strong>Layout shift (CLS)</strong>: 0.1 at most.</li>' +
     '</ul>' +
     '<p>The threshold is measured at the 75th percentile of page loads, separately on mobile and desktop. Meeting these thresholds guarantees no ranking.</p>',
+  body_fr:
+    "<h2 id=\"huit-points\">Les huit points d'un audit de site web, et le geste qui vérifie chacun</h2>\n<p>Pas besoin de savoir coder. Prenez votre téléphone, et faites comme si vous cherchiez votre propre entreprise.</p>\n<table><thead><tr><th>Le point</th><th>Le geste</th></tr></thead><tbody>\n<tr><td>1. Le bouton de contact</td><td>Ouvrez l'accueil sur un téléphone. Le voyez-vous sans faire défiler ?</td></tr>\n<tr><td>2. L'arrivée des demandes</td><td>Envoyez un message par votre formulaire, depuis une adresse personnelle. Notez qui le reçoit, et quand</td></tr>\n<tr><td>3. La vitesse</td><td>Collez votre adresse dans PageSpeed Insights, l'outil gratuit de Google</td></tr>\n<tr><td>4. La lecture sur téléphone</td><td>Tout doit se lire et se remplir sans zoomer. Google classe votre site <a href=\"https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">d'après cette version</a></td></tr>\n<tr><td>5. La présence dans Google</td><td>Dans Search Console, ouvrez « Indexation des pages » et lisez <a href=\"https://support.google.com/webmasters/answer/7440203?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">la raison donnée</a> pour chaque page écartée</td></tr>\n<tr><td>6. Les contenus</td><td>Cherchez une offre arrêtée, un ancien prix, un salarié parti</td></tr>\n<tr><td>7. Le texte que les IA savent lire</td><td>Sélectionnez vos prix à la souris. S'ils ne se laissent pas prendre, ce sont des images</td></tr>\n<tr><td>8. Le domaine et la sauvegarde</td><td>Demandez à quel nom est le nom de domaine, et quand la sauvegarde a été restaurée pour la dernière fois</td></tr>\n</tbody></table>\n<p>Commencez par le deuxième. Un formulaire muet perd des clients dès ce soir, le reste attendra demain. Finissez par le pied de page : <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">mentions légales présentes</a>, cookies <a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">aussi faciles à refuser qu'à accepter</a>. Le signal d'alerte de chaque point est dans la grille.</p>\n<h2 id=\"core-web-vitals\">Core Web Vitals : trois mesures de vitesse, trois seuils</h2>\n<p>Les Core Web Vitals sont les mesures que Google publie pour juger si une page est agréable à utiliser. PageSpeed Insights les relève à partir d'une simple adresse.</p>\n<table><thead><tr><th>La mesure</th><th>Ce qu'elle regarde</th><th>Le seuil</th></tr></thead><tbody>\n<tr><td>LCP</td><td>Le temps d'affichage du plus grand élément de l'écran</td><td>2,5 secondes au plus</td></tr>\n<tr><td>INP</td><td>Le temps de réponse quand vous touchez un bouton</td><td>200 millisecondes au plus</td></tr>\n<tr><td>CLS</td><td>Les sauts de la page pendant qu'elle se charge</td><td>0,1 au plus</td></tr>\n</tbody></table>\n<p>Ces seuils viennent de <a href=\"https://web.dev/articles/vitals\" rel=\"noopener noreferrer\" target=\"_blank\">web.dev</a>, le site de Google pour ceux qui construisent des sites. Trois visites sur quatre doivent les tenir, sur téléphone et sur ordinateur, comptées à part.</p>\n<p>Un site peu visité n'y verra peut-être pas l'INP. L'outil le relève <a href=\"https://developers.google.com/speed/docs/insights/v5/about?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">chez de vrais visiteurs, sur 28 jours</a>, et il en faut assez. Il donne aussi une note sur 100, bonne à partir de 90 : regardez les seuils d'abord. Les tenir ne promet aucune place dans Google.</p>\n<h2 id=\"corriger-ou-refaire\">Corriger ou refaire : trois questions, un seul « oui » suffit</h2>\n<ol>\n<li>Une fois les photos allégées et les extensions retirées, le site reste-t-il lent ?</li>\n<li>Les mises à jour cassent-elles des pages ?</li>\n<li>Faut-il un développeur pour changer un texte ?</li>\n</ol>\n<p>Un « oui », et la refonte se défend : c'est l'outil qui bloque. Trois « non », et vous corrigez. Un graphisme démodé ne justifie pas, à lui seul, de tout refaire.</p>\n<p>Un formulaire muet et des photos trop lourdes, par exemple, se réparent. Une équipe qui attend un développeur pour changer un horaire a besoin d'un autre site.</p>\n<p>Une sauvegarde jamais essayée se règle par l'<a href=\"/services/maintenance-growth\">entretien du site</a>, sans refonte. Si l'équipe doit tout modifier seule, regardez <a href=\"/services/webflow\">Webflow</a>. Et si vous refaites, préparez les <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">redirections</a> avant la maquette : elles mènent chaque ancienne adresse à la nouvelle, et vous gardent vos places dans Google.</p>\n<h2 id=\"outils-gratuits\">Deux outils d'audit gratuits suffisent, avec un téléphone</h2>\n<ul>\n<li><strong>PageSpeed Insights</strong> mesure la vitesse, sans compte.</li>\n<li><strong>Search Console</strong> montre ce que Google voit de vos pages. Il faut lui prouver, une fois, que le site est à vous.</li>\n</ul>\n<p>Les outils d'audit automatiques ajoutent un score et une longue checklist. Aucun ne vous dira si le site amène des clients, ni s'il mérite d'être refait.</p>\n<p>Pour les assistants IA, ouvrez votresite.fr/robots.txt, le fichier qui dit quels robots peuvent lire le site. Chez OpenAI, <a href=\"https://developers.openai.com/api/docs/bots\" rel=\"noopener noreferrer\" target=\"_blank\">deux robots se règlent à part</a> : OAI-SearchBot pour les réponses de ChatGPT, GPTBot pour l'entraînement de ses modèles. Chez Google, <a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">aucun fichier spécial n'est demandé</a> : les réponses de son intelligence artificielle s'appuient sur les pages que son moteur connaît déjà.</p>\n<h2 id=\"se-faire-aider\">Faites-vous aider quand la réponse est « je ne sais pas »</h2>\n<p>Tant qu'une des trois questions reste sans réponse, ne signez aucun devis de refonte. Nous la vérifions avec vous, sur votre site, pendant 45 minutes de visio, gratuites. Vous recevez ensuite le premier chantier par écrit.</p>\n<p>La grille reste une revue à l'œil nu. Elle ne juge ni la sécurité, ni l'accessibilité, ni le détail de vos obligations légales : ces sujets demandent un audit à part.</p>\n<p>Et s'il vous manque un espace client, un calcul de prix ou un suivi de dossiers, c'est un logiciel qu'il vous faut. Décrivez-le dans notre <a href=\"/ressources/outils/modele-cahier-des-charges-application-metier\">cahier des charges d'application métier</a>.</p>\n<p>Pour commencer seul, dès aujourd'hui, <a href=\"#recevoir-le-fichier\">recevez la grille</a>.</p>",
   faq_fr: [
     {
+      q: "Combien coûte un audit de site internet ?",
+      a: `Avec cette grille, 45 minutes de votre temps. Avec nous, la même durée, en visio, et rien à payer non plus. Si le site est à refaire, le prix est fixe : ${PRICING_TOKENS['prix.web.site.vitrine']} € HT pour cinq pages, ${PRICING_TOKENS['prix.web.site.boutique']} € HT pour une boutique, ${PRICING_TOKENS['prix.web.site.complet']} € HT pour un site complet.`,
+    },
+    {
       q: "La grille remplace-t-elle un audit SEO technique ?",
-      a: "Non. La grille est une revue à vue, que vous faites seul ou avec nous en 45 minutes, pour décider de la suite. L'audit SEO technique explore le site page par page et livre un rapport écrit avec des actions classées. La grille peut conclure qu'il faut le second.",
+      a: "Non. La grille sert à décider de la suite. L'<a href=\"/services/audit-seo-technique\">audit SEO technique</a> explore le site page par page et rend une liste d'actions classées. La première peut conclure qu'il faut le second.",
     },
     {
-      q: 'Faut-il des outils payants pour remplir la grille ?',
-      a: "Non. Chaque point se vérifie par un geste (ouvrir le site sur un téléphone, envoyer un formulaire de test, lire le fichier robots.txt) ou avec un outil gratuit, comme la Search Console de Google.",
+      q: "Qui doit remplir la grille, moi ou mon prestataire ?",
+      a: "Vous, la première fois. Le bouton, la demande d'essai et les prix se vérifient sans lui. Posez-lui ensuite ce qu'il est seul à savoir : à quel nom est le domaine, et quand la sauvegarde a été restaurée. S'il ne sait pas répondre, notez-le : c'est déjà un résultat.",
     },
     {
-      q: 'La grille dit-elle combien coûte une refonte ?',
-      a: "Non. Elle sert à décider s'il faut refaire. Elle donne seulement le prix fixe des trois sites de Waimia ; aucun prix de marché n'y figure.",
+      q: "Quand refaire l'audit ?",
+      a: "Après chaque série de corrections, avec la même fiche : vous comparez deux dates. Puis une fois par an, ou le mois où les demandes baissent.",
     },
     {
-      q: 'Que devient mon adresse e-mail ?',
-      a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic.",
+      q: "Que devient mon adresse e-mail ?",
+      a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre de Waimia que si vous cochez la case prévue. Désinscription en un clic.",
     },
   ],
   faq_en: [
@@ -97,7 +98,7 @@ export const data: LeadMagnetPage = {
     },
   ],
   relatedPages: [
-    '/blog/audit-site-internet-pme',
+    '/ressources/guides/refonte-site-internet',
     '/ressources/guides/cahier-des-charges-site-internet',
     '/services/site-web-ia',
     '/services/audit-seo-technique',

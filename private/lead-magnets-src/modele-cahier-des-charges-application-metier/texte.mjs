@@ -50,7 +50,7 @@ export default {
         si: "Si aucune case n'est cochée",
         alors: "Rien à faire développer pour l'instant. Gardez votre outil s'il tient, sinon cherchez un logiciel du marché.",
         rien: true,
-        lien: ["Développer ou acheter un outil métier", "/blog/applications-internes-build-vs-buy-pme"],
+        lien: ["Développer ou acheter un outil métier", "/blog/application-metier-exemples-pme"],
       },
       {
         si: "Si vous avez déjà un logiciel et que quelqu'un recopie des données à côté",
@@ -134,7 +134,7 @@ export default {
 
   sources: [
     { qui: "Microsoft Learn", quoi: "« Qu'est-ce que Power Apps ? »", date: "mis à jour le 24 novembre 2026, lu le 24 décembre 2026", url: "https://learn.microsoft.com/fr-fr/power-apps/powerapps-overview" },
-    { qui: "Waimia", quoi: "Article « Développer ou acheter un outil métier » : les trois cas où développer se défend", date: "lu le 24 décembre 2026", url: "https://waimia.com/blog/applications-internes-build-vs-buy-pme" },
+    { qui: "Waimia", quoi: "Article « Application ou logiciel métier » : les trois cas où faire développer", date: "lu le 25 décembre 2026", url: "https://waimia.com/blog/application-metier-exemples-pme" },
   ],
   limites: "Cette fiche ne chiffre pas votre projet et ne choisit pas la technique. La règle « acheter par défaut » et les exigences de contrat viennent de la pratique de Waimia et n'ont pas été mesurées. Si l'outil contient des données personnelles, listez-les et faites vérifier la base légale par votre conseil.",
 

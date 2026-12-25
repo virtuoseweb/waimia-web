@@ -2,12 +2,12 @@
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Développement web sur mesure : Astro, CMS headless · Waimia",
   "title_en": "Bespoke web development: Astro, headless CMS · Waimia",
-  "seoTitle_fr": "Développement web sur mesure : site codé pour PME · Waimia",
-  "description_fr": "Développement web sur mesure pour PME : site codé avec Astro et CMS headless, pages rapides, intégrations à vos outils, code documenté et remis. Audit gratuit.",
+  "seoTitle_fr": "Développement web sur mesure : site codé, rapide, à vous",
+  "description_fr": "Développement web sur mesure pour PME : un site codé, rapide, relié à vos outils, dont le code vous est remis. Quand il se justifie, et quand WordPress suffit.",
   "description_en": "Bespoke web development for SMBs: a coded site with Astro and a headless CMS, fast pages, integrations with your tools, documented code handed over. Free audit.",
   "slug": "sur-mesure-headless",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "web",
   "tags": [
     "site-sur-mesure",
@@ -30,8 +30,8 @@
       "a": "Quand la plateforme vous bride : intégrations métier lourdes, espace client, logique de contenu spécifique, exigence de performance, besoin de posséder le code. Sinon, Webflow ou WordPress font le travail plus vite et à moindre coût. Nous ne vendons pas de sur mesure par défaut."
     },
     {
-      "q": "C'est quoi un CMS headless, et lequel choisir ?",
-      "a": "Un CMS headless sépare l'édition du contenu de son affichage : le CMS stocke, le site lit. Pour une PME, nous partons d'un CMS qui versionne le contenu dans git (TinaCMS, Keystatic, Decap) : édition visuelle, pas de base de données à héberger, historique des modifications. Pour de gros volumes ou plusieurs rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity). Le choix se fait à l'audit."
+      "q": "Un CMS, c'est quoi, et lequel choisir ?",
+      "a": "Un CMS est l'outil où votre équipe écrit et modifie les pages sans toucher au code : WordPress en est un. Un CMS headless ne garde que cette partie ; l'affichage est codé à côté, d'où des pages plus légères. Pour une PME, nous partons d'un CMS qui range le contenu dans git (TinaCMS, Keystatic, Decap) : pas de base de données à héberger, et chaque modification est datée. Pour de gros volumes ou des rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity)."
     },
     {
       "q": "Mon équipe peut-elle modifier le site sans développeur ?",
@@ -112,7 +112,7 @@
           "label_en": "Code handed over"
         }
       ],
-      "cta_sub_fr": "Un audit gratuit de 45 minutes, en visio, passe vos besoins en revue : vous repartez avec les chantiers classés, sur mesure ou non.",
+      "cta_sub_fr": "Un audit gratuit de 45 minutes, en visio, passe vos besoins en revue. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés, sur mesure ou non.",
       "cta_sub_en": "Free 45-minute audit by video call: we review your needs and you leave with one or two ranked projects, bespoke or not.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -165,9 +165,9 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Qu'est-ce qu'un site sur mesure ?",
+      "kicker_fr": "§ Qu'est-ce qu'un site sur mesure, et quand le choisir ?",
       "kicker_en": "§ What is a bespoke site?",
-      "statement_fr": "Un <i class=\"acc\">site sur mesure</i> est un site dont le code est écrit pour vos besoins, le plus souvent autour d'un CMS headless : le contenu vit dans un outil d'édition, le site public est généré à partir de lui. Vous obtenez des pages rapides et des intégrations branchées sur vos outils.",
+      "statement_fr": "Un site développé sur mesure est écrit en code plutôt que monté dans un outil. Il se justifie quand la vitesse, une fonction particulière ou le lien avec vos logiciels compte plus que l'édition libre des pages. Le code vous est remis. Pour un site de présentation, WordPress ou Webflow suffisent souvent, au même prix : {{prix.web.site.vitrine}} € HT les cinq pages.",
       "statement_en": "A <i class=\"acc\">bespoke site</i> is a site whose code is written for your needs, usually with a headless CMS: content lives in an editing tool, the public site is generated from it. You get fast pages and integrations wired to your tools.",
       "pills": [
         {
@@ -222,8 +222,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que change le sur mesure</h2>\n<p>Les pages sont générées à l'avance et servies telles quelles : pas de base de données interrogée à chaque visite, moins de pièces à mettre à jour. Le contenu vit dans un CMS ou dans des fichiers versionnés que votre équipe édite. En version IA-first, il est écrit en Markdown dans un dépôt GitHub, et votre équipe le modifie avec Claude ou ChatGPT : chaque modification reste datée et annulable. Vos intégrations (CRM, paiement, outils internes) sont écrites pour votre besoin au lieu d'être contournées par des extensions. Le site d'<a href=\"/cas-clients/amploi\">Amploi</a> en est l'exemple publié : Astro, TinaCMS, HubSpot. Celui de <a href=\"/cas-clients/createca\">Createca</a>, centre d'art-thérapie, montre la version IA-first : contenus validés par schéma et cinq skills pour les mettre à jour avec Claude ou Codex. Celui d'<a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a>, restaurant de Guéliz, encore en version de présentation, sert sa carte en français, en anglais et en arabe, décrite en données structurées pour les moteurs.</p>\n<h2>Ce que le sur mesure coûte</h2>\n<p>Chaque évolution de structure passe par un développeur. Sans maintenance, le code vieillit comme n'importe quel logiciel. Un mauvais choix de CMS enferme l'équipe. Balzeo l'a montré à l'envers : cette boutique a quitté un CMS headless complexe pour WordPress et WooCommerce, parce que chaque mise à jour dépendait de la technique. Je déconseille le headless quand personne ne peut le maintenir.</p>\n<h2>Comment nous choisissons</h2>\n<p>Nous cadrons d'abord les besoins qui justifient le sur mesure, puis nous vérifions que <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/wordpress\">WordPress</a> ou <a href=\"/services/shopify\">Shopify</a> ne les couvrent pas. Si le vrai sujet est un espace client ou un outil interne, la page <a href=\"/services/applications-internes\">applications internes</a> vous concerne davantage. S'il vous faut une icône dans l'App Store et le Play Store, voyez le <a href=\"/services/application-mobile\">développement d'application mobile</a>. Le site reste l'entrée du <a href=\"/services/systeme-acquisition\">système d'acquisition</a> et fait partie de notre <a href=\"/services/site-web-ia\">offre agence site web</a>.</p>",
-      "html_en": "<h2>What bespoke web development changes</h2>\n<p>Pages are generated in advance and served as is: no database queried on each visit, fewer parts to update. Content lives in a CMS or in versioned files that your team edits. In the AI-first version, it is written in Markdown in a GitHub repository, and your team edits it with Claude or ChatGPT: every change stays dated and reversible. Integrations (CRM, payment, internal tools) are written for your needs rather than worked around with extensions. The <a href=\"/cas-clients/amploi\">Amploi</a> site is a published example: Astro, TinaCMS, HubSpot. The <a href=\"/cas-clients/createca\">Createca</a> site, for an art-therapy centre, shows the AI-first version: schema-validated content and five skills to update it with Claude or Codex. The <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> site, for a restaurant in Guéliz, still a presentation version, serves its menu in French, English and Arabic, described in structured data for search engines.</p>\n<h2>What bespoke costs</h2>\n<p>Every structural change goes through a developer. Without maintenance, the code ages like any software. A wrong CMS choice locks the team in. And one published case goes the other way: Balzeo left a complex headless CMS for WordPress and WooCommerce, because every update depended on technical work. Headless is not an end in itself.</p>\n<h2>How we go about it</h2>\n<p>We first scope the needs that justify going bespoke, and check that <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/wordpress\">WordPress</a> or <a href=\"/services/shopify\">Shopify</a> do not cover them. If a customer area or an internal tool is the real subject, the <a href=\"/services/applications-internes\">internal applications</a> page is closer. If you need an icon in the App Store and Google Play, see <a href=\"/services/application-mobile\">mobile app development</a>. The site remains the entry to the <a href=\"/services/systeme-acquisition\">acquisition system</a> and is part of our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>"
+      "html_fr": "<h2>Ce que change le sur mesure</h2>\n<p>Les pages sont générées à l'avance et servies telles quelles : pas de base de données interrogée à chaque visite, moins de pièces à mettre à jour. Le contenu vit dans un CMS ou dans des fichiers versionnés que votre équipe édite. En version IA-first, il est écrit en Markdown dans un dépôt GitHub, et votre équipe le modifie avec Claude ou ChatGPT : chaque modification reste datée et annulable. Vos intégrations (CRM, paiement, outils internes) sont écrites pour votre besoin au lieu d'être contournées par des extensions. Le site d'<a href=\"/cas-clients/amploi\">Amploi</a> en est l'exemple publié : Astro, TinaCMS, HubSpot. Celui de <a href=\"/cas-clients/createca\">Createca</a>, centre d'art-thérapie, montre la version IA-first : contenus validés par schéma et cinq skills pour les mettre à jour avec Claude ou Codex. Celui d'<a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a>, restaurant de Guéliz, encore en version de présentation, sert sa carte en français, en anglais et en arabe, décrite en données structurées pour les moteurs.</p>\n<h2>Ce que le sur mesure coûte</h2>\n<p>Chaque évolution de structure passe par un développeur. Sans maintenance, le code vieillit comme n'importe quel logiciel. Un mauvais choix de CMS enferme l'équipe. Balzeo l'a montré à l'envers : cette boutique a quitté un CMS headless complexe pour WordPress et WooCommerce, parce que chaque mise à jour dépendait de la technique. Je déconseille le headless quand personne ne peut le maintenir.</p>\n<h2>Comment nous choisissons</h2>\n<p>Nous cadrons d'abord les besoins qui justifient le sur mesure, puis nous vérifions que <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/wordpress\">WordPress</a> ou <a href=\"/services/shopify\">Shopify</a> ne les couvrent pas. Si le vrai sujet est un espace client ou un outil interne, regardez plutôt le <a href=\"/services/applications-internes\">logiciel métier sur mesure</a>. S'il vous faut une icône dans l'App Store et le Play Store, c'est une application mobile : un autre projet, dès {{prix.web.app.mobile}} € HT. Vous êtes une agence ? Nous développons aussi des sites codés <a href=\"/secteurs/agence\">en marque blanche</a>, livrés sous votre nom.</p>",
+      "html_en": "<h2>What bespoke web development changes</h2>\n<p>Pages are generated in advance and served as is: no database queried on each visit, fewer parts to update. Content lives in a CMS or in versioned files that your team edits. In the AI-first version, it is written in Markdown in a GitHub repository, and your team edits it with Claude or ChatGPT: every change stays dated and reversible. Integrations (CRM, payment, internal tools) are written for your needs rather than worked around with extensions. The <a href=\"/cas-clients/amploi\">Amploi</a> site is a published example: Astro, TinaCMS, HubSpot. The <a href=\"/cas-clients/createca\">Createca</a> site, for an art-therapy centre, shows the AI-first version: schema-validated content and five skills to update it with Claude or Codex. The <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> site, for a restaurant in Guéliz, still a presentation version, serves its menu in French, English and Arabic, described in structured data for search engines.</p>\n<h2>What bespoke costs</h2>\n<p>Every structural change goes through a developer. Without maintenance, the code ages like any software. A wrong CMS choice locks the team in. And one published case goes the other way: Balzeo left a complex headless CMS for WordPress and WooCommerce, because every update depended on technical work. Headless is not an end in itself.</p>\n<h2>How we go about it</h2>\n<p>We first scope the needs that justify going bespoke, and check that <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/wordpress\">WordPress</a> or <a href=\"/services/shopify\">Shopify</a> do not cover them. If a customer area or an internal tool is the real subject, the <a href=\"/services/applications-internes\">internal applications</a> page is closer. If you need an icon in the App Store and Google Play, see <a href=\"/services/application-mobile\">mobile app development</a>. The site remains the entry to the <a href=\"/services/ia-marketing\">acquisition system</a> and is part of our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>"
     },
     {
       "type": "tech-when-dual",
@@ -432,7 +432,7 @@
           "link_href": "/services/landing-pages-tunnels"
         },
         {
-          "label_fr": "L'offre agence site web",
+          "label_fr": "Création de site internet",
           "label_en": "The web agency offer",
           "meta_fr": "Le panorama des plateformes, les prix et la méthode",
           "meta_en": "All platforms, the price grid and the method",
@@ -585,10 +585,10 @@
           "a_en": "When the platform holds you back: heavy business integrations, a customer area, specific content logic, a performance requirement, or a need to own the code. Otherwise Webflow or WordPress do the job faster and cheaper. We do not sell bespoke by default."
         },
         {
-          "q_fr": "C'est quoi un CMS headless, et lequel choisir ?",
-          "a_fr": "Un CMS headless sépare l'édition du contenu de son affichage : le CMS stocke, le site lit. Pour une PME, nous partons d'un CMS qui versionne le contenu dans git (TinaCMS, Keystatic, Decap) : édition visuelle, pas de base de données à héberger, historique des modifications. Pour de gros volumes ou plusieurs rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity). Le choix se fait à l'audit.",
-          "q_en": "What is a headless CMS, and which one to choose?",
-          "a_en": "A headless CMS separates editing content from displaying it: the CMS stores the content, the site reads it. For an SMB we start with a CMS that versions content in git (TinaCMS, used for Amploi, Keystatic, Decap): visual editing, no database to host, change history. For large volumes or several editors with permissions, an API-based CMS (Contentful, Strapi, Sanity). We decide at the audit."
+          "q_fr": "Un CMS, c'est quoi, et lequel choisir ?",
+          "q_en": "Un CMS, c'est quoi, et lequel choisir ?",
+          "a_fr": "Un CMS est l'outil où votre équipe écrit et modifie les pages sans toucher au code : WordPress en est un. Un CMS headless ne garde que cette partie ; l'affichage est codé à côté, d'où des pages plus légères. Pour une PME, nous partons d'un CMS qui range le contenu dans git (TinaCMS, Keystatic, Decap) : pas de base de données à héberger, et chaque modification est datée. Pour de gros volumes ou des rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity).",
+          "a_en": "Un CMS est l'outil où votre équipe écrit et modifie les pages sans toucher au code : WordPress en est un. Un CMS headless ne garde que cette partie ; l'affichage est codé à côté, d'où des pages plus légères. Pour une PME, nous partons d'un CMS qui range le contenu dans git (TinaCMS, Keystatic, Decap) : pas de base de données à héberger, et chaque modification est datée. Pour de gros volumes ou des rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity)."
         },
         {
           "q_fr": "Mon équipe peut-elle modifier le site sans développeur ?",

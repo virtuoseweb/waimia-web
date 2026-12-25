@@ -52,8 +52,8 @@ const RUBRIQUES = [
   { id: 'clients', fond: 'papier', 
     h2: 'Cas clients',
     groupes: [
-      { h3: 'Chez nos clients', mots: MOTS.clients, lien: ['Tous les cas clients', '/cas-clients'], auto: lignes(genre('cases').filter((c) => !['waimia-os', 'virtuoseos', 'prototypes-internes'].includes(c.slug))) },
-      { h3: 'Projets internes', mots: MOTS.internes, aide: 'Construits pour nous, sans client.', auto: lignes(genre('cases').filter((c) => ['waimia-os', 'virtuoseos', 'prototypes-internes'].includes(c.slug))) },
+      { h3: 'Chez nos clients', mots: MOTS.clients, lien: ['Tous les cas clients', '/cas-clients'], auto: lignes(genre('cases').filter((c) => c.slug !== 'waimia-os')) },
+      { h3: 'Projets internes', mots: MOTS.internes, aide: 'Construit pour nous, sans client.', auto: lignes(genre('cases').filter((c) => c.slug === 'waimia-os')) },
     ] },
 
   { id: 'studio', ancres: ['tarifs', 'villes'], fond: 'clair', 
@@ -66,7 +66,7 @@ const RUBRIQUES = [
       { h3: 'Contact et studio', pages: [
         { nom: "Contact : réserver l'audit ou nous écrire", slug: '/contact' },
         { nom: "L'agence", slug: '/agence' },
-        { nom: 'Simon Beros, fondateur', slug: '/equipe/simon-beros' },
+        { nom: 'Simon Beros, ingénieur en systèmes IA', slug: '/equipe/simon-beros' },
         { nom: 'La méthode', slug: '/agence/methode' },
         { nom: 'Les technologies que nous employons', slug: '/technologies' },
         { nom: 'Le manifeste', slug: '/manifesto' },

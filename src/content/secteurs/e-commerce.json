@@ -1,6 +1,6 @@
 {
   "title_fr": "IA pour l'e-commerce : support client, commandes et catalogue",
-  "seoTitle_fr": "IA e-commerce : agent SAV, commandes, catalogue",
+  "seoTitle_fr": "IA e-commerce : SAV, commandes, fiches produits",
   "title_en": "AI for e-commerce: customer support, orders and catalogue",
   "description_fr": "Agent IA pour le SAV, commandes sans ressaisie, fiches produits complétées : ce qu'un site e-commerce peut automatiser, et ce qui reste humain.",
   "description_en": "An AI agent for support, orders without re-keying, completed product pages: what an online shop can automate, and what stays human.",
@@ -14,20 +14,16 @@
   },
   "pains_fr": [
     {
-      "title": "Les commandes se ressaisissent à la main",
-      "body": "Boutique, facturation, stock, transporteur : une commande passe par quatre outils et autant de copier-coller. Une ligne de stock recopiée de travers, et c'est une vente annulée et un client furieux."
-    },
-    {
-      "title": "Le support répond toujours aux mêmes questions",
-      "body": "Où est mon colis, comment retourner, sous quel délai. Une grande partie de la journée part en réponses écrites cent fois, pendant que la vraie réclamation attend son tour."
+      "title": "Le support répond toujours à la même question",
+      "body": "Numéro, adresse, suivi, réponse : les trois premiers dorment dans vos outils. La réponse, quelqu'un doit encore l'écrire."
     },
     {
       "title": "Un catalogue qui prend du retard",
-      "body": "Les nouveautés arrivent en stock avant d'arriver en ligne. Fiches incomplètes, variantes oubliées, données fournisseur jamais reprises : chaque fiche manquante est une référence qui dort en réserve."
+      "body": "Deux cents références arrivent dans un tableur. Des dimensions manquent, et une couleur s'appelle « RG-04 »."
     },
     {
-      "title": "Aucune alerte quand un flux casse",
-      "body": "La synchronisation tombe un vendredi soir et personne ne le voit avant lundi. Les commandes du week-end se reprennent une par une, à la main."
+      "title": "Un stock qui ne dit pas la vérité",
+      "body": "La boutique annonce trois pièces, l'entrepôt en compte une. La vente est annulée, et le client demande pourquoi."
     }
   ],
   "pains_en": [
@@ -73,44 +69,28 @@
   },
   "faq_fr": [
     {
-      "q": "Un agent IA peut-il répondre seul à mes clients ?",
-      "a": "Pas au départ. Chez Brow.X, où il est en test, l'agent prépare chaque réponse et une personne la valide avant l'envoi ; les exceptions remontent à l'équipe. Le périmètre s'élargit quand les réponses sont justes. Réclamations, remboursements et gestes commerciaux restent humains."
+      "q": "Le « commerce agentique », qu'est-ce que ça change pour une boutique en ligne ?",
+      "a": "Le client délègue une partie de l'achat à un agent d'IA : il donne un budget et un délai, l'agent compare et prépare le panier (Direction générale des Entreprises, 14 décembre 2026). Rien ne presse, sauf le catalogue. Un prix sans livraison ou un stock inconnu vous sort de la comparaison."
     },
     {
-      "q": "Combien coûte un agent IA de service client pour une boutique en ligne ?",
-      "a": "L'audit est gratuit. L'agent en production relève du pilote, dès {{prix.pilote}} € HT, et les évolutions après la livraison se facturent {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, comptez d'abord {{prix.sprint}} € HT pour un sprint de cadrage : 10 heures, un prototype éprouvé sur vos messages."
+      "q": "Comment rendre mon site e-commerce visible par les agents IA ?",
+      "a": "Un produit par page, un prix complet, des caractéristiques en texte plutôt que dans une image, et des données lisibles par une machine (le balisage schema.org). Shopify, WooCommerce et PrestaShop en produisent une partie, d'après le guide de l'État cité plus haut. Vérifiez qu'elles disent la même chose que l'écran."
     },
     {
-      "q": "Faut-il changer de plateforme e-commerce ?",
-      "a": "Non. Nous nous branchons sur votre boutique actuelle, Shopify, WooCommerce ou PrestaShop, et sur vos outils de facturation, par leurs API ou par n8n ou Make. Une migration ne se discute que si la plateforme bloque vraiment."
+      "q": "Claude, ChatGPT ou Mistral : lequel pour une boutique ?",
+      "a": "Pour agir dans Shopify, Claude ou ChatGPT : la plateforme publie un connecteur pour chacun, et Mistral n'est pas dans sa liste (décembre 2026). Pour retoucher un visuel, ChatGPT ou Vibe, l'assistant de Mistral, car Claude ne produit pas de photos. Dans tous les cas, une offre d'équipe : ce sont les données de vos clients."
     },
     {
-      "q": "Mon outil de support propose déjà une IA : faut-il un agent sur mesure ?",
-      "a": "Pas forcément. Si votre outil de support répond déjà bien aux demandes courantes, gardez-le. Le sur-mesure se justifie quand l'information est éclatée : messagerie, boutique, portail logistique sans API, suivi du transporteur. L'audit dit si votre outil suffit."
+      "q": "Peut-on écrire des avis clients avec l'IA ?",
+      "a": "Non. Un faux avis est une pratique commerciale trompeuse. En ligne, la loi prévoit jusqu'à cinq ans d'emprisonnement et 750 000 € d'amende (Code de la consommation, article L. 132-2). L'IA peut en revanche lire vos vrais avis et compter les défauts qui reviennent."
     },
     {
-      "q": "Un agent doit-il dire à mon client qu'il parle à une IA ?",
-      "a": "Oui, s'il s'adresse directement au client. Depuis le 2 août 2026, l'article 50 de l'AI Act impose à un chatbot de se signaler comme IA au plus tard au premier échange, sauf si c'est évident. Notre guide détaille qui est visé et quoi afficher."
+      "q": "Que deviennent les données de mes clients ?",
+      "a": "L'outil lit la commande dans votre boutique et n'en garde que le nécessaire, pour une durée écrite avant le lancement. Les données de paiement n'y passent jamais. Dans un assistant comme ChatGPT, écrivez « client A » à la place du nom, et laissez l'adresse de côté."
     },
     {
-      "q": "Faut-il refaire tout mon site pour vendre mieux ?",
-      "a": "Pas toujours. L'arrière-boutique coûte souvent plus cher que la vitrine : ressaisies, erreurs de stock, support débordé. Nous commençons par là, et nous ne parlons de refonte que si le site freine vraiment les ventes."
-    },
-    {
-      "q": "Quelle IA choisir pour une boutique en ligne ?",
-      "a": "Pour les données de la boutique, une offre d'équipe, pas un compte personnel : Claude Team, ChatGPT Business ou Mistral Vibe Team. Shopify documente un connecteur pour Claude ; pour les visuels produits, ChatGPT ou Mistral, car Claude ne génère pas de photos."
-    },
-    {
-      "q": "Peut-on générer des avis clients avec l'IA ?",
-      "a": "Non. Un avis qui ne vient pas d'un client réel est un faux avis, puni de deux ans d'emprisonnement et de 300 000 € d'amende selon Service-Public Entreprendre. L'IA peut en revanche aider à analyser les avis réels."
-    },
-    {
-      "q": "ChatGPT Shopping est-il disponible en France ?",
-      "a": "La page marchands d'OpenAI le dit en ligne aux États-Unis et prévoit d'autres régions. Un onglet pour l'Union européenne a été signalé en août 2026, sans confirmation de la page marchands d'OpenAI. Vérifiez dans votre propre compte ChatGPT avant de bâtir un projet dessus."
-    },
-    {
-      "q": "Comment apparaître dans ChatGPT Shopping ?",
-      "a": "Aucune méthode ne garantit d'apparaître. Les chemins sont un flux produit sur candidature, le catalogue Shopify ou Etsy (Shopify exige une boutique qui vend aux États-Unis) et le web ouvert, où il faut au minimum ne pas bloquer OAI-SearchBot, avoir des fiches produit complètes et cohérentes, et des avis réels."
+      "q": "Le client doit-il savoir qu'une IA lui répond ?",
+      "a": "Si l'outil lui parle directement, oui : l'article 50 de l'AI Act, le règlement européen, le demande depuis le 2 août 2026. Si une personne relit et envoie, la réponse est la sienne."
     }
   ],
   "faq_en": [
@@ -155,181 +135,434 @@
       "a": "No method guarantees it. The paths are a product feed on application, the Shopify or Etsy catalogue (Shopify requires a shop that sells in the United States) and the open web, where at minimum you should not block OAI-SearchBot and should have complete, consistent product pages and real reviews."
     }
   ],
-  "body_sections": [
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Ce que l'IA change dans une boutique en ligne</h2>\n<p>Une commande traverse la boutique, la facturation, le stock et le transporteur. À chaque jonction, quelqu'un recopie ou quelqu'un attend. C'est là que l'IA e-commerce travaille : elle prépare la réponse au client, la fiche produit, l'alerte, et la décision reste à votre équipe. Remboursement, geste commercial, prix, assortiment : elle ne décide d'aucun des quatre.</p>",
-      "html_en": "<h2>What AI changes in an online shop</h2>\n<p>In an online shop, AI helps where work repeats and is spread across several tools: answering order-related requests, moving orders between systems, completing product pages. It prepares the answer or the page; a person approves what commits the brand. It decides neither a refund, nor a goodwill gesture, nor a price, nor the range.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"agent-ia-ecommerce\">Agent IA pour l'e-commerce : répondre à « où est ma commande ? »</h2>\n<p>Un agent IA pour une boutique en ligne est un assistant qui prépare les réponses du service client à partir de vos commandes. Un exemple : un client écrit « je n'ai toujours pas reçu mon colis ». L'agent retrouve la commande par son numéro, lit le statut dans le portail logistique et le suivi du transporteur, rédige la réponse avec la date annoncée et, si le colis est bloqué, propose l'action à un membre de l'équipe. Il ne rembourse rien, ne promet aucun geste commercial et ne traite d'abord que les demandes rattachées à un numéro de commande ; les autres passent par une personne.</p>\n<p>Le même principe vaut pour les retours, avec les règles de retour écrites noir sur blanc. Il repose sur nos <a href=\"/services/agents-ia\">agents IA</a> et sur un <a href=\"/services/agent-support-client\">agent de service client</a> branchée sur votre boutique.</p>",
-      "html_en": "<h2 id=\"ai-agent-ecommerce\">AI agent for e-commerce: answering \"where is my order?\"</h2>\n<p>An AI agent for an online shop is an assistant that prepares customer service replies from your orders. An example: a customer writes \"I still have not received my parcel\". The agent finds the order by its number, reads the status in the logistics portal and the carrier tracking, drafts the reply with the announced date and, if the parcel is stuck, proposes the action to a team member. It refunds nothing, promises no goodwill gesture and at first only handles requests tied to an order number; the others go through a person.</p>\n<p>The same principle applies to returns, with the return rules written down. It rests on our <a href=\"/services/agents-ia\">AI agents</a> and on a <a href=\"/services/agent-support-client\">customer service agent</a> connected to your shop.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Cinq usages, classés par ce qu'ils exigent de vos données</h2>\n<p>La question « où est ma commande ? » exige que la commande et le suivi du colis soient consultables, par API ou, à défaut, par le navigateur. Je la lance en premier : elle revient tous les jours, la réponse dort déjà dans vos outils, et une erreur se rattrape avant l'envoi. L'agent croise le message reçu, la commande, le portail logistique et le suivi du transporteur, puis prépare la réponse. Voir notre page <a href=\"/services/agent-support-client\">agent IA de service client</a> et le guide <a href=\"/ressources/guides/agent-sav-architecture\">architecture d'un agent de SAV</a>.</p>\n<p>Les retours et réclamations exigent des règles écrites. L'agent classe la demande et rassemble le dossier : commande, échanges, état du colis. Sans règle de retour noir sur blanc, il n'a rien à appliquer, et toute exception remonte à une personne. Le cas d'usage <a href=\"/cas-usages/support-sav\">automatiser le service client</a> donne l'ordre des chantiers.</p>\n<p>Les fiches produits dépendent de la qualité des fichiers fournisseurs. L'IA complète et met en forme ce qu'elle reçoit, sans rien y ajouter : un fichier faux donne une fiche fausse, d'où la relecture avant publication.</p>\n<p>Reste la lisibilité par les assistants IA : des fiches produits complètes, identiques partout, et des pages que leurs robots peuvent lire. Nous ne promettons aucune citation. Pour savoir ce que ChatGPT lit avant de recommander un produit, voir plus bas la section sur les assistants IA et notre page <a href=\"/services/referencement-ia\">référencement IA</a>.</p>\n<p>Un agent qui répond directement à vos clients doit se signaler comme IA. Le guide <a href=\"/ressources/guides/chatbot-transparence-article-50\">chatbot et AI Act, article 50</a> dit qui est visé.</p>",
-      "html_en": "<h2>Five uses, and the safeguard for each</h2>\n<ul>\n<li><strong>Answers to \"where is my order\".</strong> The agent combines the message received, the order, the logistics portal and carrier tracking, then prepares the answer. Safeguard: human approval before sending, scope limited at first to requests tied to an order. See <a href=\"/services/agent-support-client\">AI customer service agent</a> and the guide on <a href=\"/ressources/guides/agent-sav-architecture\">customer service agent architecture</a>.</li>\n<li><strong>Returns and complaints.</strong> The agent classifies the request and gathers the file (order, exchanges, parcel status). Safeguard: rules written by the company, exceptions escalated; refunds and goodwill gestures stay human. The use case <a href=\"/cas-usages/support-sav\">automating customer service</a> gives the order to start in.</li>\n<li><strong>Orders between tools.</strong> From the shop to invoicing, stock and the carrier, without re-keying. Safeguard: an alert when a step fails, an action log, manual recovery possible. See <a href=\"/services/automatisations\">process automation</a> or <a href=\"/services/automatisation-n8n\">n8n automation</a>.</li>\n<li><strong>Product pages.</strong> Completed and formatted from supplier data. Safeguard: AI only completes from the data supplied, and a person reviews before publishing.</li>\n<li><strong>Readability for AI assistants.</strong> Complete product pages, identical everywhere, that their crawlers can read. Safeguard: we do not promise to be cited. See <a href=\"/services/referencement-ia\">GEO agency</a>.</li>\n</ul>\n<p>An agent that answers a customer directly must identify itself as AI: the guide on <a href=\"/ressources/guides/chatbot-transparence-article-50\">chatbots and the AI Act, Article 50</a> covers the obligation.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"automatisation-expeditions-marketplaces\">Automatisation des expéditions et des marketplaces</h2>\n<p>Les flux entre outils sont l'usage que personne ne voit tant qu'il marche. Leur vraie menace est la panne silencieuse, d'où une alerte à chaque étape en échec, un journal des actions et une reprise à la main toujours possible. Selon vos outils, cela passe par l'<a href=\"/services/automatisations\">automatisation des processus</a> ou par <a href=\"/services/automatisation-n8n\">n8n</a>.</p>\n<p>Pour les expéditions, le flux relie la commande à l'étiquette du transporteur et au numéro de suivi, que le client retrouve sans écrire au support. Pour une marketplace, il remonte les commandes dans votre outil de gestion et renvoie stock et statut d'expédition. Aucun de ces flux ne fixe un prix ou un assortiment.</p>",
-      "html_en": "<h2 id=\"shipping-marketplaces-automation\">Automation of shipping and marketplaces</h2>\n<p>Flows between tools are the use nobody sees while it works. Their real threat is the silent failure, hence an alert at every failed step, an action log and a manual takeover always possible. Depending on your tools, this goes through <a href=\"/services/automatisations\">process automation</a> or <a href=\"/services/automatisation-n8n\">n8n</a>.</p>\n<p>For shipping, the flow links the order to the carrier label and tracking number, which the customer finds without writing to support. For a marketplace, it feeds orders back into your management tool and returns stock and shipping status. None of these flows sets a price or an assortment.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"assistant-ia-boutique\">Quel assistant IA pour une boutique : Claude, ChatGPT ou Mistral ?</h2>\n<p>Claude (Anthropic), ChatGPT (OpenAI) et Vibe (Mistral AI, anciennement Le Chat) rédigent à partir de ce que vous leur donnez : une fiche produit, une réponse au service client, une synthèse d'avis. Reliés à la boutique par un connecteur MCP, la prise qui branche l'assistant sur un logiciel tiers, ils lisent aussi les commandes et modifient le catalogue, dans la limite des droits que vous accordez. Ils ne connaissent ni vos produits ni vos clients : une personne relit chaque premier jet avant publication.</p>\n<p>La <a href=\"https://www.entreprises.gouv.fr/decryptages-de-nos-experts/comprendre-les-enjeux-de-lintelligence-artificielle-dans-le-commerce\" rel=\"noopener noreferrer\" target=\"_blank\">Direction générale des Entreprises</a> écrit en février 2026 que 9 TPE et PME du commerce sur 10 n'ont pas encore déployé de solution d'intelligence artificielle, et conseille de partir d'un besoin concret. Mon choix de l'outil tient en trois points. Commandes, clients et marges ne vont que dans une offre d'équipe, jamais dans un compte personnel : prix, entraînement et hébergement de Claude Team, ChatGPT Business et Mistral Vibe Team sont dans <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">le comparatif des offres d'équipe</a>. Pour agir dans une boutique Shopify, Shopify documente un connecteur pour Claude, avec ses limites (plus bas). Pour les visuels produits, Claude n'est pas l'outil : <a href=\"https://support.claude.com/en/articles/9002504-can-claude-produce-images\" rel=\"noopener noreferrer\" target=\"_blank\">son aide</a> indique qu'il ne génère ni photos ni illustrations, seulement des schémas et des graphiques en HTML et SVG, alors que ChatGPT et <a href=\"https://docs.mistral.ai/vibe/work/image-generation\" rel=\"noopener noreferrer\" target=\"_blank\">Vibe</a> génèrent et retouchent des images.</p>\n<p>Côté prix, comptez 25 $ par personne et par mois en mensuel chez Claude Team ou ChatGPT Business : 75 $ pour une boutique de trois personnes, contre 74,97 $ chez Mistral Vibe Team (24,99 $ par utilisateur). Prix affichés en dollars par les éditeurs ; votre facture peut être en euros et TTC.</p>\n<h3 id=\"consignes-boutique\">Quatre consignes à coller</h3>\n<p>Chaque consigne interdit d'aller au-delà de la source et réclame la liste de ce qui manque. Complétez les crochets et collez.</p>\n<p><strong>La fiche produit, à partir de la fiche fournisseur.</strong> Les trois outils s'y prêtent. Le risque n'est pas le style, c'est l'invention : une matière, une dimension ou une compatibilité qui n'est pas dans la fiche fournisseur devient une promesse faite au client.</p>\n<pre><code>Voici la fiche fournisseur d'un produit : [texte ou tableau].\n1. Rédige une fiche produit pour notre boutique : un titre de 70 caractères au plus, trois phrases d'accroche, une liste des caractéristiques, une section entretien.\n2. N'écris aucune caractéristique, dimension, matière ou certification absente de la fiche fournisseur.\n3. Liste à la fin ce qui manque pour qu'un client décide (taille, compatibilité, délai), sous le titre « À compléter ».\nTon : [ton de la marque], vouvoiement.</code></pre>\n<p><strong>Les réponses types du service client.</strong> Préparez des modèles avec l'assistant, sans y coller les messages réels des clients avec leur nom, leur adresse ou leur numéro de commande.</p>\n<pre><code>Voici nos conditions de retour et de livraison : [texte].\nRédige 8 réponses types pour les demandes les plus courantes : colis en retard, produit abîmé, retour hors délai, échange de taille, remboursement, adresse erronée, annulation, facture.\nChaque réponse : 5 phrases au plus, cite la règle applicable de nos conditions, et indique entre crochets les informations à vérifier dans la commande.\nN'invente aucun geste commercial : écris [geste éventuel à décider].</code></pre>\n<p><strong>La synthèse des avis clients.</strong> L'assistant aide à lire 300 avis réels et à en tirer les défauts qui reviennent. Il n'en écrit jamais : la règle est posée plus bas.</p>\n<pre><code>Voici [N] avis clients sur [produit], sans nom ni pseudonyme : [avis].\n1. Classe les reproches en catégories, avec le nombre d'avis par catégorie.\n2. Pour chaque catégorie, une citation courte, telle quelle.\n3. Distingue ce qui relève du produit, de la livraison et du service client.\nN'écris aucun avis, aucune réponse publique, aucun chiffre qui n'est pas dans les avis.</code></pre>\n<p><strong>Agir dans la boutique, en lecture seule d'abord.</strong> Je n'ouvre l'écriture qu'après avoir vérifié, sur plusieurs dizaines de demandes, que les propositions sont justes. Le détail de la connexion est dans notre guide pour <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress et Shopify</a> ; si vous voulez que quelqu'un branche l'assistant à votre catalogue avec les droits bien réglés, c'est le travail de notre <a href=\"/services/integration-claude\">service d'intégration de Claude</a>.</p>\n<pre><code>Liste les 20 produits actifs dont le stock est inférieur à [seuil], avec leurs ventes des 30 derniers jours.\nNe modifie rien. Propose seulement une liste de réassort, que je validerai.</code></pre>\n<p>Pour les visuels, précisez ce qui ne change pas : l'<a href=\"https://openai.com/academy/image-generation/\" rel=\"noopener noreferrer\" target=\"_blank\">Academy d'OpenAI</a> recommande, pour une retouche, une consigne du type « Change only X. Keep everything else exactly the same ». Un décor généré aide à vendre. Un produit retouché qui ne ressemble plus à celui livré crée des retours et des litiges : gardez au moins une photo réelle du produit sur chaque fiche.</p>\n<h3 id=\"donnees-clients-boutique\">Les données clients qui restent dans la boutique</h3>\n<table><thead><tr><th>Donnée</th><th>Remplacer par</th></tr></thead><tbody>\n<tr><td>Nom, e-mail, téléphone, adresse d'un client</td><td>« Client A », ville ou département si utile</td></tr>\n<tr><td>Numéro de commande rattaché à une personne</td><td>« Commande 1 », avec seulement les produits et les dates</td></tr>\n<tr><td>Données de paiement</td><td>Rien, jamais</td></tr>\n<tr><td>Historique d'achat nominatif</td><td>Des totaux par produit ou par segment</td></tr>\n<tr><td>Prix d'achat et conditions de vos fournisseurs</td><td>Rien, ou des indices (base 100) si l'analyse l'exige</td></tr>\n</tbody></table>\n<p>Pour écrire la règle de l'équipe et la liste des outils autorisés, partez du <a href=\"/ressources/outils/charte-ia-entreprise\">modèle de charte IA</a>.</p>\n<h3 id=\"non-a-l-outil-boutique\">Quand je dis non à l'outil</h3>\n<p>Si votre équipe colle déjà des messages clients dans des comptes gratuits, ouvrez d'abord une offre d'équipe, avant de choisir l'outil. Si vos fiches fournisseurs sont incomplètes, attendez : l'assistant comblera les trous par des inventions, et c'est la source qu'il faut compléter. Et n'ouvrez pas l'écriture dans la boutique dès le premier jour. Je démarre par les réponses types du service client : elles n'exigent aucune donnée réelle, et vous voyez vite si vos conditions de vente sont assez claires pour être résumées. Les fiches produits suivent, quand la fiche fournisseur est complète.</p>",
-      "html_en": "<h2 id=\"which-ai-assistant-shop\">Which AI assistant for a shop: Claude, ChatGPT or Mistral?</h2>\n<p>Claude (Anthropic), ChatGPT (OpenAI) and Vibe (Mistral AI, formerly Le Chat) write from what you give them: a product page, a customer service reply, a review summary. Connected to the shop through an MCP connector, the plug that links the assistant to third-party software, they can also read orders and edit the catalogue, within the rights you grant. They know neither your products nor your customers: a person reviews every first draft before publishing.</p>\n<p>The <a href=\"https://www.entreprises.gouv.fr/decryptages-de-nos-experts/comprendre-les-enjeux-de-lintelligence-artificielle-dans-le-commerce\" rel=\"noopener noreferrer\" target=\"_blank\">French Directorate General for Enterprises</a> wrote in February 2026 that 9 in 10 small and medium retailers have not yet deployed an AI solution, and advises starting from a concrete need. My choice of tool comes down to three points. Orders, customers and margins go only into a team plan, never a personal account: prices, training settings and hosting for Claude Team, ChatGPT Business and Mistral Vibe Team are in <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">the team plan comparison</a>. To act inside a Shopify shop, Shopify documents a connector for Claude, with its limits (below). For product images, Claude is not the tool: <a href=\"https://support.claude.com/en/articles/9002504-can-claude-produce-images\" rel=\"noopener noreferrer\" target=\"_blank\">its help page</a> says it does not generate photos or illustrations, only diagrams and charts in HTML and SVG, whereas ChatGPT and <a href=\"https://docs.mistral.ai/vibe/work/image-generation\" rel=\"noopener noreferrer\" target=\"_blank\">Vibe</a> generate and edit images.</p>\n<p>On price, count $25 per person per month billed monthly for Claude Team or ChatGPT Business: $75 for a three-person shop, against $74.97 for Mistral Vibe Team ($24.99 per user). Prices as displayed in dollars by the vendors; your invoice may be in euros and include VAT.</p>\n<h3 id=\"prompts-shop\">Four prompts to paste</h3>\n<p>Each prompt forbids going beyond the source and asks for the list of what is missing. Fill in the brackets and paste.</p>\n<p><strong>The product page, from the supplier sheet.</strong> All three tools can do it. The risk is not style, it is invention: a material, a dimension or a compatibility that is not in the supplier sheet becomes a promise made to the customer.</p>\n<pre><code>Here is a product's supplier sheet: [text or table].\n1. Write a product page for our shop: a title of 70 characters at most, three hook sentences, a list of features, a care section.\n2. Write no feature, dimension, material or certification that is absent from the supplier sheet.\n3. At the end, list what is missing for a customer to decide (size, compatibility, lead time), under the heading \"To complete\".\nTone: [brand tone], formal \"you\".</code></pre>\n<p><strong>Standard customer service replies.</strong> Prepare templates with the assistant, without pasting real customer messages with their name, address or order number.</p>\n<pre><code>Here are our return and delivery terms: [text].\nWrite 8 standard replies for the most common requests: late parcel, damaged product, return outside the deadline, size exchange, refund, wrong address, cancellation, invoice.\nEach reply: 5 sentences at most, quote the applicable rule from our terms, and mark in brackets the information to check in the order.\nInvent no goodwill gesture: write [possible gesture to decide].</code></pre>\n<p><strong>The customer review summary.</strong> The assistant helps read 300 real reviews and pull out the flaws that keep coming back. It never writes any: the rule is set out below.</p>\n<pre><code>Here are [N] customer reviews of [product], with no name or pseudonym: [reviews].\n1. Sort the complaints into categories, with the number of reviews per category.\n2. For each category, one short quote, as written.\n3. Separate what concerns the product, the delivery and customer service.\nWrite no review, no public reply, no figure that is not in the reviews.</code></pre>\n<p><strong>Acting inside the shop, read-only first.</strong> I only open write access after checking, on several dozen requests, that the proposals are right. The details of the connection are in our guide to <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecting Claude to WordPress and Shopify</a>; if you want someone to plug the assistant into your catalogue with the rights set properly, that is the work of our <a href=\"/services/integration-claude\">Claude integration service</a>.</p>\n<pre><code>List the 20 active products whose stock is below [threshold], with their sales over the last 30 days.\nChange nothing. Only suggest a restock list, which I will approve.</code></pre>\n<p>For images, state what must not change: the <a href=\"https://openai.com/academy/image-generation/\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI Academy</a> recommends, for an edit, a prompt such as \"Change only X. Keep everything else exactly the same\". A generated setting helps sell. An edited product that no longer looks like the one delivered creates returns and disputes: keep at least one real photo of the product on every page.</p>\n<h3 id=\"customer-data-shop\">Customer data that stays in the shop</h3>\n<table><thead><tr><th>Data</th><th>Replace with</th></tr></thead><tbody>\n<tr><td>A customer's name, email, phone, address</td><td>\"Customer A\", town or département if useful</td></tr>\n<tr><td>Order number tied to a person</td><td>\"Order 1\", with only the products and dates</td></tr>\n<tr><td>Payment data</td><td>Nothing, ever</td></tr>\n<tr><td>Named purchase history</td><td>Totals per product or per segment</td></tr>\n<tr><td>Purchase prices and supplier terms</td><td>Nothing, or indices (base 100) if the analysis needs them</td></tr>\n</tbody></table>\n<p>To write the team rule and the list of approved tools, start from the <a href=\"/ressources/outils/charte-ia-entreprise\">AI policy template</a>.</p>\n<h3 id=\"say-no-shop\">When I say no to the tool</h3>\n<p>If your team already pastes customer messages into free accounts, open a team plan first, before choosing the tool. If your supplier sheets are incomplete, wait: the assistant will fill the gaps with inventions, and it is the source that needs completing. And do not open write access in the shop on day one. I start with standard customer service replies: they need no real data, and you quickly see whether your terms of sale are clear enough to be summarised. Product pages follow, once the supplier sheet is complete.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"assistants-ia-boutique\">ChatGPT Shopping, connecteur Claude : ce que les assistants font d'une boutique</h2>\n<p>Deux assistants IA touchent aujourd'hui une boutique, dans deux sens. Dans le premier, le client demande à ChatGPT. Selon l'<a href=\"https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>, les produits affichés ne sont pas des publicités : ChatGPT choisit en tenant compte de la demande de la personne, de son contexte et de métadonnées structurées fournies par des tiers, comme le prix et la description. Une boutique ne contrôle donc pas le classement ; elle contrôle la qualité et la cohérence de ses données à la source. Côté Shopify, la <a href=\"https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">page « Selling on ChatGPT »</a> pose des conditions : une boutique qui vend à des clients aux États-Unis (elle peut être basée ailleurs), des produits éligibles à Shopify Catalog, des conditions générales, une politique de confidentialité et une politique de retour renseignées. Le canal est actif par défaut pour les boutiques éligibles, et il n'y a pas de frais au-delà des frais de paiement habituels. Vérifiez dans votre administration Shopify si votre boutique figure dans la liste avant de bâtir quoi que ce soit dessus.</p>\n<h3 id=\"chatgpt-shopping-chemins\">Trois chemins par lesquels un produit arrive dans ChatGPT</h3>\n<p>Le premier est le flux produit direct : OpenAI le documente dans le cadre de l'<a href=\"https://developers.openai.com/commerce/guides/get-started\" rel=\"noopener noreferrer\" target=\"_blank\">Agentic Commerce Protocol</a>, sur candidature, et sa <a href=\"https://chatgpt.com/merchants/\" rel=\"noopener noreferrer\" target=\"_blank\">page marchands</a> parle d'une liste d'attente. Le deuxième passe par la plateforme : pour Shopify et Etsy, la page marchands écrit que le catalogue est déjà intégré, sans candidature ni réglage. Le troisième est le web ouvert, le seul qu'une boutique hors Shopify et hors programme contrôle seule : OAI-SearchBot, le robot de la recherche de ChatGPT, doit pouvoir lire vos pages produit, d'après la <a href=\"https://developers.openai.com/api/docs/bots\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'OpenAI sur ses robots</a>.</p>\n<h3 id=\"chatgpt-shopping-france\">Et en France ?</h3>\n<p>La page marchands d'OpenAI écrit que le shopping est en ligne pour les utilisateurs de ChatGPT aux États-Unis, et qu'il s'étendra à d'autres régions avec le temps. Un onglet Shopping pour des utilisateurs de l'Union européenne, sans paiement dans l'application, a été signalé en août 2026 et <a href=\"https://www.seroundtable.com/shopping-pinned-to-chatgpt-sidebar-41893.html\" rel=\"noopener noreferrer\" target=\"_blank\">relayé par Search Engine Roundtable</a> ; la page marchands ne le confirme pas. Sur le paiement, les deux sources ne décrivent pas la même chose : OpenAI écrit qu'elle s'éloigne d'un achat autonome dans ChatGPT pour privilégier la découverte, avec un achat conclu chez le marchand, alors que l'aide de Shopify décrit un paiement agentique dans ChatGPT, actif par défaut pour les boutiques éligibles. Ma position : ne bâtissez pas un projet sur ce canal tant qu'une boutique qui ne vend qu'en France n'y a pas accès, et choisissez des corrections qui servent aussi Google.</p>\n<h3 id=\"chatgpt-shopping-corrections\">Trois corrections de catalogue qui valent même sans flux</h3>\n<p>D'abord les fiches produit : complètes, factuelles, identiques partout. La <a href=\"https://developers.openai.com/commerce/specs/file-upload/products\" rel=\"noopener noreferrer\" target=\"_blank\">spécification de flux d'OpenAI</a> sert de pense-bête : un titre concis (150 caractères au plus), une description en texte brut (5 000 au plus), une marque et un nom de vendeur réels, jamais des valeurs de remplissage, un identifiant stable par article ou variante, et un code-barres GTIN seulement si vous en avez un, sans en inventer. OpenAI écrit aussi que les prix viennent de tiers et mettent du temps à se mettre à jour : prix et stock doivent donc être les mêmes sur la page, dans votre flux Google Merchant Center et partout ailleurs.</p>\n<p>Ensuite les robots. Ne bloquez pas OAI-SearchBot dans le robots.txt, et comptez environ 24 heures pour qu'un changement soit pris en compte. GPTBot, l'agent d'entraînement des modèles, est un réglage indépendant : bloquer l'un n'implique pas de bloquer l'autre.</p>\n<p>Enfin les avis, rattachés au bon produit. ChatGPT affiche des résumés d'avis qu'il génère à partir de sites publics, et OpenAI ne vérifie ni les avis ni les notes. Collectez les avis sur la page du produit concerné, répondez-y, ne les achetez jamais : un avis de boutique collé sur toutes les fiches brouille le signal.</p>\n<h3 id=\"chatgpt-shopping-mesurer\">Mesurer sans se raconter d'histoires</h3>\n<p>Constituez un petit panel de questions d'acheteur, dans votre langue, et relevez chaque mois quels produits et quelles boutiques sont nommés, avec quelles sources ; le protocole est dans le <a href=\"/ressources/guides/mesurer-visibilite-ia-chatgpt\">guide pour mesurer sa visibilité dans ChatGPT</a>, et la méthode générale dans celui de l'<a href=\"/ressources/guides/audit-geo-pme\">audit GEO</a>. Une réponse isolée ne prouve rien : elles varient. Aucune de ces corrections ne garantit d'être recommandé.</p>\n<h3 id=\"connecteur-claude-shopify\">Dans l'autre sens : le connecteur Shopify pour Claude</h3>\n<p>Dans le second sens, c'est le commerçant qui demande à l'assistant. D'après l'<a href=\"https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Shopify</a>, le connecteur Shopify pour Claude permet de gérer produits, collections, stocks, commandes, clients, remises et statistiques, dans la limite des accès que vous approuvez. Il ne peut ni rembourser, ni annuler ou encaisser une commande, ni traiter un retour, même avec l'accès en écriture, et il ne modifie pas le thème publié. C'est la même ligne que nous tenons pour un agent de support : il prépare, une personne décide des remboursements.</p>\n<h3 id=\"faux-avis-loi\">Faux avis : ce que dit la loi</h3>\n<p>Un point de loi pour l'une et l'autre direction : publier de faux avis ou modifier de vrais avis est une pratique commerciale déloyale, et le professionnel doit vérifier que l'auteur d'un avis a bien acheté ou utilisé le produit ; <a href=\"https://entreprendre.service-public.gouv.fr/actualites/A15721\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public Entreprendre</a> indique deux ans d'emprisonnement et 300 000 € d'amende. Notre lecture : un avis rédigé par une IA à la place d'un client n'est pas l'avis d'un client, nous n'en écrivons donc aucun.</p>",
-      "html_en": "<h2 id=\"ai-assistants-shop\">ChatGPT Shopping, Claude connector: what assistants do with a shop</h2>\n<p>Two AI assistants touch a shop today, in two directions. In the first, the customer asks ChatGPT. According to <a href=\"https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's help</a>, the products shown are not ads: ChatGPT chooses by taking into account the person's request, their context and structured metadata supplied by third parties, such as price and description. A shop therefore does not control the ranking; it controls the quality and consistency of its data at the source. On the Shopify side, the <a href=\"https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">\"Selling on ChatGPT\" page</a> sets conditions: a shop that sells to customers in the United States (it can be based elsewhere), products eligible for Shopify Catalog, and completed terms of service, privacy policy and return policy. The channel is active by default for eligible shops, with no fees beyond the usual payment processing fees. Check in your Shopify admin whether your shop appears in the list before building anything on it.</p>\n<h3 id=\"chatgpt-shopping-paths\">Three paths by which a product reaches ChatGPT</h3>\n<p>The first is the direct product feed: OpenAI documents it under the <a href=\"https://developers.openai.com/commerce/guides/get-started\" rel=\"noopener noreferrer\" target=\"_blank\">Agentic Commerce Protocol</a>, on application, and its <a href=\"https://chatgpt.com/merchants/\" rel=\"noopener noreferrer\" target=\"_blank\">merchants page</a> mentions a waitlist. The second goes through the platform: for Shopify and Etsy, that page says the catalogue is already integrated, with no application or setup. The third is the open web, the only one a shop outside Shopify and outside the programme controls alone: OAI-SearchBot, the crawler behind ChatGPT search, must be able to read your product pages, according to <a href=\"https://developers.openai.com/api/docs/bots\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's documentation on its crawlers</a>.</p>\n<h3 id=\"chatgpt-shopping-france-en\">And in France?</h3>\n<p>OpenAI's merchants page says shopping is live for ChatGPT users in the United States and will expand to other regions over time. A Shopping tab for users in the European Union, with no in-app payment, was reported in August 2026 and <a href=\"https://www.seroundtable.com/shopping-pinned-to-chatgpt-sidebar-41893.html\" rel=\"noopener noreferrer\" target=\"_blank\">relayed by Search Engine Roundtable</a>; the merchants page does not confirm it. On payment, the two sources do not describe the same thing: OpenAI writes that it is moving away from standalone purchases inside ChatGPT to favour discovery, with the purchase completed at the merchant, whereas Shopify's help describes agentic checkout in ChatGPT, active by default for eligible shops. My position: do not build a project on this channel while a shop that sells only in France has no access to it, and choose fixes that also serve Google.</p>\n<h3 id=\"chatgpt-shopping-fixes\">Three catalogue fixes that pay off even without a feed</h3>\n<p>First the product pages: complete, factual, identical everywhere. <a href=\"https://developers.openai.com/commerce/specs/file-upload/products\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's feed specification</a> works as a checklist: a concise title (150 characters at most), a plain-text description (5,000 at most), a real brand and seller name, never placeholders, a stable ID per item or variant, and a GTIN barcode only if you have one, never invented. OpenAI also writes that prices come from third parties and take time to update: price and stock must therefore be the same on the page, in your Google Merchant Center feed and everywhere else.</p>\n<p>Then the crawlers. Do not block OAI-SearchBot in robots.txt, and allow about 24 hours for a change to be picked up. GPTBot, the model training crawler, is an independent setting: blocking one does not mean blocking the other.</p>\n<p>Finally the reviews, attached to the right product. ChatGPT shows review summaries it generates from public sites, and OpenAI verifies neither the reviews nor the ratings. Collect reviews on the page of the product concerned, answer them, never buy them: a shop review pasted on every page blurs the signal.</p>\n<h3 id=\"chatgpt-shopping-measure\">Measuring without fooling yourself</h3>\n<p>Build a small panel of buyer questions, in your language, and note each month which products and which shops are named, with which sources; the protocol is in the <a href=\"/ressources/guides/mesurer-visibilite-ia-chatgpt\">guide to measuring your visibility in ChatGPT</a>, and the general method in the <a href=\"/ressources/guides/audit-geo-pme\">GEO audit</a> guide. A single answer proves nothing: they vary. None of these fixes guarantees a recommendation.</p>\n<h3 id=\"claude-shopify-connector\">The other way round: the Shopify connector for Claude</h3>\n<p>In the second direction, the merchant asks the assistant. According to <a href=\"https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Shopify's help</a>, the Shopify connector for Claude lets you manage products, collections, inventory, orders, customers, discounts and analytics, within the access you approve. It cannot refund, cancel or capture an order, or process a return, even with write access, and it does not edit the published theme. It is the same line we hold for a support agent: it prepares, a person decides refunds.</p>\n<h3 id=\"fake-reviews-law\">Fake reviews: what the law says</h3>\n<p>A point of law in both directions: publishing fake reviews or altering real ones is an unfair commercial practice, and the business must check that a review's author actually bought or used the product; <a href=\"https://entreprendre.service-public.gouv.fr/actualites/A15721\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public Entreprendre</a> states two years' imprisonment and a €300,000 fine. Our reading: a review written by an AI in place of a customer is not a customer's review, so we write none.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Agence IA pour l'e-commerce : deux projets</h2>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> vend en ligne depuis Montpellier, sur Shopify. Une demande de SAV oblige à croiser Gmail, Shopify, le portail logistique et le suivi du transporteur : l'agent que nous avons construit sur Claude Managed Agents prépare la réponse. La première version ne traite que les demandes rattachées à un numéro de commande. Elle est en test, en conditions réelles.</p>\n<p><a href=\"/cas-clients/balzeo\">Balzeo</a>, marque de gourdes écoresponsables, est notre cas côté site. Migration en huit semaines d'un headless CMS vers <a href=\"/services/wordpress\">WordPress et WooCommerce</a> : chargement mobile de 5,2 à 2,4 secondes, maintenance de 500 à 80 euros par mois. Le volet IA se limite à un fichier llms.txt et à une optimisation SEO et GEO.</p>",
-      "html_en": "<h2>AI agency for e-commerce: two projects</h2>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> sells online from Montpellier, on a Shopify shop. Waimia built a customer service agent on Claude Managed Agents, connected to Gmail, Shopify, the logistics portal and the carriers. It prepares the answer, a person approves it before sending. The first version only handles requests tied to an order number. It is in testing, under real conditions, and no impact figure is published.</p>\n<p><a href=\"/cas-clients/balzeo\">Balzeo</a>, an eco-responsible water bottle brand, migrated to <a href=\"/services/wordpress\">WordPress and WooCommerce</a> in eight weeks. Site strand, built by VirtuoseWeb: mobile load time from 5.2 to 2.4 seconds, maintenance from 500 to 80 euros a month. AI strand: an llms.txt file and SEO and GEO optimisation, with no published measurement. No agent acts on this shop.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>. Nous suivons une commande de la boutique au colis, puis une question client de la boîte mail à la réponse, et vous savez où le temps se perd. Les prix sont sur la page des <a href=\"/tarifs\">tarifs</a>. Avant l'audit, le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur ROI</a> donne un ordre de grandeur sur le temps perdu en ressaisies.</p>",
-      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>, 45 minutes: the path of an order and of a customer question. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, as on the <a href=\"/tarifs\">pricing</a> page.</p>"
-    }
-  ],
-  "methodSteps": [
-    {
-      "num": "01",
-      "label_fr": "Audit gratuit de 45 minutes",
-      "label_en": "Free 45-minute audit",
-      "body_fr": "Nous suivons le trajet d'une commande, puis celui d'une question client, chez vous. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
-      "body_en": "We follow the path of an order and of a customer question in your shop. Within three business days, you receive a written task map and one or two ranked projects."
-    },
-    {
-      "num": "02",
-      "label_fr": "Sprint de cadrage, facultatif : un prototype testé",
-      "label_en": "Optional scoping sprint: a tested prototype",
-      "body_fr": "Dix heures sur le premier chantier, flux de commande ou demandes liées à une commande, avec vos vrais messages comme banc d'essai. À la sortie : un prototype éprouvé et un plan.",
-      "body_en": "Ten hours to scope the first project (the order flow or order-related requests) and test it on your real messages. You leave with a tested prototype and a plan, not yet with a system in production."
-    },
-    {
-      "num": "03",
-      "label_fr": "Pilote : l'agent de service client en production",
-      "label_en": "Pilot: the customer service agent in production",
-      "body_fr": "L'agent est branché à votre messagerie, à votre boutique et à votre suivi de colis, avec un périmètre étroit au départ. Il s'élargit question par question, à mesure que les réponses se révèlent justes. Le délai est écrit dans votre devis.",
-      "body_en": "Wired to your mailbox, your shop and your parcel tracking, limited at first to requests tied to an order. Every answer is approved before it is sent; the scope widens question by question. The pilot starts from {{prix.pilote.en}} € ex VAT. The timeline is written in your quote."
-    },
-    {
-      "num": "04",
-      "label_fr": "Catalogue et suivi",
-      "label_en": "Catalogue and tracking",
-      "body_fr": "Les fiches se complètent depuis les données fournisseurs. Un tableau des flux tient les comptes : commandes passées, erreurs, messages traités.",
-      "body_en": "Pages completed from supplier data, reviewed before publishing, and a flow dashboard: orders passed, errors, messages handled."
-    }
-  ],
-  "offer_sections": [
-    {
-      "type": "market-cases",
-      "anchor": "etudes-de-cas-du-marche",
-      "background": "paper-3",
-      "variant": "full",
-      "kicker_fr": "§ Études de cas du marché",
-      "kicker_en": "§ Market case studies",
-      "h2_fr": "Études de cas du marché : e-commerce et service client",
-      "h2_en": "Market case studies: e-commerce and customer service",
-      "intro_fr": "Quatre cas publiés par des éditeurs de logiciels : deux marques vendues en ligne (UKLASH, Cabau Lifestyle), un spa américain et Klarna, qui n'est pas une PME mais dont l'expérience a appris quelque chose au marché. Aucun n'est un client de Waimia : lisez les chiffres comme des annonces d'éditeur.",
-      "intro_en": "Four cases published by software vendors: two brands sold online (UKLASH, Cabau Lifestyle), a US spa and Klarna, which is not an SMB but whose experience taught the market something. None is a Waimia client: read the figures as vendor announcements.",
-      "groups": [
-        {
-          "function": "support-sav"
-        }
-      ]
-    },
-    {
-      "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Du prototype à la production",
-      "kicker_en": "§ From prototype to production",
-      "h2_fr": "Prix de l'IA et de l'automatisation pour une boutique en ligne",
-      "h2_en": "Price of AI and automation for an online shop",
-      "lede_fr": "Le pilote met l'agent ou le flux en production. Si le périmètre reste flou, un sprint à prix fixe l'éprouve d'abord sur vos messages.",
-      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint first delivers a prototype tested on your orders and messages. Going into production is part of the pilot. You keep everything.",
-      "tiers": [
-        {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
-          "features_fr": [
-            "Cadrage du premier chantier : flux de commande ou demandes liées à une commande",
-            "Un prototype testé sur vos vrais messages",
-            "Branché sur votre plateforme actuelle, sans migration",
-            "Un plan qui chiffre la mise en production"
-          ],
-          "features_en": [
-            "Scoping of the first project: order flow or order-related requests",
-            "A prototype tested on your real messages",
-            "Wired to your current platform, no migration",
-            "A plan that prices going into production"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Pilote",
-          "name_en": "Pilot",
-          "price": "dès {{prix.pilote}} €",
-          "period_fr": "mise en production · HT",
-          "period_en": "going into production · ex VAT",
-          "features_fr": [
-            "Agent de service client ou flux de commande en production",
-            "Validation humaine avant l'envoi, journal des actions",
-            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
-            "Vous gardez les workflows, les accès et les données"
-          ],
-          "features_en": [
-            "Customer service agent or order flow in production",
-            "Human approval before sending, action log",
-            "Changes after delivery: {{prix.horaire}} € ex VAT an hour, no forced subscription",
-            "You keep the workflows, the access and the data"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=automatisations&intent=suite",
-            "variant": "ghost"
-          }
-        }
-      ]
-    }
-  ],
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25",
   "caseRefs": [
     "brow-x-professionnel",
     "balzeo"
+  ],
+  "sections": [
+    {
+      "type": "hero-sector",
+      "background": "paper",
+      "hero_variant": "editorial",
+      "dept_fr": "Métier",
+      "dept_en": "Métier",
+      "h1_fr": "IA pour l'e-commerce : support client, commandes et catalogue",
+      "h1_en": "IA pour l'e-commerce : support client, commandes et catalogue",
+      "lead_fr": "Lundi, 8 h 30. Les messages du week-end demandent presque tous la même chose : où est ma commande ? Nous construisons l'outil qui retrouve le colis, prépare la réponse et complète vos fiches produits. Remboursements, prix et gestes commerciaux restent à votre équipe.",
+      "lead_en": "Lundi, 8 h 30. Les messages du week-end demandent presque tous la même chose : où est ma commande ? Nous construisons l'outil qui retrouve le colis, prépare la réponse et complète vos fiches produits. Remboursements, prix et gestes commerciaux restent à votre équipe.",
+      "cta": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "Comment se passe l'audit",
+        "href": "/audit-ia-pme",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "pain-severity-list",
+      "background": "ink",
+      "h2_fr": "Une journée de boutique, entre deux colis à fermer",
+      "h2_en": "Une journée de boutique, entre deux colis à fermer",
+      "items": [
+        {
+          "severity": "critical",
+          "title_fr": "IA e-commerce : elle retrouve la commande, vous décidez du remboursement",
+          "title_en": "IA e-commerce : elle retrouve la commande, vous décidez du remboursement",
+          "desc_fr": "Dans une boutique en ligne, l'intelligence artificielle prépare la réponse à « où est ma commande ? », complète les fiches produits et classe les retours. Une personne relit avant l'envoi. Waimia la branche à WooCommerce ou à Shopify et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Pour vingt messages par semaine, des réponses types suffisent.",
+          "desc_en": "Dans une boutique en ligne, l'intelligence artificielle prépare la réponse à « où est ma commande ? », complète les fiches produits et classe les retours. Une personne relit avant l'envoi. Waimia la branche à WooCommerce ou à Shopify et à votre messagerie, dès {{prix.pilote}} € HT, sur devis. Pour vingt messages par semaine, des réponses types suffisent."
+        },
+        {
+          "severity": "low",
+          "title_fr": "8 h 30, la boîte de la boutique",
+          "title_en": "8 h 30, la boîte de la boutique",
+          "desc_fr": "Numéro, adresse, suivi, réponse : les trois premiers dorment dans vos outils. La réponse, quelqu'un doit encore l'écrire.",
+          "desc_en": "Numéro, adresse, suivi, réponse : les trois premiers dorment dans vos outils. La réponse, quelqu'un doit encore l'écrire."
+        },
+        {
+          "severity": "low",
+          "title_fr": "11 h, le fichier du fournisseur",
+          "title_en": "11 h, le fichier du fournisseur",
+          "desc_fr": "Deux cents références arrivent dans un tableur. Des dimensions manquent, et une couleur s'appelle « RG-04 ».",
+          "desc_en": "Deux cents références arrivent dans un tableur. Des dimensions manquent, et une couleur s'appelle « RG-04 »."
+        },
+        {
+          "severity": "low",
+          "title_fr": "17 h, le stock",
+          "title_en": "17 h, le stock",
+          "desc_fr": "La boutique annonce trois pièces, l'entrepôt en compte une. La vente est annulée, et le client demande pourquoi.",
+          "desc_en": "La boutique annonce trois pièces, l'entrepôt en compte une. La vente est annulée, et le client demande pourquoi."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"commande\">« Où est ma commande ? » : l'outil cherche, vous relisez, la réponse part</h2>\n<p>Le client écrit « toujours rien reçu ». L'outil retrouve la commande par son numéro, lit le suivi du transporteur et prépare la réponse avec la date annoncée. Un colis bloqué remonte en haut de la liste, avec son dossier. La décision est à vous.</p>\n<p>Au début, il ne traite que les messages qui portent un numéro de commande. Son travail s'élargit question par question, quand ses réponses tombent juste. Chez <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, boutique Shopify de Montpellier, un agent construit ainsi est en test : une personne relit chaque envoi.</p>\n<p>L'étape suivante compte plus encore pour l'expérience client : annoncer un retard avant la question. Aucune IA n'y est nécessaire, une date dépassée suffit.</p>",
+      "html_en": "<h2 id=\"commande\">« Où est ma commande ? » : l'outil cherche, vous relisez, la réponse part</h2>\n<p>Le client écrit « toujours rien reçu ». L'outil retrouve la commande par son numéro, lit le suivi du transporteur et prépare la réponse avec la date annoncée. Un colis bloqué remonte en haut de la liste, avec son dossier. La décision est à vous.</p>\n<p>Au début, il ne traite que les messages qui portent un numéro de commande. Son travail s'élargit question par question, quand ses réponses tombent juste. Chez <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, boutique Shopify de Montpellier, un agent construit ainsi est en test : une personne relit chaque envoi.</p>\n<p>L'étape suivante compte plus encore pour l'expérience client : annoncer un retard avant la question. Aucune IA n'y est nécessaire, une date dépassée suffit.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Sept messages de la boîte contact@, et qui répond",
+      "heading_en": "Sept messages de la boîte contact@, et qui répond",
+      "caption_fr": "La septième réponse peut partir seule. Depuis le 19 juin 2026, une boutique en ligne doit afficher un bouton « renoncer au contrat ici ». Elle envoie ensuite un accusé de réception, avec la date et l'heure (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article D. 221-5</a>). Une règle fixe s'en charge, sans IA.",
+      "caption_en": "La septième réponse peut partir seule. Depuis le 19 juin 2026, une boutique en ligne doit afficher un bouton « renoncer au contrat ici ». Elle envoie ensuite un accusé de réception, avec la date et l'heure (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article D. 221-5</a>). Une règle fixe s'en charge, sans IA.",
+      "columns_fr": [
+        "Le client écrit",
+        "L'outil retrouve",
+        "Il prépare",
+        "Vous décidez"
+      ],
+      "columns_en": [
+        "Le client écrit",
+        "L'outil retrouve",
+        "Il prépare",
+        "Vous décidez"
+      ],
+      "rows_fr": [
+        [
+          "« Où est mon colis ? »",
+          "La commande, le suivi du transporteur",
+          "La réponse, avec la date annoncée",
+          "Relire, envoyer"
+        ],
+        [
+          "« Je voudrais le retourner »",
+          "La date de livraison, votre règle de retour",
+          "La marche à suivre",
+          "Les demandes hors délai"
+        ],
+        [
+          "« Je me suis trompée de taille »",
+          "Le stock de la bonne taille",
+          "L'échange",
+          "Valider l'échange"
+        ],
+        [
+          "« Il est arrivé cassé »",
+          "La commande, la photo jointe",
+          "Le dossier complet",
+          "Renvoyer ou rembourser"
+        ],
+        [
+          "« Ça va avec mon modèle ? »",
+          "La fiche produit",
+          "La réponse, si la fiche le dit",
+          "Répondre, si elle ne dit rien"
+        ],
+        [
+          "« Vous l'aurez quand, en bleu ? »",
+          "Le stock, la commande au fournisseur",
+          "La date connue",
+          "La date, quand elle n'est pas sûre"
+        ],
+        [
+          "« J'annule mon achat »",
+          "La commande, son état",
+          "L'accusé de réception",
+          "Le remboursement"
+        ]
+      ],
+      "rows_en": [
+        [
+          "« Où est mon colis ? »",
+          "La commande, le suivi du transporteur",
+          "La réponse, avec la date annoncée",
+          "Relire, envoyer"
+        ],
+        [
+          "« Je voudrais le retourner »",
+          "La date de livraison, votre règle de retour",
+          "La marche à suivre",
+          "Les demandes hors délai"
+        ],
+        [
+          "« Je me suis trompée de taille »",
+          "Le stock de la bonne taille",
+          "L'échange",
+          "Valider l'échange"
+        ],
+        [
+          "« Il est arrivé cassé »",
+          "La commande, la photo jointe",
+          "Le dossier complet",
+          "Renvoyer ou rembourser"
+        ],
+        [
+          "« Ça va avec mon modèle ? »",
+          "La fiche produit",
+          "La réponse, si la fiche le dit",
+          "Répondre, si elle ne dit rien"
+        ],
+        [
+          "« Vous l'aurez quand, en bleu ? »",
+          "Le stock, la commande au fournisseur",
+          "La date connue",
+          "La date, quand elle n'est pas sûre"
+        ],
+        [
+          "« J'annule mon achat »",
+          "La commande, son état",
+          "L'accusé de réception",
+          "Le remboursement"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"chatbot\">Chatbot e-commerce : il vaut le coup si vos règles tiennent sur une page</h2>\n<p>Un chatbot répond pendant que le visiteur hésite encore : délai, taille, retour, disponibilité. Il rend service quand les mêmes questions arrivent le soir et le week-end. Il lui faut vos règles de livraison et de retour, écrites. Notre <a href=\"/services/agent-support-client\">agent IA de service client</a> part de là, et passe la main dès qu'un client réclame.</p>\n<p>Trois cas où nous disons non. Une vingtaine de messages par semaine : des réponses types suffisent. Un outil de support qui propose déjà un assistant correct : gardez-le. Des fiches fournisseurs pleines de trous : complétez-les d'abord.</p>\n<p>Un agent, une simple règle, ou attendre ? La <a href=\"/ressources/outils/grille-cadrage-agent-ia\">grille de cadrage d'un premier agent IA</a>, un PDF gratuit, vous fait noter votre cas, vos données et les droits à donner, puis dit lequel des trois choisir.</p>\n<h3 id=\"panier\">Le panier abandonné : une relance qui demande un accord</h3>\n<p>Shopify sait déjà <a href=\"https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer ces relances</a>, inutile de nous payer pour cela. Mais pousser quelqu'un à finir son achat, c'est de la prospection, selon notre lecture. S'il n'a encore rien acheté chez vous, il doit l'avoir acceptée ; créer un compte ne suffit pas (<a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, juin 2026).</p>",
+      "html_en": "<h2 id=\"chatbot\">Chatbot e-commerce : il vaut le coup si vos règles tiennent sur une page</h2>\n<p>Un chatbot répond pendant que le visiteur hésite encore : délai, taille, retour, disponibilité. Il rend service quand les mêmes questions arrivent le soir et le week-end. Il lui faut vos règles de livraison et de retour, écrites. Notre <a href=\"/services/agent-support-client\">agent IA de service client</a> part de là, et passe la main dès qu'un client réclame.</p>\n<p>Trois cas où nous disons non. Une vingtaine de messages par semaine : des réponses types suffisent. Un outil de support qui propose déjà un assistant correct : gardez-le. Des fiches fournisseurs pleines de trous : complétez-les d'abord.</p>\n<h3 id=\"panier\">Le panier abandonné : une relance qui demande un accord</h3>\n<p>Shopify sait déjà <a href=\"https://help.shopify.com/en/manual/promoting-marketing/create-marketing/abandoned-checkouts\" rel=\"noopener noreferrer\" target=\"_blank\">envoyer ces relances</a>, inutile de nous payer pour cela. Mais pousser quelqu'un à finir son achat, c'est de la prospection, selon notre lecture. S'il n'a encore rien acheté chez vous, il doit l'avoir acceptée ; créer un compte ne suffit pas (<a href=\"https://www.cnil.fr/fr/communication-electronique-quelles-regles\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, juin 2026).</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"fiches\">Fiches produits : l'IA met en forme, elle n'invente pas une dimension</h2>\n<p>Le fournisseur écrit pour un acheteur, votre client lit sur son téléphone. L'outil part de la fiche fournisseur, rédige la vôtre et liste ce qui manque : une matière, une compatibilité, un entretien. Une dimension inventée devient une promesse, puis un retour.</p>\n<p>Le texte du fournisseur est déjà chez vos concurrents. Ajoutez ce que vous seul savez : si le modèle taille petit, ce que les clients en disent, avec quoi il se porte.</p>\n<h3 id=\"consigne-fiche\">La consigne pour votre prochaine fiche, sans nous</h3>\n<pre><code>Voici la fiche fournisseur d'un produit : [texte ou tableau].\nRédige une fiche pour notre boutique : un titre de 70 caractères au plus, trois phrases, la liste des caractéristiques, l'entretien.\nN'écris aucune dimension, matière ou certification absente de la fiche fournisseur.\nTermine par « À compléter » : ce qui manque pour qu'un client décide.</code></pre>\n<p>Pour les photos, gardez au moins une image réelle. Un visuel retouché qui ne ressemble plus au produit reçu revient par la poste.</p>",
+      "html_en": "<h2 id=\"fiches\">Fiches produits : l'IA met en forme, elle n'invente pas une dimension</h2>\n<p>Le fournisseur écrit pour un acheteur, votre client lit sur son téléphone. L'outil part de la fiche fournisseur, rédige la vôtre et liste ce qui manque : une matière, une compatibilité, un entretien. Une dimension inventée devient une promesse, puis un retour.</p>\n<p>Le texte du fournisseur est déjà chez vos concurrents. Ajoutez ce que vous seul savez : si le modèle taille petit, ce que les clients en disent, avec quoi il se porte.</p>\n<h3 id=\"consigne-fiche\">La consigne pour votre prochaine fiche, sans nous</h3>\n<pre><code>Voici la fiche fournisseur d'un produit : [texte ou tableau].\nRédige une fiche pour notre boutique : un titre de 70 caractères au plus, trois phrases, la liste des caractéristiques, l'entretien.\nN'écris aucune dimension, matière ou certification absente de la fiche fournisseur.\nTermine par « À compléter » : ce qui manque pour qu'un client décide.</code></pre>\n<p>Pour les photos, gardez au moins une image réelle. Un visuel retouché qui ne ressemble plus au produit reçu revient par la poste.</p>"
+    },
+    {
+      "type": "cta-final",
+      "h2_fr": "Quel message avez-vous réécrit vingt fois ce mois-ci ?",
+      "h2_en": "Quel message avez-vous réécrit vingt fois ce mois-ci ?",
+      "body_fr": "Montrez-le-nous, sans le nom du client. Vous saurez, par écrit, s'il mérite un outil ou une simple réponse type.",
+      "body_en": "Montrez-le-nous, sans le nom du client. Vous saurez, par écrit, s'il mérite un outil ou une simple réponse type.",
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "background": "ink"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"assistants-ia-boutique\">Être acheté depuis ChatGPT : ce qu'il lit, et ce qui n'est pas ouvert en France</h2>\n<p>ChatGPT Shopping montre des produits dans une réponse, avec image et prix. OpenAI ne l'annonce qu'aux États-Unis, et l'achat se termine sur le site du marchand (<a href=\"https://chatgpt.com/merchants/\" rel=\"noopener noreferrer\" target=\"_blank\">page marchands d'OpenAI</a>, décembre 2026). Un produit vendu en France peut apparaître dans une réponse ; personne ne peut vous le garantir.</p>\n<p>Pour choisir, il lit la demande, le prix, la description, des avis publics et les données envoyées par les marchands. Ces résultats ne sont pas des publicités, et OpenAI ne vérifie pas les avis (<a href=\"https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>, décembre 2026).</p>\n<p>Sur Shopify, le catalogue est transmis si la boutique vend à des clients aux États-Unis (<a href=\"https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Shopify</a>, décembre 2026). Ailleurs, il faut candidater, et patienter sur une liste d'attente.</p>\n<h3 id=\"corrections-catalogue\">Quatre corrections de catalogue, utiles même sans ChatGPT</h3>\n<ul>\n<li>Le prix complet, la livraison et le retour, écrits en clair sur la fiche.</li>\n<li>Le même prix et le même stock partout. Un écart peut passer pour une pratique trompeuse, prévient la <a href=\"https://www.entreprises.gouv.fr/la-dge/publications/guide-commerce-agentique\" rel=\"noopener noreferrer\" target=\"_blank\">Direction générale des Entreprises</a> (14 décembre 2026).</li>\n<li>La marque, la référence et le code-barres (GTIN ou EAN), qui rapprochent votre offre des tests et des comparatifs. N'en inventez pas.</li>\n<li>Une porte ouverte au robot de recherche de ChatGPT, OAI-SearchBot, dans le fichier robots.txt (<a href=\"https://developers.openai.com/api/docs/bots\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI</a>).</li>\n</ul>\n<p>Il est trop tôt pour bâtir un projet entier sur ce canal. Ces corrections, elles, servent aussi à Google et aux comparateurs.</p>",
+      "html_en": "<h2 id=\"assistants-ia-boutique\">Être acheté depuis ChatGPT : ce qu'il lit, et ce qui n'est pas ouvert en France</h2>\n<p>ChatGPT Shopping montre des produits dans une réponse, avec image et prix. OpenAI ne l'annonce qu'aux États-Unis, et l'achat se termine sur le site du marchand (<a href=\"https://chatgpt.com/merchants/\" rel=\"noopener noreferrer\" target=\"_blank\">page marchands d'OpenAI</a>, décembre 2026). Un produit vendu en France peut apparaître dans une réponse ; personne ne peut vous le garantir.</p>\n<p>Pour choisir, il lit la demande, le prix, la description, des avis publics et les données envoyées par les marchands. Ces résultats ne sont pas des publicités, et OpenAI ne vérifie pas les avis (<a href=\"https://help.openai.com/en/articles/11128490-shopping-with-chatgpt-search\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>, décembre 2026).</p>\n<p>Sur Shopify, le catalogue est transmis si la boutique vend à des clients aux États-Unis (<a href=\"https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Shopify</a>, décembre 2026). Ailleurs, il faut candidater, et patienter sur une liste d'attente.</p>\n<h3 id=\"corrections-catalogue\">Quatre corrections de catalogue, utiles même sans ChatGPT</h3>\n<ul>\n<li>Le prix complet, la livraison et le retour, écrits en clair sur la fiche.</li>\n<li>Le même prix et le même stock partout. Un écart peut passer pour une pratique trompeuse, prévient la <a href=\"https://www.entreprises.gouv.fr/la-dge/publications/guide-commerce-agentique\" rel=\"noopener noreferrer\" target=\"_blank\">Direction générale des Entreprises</a> (14 décembre 2026).</li>\n<li>La marque, la référence et le code-barres (GTIN ou EAN), qui rapprochent votre offre des tests et des comparatifs. N'en inventez pas.</li>\n<li>Une porte ouverte au robot de recherche de ChatGPT, OAI-SearchBot, dans le fichier robots.txt (<a href=\"https://developers.openai.com/api/docs/bots\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI</a>).</li>\n</ul>\n<p>Il est trop tôt pour bâtir un projet entier sur ce canal. Ces corrections, elles, servent aussi à Google et aux comparateurs.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "WooCommerce ou Shopify : ce que l'IA peut y faire, et ce qui lui reste fermé",
+      "heading_en": "WooCommerce ou Shopify : ce que l'IA peut y faire, et ce qui lui reste fermé",
+      "caption_fr": "Interdits de Shopify : <a href=\"https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude\" rel=\"noopener noreferrer\" target=\"_blank\">aide du connecteur pour Claude</a>, décembre 2026. Les branchements, pas à pas : <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress ou à Shopify</a>.",
+      "caption_en": "Interdits de Shopify : <a href=\"https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude\" rel=\"noopener noreferrer\" target=\"_blank\">aide du connecteur pour Claude</a>, décembre 2026. Les branchements, pas à pas : <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress ou à Shopify</a>.",
+      "columns_fr": [
+        "Ce que vous voulez",
+        "Shopify",
+        "WooCommerce"
+      ],
+      "columns_en": [
+        "Ce que vous voulez",
+        "Shopify",
+        "WooCommerce"
+      ],
+      "rows_fr": [
+        [
+          "Lire commandes et stock",
+          "Par l'accès prévu par Shopify",
+          "Par son API, sur votre propre hébergement"
+        ],
+        [
+          "Demander à un assistant",
+          "Connecteurs officiels pour ChatGPT, Claude, Gemini et quatre autres",
+          "Un connecteur à installer, plus technique"
+        ],
+        [
+          "Ce qui reste interdit",
+          "Rembourser, annuler, encaisser, traiter un retour, même avec l'accès en écriture",
+          "Ce que vous fermez : les droits se règlent à la main"
+        ],
+        [
+          "Le catalogue dans ChatGPT",
+          "Transmis, si vous vendez aux États-Unis",
+          "Par un flux, après candidature"
+        ],
+        [
+          "Ce que nous y avons fait",
+          "L'agent de Brow.X, en test",
+          "La boutique de Balzeo, ouverte en 2,4 s sur téléphone au lieu de 5,2 (Google PageSpeed, 10 avril 2026)"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Lire commandes et stock",
+          "Par l'accès prévu par Shopify",
+          "Par son API, sur votre propre hébergement"
+        ],
+        [
+          "Demander à un assistant",
+          "Connecteurs officiels pour ChatGPT, Claude, Gemini et quatre autres",
+          "Un connecteur à installer, plus technique"
+        ],
+        [
+          "Ce qui reste interdit",
+          "Rembourser, annuler, encaisser, traiter un retour, même avec l'accès en écriture",
+          "Ce que vous fermez : les droits se règlent à la main"
+        ],
+        [
+          "Le catalogue dans ChatGPT",
+          "Transmis, si vous vendez aux États-Unis",
+          "Par un flux, après candidature"
+        ],
+        [
+          "Ce que nous y avons fait",
+          "L'agent de Brow.X, en test",
+          "La boutique de Balzeo, ouverte en 2,4 s sur téléphone au lieu de 5,2 (Google PageSpeed, 10 avril 2026)"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"stock\">Gestion des stocks : la panne du vendredi soir, connue avant lundi</h2>\n<p>Relier la boutique à votre <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui tient le stock, les achats et les factures, évite de saisir deux fois une commande. C'est aussi le branchement qui casse sans bruit. La synchronisation s'arrête un vendredi soir, les commandes s'empilent, et l'équipe l'apprend le lundi. Chaque étape a donc son alerte, et une reprise à la main reste possible.</p>\n<p>Votre boutique elle-même est à bout de souffle ? Une <a href=\"/services/shopify\">boutique Shopify</a> neuve coûte {{prix.web.site.boutique}} € HT, à prix fixe, jusqu'à 200 produits, déménagement depuis WooCommerce ou PrestaShop compris. Si la vôtre charge vite et que l'équipe s'en sert seule, gardez-la. <a href=\"/cas-clients/balzeo\">Balzeo</a> vend ses gourdes sur WooCommerce, et son équipe gère la boutique elle-même.</p>",
+      "html_en": "<h2 id=\"stock\">Gestion des stocks : la panne du vendredi soir, connue avant lundi</h2>\n<p>Relier la boutique à votre <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui tient le stock, les achats et les factures, évite de saisir deux fois une commande. C'est aussi le branchement qui casse sans bruit. La synchronisation s'arrête un vendredi soir, les commandes s'empilent, et l'équipe l'apprend le lundi. Chaque étape a donc son alerte, et une reprise à la main reste possible.</p>\n<p>Votre boutique elle-même est à bout de souffle ? Une <a href=\"/services/shopify\">boutique Shopify</a> neuve coûte {{prix.web.site.boutique}} € HT, à prix fixe, jusqu'à 200 produits, déménagement depuis WooCommerce ou PrestaShop compris. Si la vôtre charge vite et que l'équipe s'en sert seule, gardez-la. <a href=\"/cas-clients/balzeo\">Balzeo</a> vend ses gourdes sur WooCommerce, et son équipe gère la boutique elle-même.</p>"
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "kicker_fr": "Prix",
+      "kicker_en": "Prix",
+      "h2_fr": "Combien coûte une IA pour une boutique en ligne : dès {{prix.pilote}} € HT",
+      "h2_en": "Combien coûte une IA pour une boutique en ligne : dès {{prix.pilote}} € HT",
+      "lede_fr": "Nous commencerions par « où est ma commande ? » : la réponse existe déjà dans vos outils. Le devis monte avec le nombre d'outils à ouvrir, surtout si le portail logistique ne se consulte que dans un navigateur.",
+      "lede_en": "Nous commencerions par « où est ma commande ? » : la réponse existe déjà dans vos outils. Le devis monte avec le nombre d'outils à ouvrir, surtout si le portail logistique ne se consulte que dans un navigateur.",
+      "tiers": [
+        {
+          "name_fr": "Une première tâche",
+          "name_en": "Une première tâche",
+          "price": "dès {{prix.pilote}} €",
+          "period_fr": "sur devis · HT",
+          "period_en": "sur devis · HT",
+          "features_fr": [
+            "Le suivi de commande, les retours ou les fiches produits",
+            "Branchée à votre boutique et à votre messagerie",
+            "Essayée sur vos messages passés, puis relue avant chaque envoi",
+            "La formation de la personne qui la suivra"
+          ],
+          "features_en": [
+            "Le suivi de commande, les retours ou les fiches produits",
+            "Branchée à votre boutique et à votre messagerie",
+            "Essayée sur vos messages passés, puis relue avant chaque envoi",
+            "La formation de la personne qui la suivra"
+          ],
+          "featured": true,
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit",
+            "label_en": "Réserver l'audit gratuit",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          }
+        },
+        {
+          "name_fr": "Ensuite, chaque mois",
+          "name_en": "Ensuite, chaque mois",
+          "price": "dès {{prix.maintenance.p1}} €",
+          "period_fr": "par mois · HT",
+          "period_en": "par mois · HT",
+          "features_fr": [
+            "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
+            "Le modèle d'IA en plus, au coût réel, sans marge : moins de 10 dollars par mois pour 300 messages (notre estimation, décembre 2026)",
+            "Vous arrêtez quand vous voulez"
+          ],
+          "features_en": [
+            "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
+            "Le modèle d'IA en plus, au coût réel, sans marge : moins de 10 dollars par mois pour 300 messages (notre estimation, décembre 2026)",
+            "Vous arrêtez quand vous voulez"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit",
+            "label_en": "Réserver l'audit gratuit",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "ghost"
+          }
+        }
+      ],
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis."
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Agents acheteurs, avis, choix de l'outil : vos questions",
+      "h2_en": "Agents acheteurs, avis, choix de l'outil : vos questions",
+      "items": [
+        {
+          "q_fr": "Le « commerce agentique », qu'est-ce que ça change pour une boutique en ligne ?",
+          "q_en": "Le « commerce agentique », qu'est-ce que ça change pour une boutique en ligne ?",
+          "a_fr": "Le client délègue une partie de l'achat à un agent d'IA : il donne un budget et un délai, l'agent compare et prépare le panier (<a href=\"https://www.entreprises.gouv.fr/la-dge/publications/guide-commerce-agentique\" rel=\"noopener noreferrer\" target=\"_blank\">Direction générale des Entreprises</a>, 14 décembre 2026). Rien ne presse, sauf le catalogue. Un prix sans livraison ou un stock inconnu vous sort de la comparaison.",
+          "a_en": "Le client délègue une partie de l'achat à un agent d'IA : il donne un budget et un délai, l'agent compare et prépare le panier (<a href=\"https://www.entreprises.gouv.fr/la-dge/publications/guide-commerce-agentique\" rel=\"noopener noreferrer\" target=\"_blank\">Direction générale des Entreprises</a>, 14 décembre 2026). Rien ne presse, sauf le catalogue. Un prix sans livraison ou un stock inconnu vous sort de la comparaison."
+        },
+        {
+          "q_fr": "Comment rendre mon site e-commerce visible par les agents IA ?",
+          "q_en": "Comment rendre mon site e-commerce visible par les agents IA ?",
+          "a_fr": "Un produit par page, un prix complet, des caractéristiques en texte plutôt que dans une image, et des données lisibles par une machine (le balisage schema.org). Shopify, WooCommerce et PrestaShop en produisent une partie, d'après le guide de l'État cité plus haut. Vérifiez qu'elles disent la même chose que l'écran.",
+          "a_en": "Un produit par page, un prix complet, des caractéristiques en texte plutôt que dans une image, et des données lisibles par une machine (le balisage schema.org). Shopify, WooCommerce et PrestaShop en produisent une partie, d'après le guide de l'État cité plus haut. Vérifiez qu'elles disent la même chose que l'écran."
+        },
+        {
+          "q_fr": "Claude, ChatGPT ou Mistral : lequel pour une boutique ?",
+          "q_en": "Claude, ChatGPT ou Mistral : lequel pour une boutique ?",
+          "a_fr": "Pour agir dans Shopify, Claude ou ChatGPT : la plateforme publie un connecteur pour chacun, et Mistral n'est pas dans <a href=\"https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools\" rel=\"noopener noreferrer\" target=\"_blank\">sa liste</a> (décembre 2026). Pour retoucher un visuel, ChatGPT ou Vibe, l'assistant de Mistral, car <a href=\"https://support.claude.com/en/articles/9002504-can-claude-produce-images\" rel=\"noopener noreferrer\" target=\"_blank\">Claude ne produit pas de photos</a>. Dans tous les cas, une offre d'équipe : ce sont les données de vos clients.",
+          "a_en": "Pour agir dans Shopify, Claude ou ChatGPT : la plateforme publie un connecteur pour chacun, et Mistral n'est pas dans <a href=\"https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools\" rel=\"noopener noreferrer\" target=\"_blank\">sa liste</a> (décembre 2026). Pour retoucher un visuel, ChatGPT ou Vibe, l'assistant de Mistral, car <a href=\"https://support.claude.com/en/articles/9002504-can-claude-produce-images\" rel=\"noopener noreferrer\" target=\"_blank\">Claude ne produit pas de photos</a>. Dans tous les cas, une offre d'équipe : ce sont les données de vos clients."
+        },
+        {
+          "q_fr": "Peut-on écrire des avis clients avec l'IA ?",
+          "q_en": "Peut-on écrire des avis clients avec l'IA ?",
+          "a_fr": "Non. Un faux avis est une pratique commerciale trompeuse. En ligne, la loi prévoit jusqu'à cinq ans d'emprisonnement et 750 000 € d'amende (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article L. 132-2</a>). L'IA peut en revanche lire vos vrais avis et compter les défauts qui reviennent.",
+          "a_en": "Non. Un faux avis est une pratique commerciale trompeuse. En ligne, elle est punie de cinq ans d'emprisonnement et de 750 000 € d'amende (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049532070\" rel=\"noopener noreferrer\" target=\"_blank\">Code de la consommation, article L. 132-2</a>). L'IA peut en revanche lire vos vrais avis et compter les défauts qui reviennent."
+        },
+        {
+          "q_fr": "Que deviennent les données de mes clients ?",
+          "q_en": "Que deviennent les données de mes clients ?",
+          "a_fr": "L'outil lit la commande dans votre boutique et n'en garde que le nécessaire, pour une durée écrite avant le lancement. Les données de paiement n'y passent jamais. Dans un assistant comme ChatGPT, écrivez « client A » à la place du nom, et laissez l'adresse de côté.",
+          "a_en": "L'outil lit la commande dans votre boutique et n'en garde que le nécessaire, pour une durée écrite avant le lancement. Les données de paiement n'y passent jamais. Dans un assistant comme ChatGPT, écrivez « client A » à la place du nom, et laissez l'adresse de côté."
+        },
+        {
+          "q_fr": "Le client doit-il savoir qu'une IA lui répond ?",
+          "q_en": "Le client doit-il savoir qu'une IA lui répond ?",
+          "a_fr": "Si l'outil lui parle directement, oui : <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">l'article 50 de l'AI Act</a>, le règlement européen, le demande depuis le 2 août 2026. Si une personne relit et envoie, la réponse est la sienne.",
+          "a_en": "Si l'outil lui parle directement, oui : <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">l'article 50 de l'AI Act</a>, le règlement européen, le demande depuis le 2 août 2026. Si une personne relit et envoie, la réponse est la sienne."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "h2_fr": "Suivons une commande, du clic au colis",
+      "h2_en": "Suivons une commande, du clic au colis",
+      "subtitle_fr": "Puis une question de client, de la boîte à la réponse. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
+      "subtitle_en": "Puis une question de client, de la boîte à la réponse. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Réserver l'audit gratuit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "accent"
+        },
+        {
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "Comment se passe l'audit",
+          "href": "/audit-ia-pme",
+          "variant": "ghost"
+        }
+      ]
+    }
   ]
 }

@@ -13,7 +13,7 @@ export const cssOuverture = `
 .tm-txt{width:max(calc(462*var(--u)),clamp(330px,37.5vw,384px));margin-top:calc(30*var(--u))}.heros.tm-h .lede{font-size:max(17px,calc(20*var(--u)));line-height:1.48}.tm-h .ctas{margin-top:calc(26*var(--u));gap:4px 22px;align-items:center}.tm-h .qui{margin-top:calc(22*var(--u))!important;font-size:16px}.tm-h .qui .qt{max-width:none}
 .tm-faits{grid-template-columns:repeat(var(--nf),auto);justify-content:space-between;padding:0 calc(var(--marge) - 12px) 0 calc(var(--marge) - 18px)}.tm-faits :is(a,div){min-height:calc(78*var(--u))}}
 @media (min-width:901px) and (max-width:1180px){.tm-nu{translate:86px 0}.tm-nub{translate:56px 0}}
-@media (min-width:1260px){.tm-h .ctas{flex-wrap:nowrap;width:max-content}.tm-h .ctas a{white-space:nowrap}}
+@media (min-width:1260px){.tm-h .ctas{width:max-content;max-width:510px}.tm-h .ctas a{white-space:nowrap}}
 @media (min-width:901px) and (max-height:790px){.tm-txt{margin-top:calc(20*var(--u))}.heros.tm-h .lede{line-height:1.36}.tm-h .ctas{margin-top:12px;gap:0 22px}.tm-h .qui{margin-top:4px!important}.tm-h .btn-2{min-height:44px}}
 @media (max-width:900px){.tm-faits{position:relative}.tm-bu,.tm-bd{display:none!important}
 .tm-h{--v:calc(100vw/390);background:var(--fond)}.tm-h .texte-haut{padding-top:74px}.tm-h .fil{margin:0;padding:0 var(--marge);font-size:16px}.tm-h .fil ol{flex-wrap:nowrap;white-space:nowrap}.tm-h .fil li:last-child{min-width:0}.tm-h .fil [aria-current]{overflow:hidden;text-overflow:ellipsis}

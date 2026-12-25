@@ -1,4 +1,4 @@
-export const MENU = [['Agents IA','/services/agents-ia','agents'],['Automatisation','/services/automatisations','auto'],['Claude','/services/integration-claude'],['Sur mesure','/services/applications-internes','apps'],['Site internet','/services/site-web-ia','sites'],['Formations','/formations','conseil'],['Ressources','/ressources'],['Modèles IA','/modeles-ia']];
+export const MENU = [['Agents IA','/services/agents-ia','agents'],['Automatisation','/services/systemes-operationnels-ia','auto'],['Claude','/services/integration-claude'],['Sur mesure','/services/applications-internes','apps'],['Site internet','/services/site-web-ia','sites'],['Formations','/formations','conseil'],['Ressources','/ressources'],['Modèles IA','/modeles-ia']];
 export const AUDIT = 'https://waimia.com/contact?offer=audit-ia-pme&amp;intent=audit';
 const S = 'https://waimia.com';
 const ORDRE = [2, 7, 0, 5, 3, 6, 1, 4];

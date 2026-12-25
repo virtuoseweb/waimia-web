@@ -216,7 +216,7 @@ export default defineConfig({
     // modules », carte décidée Simon). Les anciennes URLs prod-live indexées sont 301
     // vers les nouveaux slugs orientés requête réelle. Astro émet 308 (=301 SEO) en
     // adapter static. Placées AVANT le rename des fichiers de contenu (workflow doc/05).
-    '/services/systeme-complet': '/services/systeme-acquisition',
+    '/services/systeme-complet': '/services/ia-marketing',
     '/services/content-marketing-intelligent': '/services/seo-geo-contenu',
     '/services/landing-page-scoring': '/services/landing-pages-tunnels',
     '/services/machine-outbound': '/services/prospection-automatisee',
@@ -268,16 +268,16 @@ export default defineConfig({
     '/audit-maturite-ia': '/audit-ia-pme',
     // 3 pages « résultats » mono-cas (agrégation d'un seul cas réel) repliées sur
     // les cas d'usage correspondants ; le cas réel (Amploi) y est intégré.
-    '/cas-clients/resultats/qualification-commerciale': '/cas-usages/generer-plus-de-leads',
-    '/cas-clients/resultats/automatisation-processus': '/cas-usages/standardiser-processus',
-    '/cas-clients/resultats/centralisation-donnees': '/cas-usages/centraliser-donnees',
+    '/cas-clients/resultats/qualification-commerciale': '/services/crm-scoring-routing',
+    '/cas-clients/resultats/automatisation-processus': '/services/systemes-operationnels-ia',
+    '/cas-clients/resultats/centralisation-donnees': '/services/donnees-reporting',
     // Doublon local doorway (placeholder NAP noindex) → page implantation canonique.
     '/agence-web-montpellier': '/implantations/montpellier',
     // Vague 1 carte kw (strategy/14, 2026-07-14) · le sous-arbre « résultats »
     // survivant cannibalisait /cas-usages (hub à moitié vide après les 3 301 ci-dessus).
     '/cas-clients/resultats': '/cas-usages',
-    '/cas-clients/resultats/plus-de-leads': '/cas-usages/generer-plus-de-leads',
-    '/cas-clients/resultats/reduction-temps-marketing': '/cas-usages/centraliser-donnees',
+    '/cas-clients/resultats/plus-de-leads': '/services/crm-scoring-routing',
+    '/cas-clients/resultats/reduction-temps-marketing': '/services/donnees-reporting',
     // Cluster « déployer Claude » dédupliqué : la checklist est absorbée par le guide pilier.
     '/ressources/guides/checklist-deploiement-claude': '/ressources/guides/claude-pme',
     // Pivot IA 2026-10 · fusions (validées Simon). 16 pages dépubliées, fichiers de contenu
@@ -293,6 +293,26 @@ export default defineConfig({
     '/services/relance-devis': '/services/sequences-de-suivi',
     '/services/reporting-automatise': '/services/donnees-reporting',
     '/services/tableau-de-bord-direction': '/services/donnees-reporting',
+    // Fusions du 25/12/2026 (plan SEO : une question, une page) · bloc écrit par fusions.mjs
+    // Une seule agence d'automatisation : quatre pages se partageaient la même demande.
+    '/services/automatisations': '/services/systemes-operationnels-ia',
+    '/services/implementation-ia-pme': '/services/systemes-operationnels-ia',
+    // Un seul logiciel sur mesure : quatre pages vendaient la même chose à la même personne.
+    '/services/back-office-sur-mesure': '/services/applications-internes',
+    '/services/developpement-sur-mesure': '/services/applications-internes',
+    '/services/portail-client': '/services/applications-internes',
+    '/services/lovable': '/services/mvp-saas',
+    // Une seule page de prospection : cinq vendaient le même abonnement ; LinkedIn et les relances gardent la leur.
+    '/services/systeme-commercial': '/services/prospection-automatisee',
+    '/services/cold-email-b2b': '/services/prospection-automatisee',
+    '/services/social-selling-ia': '/services/prospection-linkedin',
+    // Une page pour le marketing, une pour la landing page, annonces Google Ads comprises.
+    '/services/automatisation-reseaux-sociaux': '/services/ia-marketing',
+    '/services/systeme-acquisition': '/services/ia-marketing',
+    '/services/landing-page-google-ads': '/services/landing-pages-tunnels',
+    // Réunir ses données, les suivre et les interroger : une page par besoin, celle du service.
+    '/services/centralisation-donnees': '/services/donnees-reporting',
+    // Fin du bloc des fusions du 25/12/2026
     // Pages Claude en doublon de la page service (pages statiques renommées `_…astro`
     // pour sortir du routing, sources conservées) + démonstration dépubliée par id.
     '/expertise-claude': '/services/integration-claude',

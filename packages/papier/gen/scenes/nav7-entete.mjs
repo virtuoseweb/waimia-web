@@ -6,7 +6,7 @@ const enLettres = ['Zéro', 'Un', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sep
 const T = await textes('navigation-globale'); export const S = 'https://waimia.com', AUDIT = A.replace(/&/g, '&amp;'), SEUIL = 1000;
 export const PAGES = {
   agents: ['Agents IA', '/services/agents-ia', "L'agent lit et prépare, vous validez.", 'agents'],
-  auto: ['Automatisation', '/services/automatisations', 'Saisie une fois, la donnée circule.', 'auto'],
+  auto: ['Automatisation', '/services/systemes-operationnels-ia', 'Saisie une fois, la donnée circule.', 'auto'],
   claude: ['Claude en entreprise', '/services/integration-claude', 'Relié à vos outils, un référent formé.', 'claude'],
   apps: ['Logiciels sur mesure', '/services/applications-internes', 'Un écran conçu avec vos équipes.', 'apps'],
   site: ['Site internet et référencement', '/services/site-web-ia', 'Un site qui vend, trouvé sur Google.', 'sites'],
@@ -36,7 +36,7 @@ export const PORTES = [
 const mots = (t) => t.replace(/&nbsp;/g, ' ').split(/\s+/).filter((x) => /[\wÀ-ÿ]/.test(x)).length;
 for (const [k, ph] of [...Object.entries(PAGES).map(([k, p]) => [k, p[2]]), ...PORTES.map((p) => [p.id, p.tout[1]])]) if (mots(ph) > 7) throw new Error(`phrase de ${mots(ph)} mots, 7 au plus : ${k}`);
 export const compte7 = (h) => [...h.matchAll(/<a [^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].map(([, u, t]) => [u.replace(/&amp;/g, '&'), t.replace(/<span class="(?:ti7|pl7)">[\s\S]*?<\/span><\/span>|<svg[\s\S]*?<\/svg>/g, '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()]);
-const HORS = { '/conformite-ia': '/services', '/cas-usages': '/services' }, ANCIENS = { 'Agents IA': '/services/agents-ia', Automatisation: '/services/automatisations', Claude: '/services/integration-claude', 'Sur mesure': '/services/applications-internes', 'Site internet': '/services/site-web-ia', Formations: '/formations', Ressources: '/ressources', 'Modèles IA': '/modeles-ia' };
+const HORS = { '/conformite-ia': '/services', '/cas-usages': '/services' }, ANCIENS = { 'Agents IA': '/services/agents-ia', Automatisation: '/services/systemes-operationnels-ia', Claude: '/services/integration-claude', 'Sur mesure': '/services/applications-internes', 'Site internet': '/services/site-web-ia', Formations: '/formations', Ressources: '/ressources', 'Modèles IA': '/modeles-ia' };
 const ou = (actif, ici) => { const a = ANCIENS[actif.replace(/&nbsp;/g, ' ')], brut = (a || actif).replace(S, '').replace(/[?#].*$/, '').replace(/\/$/, ''); if (!brut) return {}; if (!brut.startsWith('/')) throw new Error(`actif : une adresse est attendue, reçu « ${actif} »`);
   const v = HORS[brut] || brut, L = PORTES.flatMap((p) => [[p.u, p.id, ''], ...(p.pages || []).map((k) => [PAGES[k][1], p.id, k])]).filter(([u]) => v === u || v.startsWith(`${u}/`)).sort((x, y) => y[0].length - x[0].length || (x[2] ? -1 : 1)); if (!L.length) return {};
   const [u, porte, page] = L[0]; return { porte, page, pile: a ? !!ici : brut === u }; };

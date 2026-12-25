@@ -46,7 +46,7 @@ export default {
     texte: 'Relisez vos cinq notes de haut en bas. La première ligne vraie est la bonne.',
     cas: [
       { si: 'Une note est « bloquant », ou la base légale manque', alors: 'Rien à lancer pour l’instant. Réglez ce point, puis reprenez la fiche.', lien: ['RGPD et agents IA : la checklist', '/ressources/guides/rgpd-agents-ia-checklist'], rien: true },
-      { si: 'Le chemin est toujours le même', alors: 'Une automatisation avec une étape d’IA suffit.', lien: ['Automatisations', '/services/automatisations'] },
+      { si: 'Le chemin est toujours le même', alors: 'Une automatisation avec une étape d’IA suffit.', lien: ['Agence d’automatisation IA', '/services/systemes-operationnels-ia'] },
       { si: 'Au moins une note est « à revoir »', alors: 'Reprenez-la avec la personne qui fait la tâche, puis notez de nouveau.', lien: ['Agent IA : définition et limites', '/ressources/guides/agent-ia-definition'] },
       { si: 'Tout est prêt', alors: 'Lancez l’agent en lecture seule, sur une période fixée d’avance. Une personne valide chaque sortie.', lien: ['Agents IA', '/services/agents-ia'] },
     ],

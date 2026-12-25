@@ -23,8 +23,8 @@ export default {
         { p: 'Le cadre général est dans notre [guide pour déployer Claude en PME](/ressources/guides/claude-pme), et les fonctions de Duet dans le [guide Claude Duet](/ressources/guides/claude-duet).' }] },
     { id: 'trois-produits', h2: 'Trois outils en une phrase chacun',
       corps: [
-        { p: "Cowork, c'était l'agent de Claude Desktop qui travaille dans vos fichiers et vos outils. Depuis le 16 septembre 2026, il se fond dans la conversation sur Pro et Max : vous formulez une demande et Claude choisit de répondre ou de prendre la tâche. Sur Team et Enterprise, Cowork reste pour l'instant un mode à part." },
-        { p: "Duet est une application séparée, sortie de l'aperçu de recherche le 10 décembre 2026, présentée dans [la note sur son lancement](/blog/claude-duet-lancement-21-octobre-2026)." },
+        { p: "Cowork, c'était l'agent de [Claude Desktop](/ressources/guides/claude-desktop) qui travaille dans vos fichiers et vos outils. Depuis le 16 septembre 2026, il se fond dans la conversation sur Pro et Max : vous formulez une demande et Claude choisit de répondre ou de prendre la tâche. Sur Team, la fusion s'est activée d'office le 1er décembre, sauf refus du propriétaire ; sur Enterprise, elle dépend d'un réglage de l'organisation." },
+        { p: "Duet est une application séparée, sortie de l'aperçu de recherche le 10 décembre 2026, présentée dans [notre guide de Claude Duet](/ressources/guides/claude-duet)." },
         { p: "Managed Agents est un service d'API, en bêta publique depuis le 8 avril 2026. Anthropic y héberge la boucle d'agent, c'est-à-dire le programme qui enchaîne les étapes et appelle les outils, et un bac à sable, un environnement isolé où l'agent lit, écrit et exécute du code. Un événement de votre système ou un calendrier le déclenche." }] },
     { id: 'tableau', h2: 'Duet, Cowork, Managed Agents : le tableau',
       corps: [
@@ -41,12 +41,12 @@ export default {
                 'Bac à sable hébergé par Anthropic, ou chez vous'],
               [
                 "Accord avant d'agir",
-                "Réglage Manual par défaut, ou Auto ; en Team et Enterprise, l'administrateur contrôle l'approbation automatique",
+                "Auto d'origine sur Pro, Max, Ultra et Team, Manual sur Enterprise ; en Team et Enterprise, l'administrateur contrôle l'approbation automatique",
                 "Conçu pour demander avant une action importante (message sensible, paiement, suppression) ; certaines étapes autorisées d'avance si vous le voulez ; certaines actions interdites même avec accord",
                 'Outils exécutés sans confirmation par défaut ; politiques de permission à régler'],
               [
                 'Qui y a accès',
-                'Toutes les offres payantes ; fusion sur Pro et Max, mode séparé sur Team et Enterprise',
+                'Toutes les offres payantes ; fusion ouverte sur Pro, Max et Ultra, faite d\'office sur Team le 1er décembre 2026, selon un réglage sur Enterprise',
                 "Pro, Max, Ultra et Team, sans liste d'attente, dans plus de 150 pays, sauf Espace économique européen, Royaume-Uni et Suisse ; Enterprise en bêta privée sur demande",
                 "Toute entreprise avec une clé d'API et un développeur"],
               [
@@ -77,13 +77,13 @@ export default {
         { p: "Avec Duet, l'agent juge seul qu'un sujet vous concerne. Il repère la facture qui échoue avant vous, et c'est tout son intérêt. Mais Anthropic reconnaît qu'il peut mal interpréter une conversation ou mal juger l'urgence." },
         { p: "Entre un agent dont je connais le déclencheur et un agent dont il faudrait auditer le jugement, je prends le premier, et c'est pourquoi Duet passe en dernier pour une équipe." },
         { p: "Deux autres critères tranchent vite. L'administration d'abord : un administrateur Team ou Enterprise règle Cowork ; Duet reste l'assistant d'une personne, même si le propriétaire d'un compte Team peut l'activer ou le couper ; Managed Agents se pilote dans le code." },
-        { p: "Les données ensuite : d'après les pages d'Anthropic, aucune des trois voies ne propose de stockage en Europe, et pour Duet, ni l'annonce ni la page de sécurité ne mentionnent la localisation (voir [Claude Duet en France : accès, RGPD et questions à poser](/blog/claude-duet-france-acces-rgpd))." },
+        { p: "Les données ensuite : d'après les pages d'Anthropic, aucune des trois voies ne propose de stockage en Europe, et pour Duet, ni l'annonce ni la page de sécurité ne mentionnent la localisation." },
         { p: "Duet et Managed Agents partagent une brique : selon Anthropic, Duet reprend la conception des identifiants de Managed Agents, ce qui l'empêche de voir directement vos mots de passe et vos jetons. Les deux produits ont cela en commun, pas leur usage." }] },
     { id: 'quand-cowork', h2: 'Cowork, le choix par défaut',
       corps: [
         { p: "Prenez-le dès que vous savez décrire le résultat : le rapport du lundi bâti sur trois exports, la première lecture d'un lot de contrats, une réunion résumée en actions. Il convient aussi à une équipe Team ou Enterprise qui veut des réglages partagés, un administrateur et des droits par dossier." },
         { p: 'Garder la main sur le déclenchement est déjà une protection : rien ne part sans demande.' },
-        { p: "Il est praticable aujourd'hui en France, sur macOS comme sur Windows (voir [Claude Cowork sur Windows](/blog/claude-cowork-windows)). Gardez le mode Manual jusqu'à ce que l'équipe ait vu plusieurs tâches se dérouler sans accroc." }] },
+        { p: "Il est praticable aujourd'hui en France, sur macOS comme sur Windows (voir [Claude Cowork sur Windows](/blog/claude-cowork-windows)). Passez en mode Manual, et gardez-le jusqu'à ce que l'équipe ait vu plusieurs tâches se dérouler sans accroc." }] },
     { id: 'quand-duet', h2: "Duet, le jour où l'accès s'ouvre",
       corps: [
         { p: "Il répond à un problème précis : non pas une tâche, mais trop de sujets à suivre entre la boîte de réception, l'agenda, les relances et les alertes de paiement. Vous l'adoptez en connaissance de cause, comme l'assistant d'une personne et non d'une équipe, dans un produit dont le périmètre bougera." },
@@ -142,7 +142,7 @@ export default {
         { q: 'Mes skills et connecteurs Claude fonctionneront-ils dans Duet ?', r: [
             "Selon Anthropic, Duet reprend la mémoire, les skills et les applications connectées de votre compte Claude : les consignes métier que vous écrivez aujourd'hui pour Claude serviront donc à Duet. Managed Agents, lui, reçoit ses skills et ses serveurs MCP par API, dans la définition de l'agent."] },
         { q: 'Lequel protège le mieux contre une action non voulue ?', r: [
-            "Aucun ne dispense d'une règle interne. Duet est conçu pour attendre votre accord avant une action importante, comme envoyer un message sensible, payer ou supprimer ; vous pouvez autoriser certaines étapes d'avance, et une tâche planifiée ne demande pas toujours. Cowork démarre en mode Manual. Managed Agents exécute ses outils sans confirmation par défaut : il faut régler les permissions.",
+            "Aucun ne dispense d'une règle interne. Duet est conçu pour attendre votre accord avant une action importante, comme envoyer un message sensible, payer ou supprimer ; vous pouvez autoriser certaines étapes d'avance, et une tâche planifiée ne demande pas toujours. Cowork démarre en mode Auto, sauf sur Enterprise : passez en Manual pour qu'il demande avant chaque action. Managed Agents exécute ses outils sans confirmation par défaut : il faut régler les permissions.",
             "Dans les trois cas, je recommande une validation humaine sur tout ce qui engage l'entreprise."] }] },
   ],
 };

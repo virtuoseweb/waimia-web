@@ -2,7 +2,7 @@
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Agent vocal IA pour PME : cadrage et mise en place · Waimia",
   "title_en": "AI voice agent for SMBs: scoping and rollout · Waimia",
-  "seoTitle_fr": "Agent vocal IA en PME : ce qu'il fait, cadre légal",
+  "seoTitle_fr": "Agent vocal IA pour PME : prix, limites, cadre légal",
   "seoTitle_en": "AI voice agent for SMBs: what it does, legal framework",
   "description_fr": "Agent vocal IA pour PME : il décroche, répond depuis vos sources, passe la main à une personne. Cadre légal, limites, dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "AI voice agent for SMBs: it picks up, answers from your sources, hands over to a person. Legal framework, limits, from €{{prix.pilote.en}} excl. VAT, on quote.",
@@ -74,8 +74,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agent vocal IA et agent téléphonique pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {

@@ -1,7 +1,7 @@
 import { teinte } from '../../kit-v15/teintes.mjs'; import { porte, feuille, cache } from './index-cas-usages15-portes.mjs';
-const S = 'https://waimia.com/cas-usages/';
+const S = 'https://waimia.com';
 export const ouverture = ({ H, E, F, fil, ctas }) => { const c = F.C[0], h1 = H.h1.replace(/ IA en /, ' IA <br>en ').replace(/(:) /, '$1 <br>').replace(/, pas/, ', <br>pas').replace('pas une', 'pas&nbsp;une'); if ((h1.match(/<br>/g) || []).length !== 3) throw new Error('titre : les quatre lignes ne se coupent plus');
-  const noms = (j) => `<ul class="kuo-n kuo-n${j}${E.filter(c.choix[j].ok).length > 3 ? ' kuo-nl' : ''}">${E.filter(c.choix[j].ok).slice(0, 4).map((e) => `<li><a href="${S}${e.slug}">${e.nom}</a></li>`).join('')}</ul>`;
+  const noms = (j) => `<ul class="kuo-n kuo-n${j}${E.filter(c.choix[j].ok).length > 3 ? ' kuo-nl' : ''}">${E.filter(c.choix[j].ok).slice(0, 4).map((e) => `<li><a href="${S}${e.ou}">${e.nom}</a></li>`).join('')}</ul>`;
   return `<section class="heros kuo claire" id="heros" style="${teinte('agents', 'jour')}"><div class="heros-corps"><div class="heros-texte texte-haut" id="contenu" tabindex="-1">${fil}<h1 class="titre">${h1}</h1><p class="lede">${H.lede}</p>
 <div class="kuo-q fi-choix" id="${F.p}-choix" role="group" aria-label="${H.filtre.criteres[0].nom}">${F.formulaire}<div class="kuo-i">${F.tous(0, H.filtre.invitation)}</div>${c.choix.map((x, j) => `<label class="kuo-e kuo-e${j}">${F.radio(0, j)}<span class="kuo-r"></span><span class="kuo-t">${x.t}</span></label>`).join('')}</div>
 <div class="ctas">${ctas}</div><p class="kuo-m">${H.mention}</p></div>

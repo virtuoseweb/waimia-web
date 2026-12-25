@@ -47,7 +47,7 @@ export default {
         { p: "Je ne m'y fie donc jamais pour juger un formateur." },
         { p: "La certification Qualiopi est une autre démarche. [France compétences](https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/) écrit que les prestataires qui souhaitent accéder à des fonds publics ou mutualisés doivent être certifiés Qualiopi, depuis le 1er janvier 2022. Pour un sous-traitant, la DREETS précise qu'il n'est pas obligé de l'être, sauf pour le CPF : c'est au donneur d'ordre de vérifier le respect du référentiel qualité." },
         { p: "La démarche de financement est détaillée dans notre [guide de financement par l'OPCO](/ressources/guides/financement-formation-ia-opco)." },
-        { p: "Vérifiez les deux pièces dans la [liste publique des organismes de formation](https://www.data.gouv.fr/fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail/) du ministère du Travail : elle rattache chaque numéro à un SIREN et ne signale que les certificats en cours de validité. Ce que Qualiopi garantit, et ce qu'il ne garantit pas, est détaillé dans notre article [formation IA, CPF et Qualiopi](/blog/formation-ia-cpf-qualiopi)." }] },
+        { p: "Vérifiez les deux pièces dans la [liste publique des organismes de formation](https://www.data.gouv.fr/fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail/) du ministère du Travail : elle rattache chaque numéro à un SIREN et ne signale que les certificats en cours de validité. Ce que Qualiopi garantit, et ce qu'il ne garantit pas, est détaillé dans ce même guide." }] },
     { id: 'les-trois-colonnes-se-melangent', h2: 'Les trois colonnes se mélangent dans la pratique',
       corps: [
         { p: "Le marché brouille les catégories. On trouve des agences qui se présentent aussi comme organismes de formation certifiés Qualiopi, des formateurs indépendants qui mettent en avant leur numéro de déclaration d'activité avec la mention « cet enregistrement ne vaut pas agrément de l'État », et des plateformes qui mettent en relation entreprises et formateurs indépendants." },
@@ -63,7 +63,7 @@ export default {
               'Vous acceptez que la prise en charge se vérifie au cadrage avec Akigora et votre OPCO, sans promesse'] }, non: { t: 'Choisissez ailleurs si', l: [
               'Un salarié veut une certification reconnue à faire valoir : nous ne présentons pas nos sessions comme éligibles au CPF',
               'Vous cherchez une session ouverte à date fixe : toutes nos formations sont en intra-entreprise',
-              "Vous exigez un suivi écrit après la session : nos formations n'en incluent pas"] } },
+              "Vous exigez un suivi écrit après la session : nos formations n'en incluent pas ; le plan de [montée en compétence](/ressources/outils/plan-montee-en-competence-ia-equipe) se suit seul"] } },
         { p: 'Notre avis, avec les limites de ce que nous proposons.' }] },
     { id: 'six-questions-a-ecrire-dans', h2: 'Six questions à écrire dans votre demande de devis',
       corps: [
@@ -80,7 +80,7 @@ export default {
     { id: 'suites', h2: 'Pour aller plus loin',
       affiches: [
         { href: '/formations', titre: 'Les formations IA et automatisation de Waimia', raison: 'Claude, ChatGPT, automatisation, n8n, Make : formats, niveaux et prix par session.' },
-        { href: '/blog/formation-ia-cpf-qualiopi', titre: "Formation IA et CPF : ce qu'il faut vérifier", raison: 'Ce que Qualiopi garantit, le plafond du Répertoire spécifique et le reste à charge.' },
+        { href: '/ressources/guides/accompagnement-ia-pme', titre: 'Accompagnement IA : quelle forme choisir ?', raison: "De l'audit gratuit à la maintenance : sept formes d'aide, et où vous arrêter pour chacune." },
         { href: '/ressources/guides/financement-formation-ia-opco', titre: "Financer une formation IA par l'OPCO", raison: 'Identifier son OPCO, déposer la demande avant la session, devis et convention.' }] },
     { id: 'questions', h2: 'Formateur IA : questions fréquentes',
       questions: [
@@ -93,7 +93,8 @@ export default {
         { q: "Le numéro de déclaration d'activité est-il un gage de qualité ?", r: [
             "Non. Selon la DREETS Nouvelle-Aquitaine, le numéro de déclaration d'activité ne vaut ni agrément ni certification qualité, et l'État n'apporte aucune validation sur le contenu des actions proposées. Il prouve qu'une activité de formation est déclarée, pas qu'elle est bonne. Pour un financement par l'OPCO, c'est la certification Qualiopi qui compte."] },
         { q: "Comment vérifier qu'un organisme de formation est certifié Qualiopi ?", r: [
-            "Dans la liste publique des organismes de formation, publiée par le ministère du Travail sur data.gouv.fr. Chaque organisme y est identifié par son numéro de déclaration d'activité, rattaché à son SIREN. La liste ne signale que les certificats en cours de validité, et le producteur indique une mise à jour quotidienne."] },
+            "Dans la liste publique des organismes de formation, publiée par le ministère du Travail sur data.gouv.fr. Chaque organisme y est identifié par son numéro de déclaration d'activité, rattaché à son SIREN. La liste ne signale que les certificats en cours de validité, et le producteur indique une mise à jour quotidienne.",
+            "Vous dirigez vous-même un [organisme de formation](/secteurs/formation) ? Une autre page parle de vos propres papiers : conventions, convocations, devis."] },
         { q: 'Les formations Waimia sont-elles certifiées Qualiopi ?', r: [
             "Les formations Waimia sont dispensées via Akigora, organisme certifié Qualiopi. Waimia apporte le formateur et le contenu ; Akigora porte le cadre administratif de la formation. Une prise en charge est possible selon votre situation : on la vérifie avec vous et avec Akigora au cadrage, avant tout engagement, et nous n'en promettons aucune.",
             'Nous ne présentons pas ces sessions comme éligibles au CPF.'] },

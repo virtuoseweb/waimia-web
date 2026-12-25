@@ -1,5 +1,6 @@
 /**
- * Où une page du nouveau design mène ensuite (packages/papier/suites.mjs), SANS build ni navigateur : de vrais contenus sont montés.
+ * Où une page du nouveau design mène ensuite (packages/papier/suites.mjs), et deux défauts qui ne se voient pas en la montant :
+ * une réserve de motifs qui pousse la page, une capture de client sans texte. SANS build ni navigateur : de vrais contenus sont montés.
  * Le 25/12/2026, la mise en ligne avait donné la même fin à tous les articles, isolé les cas clients et coupé la mesure des clics.
  * Lancer : node --test scripts/tests/papier-suites.test.mjs
  */
@@ -7,11 +8,13 @@ import './_src-hooks.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-const { papier } = await import('../../packages/papier/hors-build.mjs');
+const { papier, PAGES_UNIQUES } = await import('../../packages/papier/hors-build.mjs');
 const { contenus, CODE } = await import('../../packages/papier/bin/importe.mjs');
 const bloc = (h, classe) => { const i = h.search(new RegExp(`<section[^>]*class="[^"]*\\b${classe}\\b`)); return i < 0 ? '' : h.slice(i, h.indexOf('</section>', i)); };
 const adresses = (h) => [...h.matchAll(/\shref="([^"]+)"/g)].map(([, u]) => u.replace(/&amp;/g, '&'));
 const monte = async (c, id) => (await papier.page(c, id)).page.corps;
+/** Les contenus d'une collection qui ont leur page : ni cachés, ni fondus dans une autre. */
+const enLigne = (c, prefixe) => contenus(c).filter(({ id, data }) => data.visible !== false && !CODE.REDIRECTED_PATHS[`${prefixe}/${id}`]).map(({ id }) => id);
 
 test('chaque article finit sur l’appel de quinze minutes, puis sur ce que son intention appelle', async () => {
   const intentions = new Set();
@@ -32,7 +35,8 @@ test('chaque article finit sur l’appel de quinze minutes, puis sur ce que son 
 });
 
 test('un cas client mène à d’autres cas, et chacun est atteint depuis un autre', async () => {
-  const recus = new Set(), ids = contenus('cases').map((c) => c.id);
+  const recus = new Set(), ids = enLigne('cases', '/cas-clients');
+  assert.ok(ids.length >= 8, `${ids.length} cas en ligne`);
   for (const id of ids) {
     const autres = adresses(await monte('cases', id)).filter((u) => /^\/cas-clients\/./.test(u) && u !== `/cas-clients/${id}`);
     assert.ok(new Set(autres).size >= 2, `${id} : ${autres}`);
@@ -65,4 +69,28 @@ test('un article dessiné demande sa ressource sur place, et ses questions passe
     assert.ok(contenu.sections.some((x) => x.bloc === 'questions' && x.liste.length > 2), `${route} : questions`);
   }
   assert.ok(vus > 5);
+});
+
+test('la réserve de motifs d’une page, invisible, n’y prend aucune place', async () => {
+  const pages = [];
+  for (const nom of PAGES_UNIQUES) pages.push([nom, (await papier.unique(nom)).page.corps]);
+  for (const id of enLigne('secteurs', '/secteurs')) pages.push([`secteurs/${id}`, await monte('secteurs', id)]);
+  const reserves = pages.flatMap(([ou, corps]) => [...corps.matchAll(/<svg\b[^>]*\bclass="reserve"[^>]*>/g)].map(([svg]) => [ou, svg]));
+  assert.ok(reserves.length >= 20, `${reserves.length} réserve(s) sur ${pages.length} pages`);
+  // la règle est écrite sur le dessin : une page qui n'emporte pas la feuille commune poussait son menu de trente pixels (/secteurs/agence)
+  assert.deepEqual(reserves.filter(([, svg]) => !/\sstyle="[^"]*\bposition:absolute\b/.test(svg)).map(([ou]) => ou), []);
+});
+
+test('la capture du site d’un client dit ce qu’elle montre, dans son étude de cas et sur les pages locales', async () => {
+  const captures = [];
+  const lit = (ou, h) => { for (const [img] of h.matchAll(/<img\b[^>]*\ssrc="\/images\/(?:cases|papier)\/[^>]*>/g)) captures.push([ou, /\salt="([^"]*)"/.exec(img)?.[1], img]); };
+  for (const id of enLigne('cases', '/cas-clients')) lit(`cases/${id}`, bloc(await monte('cases', id), 'heros'));
+  for (const id of enLigne('implantations', '/implantations')) lit(`implantations/${id}`, bloc(await monte('implantations', id), 'ip-p'));
+  assert.ok(captures.length >= 30, `${captures.length} capture(s)`);
+  assert.deepEqual(captures.filter(([, alt]) => !alt).map(([ou, , img]) => `${ou} : ${img}`), []);
+  // sur téléphone, l'ouverture d'Amploi montre le haut de la page : sa capture entière pèse cinq fois plus et reste pour la suite
+  const amploi = await monte('cases', 'amploi'), haut = bloc(amploi, 'heros');
+  assert.match(haut, /amploi-telephone-haut-/);
+  assert.doesNotMatch(haut, /amploi-telephone-\d/);
+  assert.match(amploi.slice(amploi.indexOf(haut) + haut.length), /amploi-telephone-\d/);
 });

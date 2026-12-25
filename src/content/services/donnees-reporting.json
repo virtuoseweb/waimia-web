@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Données et pilotage d'activité pour PME · Waimia",
-  "seoTitle_fr": "Reporting PME : tableau de bord fiable, données réunies",
+  "title_fr": "Reporting financier et commercial pour PME · Waimia",
+  "seoTitle_fr": "Reporting PME : financier, commercial, automatisé",
   "title_en": "Data and business steering for SMBs · Waimia",
-  "description_fr": "Reporting PME : vos sources réunies, des indicateurs définis une fois, des chiffres fiables. Sur devis, sprint de cadrage facultatif à {{prix.sprint}} € HT.",
+  "description_fr": "Reporting financier et commercial pour PME : vos sources réunies, chaque chiffre défini une fois, un tableau à jour chaque matin. Dès {{prix.pilote}} € HT, sur devis.",
   "description_en": "Data and steering for SMBs: your sources gathered, indicators defined once, reliable figures to decide on. Scoping sprint at €{{prix.sprint.en}} excl. VAT.",
   "slug": "donnees-reporting",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "donnees",
   "tags": [
     "centralisation-donnees",
@@ -18,38 +18,38 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Pilotage par les données pour PME : centralisation, tableaux de bord et reporting",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "serviceType": "Reporting financier et commercial pour PME : données centralisées, tableaux de bord et rapports automatisés",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Combien coûte la mise en place d'un pilotage par les données pour une PME ?",
-      "a": "Le prix est celui du devis, dès {{prix.pilote}} € HT, que vous validez avant que nous commencions. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : vos indicateurs prioritaires, les premières sources branchées, un premier tableau en ligne. Ensuite, chaque source ou indicateur ajouté fait l'objet d'un devis. Par défaut, la base et les tableaux tournent sur nos comptes ; sur demande, sur des comptes à votre nom, au même prix de maintenance."
+      "q": "Reporting financier, reporting de gestion : quelle différence ?",
+      "a": "Le reporting financier dit ce que l'entreprise gagne, doit et garde en caisse. Le reporting de gestion ajoute ce qui l'explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux."
+    },
+    {
+      "q": "Dataviz : quel graphique pour quelle question ?",
+      "a": "Un chiffre seul, en grand, pour « où en sommes-nous ? ». Une courbe sur douze mois pour « est-ce que ça monte ? ». Des barres, de la plus longue à la plus courte, pour « qui pèse le plus ? ». Une barre face à son objectif pour « tenons-nous le budget ? ». Évitez le camembert au-delà de trois parts : l'œil compare mal les angles."
     },
     {
       "q": "Peut-on automatiser un reporting fait sur Excel ?",
-      "a": "Oui. Nous gardons le tableur comme point d'arrivée si vos équipes y tiennent, et nous automatisons son alimentation. Quand le fichier est devenu trop fragile, nous le remplaçons par une base et un tableau de bord."
+      "a": "Oui. Si l'équipe tient à son classeur, il reste, et c'est son remplissage que nous automatisons. S'il est devenu trop fragile, une base et un écran le remplacent. S'il sert aussi à saisir, c'est une <a href=\"/services/applications-internes\">application métier sur mesure</a> qu'il vous faut."
     },
     {
-      "q": "Combien de temps pour mettre en place un tableau de bord ?",
-      "a": "Le délai est écrit dans votre devis, pour un premier tableau sur un périmètre restreint. Deux choses le font varier : l'état des données sources, et la rapidité avec laquelle la direction valide les définitions."
-    },
-    {
-      "q": "Quels indicateurs suivre dans une PME ?",
-      "a": "Ceux qui déclenchent une décision, et pas un de plus. Pour le pilotage financier, un socle fréquent : chiffre d'affaires facturé et encaissé, marge brute, carnet de commandes, délai de paiement, charge des équipes, plus un ou deux indicateurs propres à votre métier. L'article sur le tableau de bord PME détaille la sélection."
-    },
-    {
-      "q": "Proposez-vous du conseil data pour une PME ?",
-      "a": "Oui, centré sur le pilotage. Un cabinet de conseil data peut couvrir la stratégie, la gouvernance ou l'architecture des données ; nous partons de la décision à prendre. Nous recensons vos sources, fixons avec la direction la définition de chaque indicateur, puis branchons les données et montons les tableaux qui servent cette décision."
-    },
-    {
-      "q": "Où sont stockées les données du reporting ?",
-      "a": "Vos données vivent dans une base que nous hébergeons, en Europe si vous le demandez, ou sur des comptes ouverts à votre nom. Elles restent les vôtres. Nous documentons les données personnelles qu'elle contient et fixons les droits d'accès tableau par tableau."
+      "q": "Quels logiciels peut-on relier ?",
+      "a": "CRM, facturation, compta, paie, boutique en ligne, tableurs : tout ce qui a une API, un export programmé ou une base lisible. L'audit dresse la liste de ceux qui n'ouvrent rien, avec la solution de repli."
     },
     {
       "q": "L'IA peut-elle commenter les chiffres à notre place ?",
-      "a": "Elle sait rédiger une synthèse qui relève les écarts avec la période précédente. L'analyse reste à vous : elle ignore le contexte d'un client perdu ou d'un chantier décalé. Je ne l'ajoute que si un destinataire la demande, car un commentaire que personne ne lit n'est que du bruit."
+      "a": "Elle sait écrire ce qui a bougé depuis le mois dernier. Elle ne sait pas pourquoi : un client perdu, un chantier décalé. Nous ne l'ajoutons que si quelqu'un lit ce commentaire."
+    },
+    {
+      "q": "Copier nos données dans une base, est-ce compatible avec le RGPD ?",
+      "a": "Oui, si vous savez dire quelles données personnelles sont copiées, pourquoi, pour combien de temps et où. Vous recevez cette liste, à reporter dans le registre qu'exige le RGPD, le règlement européen. Nous hébergeons la base, sur des serveurs européens si vous y tenez ; elle peut aussi vivre sur vos propres comptes, pour le même prix. L'avis juridique reste à votre juriste."
+    },
+    {
+      "q": "Êtes-vous une agence data ou une agence IA ?",
+      "a": "Les deux, à la taille d'une TPE ou d'une PME. Nous partons d'une décision à prendre, et nous relions seulement ce qu'elle demande. Pour la gouvernance des données d'un groupe, avec un entrepôt et plusieurs équipes, prenez une agence data spécialisée."
     }
   ],
   "faq_en": [
@@ -92,297 +92,202 @@
         "alt_en": "Illustration: a person on a stepladder reads the needle of a huge round dial on a stand",
         "side": "right"
       },
-      "kicker_fr": "§ Données et pilotage",
+      "kicker_fr": "Données et reporting",
       "kicker_en": "§ Data and steering",
-      "h1_fr": "Reporting PME et <i class=\"acc\">pilotage</i> par la donnée, sans tableur refait à la main.",
+      "h1_fr": "Reporting financier et commercial pour PME : des chiffres justes, sans tableur refait",
       "h1_en": "<i class=\"acc\">Steering</i> by data, with no spreadsheet rebuilt by hand.",
-      "lede_fr": "Vos chiffres ne concordent pas d'un outil à l'autre, et la direction attend un export. Nous réunissons les données de votre PME dans une base unique, fixons une définition par indicateur et tenons le reporting à jour. Audit gratuit, sprint de cadrage facultatif de 10 h à {{prix.sprint}} € HT.",
+      "lede_fr": "En réunion, le commerce annonce un chiffre d'affaires, la compta un autre, et l'heure se passe à chercher le bon. Nous réunissons les données de vos logiciels, et nous écrivons une fois pour toutes ce que chaque chiffre veut dire.",
       "lede_en": "Steering by data means reading the same figures, with the same definition, without waiting for an export. We gather the data from your tools into a single base, fix each indicator and keep the tracking up to date.",
       "badges": [
         {
-          "label_fr": "Sources branchées",
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
           "label_en": "Sources connected"
         },
         {
-          "label_fr": "Définitions écrites",
+          "label_fr": "Une définition par chiffre",
           "label_en": "Written definitions"
         },
         {
-          "label_fr": "Mise à jour automatique",
+          "label_fr": "À jour chaque matin",
           "label_en": "Automatic refresh"
         },
         {
-          "label_fr": "Vos données restent à vous",
+          "label_fr": "Délai écrit au devis",
           "label_en": "Your data stays yours"
         }
       ],
       "cta_primary": {
-        "label_fr": "Réserver l'audit gratuit →",
+        "label_fr": "Réserver l'audit gratuit",
         "label_en": "Book the free audit →",
         "href": "/contact?offer=audit-ia-pme&intent=audit",
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Voir les chiffres à suivre",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme",
+        "href": "#reporting-financier",
         "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo de Simon Beros",
+        "name": "Simon",
+        "line_fr": "Apportez le rapport qui vous prend le plus de temps : je vous dis ce qui peut se remplir seul.",
+        "line_en": "Apportez le rapport qui vous prend le plus de temps : je vous dis ce qui peut se remplir seul."
       }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "anchor": "reponse-courte",
+      "question_fr": "Que contient un reporting financier de PME, et qui le tient à jour ?",
+      "question_en": "Que contient un reporting financier de PME, et qui le tient à jour ?",
+      "answer_fr": "Un reporting financier de PME tient en peu de chiffres : l'argent encaissé, la trésorerie à venir, la marge, les factures en retard. Avec les ventes en cours, cinq à huit suffisent pour décider. Waimia réunit les sources, écrit la définition de chaque chiffre et met le tableau à jour chaque nuit, dès {{prix.pilote}} € HT, sur devis.",
+      "answer_en": "Un reporting financier de PME tient en peu de chiffres : l'argent encaissé, la trésorerie à venir, la marge, les factures en retard. Avec les ventes en cours, cinq à huit suffisent pour décider. Waimia réunit les sources, écrit la définition de chaque chiffre et met le tableau à jour chaque nuit, dès {{prix.pilote}} € HT, sur devis."
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
+      "kicker_fr": "En bref",
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "value": "5 à 8",
+          "label_fr": "chiffres par écran, chacun relié à une décision",
           "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "Écrit au devis",
-          "label_fr": "le délai : il dépend de l'état de vos données",
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "le premier tableau, sur devis",
           "label_en": "the timeline: it depends on the state of your data",
           "emphasis": false
         },
         {
-          "value": "Une base",
-          "label_fr": "les données de vos outils réunies au même endroit",
+          "value": "Chaque nuit",
+          "label_fr": "le relevé des sources, puis les contrôles",
           "label_en": "data from your tools gathered in one place",
           "emphasis": false
         },
         {
-          "value": "À vous",
-          "label_fr": "base de données, tableaux et dictionnaire des indicateurs",
+          "value": "Remis",
+          "label_fr": "la base, les définitions et les tableaux : quelqu'un d'autre peut les reprendre",
           "label_en": "database, dashboards and indicator dictionary",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "§ Qu'est-ce que le pilotage par la donnée ?",
-      "kicker_en": "§ What does steering by data mean?",
-      "statement_fr": "Le <i class=\"acc\">pilotage par la donnée</i>, ou business intelligence, se compose de trois pièces. Des connexions récupèrent à intervalle régulier les données de vos logiciels. Une base les stocke, avec une définition unique par indicateur. Un outil de reporting, sous forme de tableaux de bord ou de rapports, lit cette base. Aucun chiffre n'est ressaisi.",
-      "statement_en": "<i class=\"acc\">Steering by data</i>, or business intelligence, is a three-part setup: connections that fetch data from your software at regular intervals, a base that stores it with a single definition per indicator, and a reporting tool, as dashboards or reports, that reads that base. No figure is retyped.",
-      "pills": [
-        {
-          "label_fr": "Collecte automatique",
-          "label_en": "Automatic collection"
-        },
-        {
-          "label_fr": "Base unique",
-          "label_en": "Single base"
-        },
-        {
-          "label_fr": "Une définition par indicateur",
-          "label_en": "One definition per indicator"
-        },
-        {
-          "label_fr": "Alertes sur seuil",
-          "label_en": "Threshold alerts"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "CRM, facturation, tableurs",
-          "label_en": "CRM, invoicing, spreadsheets"
-        },
-        {
-          "label_fr": "n8n pour la collecte",
-          "label_en": "n8n for collection"
-        },
-        {
-          "label_fr": "Base de données",
-          "label_en": "Database"
-        },
-        {
-          "label_fr": "Outil de tableaux de bord",
-          "label_en": "Dashboard tool"
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"reporting-financier\">Le reporting financier : quatre chiffres, une décision derrière chacun</h2>\n<p>Un reporting financier, c'est le même relevé, au même rythme, pour les mêmes lecteurs : vous, votre associé, parfois la banque. Un chiffre qui ne change aucune décision n'y a pas sa place.</p>\n<table><caption>Les quatre chiffres de l'argent</caption><thead><tr><th>Le chiffre</th><th>Ce qu'il vous fait décider</th><th>D'où il vient</th></tr></thead><tbody>\n<tr><td>Facturé et encaissé</td><td>Relancer avant d'acheter : l'écart entre les deux est encore chez vos clients</td><td>Facturation, banque</td></tr>\n<tr><td>Trésorerie à 30, 60 et 90 jours</td><td>Embaucher, investir ou attendre</td><td>Compta, facturation</td></tr>\n<tr><td>Marge par offre</td><td>Pousser celle qui rapporte, même si une autre se vend mieux</td><td>Facturation, compta</td></tr>\n<tr><td>Délai de paiement</td><td>Demander un acompte, ou relancer plus tôt</td><td>Facturation</td></tr>\n</tbody></table>\n<p>Entre entreprises, le contrat prévoit au plus 60 jours après la facture, ou 45 jours fin de mois ; certains secteurs ont des délais plus courts (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>, fiche du 7 août 2026). Au-delà, c'est vous qui faites la banque.</p>\n<p>Des chiffres justes demandent une compta tenue. Si les factures s'entassent encore dans une boîte mail, commencez par l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>",
+      "html_en": "<h2 id=\"reporting-financier\">Le reporting financier : quatre chiffres, une décision derrière chacun</h2>\n<p>Un reporting financier, c'est le même relevé, au même rythme, pour les mêmes lecteurs : vous, votre associé, parfois la banque. Un chiffre qui ne change aucune décision n'y a pas sa place.</p>\n<table><caption>Les quatre chiffres de l'argent</caption><thead><tr><th>Le chiffre</th><th>Ce qu'il vous fait décider</th><th>D'où il vient</th></tr></thead><tbody>\n<tr><td>Facturé et encaissé</td><td>Relancer avant d'acheter : l'écart entre les deux est encore chez vos clients</td><td>Facturation, banque</td></tr>\n<tr><td>Trésorerie à 30, 60 et 90 jours</td><td>Embaucher, investir ou attendre</td><td>Compta, facturation</td></tr>\n<tr><td>Marge par offre</td><td>Pousser celle qui rapporte, même si une autre se vend mieux</td><td>Facturation, compta</td></tr>\n<tr><td>Délai de paiement</td><td>Demander un acompte, ou relancer plus tôt</td><td>Facturation</td></tr>\n</tbody></table>\n<p>Entre entreprises, le contrat prévoit au plus 60 jours après la facture, ou 45 jours fin de mois ; certains secteurs ont des délais plus courts (<a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F23211\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>, fiche du 7 août 2026). Au-delà, c'est vous qui faites la banque.</p>\n<p>Des chiffres justes demandent une compta tenue. Si les factures s'entassent encore dans une boîte mail, commencez par l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/donnees-reporting-v3-trois-mesures-paper.webp",
-          "alt_fr": "Illustration : trois règles de longueurs différentes posées sur la même planche, trois personnes autour",
-          "alt_en": "Illustration: three rulers of different lengths laid on the same plank, three people around it",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Pourquoi vos chiffres ne concordent pas</h2>\n<p>Parce que chaque outil compte à sa façon. Le CRM compte un client à la signature, la facturation à la première facture, le tableur du commercial à la poignée de main. Rien de technique là-dedans : personne n'a écrit ce que veulent dire « un client » ou « le chiffre d'affaires du mois ». Notre premier travail est donc un dictionnaire des indicateurs de performance, une définition par indicateur, validée par la direction. Pour chiffrer ensuite ce que le pilotage vous rapporte, notre guide du <a href=\"/ressources/guides/roi-automatisation\">ROI de l'automatisation et de l'IA</a> donne la méthode de calcul.</p>\n<h2>Ce que nous mettons en place</h2>\n<p>Des connexions vers vos sources (CRM, facturation, e-commerce, tableurs, outil métier), le plus souvent avec <a href=\"/services/automatisation-n8n\">n8n</a>. Une base de données qui conserve l'historique. Des tableaux de bord limités à ce qui se décide : cinq à dix indicateurs par destinataire, pas cinquante. Pour les choisir, l'article <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">tableau de bord PME : les données qui comptent</a> fait le tri. Quand un tableur sert encore de source, nous le gardons tant qu'il est fiable, puis nous le remplaçons par une <a href=\"/services/applications-internes\">application métier</a> quand il ne l'est plus. Pour savoir quand c'est le cas, lisez <a href=\"/blog/remplacer-excel-par-une-application\">comment remplacer Excel par une application</a>.</p>\n<p>Une synthèse rédigée par un modèle d'IA, c'est possible : un commentaire hebdomadaire qui signale les écarts. Je ne l'installe pas par défaut. Elle n'a de valeur que si quelqu'un la lit.</p>\n<h2>Combien de temps pour un premier tableau</h2>\n<p>Le premier tableau de bord porte sur un périmètre restreint : une fonction, quelques indicateurs. Son délai est écrit dans votre devis et dépend de la qualité des données sources. Des fiches clients en double ou des dates saisies en texte se corrigent avant d'être affichées.</p>\n<h2>Ce que le tableau de bord ne répare pas</h2>\n<p>Un tableau de bord rend visibles des données sources sales, il ne les répare pas : le nettoyage entre dans le projet. Trop d'indicateurs, et personne ne regarde. C'est pourquoi chaque écran a un lecteur nommé et une décision associée, faute de quoi le tableau n'a pas de destinataire. Le cas d'usage <a href=\"/cas-usages/centraliser-donnees\">centraliser ses données</a> montre la démarche de bout en bout.</p>\n<h2>Une déclinaison selon votre besoin</h2>\n<p>La <a href=\"/services/centralisation-donnees\">centralisation des données</a> sert quand elles sont éparpillées entre vos outils. Le tableau de bord de direction et le reporting automatisé sont détaillés plus bas. Si le tableur est devenu la vraie base, regardez aussi les <a href=\"/services/applications-internes\">applications internes</a>.</p>\n<p>Pour savoir quelles sources brancher en premier, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>Why your figures do not match</h2>\n<p>Because each tool counts its own way. The CRM counts a customer at signature, invoicing at the first invoice, the salesperson's spreadsheet at the handshake. The problem is not technical: nobody wrote down what \"a customer\" or \"this month's revenue\" means. The first job is a dictionary of performance indicators: one definition per indicator, approved by management.</p>\n<h2>What we set up</h2>\n<p>Connections to your sources (CRM, invoicing, e-commerce, spreadsheets, business tool), most often with <a href=\"/services/automatisation-n8n\">n8n</a>. A database that keeps history. Dashboards limited to what gets decided: five to ten indicators per reader, not fifty. The article <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">SMB dashboard: the data that matters</a> helps choose. When a spreadsheet still acts as a source, we keep it while it is reliable and replace it with a <a href=\"/services/applications-internes\">business application</a> when it is not. To tell when that is, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<p>We can add a summary written by an AI model: a weekly comment flagging deviations. It is useful if someone reads it; we do not install it by default.</p>\n<h2>How long</h2>\n<p>The first dashboard covers a narrow scope: one function, a few indicators. Its timeline is written in your quote and depends on source data quality. Duplicate customer records or dates typed as text are fixed before being displayed.</p>\n<h2>What can go wrong</h2>\n<p>Dirty source data: a dashboard makes it visible, it does not repair it. Too many indicators: nobody looks. A dashboard with no reader: each screen has a named reader and an associated decision. The approach is detailed in the use case <a href=\"/cas-usages/centraliser-donnees\">centralising your data</a>.</p>\n<h2>One variation, depending on your need</h2>\n<p><a href=\"/services/centralisation-donnees\">Data centralisation</a> is for data scattered across your tools. The management dashboard and automated reporting are covered further down this page. If the spreadsheet has become the real database, see also <a href=\"/services/applications-internes\">internal applications</a>. To understand the problem before choosing, read the use case <a href=\"/cas-usages/centraliser-donnees\">centralise your data</a>.</p>\n<p>To know which sources to connect first, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"tableau-de-bord-commercial\">Le tableau de bord commercial montre les ventes qui viennent</h2>\n<p>La compta raconte le mois dernier. Le commerce regarde devant : quatre chiffres disent s'il faut prospecter, relancer ou laisser vos vendeurs travailler.</p>\n<ul><li>Ventes en cours : vos devis ouverts, chacun multiplié par sa chance d'être signé.</li><li>Prospects qui signent : sur dix demandes sérieuses, combien deviennent clients, et à quelle étape partent les autres.</li><li>Coût d'un nouveau client : la publicité, les outils et le temps de vos vendeurs, divisés par les clients gagnés.</li><li>Clients gardés : ceux du début de l'année qui sont encore là à la fin.</li></ul>\n<p>Les abonnés et les vues restent dehors : s'ils doublaient demain, que changeriez-vous ? Notre article dit <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">quels indicateurs suivre</a>, avec la formule de chacun. Pour commencer seul, le <a href=\"/ressources/outils/modele-tableau-de-bord-pme\">modèle de tableau de bord</a> en reprend sept dans une fiche à remplir.</p>",
+      "html_en": "<h2 id=\"tableau-de-bord-commercial\">Le tableau de bord commercial montre les ventes qui viennent</h2>\n<p>La compta raconte le mois dernier. Le commerce regarde devant : quatre chiffres disent s'il faut prospecter, relancer ou laisser vos vendeurs travailler.</p>\n<ul><li>Ventes en cours : vos devis ouverts, chacun multiplié par sa chance d'être signé.</li><li>Prospects qui signent : sur dix demandes sérieuses, combien deviennent clients, et à quelle étape partent les autres.</li><li>Coût d'un nouveau client : la publicité, les outils et le temps de vos vendeurs, divisés par les clients gagnés.</li><li>Clients gardés : ceux du début de l'année qui sont encore là à la fin.</li></ul>\n<p>Les abonnés et les vues restent dehors : s'ils doublaient demain, que changeriez-vous ? Notre article dit <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">quels indicateurs suivre</a>, avec la formule de chacun. Pour commencer seul, le <a href=\"/ressources/outils/modele-tableau-de-bord-pme\">modèle de tableau de bord</a> en reprend sept dans une fiche à remplir.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Le tableau de bord de direction : cinq à huit indicateurs, un écran</h2>\n<p>La question de départ n'est pas « que peut-on mesurer ? » mais « quelle décision prenez-vous chaque lundi ? ». Relancer un client en retard, repousser un recrutement, refuser un chantier : chaque indicateur retenu est rattaché à une décision et à la personne qui la prend. Celui qui n'a ni décision ni responsable ne passe pas sur l'écran principal, qui tient sur un téléphone.</p>\n<h2>Ce qu'on ne suit pas, et ce que fait une alerte</h2>\n<p>Nous écartons par écrit, avec la raison, pour ne pas rouvrir le débat à chaque réunion : l'audience sans lien avec une vente, les chiffres que personne ne peut influencer à son niveau, les données saisies à la main une fois par trimestre, les ratios qui croisent des sources aux définitions discordantes.</p>\n<p>Une alerte prévient une personne nommée quand un indicateur sort de sa plage habituelle : le chiffre, la plage normale, la date de la donnée. Elle ne bloque aucune commande et ne relance personne à votre place. L'automatisation vous fait découvrir l'écart plus tôt ; la décision reste à la personne nommée.</p>",
-      "html_en": "<h2>The management dashboard: five to eight indicators, one screen</h2>\n<p>The starting question is not \"what can we measure?\" but \"which decision do you make every Monday?\". Chasing a late customer, postponing a hire, turning down a job: each indicator kept is tied to a decision and to the person who makes it. One with no decision and no owner does not reach the main screen, which fits on a phone.</p>\n<h2>What we do not track, and what an alert does</h2>\n<p>We set aside in writing, with the reason, so the debate is not reopened at every meeting: audience figures with no link to a sale, figures nobody can influence at their level, data typed by hand once a quarter, and ratios that cross sources whose definitions do not match.</p>\n<p>An alert notifies a named person when an indicator leaves its usual range: the figure, the normal range, the date of the data. It blocks no order and triggers no follow-up on its own. Automation finds the gap sooner; the decision stays with the named person.</p>"
+      "html_fr": "<h2 id=\"definitions\">Vos chiffres ne concordent pas : chaque logiciel compte à sa façon</h2>\n<p>Quand avez-vous gagné un client ? « À la signature », répond le CRM, votre fichier clients. « À la première facture », répond la facturation. « À la poignée de main », répond le tableur du commercial. Les trois ont raison, et la réunion tourne en rond.</p>\n<p>Nous commençons par un dictionnaire : une phrase par chiffre, le logiciel qui fait foi, la personne qui tranche. La direction le valide avant le premier branchement. C'est une décision, aucun logiciel ne la prendra pour vous.</p>\n<p>Chaque chiffre reçoit aussi sa plage normale. S'il en sort, une personne nommée est prévenue. L'alerte ne bloque aucune commande et ne relance aucun client : elle vous fait voir l'écart plus tôt.</p>",
+      "html_en": "<h2 id=\"definitions\">Vos chiffres ne concordent pas : chaque logiciel compte à sa façon</h2>\n<p>Quand avez-vous gagné un client ? « À la signature », répond le CRM, votre fichier clients. « À la première facture », répond la facturation. « À la poignée de main », répond le tableur du commercial. Les trois ont raison, et la réunion tourne en rond.</p>\n<p>Nous commençons par un dictionnaire : une phrase par chiffre, le logiciel qui fait foi, la personne qui tranche. La direction le valide avant le premier branchement. C'est une décision, aucun logiciel ne la prendra pour vous.</p>\n<p>Chaque chiffre reçoit aussi sa plage normale. S'il en sort, une personne nommée est prévenue. L'alerte ne bloque aucune commande et ne relance aucun client : elle vous fait voir l'écart plus tôt.</p>"
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Le reporting automatisé : un gabarit par destinataire</h2>\n<p>Un client veut savoir si le travail avance. Une direction veut des écarts et des décisions. Un financeur veut des indicateurs de réalisation et des justificatifs. Ce sont trois rapports, pas un seul avec trois titres : nous définissons un gabarit par destinataire, avec ses rubriques, son vocabulaire et votre charte, puis nous les alimentons depuis les mêmes données.</p>\n<h2>Du chiffre à l'envoi</h2>\n<p>La collecte tourne avant l'échéance, puis des contrôles passent les chiffres au crible : total incohérent, écart inhabituel avec la période précédente, champ vide, source muette. Si une donnée est périmée, le rapport ne se génère pas : il s'arrête et prévient le responsable. Sinon il est mis en forme (PDF, page privée ou tableur), envoyé, puis archivé avec la date et la version des données.</p>\n<p>Un modèle d'IA prépare un premier commentaire à partir des chiffres et des écarts. Il ignore ce qui s'est passé hors des chiffres, un litige, un départ, une livraison en retard : vous l'ajoutez à la relecture, puis vous déclenchez l'envoi. Vers un tiers, rien ne part sans cette relecture.</p>",
-      "html_en": "<h2>Automated reporting: one template per recipient</h2>\n<p>A client wants to know whether the work is moving; management wants gaps and decisions; a funder wants delivery indicators and supporting evidence. These are three reports, not one with three titles. We define one template per recipient, with its sections, its vocabulary and your brand, then feed them from the same data.</p>\n<h2>From figure to sending</h2>\n<p>Collection runs before the deadline. Simple checks flag anomalies: inconsistent total, unusual gap with the previous period, empty field, silent source. The report is not generated from outdated data: it stops and notifies the person in charge. It is then formatted (PDF, private page or spreadsheet), sent, then archived with the date and version of the data.</p>\n<p>An AI model prepares a first commentary from the figures and the gaps. It does not know what happened outside the figures: a dispute, a departure, a delivery delay. You add it at review, then trigger the sending. For a third party, nothing goes out without this review.</p>"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple type : le reporting mensuel d'une PME de services",
-      "h2_en": "Typical example: monthly reporting at a services SMB",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Deux jours de tableur par mois",
-      "without_title_en": "Two days of spreadsheet a month",
-      "without_items": [
-        {
-          "text_fr": "La responsable administrative exporte le CRM, la facturation et les temps passés.",
-          "text_en": "The office manager exports the CRM, invoicing and time tracking."
-        },
-        {
-          "text_fr": "Elle colle les trois exports dans un tableur et corrige les écarts à la main.",
-          "text_en": "She pastes the three exports into a spreadsheet and fixes gaps by hand."
-        },
-        {
-          "text_fr": "Le rapport part le 10 du mois ; les chiffres ont déjà dix jours.",
-          "text_en": "The report goes out on the 10th; the figures are already ten days old."
-        },
-        {
-          "text_fr": "Chaque question de la direction demande un nouvel export.",
-          "text_en": "Every management question requires a new export."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Un tableau à jour chaque matin",
-      "with_title_en": "A dashboard up to date every morning",
-      "with_items": [
-        {
-          "text_fr": "Les trois sources sont relevées chaque nuit.",
-          "text_en": "The three sources are fetched every night."
-        },
-        {
-          "text_fr": "Les écarts de définition ont été tranchés une fois, par écrit.",
-          "text_en": "Definition gaps were settled once, in writing."
-        },
-        {
-          "text_fr": "La direction ouvre le tableau de bord financier quand elle veut, sans demander.",
-          "text_en": "Management opens the financial dashboard whenever it wants, without asking."
-        },
-        {
-          "text_fr": "Une alerte signale un indicateur qui sort de sa plage habituelle.",
-          "text_en": "An alert flags an indicator leaving its usual range."
-        },
-        {
-          "text_fr": "La responsable administrative vérifie, elle ne compile plus.",
-          "text_en": "The office manager checks; she no longer compiles."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
       "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Les données restent les vôtres, et le système vous est remis avec sa documentation.",
-      "lead_en": "The data stays yours, and the system is handed over with its documentation.",
-      "items": [
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"centraliser-les-donnees\">Centraliser ses données : une copie chaque nuit, dans une seule base</h2>\n<p>« Nos outils ne se parlent pas » et « le rapport nous prend deux jours » : c'est la même panne. L'équipe continue de saisir là où elle a l'habitude. La nuit, une copie de ce qui sert au tableau part dans une base unique, avec sa date.</p>\n<p>Deux ou trois sources pour commencer : une seule bien branchée vaut mieux que dix à moitié. Cinq tables suffisent ? Il n'y en aura pas vingt. Laissez l'entrepôt de données aux groupes : il faut une équipe pour le faire vivre.</p>\n<p>Un <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui réunit ventes, stocks et compta, fait déjà une bonne part du travail, à condition d'être rempli.</p>\n<h3>Le même client, trois orthographes</h3>\n<p>Une clé réunit les fiches : l'e-mail, le SIRET ou votre référence. Quand deux fiches se ressemblent sans certitude, la machine ne devine pas. Le cas attend dans une file, et quelqu'un chez vous tranche.</p>\n<h3>Une source qui se tait</h3>\n<p>Le responsable est prévenu, et le tableau affiche la date du dernier relevé. Vous savez toujours de quand date ce que vous lisez.</p>\n<h3>Qui voit quoi</h3>\n<p>La paie reste invisible pour l'équipe commerciale. Chaque accès porte un nom, et se retire le jour d'un départ.</p>\n<h3>Une question posée en français</h3>\n<p>« Quels clients n'ont pas commandé depuis six mois ? » Une fois la base propre, une IA cherche, et la liste arrive avec les lignes qui la justifient.</p>",
+      "html_en": "<h2 id=\"centraliser-les-donnees\">Centraliser ses données : une copie chaque nuit, dans une seule base</h2>\n<p>« Nos outils ne se parlent pas » et « le rapport nous prend deux jours » : c'est la même panne. L'équipe continue de saisir là où elle a l'habitude. La nuit, une copie de ce qui sert au tableau part dans une base unique, avec sa date.</p>\n<p>Deux ou trois sources pour commencer : une seule bien branchée vaut mieux que dix à moitié. Cinq tables suffisent ? Il n'y en aura pas vingt. Laissez l'entrepôt de données aux groupes : il faut une équipe pour le faire vivre.</p>\n<p>Un <a href=\"/services/erp-crm-sur-mesure\">ERP</a>, le logiciel qui réunit ventes, stocks et compta, fait déjà une bonne part du travail, à condition d'être rempli.</p>\n<h3>Le même client, trois orthographes</h3>\n<p>Une clé réunit les fiches : l'e-mail, le SIRET ou votre référence. Quand deux fiches se ressemblent sans certitude, la machine ne devine pas. Le cas attend dans une file, et quelqu'un chez vous tranche.</p>\n<h3>Une source qui se tait</h3>\n<p>Le responsable est prévenu, et le tableau affiche la date du dernier relevé. Vous savez toujours de quand date ce que vous lisez.</p>\n<h3>Qui voit quoi</h3>\n<p>La paie reste invisible pour l'équipe commerciale. Chaque accès porte un nom, et se retire le jour d'un départ.</p>\n<h3>Une question posée en français</h3>\n<p>« Quels clients n'ont pas commandé depuis six mois ? » Une fois la base propre, une IA cherche, et la liste arrive avec les lignes qui la justifient.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "anchor": "chaque-mois",
+      "kicker_fr": "Du relevé à l'envoi",
+      "kicker_en": "Du relevé à l'envoi",
+      "h2_fr": "Un chiffre périmé ne part pas : le rapport s'arrête et vous prévient",
+      "h2_en": "Un chiffre périmé ne part pas : le rapport s'arrête et vous prévient",
+      "intro_fr": "Voici le trajet d'un rapport, de vos logiciels à la boîte de votre lecteur.",
+      "intro_en": "Voici le trajet d'un rapport, de vos logiciels à la boîte de votre lecteur.",
+      "steps": [
         {
-          "title_fr": "Le dictionnaire des indicateurs",
-          "title_en": "The indicator dictionary",
-          "body_fr": "La définition écrite de chaque chiffre, sa source et son mode de calcul.",
-          "body_en": "The written definition of each figure, its source and calculation.",
-          "format_fr": "DICTIONNAIRE",
-          "format_en": "DICTIONNAIRE"
+          "title_fr": "Relever",
+          "title_en": "Relever",
+          "meta_fr": "La nuit",
+          "meta_en": "La nuit",
+          "body_fr": "Chaque source est lue par son API, l'accès prévu pour les autres logiciels, ou par un export programmé.",
+          "body_en": "Chaque source est lue par son API, l'accès prévu pour les autres logiciels, ou par un export programmé."
         },
         {
-          "title_fr": "La base de données",
-          "title_en": "The database",
-          "body_fr": "Hébergée sur nos comptes, ou sur les vôtres si vous le demandez, avec l'historique conservé.",
-          "body_en": "Hosted on our accounts, or on yours if you ask, with history kept.",
-          "format_fr": "DONNÉES",
-          "format_en": "DONNÉES"
+          "title_fr": "Contrôler",
+          "title_en": "Contrôler",
+          "meta_fr": "Avant le réveil",
+          "meta_en": "Avant le réveil",
+          "body_fr": "Un total qui ne tombe pas juste, un champ vide, un écart inhabituel avec le mois d'avant : le rapport s'arrête et le responsable est prévenu.",
+          "body_en": "Un total qui ne tombe pas juste, un champ vide, un écart inhabituel avec le mois d'avant : le rapport s'arrête et le responsable est prévenu."
         },
         {
-          "title_fr": "Les workflows de collecte",
-          "title_en": "The collection workflows",
-          "body_fr": "Documentés, avec une alerte quand une source ne répond plus.",
-          "body_en": "Documented, with an alert when a source stops responding.",
-          "format_fr": "COLLECTE",
-          "format_en": "COLLECTE"
+          "title_fr": "Mettre en forme",
+          "title_en": "Mettre en forme",
+          "meta_fr": "Un modèle par lecteur",
+          "meta_en": "Un modèle par lecteur",
+          "body_fr": "Un client veut savoir si le travail avance. Une direction veut les écarts. Un financeur veut ses justificatifs. Ce sont trois rapports, tirés des mêmes données.",
+          "body_en": "Un client veut savoir si le travail avance. Une direction veut les écarts. Un financeur veut ses justificatifs. Ce sont trois rapports, tirés des mêmes données."
         },
         {
-          "title_fr": "Les tableaux de bord",
-          "title_en": "The dashboards",
-          "body_fr": "Un écran par destinataire, modifiable par votre équipe.",
-          "body_en": "One screen per reader, editable by your team.",
-          "format_fr": "TABLEAUX",
-          "format_en": "TABLEAUX"
+          "title_fr": "Relire",
+          "title_en": "Relire",
+          "meta_fr": "Votre part",
+          "meta_en": "Votre part",
+          "body_fr": "Une intelligence artificielle peut préparer un premier commentaire. Elle ignore le litige ou le départ du mois : vous l'ajoutez.",
+          "body_en": "Une intelligence artificielle peut préparer un premier commentaire. Elle ignore le litige ou le départ du mois : vous l'ajoutez."
+        },
+        {
+          "title_fr": "Envoyer",
+          "title_en": "Envoyer",
+          "meta_fr": "Avec votre accord",
+          "meta_en": "Avec votre accord",
+          "body_fr": "Vers un client ou une banque, rien ne part sans votre relecture. Chaque envoi est archivé avec la date de ses données.",
+          "body_en": "Vers un client ou une banque, rien ne part sans votre relecture. Chaque envoi est archivé avec la date de ses données."
         }
       ]
     },
     {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Ne lancez pas ce chantier si",
-      "heading_en": "Do not start this project if",
-      "items": [
-        {
-          "label_fr": "Vos chiffres tiennent dans un seul logiciel qui a déjà un bon module de rapports.",
-          "label_en": "Your figures sit in one tool that already has a good reporting module."
-        },
-        {
-          "label_fr": "Personne n'a l'autorité pour trancher la définition des indicateurs.",
-          "label_en": "Nobody has the authority to settle indicator definitions."
-        },
-        {
-          "label_fr": "Les données sources ne sont pas saisies : il faut d'abord régler la saisie.",
-          "label_en": "Source data is not entered: fix data entry first."
-        },
-        {
-          "label_fr": "Le reporting actuel prend une heure par mois.",
-          "label_en": "Current reporting takes an hour a month."
-        }
-      ]
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"exports-erp-ia\">Exports d'ERP et IA : accordez d'abord les codes, puis posez la question</h2>\n<p>Pas encore de base ? ChatGPT et Claude lisent déjà les exports de votre ERP. Partez d'une question posée chaque semaine : elle désigne les deux ou trois fichiers utiles.</p>\n<table><caption>Quels exports prendre, selon la question</caption><thead><tr><th>Votre question</th><th>Les exports à programmer</th><th>Le code qui les relie</th></tr></thead><tbody>\n<tr><td>Quelles commandes sont en retard ?</td><td>Commandes ouvertes, ordres de fabrication</td><td>Numéro de commande</td></tr>\n<tr><td>Que va-t-il manquer ?</td><td>Stocks, commandes ouvertes, articles</td><td>Code article</td></tr>\n<tr><td>Payons-nous plus cher qu'avant ?</td><td>Achats et réceptions, articles</td><td>Code article</td></tr>\n<tr><td>Combien coûte cette pièce à fabriquer ?</td><td>Gammes (les opérations et leurs temps), production</td><td>Code article et sa version</td></tr>\n</tbody></table>\n<ul><li>Le même code partout : « A-0471 » d'un côté et « A471 » de l'autre ne se retrouvent pas.</li><li>Pas de passage par Excel : à l'ouverture, il <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">change 00123 en 123</a>, et plus rien ne correspond.</li><li>Une ligne par commande : les titres de colonnes en haut, aucune ligne vide, comme le demande <a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>.</li><li>La même période : un fichier arrêté à minuit et un autre à 6 h fabriquent de faux retards.</li></ul>\n<p>Donnez ensuite cette consigne, avant toute analyse : « Dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance. Ne corrige rien sans me demander. » L'erreur se répare dans l'export, jamais dans la réponse.</p>\n<p>Déposez ces fichiers dans un dossier à part : une IA reliée à votre SharePoint voit tout ce que voit la personne connectée. Retirez avant cela la paie, les absences et les coordonnées. Un stock à la minute demande autre chose, un branchement direct à l'ERP, en lecture. Pour l'atelier, lisez notre page <a href=\"/secteurs/industrie-logistique\">IA pour l'industrie et la logistique</a>.</p>",
+      "html_en": "<h2 id=\"exports-erp-ia\">Exports d'ERP et IA : accordez d'abord les codes, puis posez la question</h2>\n<p>Pas encore de base ? ChatGPT et Claude lisent déjà les exports de votre ERP. Partez d'une question posée chaque semaine : elle désigne les deux ou trois fichiers utiles.</p>\n<table><caption>Quels exports prendre, selon la question</caption><thead><tr><th>Votre question</th><th>Les exports à programmer</th><th>Le code qui les relie</th></tr></thead><tbody>\n<tr><td>Quelles commandes sont en retard ?</td><td>Commandes ouvertes, ordres de fabrication</td><td>Numéro de commande</td></tr>\n<tr><td>Que va-t-il manquer ?</td><td>Stocks, commandes ouvertes, articles</td><td>Code article</td></tr>\n<tr><td>Payons-nous plus cher qu'avant ?</td><td>Achats et réceptions, articles</td><td>Code article</td></tr>\n<tr><td>Combien coûte cette pièce à fabriquer ?</td><td>Gammes (les opérations et leurs temps), production</td><td>Code article et sa version</td></tr>\n</tbody></table>\n<ul><li>Le même code partout : « A-0471 » d'un côté et « A471 » de l'autre ne se retrouvent pas.</li><li>Pas de passage par Excel : à l'ouverture, il <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">change 00123 en 123</a>, et plus rien ne correspond.</li><li>Une ligne par commande : les titres de colonnes en haut, aucune ligne vide, comme le demande <a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>.</li><li>La même période : un fichier arrêté à minuit et un autre à 6 h fabriquent de faux retards.</li></ul>\n<p>Donnez ensuite cette consigne, avant toute analyse : « Dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance. Ne corrige rien sans me demander. » L'erreur se répare dans l'export, jamais dans la réponse.</p>\n<p>Déposez ces fichiers dans un dossier à part : une IA reliée à votre SharePoint voit tout ce que voit la personne connectée. Retirez avant cela la paie, les absences et les coordonnées. Un stock à la minute demande autre chose, un branchement direct à l'ERP, en lecture. Pour l'atelier, lisez notre page <a href=\"/secteurs/industrie-logistique\">IA pour l'industrie et la logistique</a>.</p>"
     },
     {
       "type": "pricing-cards",
-      "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
+      "background": "paper-3",
+      "anchor": "prix",
+      "kicker_fr": "Prix",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix : sur devis, avec un sprint de cadrage facultatif",
+      "h2_fr": "Un reporting automatisé coûte dès {{prix.pilote}} € HT, sur devis",
       "h2_en": "Pricing: on quote, with an optional scoping sprint",
-      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : vos KPI prioritaires cadrés et un premier tableau de bord en ligne. Le projet se chiffre sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Vous gardez vos données, vos accès et votre socle.",
+      "lede_fr": "Le prix suit le nombre de sources à relier et leur état : des fiches en double ou des dates tapées en toutes lettres se corrigent avant d'être affichées.",
       "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: priority KPIs scoped and a first dashboard online. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep your data, your access and your base.",
       "tiers": [
         {
-          "name_fr": "Sprint de cadrage",
+          "name_fr": "Votre premier tableau",
           "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
           "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
-            "Cadrage des KPI prioritaires à suivre",
-            "Sources branchées et tableau mis en ligne",
-            "Rafraîchissement automatique et alertes posés",
-            "Le dictionnaire des indicateurs prioritaires, validé par la direction"
+            "Les définitions écrites avec la direction",
+            "Vos premières sources reliées et relevées chaque nuit",
+            "Un écran que votre équipe peut modifier",
+            "Une alerte quand une source se tait, et une personne formée"
           ],
           "features_en": [
             "Scoping of the priority KPIs to track",
@@ -391,7 +296,7 @@
             "The dictionary of priority indicators, approved by management"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
+            "label_fr": "Réserver l'audit gratuit",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "primary"
@@ -399,16 +304,16 @@
           "featured": true
         },
         {
-          "name_fr": "Projet sur devis",
+          "name_fr": "Le cadrage, facultatif",
           "name_en": "Project on quote",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 heures · HT, prix fixe",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Prix établi avec vous, puis validé avant de commencer",
-            "Réalisé par sprints, au prix du devis",
-            "Nouveaux indicateurs et sources ajoutés",
-            "Vous gardez données, accès et socle"
+            "Quand personne n'est d'accord sur les chiffres à suivre",
+            "Un premier tableau essayé sur vos données",
+            "Un document qui chiffre la suite",
+            "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
             "Price worked out with you, then approved before we start",
@@ -417,84 +322,129 @@
             "You keep the data, access and base"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
+            "label_fr": "Voir d'où viennent les écarts",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=donnees-reporting&intent=suite",
+            "href": "#definitions",
             "variant": "ghost"
-          }
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Chaque mois, ensuite",
+          "name_en": "Chaque mois, ensuite",
+          "price": "{{prix.maintenance.p1}} €",
+          "period_fr": "à partir de · HT par mois",
+          "period_en": "à partir de · HT par mois",
+          "features_fr": [
+            "Un contrôle des relevés chaque mois, et {{prix.hebergement}} € d'hébergement inclus",
+            "Une source ou un chiffre de plus : {{prix.horaire}} € HT de l'heure, après votre accord sur l'estimation",
+            "La maintenance s'arrête quand vous voulez"
+          ],
+          "features_en": [
+            "Un contrôle des relevés chaque mois, et {{prix.hebergement}} € d'hébergement inclus",
+            "Une source ou un chiffre de plus : {{prix.horaire}} € HT de l'heure, après votre accord sur l'estimation",
+            "La maintenance s'arrête quand vous voulez"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "Voir tous les tarifs",
+            "href": "/tarifs",
+            "variant": "ghost"
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "La réalisation est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Aucun abonnement, aucune captivité : à la fin, vos données, vos accès et votre socle vous appartiennent.",
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le délai est écrit dans votre devis ; il dépend de l'état de vos données, et du temps que met la direction à trancher les définitions.",
       "footnote_en": "The build is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € excl. VAT an hour. No subscription, no lock-in: at the end, your data, your access and your base are yours."
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "ops"
+      "type": "decision-list",
+      "background": "paper",
+      "anchor": "quand-attendre",
+      "kicker_fr": "Quand attendre",
+      "kicker_en": "§ When not to do it",
+      "heading_fr": "Gardez votre tableur dans ces cinq cas",
+      "heading_en": "Do not start this project if",
+      "items": [
+        {
+          "label_fr": "Le rapport du mois prend une heure.",
+          "label_en": "Your figures sit in one tool that already has a good reporting module."
+        },
+        {
+          "label_fr": "Un seul logiciel contient tous vos chiffres, et ses rapports vous suffisent.",
+          "label_en": "Nobody has the authority to settle indicator definitions."
+        },
+        {
+          "label_fr": "Personne n'a l'autorité pour dire ce qu'est « un client ».",
+          "label_en": "Source data is not entered: fix data entry first."
+        },
+        {
+          "label_fr": "Les données ne sont pas saisies : l'écran resterait vide, réglez la saisie d'abord.",
+          "label_en": "Current reporting takes an hour a month."
+        },
+        {
+          "label_fr": "Vous voulez tout copier « au cas où », sans question à poser.",
+          "label_en": "Vous voulez tout copier « au cas où », sans question à poser."
+        }
+      ]
     },
     {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Chiffrez le gain avant de vous engager",
-      "h2_en": "Chiffrez le gain avant de vous engager",
-      "body_fr": "Entrez vos heures et vos coûts : le calculateur vous donne le temps récupérable sur-le-champ, sans inscription. Le détail par e-mail est facultatif.",
-      "body_en": "Entrez vos heures et vos coûts : le calculateur donne le temps récupérable tout de suite, sans inscription. Vous pouvez ensuite recevoir le détail par e-mail.",
-      "cta_primary": {
-        "label_fr": "Calculer mon gain",
-        "label_en": "Calculer mon gain",
-        "href": "/ressources/outils/calculateur-roi-ia",
-        "variant": "primary"
-      }
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"realisations\">Déjà en service : chaque demande entre seule dans HubSpot</h2>\n<p>Nous n'avons pas encore de tableau de bord client à vous montrer. Le vôtre tournera donc à côté de votre tableur, jusqu'à ce que les deux totaux tombent juste.</p>\n<p>Le branchement, lui, tourne déjà. Chez Amploi, une demande déposée sur le site arrive dans HubSpot, leur CRM, et personne ne la recopie : c'est le <a href=\"/cas-clients/amploi\">cas Amploi</a>. Simon a aussi relié Pipedrive, Odoo, PayFit et Graneet.</p>",
+      "html_en": "<h2 id=\"realisations\">Déjà en service : chaque demande entre seule dans HubSpot</h2>\n<p>Nous n'avons pas encore de tableau de bord client à vous montrer. Le vôtre tournera donc à côté de votre tableur, jusqu'à ce que les deux totaux tombent juste.</p>\n<p>Le branchement, lui, tourne déjà. Chez Amploi, une demande déposée sur le site arrive dans HubSpot, leur CRM, et personne ne la recopie : c'est le <a href=\"/cas-clients/amploi\">cas Amploi</a>. Simon a aussi relié Pipedrive, Odoo, PayFit et Graneet.</p>"
     },
     {
       "type": "faq-accordion",
-      "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Données et pilotage : vos questions",
-      "h2_en": "Data and steering: your questions",
+      "background": "paper",
+      "anchor": "questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Excel, dataviz, agence data : vos autres questions",
+      "h2_en": "Excel, dataviz, agence data : vos autres questions",
       "items": [
         {
-          "q_fr": "Combien coûte la mise en place d'un pilotage par les données pour une PME ?",
-          "a_fr": "Le prix est celui du devis, dès {{prix.pilote}} € HT, que vous validez avant que nous commencions. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : vos indicateurs prioritaires, les premières sources branchées, un premier tableau en ligne. Ensuite, chaque source ou indicateur ajouté fait l'objet d'un devis. Par défaut, la base et les tableaux tournent sur nos comptes ; sur demande, sur des comptes à votre nom, au même prix de maintenance.",
-          "q_en": "How much does setting up data-driven management cost for an SMB?",
-          "a_en": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT, which you approve before we start. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: priority indicators, first sources connected, a first dashboard online. Each source or indicator added afterwards gets a quote. By default, the database and the dashboards run on our accounts; on request, on accounts in your name, at the same maintenance price."
+          "q_fr": "Reporting financier, reporting de gestion : quelle différence ?",
+          "q_en": "Reporting financier, reporting de gestion : quelle différence ?",
+          "a_fr": "Le reporting financier dit ce que l'entreprise gagne, doit et garde en caisse. Le reporting de gestion ajoute ce qui l'explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux.",
+          "a_en": "Le reporting financier dit ce que l'entreprise gagne, doit et garde en caisse. Le reporting de gestion ajoute ce qui l'explique : les heures passées, les retards, la charge de l'équipe. Dans une PME, le même écran porte souvent les deux."
+        },
+        {
+          "q_fr": "Dataviz : quel graphique pour quelle question ?",
+          "q_en": "Dataviz : quel graphique pour quelle question ?",
+          "a_fr": "Un chiffre seul, en grand, pour « où en sommes-nous ? ». Une courbe sur douze mois pour « est-ce que ça monte ? ». Des barres, de la plus longue à la plus courte, pour « qui pèse le plus ? ». Une barre face à son objectif pour « tenons-nous le budget ? ». Évitez le camembert au-delà de trois parts : l'œil compare mal les angles.",
+          "a_en": "Un chiffre seul, en grand, pour « où en sommes-nous ? ». Une courbe sur douze mois pour « est-ce que ça monte ? ». Des barres, de la plus longue à la plus courte, pour « qui pèse le plus ? ». Une barre face à son objectif pour « tenons-nous le budget ? ». Évitez le camembert au-delà de trois parts : l'œil compare mal les angles."
         },
         {
           "q_fr": "Peut-on automatiser un reporting fait sur Excel ?",
-          "a_fr": "Oui. Nous gardons le tableur comme point d'arrivée si vos équipes y tiennent, et nous automatisons son alimentation. Quand le fichier est devenu trop fragile, nous le remplaçons par une base et un tableau de bord.",
-          "q_en": "Can reporting done in Excel be automated?",
-          "a_en": "Yes. We keep the spreadsheet as the destination if your teams want it and automate its feed. Or we replace it with a database and dashboard when the file has become too fragile."
+          "q_en": "Peut-on automatiser un reporting fait sur Excel ?",
+          "a_fr": "Oui. Si l'équipe tient à son classeur, il reste, et c'est son remplissage que nous automatisons. S'il est devenu trop fragile, une base et un écran le remplacent. S'il sert aussi à saisir, c'est une <a href=\"/services/applications-internes\">application métier sur mesure</a> qu'il vous faut.",
+          "a_en": "Oui. Si l'équipe tient à son classeur, il reste, et c'est son remplissage que nous automatisons. S'il est devenu trop fragile, une base et un écran le remplacent. S'il sert aussi à saisir, c'est une <a href=\"/services/applications-internes\">application métier sur mesure</a> qu'il vous faut."
         },
         {
-          "q_fr": "Combien de temps pour mettre en place un tableau de bord ?",
-          "a_fr": "Le délai est écrit dans votre devis, pour un premier tableau sur un périmètre restreint. Deux choses le font varier : l'état des données sources, et la rapidité avec laquelle la direction valide les définitions.",
-          "q_en": "How long does it take to set up a dashboard?",
-          "a_en": "The timeline is written in your quote, for a first dashboard on a narrow scope. It depends on source data quality and on the time management needs to approve definitions."
-        },
-        {
-          "q_fr": "Quels indicateurs suivre dans une PME ?",
-          "a_fr": "Ceux qui déclenchent une décision, et pas un de plus. Pour le pilotage financier, un socle fréquent : chiffre d'affaires facturé et encaissé, marge brute, carnet de commandes, délai de paiement, charge des équipes, plus un ou deux indicateurs propres à votre métier. L'article sur le tableau de bord PME détaille la sélection.",
-          "q_en": "Which indicators should an SMB track?",
-          "a_en": "Those that trigger a decision. For financial steering, typically: revenue invoiced and collected, gross margin, order book, payment delay, team workload, and one or two indicators specific to your trade. The SMB dashboard article details the selection."
-        },
-        {
-          "q_fr": "Proposez-vous du conseil data pour une PME ?",
-          "a_fr": "Oui, centré sur le pilotage. Un cabinet de conseil data peut couvrir la stratégie, la gouvernance ou l'architecture des données ; nous partons de la décision à prendre. Nous recensons vos sources, fixons avec la direction la définition de chaque indicateur, puis branchons les données et montons les tableaux qui servent cette décision.",
-          "q_en": "Do you offer data consulting for an SMB?",
-          "a_en": "Yes, centred on steering. A data consulting firm may cover strategy, governance or data architecture; here, we start from the decision to be made. We list your sources, settle with management the definition of each indicator, then connect the data and build the dashboards that serve that decision."
-        },
-        {
-          "q_fr": "Où sont stockées les données du reporting ?",
-          "a_fr": "Vos données vivent dans une base que nous hébergeons, en Europe si vous le demandez, ou sur des comptes ouverts à votre nom. Elles restent les vôtres. Nous documentons les données personnelles qu'elle contient et fixons les droits d'accès tableau par tableau.",
-          "q_en": "Where is the reporting data stored?",
-          "a_en": "In a database we host, in Europe if you ask for it, or on accounts opened in your name. The data stays yours. We document the personal data it contains and access rights per dashboard."
+          "q_fr": "Quels logiciels peut-on relier ?",
+          "q_en": "Quels logiciels peut-on relier ?",
+          "a_fr": "CRM, facturation, compta, paie, boutique en ligne, tableurs : tout ce qui a une API, un export programmé ou une base lisible. L'audit dresse la liste de ceux qui n'ouvrent rien, avec la solution de repli.",
+          "a_en": "CRM, facturation, compta, paie, boutique en ligne, tableurs : tout ce qui a une API, un export programmé ou une base lisible. L'audit dresse la liste de ceux qui n'ouvrent rien, avec la solution de repli."
         },
         {
           "q_fr": "L'IA peut-elle commenter les chiffres à notre place ?",
-          "a_fr": "Elle sait rédiger une synthèse qui relève les écarts avec la période précédente. L'analyse reste à vous : elle ignore le contexte d'un client perdu ou d'un chantier décalé. Je ne l'ajoute que si un destinataire la demande, car un commentaire que personne ne lit n'est que du bruit.",
-          "q_en": "Can AI comment on the figures for us?",
-          "a_en": "It can write a summary flagging gaps versus the previous period. It does not replace analysis: it does not know the context of a lost customer or a delayed project. We add it only if a reader asks for it."
+          "q_en": "L'IA peut-elle commenter les chiffres à notre place ?",
+          "a_fr": "Elle sait écrire ce qui a bougé depuis le mois dernier. Elle ne sait pas pourquoi : un client perdu, un chantier décalé. Nous ne l'ajoutons que si quelqu'un lit ce commentaire.",
+          "a_en": "Elle sait écrire ce qui a bougé depuis le mois dernier. Elle ne sait pas pourquoi : un client perdu, un chantier décalé. Nous ne l'ajoutons que si quelqu'un lit ce commentaire."
+        },
+        {
+          "q_fr": "Copier nos données dans une base, est-ce compatible avec le RGPD ?",
+          "q_en": "Copier nos données dans une base, est-ce compatible avec le RGPD ?",
+          "a_fr": "Oui, si vous savez dire quelles données personnelles sont copiées, pourquoi, pour combien de temps et où. Vous recevez cette liste, à reporter dans le registre qu'exige le RGPD, le règlement européen. Nous hébergeons la base, sur des serveurs européens si vous y tenez ; elle peut aussi vivre sur vos propres comptes, pour le même prix. L'avis juridique reste à votre juriste.",
+          "a_en": "Oui, si vous savez dire quelles données personnelles sont copiées, pourquoi, pour combien de temps et où. Vous recevez cette liste, à reporter dans le registre qu'exige le RGPD, le règlement européen. Nous hébergeons la base, sur des serveurs européens si vous y tenez ; elle peut aussi vivre sur vos propres comptes, pour le même prix. L'avis juridique reste à votre juriste."
+        },
+        {
+          "q_fr": "Êtes-vous une agence data ou une agence IA ?",
+          "q_en": "Êtes-vous une agence data ou une agence IA ?",
+          "a_fr": "Les deux, à la taille d'une TPE ou d'une PME. Nous partons d'une décision à prendre, et nous relions seulement ce qu'elle demande. Pour la gouvernance des données d'un groupe, avec un entrepôt et plusieurs équipes, prenez une agence data spécialisée.",
+          "a_en": "Les deux, à la taille d'une TPE ou d'une PME. Nous partons d'une décision à prendre, et nous relions seulement ce qu'elle demande. Pour la gouvernance des données d'un groupe, avec un entrepôt et plusieurs équipes, prenez une agence data spécialisée."
         }
       ]
     },
@@ -505,23 +455,23 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Free AI audit",
-      "h2_fr": "Combien de jours par mois passez-vous à compiler des chiffres ?",
+      "h2_fr": "Apportez le rapport que vous refaites chaque mois",
       "h2_en": "How many days a month do you spend compiling figures?",
-      "subtitle_fr": "Gratuit, 45 minutes : nous listons vos sources et vos indicateurs, puis nous vous disons ce qui s'automatise, et dans quel ordre.",
+      "subtitle_fr": "Nous remontons à la source de chaque ligne, pendant 45 minutes de visio. Sous trois jours ouvrés, un compte rendu écrit vous dit lesquelles peuvent se remplir seules, et dans quel ordre.",
       "subtitle_en": "In 45 minutes, we list your sources and indicators, and tell you what can be automated and in what order.",
       "buttons": [
         {
-          "label_fr": "Réserver l'audit gratuit →",
+          "label_fr": "Réserver l'audit gratuit",
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
         },
         {
-          "label_fr": "Voir l'offre automatisation IA",
+          "label_fr": "Comment se passe l'audit",
           "label_en": "See the AI automation offer",
-          "href": "/services/systemes-operationnels-ia",
+          "href": "/audit-ia-pme",
           "variant": "ghost"
         }
       ]

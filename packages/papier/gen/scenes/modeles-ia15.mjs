@@ -15,5 +15,5 @@ export const propres = {
   cloture: cloture(),
 };
 export const place = ({ ou }) => (ou === 'questions' ? banc : '');
-export const finir = (sections) => { for (const k of Object.keys(sections)) if (k === 'voix-2' || /^(texte|image|video|verifier)-2$/.test(k)) delete sections[k]; else sections[k] = sections[k].replace('alt="Simon Beros, fondateur de Waimia"', `alt="${SIMON}"`).replace(/(<p class="qui"><img [^>]*alt=")Simon Beros"/, `$1${SIMON}"`); };
+export const finir = (sections) => { for (const k of Object.keys(sections)) if (k === 'voix-2' || /^(texte|image|video|verifier)-2$/.test(k)) delete sections[k]; else sections[k] = sections[k].replace('alt="Simon Beros, ingénieur en systèmes IA"', `alt="${SIMON}"`).replace(/(<p class="qui"><img [^>]*alt=")Simon Beros"/, `$1${SIMON}"`); };
 export const css = [cssCoul, cssGens, cssPhrase, cssVerdict, cssOuverture, cssGeste, cssUsages, cssEcrans, cssFin, cssMouvement].join('\n');

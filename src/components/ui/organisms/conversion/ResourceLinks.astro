@@ -14,7 +14,7 @@ import {
 
 type Key = 'audit' | 'diagnostic' | 'grille' | 'roi' | 'charte' | 'checklist';
 /** Guides de méthode liés aux outils : affichés seulement si la page les demande (`extra`). */
-type ExtraKey = 'guide-taches' | 'guide-roi';
+type ExtraKey = 'guide-taches' | 'guide-cout';
 interface Props {
   exclude?: Key[];
   extra?: ExtraKey[];
@@ -33,7 +33,7 @@ const all: { key: Key; href: string; name: string; what: string; time: string }[
 ];
 const guides: { key: ExtraKey; href: string; name: string; what: string; time: string }[] = [
   { key: 'guide-taches', href: '/ressources/guides/taches-a-automatiser-pme', name: "Guide : quelles tâches automatiser d'abord", what: 'La méthode derrière la grille : cinq critères, des exemples par fonction et les tâches à ne pas automatiser.', time: 'Guide' },
-  { key: 'guide-roi', href: '/ressources/guides/roi-automatisation', name: "Guide : mesurer le ROI d'une automatisation", what: 'Mesure de départ, coût complet et seuil de rentabilité, avec un tableau de calcul à refaire.', time: 'Guide' },
+  { key: 'guide-cout', href: '/ressources/guides/cout-projet-ia-pme', name: "Guide : combien coûte un projet IA", what: "Huit postes de coût, avec des prix publics d'API, de licences et de serveur.", time: 'Guide' },
 ];
 const items = [...guides.filter((g) => extra.includes(g.key)), ...all.filter((i) => !exclude.includes(i.key))];
 ---

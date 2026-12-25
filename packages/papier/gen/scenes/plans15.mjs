@@ -34,7 +34,7 @@ export const PAGES = {
   audit: { nom: 'Audit', theme: 'conseil', sauf: ['heros.apercu'] },
   tarifs: { nom: 'Tarifs', theme: 'commercial', objets: { questions: 'tampon' }, heros: (s) => ({ faits: s.prix }), fin: (s) => ({ texte: s.devis }) },
   'hub-services': { nom: 'HubServices', theme: 'applications', papier: 'fiches', sauf: ['liste.tetes', 'liste.tous'], apres: (s) => [{ id: 'pannes', bloc: 'fiches', h2: s.invitation, liste: s.pannes.map((x) => ({ t: x.t, d: x.l.map(([a, h]) => `[${a}](${h})`).join('\n'), h3: 1 })) }, { bloc: 'partie', corps: [{ p: s.sinon }] }] },
-  agence: { nom: 'Agence', theme: 'conseil', teinte: 'bleu', voisines: ['/services/consultant-ia-claude', '/cas-clients/virtuoseos', '/ressources/guides/choisir-agence-ia-pme', '/ressources/outils/grille-taches-a-automatiser'], heros: (s) => ({ sommaire: [...s.reperes.filter((r) => /seul|arret/.test(r[2])).map(([t, , a]) => [t, a]), ['Étapes', '#cles'], ['Questions', '#questions']] }), fin: (s, S) => ({ mot: `${S.heros.legende} ${s.mention}` }) },
+  agence: { nom: 'Agence', theme: 'conseil', teinte: 'bleu', voisines: ['/services/consultant-ia-claude', '/cas-clients/waimia-os', '/ressources/guides/choisir-agence-ia-pme', '/ressources/outils/grille-taches-a-automatiser'], heros: (s) => ({ sommaire: [...s.reperes.filter((r) => /seul|arret/.test(r[2])).map(([t, , a]) => [t, a]), ['Étapes', '#cles'], ['Questions', '#questions']] }), fin: (s, S) => ({ mot: `${S.heros.legende} ${s.mention}` }) },
   auteur: { nom: 'Auteur', theme: 'conseil', teinte: 'bleu', voisines: ['/services/consultant-ia-claude', '/cas-clients/les-carnets-de-montpellier'], sauf: ['heros.profils', 'heros.acces'], heros: (s) => ({ sommaire: s.acces, faits: [...s.profils.matchAll(/\[([^\]]+)\]\(([^)]+)\)/g)].map(([, t, u]) => [t, u.replace(/\/$/, '').split('/').pop(), u]) }), fin: (s, S) => ({ mot: `${S.heros.legende} ${s.mention}` }) },
   formation: { nom: 'Formation', collection: 'formations', theme: 'formation', heros: () => ({ sommaire: [['Niveaux', '#niveaux'], ['Étapes', '#deroule'], ['Prix', '#prix'], ['Questions', '#questions']] }) },
   methode: { nom: 'Methode', theme: 'conseil', voisines: ['/services/consultant-ia-claude', '/cas-clients/les-carnets-de-montpellier', '/ressources/guides/roi-automatisation', '/ressources/outils/grille-taches-a-automatiser'], heros: (s, S) => ({ faits: S.relais.choix.map((c, i) => [c.t, c.temps, `#${['audit', 'pilote', 'mesure', 'transfert'][i]}`]) }) },
@@ -66,6 +66,7 @@ export const PLAN = {
   },
   secteur: {
     reponse: (s) => [{ entiere: 1, id: s.id, bloc: 'direct', titre: s.h2, texte: s.reponse, faits: [] }, { entiere: 1, id: 'compte-471', bloc: 'partie', h2: s.attente.h3, corps: [{ p: s.attente.p }, { p: s.suite }] }],
+    'ia-cabinet': (s) => [P(s.reponse, s.texte, s.entreprise), H3(s.brouillons.h3), L(s.brouillons.l), aparte(s.retirer.h3, s.retirer.p.join('\n\n'))],
     logiciel: (s) => [P(s.texte), H3(s.reste.h3), L(s.reste.l), aparte(s.facture.h3, s.facture.p)],
     marche: (s) => [P(`**${s.etiquette}**`), bloc('depliant', { a: { t: s.cas[0].nom, corps: s.cas[0].p }, b: { t: s.cas[1].nom, corps: s.cas[1].p } }), P(s.chute)],
     mois: (s) => [P(s.intro), bloc('casiers', gesteDe(s.geste)), aparte(s.message.h3, `**${s.message.etiquette}**\n\n${s.message.p}\n\n${s.message.note}`)],
@@ -76,7 +77,7 @@ export const PLAN = {
   'cas-usage': {
     reponse: (s) => [{ entiere: 1, id: s.id, bloc: 'direct', titre: s.h2, texte: s.reponse, faits: [] }, { entiere: 1, id: 'ou-est-la-reponse', bloc: 'niveaux', onglet: '', h2: s.tri.h3, liste: s.tri.lieux.map(([t, exemple, agent]) => ({ t, d: `${exemple}\n**${agent}**` })) }, { entiere: 1, id: 'reponse-3', bloc: 'partie', corps: [{ p: s.suite }] }],
     demandes: (s) => [bloc('casiers', gesteDe(s.geste, { note: s.note }))],
-    pilote: (s) => [P(s.intro), bloc('etapes', { liste: deux(s.etapes) }), voisine('/blog/ia-zendesk-intercom-vs-assistant'), P(s.exemple), aparte(s.preuve.h3, s.preuve.p), talon(s)],
+    pilote: (s) => [P(s.intro), bloc('etapes', { liste: deux(s.etapes) }), voisine('/services/agent-support-client'), P(s.exemple), aparte(s.preuve.h3, s.preuve.p), talon(s)],
     garantie: (s) => [P(s.texte), bloc('avantApres', { avant: { t: s.etiquettes[0][0], l: [s.etiquettes[0][1]] }, apres: { t: s.etiquettes[1][0], l: [s.etiquettes[1][1]] } }), P(s.conseil, s.pro)],
     litige: (s) => [P(s.texte), volets(s.signaux, s.gardez), aparte(s.marche.h3, `**${s.marche.etiquette}**\n\n${s.marche.p}`), P(s.loi)],
     marche: (s) => [P(s.intro, `**${s.etiquette}**`), tab(s.table), P(s.chute)],

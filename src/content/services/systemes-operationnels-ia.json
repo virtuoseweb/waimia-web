@@ -3,11 +3,11 @@
   "title_fr": "Agence automatisation IA pour PME : workflows et agents · Waimia",
   "seoTitle_fr": "Agence automatisation IA : workflows, agents, audit gratuit",
   "title_en": "AI automation agency for SMEs: workflows and agents · Waimia",
-  "description_fr": "Agence automatisation IA pour PME : workflows n8n et Make, agents IA branchés à vos outils, chaque exécution journalisée. Audit gratuit de 45 min en visio.",
+  "description_fr": "Agence d'automatisation IA pour TPE et PME : une tâche à la fois, sur n8n, Make ou en code, branchée à vos outils. Dès {{prix.pilote}} € HT. Audit gratuit de 45 min.",
   "description_en": "AI automation agency for SMBs: n8n and Make workflows, AI agents connected to your tools, every run logged. Free 45-min video audit.",
   "slug": "systemes-operationnels-ia",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-12-23T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "automatisation-ia",
@@ -18,59 +18,50 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, Introducing the Model Context Protocol",
-      "url": "https://www.anthropic.com/news/model-context-protocol",
-      "type": "enterprise",
-      "publishedAt": "2024-11-25"
+      "name": "France Num, L'automatisation : une solution indispensable pour gagner du temps et mieux gérer sa TPE PME (mis à jour le 9 juillet 2026), lu le 25 décembre 2026",
+      "url": "https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution",
+      "type": "state"
+    },
+    {
+      "name": "n8n, page des tarifs (ce qui compte comme une exécution), lue le 25 décembre 2026",
+      "url": "https://n8n.io/pricing/",
+      "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Automatisation des processus et outils métier IA pour PME",
-    "priceRange": "2000-10000€",
-    "priceMin": 2000,
-    "priceMax": 10000
+    "serviceType": "Agence d'automatisation IA : workflows, agents IA et logiciels reliés entre eux pour PME",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
-      "q": "Quelle différence entre les systèmes opérationnels IA et le service d'automatisations ?",
-      "a": "Les systèmes opérationnels IA forment le portefeuille complet : automatisations, agents IA, intégration Claude et applications internes, orchestrés sur une base gouvernée. Les automatisations en sont le premier module, celui des workflows qui suppriment la ressaisie. Nous commençons souvent par là, puis nous ajoutons les autres modules au besoin."
+      "q": "Qu'est-ce qu'un workflow IA ?",
+      "a": "Un workflow est une suite d'étapes qu'un événement lance : un formulaire reçu, une date, un paiement. Un workflow IA y ajoute une étape où un modèle lit un texte libre, le classe ou rédige un brouillon, puis rend la main aux règles fixes. Le journal et les alertes restent les mêmes."
     },
     {
-      "q": "C'est une offre unique ou un ensemble de modules ?",
-      "a": "Les deux, selon votre besoin. Chaque ligne du tableau se prend seule : une automatisation, un agent IA, une application, Claude branché à vos outils ou un tableau de bord. Réunies, elles partagent les mêmes données."
+      "q": "Faut-il standardiser nos processus avant de les automatiser ?",
+      "a": "Oui, et une page par tâche suffit : ce qui la lance, ses étapes, ses exceptions, qui valide. Automatiser une procédure que personne n'a écrite, c'est figer les habitudes d'une seule personne. Si la règle change tous les mois, stabilisez-la d'abord."
     },
     {
-      "q": "Par où commencer si je ne sais pas quoi automatiser ?",
-      "a": "Par l'audit gratuit de 45 minutes. Nous passons vos tâches répétitives en revue et les classons par le temps qu'elles prennent. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Je commence par la tâche la plus répétitive, pas la plus spectaculaire : c'est elle qui rend le plus de temps. On mesure, puis on étend."
+      "q": "Comment intégrer l'IA dans une entreprise sans changer de logiciels ?",
+      "a": "En la plaçant entre eux. L'IA lit le message ou le document ; vos logiciels gardent les fiches, les prix et les factures. Il faut que chacun accepte une connexion, qu'on appelle une API, ou un export. Nous le vérifions avant le devis."
     },
     {
-      "q": "Qu'est-ce que MCP et pourquoi ça compte ?",
-      "a": "MCP (Model Context Protocol) est un standard ouvert, publié par Anthropic le 25 novembre 2024, qui relie un assistant IA à vos outils métier : CRM, base de données, tableur, messagerie. Concrètement, vous obtenez des connecteurs standard à la place de scripts maison, et un agent qui lit et agit sur vos vraies données, dans le périmètre que vous lui fixez. C'est le cœur de l'intégration de Claude."
+      "q": "Êtes-vous une agence de transformation digitale ?",
+      "a": "Oui, pour ce qui relie vos logiciels et supprime les doubles saisies. Non, pour un plan sur trois ans avec comité de pilotage. Une tâche entre en service, vous comptez le temps rendu, et la suivante se décide sur ce chiffre."
     },
     {
-      "q": "L'IA prend-elle des décisions à ma place ?",
-      "a": "Non. Chaque action sensible passe par une validation humaine : l'IA propose, vous tranchez. Nous posons dès le départ ce que l'agent a le droit de faire, et tout est tracé."
+      "q": "Agence, consultant, expert ou freelance en automatisation : que choisir ?",
+      "a": "Un freelance convient à un chantier déjà défini : deux logiciels, une règle claire. Un consultant en automatisation rend un avis écrit, sans construire. Une agence fait les deux et suit le système. Chez Waimia, vous parlez à celui qui construit : Simon Beros, ingénieur en systèmes IA. S'il est absent, un partenaire prend le relais."
     },
     {
-      "q": "Quelle différence entre une automatisation et un agent IA ?",
-      "a": "Une automatisation suit des règles fixes : si ceci, alors cela. Un agent IA raisonne sur une tâche, s'adapte au contexte, enchaîne les étapes. Nous retenons le plus simple des deux qui fait le travail : l'usine à gaz ne sert personne."
+      "q": "Où passent nos données, et que demande le RGPD ?",
+      "a": "Ce règlement européen protège les données personnelles. Il faut savoir par où elles passent, lesquelles vont à une étape IA et qui peut lire le journal : nous l'écrivons dans la fiche de chaque workflow, prête pour votre registre. Le système tourne sur nos comptes, ou sur des comptes à votre nom, au même prix. Des serveurs en Europe sont possibles."
     },
     {
-      "q": "Vous développez aussi des applications internes ?",
-      "a": "Oui. Quand un tableur ou un outil du marché ne suffit plus, nous développons l'application dont l'équipe a besoin : une interface simple, reliée à vos données et à vos automatisations. Le code vous est remis avec sa documentation."
-    },
-    {
-      "q": "Qui pilote le système une fois livré ?",
-      "a": "Vous. Nous formons un référent chez vous et documentons le dispositif : l'équipe est autonome à la livraison, et aucun prestataire ne vous retient pour faire évoluer les agents."
-    },
-    {
-      "q": "Vous êtes basés où, et faut-il être à Bordeaux ?",
-      "a": "Non. Le studio est à Bordeaux, mais les workflows, les agents et les connexions à vos outils se construisent à distance. Nous nous déplaçons à Bordeaux, Montpellier, Lyon et Paris si vous le souhaitez. L'audit gratuit, la conception et le suivi se font en visio ; un déplacement se chiffre au devis."
-    },
-    {
-      "q": "Agence d'automatisation, expert ou freelance : que choisir ?",
-      "a": "Une agence d'automatisation prend en charge le conseil, la construction et le suivi ; un expert ou un freelance réalise un chantier déjà défini. Chez Waimia, un seul ingénieur, Simon Beros, conseille, construit les workflows et les agents, puis suit le système : vous n'avez qu'un interlocuteur, sans relais commercial entre vous et le code."
+      "q": "Et si nous ne savons pas encore décrire le besoin ?",
+      "a": "L'audit gratuit sert à cela. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et un document qui chiffre la suite. Il se déduit du projet signé sous 30 jours."
     }
   ],
   "faq_en": [
@@ -119,31 +110,31 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Automatisation et agents IA",
+      "kicker_fr": "Automatisation et agents IA",
       "kicker_en": "§ Automation and AI agents",
       "h1_fr": "Agence d'<i class=\"acc\">automatisation IA</i> pour PME",
       "h1_en": "<i class=\"acc\">AI automation</i> agency for SMEs",
-      "lede_fr": "Votre équipe recopie d'un logiciel à l'autre et refait le même tableau chaque vendredi soir. Nous commençons par une seule de ces tâches : une automatisation ou un agent IA la prend en charge, dès {{prix.pilote}} € HT sur devis, mise en service et formation comprises. Nous mesurons le temps rendu, puis nous passons à la suivante.",
+      "lede_fr": "Vendredi, 17 h. Quelqu'un recopie encore les demandes de la semaine, du site vers le logiciel de suivi. Donnez-nous cette tâche, et elle seule. Vos logiciels la feront, une personne validera ce qui compte, puis vous déciderez de la suivante d'après le temps rendu.",
       "lede_en": "Your team copies from one tool to another and rebuilds the same spreadsheet every Friday night. We start with just one of those tasks: an automation or an AI agent takes it over, from €{{prix.pilote.en}} excl. VAT on quote, go-live and training included. We measure the time given back, then move on to the next one.",
       "badges": [
         {
-          "label_fr": "Automatisations n8n et Make",
-          "label_en": "n8n and Make automations"
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
+          "label_en": "Dès {{prix.pilote}} € HT, sur devis"
         },
         {
-          "label_fr": "Agents IA",
-          "label_en": "AI agents"
+          "label_fr": "Vos logiciels actuels restent en place",
+          "label_en": "Vos logiciels actuels restent en place"
         },
         {
-          "label_fr": "Intégration Claude",
-          "label_en": "Claude integration"
+          "label_fr": "TPE et PME, jusqu'à 250 personnes",
+          "label_en": "TPE et PME, jusqu'à 250 personnes"
         },
         {
-          "label_fr": "Applications métier",
-          "label_en": "Business applications"
+          "label_fr": "À Bordeaux et à distance",
+          "label_en": "À Bordeaux et à distance"
         }
       ],
-      "cta_sub_fr": "45 minutes en visio, gratuites : un compte rendu écrit classe un ou deux chantiers. Pas de tâche en tête ? Notre guide aide à <a href=\"/ressources/guides/taches-a-automatiser-pme\">choisir les tâches à automatiser en premier</a>.",
+      "cta_sub_fr": "45 minutes en visio, gratuites. Vous hésitez sur la tâche ? Notre guide de l'<a href=\"/ressources/guides/taches-a-automatiser-pme\">automatisation des tâches et des processus</a> donne une note à chacune.",
       "cta_sub_en": "45 minutes by video call, free: a written report ranks one or two projects. No task in mind? Our guide helps you <a href=\"/ressources/guides/taches-a-automatiser-pme\">choose the tasks to automate first</a>.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
@@ -152,9 +143,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir ce qui est compris",
+        "label_fr": "Voir les prix",
         "label_en": "See what is included",
-        "href": "#modules",
+        "href": "#prix",
         "variant": "ghost"
       },
       "media_src": "/images/line-art/livrable-connecteurs-mcp.svg",
@@ -164,344 +155,172 @@
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ Par quoi commencer, et à quel prix",
+      "kicker_fr": "En bref",
       "kicker_en": "§ Where to start, and at what price",
       "metrics": [
         {
-          "value": "45 min",
-          "label_fr": "d'audit gratuit : un ou deux chantiers classés par écrit",
-          "label_en": "free audit: one or two projects ranked in writing",
-          "emphasis": true
+          "value": "Dès {{prix.pilote}} € HT",
+          "emphasis": true,
+          "label_fr": "Une première tâche en service",
+          "label_en": "Une première tâche en service"
         },
         {
-          "value": "{{prix.pilote}} €",
-          "label_fr": "HT, premier prix : une tâche en service, formation comprise",
-          "label_en": "excl. VAT, entry price: one task in service, training included",
-          "emphasis": false
+          "value": "2 heures par semaine",
+          "emphasis": false,
+          "label_fr": "Votre temps, pendant la construction",
+          "label_en": "Votre temps, pendant la construction"
         },
         {
-          "value": "{{prix.maintenance.p1}} €",
-          "label_fr": "HT par mois ensuite, premier forfait : la maintenance, {{prix.hebergement}} € d'hébergement compris",
-          "label_en": "excl. VAT per month afterwards, entry plan: maintenance, €{{prix.hebergement}} of hosting included",
-          "emphasis": false
+          "value": "2 semaines après",
+          "emphasis": false,
+          "label_fr": "Vous recomptez les minutes",
+          "label_en": "Vous recomptez les minutes"
         },
         {
-          "value": "{{prix.systeme}} €",
-          "label_fr": "HT et plus : le système complet, de bout en bout",
-          "label_en": "excl. VAT and up: the complete system, end to end",
-          "emphasis": false
+          "value": "Dès {{prix.maintenance.p1}} € HT par mois",
+          "emphasis": false,
+          "label_fr": "Le suivi, sans engagement",
+          "label_en": "Le suivi, sans engagement"
         }
       ]
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "question_fr": "Que fait une agence d'automatisation IA ?",
+      "question_en": "Que fait une agence d'automatisation IA ?",
+      "answer_fr": "Une agence d'automatisation IA relie vos logiciels entre eux et confie à une intelligence artificielle les étapes où il faut lire, trier ou rédiger. Waimia commence par une seule tâche, celle que vous refaites chaque semaine. Ce premier système coûte dès {{prix.pilote}} € HT, sur devis ; une personne valide ce qui engage l'entreprise.",
+      "answer_en": "Une agence d'automatisation IA relie vos logiciels entre eux et confie à une intelligence artificielle les étapes où il faut lire, trier ou rédiger. Waimia commence par une seule tâche, celle que vous refaites chaque semaine. Ce premier système coûte dès {{prix.pilote}} € HT, sur devis ; une personne valide ce qui engage l'entreprise."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "anchor": "modules",
-      "html_fr": "<h2>Une tâche d'abord : ce que chaque prix comprend</h2>\n<p>Commencez par la première ligne. Les autres s'ajoutent quand cette tâche tourne.</p>\n<table><thead><tr><th>Vous voulez</th><th>Ce qui est compris</th><th>Prix, hors taxes</th></tr></thead><tbody><tr><td>Vous défaire d'une tâche répétitive</td><td><a href=\"/services/automatisations\">Une automatisation</a> ou <a href=\"/services/agents-ia\">un agent IA</a> relié à vos logiciels ; une personne valide ce qui compte</td><td>Dès {{prix.pilote}} €, sur devis</td></tr><tr><td>Remplacer un tableur qui ne suffit plus</td><td><a href=\"/services/applications-internes\">Une application</a> simple, reliée à vos données, dont le code vous est remis</td><td>Dès {{prix.pilote}} €, sur devis</td></tr><tr><td>Faire travailler plusieurs agents</td><td>Les liens vers vos logiciels, la surveillance et un tableau du temps rendu</td><td>Dès {{prix.deploiement}} €, sur devis</td></tr><tr><td>Couvrir tout le travail, de bout en bout</td><td>Les intégrations lourdes, les agents reliés entre eux et les sauvegardes</td><td>Dès {{prix.systeme}} €, sur devis</td></tr><tr><td>Donner Claude à votre équipe</td><td><a href=\"/services/integration-claude\">Claude branché à vos outils</a>, des consignes partagées et un référent formé</td><td>Dès {{prix.pilote}} €, sur devis ; cadrage facultatif à {{prix.sprint}} €</td></tr><tr><td>Suivre vos chiffres sans les recopier</td><td><a href=\"/services/donnees-reporting\">Un tableau de bord</a> en ligne, qui se met à jour et vous alerte</td><td>Dès {{prix.pilote}} €, sur devis ; cadrage facultatif à {{prix.sprint}} €</td></tr><tr><td>Garder le tout en marche</td><td>Une analyse par mois, le contrôle des coûts et {{prix.hebergement}} € d'hébergement. L'usage du modèle d'IA se paie au coût réel, sans marge.</td><td>Dès {{prix.maintenance.p1}} € par mois, arrêt quand vous voulez</td></tr></tbody></table>\n<p>Vous cherchez d'abord un conseil en automatisation ? Notre <a href=\"/services/consultant-ia-claude\">consultant IA</a> vous dit où elle vaut son prix chez vous, et où elle ne le vaut pas.</p>",
-      "html_en": "<h2>One task first: what each price includes</h2>\n<p>Start with the first row. The others are added once that task is running.</p>\n<table><thead><tr><th>You want to</th><th>What is included</th><th>Price, excl. VAT</th></tr></thead><tbody><tr><td>Get rid of a repetitive task</td><td><a href=\"/services/automatisations\">An automation</a> or <a href=\"/services/agents-ia\">an AI agent</a> connected to your software; a person approves what matters</td><td>From €{{prix.pilote.en}}, on quote</td></tr><tr><td>Replace a spreadsheet that no longer copes</td><td><a href=\"/services/applications-internes\">A simple application</a>, connected to your data, with its code handed over</td><td>From €{{prix.pilote.en}}, on quote</td></tr><tr><td>Put several agents to work</td><td>The connections to your software, monitoring and a dashboard of the time given back</td><td>From €{{prix.deploiement.en}}, on quote</td></tr><tr><td>Cover all the work, end to end</td><td>Heavy integrations, agents linked together and backups</td><td>From €{{prix.systeme.en}}, on quote</td></tr><tr><td>Give Claude to your team</td><td><a href=\"/services/integration-claude\">Claude connected to your tools</a>, shared instructions and one trained lead user</td><td>From €{{prix.pilote.en}}, on quote; optional scoping at €{{prix.sprint.en}}</td></tr><tr><td>Follow your figures without copying them</td><td><a href=\"/services/donnees-reporting\">A dashboard</a> online, which updates itself and alerts you</td><td>From €{{prix.pilote.en}}, on quote; optional scoping at €{{prix.sprint.en}}</td></tr><tr><td>Keep everything running</td><td>One review a month, cost control and €{{prix.hebergement}} of hosting. AI model usage is paid at actual cost, with no margin.</td><td>From €{{prix.maintenance.p1}} a month, stop whenever you want</td></tr></tbody></table>\n<p>Looking for automation advice first? Our <a href=\"/services/consultant-ia-claude\">AI consultant</a> tells you where it is worth its price in your business, and where it is not.</p>"
+      "html_fr": "<h2 id=\"taches\">Devis, factures, commandes, relances : ce qui s'automatise d'abord</h2>\n<p>Le bon processus métier à automatiser d'abord revient chaque semaine, suit toujours la même règle, et une erreur de recopie y coûte du temps ou de l'argent. Cherchez là où la même information est saisie deux fois.</p>\n<table><thead><tr><th>La tâche</th><th>Ce que font vos logiciels</th><th>Ce que vous gardez</th></tr></thead><tbody>\n<tr><td>Une demande arrive par le site</td><td>Elle entre dans votre CRM, le fichier de vos clients, et le bon commercial reçoit une tâche</td><td>Rappeler</td></tr>\n<tr><td>Un devis est à écrire</td><td>L'IA relève le besoin dans le message, le prix sort de votre grille</td><td>Relire, puis envoyer</td></tr>\n<tr><td>Un devis reste sans réponse</td><td>Une relance se prépare à trois jours, puis à sept. Elle s'arrête dès que le client écrit</td><td>Donner votre accord avant l'envoi</td></tr>\n<tr><td>Des factures, des contrats arrivent en PDF</td><td>Une IA les lit, une règle recalcule les totaux : c'est l'<a href=\"/services/agent-traitement-documents\">automatisation des documents</a></td><td>Trancher les écarts, payer</td></tr>\n<tr><td>Une commande arrive par e-mail</td><td>Ses lignes passent dans votre logiciel de gestion</td><td>Les références inconnues</td></tr>\n<tr><td>La boîte contact@ se remplit</td><td>Chaque message est classé, une réponse attend en brouillon</td><td>Les réclamations et tout ce qui est ambigu</td></tr>\n<tr><td>Le rapport du lundi est à refaire</td><td>Les exports s'assemblent, les totaux se calculent</td><td>Lire et décider</td></tr>\n<tr><td>Un salarié arrive</td><td>Comptes, matériel et rappels d'échéance partent d'un seul formulaire</td><td>Toute décision sur une personne</td></tr>\n</tbody></table>\n<p>Deux tâches se valent ? France Num, le programme de l'État pour le numérique des petites entreprises, conseille celle qui réunit <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution\" rel=\"noopener noreferrer\" target=\"_blank\">un fort gain de temps, peu de complexité et une erreur aux conséquences limitées</a> (dossier mis à jour en juillet 2026). La plus lourde passe donc souvent après la plus claire. Et si rien ici ne ressemble à votre journée, cherchez <a href=\"/secteurs\">votre métier, et la première tâche à confier</a>.</p>",
+      "html_en": "<h2 id=\"taches\">Devis, factures, commandes, relances : ce qui s'automatise d'abord</h2>\n<p>Le bon processus métier à automatiser d'abord revient chaque semaine, suit toujours la même règle, et une erreur de recopie y coûte du temps ou de l'argent. Cherchez là où la même information est saisie deux fois.</p>\n<table><thead><tr><th>La tâche</th><th>Ce que font vos logiciels</th><th>Ce que vous gardez</th></tr></thead><tbody>\n<tr><td>Une demande arrive par le site</td><td>Elle entre dans votre CRM, le fichier de vos clients, et le bon commercial reçoit une tâche</td><td>Rappeler</td></tr>\n<tr><td>Un devis est à écrire</td><td>L'IA relève le besoin dans le message, le prix sort de votre grille</td><td>Relire, puis envoyer</td></tr>\n<tr><td>Un devis reste sans réponse</td><td>Une relance se prépare à trois jours, puis à sept. Elle s'arrête dès que le client écrit</td><td>Donner votre accord avant l'envoi</td></tr>\n<tr><td>Des factures, des contrats arrivent en PDF</td><td>Une IA les lit, une règle recalcule les totaux : c'est l'<a href=\"/services/agent-traitement-documents\">automatisation des documents</a></td><td>Trancher les écarts, payer</td></tr>\n<tr><td>Une commande arrive par e-mail</td><td>Ses lignes passent dans votre logiciel de gestion</td><td>Les références inconnues</td></tr>\n<tr><td>La boîte contact@ se remplit</td><td>Chaque message est classé, une réponse attend en brouillon</td><td>Les réclamations et tout ce qui est ambigu</td></tr>\n<tr><td>Le rapport du lundi est à refaire</td><td>Les exports s'assemblent, les totaux se calculent</td><td>Lire et décider</td></tr>\n<tr><td>Un salarié arrive</td><td>Comptes, matériel et rappels d'échéance partent d'un seul formulaire</td><td>Toute décision sur une personne</td></tr>\n</tbody></table>\n<p>Deux tâches se valent ? France Num, le programme de l'État pour le numérique des petites entreprises, conseille celle qui réunit <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/pilotage-de-lentreprise/numerisation-des-processus/lautomatisation-une-solution\" rel=\"noopener noreferrer\" target=\"_blank\">un fort gain de temps, peu de complexité et une erreur aux conséquences limitées</a> (dossier mis à jour en juillet 2026). La plus lourde passe donc souvent après la plus claire.</p>"
     },
     {
-      "type": "definition-extract",
-      "background": "paper-2",
-      "kicker_fr": "§ Que recouvre l'automatisation IA d'une PME ?",
-      "kicker_en": "§ What does AI automation cover in an SME?",
-      "statement_fr": "L'<i class=\"acc\">automatisation IA</i> d'une PME regroupe les workflows, les agents IA et les applications métier qui prennent en charge les tâches répétitives à la place des équipes. Les workflows font circuler la donnée d'un outil à l'autre. Les agents traitent ce qui demande du jugement, sous validation humaine. Chaque exécution est mesurée et journalisée. Nous construisons module par module, en commençant par celui qui rend le plus de temps.",
-      "statement_en": "The <i class=\"acc\">AI automation</i> of an SME is the set of workflows, AI agents and business applications that execute repetitive tasks in place of the teams. Workflows move data between tools. Agents handle what requires judgement, under human validation. Every execution is measured and logged. Waimia builds it module by module, starting with the one that gives back the most time.",
-      "pills": [
-        {
-          "label_fr": "Exécute le répétitif",
-          "label_en": "Runs the repetitive"
-        },
-        {
-          "label_fr": "Branché via MCP",
-          "label_en": "Wired via MCP"
-        },
-        {
-          "label_fr": "Validation humaine",
-          "label_en": "Human validation"
-        },
-        {
-          "label_fr": "Outils métier",
-          "label_en": "Business tools"
-        },
-        {
-          "label_fr": "Base gouvernée",
-          "label_en": "Governed base"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "Automatisations et workflows",
-          "label_en": "Automations and workflows"
-        },
-        {
-          "label_fr": "Agents IA (Claude, GPT)",
-          "label_en": "AI agents (Claude, GPT)"
-        },
-        {
-          "label_fr": "Connecteurs MCP",
-          "label_en": "MCP connectors"
-        },
-        {
-          "label_fr": "Applications métier internes",
-          "label_en": "Internal business apps"
-        },
-        {
-          "label_fr": "Données et reporting",
-          "label_en": "Data and reporting"
-        }
-      ]
-    },
-    {
-      "type": "feature-zigzag",
-      "anchor": "articulation",
-      "background": "paper-2",
-      "kicker_fr": "§ Les modules articulés",
-      "kicker_en": "§ The modules articulated",
-      "h2_fr": "Comment les modules se nourrissent",
-      "h2_en": "How the modules feed each other",
-      "lede_fr": "Les workflows suppriment la ressaisie. Les agents prennent ce qui demande du jugement. L'intégration Claude relie le tout à vos outils. Chaque module marche seul ; nous les ajoutons dans l'ordre où ils vous rendent du temps.",
-      "lede_en": "Workflows remove re-keying, agents handle what needs judgement, Claude integration connects them to your tools. Each module works on its own; we add them in the order in which they give back time.",
-      "rows": [
-        {
-          "kicker_fr": "Tâches répétitives",
-          "kicker_en": "Repetitive tasks",
-          "h3_fr": "Automatiser · exécuter le répétitif",
-          "h3_en": "Automate · run the repetitive",
-          "body_fr": "Les automatisations suppriment la ressaisie entre vos outils ; les agents IA prennent les tâches qui demandent du jugement. Nous choisissons le plus simple des deux qui fait le travail. Un workflow suit des règles fixes et se contrôle facilement ; un agent n'a de sens que là où la tâche exige du jugement. Quand vos données doivent rester chez vous, l'agent peut tourner sur un moteur ouvert comme Hermes Agent ou OpenClaw, hébergé sur votre infrastructure, avec bac à sable, droits minimaux et journal.",
-          "body_en": "Automations remove re-entry between your tools, AI agents take on the tasks that need judgement. We pick the simpler of the two that does the job. A workflow follows fixed rules and stays easy to control; an agent only makes sense where the task needs judgement. When your data must stay on your infrastructure, the agent can run on an open engine such as Hermes Agent or OpenClaw, hosted on your premises, with a sandbox, minimal permissions and a log.",
-          "points": [
-            {
-              "label_fr": "Workflows qui suppriment le copier-coller",
-              "label_en": "Workflows that remove copy-paste"
-            },
-            {
-              "label_fr": "Agents IA sur les tâches à jugement",
-              "label_en": "AI agents on judgement tasks"
-            },
-            {
-              "label_fr": "Le plus simple qui fait le travail",
-              "label_en": "The simplest that does the job"
-            }
-          ],
-          "media_src": "/images/illustrations/ds/men-on-hand-paper.webp",
-          "media_alt_fr": "Cinq hommes en costume debout sur une main ouverte, devant un demi-cercle.",
-          "media_alt_en": "Five men in suits standing on an open hand, in front of a half circle.",
-          "link_href": "/services/agents-ia",
-          "link_label_fr": "Voir les agents IA",
-          "link_label_en": "See the AI agents"
-        },
-        {
-          "kicker_fr": "Claude et vos outils",
-          "kicker_en": "Claude and your tools",
-          "h3_fr": "Connecter · Claude sur vos outils via MCP",
-          "h3_en": "Connect · Claude on your tools via MCP",
-          "body_fr": "L'intégration de Claude par MCP branche l'IA à votre CRM, à vos bases et à vos outils métier. MCP (Model Context Protocol) est un standard ouvert publié par Anthropic le 25 novembre 2024 pour relier un assistant aux systèmes où vivent vos données. Un connecteur standard se maintient mieux qu'un script maison écrit pour une seule intégration. Je préfère le connecteur dès qu'il existe : le jour où l'outil change, on remplace une brique, pas un script.",
-          "body_en": "Claude integration via MCP wires the AI to your CRM, databases and business tools. MCP (Model Context Protocol) is an open standard Anthropic published on 25 November 2024 to connect an assistant to the systems where your data lives. A standard connector is easier to maintain than an in-house script written for a single integration.",
-          "points": [
-            {
-              "label_fr": "Connecteurs MCP standard",
-              "label_en": "Standard MCP connectors"
-            },
-            {
-              "label_fr": "L'IA lit et agit sur vos vraies données",
-              "label_en": "The AI reads and acts on your real data"
-            },
-            {
-              "label_fr": "Moins de scripts maison à maintenir",
-              "label_en": "Fewer in-house scripts to maintain"
-            }
-          ],
-          "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
-          "media_alt_fr": "Le portrait d'une femme qui lève les yeux, devant une foule en filigrane.",
-          "media_alt_en": "A portrait of a woman looking up, in front of a faded crowd.",
-          "link_href": "/services/integration-claude",
-          "link_label_fr": "Voir l'intégration Claude",
-          "link_label_en": "See Claude integration"
-        },
-        {
-          "kicker_fr": "Application interne",
-          "kicker_en": "Internal application",
-          "h3_fr": "Outiller · l'application métier interne",
-          "h3_en": "Equip · the internal business app",
-          "body_fr": "Quand le tableur ou l'outil du marché ne suffit plus, nous développons l'application métier dont l'équipe a besoin : une interface simple, branchée à vos données et à vos automatisations. Le code vous est remis avec sa documentation.",
-          "body_en": "When the spreadsheet or the off-the-shelf tool no longer fits, we build the business app the team needs: a simple interface, wired to your data and your automations. The code is handed over with its documentation.",
-          "points": [
-            {
-              "label_fr": "Application métier sur mesure",
-              "label_en": "Bespoke business application"
-            },
-            {
-              "label_fr": "Branchée aux données et automatisations",
-              "label_en": "Wired to data and automations"
-            },
-            {
-              "label_fr": "Vous gardez le code",
-              "label_en": "You keep the code"
-            }
-          ],
-          "media_src": "/images/illustrations/ds/car-on-the-road-paper.webp",
-          "media_alt_fr": "Vue du dessus d'une voiture blanche sur une route à deux voies.",
-          "media_alt_en": "Top view of a white car on a two-lane road.",
-          "link_href": "/services/applications-internes",
-          "link_label_fr": "Voir les applications internes",
-          "link_label_en": "See the internal applications"
-        },
-        {
-          "kicker_fr": "Suivi",
-          "kicker_en": "Monitoring",
-          "h3_fr": "Piloter · données, reporting et gouvernance",
-          "h3_en": "Steer · data, reporting and governance",
-          "body_fr": "Une seule base et un seul pilotage pour tous les modules. L'IA rapproche vos KPI, résume le tableau de bord et signale les anomalies. Le périmètre de chaque agent est fixé dès le départ, chaque action est tracée, et les actions sensibles attendent une validation humaine.",
-          "body_en": "All modules share one base and one piloting layer. The AI pulls your KPIs together, synthesises the dashboard and alerts on anomalies. The scope of each agent is set from the start, every action is traced, and sensitive actions go through human validation.",
-          "points": [
-            {
-              "label_fr": "KPI rapprochés et lus par l'IA",
-              "label_en": "KPIs pulled together and read by the AI"
-            },
-            {
-              "label_fr": "Validation humaine des actions sensibles",
-              "label_en": "Human validation of sensitive actions"
-            },
-            {
-              "label_fr": "Périmètre borné et tout tracé",
-              "label_en": "Bounded scope and everything traced"
-            }
-          ],
-          "media_src": "/images/illustrations/ds/chess-paper.webp",
-          "media_alt_fr": "Un plateau d'échecs dont les pièces s'envolent, une silhouette tombe parmi elles.",
-          "media_alt_en": "A chessboard whose pieces fly off, with a figure falling among them.",
-          "link_href": "/services/donnees-reporting",
-          "link_label_fr": "Voir les données et reporting",
-          "link_label_en": "See data and reporting"
-        }
-      ]
-    },
-    {
-      "type": "related-cards-band",
+      "type": "comparison-duo",
       "background": "paper",
-      "kicker_fr": "§ Agents sur moteur ouvert",
-      "kicker_en": "§ Agents on an open engine",
-      "cards": [
+      "h2_fr": "Exemple : l'ouverture d'un dossier client, avant et après",
+      "h2_en": "Exemple : l'ouverture d'un dossier client, avant et après",
+      "without_label_fr": "Aujourd'hui",
+      "without_label_en": "Aujourd'hui",
+      "without_title_fr": "Douze étapes, qu'une seule personne connaît",
+      "without_title_en": "Douze étapes, qu'une seule personne connaît",
+      "with_label_fr": "Ensuite",
+      "with_label_en": "Ensuite",
+      "with_title_fr": "Un formulaire et une procédure écrite",
+      "with_title_en": "Un formulaire et une procédure écrite",
+      "without_items": [
         {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Agents IA open source",
-          "title_en": "Open source AI agents",
-          "lead_fr": "Hermes Agent ou OpenClaw chez vous : nous choisissons le moteur, durcissons le déploiement et l'exploitons.",
-          "lead_en": "Hermes Agent or OpenClaw hosted on your premises: engine choice, hardened deployment, operations.",
-          "href": "/services/agents-ia-open-source"
+          "text_fr": "Elle crée le dossier à la main, jamais tout à fait avec les mêmes sous-dossiers.",
+          "text_en": "Elle crée le dossier à la main, jamais tout à fait avec les mêmes sous-dossiers."
         },
         {
-          "kicker_fr": "Comparatif",
-          "kicker_en": "Comparison",
-          "title_fr": "Hermes Agent ou OpenClaw",
-          "title_en": "Hermes Agent or OpenClaw",
-          "lead_fr": "Mémoire, canaux, bac à sable, gouvernance : les deux moteurs comparés point par point.",
-          "lead_en": "Memory, channels, sandbox, governance: the two engines head to head.",
-          "href": "/ressources/comparatifs/hermes-agent-vs-openclaw"
+          "text_fr": "Elle reprend une ancienne lettre de mission et change le nom.",
+          "text_en": "Elle reprend une ancienne lettre de mission et change le nom."
         },
         {
-          "kicker_fr": "Article",
-          "kicker_en": "Post",
-          "title_fr": "Agent IA toujours actif",
-          "title_en": "Always-on AI agent",
-          "lead_fr": "Agent d'éditeur ou moteur ouvert : comment trancher pour une PME.",
-          "lead_en": "Vendor agent or open engine: how an SMB can decide.",
-          "href": "/blog/agents-ia-toujours-actifs-pme"
+          "text_fr": "Elle réclame les pièces au client, e-mail après e-mail.",
+          "text_en": "Elle réclame les pièces au client, e-mail après e-mail."
+        },
+        {
+          "text_fr": "Elle est absente ? Personne ne sait quels dossiers sont incomplets.",
+          "text_en": "Elle est absente ? Personne ne sait quels dossiers sont incomplets."
+        }
+      ],
+      "with_items": [
+        {
+          "text_fr": "Le formulaire crée le dossier, la fiche du client et les tâches.",
+          "text_en": "Le formulaire crée le dossier, la fiche du client et les tâches."
+        },
+        {
+          "text_fr": "La lettre sort du modèle. Il reste à la relire et à la signer.",
+          "text_en": "La lettre sort du modèle. Il reste à la relire et à la signer."
+        },
+        {
+          "text_fr": "Le client reçoit la liste des pièces et un lien pour les déposer.",
+          "text_en": "Le client reçoit la liste des pièces et un lien pour les déposer."
+        },
+        {
+          "text_fr": "Une pièce manque au bout de sept jours : la relance se prépare.",
+          "text_en": "Une pièce manque au bout de sept jours : la relance se prépare."
+        },
+        {
+          "text_fr": "Un tableau montre où en est chaque dossier.",
+          "text_en": "Un tableau montre où en est chaque dossier."
         }
       ]
     },
     {
-      "type": "case-card-grid",
-      "background": "ink",
+      "type": "hover-reveal-list",
+      "background": "paper",
       "reveal_mode": "cursor",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Missions réelles · chiffres issus des études de cas",
-      "spec_en": "Real engagements · figures from the case studies",
-      "h2_fr": "Des missions réelles, documentées",
-      "h2_en": "Real engagements, documented",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
-      "impact_label_fr": "Livré",
-      "impact_label_en": "Delivered",
-      "cases": [
+      "h2_fr": "Déjà en service chez Amploi, Createca et Les Carnets de Montpellier",
+      "h2_en": "Déjà en service chez Amploi, Createca et Les Carnets de Montpellier",
+      "lede_fr": "Une automatisation, puis deux agents. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.",
+      "lede_en": "Une automatisation, puis deux agents. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.",
+      "items": [
         {
-          "client": "Amploi · groupe Vigiscope",
-          "sector_fr": "RH et santé au travail",
-          "sector_en": "HR outsourcing",
-          "duration": "6 sem.",
-          "stack": "CRM HubSpot · Formulaires · Routage",
-          "impact_fr": "Site livré en 6 semaines, formulaires branchés sur HubSpot : les demandes de contact arrivent dans le CRM et y sont routées automatiquement.",
-          "impact_en": "Site delivered in 6 weeks, forms wired to HubSpot: contact requests land in the CRM and are routed automatically.",
-          "href": "/cas-clients/amploi",
-          "media_src": "/images/illustrations/ds/super-girl-ink.webp",
-          "media_alt_fr": "Une femme en lunettes de soleil et tailleur rouge, assise au premier rang d'un public en costume.",
-          "media_alt_en": "A woman in sunglasses and a red suit, seated in the front row of an audience in suits."
+          "label_fr": "Amploi, obligations RH",
+          "label_en": "Amploi, obligations RH",
+          "meta_fr": "Chaque demande envoyée sur le site s'inscrit seule dans HubSpot, leur fichier clients. L'équipe n'a plus qu'à répondre.",
+          "meta_en": "Chaque demande envoyée sur le site s'inscrit seule dans HubSpot, leur fichier clients. L'équipe n'a plus qu'à répondre.",
+          "media_alt_fr": "Page d'accueil du site d'Amploi",
+          "media_alt_en": "Page d'accueil du site d'Amploi",
+          "media_src": "/images/cases/amploi/home.webp",
+          "link_href": "/cas-clients/amploi"
         },
         {
-          "client": "Balzeo",
-          "sector_fr": "E-commerce écoresponsable",
-          "sector_en": "Eco-friendly e-commerce",
-          "duration": "8 sem.",
-          "stack": "Refonte · Perf · Maintenance",
-          "impact_fr": "Refonte complète : chargement mobile de 5,2 à 2,4 secondes, coût de maintenance mensuel de 500 à 80 euros.",
-          "impact_en": "Full rebuild: mobile load time from 5.2 to 2.4 seconds, monthly maintenance cost from 500 to 80 euros.",
-          "href": "/cas-clients/balzeo",
-          "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-ink.webp",
-          "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
-          "media_alt_en": "A shop in cross-section: the sales floor and stockroom of the rebuilt eco-friendly store."
+          "label_fr": "Createca, art-thérapie",
+          "label_en": "Createca, art-thérapie",
+          "meta_fr": "L'équipe demande en français. L'agent modifie le site, vérifie, attend l'accord, puis publie. Livré en octobre 2026.",
+          "meta_en": "L'équipe demande en français. L'agent modifie le site, vérifie, attend l'accord, puis publie. Livré en octobre 2026.",
+          "media_alt_fr": "Page d'accueil du site de Createca",
+          "media_alt_en": "Page d'accueil du site de Createca",
+          "media_src": "/images/cases/createca/home.webp",
+          "link_href": "/cas-clients/createca"
         },
         {
-          "client": "Les Carnets de Montpellier",
-          "sector_fr": "Patrimoine / Média local",
-          "sector_en": "Heritage / Local media",
-          "duration": "6 sem.",
-          "stack": "Création · Espace membre · Éditorial",
-          "impact_fr": "Site créé de zéro, avec une gestion des membres outillée : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
-          "impact_en": "Site built from scratch, with tooled member management: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
-          "href": "/cas-clients/les-carnets-de-montpellier",
-          "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
-          "media_alt_fr": "Quatre personnes de dos, mallette à la main, regardent un téléviseur accroché à un mur rouge.",
-          "media_alt_en": "Four people seen from behind, briefcases in hand, look at a television hung on a red wall."
+          "label_fr": "Les Carnets de Montpellier",
+          "label_en": "Les Carnets de Montpellier",
+          "meta_fr": "Un agent cherche dans les documents de l'historien et prépare ses textes. Plus de six heures gagnées par semaine (notre estimation, décembre 2026).",
+          "meta_en": "Un agent cherche dans les documents de l'historien et prépare ses textes. Plus de six heures gagnées par semaine (notre estimation, décembre 2026).",
+          "media_alt_fr": "Page d'accueil des Carnets de Montpellier",
+          "media_alt_en": "Page d'accueil des Carnets de Montpellier",
+          "media_src": "/images/cases/les-carnets-de-montpellier/home.webp",
+          "link_href": "/cas-clients/les-carnets-de-montpellier"
         }
-      ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
+      ]
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ Les prix",
+      "kicker_fr": "Les prix",
       "kicker_en": "§ Pricing",
-      "h2_fr": "Quatre prix, d'une tâche au <i class=\"acc\">système</i> complet",
+      "h2_fr": "Combien coûte une automatisation ? Dès {{prix.pilote}} € HT, sur devis",
       "h2_en": "Four prices, from one task to the complete <i class=\"acc\">system</i>",
-      "lede_fr": "Nous construisons, nous mesurons le temps rendu, puis chaque ajout (nouvel agent, nouveau connecteur) fait l'objet d'un devis. Tout commence par un audit gratuit ; le parcours complet est sur la page tarifs.",
+      "lede_fr": "Deux choses font le prix : le nombre de logiciels à relier et l'état de vos données. Le délai est écrit dans votre devis. Un repère : le site d'Amploi, formulaires et CRM compris, a pris six semaines.",
       "lede_en": "We build, we measure the time returned, then each addition (new agent, new connector) gets its own quote. It all starts with a free audit; the full path is on the pricing page.",
       "tiers": [
         {
-          "name_fr": "Une tâche",
-          "name_en": "One task",
-          "price": "2 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Une première tâche",
+          "name_en": "Une première tâche",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
           "features_fr": [
-            "La tâche qui rend le plus de temps, automatisée et en service",
-            "Un outil ou un agent branché via MCP",
-            "Périmètre, gouvernance et validation humaine",
-            "Code remis, que vous pouvez confier à quelqu'un d'autre"
+            "Une automatisation ou un agent, en service",
+            "L'essai sur vos vrais dossiers avant la mise en route",
+            "Une personne de chez vous formée à le régler",
+            "Le code et sa documentation, à confier à qui vous voulez"
           ],
           "features_en": [
-            "The task that gives back the most time, automated and in service",
-            "One tool or one agent wired via MCP",
-            "Scope, governance and human validation",
-            "Code handed over, which you can give to someone else"
+            "Une automatisation ou un agent, en service",
+            "L'essai sur vos vrais dossiers avant la mise en route",
+            "Une personne de chez vous formée à le régler",
+            "Le code et sa documentation, à confier à qui vous voulez"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -511,48 +330,20 @@
           }
         },
         {
-          "name_fr": "Une application et un agent",
-          "name_en": "An application and an agent",
-          "price": "4 000 €",
-          "period_fr": "indicatif · HT",
-          "period_en": "indicative · ex VAT",
+          "name_fr": "Plusieurs services reliés",
+          "name_en": "Plusieurs services reliés",
+          "price": "Dès {{prix.deploiement}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
           "features_fr": [
-            "Une application 3 à 5 écrans et un premier agent",
-            "Branchée à vos données via API ou MCP",
-            "Gouvernance des accès, journal et validation humaine",
-            "Mesure du temps rendu, code transférable"
+            "Commandes, stock et factures lisent la même fiche",
+            "Automatisations et agents partagent une base",
+            "Un tableau montre le temps rendu, tâche par tâche"
           ],
           "features_en": [
-            "A 3-to-5-screen application and a first agent",
-            "Wired to your data via API or MCP",
-            "Access governance, log and human validation",
-            "Measurement of time returned, transferable code"
-          ],
-          "cta": {
-            "label_fr": "Réserver mon audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Plusieurs agents",
-          "name_en": "Several agents",
-          "price": "7 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
-          "features_fr": [
-            "Plusieurs agents et modules sur un socle commun",
-            "Connexions multiples à vos logiciels via API ou MCP",
-            "Supervision, garde-fous et validation humaine",
-            "Tableau de mesure du temps rendu"
-          ],
-          "features_en": [
-            "Several agents and modules on a shared base",
-            "Multiple connections to your software via API or MCP",
-            "Supervision, guardrails and human validation",
-            "A dashboard measuring the time returned"
+            "Commandes, stock et factures lisent la même fiche",
+            "Automatisations et agents partagent une base",
+            "Un tableau montre le temps rendu, tâche par tâche"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -562,22 +353,20 @@
           }
         },
         {
-          "name_fr": "Le système complet",
-          "name_en": "The complete system",
-          "price": "10 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Le travail de bout en bout",
+          "name_en": "Le travail de bout en bout",
+          "price": "Dès {{prix.systeme}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
           "features_fr": [
-            "Le système opérationnel complet, de bout en bout",
-            "Intégrations métier lourdes et agents orchestrés",
-            "Supervision, gouvernance et sauvegardes durables",
-            "Code remis et documenté, comptes à votre nom si vous le demandez : libre à vous de changer de prestataire"
+            "Vos services reliés d'un bout à l'autre",
+            "Les liaisons lourdes avec vos logiciels métier",
+            "La surveillance et des sauvegardes durables"
           ],
           "features_en": [
-            "The full operational system, end to end",
-            "Heavy business integrations and orchestrated agents",
-            "Supervision, governance and durable backups",
-            "Code handed over and documented, accounts in your name if you ask: no lock-in"
+            "Vos services reliés d'un bout à l'autre",
+            "Les liaisons lourdes avec vos logiciels métier",
+            "La surveillance et des sauvegardes durables"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -587,95 +376,192 @@
           }
         }
       ],
-      "footnote_fr": "Une première tâche démarre à {{prix.pilote}} € HT ; les trois autres prix montent avec le périmètre. Un nouvel agent ou un nouveau connecteur fait l'objet d'un devis. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure, sur un temps que vous validez avant. Sans engagement de durée : vous gardez le code et la main.",
-      "footnote_en": "A first task starts at €{{prix.pilote.en}} excl. VAT; the other three prices rise with the scope. A new agent or a new connector gets its own quote. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour, on a time you approve first. No minimum term: you keep the code and the controls."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison : si vous arrêtez en route, vous ne devez que la première. Chaque mois s'ajoutent le suivi, dès {{prix.maintenance.p1}} € HT, dont {{prix.hebergement}} € d'hébergement, et l'usage du modèle d'IA, refacturé sans marge. Vos abonnements de logiciels restent à votre charge. <a href=\"/tarifs\">Tous les tarifs</a>",
+      "footnote_en": "A first task starts at €{{prix.pilote.en}} excl. VAT; the other three prices rise with the scope. A new agent or a new connector gets its own quote. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour, on a time you approve first. No minimum term: you keep the code and the controls.",
+      "anchor": "prix"
     },
     {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "hub"
-    },
-    {
-      "type": "cta-final",
+      "type": "cost-already-paid",
       "background": "paper",
-      "h2_fr": "Classez vos tâches avant de choisir le premier cas",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Dix minutes suffisent : la grille classe vos tâches par heures perdues chaque mois, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Classer mes tâches",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
+      "kicker_fr": "Le coût de la tâche",
+      "kicker_en": "§ The cost of retyping",
+      "h2_fr": "Sous une heure et demie par semaine, gardez la tâche à la main",
+      "h2_en": "What retyping costs you, every year",
+      "lede_fr": "Au prix de départ, avec douze mois de suivi, la première année revient à 3 188 € HT. Comptez 50 € pour une heure de travail : il faut en gagner 64 dans l'année, soit près d'une heure et demie par semaine (notre estimation, décembre 2026). Et votre tâche, combien coûte-t-elle ?",
+      "lede_en": "Copying an order, chasing a quote, updating the CRM: each task is short, but it comes back every week. Add up your hours over five years.",
+      "inputs": [
+        {
+          "key": "heures",
+          "label_fr": "Heures passées sur cette tâche chaque semaine, toute l'équipe",
+          "label_en": "Hours of repetitive tasks per week, whole team",
+          "unit_fr": "h par semaine",
+          "unit_en": "h per week",
+          "min": 0,
+          "max": 40,
+          "step": 0.5,
+          "value": 3,
+          "hypothesis": true,
+          "note_fr": "Une seule tâche : celle qui suit toujours les mêmes étapes.",
+          "note_en": "The ones that always follow the same steps, from one tool to another."
+        },
+        {
+          "key": "coutHeure",
+          "label_fr": "Coût d'une heure de travail, charges comprises",
+          "label_en": "Loaded cost of one hour of work",
+          "kind": "eur",
+          "min": 20,
+          "max": 150,
+          "step": 5,
+          "value": 50,
+          "hypothesis": true,
+          "note_fr": "Salaire et charges ramenés à l'heure.",
+          "note_en": "Salary and payroll charges per hour; same starting value as the ROI calculator."
+        },
+        {
+          "key": "semaines",
+          "label_fr": "Semaines travaillées par an",
+          "label_en": "Weeks worked per year",
+          "unit_fr": "semaines",
+          "unit_en": "weeks",
+          "min": 40,
+          "max": 52,
+          "step": 1,
+          "value": 46,
+          "slider": false,
+          "hypothesis": true,
+          "note_fr": "Les 52 semaines de l'année, moins les 5 semaines de congés payés et les jours fériés.",
+          "note_en": "The 52 weeks of the year, minus the 5 weeks of paid leave and public holidays.",
+          "sources": [
+            {
+              "label_fr": "Service-Public.fr, congés payés du salarié dans le secteur privé",
+              "label_en": "Service-Public.fr, paid leave for private-sector employees (in French)",
+              "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+              "read_at": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "label_fr": "Cette tâche, faite à la main",
+          "label_en": "Repetitive tasks",
+          "factors": [
+            "heures",
+            "coutHeure",
+            "semaines"
+          ],
+          "multiplier": 1
+        }
+      ],
+      "horizon_years": 3,
+      "offer_fr": "En face, la première année : une automatisation dès {{prix.pilote}} € HT, puis le suivi, dès {{prix.maintenance.p1}} € HT par mois.",
+      "offer_en": "Opposite: going live through the pilot, from €{{prix.pilote.en}} excl. VAT, a scoping sprint at €{{prix.sprint.en}} excl. VAT if the scope is still unclear, then, if you want it, maintenance from €{{prix.maintenance.p1}} excl. VAT a month.",
+      "anchor_id": "seuil"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"outils\">n8n, Make, du code ou un agent IA : la tâche choisit l'outil</h2>\n<p>Écrivez la règle sur une feuille. Elle tient en « si ceci, alors cela » ? Une automatisation suffit : même entrée, même résultat. S'il faut comprendre un message avant d'agir, un agent devient utile.</p>\n<table><thead><tr><th>Votre situation</th><th>Notre choix</th><th>La raison</th></tr></thead><tbody>\n<tr><td>Votre logiciel a déjà la fonction</td><td>L'activer, et s'arrêter là</td><td>Rien de plus à payer ni à surveiller</td></tr>\n<tr><td>Quelques logiciels en ligne, un chemin court</td><td><a href=\"/services/automatisation-make\">Une automatisation Make</a></td><td>Votre équipe lit le schéma et le corrige</td></tr>\n<tr><td>Beaucoup d'étapes, de gros volumes, des données à garder à part</td><td><a href=\"/services/automatisation-n8n\">Une automatisation n8n</a></td><td>Il compte un passage entier, pas chaque étape</td></tr>\n<tr><td>Des messages libres à lire, trier ou rédiger</td><td><a href=\"/services/agents-ia\">Un agent IA pour votre entreprise</a></td><td>Il prépare, une personne valide</td></tr>\n<tr><td>Un écran, des droits d'accès, une base</td><td><a href=\"/services/applications-internes\">Un logiciel sur mesure</a></td><td>Relier deux outils ne suffit plus</td></tr>\n<tr><td>Un logiciel sans connexion prévue</td><td>Vérifier son export avant le devis</td><td>Un robot qui clique à l'écran est lent et fragile</td></tr>\n</tbody></table>\n<p>Make et n8n sont des outils no-code : les étapes se relient à la souris, sans programme à écrire. Nous ajoutons du code pour la seule règle qu'ils ne savent pas tenir. Simon a déjà relié Pipedrive, HubSpot, Odoo, PayFit et Graneet. Pour un autre logiciel, nous vérifions avant le devis qu'il se branche.</p>\n<h3>Ne construisez rien si</h3>\n<ul>\n<li>la règle change encore toutes les semaines ;</li>\n<li>personne chez vous ne pourra valider ce que l'outil prépare ;</li>\n<li>le logiciel en cause ne laisse rien sortir, ni connexion ni export.</li>\n</ul>",
+      "html_en": "<h2 id=\"outils\">n8n, Make, du code ou un agent IA : la tâche choisit l'outil</h2>\n<p>Écrivez la règle sur une feuille. Elle tient en « si ceci, alors cela » ? Une automatisation suffit : même entrée, même résultat. S'il faut comprendre un message avant d'agir, un agent devient utile.</p>\n<table><thead><tr><th>Votre situation</th><th>Notre choix</th><th>La raison</th></tr></thead><tbody>\n<tr><td>Votre logiciel a déjà la fonction</td><td>L'activer, et s'arrêter là</td><td>Rien de plus à payer ni à surveiller</td></tr>\n<tr><td>Quelques logiciels en ligne, un chemin court</td><td><a href=\"/services/automatisation-make\">Une automatisation Make</a></td><td>Votre équipe lit le schéma et le corrige</td></tr>\n<tr><td>Beaucoup d'étapes, de gros volumes, des données à garder à part</td><td><a href=\"/services/automatisation-n8n\">Une automatisation n8n</a></td><td>Il compte un passage entier, pas chaque étape</td></tr>\n<tr><td>Des messages libres à lire, trier ou rédiger</td><td><a href=\"/services/agents-ia\">Un agent IA pour votre entreprise</a></td><td>Il prépare, une personne valide</td></tr>\n<tr><td>Un écran, des droits d'accès, une base</td><td><a href=\"/services/applications-internes\">Un logiciel sur mesure</a></td><td>Relier deux outils ne suffit plus</td></tr>\n<tr><td>Un logiciel sans connexion prévue</td><td>Vérifier son export avant le devis</td><td>Un robot qui clique à l'écran est lent et fragile</td></tr>\n</tbody></table>\n<p>Make et n8n sont des outils no-code : les étapes se relient à la souris, sans programme à écrire. Nous ajoutons du code pour la seule règle qu'ils ne savent pas tenir. Simon a déjà relié Pipedrive, HubSpot, Odoo, PayFit et Graneet. Pour un autre logiciel, nous vérifions avant le devis qu'il se branche.</p>\n<h3>Ne construisez rien si</h3>\n<ul>\n<li>la règle change encore toutes les semaines ;</li>\n<li>personne chez vous ne pourra valider ce que l'outil prépare ;</li>\n<li>le logiciel en cause ne laisse rien sortir, ni connexion ni export.</li>\n</ul>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "h2_fr": "De l'audit à la mise en service : quatre étapes, deux heures par semaine",
+      "h2_en": "De l'audit à la mise en service : quatre étapes, deux heures par semaine",
+      "intro_fr": "Un projet s'enlise quand les questions restent sans réponse. Prévoyez deux heures par semaine de quelqu'un du métier, le temps de la construction.",
+      "intro_en": "Un projet s'enlise quand les questions restent sans réponse. Prévoyez deux heures par semaine de quelqu'un du métier, le temps de la construction.",
+      "steps": [
+        {
+          "title_fr": "L'audit",
+          "title_en": "L'audit",
+          "meta_fr": "45 minutes, gratuit",
+          "meta_en": "45 minutes, gratuit",
+          "body_fr": "Venez à deux : vous, et la personne qui fait la tâche. Elle connaît les cas particuliers, et c'est sur eux qu'un projet échoue. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
+          "body_en": "Venez à deux : vous, et la personne qui fait la tâche. Elle connaît les cas particuliers, et c'est sur eux qu'un projet échoue. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés."
+        },
+        {
+          "title_fr": "Le premier système",
+          "title_en": "Le premier système",
+          "meta_fr": "Délai écrit au devis",
+          "meta_en": "Délai écrit au devis",
+          "body_fr": "Nous écrivons la procédure avec cette personne, cas particuliers compris. Écrite, elle sert déjà : un collègue peut reprendre le travail. Nous l'essayons ensuite sur vos vrais dossiers, et vous décidez de la mise en service.",
+          "body_en": "Nous écrivons la procédure avec cette personne, cas particuliers compris. Écrite, elle sert déjà : un collègue peut reprendre le travail. Nous l'essayons ensuite sur vos vrais dossiers, et vous décidez de la mise en service."
+        },
+        {
+          "title_fr": "La mesure",
+          "title_en": "La mesure",
+          "meta_fr": "Deux relevés",
+          "meta_en": "Deux relevés",
+          "body_fr": "Les deux semaines avant la mise en service, cette personne note ses minutes. Les deux semaines après, elle recommence. Rien n'a bougé ? Nous nous arrêtons là.",
+          "body_en": "Les deux semaines avant la mise en service, cette personne note ses minutes. Les deux semaines après, elle recommence. Rien n'a bougé ? Nous nous arrêtons là."
+        },
+        {
+          "title_fr": "Le transfert",
+          "title_en": "Le transfert",
+          "meta_fr": "Compris dans le prix",
+          "meta_en": "Compris dans le prix",
+          "body_fr": "Quelqu'un chez vous apprend à lire le journal et à ajuster une règle. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "body_en": "Quelqu'un chez vous apprend à lire le journal et à ajuster une règle. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"panne\">Un logiciel change ? L'automatisation s'arrête et vous prévient</h2>\n<p>Un champ renommé, un mot de passe expiré, une facture illisible : tôt ou tard, un workflow, cette suite d'étapes qui se lance seule, finit par s'arrêter. Le vôtre note l'étape en cause dans son journal et envoie une alerte à la personne que vous avez désignée. Une fiche lui dit quoi vérifier.</p>\n<p>Elle corrige si elle a été formée. Sinon nous intervenons, à {{prix.horaire}} € HT de l'heure avec le premier forfait de suivi, ou sur les heures comprises dans les deux autres.</p>\n<h2 id=\"choisir-agence\">Trois questions à poser à toute agence d'automatisation, nous compris</h2>\n<ul>\n<li><strong>Que nous reste-t-il si vous disparaissez ?</strong> Demandez les workflows, les accès et la documentation, par écrit. Chez nous, un partenaire prend le relais, et le code comme les comptes vous sont transférés.</li>\n<li><strong>Qui est prévenu en cas d'arrêt ?</strong> Sans journal ni alerte, c'est un client qui vous apprendra la panne.</li>\n<li><strong>Faut-il vraiment un agent IA ?</strong> Pour une règle fixe, il coûte plus cher à entretenir qu'une automatisation simple.</li>\n</ul>\n<p>Méfiez-vous aussi d'un gain annoncé avant toute mesure, et d'un prix donné sans une question sur vos logiciels.</p>",
+      "html_en": "<h2 id=\"panne\">Un logiciel change ? L'automatisation s'arrête et vous prévient</h2>\n<p>Un champ renommé, un mot de passe expiré, une facture illisible : tôt ou tard, un workflow, cette suite d'étapes qui se lance seule, finit par s'arrêter. Le vôtre note l'étape en cause dans son journal et envoie une alerte à la personne que vous avez désignée. Une fiche lui dit quoi vérifier.</p>\n<p>Elle corrige si elle a été formée. Sinon nous intervenons, à {{prix.horaire}} € HT de l'heure avec le premier forfait de suivi, ou sur les heures comprises dans les deux autres.</p>\n<h2 id=\"choisir-agence\">Trois questions à poser à toute agence d'automatisation, nous compris</h2>\n<ul>\n<li><strong>Que nous reste-t-il si vous disparaissez ?</strong> Demandez les workflows, les accès et la documentation, par écrit. Chez nous, un partenaire prend le relais, et le code comme les comptes vous sont transférés.</li>\n<li><strong>Qui est prévenu en cas d'arrêt ?</strong> Sans journal ni alerte, c'est un client qui vous apprendra la panne.</li>\n<li><strong>Faut-il vraiment un agent IA ?</strong> Pour une règle fixe, il coûte plus cher à entretenir qu'une automatisation simple.</li>\n</ul>\n<p>Méfiez-vous aussi d'un gain annoncé avant toute mesure, et d'un prix donné sans une question sur vos logiciels.</p>"
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked",
-      "h2_fr": "Automatisation IA : vos questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Transformation digitale, freelance, RGPD : vos autres questions",
       "h2_en": "AI automation: your questions",
       "items": [
         {
-          "q_fr": "Quelle différence entre les systèmes opérationnels IA et le service d'automatisations ?",
-          "a_fr": "Les systèmes opérationnels IA forment le portefeuille complet : automatisations, agents IA, intégration Claude et applications internes, orchestrés sur une base gouvernée. Les automatisations en sont le premier module, celui des workflows qui suppriment la ressaisie. Nous commençons souvent par là, puis nous ajoutons les autres modules au besoin.",
-          "q_en": "What's the difference between operational AI systems and the automations service?",
-          "a_en": "Operational AI systems are the full portfolio: automations, AI agents, Claude integration and internal apps, orchestrated on a governed base. Automations are the first module: the workflows that remove re-entry. We often start there, then add the other modules as needed."
+          "q_fr": "Qu'est-ce qu'un workflow IA ?",
+          "q_en": "Qu'est-ce qu'un workflow IA ?",
+          "a_fr": "Un workflow est une suite d'étapes qu'un événement lance : un formulaire reçu, une date, un paiement. Un workflow IA y ajoute une étape où un modèle lit un texte libre, le classe ou rédige un brouillon, puis rend la main aux règles fixes. Le journal et les alertes restent les mêmes.",
+          "a_en": "Un workflow est une suite d'étapes qu'un événement lance : un formulaire reçu, une date, un paiement. Un workflow IA y ajoute une étape où un modèle lit un texte libre, le classe ou rédige un brouillon, puis rend la main aux règles fixes. Le journal et les alertes restent les mêmes."
         },
         {
-          "q_fr": "C'est une offre unique ou un ensemble de modules ?",
-          "a_fr": "Les deux, selon votre besoin. Chaque ligne du tableau se prend seule : une automatisation, un agent IA, une application, Claude branché à vos outils ou un tableau de bord. Réunies, elles partagent les mêmes données.",
-          "q_en": "Is this a single offer or a set of modules?",
-          "a_en": "Both, depending on your need. Each row of the table can be taken on its own: an automation, an AI agent, an application, Claude connected to your tools or a dashboard. Together, they share the same data."
+          "q_fr": "Faut-il standardiser nos processus avant de les automatiser ?",
+          "q_en": "Faut-il standardiser nos processus avant de les automatiser ?",
+          "a_fr": "Oui, et une page par tâche suffit : ce qui la lance, ses étapes, ses exceptions, qui valide. Automatiser une procédure que personne n'a écrite, c'est figer les habitudes d'une seule personne. Si la règle change tous les mois, stabilisez-la d'abord.",
+          "a_en": "Oui, et une page par tâche suffit : ce qui la lance, ses étapes, ses exceptions, qui valide. Automatiser une procédure que personne n'a écrite, c'est figer les habitudes d'une seule personne. Si la règle change tous les mois, stabilisez-la d'abord."
         },
         {
-          "q_fr": "Par où commencer si je ne sais pas quoi automatiser ?",
-          "a_fr": "Par l'audit gratuit de 45 minutes. Nous passons vos tâches répétitives en revue et les classons par le temps qu'elles prennent. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Je commence par la tâche la plus répétitive, pas la plus spectaculaire : c'est elle qui rend le plus de temps. On mesure, puis on étend.",
-          "q_en": "Where to start if I don't know what to automate?",
-          "a_en": "With the free 45-minute audit. We go through your repetitive tasks and rank them by the time they take. Within three business days, you receive a written task map and one or two ranked projects. We start with the one that gives back the most time, prove the value, then extend."
+          "q_fr": "Comment intégrer l'IA dans une entreprise sans changer de logiciels ?",
+          "q_en": "Comment intégrer l'IA dans une entreprise sans changer de logiciels ?",
+          "a_fr": "En la plaçant entre eux. L'IA lit le message ou le document ; vos logiciels gardent les fiches, les prix et les factures. Il faut que chacun accepte une connexion, qu'on appelle une API, ou un export. Nous le vérifions avant le devis.",
+          "a_en": "En la plaçant entre eux. L'IA lit le message ou le document ; vos logiciels gardent les fiches, les prix et les factures. Il faut que chacun accepte une connexion, qu'on appelle une API, ou un export. Nous le vérifions avant le devis."
         },
         {
-          "q_fr": "Qu'est-ce que MCP et pourquoi ça compte ?",
-          "a_fr": "MCP (Model Context Protocol) est un standard ouvert, publié par Anthropic le 25 novembre 2024, qui relie un assistant IA à vos outils métier : CRM, base de données, tableur, messagerie. Concrètement, vous obtenez des connecteurs standard à la place de scripts maison, et un agent qui lit et agit sur vos vraies données, dans le périmètre que vous lui fixez. C'est le cœur de l'intégration de Claude.",
-          "q_en": "What is MCP and why does it matter?",
-          "a_en": "MCP (Model Context Protocol) is an open standard Anthropic published on 25 November 2024 to connect an AI assistant to your business tools: CRM, database, spreadsheet, messaging. For you, it means standard connectors instead of in-house scripts, and an agent that reads and acts on your real data, within the scope you give it. It is the core of the Claude integration."
+          "q_fr": "Êtes-vous une agence de transformation digitale ?",
+          "q_en": "Êtes-vous une agence de transformation digitale ?",
+          "a_fr": "Oui, pour ce qui relie vos logiciels et supprime les doubles saisies. Non, pour un plan sur trois ans avec comité de pilotage. Une tâche entre en service, vous comptez le temps rendu, et la suivante se décide sur ce chiffre.",
+          "a_en": "Oui, pour ce qui relie vos logiciels et supprime les doubles saisies. Non, pour un plan sur trois ans avec comité de pilotage. Une tâche entre en service, vous comptez le temps rendu, et la suivante se décide sur ce chiffre."
         },
         {
-          "q_fr": "L'IA prend-elle des décisions à ma place ?",
-          "a_fr": "Non. Chaque action sensible passe par une validation humaine : l'IA propose, vous tranchez. Nous posons dès le départ ce que l'agent a le droit de faire, et tout est tracé.",
-          "q_en": "Does the AI make decisions for me?",
-          "a_en": "No. You keep control: every sensitive action goes through a human validation. The AI proposes, you decide. The scope of what the agent may do is set from the start, and everything is traced."
+          "q_fr": "Agence, consultant, expert ou freelance en automatisation : que choisir ?",
+          "q_en": "Agence, consultant, expert ou freelance en automatisation : que choisir ?",
+          "a_fr": "Un freelance convient à un chantier déjà défini : deux logiciels, une règle claire. Un consultant en automatisation rend un avis écrit, sans construire. Une agence fait les deux et suit le système. Chez Waimia, vous parlez à celui qui construit : Simon Beros, ingénieur en systèmes IA. S'il est absent, un partenaire prend le relais.",
+          "a_en": "Un freelance convient à un chantier déjà défini : deux logiciels, une règle claire. Un consultant en automatisation rend un avis écrit, sans construire. Une agence fait les deux et suit le système. Chez Waimia, vous parlez à celui qui construit : Simon Beros, ingénieur en systèmes IA. S'il est absent, un partenaire prend le relais."
         },
         {
-          "q_fr": "Quelle différence entre une automatisation et un agent IA ?",
-          "a_fr": "Une automatisation suit des règles fixes : si ceci, alors cela. Un agent IA raisonne sur une tâche, s'adapte au contexte, enchaîne les étapes. Nous retenons le plus simple des deux qui fait le travail : l'usine à gaz ne sert personne.",
-          "q_en": "What is the difference between an automation and an AI agent?",
-          "a_en": "An automation follows fixed rules: if this, then that. An AI agent reasons over a task, adapts to context and chains the steps. We use the simpler of the two that does the job, never the overkill machine."
+          "q_fr": "Où passent nos données, et que demande le RGPD ?",
+          "q_en": "Où passent nos données, et que demande le RGPD ?",
+          "a_fr": "Ce règlement européen protège les données personnelles. Il faut savoir par où elles passent, lesquelles vont à une étape IA et qui peut lire le journal : nous l'écrivons dans la fiche de chaque workflow, prête pour votre registre. Le système tourne sur nos comptes, ou sur des comptes à votre nom, au même prix. Des serveurs en Europe sont possibles.",
+          "a_en": "Ce règlement européen protège les données personnelles. Il faut savoir par où elles passent, lesquelles vont à une étape IA et qui peut lire le journal : nous l'écrivons dans la fiche de chaque workflow, prête pour votre registre. Le système tourne sur nos comptes, ou sur des comptes à votre nom, au même prix. Des serveurs en Europe sont possibles."
         },
         {
-          "q_fr": "Vous développez aussi des applications internes ?",
-          "a_fr": "Oui. Quand un tableur ou un outil du marché ne suffit plus, nous développons l'application dont l'équipe a besoin : une interface simple, reliée à vos données et à vos automatisations. Le code vous est remis avec sa documentation.",
-          "q_en": "Do you also build internal applications?",
-          "a_en": "Yes. When a spreadsheet or an off-the-shelf tool no longer fits, we build the business application the team needs: a simple interface, wired to your data and your automations. The code is handed over with its documentation."
-        },
-        {
-          "q_fr": "Qui pilote le système une fois livré ?",
-          "a_fr": "Vous. Nous formons un référent chez vous et documentons le dispositif : l'équipe est autonome à la livraison, et aucun prestataire ne vous retient pour faire évoluer les agents.",
-          "q_en": "Who pilots the system once delivered?",
-          "a_en": "You keep control, the AI does the repetitive work. We train an internal referent and document the setup. The team is autonomous at delivery, captive to no vendor to evolve the agents."
-        },
-        {
-          "q_fr": "Vous êtes basés où, et faut-il être à Bordeaux ?",
-          "a_fr": "Non. Le studio est à Bordeaux, mais les workflows, les agents et les connexions à vos outils se construisent à distance. Nous nous déplaçons à Bordeaux, Montpellier, Lyon et Paris si vous le souhaitez. L'audit gratuit, la conception et le suivi se font en visio ; un déplacement se chiffre au devis.",
-          "q_en": "Where are you based, and do we need to be in Bordeaux?",
-          "a_en": "No. The studio is in Bordeaux, and the workflows, agents and connections to your tools are built remotely. Travel to Bordeaux, Montpellier, Lyon and Paris remains possible. The free audit, the build and the follow-up happen by video; any travel is priced in the quote."
-        },
-        {
-          "q_fr": "Agence d'automatisation, expert ou freelance : que choisir ?",
-          "a_fr": "Une agence d'automatisation prend en charge le conseil, la construction et le suivi ; un expert ou un freelance réalise un chantier déjà défini. Chez Waimia, un seul ingénieur, Simon Beros, conseille, construit les workflows et les agents, puis suit le système : vous n'avez qu'un interlocuteur, sans relais commercial entre vous et le code.",
-          "q_en": "Should I pick an automation agency, an expert or a freelancer?",
-          "a_en": "An automation agency covers advice, build and follow-up. An expert or a freelancer delivers a job that is already defined. Waimia is a studio run by an engineer, Simon Beros: the person who advises on automation is the one who builds the workflows and the agents. You deal with one contact and no sales layer between you and the code."
+          "q_fr": "Et si nous ne savons pas encore décrire le besoin ?",
+          "q_en": "Et si nous ne savons pas encore décrire le besoin ?",
+          "a_fr": "L'audit gratuit sert à cela. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et un document qui chiffre la suite. Il se déduit du projet signé sous 30 jours.",
+          "a_en": "L'audit gratuit sert à cela. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et un document qui chiffre la suite. Il se déduit du projet signé sous 30 jours."
         }
       ]
     },
@@ -686,23 +572,23 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Prêt à automatiser ?",
+      "kicker_fr": "Audit gratuit",
       "kicker_en": "§ Ready to automate?",
-      "h2_fr": "Quarante-cinq minutes pour savoir quoi automatiser.",
+      "h2_fr": "Quelle tâche avez-vous encore refaite cette semaine ?",
       "h2_en": "Forty-five minutes to know what to automate.",
-      "subtitle_fr": "Quarante-cinq minutes, sans engagement. Nous passons vos processus en revue, vous repartez avec un ou deux chantiers classés. Et vous parlez à celui qui construit puis transfère : un seul ingénieur.",
+      "subtitle_fr": "Apportez-la telle quelle, avec ses cas particuliers. Vous saurez si vos logiciels peuvent la prendre, ce qu'il faut garder à la main, et s'il vaut mieux ne rien changer.",
       "subtitle_en": "A free audit with no commitment: we review your processes and you leave with one or two ranked projects. Facing you, a single contact, the engineer who builds and hands over.",
       "buttons": [
         {
-          "label_fr": "Réserver mon audit gratuit →",
+          "label_fr": "Réserver l'audit gratuit →",
           "label_en": "Book the free audit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
         },
         {
-          "label_fr": "Voir les agents IA",
+          "label_fr": "Comment se passe l'audit",
           "label_en": "See the AI agents",
-          "href": "/services/agents-ia",
+          "href": "/audit-ia-pme",
           "variant": "ghost"
         }
       ]

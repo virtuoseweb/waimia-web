@@ -35,7 +35,7 @@ export default {
 
     { id: 'missions', fond: 'pâle', 
       h2: 'Douze missions pour un agent IA en entreprise',
-      intro: 'Commencez par la plus fréquente. Chatbot, standard et rendez-vous répondent en direct ; les autres missions préparent.',
+      intro: 'Commencez par la plus fréquente. Chatbot, standard et rendez-vous répondent en direct ; les autres missions préparent. Voyez aussi des exemples d’[agent IA en entreprise](/blog/agent-ia-entreprise-exemples).',
       table: { legende: 'Un agent par mission', tetes: ['Mission', "Ce que fait l'agent", 'Interventions humaines'], lignes: [
         ['[Chatbot de service client](/services/agent-support-client)', "Répond\u2060 d'après vos documents\u2060, crée le ticket", 'Reprend les cas non prévus'],
         ['[Qualification de leads](/services/agent-qualification-leads)', 'Trouve le bon commercial\u2060, lui résume la demande\u2060', 'Rappelle le prospect'],
@@ -69,7 +69,7 @@ export default {
 
     { id: 'choisir', fond: 'papier', 
       h2: 'Souvent, une automatisation suffit',
-      intro: "Si la règle s'écrit « si ceci, alors cela », [automatiser la tâche](/services/automatisations) coûte moins cher qu'un agent, avec moins d'erreurs.",
+      intro: "Si la règle s'écrit « si ceci, alors cela », [automatiser la tâche](/services/systemes-operationnels-ia) coûte moins cher qu'un agent, avec moins d'erreurs.",
       table: { legende: 'Notre conseil', tetes: ['Votre situation', 'Ce que nous conseillons'], lignes: [
         ["Une personne veut un assistant qui garde son objectif d'un jour à l'autre", "[Un agent tout prêt](/ressources/guides/claude-duet) : ChatGPT dots, ouvert en France ; Claude Duet, pas encore"],
         ['La mission vit dans vos outils, avec journal et validation', '**Un agent sur mesure**, sur [Claude](/services/integration-claude) ou OpenAI'],
@@ -120,7 +120,7 @@ export default {
       questions: [
         { q: 'Chatbot, agent IA, agent autonome : quelle différence ?', r: ["Un chatbot répond dans une fenêtre. Un agent agit : il crée un ticket, met à jour une fiche. Un agent autonome enchaîne une tâche complexe sans validation : à garder pour ce qui se rattrape."] },
         { q: 'Quelles données confier à un agent IA ?', r: ["Le strict nécessaire : vos documents en lecture, l'écriture limitée aux actions prévues. Santé, paie et secrets d'affaires demandent un cadrage d'abord. Côté RGPD (données personnelles) : un journal et une ligne à votre registre."] },
-        { q: 'Quels éditeurs proposent des agents IA avec supervision humaine ?', r: ["Dust, où l'agent [demande un accord outil par outil](https://docs.dust.tt/docs/user-documentation/agents/tools). Microsoft Copilot Studio, qui [attend une réponse](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop). Limova, [selon vos réglages](/blog/limova-avis-alternative). Pour rédiger des communications client réglementées, faites valider chaque envoi. À comparer : [Dust ou agent sur mesure](/blog/dust-vs-agent-sur-mesure)."] },
+        { q: 'Quels éditeurs proposent des agents IA avec supervision humaine ?', r: ["Dust, où l'agent [demande un accord outil par outil](https://docs.dust.tt/docs/user-documentation/agents/tools). Microsoft Copilot Studio, qui [attend une réponse](https://learn.microsoft.com/en-us/microsoft-copilot-studio/guidance/workflows-human-in-the-loop). Limova, [selon vos réglages](/blog/limova-avis-alternative). Pour rédiger des communications client réglementées, faites valider chaque envoi. À lire : [ce que vaut Dust en PME](/blog/dust-avis-prix)."] },
         { q: 'Un agent peut-il traiter la messagerie la nuit ?', r: ["Oui, pour le travail courant : il lit, classe et prépare. La validation attend le matin."] },
         { q: "Agence, freelance ou outil prêt à l'emploi : que choisir ?", r: ["L'outil suffit si la tâche ressemble à ce qu'il fait déjà ; un freelance, si l'agent est isolé. Une agence ajoute le cadrage et le lien avec vos outils. Si Simon est absent, un partenaire prend le relais. Pour le construire vous-même : la [formation agents IA](/formations/agents-ia)."] }] },
 
