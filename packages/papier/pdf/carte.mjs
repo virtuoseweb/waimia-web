@@ -1,0 +1,33 @@
+// carte.mjs : la carte de l'entreprise, celle de la page /audit-ia-pme. Quatre services, quatre lignes qui dessinent 45 ; les tâches en sont les arrêts.
+//   plan({ taches, noms, gens })     la carte à plat, repère 1000 × 720
+//   pliee(taches, { … })             la même, imprimée sur un papier plié qui tient debout, sous sa couverture jaune ; vierge : seul le point de départ est posé
+//   signe(x, y, v, r)                un arrêt : o s'automatise (rond plein), p en partie (demi-rond), n reste à un humain (barré). Le signe se lit sans la couleur
+import { n } from './outils.mjs'; import { LIGNES, sol } from '../gen/scenes/audit16-reseau.mjs'; import { saisie, relance, facture, chiffre, stock, accord, cssGens } from '../gen/scenes/audit16-gens.mjs'; import { qui } from '../gen/scenes/diagnostic12-gens.mjs';
+export const EP = 58, LG = Object.fromEntries(LIGNES.map((l, j) => [l.k, { ...l, j }]));
+// où chaque tâche s'arrête, et où se tient celui qui la fait (pieds), dans l'ordre du texte : commandes, devis, factures, reporting, stock, tarifs
+export const ARRETS = [[400, 440], [106, 356], [400, 640], [850, 62], [954, 494], [705, 330]];
+// le service client répond au téléphone, son carnet en main : sur la carte, il n'y a pas la place des étagères
+const accueil = () => `<g class="ag-g ag-g-depot">${qui({ x: 0, y: 0, e: 1.02, s: 1, t: 1, peau: 2, coif: 'court', b: [0, -96], p: 3, pa: [16, 0], pr: [-14, 0], ma: [18, -158], mr: [36, -104], tete: -3, dans: '<path class="ag-ec2" d="M-3 -11H4V12H-3Z"/>', arriere: '<g transform="rotate(12)"><path class="ag-m2" d="M-5 10V-24H23V10Z"/><path class="ag-pa" d="M-2 7V-19H20V7Z"/><path class="ag-tr" d="M2 -12H16M2 -5H16"/></g>' })}</g>`;
+const GENS = [[312, 411, saisie], [176, 245, relance], [492, 690, () => facture(-1)], [846, 301, chiffre], [648, 629, accueil], [705, 301, accord]];
+// une personne seule, pour les pages qui n'ont pas la carte
+export const quelquun = { co: saisie, cp: () => facture(1), di: chiffre, sc: stock };
+export const signe = (x, y, v, r = 24) => { const q = n(r * .52); return `<g transform="translate(${n(x)} ${n(y)})"><circle r="${r}" fill="#FDFDFB" stroke="var(--nuit)" stroke-width="${n(r * .36)}"/>${v === 'o' ? `<circle r="${q}" fill="var(--nuit)"/>` : v === 'p' ? `<path fill="var(--nuit)" d="M0 ${-q}A${q} ${q} 0 0 0 0 ${q}Z"/>` : v === 'n' ? `<path fill="none" stroke="var(--nuit)" stroke-width="${n(r * .34)}" stroke-linecap="round" d="M${n(-r * .6)} ${n(r * .6)}L${n(r * .6)} ${n(-r * .6)}"/>` : ''}</g>`; };
+const trait = (d, c, plus = '') => `<path fill="none" stroke="${c}" stroke-width="${EP}" stroke-linecap="round" stroke-linejoin="round"${plus} d="${d}"/>`;
+// le nom de chaque ligne, écrit dessus, dans son sens
+const NOMS = { co: [240, 222, -45, 'middle'], cp: [400, 256, -90, 'middle'], di: [620, 206, -90, 'middle'], sc: [604, 658, 0, 'start'] };
+export const depart = '<g transform="translate(400 62)"><circle r="25" fill="var(--lum)" stroke="var(--nuit)" stroke-width="8"/><circle r="11" fill="var(--nuit)"/></g>';
+export const plan = ({ taches = [], noms = 0, gens = 0, ombre = 'var(--k-om,#BFD9CD)' } = {}) => `<g transform="translate(-11 14)">${LIGNES.map((l) => trait(l.d, ombre)).join('')}</g>${LIGNES.map((l) => trait(l.d, l.c)).join('')}${noms ? LIGNES.map((l) => { const [x, y, a, q] = NOMS[l.k]; return `<text class="k-nl" style="font-size:${noms}px" text-anchor="${q}" transform="translate(${x} ${y}) rotate(${a})" y="${n(noms * .35)}">${l.nom}</text>`; }).join('') : ''}${depart}${gens ? GENS.map(([x, y, f]) => `<g transform="translate(${x} ${y})">${f()}</g>`).join('') : ''}${taches.map((t, i) => signe(...ARRETS[i], t.v)).join('')}`;
+// le sol de la carte : ses îlots, une fois pour toutes
+export const ILOTS = sol().match(/class="ag-il" d="([^"]+)"/)[1];
+// un drapeau : la hampe part de l'origine et monte ; le numéro est écrit dessus
+export const drapeau = (x, y, t, { h = 60, l = 44, e = 24, px = 19, a = 0 } = {}) => `<g transform="translate(${n(x)} ${n(y)}) rotate(${a})"><path fill="none" stroke="var(--nuit)" stroke-width="5" stroke-linecap="round" d="M0 0V${-h}"/><path fill="var(--lum)" stroke="var(--nuit)" stroke-width="2.5" stroke-linejoin="round" d="M0 ${-h}H${l}L${l - 9} ${-h + e / 2}L${l} ${-h + e}H0Z"/><text class="k-dr" style="font-size:${px}px" text-anchor="middle" x="${n(l / 2 - 3)}" y="${n(-h + e / 2 + px * .355)}">${t}</text></g>`;
+// le papier plié : la couverture jaune, puis quatre volets. z : de combien un pli avance vers nous. La lampe est en haut à droite, les volets tournés vers la gauche sont dans l'ombre
+let serie = 0;
+export const pliee = (taches, { couv = 92, volet = 107, nb = 4, h = 300, z = 17, e = .385, vierge = 0, ombre = [-20, 16], dy = 0 } = {}) => { const id = `kp${++serie}`, X = [0, couv, ...Array.from({ length: nb }, (_, i) => couv + (i + 1) * volet)], O = X.map((_, i) => (i % 2 ? 0 : z)), W = X[X.length - 1], sil = `M${X.map((x, i) => `${x} ${O[i]}`).join('L')}L${[...X].reverse().map((x, i) => `${x} ${n(h + O[X.length - 1 - i])}`).join('L')}Z`, tx = couv + (nb * volet - 1000 * e) / 2, ty = (h - 720 * e) / 2 + dy;
+  const fond = `<rect x="${couv}" width="${W - couv}" height="${h}" fill="#FDFDFB"/><g transform="translate(${couv - 30} -20) scale(${n(e * 1.02)})"><path fill="var(--k-ip,#F0F6F3)" d="${ILOTS}"/></g>`;
+  const dessin = vierge ? `<g transform="translate(${n(tx)} ${n(ty)}) scale(${e})">${LIGNES.map((l) => `<path fill="none" stroke="var(--b76)" stroke-width="15" stroke-linecap="round" stroke-dasharray="0 33" d="${l.d}"/>`).join('')}${depart}</g>` : `<g transform="translate(${n(tx)} ${n(ty)}) scale(${e})">${plan({ taches })}</g>`;
+  const jaune = `<rect width="${couv + 1}" height="${h}" fill="var(--lum)"/>${LIGNES.map((l, i) => `<rect x="${n(couv * (.16 + i * .165))}" width="${n(couv * .11)}" height="${h}" fill="${l.c}"/>`).join('')}`;
+  return `<defs><g id="${id}">${fond}${dessin}</g>${X.slice(0, -1).map((x, i) => `<clipPath id="${id}-${i}"><rect x="${n(x - .3)}" y="0" width="${n(X[i + 1] - x + .6)}" height="${h}"/></clipPath>`).join('')}</defs>${ombre ? `<path fill="var(--sol)" fill-opacity=".5" transform="translate(${ombre[0]} ${ombre[1]})" d="${sil}"/>` : ''}${X.slice(0, -1).map((x, i) => { const s = (O[i + 1] - O[i]) / (X[i + 1] - x); return `<g transform="matrix(1 ${s.toFixed(4)} 0 1 0 ${n(O[i] - s * x)})"><g clip-path="url(#${id}-${i})">${i ? `<use href="#${id}"/>` : jaune}${s > 0 ? `<rect x="${x}" width="${X[i + 1] - x + 1}" height="${h}" fill="var(--nuit)" fill-opacity="${i ? .085 : .12}"/>` : ''}</g></g>`; }).join('')}`; };
+export const cssCarte = `${cssGens}
+.k-nl{font-family:var(--titre);font-weight:800;letter-spacing:.004em;fill:#FDFDFB}.k-dr{font-family:var(--titre);font-weight:800;fill:var(--nuit)}
+`;

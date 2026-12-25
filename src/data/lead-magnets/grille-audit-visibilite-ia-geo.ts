@@ -1,10 +1,12 @@
 // Ressource verrouillée : Grille d'audit de visibilité dans les moteurs IA.
-// Livrée uniquement par e-mail : private/telechargements/grille-audit-visibilite-ia-geo.pdf (PDF A4, 8 pages).
-// Source : private/lead-magnets-src/grille-audit-visibilite-ia-geo/index.html ; génération :
-// node scripts/gen-lead-pdf.mjs grille-audit-visibilite-ia-geo --footer "Grille d'audit de visibilité dans les moteurs IA · waimia.com"
-// Faits : documentation d'éditeurs et sources publiques relevées dans les guides Waimia correspondants
-// (voir la liste des sources en fin de PDF) ; aucun prix ni chiffre de marché.
+// Livrée uniquement par e-mail : private/telechargements/grille-audit-visibilite-ia-geo.pdf.
+// Texte du PDF : private/lead-magnets-src/grille-audit-visibilite-ia-geo/texte.mjs ; génération : node scripts/gen-lead-pdf.mjs grille-audit-visibilite-ia-geo
+// Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
+// Faits : pages d'OpenAI, d'Anthropic, de Perplexity, de Google et de Cloudflare (sources datées en fin de PDF).
 import type { LeadMagnetPage } from './types';
+import { PAGES_PDF } from '../ressources-envoi.generated.ts';
+
+const pages = PAGES_PDF['grille-audit-visibilite-ia-geo'];
 
 export const data: LeadMagnetPage = {
   slug: "grille-audit-visibilite-ia-geo",
@@ -12,10 +14,10 @@ export const data: LeadMagnetPage = {
   title_en: "AI search visibility audit grid",
   kicker_fr: "PDF · Dirigeants et responsables de PME",
   kicker_en: "PDF · SMB owners and managers",
-  promise_fr: "Les assistants IA peuvent-ils vous citer ? Une grille d'audit en trois blocs, sans outil payant : l'accès des robots, le contenu de cinq pages, les réponses réelles de quatre assistants à vos questions. Avec la feuille de relevé et la lecture des écarts.",
-  promise_en: "Can AI assistants cite you? An audit grid in three blocks, no paid tool: crawler access, the content of five pages, the real answers of four assistants to your questions. With the reading sheet and how to interpret the gaps.",
-  format_fr: "PDF A4 · 8 pages",
-  format_en: "A4 PDF · 8 pages",
+  promise_fr: "Les assistants IA peuvent-ils vous citer ? Une grille d'audit en trois contrôles, sans outil payant : l'accès des robots, ce que dit votre page d'offre, les réponses réelles de quatre assistants à dix questions de client. Avec la fiche de relevé et ce qu'il faut corriger en premier.",
+  promise_en: "Can AI assistants cite you? An audit grid in three checks, no paid tool: crawler access, what your offer page says, the real answers of four assistants to ten client questions. With the reading sheet and what to fix first.",
+  format_fr: `PDF · ${pages} pages`,
+  format_en: `PDF · ${pages} pages`,
   forWho_fr: [
     "Le dirigeant de PME qui veut savoir si ChatGPT, Claude, Perplexity ou Google le recommandent quand on cherche son métier.",
     "Le responsable marketing qui doit faire l'état des lieux avant de payer une agence GEO.",
@@ -27,38 +29,38 @@ export const data: LeadMagnetPage = {
     "The web lead who wants to check that their robots.txt and firewall have not made the site invisible.",
   ],
   inside_fr: [
-    { title: "Comment utiliser la grille", desc: "Les trois blocs dans l'ordre, les étiquettes Source et Pratique, et ce que la grille ne garantit pas." },
-    { title: "Bloc 1 : l'accès des robots", desc: "Les robots d'OpenAI, d'Anthropic et de Perplexity, ce que dit chaque éditeur et six contrôles." },
-    { title: "Bloc 2 : le contenu des pages", desc: "Cinq pages, six questions par page, un tableau de notation." },
-    { title: "Bloc 3 : les réponses des assistants", desc: "Dix questions, quatre assistants, trois passages, et la feuille de relevé." },
-    { title: "Lire le résultat et décider", desc: "Un tableau constat, lecture, point de départ ; le journal des changements ; cinq signaux d'alerte chez un prestataire." },
+    { title: "Vos trois contrôles", desc: "La fiche à remplir : quatre points d'accès, cinq points de votre page d'offre, dix questions à poser aux assistants." },
+    { title: "Ce que votre fiche vous dit", desc: "Cinq cas, à lire dans l'ordre : l'accès, une erreur sur vous, la page d'offre, trop peu de citations, ou rien à corriger." },
+    { title: "Qui lit votre site", desc: "Les robots d'OpenAI, d'Anthropic et de Perplexity, le réglage de Google, celui de Cloudflare, et la question à envoyer à votre hébergeur." },
+    { title: "Poser les dix questions", desc: "Une session sans historique, trois passages par assistant, et un journal de vos corrections." },
+    { title: "Cinq signaux d'alerte chez un prestataire", desc: "Première place garantie, accès à son nom, liens achetés sans vous le dire : ce qu'il faut repérer avant de payer." },
   ],
   inside_en: [
-    { title: "How to use the grid", desc: "The three blocks in order, the Source and Practice labels, and what the grid does not guarantee." },
-    { title: "Block 1: crawler access", desc: "OpenAI, Anthropic and Perplexity crawlers, what each publisher says and six checks." },
-    { title: "Block 2: page content", desc: "Five pages, six questions per page, a scoring table." },
-    { title: "Block 3: assistant answers", desc: "Ten questions, four assistants, three runs, and the reading sheet." },
-    { title: "Read the result and decide", desc: "A table of finding, reading and starting point; the change log; five warning signs in a vendor." },
+    { title: "Your three checks", desc: "The sheet to fill in: four access points, five points of your offer page, ten questions to ask the assistants." },
+    { title: "What your sheet tells you", desc: "Five cases, to read in order: access, a mistake about you, the offer page, too few citations, or nothing to fix." },
+    { title: "Who reads your site", desc: "The OpenAI, Anthropic and Perplexity crawlers, Google's setting, Cloudflare's, and the question to send to your host." },
+    { title: "Asking the ten questions", desc: "A session without history, three runs per assistant, and a log of your corrections." },
+    { title: "Five warning signs in a vendor", desc: "A guaranteed first place, access in their name, links bought without telling you: what to spot before paying." },
   ],
-  extract_fr: "<p><strong>Extrait du bloc 1 : qui est qui.</strong> Chaque éditeur a plusieurs robots, aux rôles différents.</p><ul><li>Chez OpenAI, un site qui se retire d'OAI-SearchBot n'est pas affiché dans les réponses de la recherche de ChatGPT.</li><li>Anthropic indique que désactiver Claude-SearchBot peut réduire la visibilité du site dans les résultats de ses utilisateurs.</li><li>Après un changement de robots.txt, attendez environ 24 heures avant de refaire le contrôle.</li></ul>",
-  extract_en: "<p><strong>Extract from block 1: who is who.</strong> Each publisher runs several crawlers with different roles.</p><ul><li>At OpenAI, a site that opts out of OAI-SearchBot is not shown in ChatGPT search answers.</li><li>Anthropic says that disabling Claude-SearchBot can reduce the site's visibility in its users' results.</li><li>After a robots.txt change, wait about 24 hours before checking again.</li></ul>",
+  extract_fr: "<p><strong>Extrait : qui lit votre site.</strong> Un éditeur a plusieurs robots : certains lisent pour répondre, d'autres pour entraîner un modèle.</p><ul><li>Sans OAI-SearchBot, votre site n'est pas affiché dans les réponses de la recherche de ChatGPT. Comptez environ 24 heures pour un changement.</li><li>Bloquer Claude-SearchBot peut réduire votre visibilité et l'exactitude de ce que Claude dit de vous.</li><li>Refuser l'entraînement ne vous retire pas des réponses de ChatGPT ou de Claude. Chez Google, ce refus coupe aussi les citations dans Gemini.</li></ul>",
+  extract_en: "<p><strong>Extract: who reads your site.</strong> Each publisher runs several crawlers: some read in order to answer, others to train a model.</p><ul><li>Without OAI-SearchBot, your site is not shown in ChatGPT search answers. Allow about 24 hours for a change.</li><li>Blocking Claude-SearchBot can reduce your visibility and the accuracy of what Claude says about you.</li><li>Refusing training does not remove you from ChatGPT or Claude answers. At Google, that refusal also cuts citations in Gemini.</li></ul>",
   faq_fr: [
     { q: "La grille garantit-elle d'être cité par les IA ?", a: "Non. Google écrit qu'aucune optimisation spéciale n'est requise pour ses fonctions d'IA générative, et aucun éditeur ne promet une citation. La grille vérifie l'accès, le contenu et les réponses." },
-    { q: "Faut-il un outil payant ?", a: "Non. Le bloc 1 se fait avec un navigateur, le bloc 2 avec cinq pages, le bloc 3 avec les assistants, en comptant environ deux heures." },
+    { q: "Faut-il un outil payant ?", a: "Non. L'accès et la page d'offre se contrôlent avec un navigateur, les dix questions avec les assistants eux-mêmes. Comptez environ deux heures pour ces questions." },
     { q: "Remplace-t-elle un audit GEO payant ?", a: "Non. Elle donne l'état des lieux de départ. Un audit payant apporte du temps, la comparaison avec vos concurrents et le classement des pages à reprendre." },
     { q: "Que devient mon adresse e-mail ?", a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic." },
   ],
   faq_en: [
     { q: "Does the grid guarantee AI citations?", a: "No. Google states that no special optimisation is required for its generative AI features, and no publisher promises a citation. The grid checks access, content and answers." },
-    { q: "Do I need a paid tool?", a: "No. Block 1 needs a browser, block 2 five pages, block 3 the assistants themselves, for about two hours." },
+    { q: "Do I need a paid tool?", a: "No. Access and the offer page are checked with a browser, the ten questions with the assistants themselves. Allow about two hours for those questions." },
     { q: "Does it replace a paid GEO audit?", a: "No. It gives the starting point. A paid audit brings time, a comparison with your competitors and a ranking of pages to rework." },
     { q: "What happens to my email address?", a: "It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click." },
   ],
   relatedPages: ["/ressources/guides/audit-geo-pme", "/services/systeme-acquisition", "/ressources/outils/grille-audit-site-internet"],
   seoTitle_fr: "Audit de visibilité dans les IA : grille GEO (PDF)",
   seoTitle_en: "AI search visibility audit grid: GEO (free PDF)",
-  seoDescription_fr: "Grille d'audit GEO en PDF : accès des robots, contenu de cinq pages, réponses de quatre assistants IA, feuille de relevé. Sans outil payant. Gratuit.",
-  seoDescription_en: "GEO audit grid as a free PDF: crawler access, five pages of content, four AI assistants answers, reading sheet. No paid tool.",
+  seoDescription_fr: "Grille d'audit GEO en PDF : accès des robots, contenu de votre page d'offre, réponses de quatre assistants IA, fiche de relevé. Sans outil payant.",
+  seoDescription_en: "GEO audit grid as a free PDF: crawler access, the content of your offer page, the answers of four AI assistants, reading sheet. No paid tool.",
   publishedAt: '2026-12-14',
-  updatedAt: '2026-12-14',
+  updatedAt: '2026-12-25',
 };

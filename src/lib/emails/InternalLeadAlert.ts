@@ -1,21 +1,12 @@
 // Email · InternalLeadAlert · alerte interne Waimia (boîte EMAIL_INTERNAL_TO = l'« admin »).
 // Envoyée sur chaque lead reçu (contact, devis, lead-magnet ; academy et newsletter le jour où
 // elles en envoient une). Elle doit contenir TOUT ce que la personne a répondu : aucune base de
-// données ne garde ces réponses ailleurs.
+// données ne garde ces réponses ailleurs. Une ligne inconnue d'ici s'affiche avec la demande.
+// Lue au téléphone, souvent juste avant d'appeler : qui, les deux gestes, la demande, ce qu'il a
+// choisi, d'où il vient, puis le détail.
 import {
-  wrapEmail,
-  escapeHtml,
-  escapeUrl,
-  h1Style,
-  pStyle,
-  mutedStyle,
-  eyebrowStyle,
-  buttonLinkStyle,
-  ACCENT,
-  INK,
-  MUTED,
-  RULE,
-  SOFT,
+  wrapEmail, escapeHtml, p, petit, carte, lignes, citation, alerte, bouton, accentLinkStyle,
+  eyebrowStyle, h1Style, mutedStyle, pStyle, APERCU_MAX,
 } from "./_layout";
 
 export type LeadSource = "contact" | "lead-magnet" | "academy" | "devis" | "newsletter";
@@ -42,9 +33,9 @@ interface Row {
 interface Props {
   source: LeadSource;
   email: string;
-  /** Prénom et nom, en tête de la carte Identité (lead-magnet). */
+  /** Prénom et nom, en tête (lead-magnet). Le formulaire de contact les passe dans `details`. */
   name?: string;
-  /** Téléphone, en lien `tel:` sous l'adresse (lead-magnet). */
+  /** Téléphone (lead-magnet). Le formulaire de contact le passe dans `details`. */
   phone?: string;
   company?: string;
   role?: string;
@@ -55,7 +46,7 @@ interface Props {
   details?: Row[];
   /** Liste tags pour qualification (ex: ['hot', 'fintech']) */
   tags?: string[];
-  /** Nom lisible de l'outil ou de la ressource (titre de l'alerte). */
+  /** Nom lisible de l'outil ou de la ressource (titre de la demande). */
   toolLabel?: string;
   /** Horodatage de réception (déjà formaté, heure de Paris). */
   receivedAt?: string;
@@ -73,18 +64,11 @@ interface Props {
   replyUrl?: string;
 }
 
-const rowsTable = (rows: Row[]): string =>
-  `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">` +
-  rows
-    .map(
-      (r) =>
-        `<tr>` +
-        `<td style="font-size:13px;line-height:1.5;color:${MUTED};padding:7px 14px 7px 0;vertical-align:top;width:52%;border-top:1px solid ${RULE};">${escapeHtml(r.label)}</td>` +
-        `<td style="font-size:14px;line-height:1.5;color:${r.emphasis ? ACCENT : INK};padding:7px 0;vertical-align:top;border-top:1px solid ${RULE};${r.emphasis ? "font-weight:600;" : ""}">${escapeHtml(r.value)}</td>` +
-        `</tr>`,
-    )
-    .join("") +
-  `</table>`;
+const CHOIX = /^(?:Besoin|Budget|Lettre mensuelle|Suivi)$/;
+const PROVENANCE = /^(?:Canal|UTM .+|Venu de|Page d'arrivée|Page précédente|Parcours|Page du formulaire|Offre \(URL\)|Intention \(URL\))$/;
+
+const titre = (t: string): string => `<p class="w-t2" style="${eyebrowStyle}">${escapeHtml(t)}</p>`;
+const bloc = (t: string, rows: Row[]): string => (rows.length ? carte(titre(t) + lignes(rows)) : "");
 
 export default function InternalLeadAlert({
   source,
@@ -96,110 +80,87 @@ export default function InternalLeadAlert({
   brief,
   score,
   tags,
-  details,
+  details = [],
   toolLabel,
   receivedAt,
   warning,
   headline,
-  sections,
-  attachments,
-  angle,
+  sections = [],
+  attachments = [],
+  angle = [],
   replyUrl,
 }: Props): string {
   const isHot = source === "academy" && score !== undefined && score < 9;
-  const raw = toolLabel ?? source;
-  const title = raw.charAt(0).toLocaleUpperCase("fr-FR") + raw.slice(1);
+  // Le nom et le téléphone montent en tête, d'où qu'ils viennent ; le reste garde son ordre.
+  const lu = (label: string) => details.find((d) => d.label === label)?.value;
+  const nom = name ?? lu("Nom");
+  const tel = phone ?? lu("Téléphone");
+  const objet = lu("Objet");
+  const raw = `${toolLabel ?? source}${objet ? ` : ${objet}` : ""}`;
+  const demande = raw.charAt(0).toLocaleUpperCase("fr-FR") + raw.slice(1);
+  const dejaDit = (d: Row): boolean =>
+    (d.label === "Nom" && d.value === nom) || (d.label === "Téléphone" && d.value === tel) ||
+    (d.label === "Ressource" && Boolean(toolLabel)) || (d.label === "Résultat" && d.value === headline) || (d.label === "Objet" && d.value === objet);
+  const reste = details.filter((d) => !dejaDit(d));
+  const choix = reste.filter((d) => CHOIX.test(d.label));
+  const origine = reste.filter((d) => PROVENANCE.test(d.label));
+  const autres = reste.filter((d) => !choix.includes(d) && !origine.includes(d));
+  // Les UTM tiennent en une ligne ; l'arrivée et le formulaire ne se répètent pas quand le parcours les dit déjà.
+  const etapes = lu("Parcours")?.split(" → ") ?? [];
+  const utm = origine.filter((d) => d.label.startsWith("UTM "));
+  const provenance = origine.flatMap((d) => {
+    if (d === utm[0]) return [{ label: "Lien suivi (UTM)", value: utm.map((u) => u.value).join(" / ") }];
+    if (utm.includes(d) || (d.label === "Page d'arrivée" && d.value === etapes[0]) || (d.label === "Page du formulaire" && d.value === etapes.at(-1))) return [];
+    return [d];
+  });
 
-  const warningBlock = warning
-    ? `<div style="border:1px solid ${ACCENT};border-left:4px solid ${ACCENT};padding:12px 16px;margin:0 0 20px;border-radius:4px;">` +
-      `<p style="${pStyle}margin:0;color:${ACCENT};font-weight:600;">${escapeHtml(warning)}</p></div>`
-    : "";
-
-  const mailLink = `<a href="mailto:${escapeHtml(email)}" style="color:${INK};text-decoration:underline;">${escapeHtml(email)}</a>`;
   // Le numéro tel qu'il a été saisi s'affiche ; le lien ne garde que « + » et les chiffres.
   // « (0) » des numéros internationaux à la française (+33 (0)6…) n'est pas composé.
-  const telDigits = phone ? phone.replace(/\(0\)/g, "") : "";
-  const telHref = phone ? `tel:${phone.trim().startsWith("+") ? "+" : ""}${telDigits.replace(/\D/g, "")}` : "";
-  const identity =
-    `<p style="${eyebrowStyle}">Identité</p>` +
-    (name
-      ? `<p style="font-size:19px;line-height:1.3;color:${INK};margin:0 0 4px;font-weight:600;">${escapeHtml(name)}</p>` +
-        `<p style="${pStyle}margin:0 0 4px;">${mailLink}</p>`
-      : `<p style="font-size:17px;line-height:1.4;color:${INK};margin:0 0 4px;font-weight:600;">${mailLink}</p>`) +
-    (phone
-      ? `<p style="${pStyle}margin:0 0 4px;"><a href="${escapeHtml(telHref)}" style="color:${ACCENT};font-weight:600;text-decoration:underline;">${escapeHtml(phone)}</a></p>`
-      : "") +
-    (company || role
-      ? `<p style="${pStyle}margin:0 0 4px;">${[company, role].filter(Boolean).map(escapeHtml).join(" · ")}</p>`
-      : "") +
-    (receivedAt ? `<p style="${mutedStyle}margin:0;">Reçu le ${escapeHtml(receivedAt)} · source ${escapeHtml(source)}</p>` : `<p style="${mutedStyle}margin:0;">Source ${escapeHtml(source)}</p>`);
+  const telHref = tel ? `tel:${tel.trim().startsWith("+") ? "+" : ""}${tel.replace(/\(0\)/g, "").replace(/\D/g, "")}` : "";
+  const reponse = replyUrl ?? `mailto:${encodeURIComponent(email).replace("%40", "@")}?subject=${encodeURIComponent("Votre demande sur waimia.com")}`;
+  const motReponse = replyUrl ? "Préparer ma réponse" : "Répondre";
 
-  const headlineBlock = headline
-    ? `<p style="font-family:'Instrument Serif',Georgia,serif;font-size:24px;line-height:1.2;color:${INK};margin:18px 0 0;">${escapeHtml(headline)}</p>`
+  const adresse = `<a href="mailto:${escapeHtml(email)}" class="w-l" style="${accentLinkStyle}word-break:break-all;">${escapeHtml(email)}</a>`;
+  const qui =
+    petit(`${isHot ? "Lead chaud" : "Nouveau lead"}${receivedAt ? `, reçu le ${escapeHtml(receivedAt)}` : ""}`, "margin:0 0 6px;") +
+    `<h1 class="w-t" style="${h1Style}margin:0 0 6px;word-break:break-word;">${nom ? escapeHtml(nom) : adresse}</h1>` +
+    (company || role ? p([company, role].filter(Boolean).map(escapeHtml).join(", "), "margin:0 0 4px;") : "") +
+    (nom ? p(adresse, "margin:0 0 20px;") : `<div style="height:14px;line-height:14px;font-size:0;">&nbsp;</div>`);
+
+  const gestes = tel ? bouton(telHref, `Appeler ${tel}`).replace("margin:0 0 26px", "margin:0 0 12px") + bouton(reponse, motReponse, true) : bouton(reponse, motReponse);
+
+  const quoi = carte(
+    titre("Sa demande") +
+      `<p class="w-t" style="${h1Style}font-size:21px;margin:0 0 ${headline || brief || autres.length ? 10 : 0}px;">${escapeHtml(demande)}</p>` +
+      (headline ? `<p class="w-t" style="${pStyle}margin:0 0 10px;"><strong>${escapeHtml(headline)}</strong></p>` : "") +
+      (brief ? `<p class="w-t" style="${pStyle}margin:0 0 10px;word-break:break-word;">«\u00a0${citation(brief)}\u00a0»</p>` : "") +
+      (score !== undefined ? `<p class="w-t" style="${pStyle}margin:0 0 10px;">Score academy : <strong>${escapeHtml(score)}/18</strong>, ${isHot ? "prospect chaud, relance de l’équipe sous 24 h" : "prospect tiède"}</p>` : "") +
+      (autres.length ? lignes(autres) : ""),
+  );
+
+  const reprise = angle.length
+    ? `<p class="w-t" style="${h1Style}font-size:21px;margin:0 0 10px;">Angle de reprise</p>` + angle.map((a) => p(escapeHtml(a), "margin:0 0 10px;")).join("") + `<div style="height:14px;line-height:14px;font-size:0;">&nbsp;</div>`
     : "";
 
-  const scoreLine =
-    score !== undefined
-      ? `<p style="${pStyle}">Score academy : <strong>${escapeHtml(score)}/18</strong> ${
-          isHot ? "· prospect chaud (relance équipe sous 24h)" : "· prospect tiède"
-        }</p>`
-      : "";
+  const joint = attachments.length
+    ? p(`Pièce jointe : <strong>${attachments.map(escapeHtml).join(", ")}</strong>, le rapport reçu par la personne.`)
+    : "";
 
-  const card =
-    `<div style="background:#FFFFFF;background:rgba(255,255,255,0.55);border:1px solid ${RULE};padding:20px 22px;border-radius:8px;margin:0 0 20px;">` +
-    identity +
-    headlineBlock +
-    `</div>`;
-
-  const detailsBlock =
-    details && details.length > 0
-      ? `<div style="background:${SOFT};padding:16px 20px;border-radius:8px;margin:0 0 20px;">${rowsTable(details)}</div>`
-      : "";
-
-  const sectionsBlock = (sections ?? [])
-    .map(
-      (s) =>
-        `<div style="background:${SOFT};padding:16px 20px 12px;border-radius:8px;margin:0 0 14px;">` +
-        `<p style="${eyebrowStyle}">${escapeHtml(s.title)}</p>` +
-        rowsTable(s.rows) +
-        `</div>`,
-    )
-    .join("");
-
-  const attachBlock =
-    attachments && attachments.length > 0
-      ? `<p style="${pStyle}">Pièce jointe : <strong>${attachments.map(escapeHtml).join(", ")}</strong> (le rapport reçu par la personne).</p>`
-      : "";
-
-  const briefLine = brief ? `<p style="${pStyle}font-style:italic;">« ${escapeHtml(brief)} »</p>` : "";
-
-  const angleBlock =
-    angle && angle.length > 0
-      ? `<div style="border-top:2px solid ${INK};padding:18px 0 0;margin:24px 0 0;">` +
-        `<p style="${eyebrowStyle}color:${ACCENT};">Angle de reprise</p>` +
-        angle.map((a) => `<p style="${pStyle}margin:0 0 8px;">${escapeHtml(a)}</p>`).join("") +
-        (replyUrl
-          ? `<p style="margin:16px 0 0;"><a href="${escapeUrl(replyUrl)}" style="${buttonLinkStyle}">Préparer ma réponse</a></p>`
-          : "") +
-        `</div>`
-      : "";
-
-  const tagsLine =
-    tags && tags.length > 0 ? `<p style="${mutedStyle}margin-top:20px;">Tags : ${tags.map(escapeHtml).join(" · ")}</p>` : "";
+  const fin = `<p class="w-t2" style="${mutedStyle}margin:0;">Action attendue : répondre sous 24\u00a0h ouvrées${isHot ? ", 4\u00a0h pour un lead chaud" : ""}.<br />Source : ${escapeHtml(source)}${toolLabel && lu("Ressource") && lu("Ressource") !== toolLabel ? `, «\u00a0${escapeHtml(lu("Ressource"))}\u00a0»` : ""}${tags?.length ? `. Tags : ${tags.map(escapeHtml).join(", ")}` : ""}</p>`;
 
   const content =
-    warningBlock +
-    `<p style="${eyebrowStyle}">${isHot ? "Lead chaud" : "Nouveau lead"}</p>` +
-    `<h1 style="${h1Style}">${escapeHtml(title)}</h1>` +
-    card +
-    scoreLine +
-    detailsBlock +
-    sectionsBlock +
-    attachBlock +
-    briefLine +
-    angleBlock +
-    tagsLine +
-    `<p style="${mutedStyle}margin-top:20px;">Action attendue : répondre sous 24 h ouvrées${isHot ? " (sous 4 h : lead chaud)" : ""}.</p>`;
+    (warning ? alerte(escapeHtml(warning)) : "") +
+    qui +
+    gestes +
+    quoi +
+    reprise +
+    bloc("Ses choix", choix) +
+    bloc("D’où vient la demande", provenance) +
+    sections.map((s) => bloc(s.title, s.rows)).join("") +
+    joint +
+    fin;
 
-  return wrapEmail(content, `${warning ? "[PDF non joint] " : ""}Lead ${raw} · ${name ? `${name} · ` : ""}${email}`);
+  // Lu sur l'écran verrouillé : qui, son numéro, puis le début de ce qu'il dit ou de son résultat.
+  const apercu = `${warning ? "[PDF non joint] " : ""}${[nom || email, company, tel].filter(Boolean).join(", ")}. ${(headline || brief || demande).replace(/\s+/g, " ")}`;
+  return wrapEmail(content, apercu.length > APERCU_MAX ? `${apercu.slice(0, APERCU_MAX - 1).trimEnd()}…` : apercu, undefined, { interne: true });
 }

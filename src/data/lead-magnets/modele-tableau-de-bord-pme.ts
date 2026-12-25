@@ -1,10 +1,12 @@
 // Ressource verrouillée : Modèle de tableau de bord PME.
-// Livrée uniquement par e-mail : private/telechargements/modele-tableau-de-bord-pme.pdf (PDF A4, 7 pages).
-// Source : private/lead-magnets-src/modele-tableau-de-bord-pme/index.html ; génération :
-// node scripts/gen-lead-pdf.mjs modele-tableau-de-bord-pme --footer "Modèle de tableau de bord PME · waimia.com"
-// Faits : documentation d'éditeurs et sources publiques relevées dans les guides Waimia correspondants
-// (voir la liste des sources en fin de PDF) ; aucun prix ni chiffre de marché.
+// Livrée uniquement par e-mail : private/telechargements/modele-tableau-de-bord-pme.pdf.
+// Texte du PDF : private/lead-magnets-src/modele-tableau-de-bord-pme/texte.mjs ; génération : node scripts/gen-lead-pdf.mjs modele-tableau-de-bord-pme
+// Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
+// Faits : Service-Public et guides Waimia, lus le 24 décembre 2026 (sources en fin de PDF) ; aucune valeur de marché.
 import type { LeadMagnetPage } from './types';
+import { PAGES_PDF } from '../ressources-envoi.generated.ts';
+
+const pages = PAGES_PDF['modele-tableau-de-bord-pme'];
 
 export const data: LeadMagnetPage = {
   slug: "modele-tableau-de-bord-pme",
@@ -12,10 +14,10 @@ export const data: LeadMagnetPage = {
   title_en: "SMB dashboard template",
   kicker_fr: "PDF · Dirigeants et responsables de PME",
   kicker_en: "PDF · SMB owners and managers",
-  promise_fr: "Un tableau de bord de PME à remplir sur papier avant de brancher quoi que ce soit : une fiche par indicateur, sept indicateurs de départ avec leur formule, leur source et leur rythme, les définitions communes et un calendrier de lecture.",
-  promise_en: "An SMB dashboard to fill in on paper before connecting anything: one sheet per indicator, seven starter indicators with their formula, source and rhythm, shared definitions and a reading calendar.",
-  format_fr: "PDF A4 · 7 pages",
-  format_en: "A4 PDF · 7 pages",
+  promise_fr: "Un tableau de bord de PME à remplir avant de brancher quoi que ce soit : sept chiffres de départ, trois par semaine et quatre par mois. Pour chacun, la question à laquelle il répond, son calcul et l'outil où le prendre. Avec une fiche à remplir et les mots à définir par écrit.",
+  promise_en: "An SMB dashboard to fill in before connecting anything: seven starter figures, three per week and four per month. For each one, the question it answers, how it is calculated and the tool to take it from. With a sheet to fill in and the words to define in writing.",
+  format_fr: `PDF · ${pages} pages`,
+  format_en: `PDF · ${pages} pages`,
   forWho_fr: [
     "Le dirigeant de PME dont la réunion de direction tourne à l'enquête sur le bon chiffre.",
     "Le responsable administratif ou financier qui doit réconcilier la facturation, le CRM et la comptabilité.",
@@ -27,21 +29,23 @@ export const data: LeadMagnetPage = {
     "The digital lead preparing a reporting brief who wants to define what is measured before choosing the tool.",
   ],
   inside_fr: [
-    { title: "Comment utiliser ce modèle", desc: "Le déroulé, les étiquettes Source et Pratique, et ce que le modèle ne fait pas." },
-    { title: "La fiche d'un indicateur", desc: "Huit lignes : nom, décision éclairée, formule, source, rythme, responsable, seuil, limite." },
-    { title: "Les sept indicateurs de départ", desc: "Pipeline, coût d'acquisition, marge par offre, trésorerie, délai de paiement, rétention, conversion." },
-    { title: "Les définitions communes", desc: "Client, prospect qualifié, vente, période, offre : les questions à trancher par écrit, et la cartographie des sources." },
-    { title: "Rythme, responsables et premier écran", desc: "Le calendrier de lecture et le passage du papier à l'écran, en quatre étapes." },
+    { title: "Vos sept chiffres", desc: "La fiche à remplir : pour chaque chiffre, l'outil qui fait foi, qui le présente et sa dernière valeur." },
+    { title: "Ce que votre fiche vous dit", desc: "Cinq cas, du CRM à remettre en ordre à « rien à acheter pour l'instant »." },
+    { title: "Les trois chiffres de la semaine", desc: "Ventes en cours, trésorerie à venir, délai de paiement, et ce que la loi dit de ce délai." },
+    { title: "Les quatre chiffres du mois", desc: "Coût d'un nouveau client, marge par offre, clients gardés, prospects qui signent." },
+    { title: "Trois mots à définir par écrit", desc: "Prospect qualifié, période, offre : la question à trancher pour chacun." },
+    { title: "Passer du tableur à l'écran", desc: "Une source à la fois, un total de contrôle, et l'IA en dernier." },
   ],
   inside_en: [
-    { title: "How to use the template", desc: "The routine, the Source and Practice labels, and what the template does not do." },
-    { title: "The indicator sheet", desc: "Eight lines: name, decision it informs, formula, source, rhythm, owner, threshold, limit." },
-    { title: "The seven starter indicators", desc: "Pipeline, acquisition cost, margin per offer, cash forecast, payment delay, retention, conversion." },
-    { title: "Shared definitions", desc: "Customer, qualified prospect, sale, period, offer: the questions to settle in writing, and the source map." },
-    { title: "Rhythm, owners and first screen", desc: "The reading calendar and the move from paper to screen, in four steps." },
+    { title: "Your seven figures", desc: "The sheet to fill in: for each figure, the tool that is authoritative, who presents it and its latest value." },
+    { title: "What your sheet tells you", desc: "Five cases, from a CRM to put back in order to \"nothing to buy for now\"." },
+    { title: "The three weekly figures", desc: "Sales in progress, cash to come, payment delay, and what French law says about that delay." },
+    { title: "The four monthly figures", desc: "Cost of a new client, margin per offer, clients kept, prospects who sign." },
+    { title: "Three words to define in writing", desc: "Qualified prospect, period, offer: the question to settle for each." },
+    { title: "From the spreadsheet to the screen", desc: "One source at a time, a control total, and AI last." },
   ],
-  extract_fr: "<p><strong>Extrait du chapitre 3 : le délai de paiement moyen.</strong> Un indicateur sans formule écrite est un chiffre que chacun lit à sa façon.</p><ul><li><strong>Formule :</strong> moyenne des jours entre la date de facture et la date d'encaissement, sur les factures réglées.</li><li><strong>Où il vit :</strong> la facturation.</li><li><strong>Décision éclairée :</strong> faut-il relancer plus tôt, revoir les conditions ?</li></ul>",
-  extract_en: "<p><strong>Extract from chapter 3: average payment delay.</strong> An indicator without a written formula is a number each person reads in their own way.</p><ul><li><strong>Formula:</strong> average number of days between invoice date and payment date, over paid invoices.</li><li><strong>Where it lives:</strong> billing.</li><li><strong>Decision it informs:</strong> should we chase earlier, or review terms?</li></ul>",
+  extract_fr: "<p><strong>Extrait : le délai de paiement.</strong> Faut-il relancer plus tôt ?</p><ul><li><strong>Le calcul :</strong> moyenne des jours entre la facture et l'encaissement, sur les factures réglées.</li><li><strong>La source :</strong> la facturation.</li><li><strong>L'alerte :</strong> la moyenne dépasse le délai écrit dans vos contrats.</li></ul>",
+  extract_en: "<p><strong>Extract: payment delay.</strong> Should you chase earlier?</p><ul><li><strong>The calculation:</strong> average number of days between invoice and payment, over paid invoices.</li><li><strong>The source:</strong> billing.</li><li><strong>The warning sign:</strong> the average exceeds the period written in your contracts.</li></ul>",
   faq_fr: [
     { q: "Le modèle donne-t-il des valeurs de référence ?", a: "Non. Vos seuils viennent de vos propres relevés. Aucune valeur de marché n'y figure." },
     { q: "Faut-il un outil de visualisation pour l'utiliser ?", a: "Non. Un tableur partagé suffit pour remplir les sept chiffres à la main pendant quelques semaines. L'outil vient après les définitions." },
@@ -60,5 +64,5 @@ export const data: LeadMagnetPage = {
   seoDescription_fr: "Modèle de tableau de bord PME en PDF : sept indicateurs avec formule, source et fréquence, fiche à remplir, définitions communes. Gratuit.",
   seoDescription_en: "SMB dashboard template as a free PDF: seven indicators with formula, source and frequency, a sheet to fill in, shared definitions.",
   publishedAt: '2026-12-14',
-  updatedAt: '2026-12-14',
+  updatedAt: '2026-12-25',
 };
