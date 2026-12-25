@@ -85,7 +85,7 @@ jobs:
 
       # Anti-robots : champ piège `website` + horodatage sur tout formulaire, isBotSubmission() dans tout endpoint.
       - name: Gate · honeypot sur tous les formulaires
-        run: node scripts/check-honeypot.mjs
+        run: node scripts/check-honeypot.mjs --site
 
       # Livraison des ressources verrouillées (pièce jointe, 503 honnêtes, honeypot) : faux serveur Resend.
       # node:module registerHooks exige Node >= 22.15 (le build reste sur .nvmrc).

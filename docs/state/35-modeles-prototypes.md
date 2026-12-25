@@ -1,5 +1,7 @@
 # 35. Modèles de page à prototyper : inventaire exhaustif avant la refonte
 
+**Au 25/12/2026, chaque modèle de cet inventaire est en ligne** (PR #397, `29-goal-excellence-pages.md` §20). Les 46 modèles et leur version sont dans `packages/papier/pages.json` ; les notes des jurés, dans l'index des prototypes.
+
 Date : 12/12/2026. Branche `docs/strategie-goal`, worktree `goal-excellence`. Demande de Simon : « tous les modèles de chaque page (accueil, lp, hub, etc.) tout sans exceptions », avec le contenu amélioré, le nouveau design, les recommandations du Drive SEO et des dernières PR, et des modèles créés « si besoin ». Ce fichier est l'inventaire ; il ne modifie ni 29-, ni 32-, ni 33-.
 
 Mis à jour le 24/12/2026 : l'ordre et les lots des quatre modèles dérivés, le secteur partenaire, les cas clients sans résultat mesuré et l'accent bleu suivent `32-strategie.md` (sections 3.3, 3.4, 3.5, 3.7, 3.9, 3.13, 3.15 et 7) ; les formulaires, la page de remerciement, la clôture de `/tarifs/marketing-digital` et les offres de Claude suivent la PR #390 (commit `b5536192`) ; le menu, la mise en ligne du nouveau design, la notation, les modèles dérivés, `/secteurs`, le bon de commande et les déplacements suivent les décisions de Simon du 24/12/2026 (`29-` §19). Un lot L ou V nommé ici est un cahier des charges : son travail part dans le lot n° de `32-` 6.1 qui met la page en ligne. Le reste garde sa date.
@@ -168,7 +170,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - **Billets et guides** : toutes les `body_sections` d'un billet sont rendues (#383, `0d68b492`) : le prototype admet plusieurs blocs de prose avec leurs ancres.
 - **Gabarit G1 appliqué** à `seo-geo-contenu`, `agent-support-client`, `formations/claude` et `n8n` (#364, #368) : ce sont les étalons de mesure de service-pilier, service-autonome et formation.
 - **Outillage de design retiré** (#384 `5736109b`, #385 `cc95cea0`) : le générateur des pages met en ligne une maquette arrêtée, et les sections inutilisées sortent avec l'ancien design, au lot n° 19 (`29-` §19 ; 32-§6.1).
-- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 423 routes au 24/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, quatre pages de service de la PR #393, quatre billets et six actualités publiés par la routine du 15 au 24/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; deux routes changent d'état : `/ressources/comparatifs/n8n-vs-make-vs-zapier`, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:124`), et la fiche `/cas-clients/isabelle-diaz-naturopathe`, retirée et redirigée vers `/cas-clients` le 24/12 (`src/data/depublished.ts:126`). Les six pages d'outil prennent le modèle `outil-document` ; les quatre pages de service, `sous-service` ; les billets, `billet` ; les actualités, `actualite`.
+- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 423 routes au 24/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, quatre pages de service de la PR #393, quatre billets et six actualités publiés par la routine du 15 au 24/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; deux routes changent d'état : `/ressources/comparatifs/n8n-vs-make-vs-zapier`, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:122`), et la fiche `/cas-clients/isabelle-diaz-naturopathe`, retirée et redirigée vers `/cas-clients` le 24/12 (`src/data/depublished.ts:124`). Les six pages d'outil prennent le modèle `outil-document` ; les quatre pages de service, `sous-service` ; les billets, `billet` ; les actualités, `actualite`.
 
 ### 4.1 `accueil`
 
@@ -207,7 +209,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ### 4.5 `lp-orientation` (dérivé de `landing`, à dessiner après le 31/12/2026)
 
-- État : `/lp` sert la page ; la clé de registre est `/lp/hub` (`src/pages/lp/[...slug].astro:18-25` ; `curl` : `/lp` 200, `/lp/hub` 404).
+- État : `/lp` sert la page ; la clé de registre est `/lp/hub` (`src/pages/lp/[...slug].astro` au commit `bd87465b`, lignes 18 à 25 ; `curl` : `/lp` 200, `/lp/hub` 404).
 - Contenu actuel : H1 « Quel système freine votre croissance ? », une grille de situations, une barre de preuves, trois cas, clôture « on vous oriente en 45 minutes » ; quatre problèmes, quatre systèmes (description du JSON).
 - À prototyper : chaque situation mène à une LP fille ; même en-tête réduit et même pied que `landing` (Q5) ; un seul CTA ; cas avec accord seulement (Q32).
 - Étape décision, CTA `CONTACT` (32-§1.3). Ordre propre, en exception de 32-§3.9 : cinq sections, dans l'ordre servi. Lots : L7b, V9, P1.
@@ -215,7 +217,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.6 `contact`
 
 - Ordre réel gardé (32-§3.4, l.1509) : bloc #rdv (audit de 45 minutes, calendrier), puis bloc #message ; CTA de tête `AUDIT`, principal `CONTACT`.
-- Bloc #message à deux champs (e-mail professionnel, entreprise) : sur une rangée à 1440, empilés à 390 ; la case de la lettre dessous, facultative et décochée (en place, PR #390, commit `b5536192`) ; l'onglet « Écrire un message » change de libellé avec le formulaire et la validation serveur (`src/pages/api/contact.ts:74-77`) (33-§2.18, l.485 ; écart 11, 33-§5).
+- Bloc #message à deux champs (e-mail professionnel, entreprise) : sur une rangée à 1440, empilés à 390 ; la case de la lettre dessous, facultative et décochée (en place, PR #390, commit `b5536192`) ; l'onglet « Écrire un message » change de libellé avec le formulaire et la validation serveur, qui n'exige plus que l'e-mail depuis la PR #395 (`src/pages/api/contact.ts:77`) (33-§2.18, l.485 ; écart 11, 33-§5).
 - Embed du calendrier thémé si l'embed l'accepte, sinon cadre `--paper` (33-§2.18).
 - Photo et phrase d'appel déjà près du formulaire (#362).
 - Lots : L7c, V9, P1.
@@ -337,7 +339,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.21 bis `index-preuves`
 
 - Couvre `/cas-usages`, `/implantations` et `/secteurs/_index` ; clôture `AUDIT` (32-§1.2 : « solutions par problème métier », « choisir une agence locale »). Liste complète filtrable, tout le HTML servi, sans pagination (33-§2.24 ; pack:2839, G9).
-- `/secteurs`, la liste des métiers, une des cinq portes du menu (`29-` §19) : à créer au lot n° 6 ; son modèle est en cours de dessin. L'adresse redirige aujourd'hui vers `/services` (`src/data/depublished.ts:79`) ; `src/pages/secteurs/_index.astro`, non routé, pose `sector-card-grid` (carte, douleur en une phrase, « vous ne voyez pas votre secteur ? »).
+- `/secteurs`, la liste des métiers, une des cinq portes du menu (`29-` §19) : créée au lot n° 6 le 25/12/2026 (`src/pages/secteurs/index.astro`, texte dans `packages/papier/textes/index-secteurs.mjs`).
 - Les études de cas du marché de la décision du 12/12 concernent l'index des cas clients (4.21), pas ces trois index ; aucune source ne dit qu'elles y figurent aussi.
 - Lots : L7e (`/secteurs` au lot n° 6), V11, P5 (hubs).
 
@@ -421,7 +423,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ### 4.32 `ressource-galerie-lp`
 
-- Ordre de 32-§3.14 : `hero-split-media`, `direct-answer`, `site-showcase` et `editorial-prose` (`src/data/exemples-landing-pages.ts:424-449`), `lead-capture-band`, `used-service-callout`, FAQ, `cta-band` `LEAD`.
+- Ordre de 32-§3.14 : `hero-split-media`, `direct-answer`, `site-showcase` et `editorial-prose` (`src/data/exemples-landing-pages.ts` au commit `bd87465b`, lignes 424 à 449), `lead-capture-band`, `used-service-callout`, FAQ, `cta-band` `LEAD`.
 - Requête « exemples landing pages », lead magnet `grille-audit-site-internet` (32-§1.3).
 - Lots : L7e, V11, P3.
 
@@ -496,7 +498,7 @@ Briefs de lot à confier à un designer, dans l'ordre de valeur ; les quatre pr
 | Sujet | Fait | Décision attendue |
 | --- | --- | --- |
 | `/demonstrations/avant-apres` et `/demonstrations/integration-claude` | 301 en vigueur (`src/data/depublished.ts:57` ; `astro.config.mjs:299`) ; maquettes de la vague 2 en cours | republier (lever la 301, 32-§1.3 les tient hors funnel) ou abandonner les maquettes |
-| `/secteurs` | redirige vers `/services` (`src/data/depublished.ts:79`) ; `src/pages/secteurs/_index.astro` existe | aucune : la page est à créer, décision du 24/12/2026 (`29-` §19 ; L7e, lot n° 6) |
+| `/secteurs` | créée le 25/12/2026 (PR #395) | `src/pages/secteurs/index.astro` ; décision du 24/12/2026 (`29-` §19 ; L7e, lot n° 6) |
 | `/demonstrations`, `/equipe`, `/ressources/diagnostics` | fichiers `_index.astro` non routés, hubs minces | confirmer `hors-refonte` |
 | `/sources-methodologie` | 32-§3.15 la dit légale, le brief la groupe avec l'agence | conflit tranché ici en `agence-fond` sans clôture `AUDIT` : à confirmer |
 | `/conformite-ia` | 32-§3.3 lui donne son ordre propre | aucune : modèle dérivé de l'audit, à dessiner après le 31/12/2026 (`29-` §19 ; 33-§2.19) |
