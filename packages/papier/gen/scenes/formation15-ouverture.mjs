@@ -82,6 +82,7 @@ export const cssOuverture = `${pas}
 @supports (animation-timeline:view()){@media (max-height:1600px){.entete.sur-clair .btn-petit{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--btn) calc(var(--ba5,0)*100%),var(--encre)),inset 0 0 0 60px color-mix(in srgb,var(--btn) calc(var(--ba5,0)*100%),transparent)}}}
 .ve-devant{position:absolute;inset:0;pointer-events:none;z-index:3}
 .ve-parapet{position:relative;z-index:4;background:var(--c1);color:var(--sur-champ);--anneau:var(--sur-champ);padding:calc(58*var(--u,1px)) var(--marge) clamp(74px,11vh,112px);--om:var(--sol)}
+/* la perforation de la section suivante prolonge le mur, pas une feuille */.ve-suite+.mo-ic+.s>.ps{--av:var(--c1)!important}
 .ve-parapet::before{content:"";position:absolute;inset:0 0 auto;height:9px;background:var(--b52)}
 .ve-parapet::after{content:"";position:absolute;inset:9px 0 0;z-index:-1;background:linear-gradient(var(--sol),var(--sol)) 19% 0/3px 100% no-repeat,linear-gradient(var(--sol),var(--sol)) 81% 0/3px 100% no-repeat}
 .ve-chat{left:auto;right:calc(var(--x0,0px) + 34*var(--u,1px));top:auto;bottom:calc(100% - 25px*1.35);width:108px;height:121.500px}

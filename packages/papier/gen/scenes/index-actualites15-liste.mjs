@@ -4,18 +4,18 @@ const CADRES = { 'claude-opus-aiguillage': [396, 300, 330, 297], 'chatgpt-skydiv
 export const photo = (slug, nom, c = CADRES[slug] || [448, 60, 560, 504]) => ({ src: affiche15(slug, nom).src.replace("width='1456' height='624' viewBox='0 0 1456 624'", `width='${c[2]}' height='${c[3]}' viewBox='${c.join(' ')}'`), l: c[2], h: c[3] });
 
 const nu = (t) => t.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');
-export function listeActu({ T, reponse, E, F, B }) {
+export function listeActu({ T, reponse, E, F, B, ouvrir }) {
   const et = T.etiquettes, cles = [...new Set(E.map((e) => e.mois))], C = F.C, nb = E.length, un = (e) => B[e.slug];
   const mois = (cle) => { const [a, m] = cle.split('-').map(Number), n = new Date(a, m, 0).getDate(), d0 = (new Date(a, m - 1, 1).getDay() + 6) % 7, pos = (j) => [((d0 + j - 1) % 7) * 13, Math.floor((d0 + j - 1) / 7) * 11];
     return `<svg class="jf-cal" viewBox="0 0 89 64" aria-hidden="true" focusable="false"><path class="jf-c0" d="${rep(n, (i) => { const [x, y] = pos(i + 1); return `M${x} ${y}h11v9h-11Z`; })}"/>${E.map((e, k) => { if (e.mois !== cle) return ''; const [x, y] = pos(place(un(e)).ec); return `<path class="jf-c1" data-k="${k}" d="M${x} ${y}h11v9h-11Z"/>`; }).join('')}</svg>`; };
-  const journal = (c, j) => { if (c.absent) return ''; const e = c.qui[0], p = photo(e.affiche, e.nom), l = nu(c.t).length; return `<label class="jf-j" style="--f:${l < 9 ? 29 : l < 14 ? 24 : 18}px">${F.radio(0, j)}<span class="jf-f"><b class="jf-n">${c.t}</b><img src="${p.src}" alt="" width="${p.l}" height="${p.h}" decoding="async"></span></label>`; };
+  const journal = (c, j) => { if (c.absent) return ''; const e = c.qui.find((x) => x.affiche), p = e && photo(e.affiche, e.nom), l = nu(c.t).length; return `<label class="jf-j" style="--f:${l < 9 ? 29 : l < 14 ? 24 : 18}px">${F.radio(0, j)}<span class="jf-f"><b class="jf-n">${c.t}</b>${p ? `<img src="${p.src}" alt="" width="${p.l}" height="${p.h}" decoding="async">` : ''}</span></label>`; };
   const feuille = (c, j) => (c.absent ? '' : `<label class="jf-u">${F.radio(1, j)}<span class="jf-f"><b class="jf-n">${c.t}</b>${mois(cles[j])}</span></label>`);
   const groupes = (l) => T.mois.map((t, i) => ({ cle: cles[i], titre: t, entrees: l.filter((e) => e.mois === cles[i]) }));
   const date = (cl, mot, t, iso) => { if (!t) return ''; const [j, h] = t.split(', '); return `<time class="${cl}"${iso ? ` datetime="${iso}"` : ''}>${mot} <b>${j}</b>${h ? `<span class="jf-hr">, ${h}</span>` : ''}</time>`; };
-  const cote = (e) => [`<span class="jf-d">${date('jf-an', et.annonce, e.l.annonce, un(e).annonce)}${date('jf-ec', et.ecrit, e.l.ecrit, un(e).ecrit)}${date('jf-rv', et.revu, e.l.revu)}</span>`];
-  let h = F.liste({ groupes, id: 'jg-liste', etageres: 20, titres: 'courts', theme: () => '', sujet: (e) => `<span class="jf-si">${et.si}</span> ${e.l.si}`, cote });
+  const cote = (e) => [`<span class="jf-d">${date('jf-an', et.annonce, e.dates.annonce, e.annonce)}${date('jf-ec', et.ecrit, e.dates.ecrit, e.ecrit)}${date('jf-rv', et.revu, e.dates.revu)}</span>`];
+  let h = F.liste({ groupes, id: 'jg-liste', etageres: 20, ouvertes: ouvrir(groupes(E)), titres: 'courts', theme: () => '', sujet: (e) => (e.si ? `<span class="jf-si">${et.si}</span> ${e.si}` : ''), cote, textes: { rienChoix: T.filtre.vide } });
   const pose = (a, b) => { const n = h.replace(a, b); if (n === h) throw new Error('liste15 a changé, motif introuvable : ' + a); h = n; };
-  pose(/(<li class="li-l lq-l"[^>]*data-s="cepd-interet-balance")/, '$1 data-q="dossier RGPD"');
+  h = h.replace(/(<li class="li-l lq-l"[^>]*data-s="cepd-interet-balance")/, '$1 data-q="dossier RGPD"');
   h = h.replace(/(<a class="li-t lq-t"[^>]*>)([\s\S]*?)(<\/a>)/g, (_, a, t, z) => a + deux(t) + z);
   let champ = ''; pose(/<div class="lq-ch" role="search">[\s\S]*?<\/div>/, (x) => { champ = x; return ''; });
   const comptoir = `${F.formulaire}<div class="jf-c fi-choix sombre" id="jg-choix"><div class="jf-h">${F.tous(0, T.filtre.invitation.replace(/^(.*\?) /, '<span class="jf-q1">$1</span> '))}${champ}</div><div class="jf-js" role="group" aria-label="${T.filtre.criteres[0].nom}">${C[0].choix.map(journal).join('')}</div><div class="jf-us"><div class="jf-ut">${F.tous(1)}</div><div class="jf-ul" role="group" aria-label="${T.filtre.criteres[1].nom}">${C[1].choix.map(feuille).join('')}</div></div></div>`;

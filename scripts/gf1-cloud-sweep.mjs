@@ -151,7 +151,8 @@ for (const pathname of pages) {
       const inView = (el) => { const r = el.getBoundingClientRect(); return r.width > 0 && r.height > 0 && r.top < innerHeight && r.bottom > 0; };
       // Première section de <main> (le header et le lien d'évitement précèdent <main>).
       const main = document.querySelector('main');
-      const section = (main && main.firstElementChild) || main || document.body.firstElementChild;
+      // Une réserve de dessins (<svg> de symboles, sans taille) peut la précéder : ce n'est pas une section.
+      const section = (main && [...main.children].find((e) => !(e instanceof SVGElement))) || main || document.body.firstElementChild;
       const secRect = section ? section.getBoundingClientRect() : { height: 0 };
       // Heading principal : 1er h1 de <main>, sinon h1/h2 ou classe headline connue.
       const scope = main || document;

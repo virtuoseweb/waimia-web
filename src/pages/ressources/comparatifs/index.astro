@@ -1,37 +1,12 @@
 ---
-// Page · /ressources/comparatifs · vue filtrée du hub Ressources (2026-10-11).
+// Route · /ressources/comparatifs · un verdict par comparatif, à trier selon ce qui compte.
+// Texte : packages/papier/textes/index-comparatifs.mjs. Dessin : packages/papier/gen/index-comparatifs-v4.mjs.
 export const prerender = true;
 
-// Même composant que /ressources (ResourcesHub), HTML filtré côté serveur sur le type
-// « comparatifs » : URL de la pastille de filtre, canonical auto-référent, title/description
-// propres ; la tête (H1, chapô) est celle de /ressources (décision Simon du 15/10/2026).
-// Indexation CALCULÉE (src/lib/seo/hub-index.ts) : indexée dès 3 items indexables.
-import Base from '../../../layouts/Base.astro';
-import ResourcesHub from '../../../components/ui/organisms/ResourcesHub.astro';
-import { SITE } from '../../../site.config';
-import { buildCollectionPage } from '../../../lib/seo/schema-builder';
-import { getResourceItems } from '../../../lib/resources-hub';
-import { hubNoindex } from '../../../lib/seo/hub-index';
-import { RESOURCE_VIEWS } from '../../../data/ressources-hub-sections';
-import { langFromPath } from '../../../lib/i18n';
+import Papier from '../../../layouts/Papier.astro';
+import { pageUnique } from '../../../lib/papier';
+import { pageListe } from '../../../lib/papier-listes';
 
-const lang = langFromPath(Astro.url.pathname);
-const isFr = lang === 'fr';
-const v = RESOURCE_VIEWS.comparatifs;
-const items = await getResourceItems();
-const shown = items.filter((i) => i.kind === 'comparatifs');
-
-const collectionLd = buildCollectionPage(
-  isFr ? v.collection_name_fr : v.collection_name_en,
-  isFr ? v.collection_desc_fr : v.collection_desc_en,
-  shown.map((i) => `${SITE.url}${i.href}`),
-);
+const { title, description, noindex, jsonLd, page } = pageListe(await pageUnique('index-comparatifs'));
 ---
-<Base
-  title={isFr ? v.title_fr : v.title_en}
-  description={isFr ? v.description_fr : v.description_en}
-  jsonLd={collectionLd}
-  noindex={hubNoindex(shown.length)}
->
-  <ResourcesHub items={items} activeKind="comparatifs" />
-</Base>
+<Papier title={title} description={description} noindex={noindex} jsonLd={jsonLd} page={page} />

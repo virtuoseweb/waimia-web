@@ -12,7 +12,8 @@
  * Et dans l'autre sens :
  *   7. toute page indexable est dans le sitemap (sinon Google la découvre sans priorité) ;
  *   8. aucune page n'est à la fois Disallow et noindex (le noindex ne serait jamais lu) ;
- *   9. robots.txt déclare le sitemap, qui existe, et l'index liste les fichiers présents.
+ *   9. robots.txt déclare le sitemap, qui existe, et l'index liste les fichiers présents ;
+ *  10. /plan-du-site lie toutes les pages du sitemap, elles seules, et en annonce le bon nombre.
  *
  * Usage : node scripts/check-sitemap.mjs [--report]
  * Exit  : 0 propre · 1 erreur(s) · 2 dist/client absent.
@@ -26,7 +27,9 @@ import {
   readSitemap,
   readRobots,
   isDisallowed,
+  normalizePath,
   readVercelRedirects,
+  textOf,
   DIST,
   SITE_ORIGIN,
 } from './lib/dist-scan.mjs';
@@ -118,6 +121,18 @@ else {
     const file = m[1].replace(SITE_ORIGIN + '/', '');
     if (!existsSync(join(DIST, file))) err('sitemap', `sitemap-index.xml liste ${file}, absent du build`);
   }
+}
+
+// 10. Le plan du site suit le sitemap. Un contenu y entre seul ; une page unique s'ajoute à la main dans
+//     packages/papier/textes/plan-du-site.mjs : c'est elle qu'on oublie.
+const plan = /<main\b[\s\S]*<\/main>/.exec(byPath.get('/plan-du-site')?.html ?? '')?.[0];
+if (!plan) err('plan du site', '/plan-du-site absente du build');
+else {
+  const liees = new Set([...plan.matchAll(/<a\b[^>]*\shref="(\/(?!\/)[^"]*)"/g)].map((m) => normalizePath(m[1])));
+  for (const p of seen) if (!liees.has(p)) err('plan du site', `${p} est au sitemap mais absente de /plan-du-site`);
+  for (const p of liees) if (!seen.has(p)) err('plan du site', `/plan-du-site lie ${p}, absente du sitemap (noindex, redirigée ou supprimée)`);
+  const annonce = Number(/(\d+) pages/.exec(textOf(plan))?.[1]);
+  if (annonce !== liees.size) err('plan du site', `/plan-du-site annonce ${annonce} pages et en lie ${liees.size}`);
 }
 if (!redirects) warn('config', '.vercel/output/config.json absent : contrôle des redirections sauté');
 

@@ -12,7 +12,7 @@ const mesure = (g) => { const { W, H, L, ep, x, y, e, t } = g, yb = y + ep * .5;
 ${figure({ qui: 'simon', x: x + 62 * e, y: yb + 136 * e, e, s: -1, air: 'lit', b: [-4, -140], p: 5, pa: [26, 0], pr: [-22, 0], ma: [59, -146], mr: [40, -150], ga1: 'poing', gr1: 'poing' })}
 <g transform="translate(${x} ${y})">${metre(L, H, ep, t)}</g>${P('w1', `M-40 ${n(yb)}H${W + 40}v${n(13 * e)}H-40Z`)}${P('w3', `M-40 ${n(yb + 10 * e)}H${W + 40}v${n(4 * e)}H-40Z`)}<path class="fd-sous" d="M-40 ${n(yb + 14 * e)}H${W + 40}V${H + 4}H-40Z"/></svg>`; };
 export const suite = () => `<div class="fd-apres"><p class="fd-def">${insec(S.texte[0])}</p>${duel}
-<div class="fd-ex" id="fd-amploi"><img class="fd-exi" src="${IMG.amploi[0]}" alt="${IMG.amploi[1]}" width="1440" height="900" loading="lazy"><div class="fd-ext"><h3>${soude(insec(E.h3), 'l’agent publie', 'l’équipe choisit')}</h3><p>${E.p}</p></div>
+<div class="fd-ex" id="fd-amploi"><img class="fd-exi" src="${IMG.amploi[0]}" alt="${IMG.amploi[1]}" width="1440" height="900" sizes="(max-width: 900px) 91vw, (max-width: 1440px) 46vw, 663px" loading="lazy"><div class="fd-ext"><h3>${soude(insec(E.h3), 'l’agent publie', 'l’équipe choisit')}</h3><p>${E.p}</p></div>
 <div class="fd-exm">${mesure({ k: 'd', W: 1312, H: 262, L: 92, ep: 30, x: 1150, y: 212, e: 1.06, t: 20 })}${mesure({ k: 'm', W: 350, H: 206, L: 21.5, ep: 17, x: 276, y: 168, e: .74, t: 12.5 })}</div></div>
 <p class="fd-sui">${S.suite}</p></div>`;
 export const cssSuite = `

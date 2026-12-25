@@ -11,7 +11,8 @@ import { upsertSubscriber } from "../../lib/mailerlite";
 import { sendLettreAlert } from "../../lib/lettre-alert";
 import { maskEmail } from "../../lib/mask-email";
 import { answerForm } from "../../lib/native-form";
-import WelcomeNewsletter from "../../lib/emails/WelcomeNewsletter";
+import WelcomeNewsletter, { welcomeSubject } from "../../lib/emails/WelcomeNewsletter";
+import { PRENOM } from "../../lib/emails/_layout";
 import { z } from "zod";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, refererPath } from "../../lib/lead-source";
 import { hasTiming, isBotSubmission } from "../../lib/honeypot";
@@ -34,7 +35,7 @@ const MSGS = {
   fr: {
     missing_email: "Email manquant ou invalide.",
     missing_fields: "Champs requis manquants.",
-    invalid_email: "Email invalide.",
+    invalid_email: "Cette adresse e-mail n'est pas valide : vérifiez les accents et les espaces.",
     invalid_first_name: "Prénom invalide.",
     invalid_request: "Requête invalide.",
     send_failed: "Erreur lors de l'envoi. Veuillez réessayer.",
@@ -75,12 +76,10 @@ const CORS_HEADERS = {
   "Access-Control-Allow-Headers": "Content-Type",
 } as const;
 
-/** Repris dans l'e-mail de bienvenue. Ni adresse (e-mail, lien, domaine nu), ni chevron, ni saut de ligne. */
-const FIRST_NAME = /^(?!.*(?:@|:\/\/|[\p{L}\p{N}-]\.\p{L}{2}))[^<>\p{Cc}\p{Zl}\p{Zp}]*$/u;
 
 const NewsletterSchema = z.object({
   email: z.string().email(),
-  firstName: z.string().trim().max(80).regex(FIRST_NAME).optional(),
+  firstName: z.string().trim().max(80).regex(PRENOM).optional(),
   lang: z.enum(["fr", "en"]).optional().default("fr"),
   /** Provenance tenue en mémoire par le navigateur (src/lib/lead-source.ts). */
   source: LeadSourceSchema,
@@ -168,7 +167,7 @@ const handle = async (request: Request): Promise<Response> => {
     try {
       await sendEmail({
         to: email,
-        subject: "Bienvenue · Waimia",
+        subject: welcomeSubject(),
         html: WelcomeNewsletter({ firstName }),
         tags: [{ name: "event", value: "newsletter_signup" }, leadCanalTag(source)],
       });

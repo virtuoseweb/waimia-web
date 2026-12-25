@@ -1,7 +1,7 @@
-"""Polices statiques du rapport PDF (src/lib/pdf/fonts/*.ttf), à partir des WOFF2 du site.
+"""Polices statiques de l'image de partage (src/lib/pdf/fonts/*.ttf, lues par src/lib/og-image.ts), à partir
+des WOFF2 du site. Les rapports PDF n'en ont plus besoin : leur police est dans packages/papier/pdf/polices/.
 
-Pourquoi : pdf-lib n'embarque que l'instance par défaut d'une police variable (Inter Tight et
-JetBrains Mono le sont, axe wght) et attend des TTF. On fige donc les graisses utiles en TTF.
+Pourquoi : fontkit attend des TTF, et Inter Tight est variable (axe wght). On fige donc la graisse utile en TTF.
 Hors ligne, une seule fois ; les TTF produits sont commités, puis
 `node scripts/gen-pdf-assets.mjs` les encode dans src/lib/pdf/assets.generated.ts.
 
@@ -21,11 +21,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 JOBS = [
     ("instrument-serif-regular.woff2", None, "InstrumentSerif-Regular.ttf"),
     ("instrument-serif-italic.woff2", None, "InstrumentSerif-Italic.ttf"),
-    ("inter-tight-regular.woff2", 400, "InterTight-Regular.ttf"),
     ("inter-tight-regular.woff2", 500, "InterTight-Medium.ttf"),
-    ("inter-tight-regular.woff2", 600, "InterTight-SemiBold.ttf"),
-    ("jetbrains-mono-regular.woff2", 400, "JetBrainsMono-Regular.ttf"),
-    ("jetbrains-mono-regular.woff2", 600, "JetBrainsMono-SemiBold.ttf"),
 ]
 
 for src, wght, out in JOBS:

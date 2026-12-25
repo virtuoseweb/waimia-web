@@ -1,61 +1,30 @@
 ---
+// Route · /demonstrations/<slug> · une page par démonstration, dans le nouveau design.
+// Le contenu reste dans src/content/demonstrations. @waimia/papier en tire la page.
 export const prerender = true;
 
-// Page SSG · /demonstrations/[slug] · rendu 100 % composable (registry) ·
-// mirror de ressources/diagnostics/[...slug].astro. MDX sans `sections:` = erreur de build (anti-orphelin).
-// Profondeur 2 niveaux (demonstrations/) → imports en `../../`.
-
+import type { CollectionEntry } from 'astro:content';
 import { getLiveCollection } from '../../lib/live-collection';
-import Base from '../../layouts/Base.astro';
-import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
-import MastheadBar from '../../components/sections/MastheadBar.astro';
-import { buildArticle } from '../../lib/seo/schema-builder';
-import { SITE } from '../../site.config';
+import Papier from '../../layouts/Papier.astro';
+import { articleDe, pagePapier } from '../../lib/papier';
 import { DEPUBLISHED_DEMONSTRATION_IDS } from '../../data/depublished';
+import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
   const entries = await getLiveCollection('demonstrations');
-  // Pivot IA 2026-10 · démonstrations dépubliées (301 dans astro.config.mjs), contenu conservé.
-  return entries.filter((entry) => !DEPUBLISHED_DEMONSTRATION_IDS.has(entry.id)).map((entry) => ({
-    params: { slug: entry.id },
-    props: { entry },
-  }));
+  return entries.filter((entry) => !DEPUBLISHED_DEMONSTRATION_IDS.has(entry.id)).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 }
 
-const { entry } = Astro.props;
-const data = entry.data;
-
-const lang = Astro.url.pathname.startsWith('/en/') ? 'en' : 'fr';
-const title = lang === 'en' ? data.title_en : data.title_fr;
-const description = lang === 'en' ? data.description_en : data.description_fr;
-
-if (!Array.isArray(data.sections) || data.sections.length === 0) {
-  throw new Error(`demonstrations/${entry.id} : frontmatter \`sections:\` requis (page composable, anti-orphelin)`);
-}
-
-// JSON-LD métier · Article (GEO/AIO) + FAQPage depuis faq_fr/faq_en. BreadcrumbList émis par <MastheadBar>.
-const canonicalUrl = `${SITE.url}/demonstrations/${entry.id}`;
-const articleLd = buildArticle({
-  headline: title,
-  description,
-  datePublished: new Date(data.publishedAt).toISOString().slice(0, 10),
-  dateModified: data.updatedAt ? new Date(data.updatedAt).toISOString().slice(0, 10) : undefined,
-  mainEntityOfPage: canonicalUrl,
-});
-// FAQPage JSON-LD émis une seule fois par la section catalogue `faq-accordion`
-// (source canonique, cf docs/audits #56). La page ne le duplique plus ici.
-const pageLd = [articleLd];
+type Props = { entry: CollectionEntry<'demonstrations'> };
+const { entry } = Astro.props as Props;
+const d = entry.data;
+const url = `${SITE.url}/demonstrations/${entry.id}`;
+const { page, jsonLd } = await pagePapier('demonstrations', entry.id);
 ---
-
-<Base title={title} description={description} jsonLd={pageLd} noindex={data.seo?.noindex}>
-  <MastheadBar
-    lang={lang}
-    items={[
-      { label: lang === 'fr' ? 'Accueil' : 'Home', href: lang === 'fr' ? '/' : '/en' },
-      // Le hub /demonstrations est redirigé en 301 vers /services : le fil d'Ariane remonte là.
-      { label: 'Services', href: lang === 'fr' ? '/services' : '/en/services' },
-      { label: title.split(' · ')[0] },
-    ]}
-  />
-  <SectionsRenderer sections={data.sections!} lang={lang} />
-</Base>
+<Papier
+  title={d.title_fr}
+  description={d.description_fr}
+  jsonLd={[articleDe(d, url), ...jsonLd]}
+  noindex={d.seo?.noindex}
+  page={page}
+/>

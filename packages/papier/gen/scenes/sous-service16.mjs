@@ -25,6 +25,8 @@ export const propres = {
   ...ailleurs,
 };
 export const place = vignettes;
+// les vues du tamis racontent le tri du courrier ; sur le site, un autre service prend l'objet ou l'affiche que nomment ses mots, comme ses voisins
+export const placeSite = null;
 const range = (S, de, repere) => { const x = S[de]; if (x === undefined) return; delete S[de]; const k = Object.keys(S).find((q) => S[q].includes(repere)); if (!k) throw new Error('repère absent : ' + repere); S[k] = S[k].replace(repere, () => x); };
 const partout = (S, repere, f) => { for (const k of Object.keys(S)) if (S[k].includes(repere)) S[k] = S[k].replaceAll(repere, () => f()); };
 export const finir = (S, { M, mod }) => { const L = mod.sections, de = (id) => L.find((s) => s.id === id), nom = /--fond:/.test(S.heros) ? (mod.page.theme || 'agents') : 'agents';

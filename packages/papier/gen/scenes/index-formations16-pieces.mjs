@@ -28,8 +28,9 @@ export const PIECES = {
   'agents-ia': [`${anse('M70 -98C134 -112 132 -24 62 -34')}<path class="zq-1" d="M-62 -40L-124 -112L-106 -124L-56 -84Z"/>${pot([[54, 0], [80, -22], [90, -56], [84, -88], [62, -110], [44, -118]], { ry: 0, bandes: [[.46, .6]] })}${couvercle(50, -114, 20)}`, `<g transform="translate(-46 0)">${anse('M50 -72C88 -76 86 -22 44 -26', 13)}<g transform="scale(.74)">${pot(TASSE, { bandes: [[.46, .62]] })}</g></g><g transform="translate(50 4)">${anse('M50 -72C88 -76 86 -22 44 -26', 13)}<g transform="scale(.74)">${pot(TASSE, { bandes: [[.46, .62]] })}</g></g>`],
   'claude-code': [facettes(172), `<g transform="translate(-52 0)">${facettes(196, .72)}</g><g transform="translate(56 0)">${facettes(118, .68)}</g>`],
 };
-export const CLES16 = Object.keys(PIECES);
-export const piece16 = (slug, i = 0, c = '') => `<svg class="zq zqk${CLES16.indexOf(slug)}${c ? ` ${c}` : ''}" viewBox="-130 -206 260 214" aria-hidden="true" focusable="false">${PIECES[slug][i]}</svg>`;
+// une formation neuve emprunte une pièce du four, toujours la même, en attendant la sienne
+const CLES = Object.keys(PIECES), piece = (slug) => (slug in PIECES ? CLES.indexOf(slug) : [...slug].reduce((n, x) => n + x.codePointAt(0), 0) % CLES.length);
+export const piece16 = (slug, i = 0, c = '') => `<svg class="zq zqk${piece(slug)}${c ? ` ${c}` : ''}" viewBox="-130 -206 260 214" aria-hidden="true" focusable="false">${PIECES[CLES[piece(slug)]][i]}</svg>`;
 export const cssPieces16 = `
 .zq{display:block;overflow:visible}.zq-1{fill:var(--q1)}.zq-2{fill:var(--q2,var(--q1))}.zq-3{fill:var(--q3)}.zq-4{fill:var(--q4,var(--b45))}.zq-o{fill:var(--nuit);opacity:.13}.zq-a{fill:none;stroke:var(--qa,var(--q1))}.zq-l{fill:none;stroke:var(--q1);stroke-width:5}.zq-or{fill:none;stroke:var(--lum);stroke-width:7;stroke-linejoin:round;stroke-linecap:round}
 .zqk0{--q1:var(--papier);--q3:var(--b45);--q4:var(--b64)}.zqk1{--q1:var(--b52);--q3:var(--papier);--q4:var(--champ)}.zqk2{--q1:var(--b45);--q2:var(--champ);--q3:var(--papier)}.zqk3{--q1:var(--papier);--q3:var(--b52);--q4:var(--b64)}.zqk4{--q1:var(--papier);--q2:var(--b52);--q4:var(--champ);--qa:var(--b52)}

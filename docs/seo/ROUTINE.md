@@ -335,7 +335,7 @@ Un moteur IA cite un passage qui se comprend seul, qui nomme ce dont il parle et
 ### 5.6 Règles du repo
 
 - Le contenu vit en JSON sous `src/content/` (aucun fichier `.mdx`). Regarde une page voisine de la même collection avant d'écrire.
-- Les pages se composent avec les sections du catalogue (`src/sections/<type>/`). Aucun markup neuf dans une page ou un gabarit, aucun nouveau token ni nouvelle variable du design system. Si une section manque vraiment, ne la crée pas dans cette routine : prends la section existante la plus proche et note « manque au catalogue » dans le journal.
+- Le JSON d'une page se compose avec les types de sections existants (schémas dans `packages/ds-kernel/src/sections/<type>/schema.ts`) ; `packages/papier` les dessine. Aucun markup neuf dans une page, aucune couleur ni mise en page écrite dans le contenu. Si un type manque vraiment, ne le crée pas dans cette routine : prends le plus proche et note « manque au catalogue » dans le journal.
 - Maillage interne : déclare ou mets à jour la page dans `src/lib/internal-mesh.ts`. Pas de liste de liens écrite à la main.
 - Silo : tout article, guide ou comparatif porte un `category` obligatoire, clé de `SILOS` (`src/data/taxonomies.ts` : automatisation, agents, claude, applications, commercial, acquisition, donnees, conseil, conformite, formation, studio). C'est le premier thème de la page au registre du maillage : choisis d'abord le silo dont la page relève vraiment, puis place-la en tête de ce thème dans `internal-mesh.ts`. Le silo pilote le libellé du kicker, la question du bandeau d'appel à l'action, l'illustration par défaut et les filtres des hubs. `node scripts/check-silos.mjs` refuse un contenu sans silo, un silo inconnu ou un silo qui contredit le maillage. Ne crée pas de silo dans la routine : prends le silo le plus proche, ou abandonne l'entrée si le sujet n'entre vraiment dans aucun.
 - Appel à l'action : le bouton de prise de rendez-vous pointe vers `/contact?offer=audit-ia-pme&intent=audit`. Les liens « En savoir plus sur l'audit » pointent vers `/audit-ia-pme`.
@@ -389,7 +389,7 @@ node scripts/check-ai-tells.mjs             # voix humaine : aucune nouvelle tra
 node scripts/check-internal-links.mjs
 node scripts/check-content-refs.mjs
 node scripts/check-section-modules.mjs
-node packages/papier/essai.mjs blog/<slug>  # chaque page créée ou révisée : elle se monte aussi dans le nouveau design (voir ci-dessous)
+node packages/papier/essai.mjs blog/<slug>  # chaque page créée ou révisée : elle se monte dans le design du site (voir ci-dessous)
 node scripts/seo-routine/check-config.mjs   # si keywords.json, feeds.json ou competitors.json a changé
 node scripts/seo-routine/check-calendar.mjs # toujours : le calendrier change chaque semaine. Lis aussi ses avertissements.
 
@@ -401,7 +401,9 @@ La CI lance aussi un build complet (job « build ») et les tests Playwright (jo
 
 Preuve visuelle (GF-1) pour toute page créée ou dont la structure a changé : sers le build (`node scripts/serve-dist.mjs --port 4330 --root dist/client`), puis capture Playwright à 1440 px et 390 px ; vérifie que le H1 est visible, qu'il n'y a ni débordement horizontal ni erreur console.
 
-**Nouveau design.** Le site y passe par petits lots : une page publiée entre-temps doit pouvoir y passer telle quelle. `node packages/papier/essai.mjs <collection>/<slug>` (`blog`, `guides`, `comparatifs`, `services`…) monte la page sans construire le site et signale une phrase perdue, une image absente, une ancre morte ou un titre abîmé. Il demande Node 22.15 ou plus récent, et répond par le code 2 si la version est trop ancienne. Un défaut du contenu se corrige avant le push. Un défaut du modèle ne retient pas la livraison : recopie sa ligne dans le compte rendu.
+**Design des pages.** Depuis le 25 décembre 2026, tout le site est dessiné par `packages/papier` : tu écris le JSON, la page, sa carte dans les listes et ses pages voisines se montent seules. `node packages/papier/essai.mjs <collection>/<slug>` (`blog`, `guides`, `comparatifs`, `services`…) monte la page sans construire le site et signale une phrase perdue, une image absente, une ancre morte ou un titre abîmé. Il demande Node 22.15 ou plus récent, et répond par le code 2 si la version est trop ancienne. Un défaut du contenu se corrige avant le push. Un défaut du modèle ne retient pas la livraison : recopie sa ligne dans le compte rendu.
+
+**Pages qui n'existent qu'une fois** (accueil, `/tarifs`, `/audit-ia-pme`, `/contact`, `/services`, `/formations`, `/implantations`, `/agence`, `/technologies`, les listes de contenus…) : leur texte, leur titre et leur description sont dans `packages/papier/textes/<nom>.mjs`, pas dans `src/content/`. `src/data/pages/tarifs.json`, `src/content/audits/audit-ia-pme.json` et `src/content/formations/index.json` ne les alimentent plus. Un service, une ville, une formation ou un article de plus entre seul dans sa liste ; une page unique de plus s'ajoute dans `packages/papier/textes/plan-du-site.mjs` (`check-sitemap.mjs` le réclame).
 
 ## 8. Livrer : déploiement direct sur `main`
 
@@ -634,7 +636,7 @@ Depuis le 24 octobre 2026, un billet qui répond à un événement précis est u
 
 ## 15. Umami : audience lue dans le tableau de bord
 
-Umami Cloud (offre gratuite, sans cookie) mesure l'audience de waimia.com depuis le 10 novembre 2026 : visiteurs, pages, référents, et les événements posés par `src/layouts/Base.astro` (`cta_audit`, `cta_ressource`, `contact_submitted`, `lecture_25` à `lecture_90`). L'offre gratuite n'a pas d'API. Décision de Simon du 6 décembre 2026 : garder Umami Cloud tel quel et lire son tableau de bord une fois par semaine, dans son Chrome où il est connecté, plutôt qu'auto-héberger Umami. Le passage à une instance auto-hébergée (Vercel et Neon, avec API) reste possible le jour où il faudra suivre plusieurs sites ou garder plus de 6 mois d'historique.
+Umami Cloud (offre gratuite, sans cookie) mesure l'audience de waimia.com depuis le 10 novembre 2026 : visiteurs, pages, référents, et les événements posés par `src/components/seo/Provenance.astro` et `src/scripts/papier-formulaires.ts` (`cta_audit`, `cta_ressource`, `contact_submitted`, `lecture_25` à `lecture_90`). L'offre gratuite n'a pas d'API. Décision de Simon du 6 décembre 2026 : garder Umami Cloud tel quel et lire son tableau de bord une fois par semaine, dans son Chrome où il est connecté, plutôt qu'auto-héberger Umami. Le passage à une instance auto-hébergée (Vercel et Neon, avec API) reste possible le jour où il faudra suivre plusieurs sites ou garder plus de 6 mois d'historique.
 
 **Qui fait quoi.**
 

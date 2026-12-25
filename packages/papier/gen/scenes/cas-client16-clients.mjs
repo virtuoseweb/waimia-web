@@ -11,5 +11,8 @@ export const CLIENTS = {
   balzeo: { adr: 'balzeo.com', url: 'https://balzeo.com', mur: { img: B('balzeo-page'), w: 1200, h: 10122 }, tel: { img: B('balzeo'), w: 640, h: 1690 }, page: { img: B('balzeo-page'), w: 1200, h: 10122 }, pageTel: { img: B('balzeo'), w: 640, h: 1690 } },
   createca: { adr: 'createca.vercel.app', url: 'https://createca.vercel.app/', mur: { img: B('createca'), w: 1440, h: 900 }, page: { img: B('createca'), w: 1440, h: 900 } },
 };
-const lu = (M) => { const t = JSON.stringify(M?.sections || ''), img = (/"img":"(\/images\/cases\/[^"]+)"/.exec(t) || [])[1], url = (/\[(?:Visiter|Ouvrir)[^\]]*\]\((https?:[^)]+)\)/.exec(t) || [])[1], c = img && { img, w: 1440, h: 900 }; return { ...(c ? { mur: c, page: c } : {}), ...(url ? { url, adr: url.replace(/^https?:\/\/(?:www\.)?|\/$/g, '') } : {}) }; };
-export const clientDe = (page, M) => CLIENTS[page?.slug] || lu(M);
+const lu = (M) => { const t = JSON.stringify(M?.sections || ''), img = (/"img":"(\/images\/cases\/[^"]+)"/.exec(t) || [])[1], url = (/\[(?:Visiter|Ouvrir)[^\]]*\]\((https?:[^)]+)\)/.exec(t) || /"lien":\["(?:Visiter|Ouvrir)[^"]*","(https?:[^"]+)"\]/.exec(t) || [])[1], c = img && { img, w: 1440, h: 900 }; return { ...(c ? { mur: c, page: c } : {}), ...(url ? { url, adr: url.replace(/^https?:\/\/(?:www\.)?|\/$/g, '') } : {}) }; };
+// le panneau du téléphone est plus haut que large : où regarder dans une capture dont le sujet n'est pas à gauche. Un titre centré, trop large,
+// se montre plus petit : la capture ne descend qu'à `cz`, ses deux couleurs du bas (à gauche, à droite) finissent le panneau
+const SUJET = { 'brow-x-professionnel': { cx: '64%' }, 'izakaya-marrakech': { cx: '16%' }, 'inbound-value': { cx: '50%', cz: '56%', bas: '#134cb2,#bb69e2' } };
+export const clientDe = (page, M) => { const C = CLIENTS[page?.slug] || lu(M), vu = SUJET[page?.slug]; return vu && C.mur ? { ...C, mur: { ...C.mur, ...vu } } : C; };

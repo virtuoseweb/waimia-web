@@ -23,6 +23,10 @@ test('canal : les UTM posés dans nos liens priment', () => {
   assert.equal(deriveCanal({ utm_source: 'agence-x', utm_medium: 'partenaire' }), 'partenaire');
   assert.equal(deriveCanal({ utm_source: 'google', utm_medium: 'organic' }), 'organique');
   assert.equal(deriveCanal({ utm_source: 'inconnu-total', utm_medium: 'zzz' }), 'inconnu');
+  // Nos e-mails et nos documents, tels que src/lib/emails et src/lib/pdf posent leurs liens.
+  for (const m of ['ressource', 'contact', 'lettre', 'relance']) assert.equal(deriveCanal({ utm_source: 'email', utm_medium: m, entry: 'direct' }), 'email', m);
+  assert.equal(deriveCanal({ utm_source: 'pdf', utm_medium: 'ressource', entry: 'direct' }), 'pdf');
+  assert.equal(deriveCanal({ utm_source: 'email', utm_medium: 'email' }), 'email-froid', 'une séquence de prospection reste à part');
 });
 
 test('canal : sans UTM, le référent décide', () => {

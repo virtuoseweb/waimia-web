@@ -1,6 +1,7 @@
-import cat from '../donnees/catalogue.mjs';
-const guides = cat.filter((e) => e.genre === 'guides' && !e.noindex);
+import { entrees, derniere, jour } from '../gen/scenes/bibliotheque.mjs';
+import { typo } from '../gen/scenes/liste15.mjs';
 
+// Ce qui casse en premier dans chaque guide, tiré du guide. `borne` : l'étape où le lire
 const lignes = {
   'agent-ia-definition': { borne: 'comprendre', casse: 'Dix étapes réussies à 95 % chacune, et la tâche entière rate quatre fois sur dix.' },
   'chatgpt': { borne: 'comprendre', casse: "Une erreur bien rédigée se voit moins, et coûte plus cher." },
@@ -66,18 +67,27 @@ const lignes = {
   'mesurer-visibilite-ia-chatgpt': { borne: 'deployer', casse: "D'un mois à l'autre, un écart de deux questions ne veut rien dire." },
   'refonte-site-internet': { borne: 'deployer', casse: "Un contenu qui n'arrive pas bloque tout le reste." },
 };
-const a = (borne) => guides.filter((g) => lignes[g.slug]?.borne === borne).length;
+// Un sujet choisi à la main, quand le thème du guide ne suffit pas
+const sujets = { 'automatisation-factures-fournisseurs-pme': 'automatisation', 'choisir-agence-ia-pme': 'conseil', 'claude-rgpd-pme': 'conformite', 'chatgpt': 'assistants', 'chatgpt-business': 'assistants', 'gemini': 'assistants', 'mistral-ai': 'assistants', 'ia-image-entreprise': 'assistants', 'ia-video-entreprise': 'assistants', 'prompt-engineering-pme': 'assistants', 'financement-formation-ia-opco': 'conseil', 'devis-automatise': 'automatisation', 'exports-erp-assistant-ia': 'automatisation', 'refonte-logiciel-metier': 'web' };
+// Un guide publié depuis n'a pas encore sa ligne : son étape et son sujet se lisent à son adresse et à son titre, sa description dit pourquoi l'ouvrir
+const ETAPES = [['chiffrer', /cout|prix|tarif|combien|budget|(?:^|-)roi(?:-|$)|aides?-|financ|devis|choisir|-ou-|comparer|abonnement/], ['deployer', /install|configur|deploy|deploi|tutoriel|checklist|migr|connect|securis|mettre-en-|mise-en-|(?:^|-)api(?:-|$)|-entreprise$|panne|refonte/]];
+const VERS = { formation: 'conseil', commercial: 'automatisation', donnees: 'automatisation', applications: 'web' };
+const etapeDe = (e) => (ETAPES.find(([, r]) => r.test(e.slug)) || ['comprendre'])[0];
+const sujetDe = (e) => sujets[e.slug] || (e.theme === 'claude' && !/claude/.test(e.slug) ? 'assistants' : VERS[e.theme] || e.theme);
+export const GUIDES = entrees('guides').map((e) => { const l = lignes[e.slug]; return { ...e, borne: l?.borne || etapeDe(e), sujet: sujetDe(e), raison: l ? typo(l.casse) : e.raison, ligne: !!l }; });
+const n = GUIDES.length, tous = GUIDES.every((e) => e.ligne), minutes = entrees('article').map((e) => e.minutes).filter(Boolean).sort((x, z) => x - z);
 
 export default {
-  page: { modele: 'index-guides', route: '/ressources/guides', requete: 'guides pratiques ia pme', title: 'Guides pratiques IA pour PME : Claude, agents, n8n · Waimia' },
-
+  page: { modele: 'index-guides', route: '/ressources/guides', requete: 'guides pratiques ia pme', title: 'Guides pratiques IA pour PME\u00a0: Claude, agents, n8n · Waimia',
+    description: "Guides pratiques IA pour PME\u00a0: Claude, agents, n8n, coûts, RGPD et AI Act. Des étapes concrètes, des chiffres sourcés et les pièges à éviter.",
+    collection: { nom: 'Guides pratiques IA pour PME · Waimia', dit: "Guides pratiques pour comprendre, chiffrer et déployer l'IA en PME\u00a0: Claude, agents, automatisation, conformité." } },
 
   sections: [
     { id: 'heros', fond: 'bleu, nuit', 
       h1: 'Guides pratiques IA pour PME.',
       lede: 'Un guide dit quoi faire. Les nôtres disent aussi ce qui casse en premier.',
-      reponse: `Les guides pratiques IA de Waimia aident une PME à comprendre l'intelligence artificielle, à la chiffrer, puis à la mettre en place. Les ${guides.length}, gratuits et sans e-mail, sont rangés selon l'endroit où vous en êtes. Pour commencer, prenez les [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme), puis le [coût d'un projet IA](/ressources/guides/cout-projet-ia-pme).`,
-      boutons: [[`Trier les ${guides.length} guides`, '#liste'], ['Faire le diagnostic', '/ressources/diagnostics/maturite-ia']],
+      reponse: `Les guides pratiques IA de Waimia aident une PME à comprendre l'intelligence artificielle, à la chiffrer, puis à la mettre en place. Les ${n}, gratuits et sans e-mail, sont rangés selon l'endroit où vous en êtes. Pour commencer, prenez les [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme), puis le [coût d'un projet IA](/ressources/guides/cout-projet-ia-pme).`,
+      boutons: [[`Trier les ${n} guides`, '#liste'], ['Faire le diagnostic', '/ressources/diagnostics/maturite-ia']],
       mention: 'Vous ne savez pas où vous en êtes ? Dix questions, un niveau de 1 à 5 et le point à traiter en premier, sans e-mail.',
       annonce: 'Un exemple, les agents IA : le même sujet, un guide par étape.',
       bornes: [
@@ -91,10 +101,10 @@ export default {
       intro: "Un abonnement payé pour personne, une surveillance oubliée du devis : six phrases de nos guides, citées mot pour mot.",
       citations: [
         { ou: 'Dans le devis : qui surveillera ensuite ?', q: '« La supervision est le poste que les devis oublient »', guide: "[Coût d'un projet IA](/ressources/guides/cout-projet-ia-pme)" },
-        { ou: 'Dans le calcul du gain', q: '« Le temps gagné, je le compte après les exceptions »', guide: '[Factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)' },
+        { ou: 'Dans le calcul du gain', q: '« Ce calcul oublie ce que je regarde en premier : les exceptions. »', guide: '[Factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)' },
         { ou: 'Des mois plus tard', q: '« une automatisation casse quand un outil connecté change »', guide: "[Retour sur investissement (ROI) d'une automatisation](/ressources/guides/roi-automatisation)" },
         { ou: "Sur l'abonnement d'équipe de Claude (Team)", q: '« Les sièges vides. Team se facture par siège, ouvert ou non. »', guide: "[Coût d'une intégration Claude](/ressources/guides/cout-integration-claude-pme)" },
-        { ou: "Combien de temps l'agent garde les conversations", q: "« C'est l'oubli le plus fréquent, parce que ces traces naissent sans que personne les ait décidées. »", guide: '[RGPD et agents IA](/ressources/guides/rgpd-agents-ia-checklist)' },
+        { ou: "Combien de temps l'agent garde les conversations", q: "« C'est un oubli facile, parce que ces traces naissent sans que personne les ait décidées. »", guide: '[RGPD et agents IA](/ressources/guides/rgpd-agents-ia-checklist)' },
         { ou: 'Le nouveau site, encore caché à Google', q: '« Cet oubli fait partie des pannes les plus bêtes, et il se vérifie en trente secondes. »', guide: '[Refonte de site internet](/ressources/guides/refonte-site-internet)' },
       ] },
 
@@ -110,9 +120,8 @@ export default {
       ] },
 
     { id: 'liste', fond: 'papier', 
-      source: { liste: 'donnees/catalogue.json, genre guides', sujets: { 'automatisation-factures-fournisseurs-pme': 'automatisation', 'choisir-agence-ia-pme': 'conseil', 'claude-rgpd-pme': 'conformite', 'chatgpt': 'assistants', 'chatgpt-business': 'assistants', 'gemini': 'assistants', 'mistral-ai': 'assistants', 'ia-image-entreprise': 'assistants', 'ia-video-entreprise': 'assistants', 'prompt-engineering-pme': 'assistants', 'financement-formation-ia-opco': 'conseil', 'devis-automatise': 'automatisation', 'exports-erp-assistant-ia': 'automatisation', 'refonte-logiciel-metier': 'web' } },
-      h2: `${guides.length} guides pratiques d'IA pour PME, et ce qui casse dans chacun`,
-      intro: 'Sous chaque titre, un endroit où ça coince, tiré du guide lui-même. Comptez dix à vingt minutes de lecture par guide.',
+      h2: `${n} guides pratiques d'IA pour PME, et ce qui casse ${tous ? 'dans chacun' : 'en premier'}`,
+      intro: `${tous ? 'Sous chaque titre, un endroit où ça coince, tiré du guide lui-même.' : 'Sous chaque titre, un endroit où ça coince, tiré du guide lui-même, ou ce que le guide contient quand il vient de paraître.'} Comptez dix à vingt minutes de lecture par guide.`,
       filtre: {
         invitation: 'Où en êtes-vous ? Triez les guides',
         criteres: [
@@ -147,15 +156,14 @@ export default {
           ["Comment intégrer l'IA dans une entreprise ?", "[Les formes d'accompagnement](/ressources/guides/accompagnement-ia-pme)"],
           ['ChatGPT au bureau, est-ce réglementé ?', "[L'AI Act pour une PME](/blog/ai-act-pme-utilisatrice-ia)"],
         ],
-      },
-      lignes },
+      } },
 
     { id: 'absent', fond: 'pâle', 
       h2: "Sans guide sur votre sujet, prenez celui d'à côté",
       cas: [
         { t: 'Votre outil manque', p: "Lisez le guide d'un outil voisin. Les boutons changent, mais vous y retrouverez les mêmes pannes : un accès trop large, une règle oubliée, personne pour surveiller." },
         { t: 'Votre métier manque', p: "Un guide part d'une tâche, et la même tâche se retrouve d'un métier à l'autre. Pour partir du service qui souffre, ouvrez les [cas d'usage](/cas-usages)." },
-        { t: 'Votre question tient en une phrase', p: `Un article suffira : ${cat.filter((e) => e.genre === 'article').map((e) => e.minutes).sort((x, z) => x - z)[0]} à ${cat.filter((e) => e.genre === 'article').map((e) => e.minutes).sort((x, z) => x - z).at(-1)} minutes de lecture, [sur le blog](/blog).` },
+        { t: 'Votre question tient en une phrase', p: `Un article suffira : ${minutes[0]} à ${minutes.at(-1)} minutes de lecture, [sur le blog](/blog).` },
       ],
       fin: 'Sinon, racontez à Simon ce qui vous bloque.',
       boutons: [['15 min avec Simon', 'APPEL']],
@@ -174,6 +182,6 @@ export default {
       h2: 'Si aucune étape ne vous ressemble, faites le diagnostic',
       texte: "Au niveau 1, il vous dira de ne pas lancer de projet, et d'écrire d'abord vos tâches. Restez alors à la première étape.",
       boutons: [['Faire le diagnostic', '/ressources/diagnostics/maturite-ia']],
-      signature: 'Chaque guide est daté et relu, et les chiffres cités portent leur source. Page signée [Simon Beros](/equipe/simon-beros), mise à jour le 24 décembre 2026.' },
+      signature: `Chaque guide est daté et relu, et les chiffres cités portent leur source. Page signée [Simon Beros](/equipe/simon-beros), mise à jour le ${jour(derniere(GUIDES))}.` },
   ],
 };

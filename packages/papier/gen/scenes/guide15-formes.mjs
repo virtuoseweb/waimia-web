@@ -8,6 +8,24 @@ export const chemises = (b, piece = feuillet) => { const id = `gc${++nc}`; retur
 
 export const depot = ({ id, titre, textes, agir, couverture, attache, classe = '', style = '' }) => `<section class="partie gu-f gu-carte${classe}" id="${id}" aria-labelledby="t-${id}" data-ressource style="${style}">${attache}<div class="gu-res-t"><h2 class="titre" id="t-${id}">${titre}</h2>${textes}${agir}</div><div class="gu-res-v" data-visuel aria-hidden="true"><span></span><span></span>${couverture}<span class="gu-pince"></span></div></section>`;
 
+// « questions fréquentes », « vos questions » : deux mots qui ne se quittent pas au bout du titre des questions
+export const lieQuestions = (h) => h.replace(/(?:questions fréquentes|(?:vos|les) questions)/i, '<bdi class="lie">$&</bdi>');
+// le dernier mot d'un titre ne reste pas seul sur sa ligne : il garde celui qui le précède et les petits mots d'avant, tant que le groupe tient dans la plus étroite des colonnes
+const COURT = /^(?:(?:[ldnscjmt]|qu|jusqu)’)?\p{L}{1,3}$/iu;
+export const lieFin = (html) => html.replace(/(<h([23])\b[^>]*>)((?:(?!<\/h\2>)[\s\S])*)(?=<\/h\2>)/g, (m, a, n, x) => {
+  const f = /^([\s\S]*?)((?: [^\s<>&]+)+(?:&nbsp;[?!»])?)((?:<\/\w+>)*)$/.exec(x), M = f ? f[2].trim().split(' ') : [], signes = (y) => y.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim().length, max = n === '2' ? 20 : 18, avant = (k) => `${f[1]}${M.slice(0, k).map((y) => ` ${y}`).join('')}`; let k = M.length - 2; while (k > 0 && COURT.test(M[k - 1])) k--;
+  if (k < 0 || /class="lie"/.test(x) || x.replace(/<[^>]+>/g, '').trim().split(/\s+/).length < 4) return m; if (signes(M.slice(k).join(' ')) > max) { if (n === '2' || ++k !== M.length - 2 || signes(M.slice(k).join(' ')) > max || signes(avant(k)) > max) return m; }
+  return `${a}${avant(k)} <bdi class="lie">${M.slice(k).join(' ')}</bdi>${f[3]}`; });
+const signesDe = (h) => h.replace(/<[^>]+>/g, '').replace(/&\w+;/g, ' ').trim().length;
+// le surligneur d'un tableau marque la colonne qu'on vient lire et, dans chaque case, la réponse elle-même : au téléphone, son étiquette est dans la même case.
+// Des valeurs brèves s'y comparent deux par deux : chaque valeur est mise en boîte, pour que les valeurs d'une rangée partent de la même ligne
+const cases = (h, f) => h.replace(/(<td[^>]*>)([\s\S]*?)(?=<\/td>)/g, f);
+export const marque = (html, fortes) => { let k = 0; return html.replace(/<table class="tab"([\s\S]*?<\/table>)/g, (m, x) => {
+  const f = fortes[k++], V = [], dit = []; cases(x, (z, a, v) => { V.push(signesDe(v)); return z; }); const deux = som(V, (n) => n) <= 24 * V.length;
+  const y = x.replace(/<tr><th scope="row">[\s\S]*?<\/tr>/g, (r) => { let i = 0; return cases(r, (z, a, v) => { const ici = ++i === f; if (ici) dit.push(signesDe(v)); const net = /^<span>([\s\S]*)<\/span>$/.exec(v)?.[1] ?? v, w = ici ? `<span class="gu-tr">${net}</span>` : net; return `${a}${deux || (net !== v) ? `<span>${w}</span>` : w}`; }); });
+  return `<table class="tab${f ? ` forte-${f}${som(dit, (n) => n) > 60 * dit.length ? ' gu-long' : ''}` : ''}${deux ? ' gu-deux' : ''}"${y}`; }); };
+// au-dessus d'un bouton, un titre de soixante signes et plus est une phrase : il baisse d'un corps, et le bouton reste dans le même écran que lui
+export const titreLong = (html) => html.replace(/<h2 class="titre"([^>]*)>([\s\S]*?)<\/h2>/g, (m, a, x) => (signesDe(x) >= 60 ? `<h2 class="titre gu-h-long"${a}>${x}</h2>` : m));
 const fixe = (f) => (b) => { const h = f(b); return /€/.test(h) ? h.replace('class="bi-large ', 'class="bi-large gu-fixe ') : h; };
 export const FORMES_15 = { chemises: (b) => chemises(b), choisir: (b) => chemises({ liste: [b.oui, b.non] }), ...Object.fromEntries(['marches', 'tiroir', 'chiffres'].map((k) => [k, fixe(FORMES[k])])) };
 export const COTES_15 = {
@@ -30,6 +48,26 @@ export const cssFormes15 = `
 .gu-prose table.tab[class*="forte-"]{--trait-l:linear-gradient(var(--lum),var(--lum)) 0 50%/100% calc(100% - 12px) no-repeat}
 ${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k} tbody tr>:nth-child(${k + 1})`).join(',')}{background:var(--trait-l);color:var(--encre)}
 ${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k} thead tr>:nth-child(${k + 1})`).join(',')}{background:none;color:var(--encre);font-weight:800}
+.gu-tr{font-weight:600}.gu-long .gu-tr{font-weight:400}
+/* la colonne qu'on vient lire n'est jamais la plus serrée : son nom tient sur deux lignes ; une valeur brève aussi */
+@media (min-width:1200px){${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k} thead tr>:nth-child(${k + 1})`).join(',')}{min-width:10em}.gu-prose :is(.bi-c4,.bi-c5,.bi-c6) .gu-deux td{min-width:7em}}
+/* au téléphone, 86 px sont gardés au bout du titre pour le chat, qui n'y monte que sans dessin, sous 600 px de haut ; ailleurs, cette réserve isolait le dernier mot. L'anneau traverse la feuille : il passe devant le dessin */
+@media (max-width:900px) and (min-height:601px){.gu .gu-heros h1>:last-child::after{content:none}}@media (max-width:900px){.gu-heros .gu-metal,.gu-garde .gu-at{z-index:3}}
+/* des phrases entières : le trait marque le nom de la colonne, qui se lit en encre pleine ; dix rangs jaunes n'en désignaient plus aucun */
+@media (min-width:901px){${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.gu-long.forte-${k} tbody tr>:nth-child(${k + 1})`).join(',')}{background:none}${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.gu-long.forte-${k} thead tr>:nth-child(${k + 1})`).join(',')}{background:var(--lum);padding-top:9px}}
+/* les intercalaires d'un écran de portable : trois lignes de 16 px touchaient les bords dès que l'onglet passait sous 62 px */
+@media (min-width:1241px){@container (max-height:62px){.gu .gu-onglets a{font-size:15px;line-height:1.08}}@container (min-height:35.1px) and (max-height:54px){.gu .gu-onglets a>span{-webkit-line-clamp:2}}}
+/* le titre des questions se règle sur sa colonne : « questions fréquentes » y tient d'un seul tenant */
+@media (min-width:901px){.gu-faq .q-tete{container-type:inline-size}.gu .gu-faq .q-tete h2{font-size:min(clamp(28px,2.7vw,40px),9.5cqi)}}
+.cloture .gu-h-long{font-size:calc(clamp(30px,3.5vw,52px)*var(--ech));line-height:1.04}.gu .gu-res-t .gu-h-long,.cq .cq-res-t .gu-h-long{font-size:calc(clamp(25px,2.4vw,35px)*var(--ech));line-height:1.1}
+/* la note en marge : son anneau et sa barre, comme sur les pages d'article où la couleur vient de la ligne */
+.gu .bi-note{--voie:var(--champ)}
+/* au téléphone, le trait passe sous la réponse seule, ligne à ligne ; repliées, les lignes ne redisent pas son étiquette, la première l'a donnée */
+@media (max-width:900px){${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k} tbody tr>td:nth-child(${k + 1})`).join(',')}{background:none;padding:0!important}.gu-tr{background:linear-gradient(transparent 10%,var(--lum) 10% 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .2em;margin-left:-.2em;color:var(--encre)}.gu-long .gu-tr{background:none;padding:0;margin:0}.gu-prose .bi-chiffres .tab thead th{padding:0!important}.gu-prose .tab-plie .tab tbody tr:not(:first-child):not(:has(.tab-pli:checked)) td.cle::before{content:none}}
+/* des valeurs brèves se comparent deux par deux, pas l'une sous l'autre */
+@media (max-width:900px){.gu-prose .bi-tab:not(.bi-court,.bi-chiffres) .tab-boite:not(.tab-plie) .gu-deux tbody tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;padding:14px 0 16px}.gu-prose .bi-tab:not(.bi-court,.bi-chiffres) .tab-boite:not(.tab-plie) .gu-deux tbody th{grid-column:1/-1;margin:0}.gu-prose .bi-tab:not(.bi-court,.bi-chiffres) .tab-boite:not(.tab-plie) .gu-deux td{margin:0;display:grid;grid-row:span 2;grid-template-rows:subgrid;gap:0}.gu-prose .bi-tab:not(.bi-court,.bi-chiffres) .tab-boite:not(.tab-plie) .gu-deux td::before{align-self:end}}
+/* au téléphone, une consigne va d'un bord à l'autre de sa feuille, comme les images : ni sur la reliure, ni sur les intercalaires */
+@media (max-width:900px){.gu-chap .bi-cop:not(.bi-dit){margin-inline:calc(var(--gg)*-1) calc(var(--bd)*-1)}.gu-chap .bi-cop:not(.bi-dit) .bi-code{padding-inline:var(--gg) var(--bd)}}
 /* l'ombre d'une fiche de profil : le ton des ombres de feuille. Du bleu du sol, elle se confondait avec le dessin et lui rongeait le coin */
 .gu-prose .gu-profils .gu-prof-v{box-shadow:-9px 11px 0 ${OMB}}
 /* l'étagère : le classeur refermé, puis les trois suivants, contre un mur clair */
@@ -44,18 +82,21 @@ ${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k} thead tr>:nth-child(${k 
 @keyframes gu-place{from{translate:var(--dx,0px) var(--dy,0px);rotate:var(--dr,0deg)}}@keyframes gu-lum{from{background-size:0% calc(100% - 12px)}}
 ${bouge(`
 /* un papier prend sa place : --i retarde le voisin de droite, --dx --dy --dr disent d'où il vient */
-.gu-prose :is(.gu-marches>li,.gu-tiroir>li,.gu-chiffres>div,.gc-pi,.gc-in,.gu-prof-v,.gu-doc-c>*,.gu-res-v>*,.bi-cor .affichette,.bi-detail>*),.gu-etage .gu-cl{animation:gu-place linear both;animation-timeline:view();animation-range:cover calc(20px + var(--i,0)*var(--pas,44px)) cover calc(250px + var(--i,0)*var(--pas,44px))}
+.gu-prose :is(.gu-marches>li,.gu-tiroir>li,.gu-chiffres>div,.gc-pi,.gc-in,.gu-prof-v,.gu-doc-c>*,.gu-res-v>*,.bi-cor .affichette,.bi-detail>*){animation:gu-place linear both;animation-timeline:view();animation-range:cover calc(20px + var(--i,0)*var(--pas,44px)) cover calc(250px + var(--i,0)*var(--pas,44px))}
 .gu-prose .gu-marches:not(.gu-m-rangs)>li{--dy:calc(var(--i)*26px + 34px)}.gu-prose .gu-m-rangs>li{--dx:calc(var(--i)*-22px - 26px);--pas:0px}
+/* au téléphone, une étape monte : venue de la gauche, son numéro et le début de ses mots passaient hors de l'écran */
+@media (max-width:900px){.gu-prose .gu-m-rangs>li{--dx:0px;--dy:30px}}
 .gu-tiroir>li{--dy:34px}.gu-chiffres>div{--dy:56px}.gu-chiffres>:nth-child(2){--i:1}.gu-chiffres>:nth-child(3){--i:2}.gu-chiffres>:nth-child(4){--i:3}
 .gc-pi{--dy:78px;--dr:0deg;--pas:52px}.gc-in{--dy:54px;--pas:52px}
 .gu-prof-v{--dx:-30px;--dr:-2.5deg}.gu-doc-c>*{--dr:-2deg;--dy:18px}
 .gu-res-v>*{--dr:-2deg;--dy:-26px}
 .bi-cor .affichette{--dx:38px;--dr:5deg}.bi-detail>*{--dx:44px}
-/* au téléphone, le nom du lien est à droite de sa vignette : elle arrive de la gauche, elle ne lui passe pas dessus */
-@media (max-width:900px){.bi-cor .affichette{--dx:-18px;--dr:-4deg}}
+/* au téléphone et dans une carte en largeur, le nom du lien est à droite de sa vignette : elle arrive de la gauche, elle ne lui passe pas dessus */
+@media (max-width:900px){.bi-cor .affichette{--dx:-18px;--dr:-4deg}}.bi-cor-l .affichette{--dx:-18px;--dr:-4deg}
 .gu-prose .gu-fixe.gu-fixe.gu-fixe>*{animation:none}.gu-prose .gu-fixe.gu-marches .gu-m-f{background:linear-gradient(var(--of),var(--of)) 0 0/100% 100% no-repeat;animation:gu-bande linear both;animation-timeline:view();animation-range:cover 30px cover 210px}@keyframes gu-bande{from{background-size:0% 100%}}
-.gu-etage .gu-cl{--dx:64px;--dr:3deg;--pas:60px}@media (max-width:900px){.gu-etage .gu-cl{--dx:-58px;--dr:-3deg}}.gu-etage li:nth-child(2) .gu-cl{--i:1}.gu-etage li:nth-child(3) .gu-cl{--i:2}
+/* le classeur glisse sur sa planche, la planche ne bouge pas ; au téléphone, il se pose dessus */
+.gu-etage .gu-cl{view-timeline:--cl block;--dx:64px;--pas:60px}.gu-etage .gu-cl>*{animation:gu-place linear both;animation-timeline:--cl;animation-range:cover calc(20px + var(--i,0)*var(--pas)) cover calc(250px + var(--i,0)*var(--pas))}@media (max-width:900px){.gu-etage .gu-cl{--dx:0px;--dy:-30px;--pas:0px}}.gu-etage li:nth-child(2) .gu-cl{--i:1}.gu-etage li:nth-child(3) .gu-cl{--i:2}
 /* le surligneur passe, une ligne après l'autre */
-${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k} tbody tr>:nth-child(${k + 1})`).join(',')}{animation:gu-lum linear both;animation-timeline:view();animation-range:cover 50px cover 230px}`)}
+@media (min-width:901px){${[1, 2, 3, 4, 5].map((k) => `.gu-prose .tab.forte-${k}:not(.gu-long) tbody tr>:nth-child(${k + 1})`).join(',')}{animation:gu-lum linear both;animation-timeline:view();animation-range:cover 50px cover 230px}}`)}
 @media (prefers-reduced-motion:reduce){.gc-f>*,.gu a.gu-corne{transition:none!important}}
 `;

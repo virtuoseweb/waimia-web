@@ -1,58 +1,72 @@
-export default {
-  page: { modele: 'index-formations', route: '/formations', requete: 'formation ia', title: 'Formation IA en entreprise : dès 2 000 € HT par session' },
+// index-formations.mjs : la page /formations. Elle montre toutes les formations que le site sert, et aucune autre : une formation publiée
+// sans ligne ici prend la sienne dans son contenu (voir `repli`). Durées et prix viennent de src/data/pricing.ts.
+import LISTE from '../donnees/catalogue.mjs';
+import { duSite, euros } from '../donnees/code.mjs';
+const { AUDIT_DURATION_MIN: MIN, TRAINING_FORMATS } = await duSite(), [COURT, LONG] = TRAINING_FORMATS, ht = (n) => `${euros(n)} HT`, heures = ({ hours }) => `${hours} heures`;
 
+const FORMATIONS = [
+  { slug: 'claude', nom: '[Claude](/formations/claude)', tache: "Se servir d'un assistant sans se faire piéger", qui: 'Équipes métier, référents, développeurs',
+    dix: "Un niveau sur trois. Au premier, chacun écrit ses consignes et repère une réponse inventée.", vingt: "Deux niveaux à la suite : en plus, un mode d'emploi partagé (skill) pour une tâche qui revient." },
+  { slug: 'chatgpt', nom: '[ChatGPT](/formations/chatgpt)', tache: "Donner une méthode à ceux qui s'en servent déjà", qui: 'Équipes métier, référents, développeurs',
+    dix: "Le premier niveau : des consignes que toute l'équipe réutilise, et une fiche de règles.", vingt: "Le deuxième en plus : un assistant réglé pour vous (GPT), et une tâche menée de bout en bout." },
+  { slug: 'ia-entreprise', nom: '[IA en entreprise](/formations/ia-entreprise)', tache: "Décider ce que l'IA a le droit de faire chez vous", qui: 'Direction, équipes, référent',
+    dix: "Un parcours. La direction ressort avec des règles écrites et la première tâche à confier à l'IA.", vingt: "Les équipes avec leur référent : des consignes communes, et quelqu'un pour les tenir à jour.", aussi: "Commerce, administratif, support, finance ou RH, sur l'assistant que vous avez choisi.", copilot: "Nous n'avons pas de formation Copilot. Celle-ci en est la plus proche : vos règles, puis la première tâche." },
+  { slug: 'ia-hotellerie-restauration', nom: '[Hôtellerie et restauration](/formations/ia-hotellerie-restauration)', tache: 'Répondre aux clients entre deux services', qui: 'Direction, salle, réception',
+    dix: "Un établissement : des réponses types essayées sur vos vrais messages, vos règles sur une page.", vingt: "Plusieurs établissements, ou un référent formé en plus.", aussi: "Réservations, avis clients, fiches de poste, sur l'assistant que vous avez choisi." },
+  { slug: 'automatisation', nom: '[Automatisation et IA](/formations/automatisation)', tache: "Ne plus recopier d'un logiciel à l'autre", qui: "Équipes qui débutent, à l'aise avec un tableur",
+    dix: "Une première automatisation, construite, testée, en service sur une vraie tâche.", vingt: "Une automatisation existante reprise en plus, avec son alerte en cas d'erreur.", aussi: "Relances, copier-coller, e-mails, avec Make, n8n ou l'outil que vous avez déjà." },
+  { slug: 'make', nom: '[Make](/formations/make)', tache: 'Lire et corriger soi-même ses automatisations', qui: 'Ventes, marketing, support, gestion',
+    dix: "Une automatisation (« scénario ») construite, testée et décrite sur une page.", vingt: "Un scénario existant repris en plus : ses erreurs, son alerte, ce qu'il coûte en crédits." },
+  { slug: 'n8n', nom: '[n8n](/formations/n8n)', tache: "Reprendre des automatisations que l'équipe n'ose plus ouvrir", qui: "Profils techniques, ou à l'aise avec la logique",
+    dix: "Une automatisation (« workflow ») construite et rendue fiable sur une vraie tâche.", vingt: "Un workflow existant repris en plus, une alerte commune à tous, une fiche d'exploitation." },
+  { slug: 'agents-ia', nom: '[Agents IA](/formations/agents-ia)', tache: 'Confier une tâche entière à un agent, en gardant la main', qui: 'Opérations, chefs de projet, développeurs',
+    dix: "Avec ou sans code : savoir s'il faut un agent, et écrire ce qu'il aura le droit de faire.", vingt: "Les deux parcours, ou un seul jusqu'au prototype testé sur l'un de vos cas.", aussi: "Avec n8n si personne ne code ; sinon avec Claude, en Python ou en TypeScript." },
+  { slug: 'claude-code', nom: '[Claude Code](/formations/claude-code)', tache: "Construire un logiciel avec une IA qui écrit le code", qui: 'Développeurs, et ceux qui ne le sont pas',
+    dix: "Le parcours tout public : votre projet, de sa description écrite jusqu'aux tests.", vingt: "Le parcours développeur en entier : plusieurs agents, leurs accès, la mise en production." },
+];
+
+const servies = new Map(LISTE.filter((p) => p.genre === 'formations' && !p.noindex).map((p) => [p.slug, p]));
+// Son sujet, tiré du titre ; la première phrase de sa description ; et ce qui vaut pour toutes : un programme fixé avec le client.
+const majuscule = (t) => (/^\p{L}+\d/u.test(t) ? t : t.charAt(0).toUpperCase() + t.slice(1)), aFixer = 'Le programme se fixe avec vous, avant la signature.';
+const repli = (slug, { titre, meta }) => {
+  const [intitule] = titre.split(/\s[·:]\s/), nom = majuscule(intitule.replace(/^Formation (?:à l['’]|aux? |en |pour )?/i, '').replace(/ (?:en|pour|pour les) (?:l['’])?(?:entreprises?|équipes|PME)$/i, '')), [phrase] = meta.split(/(?<=[.!?])\s/);
+  return { slug, nom: `[${nom}](/formations/${slug})`, tache: majuscule(phrase.replace(/^Formation [^:]*\s:\s/i, '').replace(/\.$/, '')), qui: "Une équipe de la même entreprise", dix: aFixer, vingt: aFixer };
+};
+const LISTE_DU_JOUR = [...FORMATIONS.filter(({ slug }) => servies.has(slug)), ...[...servies].filter(([slug]) => !FORMATIONS.some((x) => x.slug === slug)).map(([slug, p]) => repli(slug, p))];
+const nombre = LISTE_DU_JOUR.length, NOMBRE = ['zéro', 'une', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize'][nombre] ?? String(nombre);
+
+export default {
+  page: { modele: 'index-formations', route: '/formations', requete: 'formation ia', title: `Formation IA en entreprise : dès ${ht(COURT.price)} par session`,
+    description: `Formation IA en entreprise : Claude, ChatGPT, n8n, Make, sur vos cas réels. Formats de ${COURT.hours} ou ${LONG.hours} h, prix par session. Via Akigora, organisme certifié Qualiopi.` },
 
   sections: [
     { id: 'heros', fond: 'conseil, jour', 
       h1: 'Formation IA en entreprise et automatisation pour vos équipes',
       lede: "La dernière formation a plu à tout le monde. Qui s'en sert encore ?",
       boutons: [['Demander le programme et un devis', '/contact?offer=formation-formations&intent=formation']],
-      mention: 'Dès 2 000 € HT la session de 10 heures, pour huit personnes au plus.',
+      mention: `Dès ${ht(COURT.price)} la session de ${heures(COURT)}, pour huit personnes au plus.`,
       qui: "**Appel direct avec Simon, sans commercial.** Il vous dira quand une formation ne sert à rien." },
 
-    { id: 'catalogue', ancres: ['f-claude', 'f-chatgpt', 'f-ia-entreprise', 'f-ia-hotellerie-restauration', 'f-automatisation', 'f-make', 'f-n8n', 'f-agents-ia', 'f-claude-code'], fond: 'papier', 
-      h2: 'Neuf formations IA, et ce que votre équipe saura faire en sortant',
-      reponse: "Waimia forme les équipes de TPE et PME à l'intelligence artificielle, sur leurs propres tâches : Claude, ChatGPT, agents IA, automatisation avec Make ou n8n. **Une session de huit personnes au plus dure 10 heures (2 000 € HT) ou 20 heures (4 000 € HT)**, via Akigora, organisme certifié Qualiopi.",
-      cherche: { champ: 'Chercher une formation', aide: 'Outil, métier ou tâche', essayez: 'Par exemple', exemples: ['Copilot', 'tableur', 'hôtel'], rien: 'Aucune des neuf formations ne parle de', conseil: "Retirez un mot ou un choix, ou racontez la tâche à Simon : il vous dira s'il sait former dessus.", aucun: 'Aucune', vide: 'Aucune formation ne réunit ces deux choix.' },
+    { id: 'catalogue', fond: 'papier', // chaque ligne porte l'ancre f-<slug> 
+      h2: `${majuscule(NOMBRE)} formations IA, et ce que votre équipe saura faire en sortant`,
+      reponse: `Waimia forme les équipes de TPE et PME à l'intelligence artificielle, sur leurs propres tâches : Claude, ChatGPT, agents IA, automatisation avec Make ou n8n. **Une session de huit personnes au plus dure ${heures(COURT)} (${ht(COURT.price)}) ou ${heures(LONG)} (${ht(LONG.price)})**, via Akigora, organisme certifié Qualiopi.`,
+      cherche: { champ: 'Chercher une formation', alt: 'Outil, métier ou tâche', essayez: 'Par exemple', exemples: ['Copilot', 'tableur', 'hôtel'], rien: `Aucune des ${NOMBRE} formations ne parle de`, conseil: "Retirez un mot ou un choix, ou racontez la tâche à Simon : il vous dira s'il sait former dessus.", aucun: 'Aucune', vide: 'Aucune formation ne réunit ces deux choix.' },
       criteres: [
         { nom: 'Outil', tout: 'Tous les outils', choix: ['Claude', 'ChatGPT', 'Make', 'n8n', 'Un autre assistant'] },
         { nom: 'Métier', tout: 'Tous les métiers', choix: ['Direction', 'Ventes, support, gestion', 'Développeurs', 'Restaurant, hôtel'] },
       ],
-      compte: ['une formation', 'formations'], revoir: 'Revoir les neuf',
-      choisir: 'Durée de la session',
-      durees: [{ t: '10 heures', prix: '2 000 € HT' }, { t: '20 heures', prix: '4 000 € HT' }],
-      formations: [
-        { slug: 'claude', nom: '[Claude](/formations/claude)', tache: "Se servir d'un assistant sans se faire piéger", qui: 'Équipes métier, référents, développeurs',
-          dix: "Un niveau sur trois. Au premier, chacun écrit ses consignes et repère une réponse inventée.", vingt: "Deux niveaux à la suite : en plus, un mode d'emploi partagé (skill) pour une tâche qui revient." },
-        { slug: 'chatgpt', nom: '[ChatGPT](/formations/chatgpt)', tache: "Donner une méthode à ceux qui s'en servent déjà", qui: 'Équipes métier, référents, développeurs',
-          dix: "Le premier niveau : des consignes que toute l'équipe réutilise, et une fiche de règles.", vingt: "Le deuxième en plus : un assistant réglé pour vous (GPT), et une tâche menée de bout en bout." },
-        { slug: 'ia-entreprise', nom: '[IA en entreprise](/formations/ia-entreprise)', tache: "Décider ce que l'IA a le droit de faire chez vous", qui: 'Direction, équipes, référent',
-          dix: "Un parcours. La direction ressort avec des règles écrites et la première tâche à confier à l'IA.", vingt: "Les équipes avec leur référent : des consignes communes, et quelqu'un pour les tenir à jour.", aussi: "Commerce, administratif, support, finance ou RH, sur l'assistant que vous avez choisi.", copilot: "Nous n'avons pas de formation Copilot. Celle-ci en est la plus proche : vos règles, puis la première tâche." },
-        { slug: 'ia-hotellerie-restauration', nom: '[Hôtellerie et restauration](/formations/ia-hotellerie-restauration)', tache: 'Répondre aux clients entre deux services', qui: 'Direction, salle, réception',
-          dix: "Un établissement : des réponses types essayées sur vos vrais messages, vos règles sur une page.", vingt: "Plusieurs établissements, ou un référent formé en plus.", aussi: "Réservations, avis clients, fiches de poste, sur l'assistant que vous avez choisi." },
-        { slug: 'automatisation', nom: '[Automatisation et IA](/formations/automatisation)', tache: "Ne plus recopier d'un logiciel à l'autre", qui: "Équipes qui débutent, à l'aise avec un tableur",
-          dix: "Une première automatisation, construite, testée, en service sur une vraie tâche.", vingt: "Une automatisation existante reprise en plus, avec son alerte en cas d'erreur.", aussi: "Relances, copier-coller, e-mails, avec Make, n8n ou l'outil que vous avez déjà." },
-        { slug: 'make', nom: '[Make](/formations/make)', tache: 'Lire et corriger soi-même ses automatisations', qui: 'Ventes, marketing, support, gestion',
-          dix: "Une automatisation (« scénario ») construite, testée et décrite sur une page.", vingt: "Un scénario existant repris en plus : ses erreurs, son alerte, ce qu'il coûte en crédits." },
-        { slug: 'n8n', nom: '[n8n](/formations/n8n)', tache: "Reprendre des automatisations que l'équipe n'ose plus ouvrir", qui: "Profils techniques, ou à l'aise avec la logique",
-          dix: "Une automatisation (« workflow ») construite et rendue fiable sur une vraie tâche.", vingt: "Un workflow existant repris en plus, une alerte commune à tous, une fiche d'exploitation." },
-        { slug: 'agents-ia', nom: '[Agents IA](/formations/agents-ia)', tache: 'Confier une tâche entière à un agent, en gardant la main', qui: 'Opérations, chefs de projet, développeurs',
-          dix: "Avec ou sans code : savoir s'il faut un agent, et écrire ce qu'il aura le droit de faire.", vingt: "Les deux parcours, ou un seul jusqu'au prototype testé sur l'un de vos cas.", aussi: "Avec n8n si personne ne code ; sinon avec Claude, en Python ou en TypeScript." },
-        { slug: 'claude-code', nom: '[Claude Code](/formations/claude-code)', tache: "Construire un logiciel avec une IA qui écrit le code", qui: 'Développeurs, et ceux qui ne le sont pas',
-          dix: "Le parcours tout public : votre projet, de sa description écrite jusqu'aux tests.", vingt: "Le parcours développeur en entier : plusieurs agents, leurs accès, la mise en production." },
-      ],
+      compte: ['une formation', 'formations'], revoir: `Revoir les ${NOMBRE}`,
+      session: { alt: 'Durée de la session' },
+      durees: TRAINING_FORMATS.map((f) => ({ t: heures(f), prix: ht(f.price) })),
+      formations: LISTE_DU_JOUR,
       note: "Vous hésitez entre deux ? Dites-nous la tâche et le nombre de personnes : Simon répond sous 24 heures ouvrées.",
       boutons: [['Demander le programme et un devis', '/contact?offer=formation-formations&intent=formation']] },
 
     { id: 'prix', fond: 'conseil, jour', 
-      h2: '2 000 ou 4 000 € HT la session, prise en charge à demander avant',
+      h2: `${euros(COURT.price).slice(0, -2)} ou ${ht(LONG.price)} la session, prise en charge à demander avant`,
       base: 'Le prix est le même pour trois personnes ou pour huit.',
-      formats: [{ h3: '10 heures', p: "Un jour et demi environ" }, { h3: '20 heures', p: "Trois jours environ" }],
-      table: { legende: 'Le prix selon le nombre de personnes à former, hors taxes', tetes: ['À former', '10 heures', '20 heures'], lignes: [
-        ['1 à 8 personnes', 'une session', '2 000 €', '4 000 €'],
-        ['9 à 16 personnes', 'deux sessions', '4 000 €', '8 000 €'],
-        ['17 à 24 personnes', 'trois sessions', '6 000 €', '12 000 €'],
-      ] },
+      formats: [{ h3: heures(COURT), p: "Un jour et demi environ" }, { h3: heures(LONG), p: "Trois jours environ" }],
+      table: { legende: 'Le prix selon le nombre de personnes à former, hors taxes', tetes: ['À former', heures(COURT), heures(LONG)], lignes: [['1 à 8 personnes', 'une session'], ['9 à 16 personnes', 'deux sessions'], ['17 à 24 personnes', 'trois sessions']].map((l, i) => [...l, euros((i + 1) * COURT.price), euros((i + 1) * LONG.price)]) },
       financement: { h3: 'Qui paie, et quand', l: [
         ['Qui décide', "Votre opérateur de compétences (OPCO). Il demande un organisme certifié Qualiopi, comme Akigora ([France compétences](https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/), règle du 1er janvier 2022)."],
         ['Moins de 50 salariés', "Les OPCO gèrent un fonds réservé aux entreprises de votre taille ([France compétences](https://www.francecompetences.fr/fiche-ruf/le-soutien-au-plan-de-developpement-des-competences-des-entreprises/), 26 février 2026). Sur ce fonds, ils peuvent payer l'organisme à votre place."],
@@ -80,7 +94,7 @@ export default {
       comparer: "Comparez aussi [organisme, formateur indépendant ou agence](/ressources/comparatifs/formateur-ia-organisme-freelance-agence) : six questions à poser aux trois, nous compris." },
 
     { id: 'deroule', fond: 'clair', 
-      h2: '45 minutes pour choisir, puis 10 ou 20 heures de pratique',
+      h2: `${MIN} minutes pour choisir, puis ${COURT.hours} ou ${heures(LONG)} de pratique`,
       etapes: [
         { t: "L'audit gratuit", p: "Nous regardons les tâches de l'équipe, son niveau et ses outils." },
         { t: 'Le programme écrit', p: "Les tâches, le groupe et le découpage en séances se fixent avec vous, avant toute signature. Les comptes se préparent aussi : un accès qui manque coûte plus de temps qu'un exercice." },
@@ -96,7 +110,7 @@ export default {
         { h3: 'Attendez', p: "Aucune tâche à confier à l'IA pour l'instant. Ce qui ne se pratique pas s'oublie." },
       ],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      mention: "45 minutes en visio. Vous recevez par écrit ce qu'il vaut mieux apprendre, faire construire ou laisser." },
+      mention: `${MIN} minutes en visio. Vous recevez par écrit ce qu'il vaut mieux apprendre, faire construire ou laisser.` },
 
     { id: 'questions', fond: 'papier', 
       h2: 'Ni CPF, ni date au catalogue : une session par entreprise',
@@ -113,7 +127,7 @@ export default {
       h2: 'Formons votre équipe sur ses propres tâches',
       texte: "Choisissez une tâche que votre équipe ne veut plus faire comme aujourd'hui. Le programme commencera par elle.",
       boutons: [['Demander le programme et un devis', '/contact?offer=formation-formations&intent=formation'], ["Réserver l'audit gratuit", 'AUDIT']],
-      mention: "Le programme arrive avec le prix de la session. L'audit : 45 minutes, puis un compte rendu écrit.",
+      mention: `Le programme arrive avec le prix de la session. L'audit : ${MIN} minutes, puis un compte rendu écrit.`,
       maj: 'Mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
   ],
 };

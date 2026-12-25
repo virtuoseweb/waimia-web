@@ -38,9 +38,11 @@ export const finir = (S, { M, mod }) => {
   range(S, 'litige-2', '<!--cu:marche-->'); range(S, 'litige-3', '<!--cu:loi-->');
   range(S, 'marche-2', '<!--cu:chute-->');
   range(S, 'prix-2', '<!--cu:budget-->');
+  // « 1. … 2. … » dans un seul paragraphe : une vraie liste, une étape par ligne
+  for (const k of Object.keys(S)) S[k] = S[k].replace(/<p>(<b>1\.<\/b> [\s\S]*?)<\/p>/g, (t, x) => { const L = x.split(/\s*<b>\d+\.<\/b>\s+/).filter(Boolean); return L.length > 2 ? `<ol class="cu-ol">${L.map((y) => `<li>${y}</li>`).join('')}</ol>` : t; });
   if (S.audit) S.audit = S.audit.replace(/<section[^>]*class="cloture[^>]*>/, (x) => x + leSoir(mod));
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--cu:[\w-]+-->/g, '');
 };
-export const cssSite = '.cu-tb-n{margin-top:12px;max-width:46em;font-size:17px;line-height:1.42;color:var(--encre)}@media (max-width:900px){.cu-tb-n{padding:0 6px;font-size:16px}}';
+export const cssSite = '.page .cu-ol{list-style:decimal;margin:0;padding-left:1.3em;display:grid;gap:7px}.cu-ol li::marker{font-weight:800;font-variant-numeric:normal;color:var(--champ)}.cu-tb-n{margin-top:12px;max-width:46em;font-size:17px;line-height:1.42;color:var(--encre)}@media (max-width:900px){.cu-tb-n{padding:0 6px;font-size:16px}}';
 export const script = [jsBillet, jsGeste];
 export const css = `.page{--grain:url(${GRAIN.uri})}:where(.page) :where(p,li,dd,td,.cu-ce,.r-raison){text-wrap-style:pretty}` + cssGens + cssMur + cssReponse + cssOuverture + cssOu + cssGeste + cssPilote + cssBrowx + cssGarantie + cssLitige + cssMarche + cssPrix + cssFin;

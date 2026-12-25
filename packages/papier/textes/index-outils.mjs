@@ -1,38 +1,56 @@
-import cat from '../donnees/catalogue.mjs';
+import cat from '../donnees/catalogue.mjs'; import { relance } from '../donnees/relance.mjs';
 const outils = cat.filter((e) => ['outils', 'diagnostics'].includes(e.genre) && !e.noindex);
 const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf', 'vingt'][n] || String(n);
 const M = (n) => L(n)[0].toUpperCase() + L(n).slice(1);
 const nb = (n) => n.toLocaleString('fr-FR').replace(/[\u202f\u00a0]/g, ' ');
 
-const PAGES = { 'charte-ia-entreprise': 5, 'guide-achat-claude-pme': 14, 'kit-conformite-claude-entreprise': 11, 'grille-audit-site-internet': 10, 'checklist-systeme-commercial-automatise': 9, 'grille-cadrage-agent-ia': 9, 'plan-montee-en-competence-ia-equipe': 9, 'grille-audit-visibilite-ia-geo': 8, 'modele-cahier-des-charges-application-metier': 8, 'modele-tableau-de-bord-pme': 7, 'pack-skills-claude-pme': 11 };
+// Le nombre de pages d'un document se lit sur sa page ; ces nombres-là servent quand la liste ne le donne pas
+const PAGES = { 'guide-achat-claude-pme': 15, 'kit-conformite-claude-entreprise': 19, 'grille-audit-site-internet': 15, 'checklist-systeme-commercial-automatise': 11, 'grille-cadrage-agent-ia': 13, 'plan-montee-en-competence-ia-equipe': 11, 'grille-audit-visibilite-ia-geo': 11, 'modele-cahier-des-charges-application-metier': 10, 'modele-tableau-de-bord-pme': 11, 'pack-skills-claude-pme': 14 };
+for (const e of outils) if (e.demande?.acces === 'courriel' && e.demande.pages) PAGES[e.slug] = e.demande.pages;
 const MIN = { 'maturite-ia': 4, 'grille-taches-a-automatiser': 10, 'calculateur-roi-ia': 2 };
-const lignes = {}, o = (slug, acces, sortie, repart, demande, courriel = 'Oui') => { lignes[slug] = { repart, demande, courriel, source: { acces, sortie } }; };
+const lignes = {}, ACCES = {}, SORTIE = {}, o = (slug, acces, sortie, repart, demande, courriel = 'Oui') => { if (!outils.some((e) => e.slug === slug)) return; lignes[slug] = { repart, demande, courriel }; ACCES[slug] = acces; SORTIE[slug] = sortie; };
 o('maturite-ia', 'option', 'etat', 'Votre niveau, de 1 à 5, et ce qui vous retient.', `Dix questions, ${MIN['maturite-ia']} minutes`, 'Seulement pour garder le rapport en PDF');
 o('grille-taches-a-automatiser', 'option', 'chantier', "Vos tâches, dans l'ordre où les automatiser.", `${MIN['grille-taches-a-automatiser']} minutes pour cinq tâches`, 'Seulement pour garder une copie du classement');
 o('calculateur-roi-ia', 'option', 'chiffre', 'Des heures, leur valeur, et la somme à ne pas dépasser.', `Cinq hypothèses, ${MIN['calculateur-roi-ia']} minutes`, 'Seulement pour garder le calcul en PDF');
+o('charte-ia-entreprise', 'option', 'regle', 'Neuf articles à votre nom, à copier ou à ouvrir dans Word.', 'Cinq champs à remplir', 'Seulement pour la version PDF');
 o('checklist-90-jours-claude', 'option', 'equipe', 'Qui fait quoi, chaque semaine, pour installer Claude.', '49 cases, sur 12 semaines', 'Seulement pour la version PDF');
 o('prix-llm-pme', 'libre', 'chiffre', 'Ce que coûterait votre volume, modèle par modèle.', 'Trois nombres à saisir dans le simulateur', 'Non');
 o('calendrier-sorties-claude', 'libre', 'suivi', 'Ce qui change chez Claude, et les dates à noter.', 'Rien à saisir', 'Non');
-o('charte-ia-entreprise', 'courriel', 'regle', 'Neuf articles à votre nom, en Word et en PDF.', `Cinq champs à remplir, ${PAGES['charte-ia-entreprise']} pages`);
-o('grille-audit-site-internet', 'courriel', 'etat', 'Une lettre par axe, puis un verdict : corriger, ou refaire.', `45 minutes, ${PAGES['grille-audit-site-internet']} pages`);
+o('grille-audit-site-internet', 'courriel', 'etat', 'Huit points contrôlés, puis un verdict : corriger, ou refaire.', `45 minutes, ${PAGES['grille-audit-site-internet']} pages`);
 o('guide-achat-claude-pme', 'courriel', 'chiffre', "L'offre à prendre, son budget, ses réglages du premier jour.", `${PAGES['guide-achat-claude-pme']} pages`);
-o('grille-cadrage-agent-ia', 'courriel', 'chantier', 'Une réponse : prêt, à retravailler, ou pas un agent.', `${PAGES['grille-cadrage-agent-ia']} pages, avec la personne qui fait la tâche`);
+o('grille-cadrage-agent-ia', 'courriel', 'chantier', 'Une réponse : un agent, une automatisation, ou attendre.', `${PAGES['grille-cadrage-agent-ia']} pages, avec la personne qui fait la tâche`);
 o('modele-cahier-des-charges-application-metier', 'courriel', 'prestataires', 'Un besoin écrit, le même pour tous ceux que vous consultez.', `${PAGES['modele-cahier-des-charges-application-metier']} pages, avec les futurs utilisateurs`);
-o('kit-conformite-claude-entreprise', 'courriel', 'regle', "Les réglages à vérifier, un registre, une politique d'une page.", `${PAGES['kit-conformite-claude-entreprise']} pages`);
+o('kit-conformite-claude-entreprise', 'courriel', 'regle', "Les réglages à faire, un registre, une page de règles à faire signer.", `${PAGES['kit-conformite-claude-entreprise']} pages`);
 o('grille-audit-visibilite-ia-geo', 'courriel', 'etat', 'Ce que quatre assistants répondent quand un client cherche votre métier.', `Environ deux heures, ${PAGES['grille-audit-visibilite-ia-geo']} pages`);
 o('checklist-systeme-commercial-automatise', 'courriel', 'etat', 'Où vos demandes se perdent, du premier message à la signature.', `${PAGES['checklist-systeme-commercial-automatise']} pages`);
-o('plan-montee-en-competence-ia-equipe', 'courriel', 'equipe', 'Le niveau visé pour chacun, et les étapes du financement.', `Une séance, ${PAGES['plan-montee-en-competence-ia-equipe']} pages`);
+o('plan-montee-en-competence-ia-equipe', 'courriel', 'equipe', "Qui former d'abord, sur quelle tâche, et comment le financer.", `Une séance, ${PAGES['plan-montee-en-competence-ia-equipe']} pages`);
 o('pack-skills-claude-pme', 'courriel', 'equipe', 'Huit consignes pour Claude, du devis au tri des e-mails.', '15 à 45 minutes par consigne, pour la régler chez vous');
 o('modele-tableau-de-bord-pme', 'courriel', 'suivi', 'Sept indicateurs, avec leur formule et leur source.', `${PAGES['modele-tableau-de-bord-pme']} pages`);
-const parAcces = (...a) => outils.filter((e) => a.includes(lignes[e.slug]?.source.acces)).length;
-const sans = parAcces('libre', 'option'), avec = parAcces('courriel'), p = Object.values(PAGES), minutes = Object.values(MIN).reduce((a, b) => a + b, 0), pourClaude = outils.filter((e) => /claude/.test(e.slug)).length;
-const six = (slug, pour, raison, demande = lignes[slug].demande) => ({ slug, pour, raison, demande: `${demande}, ${lignes[slug].source.acces === 'courriel' ? 'par e-mail' : 'sans e-mail'}` });
+
+// Un outil publié demain n'a pas encore sa ligne : il prend la première phrase de sa description, et ce que sa page demande
+const phrase = (t) => (t.match(/^.{20,}?[.!?](?=\s|$)/) || [t])[0];
+const RANGE = [['chiffre', /calcul|prix|cout|budget|roi|simulat/], ['regle', /charte|conformite|politique|registre/], ['prestataires', /cahier-des-charges|appel-d-offres/], ['etat', /diagnostic|audit|maturite|score/], ['equipe', /equipe|formation|competence|skills/], ['suivi', /calendrier|tableau-de-bord|indicateur|suivi/]];
+for (const e of outils) if (!lignes[e.slug]) { const { acces, pages } = e.demande || { acces: 'libre', pages: 0 }; o(e.slug, acces, (RANGE.find(([, r]) => r.test(e.slug)) || ['chantier'])[0], phrase(e.meta || e.titre), acces === 'courriel' ? (pages ? `${pages} pages` : 'Un document à recevoir') : 'Tout se fait en ligne', { libre: 'Non', option: 'Seulement pour garder une copie', courriel: 'Oui' }[acces]); }
+
+const parAcces = (...a) => outils.filter((e) => a.includes(ACCES[e.slug])).length;
+const sans = parAcces('libre', 'option'), avec = parAcces('courriel'), p = outils.filter((e) => ACCES[e.slug] === 'courriel' && PAGES[e.slug]).map((e) => PAGES[e.slug]), minutes = Object.values(MIN).reduce((a, b) => a + b, 0), pourClaude = outils.filter((e) => /claude/.test(e.slug)).length;
+const six = (slug, pour, raison, demande) => (lignes[slug] ? [{ slug, pour, raison, demande: `${demande || lignes[slug].demande}, ${ACCES[slug] === 'courriel' ? 'par e-mail' : 'sans e-mail'}` }] : []);
+const ceux = (ok) => `slug dans [${outils.filter((e) => ok(e.slug)).map((e) => e.slug).join(', ')}]`, besoin = (nom, sortie) => (outils.some((e) => SORTIE[e.slug] === sortie) ? [[nom, ceux((s) => SORTIE[s] === sortie)]] : []);
 
 const ex = { h: 20, s: 46, part: 50, bas: 20, taux: 50, mois: 150 };
 const calc = (part) => { const an = ex.h * ex.s, rec = an * part / 100, val = rec * ex.taux; return { an, rec, val, plafond: val - ex.mois * 12 }; }, A = calc(ex.part), B = calc(ex.bas);
 
+const choisis = [
+  six('charte-ia-entreprise', "Avant que quelqu'un colle un contrat dans ChatGPT", "Une règle à votre nom, avec les données à garder hors d'une IA."),
+  six('prix-llm-pme', 'Avant de brancher une IA sur vos logiciels', "Un LLM est le modèle derrière ChatGPT ou Claude. Voyez ce que votre volume coûterait chez quatre éditeurs, prix datés.", 'Trois nombres à saisir'),
+  six('grille-audit-site-internet', 'Avant de refaire votre site', 'Huit points à contrôler, le signal qui alerte, et ce qui se corrige sans refonte.'),
+  six('guide-achat-claude-pme', 'Avant de payer des abonnements Claude', 'Trois budgets calculés, pour 5, 15 et 40 personnes, et six erreurs qui coûtent cher.'),
+  six('grille-cadrage-agent-ia', "Avant d'accepter le devis d'un agent IA", 'Un agent IA agit lui-même dans vos logiciels. Cinq parties à noter, et la grille peut vous répondre non.', `${PAGES['grille-cadrage-agent-ia']} pages, à remplir à deux`),
+  six('modele-cahier-des-charges-application-metier', 'Avant de demander des prix pour un logiciel à vous', "Deux pages à remplir, et le test qui dit s'il valait mieux en acheter un tout fait.", `${PAGES['modele-cahier-des-charges-application-metier']} pages, à remplir à plusieurs`),
+].flat();
+
 export default {
-  page: { modele: 'index-outils', route: '/ressources/outils', requete: 'outils ia gratuits pme', title: 'Outils IA gratuits pour PME : calculateur ROI, diagnostic' },
+  page: { modele: 'index-outils', route: '/ressources/outils', requete: 'outils ia gratuits pme', title: 'Outils IA gratuits pour PME : calculateur ROI, diagnostic', description: "Calculateur ROI, diagnostic de maturité IA et grille des tâches : résultat à l'écran. Guides et modèles PDF pour PME : gratuits, envoyés par e-mail." },
 
 
   sections: [
@@ -55,7 +73,7 @@ export default {
       operation: [
         [`${ex.h} heures par semaine, ${ex.s} semaines`, `${nb(A.an)} heures par an`],
         ["La moitié peut s'automatiser", `${nb(A.rec)} heures`],
-        [`${ex.taux} € de l'heure, charges comprises`, `${nb(A.val)} €`],
+        [`Une heure coûte ${ex.taux} €, charges comprises`, `${nb(A.val)} €`],
         [`Le faire tourner, ${ex.mois} € par mois`, `moins ${nb(ex.mois * 12)} €`],
         ['Le plafond, pour rentrer dans vos frais en un an', `${nb(A.plafond)} €`],
       ],
@@ -64,51 +82,35 @@ export default {
       suite: "Refaites-le avec vos chiffres dans le [calculateur de ROI](/ressources/outils/calculateur-roi-ia), en deux minutes. Le guide du [ROI d'une automatisation](/ressources/guides/roi-automatisation) reprend tout, du chronométrage au seuil de rentabilité." },
 
     { id: 'six', fond: 'clair', 
-      h2: 'Avant de signer, de payer ou de refaire : six outils à ouvrir',
-      choisis: [
-        six('charte-ia-entreprise', "Avant que quelqu'un colle un contrat dans ChatGPT", "Une règle à votre nom, avec les données à garder hors d'une IA."),
-        six('prix-llm-pme', 'Avant de brancher une IA sur vos logiciels', "Un LLM est le modèle derrière ChatGPT ou Claude. Voyez ce que votre volume coûterait chez quatre éditeurs, prix datés.", 'Trois nombres à saisir'),
-        six('grille-audit-site-internet', 'Avant de refaire votre site', 'Huit axes à contrôler, le signal qui alerte, et ce qui se corrige sans refonte.'),
-        six('guide-achat-claude-pme', 'Avant de payer des abonnements Claude', 'Trois budgets calculés, pour 5, 15 et 40 personnes, et douze pièges qui coûtent.'),
-        six('grille-cadrage-agent-ia', "Avant d'accepter le devis d'un agent IA", 'Un agent IA agit lui-même dans vos logiciels. Cinq blocs à remplir, et la grille peut vous répondre non.', `${PAGES['grille-cadrage-agent-ia']} pages, à remplir à deux`),
-        six('modele-cahier-des-charges-application-metier', 'Avant de demander des prix pour un logiciel à vous', "Dix rubriques, et le test qui dit s'il valait mieux en acheter un tout fait.", `${PAGES['modele-cahier-des-charges-application-metier']} pages, à remplir à plusieurs`),
-      ] },
+      h2: `Avant de signer, de payer ou de refaire : ${L(choisis.length)} outils à ouvrir`,
+      choisis },
 
     { id: 'liste', fond: 'papier', 
-      source: { liste: 'donnees/catalogue.json, genres outils et diagnostics', titre: 'champ titre du catalogue', ordre: 'les outils sans e-mail d’abord, dans l’ordre de « lignes »', acces: 'deux pages sans formulaire, quatre où il ne sert qu’à garder une copie, onze où le document ne part que par e-mail ; relevés dans le HTML servi, et dans textes/outil.mjs pour la charte' },
       h2: `Ce que vous demandent nos ${outils.length} outils IA gratuits pour PME`,
       intro: `Les ${L(sans)} premiers se passent de votre adresse. Pour les ${L(avec)} autres, la page montre un extrait : lisez-le avant de la donner. ${M(pourClaude)} ne servent qu'avec Claude, et leur nom le dit.`,
       filtre: {
         invitation: 'De quoi avez-vous besoin ? Triez les outils.',
         criteres: [
           { nom: "Ce qu'il vous faut", choix: [
-            ['Un chiffre', 'sortie=chiffre'],
-            ['Un état des lieux', 'sortie=etat'],
-            ['Un premier chantier', 'sortie=chantier'],
-            ['Une règle écrite', 'sortie=regle'],
-            ['Un cahier des charges', 'sortie=prestataires'],
-            ["Un plan pour l'équipe", 'sortie=equipe'],
-            ['Des chiffres et des dates à suivre', 'sortie=suivi'],
-          ] },
-          { nom: 'Votre adresse e-mail', choix: [
-            ['Je la garde', 'acces=libre, option'],
-            ['Je peux la donner', 'acces=libre, option, courriel'],
-          ] },
+            ['Un chiffre', 'chiffre'], ['Un état des lieux', 'etat'], ['Un premier chantier', 'chantier'], ['Une règle écrite', 'regle'],
+            ['Un cahier des charges', 'prestataires'], ["Un plan pour l'équipe", 'equipe'], ['Des chiffres et des dates à suivre', 'suivi'],
+          ].flatMap(([nom, sortie]) => besoin(nom, sortie)) },
+          { nom: 'Votre adresse e-mail', choix: [['Je la garde', ceux((s) => ACCES[s] !== 'courriel')]] },
         ],
         defaut: `Les ${L(outils.length)} outils, ceux sans e-mail en premier.`,
         compte: ['un outil', 'outils'],
-        vide: "Ces documents ne partent que par e-mail. Un extrait se lit d'abord en ligne, pour [la charte IA](/ressources/outils/charte-ia-entreprise) comme pour [le modèle de cahier des charges](/ressources/outils/modele-cahier-des-charges-application-metier).",
+        vide: "Ici, tout part par e-mail. Un extrait se lit d'abord en ligne, comme pour [le modèle de cahier des charges](/ressources/outils/modele-cahier-des-charges-application-metier).",
         toutVoir: `Revoir les ${L(outils.length)}`,
       },
-      tetes: ['Outil', 'Vous repartez avec', "Ce qu'il demande", 'Votre e-mail ?'],
+      tetes: ['Outil', "Ce qu'il demande", 'Votre e-mail ?'],
+      parEmail: ceux((s) => ACCES[s] === 'courriel'),
       lignes },
 
     { id: 'adresse', fond: 'pâle', 
-      h2: 'Votre adresse déclenche deux e-mails au plus, voici lesquels',
-      sansRelance: { h2: 'Votre adresse déclenche un e-mail, voici lequel' },
+      h2: relance() ? 'Votre adresse déclenche deux e-mails au plus, voici lesquels' : 'Votre adresse déclenche un e-mail, voici lequel',
       moments: [
         { t: 'Tout de suite', p: "Ce que vous avez demandé, en pièce jointe ou dans le message. Avec le lien de la page, et celui de l'audit gratuit. Nous sommes prévenus de votre demande." },
-        { t: 'Trois jours plus tard', p: "Simon vous écrit une fois, pour savoir ce que vous cherchiez à régler. Une case du formulaire suffit pour refuser, ou un lien dans le premier e-mail. Une adresse personnelle, Gmail ou Orange par exemple, ne reçoit pas ce message." },
+        ...(relance() ? [{ t: 'Trois jours plus tard', p: "Simon vous écrit une fois, pour savoir ce que vous cherchiez à régler. Une case du formulaire suffit pour refuser, ou un lien dans le premier e-mail. Une adresse personnelle, Gmail ou Orange par exemple, ne reçoit pas ce message." }] : []),
         { t: 'Ensuite', p: 'Aucun autre message. La lettre mensuelle a sa propre case, décochée.' },
       ] },
 

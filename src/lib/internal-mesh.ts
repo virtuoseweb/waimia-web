@@ -431,6 +431,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/fiche-entreprise-chatgpt-business-hub': { label_fr: 'Fiche entreprise dans ChatGPT : Business Hub', label_en: 'Business profiles in ChatGPT: Business Hub', kind: 'article', topics: ['acquisition'] },
   '/blog/apparaitre-dans-chatgpt-pme': { label_fr: 'Apparaître dans ChatGPT : ce qu\'une PME contrôle', label_en: 'Appearing in ChatGPT: what an SMB controls', kind: 'article', topics: ['acquisition'] },
   '/ressources/guides/accompagnement-ia-pme': { label_fr: 'Accompagnement IA en PME : les formes et les critères', label_en: 'AI support for SMBs: formats and criteria', kind: 'guide', topics: ['conseil', 'formation'] },
+  '/blog/aides-regionales-diagnostic-ia': { label_fr: 'Diagnostic IA financé par la Région', label_en: 'Region-funded AI diagnostic', kind: 'article', topics: ['conseil'] },
   '/ressources/comparatifs/formateur-ia-organisme-freelance-agence': { label_fr: 'Formateur IA : organisme, indépendant ou agence', label_en: 'AI trainer: training body, freelancer or agency', kind: 'comparatif', topics: ['formation', 'conseil'] },
   '/ressources/guides/refonte-logiciel-metier': { label_fr: 'Refonte d\'un logiciel métier : garder, refondre, remplacer', label_en: 'Business software overhaul: keep, rebuild, replace', kind: 'guide', topics: ['applications'] },
   '/blog/formation-ia-marketing-pme': { label_fr: 'Formation IA marketing en PME', label_en: 'AI marketing training for SMBs', kind: 'article', topics: ['formation', 'acquisition'] },
@@ -500,7 +501,7 @@ const PAGES: Record<string, PageDef> = {
   '/secteurs/industrie-logistique': { label_fr: "IA et automatisation pour l'industrie et la logistique", label_en: 'AI and automation for industry and logistics', kind: 'secteur', topics: ['automatisation', 'agents'], emit: false },
 
   // ── Studio : qui, comment, où ──
-  '/agence': { label_fr: 'Le studio', label_en: 'The studio', kind: 'studio', topics: ['studio'], emit: false },
+  '/agence': { label_fr: "L'agence Waimia", label_en: 'The Waimia agency', kind: 'studio', topics: ['studio'], emit: false },
   '/agence/methode': { label_fr: 'La méthode', label_en: 'The method', kind: 'studio', topics: ['studio', 'conseil'], emit: false },
   '/equipe/simon-beros': { label_fr: 'Simon Beros, fondateur', label_en: 'Simon Beros, founder', kind: 'studio', topics: ['studio'], emit: false },
   '/technologies': { label_fr: 'Les technologies utilisées', label_en: 'Technologies used', kind: 'studio', topics: ['studio', 'automatisation'], emit: false },
@@ -527,7 +528,7 @@ const GROUPS: Array<{ kinds: Kind[]; label_fr: string; label_en: string }> = [
   { kinds: ['cas-client', 'cas-usage'], label_fr: 'Cas concrets', label_en: 'Real cases' },
   { kinds: ['secteur'], label_fr: 'Par secteur', label_en: 'By sector' },
   { kinds: ['article'], label_fr: 'À lire', label_en: 'Worth reading' },
-  { kinds: ['studio', 'implantation'], label_fr: 'Le studio', label_en: 'The studio' },
+  { kinds: ['studio', 'implantation'], label_fr: "L'agence", label_en: 'The agency' },
 ];
 
 // ───────────────────────────── Shape de sortie `related-links` ─────────────────────────────

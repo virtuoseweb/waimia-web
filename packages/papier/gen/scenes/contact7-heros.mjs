@@ -1,7 +1,7 @@
 import { fil } from '../../kit-v15/heros.mjs'; import { teinte, TEINTES } from '../../kit-v15/teintes.mjs';
 import { chat } from '../../kit-v15/scenes/chat.mjs'; import { calque, devanture, leStore, trottoir, pied, chaise, leChat, dessus, objetsRdv } from './contact7-decor.mjs';
-export const TEL = 'tel:+33620615693', MAIL = 'mailto:contact@virtuoseweb.fr';
-export const lie = (s) => s.replace('contact@virtuoseweb.fr', `<a href="${MAIL}">contact@virtuoseweb.fr</a>`).replace('+33 6 20 61 56 93', `<a class="insec" href="${TEL}">+33 6 20 61 56 93</a>`);
+// une adresse e-mail ou un numéro écrits dans un texte s'ouvrent d'un toucher
+export const lie = (s) => s.replace(/[\w.+-]+@[\w-]+(?:\.[\w-]+)+/g, (m) => `<a href="mailto:${m}">${m}</a>`).replace(/\+\d[\d ]{8,}\d/g, (t) => `<a class="insec" href="tel:${t.replace(/ /g, '')}">${t}</a>`);
 export const heros = (T, { avatar, simon, objets = objetsRdv() }) => { const [c1, ...reste] = T.chemins, [l1, l2] = T.h1.split(/(?<=,) /);
   return `<section class="heros claire ct-heros" id="heros" style="${teinte('bleu', 'jour')}"><div class="heros-corps">
 <div class="heros-scene ct-scene" aria-hidden="true"><div class="ct-boite"><div class="ct-mur">${calque(`${trottoir()}${devanture()}`)}${calque(leStore(), 'ct-sto')}</div>

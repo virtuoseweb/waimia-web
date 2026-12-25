@@ -1,6 +1,5 @@
 export default {
-  page: { modele: 'manifeste', route: '/manifesto', requete: '', title: "Manifeste Waimia · L'IA en production, pas en démonstration" },
-
+  page: { modele: 'manifeste', route: '/manifesto', requete: '', title: "Manifeste Waimia · L'IA en production, pas en démonstration", description: "Le manifeste du studio Waimia\u00a0: automatisations et agents IA mis en production, mesurés, puis remis au client avec le code. Ce qu'on fait, ce qu'on refuse." },
 
   sections: [
     { id: 'heros', fond: 'rue, jour (clair)', 

@@ -3621,18 +3621,23 @@
     {
       "id": "idee-aides-regionales-diagnostic-ia",
       "type": "article",
-      "titreProvisoire": "Diagnostics IA financés par les régions : ce qui existe à côté de Bpifrance",
+      "titreProvisoire": "Diagnostic IA financé par la Région : ce qui existe à côté de Bpifrance",
       "requeteCible": "diagnostic ia région financé",
       "intention": "Comprendre une règle ou un dispositif et décider quoi faire lundi.",
       "urlCible": "/blog/aides-regionales-diagnostic-ia",
-      "angle": "Tableau par région des diagnostics IA financés, relevés sur les pages officielles des régions, avec conditions et cumul (de minimis). Ne suppose aucune présence locale de Waimia.",
+      "angle": "Tableau des diagnostics IA financés par les Régions, relevés sur leurs pages et règlements (Normandie 100 %, Grand Est 50 %, Pays de la Loire DIVA et PdL Conseil, Centre-Val de Loire CAP'TN, Région Sud suspendue) face au Diag Data IA ; écarts entre comparatifs et règlements, de minimis, procédure, reste à charge illustratif, délais et trésorerie, cas où ne pas demander. Ne suppose aucune présence locale de Waimia. Recherche du 25 décembre 2026 : les pages lues traitent une seule région ou recopient des fiches périmées (Région Sud listée ouverte, Grand Est annoncé à 100 %).",
       "sourcesALire": [
-        "https://www.normandie.fr/sites/default/files/2026-03/dispositif_diagnostic_data_ia.pdf"
+        "https://www.normandie.fr/sites/default/files/2026-03/dispositif_diagnostic_data_ia.pdf",
+        "https://www.grandest.fr/wp-content/uploads/2025/07/reglement-module-numerique-data-ia.pdf",
+        "https://www.maregionsud.fr/vos-aides/detail/mon-assistant-ia",
+        "https://www.paysdelaloire.fr/conseil",
+        "https://www.centre-valdeloire.fr/le-guide-des-aides-de-la-region-centre-val-de-loire/cap-tn-transformation-numerique",
+        "https://diag.bpifrance.fr/diag-data-ia"
       ],
       "semainePrevue": "2026-W52",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/758ac2e2490caa0eb0805aa60b0865f511a9b52f",
+      "mesureAttendue": "/blog/aides-regionales-diagnostic-ia, requête « diagnostic ia région financé » : 0 impression au 25 décembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2027-W02.",
       "resultat": null,
       "origine": "Recherche du 6 novembre 2026 : la Région Normandie finance à 100 % un diagnostic data et IA de 5 jours depuis le 1er mars 2026 (PDF lu ce jour) ; le guide des aides du site ne recense pas les dispositifs régionaux un par un. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -5800,6 +5805,24 @@
       "mesureAttendue": "Correction de contenu (offre manquante), pas de mesure de position attendue.",
       "resultat": null,
       "origine": "Veille du 23 décembre 2026 : Hacker News « Mistral launching new Max-Tier » (22 décembre 2026) ; https://mistral.ai/pricing et https://docs.mistral.ai/admin/billing-usage/subscriptions lus le 23 décembre 2026 ; rg « Max » dans le comparatif : offre absente. Plafond de 3 révisions atteint en 2026-W52, 2026-W53 et 2027-W01."
+    },
+    {
+      "id": "idee-claude-3d-builds-industrie",
+      "type": "article",
+      "titreProvisoire": "Claude 3D Builds : ce que l'outil fait pour un atelier ou un bureau d'études de PME",
+      "requeteCible": "claude 3d builds",
+      "intention": "Comprendre une fonctionnalité et décider si elle sert l'entreprise.",
+      "urlCible": "/blog/claude-3d-builds-pme",
+      "angle": "Fonctionnalité en bêta sur les offres individuelles Pro, Max et Ultra (pas Team ni Enterprise à l'annonce) : à écrire seulement si la recherche trouve un usage PME réel (prototype de pièce, gabarit, support) et si l'offre s'ouvre aux équipes ; sinon abandonner.",
+      "sourcesALire": [
+        "https://claude.com/blog/claude-3d-builds"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 25 décembre 2026 : annonce « Turn ideas into physical objects with Claude 3D Builds » (claude.com/blog, 21 décembre 2026, lue le 25), non couverte par le site ; offre individuelle, pas d'événement majeur pour une PME au sens de 4.0. Volume non mesuré."
     }
   ]
 }

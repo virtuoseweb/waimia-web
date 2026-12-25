@@ -1,12 +1,15 @@
-import cat from '../donnees/catalogue.mjs';
-const SORTES = { guides: ['guides'], comparatifs: ['comparatifs'], outils: ['outils', 'diagnostics'], articles: ['article'], actualites: ['actualite'] };
-const de = (s) => cat.filter((e) => SORTES[s].includes(e.genre) && !e.noindex);
-const total = Object.keys(SORTES).reduce((a, s) => a + de(s).length, 0);
-const minutes = de('articles').map((e) => e.minutes).sort((a, z) => a - z);
+import { duSite, euros } from '../donnees/code.mjs';
+import { entrees, derniere, jour } from '../gen/scenes/bibliotheque.mjs';
+const { PRICE_FLOOR_EUR: PREMIER, MAINTENANCE_TIERS_EUR: [ENTRETIEN] } = await duSite();
+
+// Un outil n'a pas de thème dans son contenu : le sien est choisi ici, ou deviné à son adresse
+export const RESSOURCES = entrees(['guides', 'comparatifs', 'outils', 'diagnostics', 'article', 'actualite'], { 'choisir-agence-ia-pme': 'conseil', 'claude-rgpd-pme': 'conformite', 'calculateur-roi-ia': 'conseil', 'calendrier-sorties-claude': 'claude', 'charte-ia-entreprise': 'conformite', 'checklist-90-jours-claude': 'claude', 'checklist-systeme-commercial-automatise': 'commercial', 'grille-audit-site-internet': 'web', 'grille-audit-visibilite-ia-geo': 'acquisition', 'grille-cadrage-agent-ia': 'agents', 'grille-taches-a-automatiser': 'automatisation', 'guide-achat-claude-pme': 'claude', 'kit-conformite-claude-entreprise': 'conformite', 'modele-cahier-des-charges-application-metier': 'applications', 'modele-tableau-de-bord-pme': 'donnees', 'pack-skills-claude-pme': 'claude', 'plan-montee-en-competence-ia-equipe': 'formation', 'prix-llm-pme': 'claude' });
+const total = RESSOURCES.length, minutes = RESSOURCES.filter((e) => e.genre === 'article').map((e) => e.minutes).filter(Boolean).sort((a, z) => a - z);
 
 export default {
-  page: { modele: 'hub-ressources', route: '/ressources', requete: '', title: 'Ressources IA pour PME : guides, comparatifs, outils' },
-
+  page: { modele: 'hub-ressources', route: '/ressources', requete: '', title: 'Ressources IA pour PME\u00a0: guides, comparatifs, outils',
+    description: "Guides pratiques, comparatifs d'outils IA, calculateur ROI, checklists et modèles gratuits pour PME. Chaque contenu est daté, signé et relu.",
+    collection: { nom: 'Ressources IA pour PME · Waimia', dit: 'Index de toutes les ressources Waimia\u00a0: guides, comparatifs, outils gratuits et articles, triés par date.' } },
 
   sections: [
     { id: 'heros', fond: 'bleu, jour', 
@@ -14,13 +17,13 @@ export default {
       lede: "Vous avez le temps d'une seule page. Choisissez-la d'après ce que vous voulez en la refermant.",
       reponse: `Waimia publie ${total} ressources sur l'intelligence artificielle pour les PME, de cinq sortes. Un guide déroule un sujet en entier, étape par étape. Un comparatif tranche entre plusieurs options. Un outil rend un chiffre, un niveau ou un document. Un article répond à une question. Une actualité dit ce qu'une annonce change pour vous.`,
       boutons: [['Faire le diagnostic', '/ressources/diagnostics/maturite-ia']],
-      mention: "Dix questions, seul et sans e-mail : un niveau de 1 à 5 et le point à traiter en premier. L'audit gratuit, lui, se fait avec Simon.",
+      mention: "Dix questions, seul et sans e-mail : un niveau de 1 à 5 et le point à traiter en premier. [L'audit gratuit](/audit-ia-pme), lui, se fait avec Simon.",
       presentoir: {
         annonce: "Exemple : la moitié de l'équipe passe déjà par ChatGPT, sur des comptes personnels. Que voulez-vous faire ?",
         faces: [
           { t: 'Un guide', p: "Ouvrir des comptes d'entreprise, du prix du siège aux premiers réglages.", slug: 'chatgpt-business' },
           { t: 'Un comparatif', p: "Ne garder qu'un assistant, et savoir dire pourquoi.", slug: 'chatgpt-claude-gemini-perplexity-pme' },
-          { t: 'Un outil', p: 'Écrire la règle. Neuf articles déjà rédigés, à mettre à votre nom, reçus par e-mail.', slug: 'charte-ia-entreprise' },
+          { t: 'Un outil', p: 'Écrire la règle. Neuf articles déjà rédigés, à mettre à votre nom, en Word ou en PDF.', slug: 'charte-ia-entreprise' },
           { t: 'Un article', p: 'Savoir ce que deviennent leurs anciennes conversations.', slug: 'fusionner-chatgpt-personnel-business' },
           { t: 'Une actualité', p: "Décider si le nouveau modèle mérite un essai, et ce qu'il vaut mieux laisser éteint.", slug: 'gpt-6-3-astra-pme' },
         ],
@@ -48,7 +51,6 @@ export default {
       signature: 'Chaque contenu est daté et relu. Les articles sont signés [Simon Beros](/equipe/simon-beros).' },
 
     { id: 'liste', fond: 'papier', 
-      source: { liste: 'donnees/catalogue.json : guides, comparatifs, outils, diagnostics, article, actualite', sujets: { 'choisir-agence-ia-pme': 'conseil', 'claude-rgpd-pme': 'conformite', 'calculateur-roi-ia': 'conseil', 'calendrier-sorties-claude': 'claude', 'charte-ia-entreprise': 'conformite', 'checklist-90-jours-claude': 'claude', 'checklist-systeme-commercial-automatise': 'commercial', 'grille-audit-site-internet': 'web', 'grille-audit-visibilite-ia-geo': 'acquisition', 'grille-cadrage-agent-ia': 'agents', 'grille-taches-a-automatiser': 'automatisation', 'guide-achat-claude-pme': 'claude', 'kit-conformite-claude-entreprise': 'conformite', 'modele-cahier-des-charges-application-metier': 'applications', 'modele-tableau-de-bord-pme': 'donnees', 'pack-skills-claude-pme': 'claude', 'plan-montee-en-competence-ia-equipe': 'formation', 'prix-llm-pme': 'claude' } },
       h2: `${total} ressources, deux questions pour en garder quelques-unes`,
       filtre: {
         invitation: 'Que cherchez-vous ? Triez la liste',
@@ -104,7 +106,7 @@ export default {
       h2: 'Nos réponses à quatre questions posées à Google',
       intro: "La réponse, puis la page à lire.",
       cas: [
-        { q: 'Agent IA sur mesure ou logiciel SaaS du marché : lequel revient le moins cher sur un an ?', r: "L'abonnement : Dust, par exemple, coûte 1 440 € HT par an à cinq personnes, 2 880 € à dix. Un premier agent sur mesure part de 3 188 € HT la première année : 2 000 € pour le construire, 99 € par mois pour l'héberger et le maintenir. L'usage du modèle d'IA s'ajoute. L'un aide chacun, l'autre travaille seul : voyez [Dust ou agent sur mesure](/blog/dust-vs-agent-sur-mesure)." },
+        { q: 'Agent IA sur mesure ou logiciel SaaS du marché : lequel revient le moins cher sur un an ?', r: `L'abonnement : Dust, par exemple, coûte 1 440 € HT par an à cinq personnes, 2 880 € à dix. Un premier agent sur mesure part de ${euros(PREMIER + 12 * ENTRETIEN)} HT la première année : ${euros(PREMIER)} pour le construire, ${euros(ENTRETIEN)} par mois pour l'héberger et le maintenir. L'usage du modèle d'IA s'ajoute. L'un aide chacun, l'autre travaille seul : voyez [Dust ou agent sur mesure](/blog/dust-vs-agent-sur-mesure).` },
         { q: 'Quelle alternative no-code pour créer un logiciel métier sur mesure ?', r: "Lovable, qui écrit l'application à partir de vos phrases, suffit pour montrer une idée vite. Avant d'y mettre de vrais clients, lisez [Lovable ou développement sur mesure](/ressources/comparatifs/lovable-vs-developpement-sur-mesure)." },
         { q: 'Quel logiciel de GED avec IA pour une PME ?', r: "Pour interroger quelques dizaines de pages, un projet Claude suffit. Au-delà, une [base de connaissance IA](/services/base-de-connaissance-ia) répond d'après vos documents et cite ses sources." },
         { q: 'Quelle agence no-code pour une PME B2B ?', r: "Celle qui montre un outil en service, vous remet les accès sur demande et déconseille parfois le sien. Nos outils : Lovable, et Make ou n8n pour relier vos logiciels. Pour comparer : [dix critères, huit agences et la nôtre](/ressources/guides/choisir-agence-ia-pme)." },
@@ -117,7 +119,6 @@ export default {
       h2: 'Une page ne connaît pas votre entreprise',
       texte: "Elle ne sait ni ce que vous refaites à la main, ni ce que cela vous coûte. En 45 minutes de visio, Simon regarde une tâche de votre semaine, et vous recevez par écrit ce qu'il ferait en premier. Vous préférez commencer seul ? Le [diagnostic de maturité](/ressources/diagnostics/maturite-ia) prend quatre minutes.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      lettre: { t: 'Ou notre lettre', p: 'Nos notes de terrain, une fois par mois au plus.', champ: 'Votre e-mail', envoyer: 'Recevoir la lettre', mention: 'Désinscription en un clic.' },
-      maj: 'Mise à jour le 24 décembre 2026.' },
+      maj: `Mise à jour le ${jour(derniere(RESSOURCES))}.` },
   ],
 };

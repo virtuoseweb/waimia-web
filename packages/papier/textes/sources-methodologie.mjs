@@ -1,13 +1,15 @@
-export default {
-  page: { modele: 'sources-methodologie', route: '/sources-methodologie', requete: '', title: "Sources et méthodologie : d'où viennent nos chiffres" },
+// La dernière révision : affichée sous le titre, et donnée aux moteurs par la route
+const REVISE = '2026-12-24', enClair = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+export default {
+  page: { modele: 'sources-methodologie', route: '/sources-methodologie', requete: '', title: "Sources et méthodologie\u00a0: d'où viennent nos chiffres", description: 'Comment Waimia source ses affirmations\u00a0: cas clients first-party, données marché depuis des sources tierces nommées et datées, zéro chiffre fabriqué.', revise: REVISE },
 
   sections: [
     { id: 'heros', fond: 'papier, bleu, plein jour', 
       fil: [['Accueil', '/'], ['Sources et méthodologie']],
       h1: 'Sources et méthodologie.',
       reponse: "Un résultat chiffré publié par Waimia est mesuré, estimé ou repris d'une source publique. Mesuré, il porte son outil et sa date. Estimé, il le dit. Repris, il renvoie à sa source. Et quand rien n'a été relevé, la fiche du client l'écrit.",
-      revision: 'Dernière révision le 24 décembre 2026.',
+      revision: `Dernière révision le ${enClair(REVISE)}.`,
       sommaire: [['Les six étiquettes', '#etiquettes'], ['Suivre un chiffre', '#suivre'], ['Les sources les plus citées', '#etudes'], ['Signaler une erreur', '#erreur']] },
 
     { id: 'etiquettes', ancres: ['familles'], fond: 'clair', 
@@ -33,7 +35,7 @@ export default {
         ['Ce que 100 ne dit pas', "Que chaque visiteur attend aussi peu. Le test imite un téléphone de milieu de gamme ([aide de Google](https://developers.google.com/speed/docs/insights/v5/about?hl=fr), lue le 24 décembre 2026)."],
         ["Ce qui n'est pas mesuré", "Les demandes que le site apporte. Les douze heures de publication ramenées à une sont une estimation : aucun rapport à ouvrir."]] },
 
-    { id: 'etudes', ancres: ['sources', 'source-afnic'], fond: 'clair', 
+    { id: 'etudes', ancres: ['sources'], fond: 'clair', 
       h2: 'Trois de nos cinq sources les plus citées parlent de leur propre produit',
       intro: "Un éditeur ne dira pas si son produit vous convient. Une autorité explique la règle, sans voir votre cas.",
       table: { legende: 'Compte du 24 décembre 2026, sur nos 373 pages.', tetes: ['Source, et nos pages qui la citent', 'Ce que nous y prenons', "Où elle s'arrête", 'Page relue le 24 décembre 2026'], lignes: [
@@ -43,7 +45,7 @@ export default {
         ['Google, 38 pages', "Comment entrer dans son moteur et ses réponses d'IA", "Suivre tous ses conseils n'assure pas d'y figurer", "[Se préparer aux réponses d'IA de Google](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)"],
         ['Commission européenne, 34 pages', "Les obligations de l'AI Act, le règlement européen sur l'IA", "Ses résumés n'ont pas de valeur juridique, écrit-elle", "[L'article 50, sur la transparence](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50)"],
       ] },
-      note: "Toute autre étude est citée là où vous l'avez lue." },
+      note: "Toute autre étude est citée là où vous l'avez lue. Celle de l'Afnic, sur la page [Maintenance de site](/services/maintenance-growth), date de 2025 : 61 % des TPE et PME ne surveillent pas, ou pas vraiment, leurs actions d'acquisition et de fidélisation sur internet ([l'étude, en\u00a0PDF](https://www.afnic.fr/wp-media/uploads/2026/02/Etude-Afnic-Reussir-Avec-le-Web-2025.pdf))." },
 
     { id: 'regles', ancres: ['engagement'], fond: 'papier', 
       h2: 'Un chiffre mesuré porte son outil et sa date. Une estimation le dit.',

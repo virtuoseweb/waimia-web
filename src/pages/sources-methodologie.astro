@@ -1,57 +1,15 @@
 ---
-// Page · /sources-methodologie · Sources et méthodologie (transparence E-E-A-T / GEO)
+// Route · /sources-methodologie · ce que valent les chiffres du site : étiquettes, sources, dates de lecture.
+// Texte : packages/papier/textes/sources-methodologie.mjs. Dessin : packages/papier/gen/sources-methodologie-v6.mjs.
+// Les fiches de cas y renvoient par leur étiquette (src/lib/templates/case-study.ts),
+// la page Maintenance par l'ancre #source-afnic : la garder.
 export const prerender = true;
 
-// Composé de · TrustLegalTemplate (masthead + TOC sticky + sections empilées + CTA band)
-// Pattern identique à /mentions-legales (page de confiance statique, FR monolingue
-// en prod via le court-circuit hasBilingualMirror ; contenu bilingue inline via <Bi>).
-//
-// Raison d'être : cette page est liée depuis l'étiquette de provenance des fiches de cas
-// (`src/lib/templates/case-study.ts` : « Projet réalisé », « Projet en cours » ou
-// « Projet interne · Waimia ») et depuis /services/maintenance-growth (ancre `#source-afnic`).
-// Elle dit ce que chaque étiquette veut dire et recense cinq données de marché.
-//
-// Template-as-data (V5, 2026-07-19) : contenu en JSON (src/content/legal/sources-methodologie.json).
-// Sections pré-rendues (headlineHtml/ledeHtml/sectionsHtml) capturées depuis le rendu réel,
-// même idiome que `body_sections[].html_fr` (cases/secteurs), injectées via `set:html`.
+import Papier from '../layouts/Papier.astro';
+import { pageUnique, texteLegalDe } from '../lib/papier';
 
-import { getEntry } from 'astro:content';
-import TrustLegalTemplate from '../components/templates/TrustLegalTemplate.astro';
-import Callout from '../components/editorial/Callout.astro';
-
-const entry = await getEntry('legal', 'sources-methodologie');
-if (!entry) throw new Error('Collection "legal" · entrée "sources-methodologie" introuvable.');
-const d = entry.data;
+const { contenu, page, jsonLd } = await pageUnique('sources-methodologie');
+const { title, description, route } = contenu.page;
+const revisedAt = contenu.page.revise as string;
 ---
-<TrustLegalTemplate
-  title={d.title!}
-  description={d.description!}
-  kickerFr={d.kickerFr!}
-  kickerEn={d.kickerEn!}
-  ctaSubjectFr={d.ctaSubjectFr!}
-  ctaSubjectEn={d.ctaSubjectEn!}
-  revisedAt={d.revisedAt!}
-  version={d.version}
-  sections={d.toc!}
-  legalFooterFr={d.legalFooterFr}
-  legalFooterEn={d.legalFooterEn}
->
-  <Fragment slot="headline" set:html={d.headlineHtml} />
-  <Fragment slot="lede" set:html={d.ledeHtml} />
-  <Fragment slot="sections" set:html={d.sectionsHtml} />
-</TrustLegalTemplate>
-
-{/* Instance masquée : force le bundling du CSS scopé de Callout (cf commentaire cgv.astro),
-    y compris le footer `cite` (cette page en compte le plus, variant="note" cite="..."). */}
-<div style="display:none" aria-hidden="true">
-  <Callout variant="note" cite="_"><p>_</p></Callout>
-</div>
-
-<style>
-  /* Ancres stables « chiffre cité → sa source » : deep-link depuis les surfaces qui
-     affichent une stat (home ProofBar, pages secteurs, cas). Offset anti-masthead sticky.
-     :global() (V5, 2026-07-19) : le contenu `.source-anchor` vit désormais en JSON, injecté
-     via `set:html` (sectionsHtml), donc hors de la portée du scoping CSS `data-astro-cid`
-     de CE fichier ; le sélecteur doit rester global pour continuer à matcher. */
-  :global(.source-anchor) { scroll-margin-top: 100px; }
-</style>
+<Papier title={title} description={description} jsonLd={[...jsonLd, texteLegalDe({ title, description, revisedAt }, route)]} page={page} />

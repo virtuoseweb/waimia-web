@@ -20,7 +20,7 @@ export const etapes = (liste) => `<ol class="etapes">${liste.map((e) => `<li><di
 
 export const temoin = ({ img, alt, l = 900, h = 640, nom, chiffre = '', fait = '', texte, href, lien: t }) => `<figure class="temoin"><div class="tem-photo"><img src="${img}" alt="${alt}" width="${l}" height="${h}" loading="lazy"></div><figcaption><p class="tem-nom">${nom}</p>${chiffre ? `<p class="tem-chiffre"><b>${chiffre}</b> ${fait}</p>` : ''}${texte}${href ? `<p>${lien(t, href, 'lien')}</p>` : ''}</figcaption></figure>`;
 
-export const aparte = ({ titre, texte, ton = 'note' }) => `<aside class="aparte ap-${ton}"><p class="ap-t">${titre}</p>${texte}</aside>`;
+export const aparte = ({ titre, texte, ton = 'note' }) => `<aside class="aparte ap-${ton}">${titre ? `<p class="ap-t">${titre}</p>` : ''}${texte}</aside>`;
 
 export const questions = ({ id = 'questions', titre, intro = '', liste, fond = 'pale' }) => section({ id, fond, classe: 'questions', corps: `<div class="q-tete"><h2 class="titre" id="t-${id}">${titre}</h2>${intro}</div><div class="qr">${liste.map((q, i) => `<details${i ? '' : ' open'}><summary><span>${q.q}</span></summary><div class="rep">${q.r}</div></details>`).join('')}</div>` });
 

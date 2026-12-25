@@ -1,6 +1,5 @@
 export default {
-  page: { modele: 'methode', route: '/agence/methode', requete: '', title: 'Mission IA en 4 étapes : audit gratuit, pilote, transfert' },
-
+  page: { modele: 'methode', route: '/agence/methode', requete: '', title: 'Mission IA en 4 étapes\u00a0: audit gratuit, pilote, transfert', description: "Les 4 étapes d'une mission IA Waimia\u00a0: audit gratuit de 45 min, pilote en production, mesure sur vos données, transfert du code et des workflows." },
 
   sections: [
     { id: 'heros', fond: 'nuit (sombre)', 

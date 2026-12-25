@@ -18,7 +18,7 @@
  * API Resend · https://resend.com/docs/api-reference/emails/send-email
  *   POST https://api.resend.com/emails
  *   Authorization: Bearer ${apiKey}
- *   Body: { from, to, subject, html | text, reply_to, tags, attachments }
+ *   Body: { from, to, subject, html, text, reply_to, tags, attachments }
  *   attachments[] : { filename, content } (content = Base64 ; 40 Mo max par e-mail
  *   après encodage Base64, doc Resend consultée le 2026-10-05).
  *
@@ -28,6 +28,7 @@
  */
 
 import { SITE } from "../site.config";
+import { enTexte } from "./emails/_texte";
 import { maskEmail } from "./mask-email";
 
 /** Au-delà, Resend est tenu pour en panne : un service muet ne retient jamais le formulaire. */
@@ -119,6 +120,8 @@ export async function sendEmail({
     to: Array.isArray(to) ? to : [to],
     subject,
     html,
+    // Sans elle, Resend en tirerait une du HTML : la nôtre garde les adresses entières et l'ordre de lecture.
+    text: enTexte(html),
     reply_to: replyTo ?? EMAIL_REPLY_TO,
     ...(tags && tags.length > 0 ? { tags } : {}),
     ...(attachments && attachments.length > 0 ? { attachments } : {}),

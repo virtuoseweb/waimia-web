@@ -6,13 +6,16 @@
  * collections passées par leurs schémas, et le code du site qui décide de ce qui s'affiche. Un nom manquant
  * arrête la construction. `packages/papier/bin/importe.mjs` donne la même chose sans construire le site.
  */
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { getCollection, type CollectionKey } from 'astro:content';
 import type { Contenu, PagePapier } from '@waimia/papier';
+import { allege } from '@waimia/papier/allege';
 import { COLLECTIONS, ouvre, type Entree, type Papier } from '@waimia/papier/site';
 import * as gabarits from '@waimia/ds-kernel/templates';
+import * as charte from '../data/charte-ia-pme';
+import * as checklist from '../data/checklist-90-jours-claude';
 import * as aEviter from '../data/depublished';
 import * as conversion from '../data/conversion';
 import * as eeat from '../data/eeat-proposals';
@@ -25,6 +28,7 @@ import * as devis from './custom-estimate';
 import { listFormations } from './formations';
 import * as dessinsDeTete from './hero-illustrations';
 import { HREFLANG } from './i18n';
+import * as maillage from './internal-mesh';
 import * as appel from './quick-call';
 import { relanceEnabled } from './relance';
 import * as references from './resolve-section-refs';
@@ -37,12 +41,16 @@ import * as gabaritCas from './templates/case-study';
 import * as gabaritLanding from './templates/landing';
 import * as gabaritMetier from './templates/sector';
 import { breadcrumbs, faqPage, videoObject } from './seo';
+import { buildArticle, type BuildArticleInput } from './seo/schema-builder';
 
 const RACINE = process.cwd();
+// sharp vient avec astro, postcss avec vite (pnpm strict), comme dans src/integrations/responsive-images.mjs.
+const depuisAstro = createRequire(createRequire(path.join(RACINE, 'package.json')).resolve('astro/package.json'));
+const depuisVite = createRequire(depuisAstro.resolve('vite/package.json'));
 const CODE = {
-  ...gabarits, ...gabaritMetier, ...gabaritCas, ...gabaritLanding, ...casDesMetiers, ...references, ...surtitres,
+  ...gabarits, ...gabaritMetier, ...gabaritCas, ...gabaritLanding, ...casDesMetiers, ...maillage, ...references, ...surtitres,
   ...appel, ...devis, ...dessinsDeTete, ...dates, ...services, ...prix, ...taxonomies, ...conversion, ...eeat,
-  ...casDuMarche, ...aEviter, ...site,
+  ...casDuMarche, ...aEviter, ...charte, ...checklist, ...site,
 };
 const ressources = import.meta.glob<{ data?: unknown }>('../data/lead-magnets/*.ts');
 
@@ -72,8 +80,6 @@ async function lis(collection: string): Promise<Entree[]> {
 
 async function prepare(): Promise<Papier> {
   const contenus = new Map(await Promise.all(COLLECTIONS.map(async (c) => [c, await lis(c)] as const)));
-  // sharp vient avec astro (pnpm strict), comme dans src/integrations/responsive-images.mjs.
-  const depuisAstro = createRequire(createRequire(path.join(RACINE, 'package.json')).resolve('astro/package.json'));
   return ouvre({
     SITE: RACINE,
     contenus: (collection) => contenus.get(collection) ?? [],
@@ -121,6 +127,10 @@ function donneesDuCorps({ page: { route }, sections }: Contenu, { corps }: PageP
   ];
 }
 
+// Une page ne porte que les règles de style qu'elle emploie : la moitié du poids en moins.
+const FORMULAIRES = readFileSync(path.join(RACINE, 'src/scripts/papier-formulaires.ts'), 'utf8');
+const legere = (page: PagePapier): PagePapier => ({ ...page, css: allege(depuisVite('postcss'), { ...page, plus: FORMULAIRES }) });
+
 interface PageMontee { contenu: Contenu; page: PagePapier; jsonLd: Array<Record<string, unknown>> }
 
 /**
@@ -129,11 +139,37 @@ interface PageMontee { contenu: Contenu; page: PagePapier; jsonLd: Array<Record<
  */
 export async function pagePapier(collection: string, slug: string): Promise<PageMontee> {
   const { contenu, page } = await (await ouvrePapier()).page(collection, slug);
-  return { contenu, page, jsonLd: donneesDuCorps(contenu, page) };
+  return { contenu, page: legere(page), jsonLd: donneesDuCorps(contenu, page) };
 }
+
+const jour = (d: Date | string): string => new Date(d).toISOString().slice(0, 10);
+interface Lecture { title_fr: string; description_fr: string; publishedAt: Date; updatedAt?: Date }
+
+/** Les données structurées « article » d'un contenu à lire. `plus` : ce que sa famille y ajoute (auteur, sources…). */
+export const articleDe = (d: Lecture, url: string, plus: Partial<BuildArticleInput> = {}) =>
+  buildArticle({
+    headline: d.title_fr,
+    description: d.description_fr,
+    datePublished: jour(d.publishedAt),
+    dateModified: d.updatedAt ? jour(d.updatedAt) : undefined,
+    mainEntityOfPage: url,
+    ...plus,
+  });
+
+/** Les données structurées d'un texte légal : une page du site, avec la date de sa dernière révision. */
+export const texteLegalDe = (d: { title?: string; description?: string; revisedAt?: string }, chemin: string) => ({
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: d.title,
+  description: d.description,
+  url: `${CODE.SITE.url}${chemin.replace(/\/$/, '')}`,
+  dateModified: d.revisedAt,
+  inLanguage: HREFLANG.fr,
+  isPartOf: { '@type': 'WebSite', '@id': `${CODE.SITE.url}/#website` },
+});
 
 /** Une page qui n'existe qu'une fois ('index-secteurs', 'modeles-ia') : son texte est dans packages/papier/textes. */
 export async function pageUnique(nom: string): Promise<PageMontee> {
   const { contenu, page } = await (await ouvrePapier()).unique(nom);
-  return { contenu, page, jsonLd: donneesDuCorps(contenu, page) };
+  return { contenu, page: legere(page), jsonLd: donneesDuCorps(contenu, page) };
 }

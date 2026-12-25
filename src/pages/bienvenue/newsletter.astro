@@ -1,21 +1,13 @@
 ---
-// Page · /bienvenue/newsletter · Welcome post-signup newsletter
+// Route · /bienvenue/newsletter · la page qui remercie après l'inscription à la lettre, dans le nouveau design. Jamais dans l'index.
+// Le texte est dans src/content/legal/bienvenue-newsletter.json.
 export const prerender = true;
 
-// Template-as-data (V5, 2026-07-19) : contenu en JSON (src/content/legal/bienvenue-newsletter.json).
 import { getEntry } from 'astro:content';
-import WelcomeTemplate from '../../components/templates/WelcomeTemplate.astro';
+import Papier from '../../layouts/Papier.astro';
+import { pagePapier } from '../../lib/papier';
 
-const entry = await getEntry('legal', 'bienvenue-newsletter');
-if (!entry) throw new Error('Collection "legal" · entrée "bienvenue-newsletter" introuvable.');
-const d = entry.data;
+const d = (await getEntry('legal', 'bienvenue-newsletter'))!.data;
+const { page, jsonLd } = await pagePapier('legal', 'bienvenue-newsletter');
 ---
-<WelcomeTemplate
-  title={d.title!}
-  description={d.description!}
-  kicker={d.kicker!}
-  nextSteps={d.nextSteps!}
->
-  <Fragment slot="headline" set:html={d.headlineHtml} />
-  <Fragment slot="lede" set:html={d.ledeHtml} />
-</WelcomeTemplate>
+<Papier title={d.title!} description={d.description!} jsonLd={jsonLd} noindex page={page} />

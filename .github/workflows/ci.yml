@@ -219,6 +219,10 @@ jobs:
       - name: Gate qualité statique sur le build de production (liens internes, titres, alt)
         run: node scripts/check-static-quality.mjs
 
+      # Vercel refuse une fonction de plus de 250 Mo, et aucune preview ne le dirait avant la mise en ligne.
+      - name: Gate fonction serveur (poids, documents à joindre)
+        run: node scripts/check-fonction.mjs
+
       # Taux horaire et paliers de maintenance : source unique src/data/pricing.ts, aucun
       # montant horaire en dur dans le contenu, aucun jeton {{prix.*}} non résolu dans le build.
       - name: Gate prix (source unique du taux horaire)

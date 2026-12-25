@@ -24,8 +24,10 @@ function complete(S, mod, v, id) {
     const lignes = [v.siege ? COMMUN.chezNous : va, audit, ...(/999\s*€/.test(dit) ? [COMMUN.cadrage] : []), ...reste];
     h += voie(v, 0, { ciel: D ? 'var(--papier)' : 'var(--fond)' }) + tarif({ id: servi?.id || 'prix', h2: servi?.h2 || (v.siege ? C.h2Siege : C.h2.replace('{v}', `à ${v.nom}`)), texte: servi?.corps.map((x) => x.p), lignes, note: C.note }, U);
   }
-  if (!id('vitres')) { const P = COMMUN.projets, { h2, ordre } = P[slug] || P.partout; h += voie(v, 1) + projets({ id: 'projets', h2, texte: P.texte, raison: P.raison, cartes: ordre.map((k) => P.cartes[k]), commun: 1 }, U, { v }); }
-  S[apres] += h; if (!id('quai')) S[Q] = quaiCommun(v, COMMUN.metiers, 'metiers') + S[Q];
+  if (!id('vitres')) { const P = COMMUN.projets, { h2, ordre, ici } = P[slug] || P.partout; h += voie(v, 1) + projets({ id: 'projets', h2, texte: ici ? P.texte : `Aucun n'est à ${v.nom}. ${P.texte}`, raison: P.raison, cartes: ordre.map((k) => P.cartes[k]), commun: 1 }, U, { v }); }
+  S[apres] += h; if (!id('quai')) S[Q] = quaiCommun(v, COMMUN.metiers(slug), 'metiers') + S[Q];
+  const tout = Object.values(S).join(''), forme = mod.sections.find((s) => s.bloc === 'partie' && /^formation ia/i.test(s.h2)), mots = [[D, 'À distance ou sur place'], [/<section class="ip-e" id="([^"]+)"/.exec(tout)?.[1], 'Prix'], ['projets', 'Projets'], [forme?.id, 'Formation IA'], ['metiers', 'Votre métier'], [Q, 'Questions']].filter(([a]) => a && tout.includes(`id="${a}"`));
+  for (const k of Object.keys(S)) S[k] = S[k].replace(/(<nav class="mo-ic"[^>]*><ul>)[\s\S]*?(<\/ul><\/nav>)/, (t, a, b) => a + mots.map(([x, m], i) => `<li${i > 1 ? ' class="ic-bas"' : ''} style="--i:${i}"><a href="#${x}">${m}</a></li>`).join('') + b);
 }
 const ANCIENNE = /(<figure class="mo-fig"[^>]*>)<div class="theatre"[\s\S]*?<\/div>((?:<figcaption[\s\S]*?<\/figcaption>)?<\/figure>)/g;
 export function finir(S, { mod }) {
@@ -45,6 +47,7 @@ export function finir(S, { mod }) {
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<h[123]\b[\s\S]*?<\/h[123]>/g, (h) => h.replace(/\b(agents?|agences?) (IA|LLM)\b/gi, '$1&nbsp;$2'));
 }
 export const cssFin = `${cssObjets}
+.qr summary{text-wrap:balance}
 .ip-pl{display:inline-flex;align-items:center;gap:12px}.ip-tr{flex:none;width:auto;height:38px;overflow:visible}.ig-t1{fill:var(--papier);stroke:var(--champ);stroke-width:2.200;stroke-linejoin:round}.ig-t2{fill:var(--b76);stroke:var(--champ);stroke-width:2}.ig-t3{fill:var(--champ)}.ig-t4{fill:none;stroke:var(--b52);stroke-width:1.800;stroke-linecap:round}
 .tab-boite .tab tr:has(.ip-pl-o)>*{--t:var(--nuit);--t2:var(--nuit);background:var(--lum)!important}.tab tr:has(.ip-pl-o)>:first-child{box-shadow:-20px 0 0 var(--lum)}.tab tr:has(.ip-pl-o)>:last-child{box-shadow:20px 0 0 var(--lum)}.ip-pl-o{font-weight:800}.ip-pl-o::before,.ip-pl-o::after{background:var(--lum)!important}.ip-pl-o .ip-tr{height:44px}@media (max-width:900px){.tab-boite:has(.ip-pl){padding:20px 16px 18px;margin-inline:-4px}.tab-boite:has(.ip-pl) .tab caption{padding-bottom:12px;font-size:19px}.tab-boite:has(.ip-pl) .tab tbody th{padding-top:11px}.tab-boite:has(.ip-pl) .tab tbody tr{padding-bottom:12px}.tab-boite:has(.ip-pl) .tab td.cle{display:flex;align-items:center;gap:10px;margin-right:0}.tab-boite:has(.ip-pl) .tab td.cle::before{flex:none;margin:0}.tab-boite:has(.ip-pl) .tab td.cle .ip-pl{flex:0 1 auto;padding:5px 16px 5px 12px}.tab-boite:has(.ip-pl) .tab-note{margin-top:2px}.ip-pl{display:inline-flex;width:auto;gap:8px;padding:6px 14px 6px 12px;vertical-align:middle}.ip-tr{height:28px}.ip-pl-o .ip-tr{height:30px}.tab-boite .tab tr:has(.ip-pl-o)>*{background:none!important;box-shadow:none!important}.tab tbody tr:has(.ip-pl-o){margin-inline:-18px;padding-inline:18px;background:var(--lum)}.tab-boite:has(.ip-pl) .tab tbody tr:not(:has(.ip-pl-o)) th::before,.tab-boite:has(.ip-pl) .tab tbody tr:not(:has(.ip-pl-o)) th::after{background:var(--lum)}}
 /* le déroulé est le tableau des départs : une étape par ligne, le sort du plan sur un volet, et une seule ligne allumée */

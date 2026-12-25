@@ -13,11 +13,12 @@ export const titre = (h) => h.replace(/ (dès) (?=\d)/gi, ' $1&nbsp;').replace(/
 const COURT = /^(?:de|du|des|à|au|aux|en|et|ou|la|le|les|un|une|d|l|pour|par|sur|avec|qui|que|sans|dans|être|:|vos|vous|votre|nos|notre|l’agent|se)$/i;
 const tient = (t, g) => { let a = 20, b = 6000; while (b - a > 1) { const m = (a + b) / 2; lignesDe(t, 100, m, g) === 1 ? (b = m) : (a = m); } return b / 100; };
 export const large = (t, g = 800) => (/ /.test(t.trim()) ? tient(t.trim(), g) : tient(`i ${t.trim()}`, g) - tient('i i', g) + (g >= 800 ? .278 : .29));
-export const coupe = (texte, { l, h, il = 1, max = 120, nmin = 1, nmax = 5, retrait = 0 }) => {
+// sens : au téléphone, où le titre tient en quatre ou cinq lignes, une ligne finit sur le deux-points et le nom de l'outil reste avec « Agence »
+export const coupe = (texte, { l, h, il = 1, max = 120, nmin = 1, nmax = 5, retrait = 0, sens = 0 }) => {
   const M = nu(texte).replace(/ ([:;?!»])/g, '\u00a0$1').split(' '); let best = null;
   const essaie = (k, i, L) => { if (k === 1) { note([...L, M.slice(i).join(' ')]); return; } for (let j = i + 1; j <= M.length - k + 1; j++) essaie(k - 1, j, [...L, M.slice(i, j).join(' ')]); };
   const W = new Map(), w = (x) => { if (!W.has(x)) W.set(x, large(x)); return W.get(x); };
-  const note = (L) => { let m = 0, pen = 0; L.forEach((x, i) => { m = Math.max(m, w(x) + (i === L.length - 1 ? retrait : 0)); if (i < L.length - 1 && COURT.test(x.split(/[ \u00a0]/).at(-1))) pen += .3; if (i < L.length - 1 && !/[ \u00a0]/.test(x)) pen += .07; if (i && /^[A-Z]{2,4}\b/.test(x)) pen += .2; }); if (L.at(-1).length < 8) pen += .15; if (L.slice(1, -1).some((x) => w(x) < m * .45)) pen += .14; const c = Math.min(max, l / m, h / (L.length * il)), v = c * (1 - pen); if (!best || v > best.v + .01) best = { v, c, L }; };
+  const note = (L) => { let m = 0, pen = 0; L.forEach((x, i) => { m = Math.max(m, w(x) + (i === L.length - 1 ? retrait : 0)); const fin = x.split(/[ \u00a0]/).at(-1); if (i < L.length - 1 && COURT.test(fin) && !(sens && fin === ':')) pen += .3; if (i < L.length - 1 && !/[ \u00a0]/.test(x)) pen += !i && sens ? sens : .07; if (sens && /[:?!] ./.test(x)) pen += sens; if (i && /^[A-Z]{2,4}\b/.test(x)) pen += .2; }); if (L.at(-1).length < 8) pen += sens ? .3 : .15; if (L.slice(1, -1).some((x) => w(x) < m * .45)) pen += .14; const c = Math.min(max, l / m, h / (L.length * il)), v = c * (1 - pen); if (!best || v > best.v + .01) best = { v, c, L }; };
   for (let k = nmin; k <= Math.min(nmax, M.length); k++) if (k < 4 || M.length < 23) essaie(k, 0, []); else break;
   return { l: best.L, c: Math.floor(best.c * 10) / 10 };
 };

@@ -31,6 +31,8 @@ export const site = () => { const S = T['site-web-logiciel'];
 <div class="ag-ve" data-visuel>${S.verdicts.map(([a, b], i) => `<div style="--j:${i}">${svg(`0 -76 ${W} 280`, REMEDES[i]?.() || '')}<h3>${a}</h3><p>${b}</p></div>`).join('')}</div></section>`; };
 export const fin = () => `<div class="ag-fin" aria-hidden="true" data-visuel><span class="ag-fv"></span><span class="ag-fd">${CHANTIERS.map((t, i) => drapeau({ ...t, x: [330, 130][i] ?? 60, y: 0 })).join('')}</span>${svg('-90 -232 180 236', [0, 1].map((t) => `<g class="ag-pas${t}">${depart(t)}</g>`).join(''), 'ag-elle')}</div>`;
 export const cssSuite = `
+/* l'en-tête reste à l'écran : un titre visé par un lien s'arrête dessous */
+.page :is(.ag-rep,.ag-pre,.ag-der,.ag-liv,.ag-apr,.ag-inu,.ag-sit){scroll-margin-top:28px}@media (max-width:900px){.page :is(.ag-rep,.ag-pre,.ag-der,.ag-liv,.ag-apr,.ag-inu,.ag-sit){scroll-margin-top:42px}}
 .page .ag-apr{--ag-il:var(--loin);--ag-om:var(--mi);--qh:58px;--gd:clamp(28px,4.4vw,64px);position:relative;background:var(--fond);color:var(--sur-champ);padding:clamp(60px,9vh,96px) 0 clamp(50px,7vh,76px);overflow:hidden;overflow:clip}.ag-apr>:not(.ag-sol2){position:relative}
 .ag-apr .ag-sol2{left:-20%;top:-10%;width:140%;height:120%;opacity:.6}
 .ag-ah{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px clamp(36px,6vw,96px);padding:0 var(--marge);align-items:end}.page .ag-ah h2{color:var(--sur-champ);font-size:clamp(34px,3.9vw,56px);line-height:1.02;text-wrap:balance}.ag-ah>div>p{margin-top:16px!important;font-size:20px;color:var(--sur-champ-2)}

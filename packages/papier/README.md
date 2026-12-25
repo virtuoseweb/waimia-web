@@ -1,6 +1,6 @@
 # `@waimia/papier` : le nouveau design
 
-Ce paquet monte les pages du nouveau design en HTML complet, ordinateur et téléphone. Le site passe au nouveau design route par route : les quinze métiers, `/secteurs` et `/modeles-ia` d'abord (25 décembre 2026).
+Ce paquet monte les pages du site en HTML complet, ordinateur et téléphone. Toutes les pages publiques passent par lui depuis le 25 décembre 2026. Il est la source du design : une maquette reprise dans un artefact part d'ici et y revient.
 
 ```bash
 node essai.mjs blog/mon-article      # monte un contenu du site et dit ce qui ne va pas : phrase perdue, image absente, ancre morte, titre abîmé
@@ -15,12 +15,14 @@ node bin/importe.mjs services site-web-ia    # écrit le texte converti d'un con
 | --- | --- |
 | `pages.json` | les 46 modèles, leur version et leur module |
 | `gen/` | un module par page, les scènes et les affiches (`gen/scenes/`) |
-| `textes/` | le texte des 46 pages témoins ; une page du site lit le sien dans `src/content` |
+| `textes/` | le texte des 46 pages témoins ; une page du site lit le sien dans `src/content`. `outils-en-ligne.mjs` : ce que la charte, la checklist et la grille des tâches écrivent autour de leur contenu |
 | `kit-v15/` | les pièces communes : couleurs, titres, en-tête, pied, trait, mouvement |
-| `donnees/` | la liste des pages, leurs titres courts, le cadrage des affiches |
+| `donnees/` | la liste des pages, leurs titres courts, le cadrage des affiches, les mots que les modèles écrivent (`mots-du-site.json`), les prix et adresses du site (`code.mjs`) |
 | `bin/` | le convertisseur de contenu, la liste des pages, la lecture des affiches |
 | `site.mjs` | la porte entre le site et le paquet : `ouvre()`, puis `page(collection, slug)` ou `unique(nom)` |
 | `rend.mjs` | une page prête pour le site : images servies, liens relatifs, `<main>`, menu et pied communs |
+| `aussi.mjs` | « Sur le même sujet » : les liens calculés par `src/lib/internal-mesh.ts`, et la date de mise à jour |
+| `allege.mjs` | la feuille de style de la page, réduite aux pièces qu'elle montre |
 | `formulaires.mjs` | où part chaque formulaire d'une page montée, et ses champs de garde |
 | `hors-build.mjs` | le même générateur ouvert sans construire le site, pour `essai.mjs` et les tests |
 | `images.json` | l'image du site derrière chaque adresse de maquette ; les captures ajoutées pour ce design sont dans `public/images/papier/` |
@@ -68,15 +70,20 @@ Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à 
 | --- | --- |
 | la lettre du pied, sur toutes les pages sauf les pages de campagne | `/api/newsletter` |
 | la ressource au milieu d'un article, sur la page d'un outil ou d'un service | `/api/lead-magnet` |
-| la demande au bas d'une page de campagne, avec ce qu'on y a choisi | `/api/contact` |
+| la demande de la page Contact, et celle au bas d'une page de campagne, avec ce qu'on y a choisi | `/api/contact` |
+| le rapport d'un calculateur, du diagnostic ou d'une grille, sur la page de l'outil | `/api/lead-magnet` |
+| une recherche ou un tri dans une liste | aucune : le script de la page répond (`data-form-local`) |
+
+Un outil calcule son résultat sur la page et n'a pas toujours de fichier à joindre. À l'envoi, l'événement `cv:collect` demande au script de l'outil ses lignes (`summary`), son titre (`headline`) et ses réponses brutes (`result`), que le serveur recompte pour le rapport ; le script refuse l'envoi en posant `error`. Sans ce script et sans fichier, la page ne se monte pas.
 
 - `src/scripts/papier-formulaires.ts` les envoie et affiche la réponse du serveur. Sans JavaScript, le navigateur les envoie lui-même.
 - La phrase et la case sur la relance à trois jours ne paraissent que si `RELANCE_SECRET` est posé.
 - `src/components/seo/Provenance.astro` dit d'où vient la demande. Chaque page se charge en entier : on connaît la page précédente et la campagne, plus la page d'arrivée ni le parcours.
 - `scripts/tests/papier-formulaires.test.mjs` monte de vraies pages, remplit leurs formulaires et les envoie aux vraies routes.
 
-## Ce qui manque pour les pages suivantes
+## Où corriger
 
-- Les formulaires des pages uniques (contact, diagnostic, lettre des articles, ressources) se branchent avec leur page.
-- Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Trois outils (calculateur de rentabilité, prix des modèles, grille des tâches) attendent ce qu'on y remplit.
-- Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `formulaires.mjs`, `hors-build.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.
+- Tout se modifie ici : ce paquet est la seule source du design. Une nouvelle maquette part de ces fichiers.
+- Le texte d'une page unique est dans `textes/`, celui des autres dans `src/content/`. Le mot qu'un modèle écrit autour d'un contenu est dans `donnees/mots-du-site.json`.
+- Un défaut vu sur une page se corrige dans sa pièce : scène dans `gen/scenes/`, pièce commune dans `kit-v15/`. Une pièce commune changée se vérifie avec `node essai.mjs` sur tout le site.
+- Sans modèle général, une page unique garde son propre module dans `gen/` : audit, conformité IA, page auteur, formations, campagnes.

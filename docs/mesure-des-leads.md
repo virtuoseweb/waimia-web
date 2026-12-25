@@ -6,6 +6,8 @@ Le canal est déduit côté serveur (`deriveCanal`, `src/lib/lead-source.ts`) et
 
 | Canal | utm_source | utm_medium | Indicateur |
 | --- | --- | --- | --- |
+| email | email | ressource, contact, lettre ou relance | demandes venues de nos e-mails, par envoi (`utm_campaign`) et par place du lien (`utm_content` : bouton, texte, pied) |
+| pdf | pdf | ressource | demandes venues d'un document reçu (`utm_campaign`) et de l'endroit cliqué (`utm_content` : couverture, fiche, fin, suite, sources) |
 | linkedin | linkedin | social | demandes par publication (`utm_content`) |
 | email-froid | nom de la liste | email | réponses et demandes par séquence (`utm_campaign`) |
 | coworking | coworking-<ville> | qr ou affiche | demandes par lieu |

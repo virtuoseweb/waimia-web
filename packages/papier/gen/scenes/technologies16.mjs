@@ -23,7 +23,7 @@ export const nomme = (nom, t) => new RegExp(`(?<![\\p{L}\\d])${nom.replace(/[.*+
 const vers = (q) => { const l = [...new Set(LIGNES.filter((x) => nomme(x.nom, `${q.outil} ${q.prenons}`)).map((x) => x.k))]; return l.length ? l : [0]; };
 
 export const ouvre = (m) => { const t = titre(T.heros.h1), tete = m.entete.replace('sur-hero"', 'sur-hero sur-clair"'); if (tete === m.entete) throw new Error('en-tête : sur-hero introuvable');
-  return { signets: false, affiche: false, heros: `${tete}${symboles()}${voyage(ETAGES)}<div class="tq-ouv" style="${t.v};--lq0:${question(T.repreneur.h2).v.toFixed(3)}"><div class="tq-o1"><section class="heros claire tq-h" id="heros" style="${teinte('apps', 'jour')}">
+  return { signets: false, affiche: false, heros: `${tete}<div class="tq-ouv" style="${t.v};--lq0:${question(T.repreneur.h2).v.toFixed(3)}">${symboles()}<div class="tq-o1"><section class="heros claire tq-h" id="heros" style="${teinte('apps', 'jour')}">
 <div class="tq-cb"><div class="tq-fd" aria-hidden="true">${C.attente()}</div><div class="heros-texte texte-haut" id="contenu" tabindex="-1">${m.fil}<h1 class="titre">${t.h}</h1><div class="tq-fb" aria-hidden="true">${C.attente(1)}</div><div class="tq-t"><p class="lede">${T.heros.reponse}</p><div class="ctas">${m.ctas}</div><p class="tq-me">${T.heros.mention}</p></div></div>
 <div class="tq-de" aria-hidden="true"><div class="tq-p tq-pg">${C.vantail(1)}</div><div class="tq-p tq-pd">${C.vantail(0)}</div><div class="tq-v">${C.croisillons()}</div><div class="tq-lin"></div>${C.cadran()}${C.grille()}</div>${plaque()}</div></section></div>` }; };
 
@@ -36,5 +36,5 @@ export const propres = {
   preuves: { fond: 'papier', h: [1170, 1468], visuel: 1, rend: () => preuves({ P: T.preuves }) }, 'preuves-2': rien,
   questions: { fond: 'pale', h: [900, 699], visuel: 1, rend: () => questions({ Q: T.questions }) },
 };
-export const finir = (S) => { delete S['etages-2']; laFin(S, { qui, pancarte: T.cloture.pancarte }); S.repreneur = `<div class="tq-o2">${S.repreneur}</div></div>${mur({ R: T.repreneur, qui })}`; if (!S.etages.includes('<!--sol-->')) throw new Error('étages : sol introuvable'); S.etages = `<div class="tq-cage"><div class="tq-cg">${S.etages.replace('<!--sol-->', '</div>')}</div>`; };
+export const finir = (S) => { delete S['etages-2']; laFin(S, { qui, pancarte: T.cloture.pancarte }); S.repreneur = `<div class="tq-o2">${S.repreneur}</div></div>${mur({ R: T.repreneur, qui })}${voyage(ETAGES)}`; if (!S.etages.includes('<!--sol-->')) throw new Error('étages : sol introuvable'); S.etages = `<div class="tq-cage"><div class="tq-cg">${S.etages.replace('<!--sol-->', '</div>')}</div>`; };
 export const script = [scriptEtages];

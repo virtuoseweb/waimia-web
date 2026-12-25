@@ -8120,6 +8120,7 @@
       "fallback": true,
       "palette": "tritone",
       "cast": "ciel-bleu",
+      "drawing": "cloud-souverain-enclos",
       "source": "gpt-image-2"
     },
     {
@@ -9145,7 +9146,7 @@
       "fallback": false,
       "palette": "duotone",
       "cast": "creme-aere",
-      "drawing": "modele-cdc-application-commode",
+      "drawing": "application-metier-commode",
       "source": "claude-svg"
     },
     {
@@ -9165,7 +9166,7 @@
       "fallback": false,
       "palette": "tritone",
       "cast": "objet-bleu",
-      "drawing": "checklist-commercial-chaine",
+      "drawing": "commercial-chaine-maillons",
       "source": "claude-svg"
     },
     {
@@ -9225,7 +9226,7 @@
       "fallback": false,
       "palette": "duotone",
       "cast": "creme-aere",
-      "drawing": "geo-visibilite-longue-vue",
+      "drawing": "geo-longue-vue",
       "source": "claude-svg"
     },
     {
@@ -9266,6 +9267,27 @@
       "palette": "duotone",
       "cast": "degrade-aube",
       "drawing": "impulsion-ia-escalier",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "aides-regionales-loupe",
+      "paper": "/images/illustrations/ds/aides-regionales-loupe-paper.webp",
+      "ink": "/images/illustrations/ds/aides-regionales-loupe-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Une loupe géante bleue grossit une parcelle d'une plaine découpée, où deux employés se tiennent avec une feuille",
+      "alt_en": "A giant blue magnifying glass enlarges one plot of a divided plain, where two employees stand holding a sheet",
+      "tags": [
+        "aides",
+        "region",
+        "financement",
+        "diagnostic",
+        "territoire"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "aides-regionales-loupe",
       "source": "claude-svg"
     }
   ]

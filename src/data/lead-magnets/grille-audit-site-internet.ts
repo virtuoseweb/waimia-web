@@ -1,10 +1,12 @@
-// Ressource verrouillée : Grille d'audit de site internet (corriger ou refaire).
-// Livrée uniquement par e-mail : private/telechargements/grille-audit-site-internet.pdf (PDF A4, 10 pages).
-// Source : private/lead-magnets-src/grille-audit-site-internet/index.html ; génération :
-// node scripts/gen-lead-pdf.mjs grille-audit-site-internet --footer "Grille d'audit de site internet · waimia.com"
-// Faits : documentation Google, web.dev, OpenAI, Service-Public et CNIL, lues le 16 octobre 2026 ;
-// prix Waimia relevés le 24 décembre 2026 (src/data/pricing.ts), cités dans le PDF uniquement.
+// Ressource verrouillée : Grille d'audit de site internet (corriger ou refaire).
+// Livrée uniquement par e-mail : private/telechargements/grille-audit-site-internet.pdf.
+// Texte du PDF : private/lead-magnets-src/grille-audit-site-internet/texte.mjs ; génération : node scripts/gen-lead-pdf.mjs grille-audit-site-internet
+// Cette page décrit le document : la relire quand il change. Le nombre de pages se lit dans le PDF livré.
+// Faits : web.dev, Google, OpenAI, Service-Public et CNIL (sources datées en fin de PDF) ; prix Waimia : src/data/pricing.ts.
 import type { LeadMagnetPage } from './types';
+import { PAGES_PDF } from '../ressources-envoi.generated.ts';
+
+const pages = PAGES_PDF['grille-audit-site-internet'];
 
 export const data: LeadMagnetPage = {
   slug: 'grille-audit-site-internet',
@@ -12,12 +14,10 @@ export const data: LeadMagnetPage = {
   title_en: 'Website audit grid: fix it or rebuild it',
   kicker_fr: 'PDF · Dirigeants et responsables de PME',
   kicker_en: 'PDF · SMB owners and managers',
-  promise_fr:
-    "Corriger votre site internet ou le refaire : cette grille d'audit, celle que je passe en rendez-vous, vous le fait trancher en 45 minutes. Huit axes à cocher, pour chacun le geste ou l'outil gratuit qui vérifie le point et le signal d'alerte à repérer, puis une règle de décision.",
-  promise_en:
-    "Audit your site in 45 minutes with the grid Waimia uses in meetings. Eight axes to tick, the gesture or free tool to check each point, the warning sign to look for, then a decision: fix the current site or rebuild it.",
-  format_fr: 'PDF A4 · 10 pages',
-  format_en: 'A4 PDF · 10 pages',
+  promise_fr: "Corriger votre site internet ou le refaire : cette grille d'audit vous le fait trancher en 45 minutes. Huit points à contrôler, avec le geste ou l'outil gratuit qui les vérifie et le signal d'alerte à repérer, puis trois questions qui décident de la refonte.",
+  promise_en: "Fix your website or rebuild it: this audit grid helps you decide in 45 minutes. Eight points to check, with the gesture or free tool that verifies them and the warning sign to look for, then three questions that decide on the rebuild.",
+  format_fr: `PDF · ${pages} pages`,
+  format_en: `PDF · ${pages} pages`,
   forWho_fr: [
     "Le dirigeant de PME dont le site date, et qui veut savoir s'il faut le corriger ou le refaire avant de demander des devis.",
     "Le responsable marketing ou commercial qui se demande pourquoi le site produit si peu de demandes.",
@@ -29,23 +29,23 @@ export const data: LeadMagnetPage = {
     'The web lead who must prepare a specification and justify a rebuild, or rule it out.',
   ],
   inside_fr: [
-    { title: 'Comment utiliser la grille', desc: "Le déroulé en 45 minutes, la règle d'amélioration continue « corriger d'abord, remesurer ensuite » et ce que la grille ne couvre pas." },
-    { title: 'Huit axes à cocher', desc: "Conversion, vitesse et Core Web Vitals, mobile, indexation et Search Console, contenus, citabilité par les IA, technique et sécurité, mesure. Pour chaque point, comment le vérifier et quel signal d'alerte repérer." },
-    { title: 'Ce qui se corrige, ce qui pèse vers la refonte', desc: "Par axe, les défauts dont la mise en œuvre se fait sans refonte et ceux qui tiennent à la plateforme." },
-    { title: 'Une notation simple', desc: 'Une lettre par axe, une règle de décision et les trois critères de refonte, avec les conseils de Google pour une migration.' },
-    { title: 'Choisir la solution technique', desc: 'Site statique, rendu serveur, hybride, puis WordPress, Webflow, CMS headless, Lovable ou site sur mesure : quand choisir chacun, et la limite à connaître.' },
-    { title: 'La méthode Waimia', desc: "Premier rendez-vous, audit gratuit de 45 minutes, style, pièces à réunir, maquette validée avant développement, et les trois sites à prix fixe." },
+    { title: "Votre relevé", desc: "Deux pages à remplir, votre site ouvert sur un téléphone : huit points à contrôler, puis trois questions." },
+    { title: "Corriger ou refaire", desc: "Une règle de décision en quatre cas, et les trois situations qui justifient une refonte." },
+    { title: "Comment vérifier chaque point", desc: "Contact, vitesse, version téléphone, présence dans Google, assistants IA, accès et sauvegarde, cookies : le geste à faire et le signal d'alerte." },
+    { title: "Ce qui se corrige, ce qui vient de la plateforme", desc: "Sujet par sujet, ce qui se règle sans refonte et ce qui tient à l'outil qui fait tourner le site." },
+    { title: "Choisir selon qui fera vivre le site", desc: "WordPress, Webflow, Shopify, Lovable ou un site codé : quand choisir chacun, et la limite à connaître." },
+    { title: "Avant de refaire, protégez ce qui marche", desc: "Les chiffres à noter, les redirections à préparer, et le prix fixe des trois sites de Waimia." },
   ],
   inside_en: [
-    { title: 'How to use the grid', desc: 'The 45-minute routine, the "fix first, remeasure after" rule and what the grid does not cover.' },
-    { title: 'Eight axes to tick', desc: 'Conversion, speed and Core Web Vitals, mobile, indexing and Search Console, content, AI citability, technical and security, measurement. For each point: how to check it, warning sign.' },
-    { title: 'What can be fixed, what points to a rebuild', desc: 'For each axis, the defects that are fixed without a rebuild and those that come from the platform.' },
-    { title: 'A simple scoring', desc: 'One letter per axis, a decision rule and the three rebuild criteria, with Google\'s advice for a migration.' },
-    { title: 'Choosing the technical solution', desc: 'Static site, server rendering, hybrid, then WordPress, Webflow, headless CMS, Lovable or custom site: when to choose what, which limit to know.' },
-    { title: 'The Waimia method', desc: 'First meeting, free 45-minute audit, style, materials to gather, mockup approved before development, and the three websites at a fixed price.' },
+    { title: "Your reading", desc: "Two pages to fill in, with your website open on a phone: eight points to check, then three questions." },
+    { title: "Fix or rebuild", desc: "A decision rule in four cases, and the three situations that justify a rebuild." },
+    { title: "How to check each point", desc: "Contact, speed, phone version, presence in Google, AI assistants, access and backup, cookies: what to do and the warning sign." },
+    { title: "What can be fixed, what comes from the platform", desc: "Topic by topic, what is settled without a rebuild and what comes from the tool that runs the site." },
+    { title: "Choosing by who will keep the site alive", desc: "WordPress, Webflow, Shopify, Lovable or a coded site: when to choose each, and the limit to know." },
+    { title: "Before rebuilding, protect what works", desc: "The figures to note, the redirects to prepare, and the fixed price of Waimia's three websites." },
   ],
   extract_fr:
-    "<p><strong>Extrait de l'axe 2 : vitesse.</strong> Trois seuils à relever sur mobile, selon web.dev :</p>" +
+    "<p><strong>Extrait : la vitesse.</strong> Trois seuils à relever sur mobile, selon web.dev :</p>" +
     '<ul>' +
     '<li><strong>Chargement du plus grand élément (LCP)</strong> : 2,5 secondes au plus.</li>' +
     '<li><strong>Réactivité (INP)</strong> : 200 millisecondes au plus.</li>' +
@@ -53,7 +53,7 @@ export const data: LeadMagnetPage = {
     '</ul>' +
     '<p>Le seuil se mesure au 75e centile des chargements, séparément sur mobile et sur ordinateur. Respecter ces seuils ne garantit aucune position.</p>',
   extract_en:
-    '<p><strong>Extract from axis 2: speed.</strong> Three thresholds to read on mobile, according to web.dev (page read on 16 October 2026):</p>' +
+    '<p><strong>Extract: speed.</strong> Three thresholds to read on mobile, according to web.dev:</p>' +
     '<ul>' +
     '<li><strong>Largest element load (LCP)</strong>: 2.5 seconds at most.</li>' +
     '<li><strong>Responsiveness (INP)</strong>: 200 milliseconds at most.</li>' +
@@ -71,7 +71,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'La grille dit-elle combien coûte une refonte ?',
-      a: "Non. Elle sert à décider s'il faut refaire. Le dernier chapitre présente les trois sites de Waimia, avec leur prix fixe ; aucun prix de marché n'y figure.",
+      a: "Non. Elle sert à décider s'il faut refaire. Elle donne seulement le prix fixe des trois sites de Waimia ; aucun prix de marché n'y figure.",
     },
     {
       q: 'Que devient mon adresse e-mail ?',
@@ -89,7 +89,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'Does the grid say how much a rebuild costs?',
-      a: "No. It helps decide whether to rebuild. The last chapter presents Waimia's three websites, with their fixed price on the date stated in the PDF. No market price is given.",
+      a: "No. It helps decide whether to rebuild. It only gives the fixed price of Waimia's three websites. No market price is given.",
     },
     {
       q: 'What happens to my email address?',
@@ -102,12 +102,10 @@ export const data: LeadMagnetPage = {
     '/services/site-web-ia',
     '/services/audit-seo-technique',
   ],
-  seoTitle_fr: "Grille d'audit de site internet : 8 axes en 45 minutes (PDF)",
+  seoTitle_fr: "Grille d'audit de site internet : 8 points, 45 minutes (PDF)",
   seoTitle_en: 'Website audit grid: fix it or rebuild it (free PDF)',
-  seoDescription_fr:
-    "Grille d'audit de site internet en PDF : huit axes à cocher, comment vérifier chaque point et critères pour choisir entre corriger et refaire. Gratuit.",
-  seoDescription_en:
-    'Website audit grid as a free PDF: eight axes to tick, how to check each point and criteria to choose between fixing and rebuilding your site.',
+  seoDescription_fr: "Grille d'audit de site internet en PDF : huit points à contrôler, comment vérifier chacun, et trois questions pour choisir entre corriger et refaire.",
+  seoDescription_en: "Website audit grid as a free PDF: eight points to check, how to verify each one, and three questions to choose between fixing and rebuilding.",
   publishedAt: '2026-10-16',
-  updatedAt: '2026-12-06',
+  updatedAt: '2026-12-25',
 };

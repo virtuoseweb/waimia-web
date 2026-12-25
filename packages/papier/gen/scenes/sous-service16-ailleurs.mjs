@@ -2,7 +2,7 @@ import { teinte } from '../../kit-v15/teintes.mjs';
 import { figure, viser, auTel, KARIM, COLLEGUE, n } from './sous-service16-gens.mjs'; import { svg, tamis, chaine, papier, arbre, caisse, peniche, ondes, rive, bande } from './sous-service16-outils.mjs';
 import { garde } from '../../kit-v15/compteurs.mjs';
 export const ailleurs = {}; garde(ailleurs);
-const cadre = (x, { W = 640, H = 427, eau = 250 } = {}) => svg(`0 0 ${W} ${H}`, `<defs><clipPath id="tm-vq"><path d="M0 0H${W}V${H}H0Z"/></clipPath></defs><g clip-path="url(#tm-vq)"><path style="fill:var(--fond)" d="M0 0H${W}V${H}H0Z"/>${x}</g>`, 'tm-svg tm-vu', '');
+const cadre = (x, { W = 640, H = 427, eau = 250 } = {}) => svg(`0 0 ${W} ${H}`, `<path style="fill:var(--fond)" d="M0 0H${W}V${H}H0Z"/>${x}`, 'tm-svg tm-vu', '');
 const fond = (eau, W = 640, H = 427) => `<circle style="fill:var(--h2)" cx="${W * .72}" cy="${eau - 20}" r="86"/><circle style="fill:var(--papier)" cx="${W * .72}" cy="${eau - 20}" r="52"/><g transform="translate(-300 ${eau - 620 * .8}) scale(.8)">${rive({ x0: 360, x1: 1900, y: 620, g: 17, fleche: 520, pont: [0, 0] })}</g><path style="fill:var(--h3)" d="M0 ${eau}H${W}V${H}H0Z"/>${ondes(20, W, eau + 24, 5)}${bande(-40, eau - 14, 220, 20, 'papier')}`;
 const quai = (y, W = 640, H = 427) => `<path style="fill:var(--sol-s)" d="M-10 ${y}H${W + 10}V${H + 10}H-10Z"/><path class="tm-lisq" d="M-10 ${y}H${W + 10}v5H-10Z"/>`;
 const VUES = [
@@ -15,5 +15,5 @@ const VUES = [
 export const vignettes = ({ section, ou, rang } = {}) => { vues.n = (vues.n || 0); const i = vues.n++ % VUES.length; return `<div class="tm-ail tm-ail-${ou || 'part'}">${VUES[i]()}</div>`; };
 const vues = {}; garde(vues);
 export const cssAilleurs = `
-.tm-ail{display:block;width:100%}.tm-ail svg{display:block;width:100%;height:auto}.tm-ail-bas{max-width:640px;margin-inline:auto}
+.tm-vu{overflow:hidden}.tm-ail{display:block;width:100%}.tm-ail svg{display:block;width:100%;height:auto}.tm-ail-bas{max-width:640px;margin-inline:auto}
 `;
