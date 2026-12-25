@@ -7,7 +7,7 @@
 export default {
   page: { modele: 'guide', route: '/ressources/guides/claude-pme', title: 'Déployer Claude en PME : guide, coût et plan sur 90 jours', ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-06-29', maj: '2026-12-24', affiche: 'claude-pme-hub-carrefour' },
   faits: [
-    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "réponses de Simon du 23/12/2026"],],
+    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "décision du 23/12/2026"],],
   sections: [
     { id: 'heros',
       h1: 'Déployer Claude dans votre PME : le guide complet',

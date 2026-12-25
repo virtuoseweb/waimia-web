@@ -1,185 +1,158 @@
 {
-  "$comment": "Requêtes dont la page n'existe pas encore : pages à créer (32-strategie.md, 1.4) et contenus à créer (8.2). Lu par le script de l'annexe B de 32-strategie.md (contrôles C et CO). Quand la page est en ligne, son entrée passe dans docs/seo/keywords.json et quitte ce fichier. volume = volume prudent et difficulty = KD Semrush, définis dans docs/seo/keywords.json ; null = non mesuré.",
+  "$comment": "Lu par l'annexe B de 32-strategie.md. en_attente_de_page : requêtes des quatre pages que Simon n'a pas encore décidées (32-, 1.4) ; le jour où une page est créée, ses requêtes passent dans docs/seo/keywords.json et quittent ce fichier. a_deplacer_a_la_creation : requêtes déjà suivies, portées en attendant par une page servie (from), et qui passeront à la page créée (target). sans_page : requêtes mesurées qu'aucune page ne vise, avec la raison. volume et difficulty : définis dans docs/seo/keywords.json ; null = non mesuré. Les listes a_reporter_au_lot_L1 et requetes_principales sont vides depuis le 25/12/2026 : tout est dans keywords.json.",
   "en_attente_de_page": [
     {
-      "query": "plateforme agréée facturation électronique",
-      "volume": 6600,
-      "difficulty": 28,
-      "target": "/ressources/comparatifs/plateforme-agreee-facturation-electronique-pme",
-      "cluster": "automatisation",
+      "query": "création site internet bordeaux",
+      "volume": 500,
+      "difficulty": 27,
+      "target": "/implantations/bordeaux/agence-web",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 47"
+    },
+    {
+      "query": "création site internet restaurant",
+      "volume": 250,
+      "difficulty": 19,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
       "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"
     },
     {
-      "query": "logiciel facturation électronique",
-      "volume": 2900,
-      "difficulty": 54,
-      "target": "/ressources/comparatifs/plateforme-agreee-facturation-electronique-pme",
-      "cluster": "automatisation",
+      "query": "création site internet hotel",
+      "volume": 210,
+      "difficulty": 19,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
       "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
     },
     {
-      "query": "plateforme facturation électronique",
-      "volume": 880,
-      "difficulty": 44,
-      "target": "/ressources/comparatifs/plateforme-agreee-facturation-electronique-pme",
-      "cluster": "automatisation",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "query": "agence no code",
+      "volume": 1600,
+      "difficulty": 21,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
     },
+    {
+      "query": "agence nocode",
+      "volume": 720,
+      "difficulty": 25,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "freelance no code",
+      "volume": 140,
+      "difficulty": 12,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    }
+  ],
+  "a_deplacer_a_la_creation": [
+    {
+      "query": "agence web bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence ads bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence sea bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence digital bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence seo bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo"
+    },
+    {
+      "query": "agence référencement bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo"
+    },
+    {
+      "query": "consultant seo bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo"
+    }
+  ],
+  "sans_page": [
     {
       "query": "logiciel gestion pme",
       "volume": 2100,
       "difficulty": null,
-      "target": "/ressources/comparatifs/logiciel-gestion-pme",
-      "cluster": "application-metier",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 35"
+      "raison": "attend le relevé du 15/04/2027 (comparatif, si la page « logiciel sur mesure » monte)"
     },
     {
       "query": "logiciel gestion entreprise",
       "volume": 900,
       "difficulty": null,
-      "target": "/ressources/comparatifs/logiciel-gestion-pme",
-      "cluster": "application-metier",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 10"
+      "raison": "attend le relevé du 15/04/2027 (même comparatif)"
     },
     {
       "query": "logiciel de gestion commercial",
       "volume": 800,
       "difficulty": null,
-      "target": "/ressources/comparatifs/logiciel-gestion-pme",
-      "cluster": "application-metier",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 2"
-    },
-    {
-      "query": "logiciel gestion client",
-      "volume": 600,
-      "difficulty": null,
-      "target": "/ressources/comparatifs/logiciel-gestion-pme",
-      "cluster": "application-metier",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 5"
+      "raison": "attend le relevé du 15/04/2027 (même comparatif)"
     },
     {
       "query": "meilleure agence seo",
       "volume": 1600,
       "difficulty": 35,
-      "target": "/ressources/guides/choisir-agence-seo-pme",
-      "cluster": "seo",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 0"
+      "raison": "attend le relevé du 15/04/2027 (guide de choix, premières places tenues par des sites d'autorité 42 à 72)"
     },
     {
       "query": "meilleur consultant seo",
       "volume": 400,
       "difficulty": 20,
-      "target": "/ressources/guides/choisir-agence-seo-pme",
-      "cluster": "seo",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 6"
+      "raison": "attend le relevé du 15/04/2027 (même guide)"
     },
     {
       "query": "comment choisir son agence seo",
       "volume": 170,
       "difficulty": 9,
-      "target": "/ressources/guides/choisir-agence-seo-pme",
-      "cluster": "seo",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "raison": "attend le relevé du 15/04/2027 (même guide)"
     },
     {
-      "query": "ia claude avis",
-      "volume": 260,
-      "difficulty": null,
-      "target": "/blog/claude-avis",
-      "cluster": "claude",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 0"
-    },
-    {
-      "query": "claude ai avis",
-      "volume": 500,
-      "difficulty": null,
-      "target": "/blog/claude-avis",
-      "cluster": "claude",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
-    },
-    {
-      "query": "claude avis",
-      "volume": 170,
-      "difficulty": null,
-      "target": "/blog/claude-avis",
-      "cluster": "claude",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
-    },
-    {
-      "query": "application web",
-      "volume": 1300,
-      "difficulty": null,
-      "target": "/blog/application-web-definition",
-      "cluster": "application-metier",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 3"
-    },
-    {
-      "query": "application web et site web",
-      "volume": 150,
-      "difficulty": null,
-      "target": "/blog/application-web-definition",
-      "cluster": "application-metier",
-      "priority": 2,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "query": "création site internet thérapeute",
+      "volume": 100,
+      "difficulty": 6,
+      "raison": "attend la décision de Simon sur la santé (24/12/2026)"
     },
     {
       "query": "lead magnet",
       "volume": 1600,
       "difficulty": 21,
-      "target": "/blog/lead-magnet-pme",
-      "cluster": "commercial",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "raison": "abandonnée, aucun client ne cherche ce mot"
     },
     {
       "query": "maillage interne",
       "volume": 1600,
       "difficulty": 22,
-      "target": "/blog/maillage-interne-seo",
-      "cluster": "seo",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+      "raison": "abandonnée, public de référenceurs"
     },
     {
       "query": "arborescence site web",
       "volume": 1600,
       "difficulty": 27,
-      "target": "/blog/arborescence-site-web",
-      "cluster": "web",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
-    },
-    {
-      "query": "tableau de bord rh",
-      "volume": 1200,
-      "difficulty": 19,
-      "target": "/blog/tableau-de-bord-rh-pme",
-      "cluster": "donnees",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 2"
-    },
-    {
-      "query": "agent conversationnel",
-      "volume": 350,
-      "difficulty": null,
-      "target": "/blog/agent-conversationnel",
-      "cluster": "agents-ia",
-      "priority": 1,
-      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 7"
+      "raison": "abandonnée, public de concepteurs et d'étudiants"
     }
   ]
 }

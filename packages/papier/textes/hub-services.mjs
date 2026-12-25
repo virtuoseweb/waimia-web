@@ -6,7 +6,7 @@ const { AUDIT_DURATION_MIN: MIN, PILOT_FLOOR_EUR, SCOPING_SPRINT_EUR, SCOPING_SP
 
 const des = (n, ...suite) => [`Dès ${euros(n)} HT`, suite.join(', ')];
 const DEVIS = des(PILOT_FLOOR_EUR, 'une fois', 'sur devis'), CADRAGE = [`${euros(SCOPING_SPRINT_EUR)} HT`, `une fois, pour ${SCOPING_SPRINT_HOURS} heures`], FORMATION = des(SESSION.price, 'une fois', 'la session'), GRATUIT = ['Gratuit', `${MIN} minutes en visio`];
-const SITE = des(WEB.site.vitrine, 'une fois', 'à prix fixe'), BOUTIQUE = des(WEB.site.boutique, 'une fois', 'à prix fixe'), MVP = [`${euros(WEB.app.mvp)} HT`, 'une fois, à prix fixe'], MOBILE = des(WEB.app.mobile, 'une fois', 'sur devis'), PAGE = des(WEB.extra.page, 'une fois', 'par page');
+const SITE = des(WEB.site.vitrine, 'une fois', 'à prix fixe'), BOUTIQUE = des(WEB.site.boutique, 'une fois', 'à prix fixe'), MVP = [`${euros(WEB.app.mvp)} HT`, 'une fois, à prix fixe'], MOBILE = des(WEB.app.mobile, 'une fois', 'sur devis'), PAGE = [`${euros(WEB.extra.page)} HT`, 'une fois, par page'];
 const ENTRETIEN = des(WEB.maintenance.essentielle, 'par mois', 'sans engagement'), VISIBILITE = des(WEB.pack.visibilite, 'par mois', '3 mois minimum'), PROSPECTION = des(WEB.option.prospection, 'par mois', '3 mois minimum'), ANNONCES = des(WEB.ads.essentiel, 'par mois', 'budget des annonces en plus');
 
 const PROBLEMES = [
@@ -30,7 +30,7 @@ const PROBLEMES = [
     { slug: 'integration-hermes-agent', dit: 'Hermes Agent nous tente, ses droits nous inquiètent.', nom: 'Hermes Agent', sert: 'un agent IA à installer', gain: 'Sa machine à lui, des droits réduits.', prix: DEVIS },
     { slug: 'integration-openclaw', dit: 'Je voudrais un agent dans notre messagerie.', nom: 'OpenClaw', sert: 'un assistant dans vos messageries', gain: 'Installé à part et tenu à jour.', prix: DEVIS }] },
   { id: 'prospects', t: 'On laisse filer des prospects',
-    premier: { nom: 'Agence de prospection B2B', slug: 'prospection-automatisee', gain: "Jusqu'à 400 contacts qualifiés par mois, quatre séquences d'e-mails.", prix: PROSPECTION }, services: [
+    premier: { nom: 'Agence de prospection B2B', slug: 'prospection-automatisee', gain: "Jusqu'à 400 contacts trouvés par mois, quatre séquences d'e-mails.", prix: PROSPECTION }, services: [
     { slug: 'sequences-de-suivi', dit: 'Les devis partent, personne ne relance.', nom: 'Relance automatique des devis', gain: 'Un message à date fixe, arrêté dès la réponse.', prix: DEVIS },
     { slug: 'crm-scoring-routing', dit: 'Notre CRM est vide, faute de temps.', nom: 'Intégration CRM', sert: 'le suivi de vos clients', gain: 'La fiche se crée seule. Livré chez Amploi.', prix: DEVIS },
     { slug: 'agent-qualification-leads', dit: 'Il faut tout lire pour trouver la bonne demande.', nom: "Qualification de leads par l'IA", sert: 'trier les demandes qui arrivent', gain: 'Chaque demande notée en une phrase.', prix: DEVIS },

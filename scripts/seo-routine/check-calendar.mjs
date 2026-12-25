@@ -5,8 +5,8 @@
  *   - `urlCible` unique parmi les entrées actives (idée, planifié, en cours) ;
  *   - une révision ou une fusion vise une page qui existe ; une entrée publiée ou mesurée porte sa PR,
  *     une entrée mesurée porte son résultat, une entrée abandonnée dit pourquoi ;
- *   - avertissements (ne font pas échouer) : stock de moins de 14 créations, moins de 2 semaines d'avance couvertes par une
- *     création planifiée, entrée planifiée dont la semaine est passée, création dont la page existe
+ *   - avertissements (ne font pas échouer) : stock de moins de 14 livraisons, moins de 2 semaines d'avance couvertes par une
+ *     livraison planifiée (page neuve ou page complétée), entrée planifiée dont la semaine est passée, création dont la page existe
  *     déjà, semaine au-delà du plafond de créations ou de révisions.
  * Sort en code 1 s'il y a au moins une erreur. Usage : node scripts/seo-routine/check-calendar.mjs
  */
@@ -30,8 +30,8 @@ export const MIN_WEEKS_AHEAD = 2;
 /** Plus de plafond de créations (décision de Simon du 11/11/2026, runbook section 4) : la
  * qualité (section 5) limite seule le volume. */
 export const MAX_CREATIONS_PER_WEEK = Infinity;
-/** Stock minimal de créations restant à faire (idées, planifiées, en cours) : une semaine de cadence. */
-export const MIN_CREATIONS_STOCK = 14;
+/** Stock minimal de livraisons à faire (idées, planifiées, en cours), pages complétées comprises : une question, une page (runbook, section 4). */
+export const MIN_STOCK = 14;
 export const MAX_REVISIONS_PER_WEEK = Infinity;
 
 const isText = (v) => typeof v === 'string' && v.trim().length > 0;
@@ -39,10 +39,10 @@ export const isCreation = (entry) => !EXISTING_PAGE_TYPES.includes(entry.type);
 
 /**
  * Nombre de semaines consécutives, à partir de la semaine qui suit `week`, qui ont au moins une
- * création planifiée ou en cours.
+ * livraison planifiée ou en cours, page neuve ou page complétée.
  */
 export function weeksAhead(entries, week) {
-  const covered = new Set(entries.filter((e) => isCreation(e) && ['planifié', 'en cours'].includes(e.statut)).map((e) => e.semainePrevue));
+  const covered = new Set(entries.filter((e) => ['planifié', 'en cours'].includes(e.statut)).map((e) => e.semainePrevue));
   let n = 0;
   for (let w = addWeeks(week, 1); w && covered.has(w); w = addWeeks(w, 1)) n += 1;
   return n;
@@ -120,14 +120,14 @@ export function validateCalendar(calendar, { now = new Date(), targetExists = ()
     if (slot.revisions > MAX_REVISIONS_PER_WEEK) warnings.push(`${w} : ${slot.revisions} révisions planifiées, plafond ${MAX_REVISIONS_PER_WEEK}`);
   }
 
-  const stock = entries.filter((e) => e && typeof e === 'object' && isCreation(e) && ACTIVE_STATUTS.includes(e.statut)).length;
-  if (stock < MIN_CREATIONS_STOCK) warnings.push(`${stock} création(s) en stock (idées, planifiées, en cours), ${MIN_CREATIONS_STOCK} attendues : alimenter le calendrier`);
+  const stock = entries.filter((e) => e && typeof e === 'object' && ACTIVE_STATUTS.includes(e.statut)).length;
+  if (stock < MIN_STOCK) warnings.push(`${stock} livraison(s) en stock (idées, planifiées, en cours), ${MIN_STOCK} attendues : alimenter le calendrier`);
 
   const ahead = weeksAhead(entries.filter((e) => e && typeof e === 'object'), week);
-  if (ahead < MIN_WEEKS_AHEAD) warnings.push(`${ahead} semaine(s) d'avance avec une création planifiée après ${week} (${MIN_WEEKS_AHEAD} attendues) : replanifier`);
+  if (ahead < MIN_WEEKS_AHEAD) warnings.push(`${ahead} semaine(s) d'avance avec une livraison planifiée après ${week} (${MIN_WEEKS_AHEAD} attendues) : replanifier`);
 
   const count = (statut) => entries.filter((e) => e?.statut === statut).length;
-  return { errors, warnings, stats: { week, total: entries.length, weeksAhead: ahead, creationsStock: stock, byStatut: Object.fromEntries(STATUTS.map((s) => [s, count(s)])) } };
+  return { errors, warnings, stats: { week, total: entries.length, weeksAhead: ahead, stock, byStatut: Object.fromEntries(STATUTS.map((s) => [s, count(s)])) } };
 }
 
 if (isMain(import.meta.url)) {

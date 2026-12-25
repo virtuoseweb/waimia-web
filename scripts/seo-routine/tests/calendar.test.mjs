@@ -27,7 +27,7 @@ const entry = (over = {}) => ({
 });
 /** Six semaines de créations planifiées après W41, pour ne pas déclencher l'avertissement d'avance. */
 const sixWeeks = () => [42, 43, 44, 45, 46, 47].map((w) => entry({ id: `creation-w${w}`, urlCible: `/ressources/guides/sujet-${w}`, semainePrevue: `2026-W${w}` }));
-/** Stock d'idées pour atteindre le minimum de créations en réserve. */
+/** Stock d'idées pour atteindre le minimum de livraisons en réserve. */
 const stock = () => Array.from({ length: 14 }, (_, i) => entry({ id: `idee-${i}`, statut: 'idée', semainePrevue: null, urlCible: `/blog/idee-${i}` }));
 const run = (entries, opts = {}) => validateCalendar({ entries }, { now: NOW, targetExists: () => false, ...opts });
 
@@ -46,7 +46,7 @@ test('calendrier : une entrée conforme passe sans erreur', () => {
   assert.deepEqual(res.warnings, []);
   assert.equal(res.stats.weeksAhead, 6);
   assert.equal(res.stats.byStatut['planifié'], 6);
-  assert.equal(res.stats.creationsStock, 20);
+  assert.equal(res.stats.stock, 20);
 });
 
 test('calendrier : champ manquant, champ inconnu, liste vide', () => {
@@ -117,13 +117,13 @@ test('calendrier : moins de deux semaines d\'avance avertit sans faire échouer'
   assert.equal(res.stats.weeksAhead, 1);
   assert.ok(res.warnings.some((m) => m.includes('1 semaine(s) d\'avance')));
   // Stock trop mince : avertissement.
-  assert.ok(run(sixWeeks()).warnings.some((m) => m.includes('6 création(s) en stock')));
+  assert.ok(run(sixWeeks()).warnings.some((m) => m.includes('6 livraison(s) en stock')));
   // Un trou dans la suite arrête le compte : W42, W43, puis W45.
   const gap = sixWeeks().filter((e) => e.semainePrevue !== '2026-W44');
   assert.equal(weeksAhead(gap, '2026-W41'), 2);
-  // Les révisions ne comptent pas : il faut une création par semaine.
+  // Une page complétée tient la cadence comme une page neuve : une question, une page (ROUTINE.md, section 4).
   const revisionsOnly = sixWeeks().map((e) => ({ ...e, type: 'révision' }));
-  assert.equal(weeksAhead(revisionsOnly, '2026-W41'), 0);
+  assert.equal(weeksAhead(revisionsOnly, '2026-W41'), 6);
 });
 
 test('calendrier : entrée planifiée en retard avertit, une semaine chargée non (plus de plafond depuis le 11/11/2026)', () => {
