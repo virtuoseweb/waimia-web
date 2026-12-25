@@ -65,7 +65,7 @@ export default {
         ["Résumer ce qu'il a changé", "Compléter une annonce : s'il manque une date, il la demande"]],
       texte: [
         "Vous relisez votre liste. Ce qui n'y figure pas ne se fait pas.",
-        "Rien à migrer, si vos logiciels laissent sortir leurs données. L'outil se branche à Excel, HubSpot, Outlook ou votre logiciel de gestion. Selon la tâche, ce sera [une automatisation](/services/automatisations), un agent ou [une intégration de Claude](/services/integration-claude)."] },
+        "Rien à migrer, si vos logiciels laissent sortir leurs données. L'outil se branche à Excel, HubSpot, Outlook ou votre logiciel de gestion. Selon la tâche, ce sera [une automatisation](/services/systemes-operationnels-ia), un agent ou [une intégration de Claude](/services/integration-claude)."] },
 
     { id: 'mesure', fond: 'papier', 
       etape: 'Étape 3, la mesure',
@@ -98,7 +98,7 @@ export default {
         { q: 'Les comptes peuvent-ils être à mon nom ?', r: ["Oui : nous les gérons au même prix, dès 79 € par mois pour un site, et nous en restons responsables. Chaque forfait comprend 30 € de frais d'hébergement ; un site et un agent n'en demandent qu'un."] },
         { q: "Comment intégrer l'IA dans une entreprise ?", r: ["Par une seule tâche, qui revient souvent et dont la règle ne change pas toutes les semaines. Notre guide compare [les formes d'accompagnement IA en PME](/ressources/guides/accompagnement-ia-pme)."] },
         { q: "Comment sécuriser un projet d'IA d'entreprise ?", r: ["Avec trois écrits : ce que l'outil a le droit de faire, qui valide les actions sensibles, et le journal de ce qu'il a fait. Le RGPD et l'AI Act, la loi européenne sur l'IA, comptent dès la conception : [IA et conformité](/conformite-ia)."] },
-        { q: "Qui fait le travail ?", r: ["[Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA ([forward deployed engineer](/blog/forward-deployed-engineer), en anglais), du premier appel à la remise du code. S'il faut un autre savoir-faire, il fait appel à un partenaire. Avec Desangles Peinture, tout s'est fait à distance ; avec Les Carnets de Montpellier, à distance et en atelier sur place."] }] },
+        { q: "Qui fait le travail ?", r: ["[Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA ([forward deployed engineer](/services/consultant-ia-claude), en anglais), du premier appel à la remise du code. S'il faut un autre savoir-faire, il fait appel à un partenaire. Avec Desangles Peinture, tout s'est fait à distance ; avec Les Carnets de Montpellier, à distance et en atelier sur place."] }] },
 
     { id: 'cloture', fond: 'nuit (sombre)', 
       h2: 'Passez-nous une première tâche en 45 minutes',

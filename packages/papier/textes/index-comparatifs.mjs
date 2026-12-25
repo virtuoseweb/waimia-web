@@ -65,8 +65,8 @@ export default {
         { slug: 'chatgpt-claude-gemini-perplexity-pme', pour: 'Vous partez de zéro', raison: "Gemini si vous êtes sur Google Workspace, Perplexity pour chercher avec des sources. Sinon, ChatGPT ou Claude." },
         { slug: 'claude-duet-vs-chatgpt-dots', pour: 'Vous voulez un agent allumé en permanence', raison: "Il travaille entre deux conversations. Seuls les dots de ChatGPT sont ouverts en France : ne leur confiez rien de critique pour l'instant." },
         { slug: 'logiciel-gestion-chantier-btp', pour: 'Vos chantiers se suivent sur papier', raison: 'Seul, Tolteck ou Obat. De 5 à 20 personnes, Batappli ou Obat. Plusieurs chantiers à la fois, Graneet, EBP ou Codial.' },
-        { slug: 'crm-sur-mesure-vs-crm-du-marche', pour: 'On vous propose un fichier clients (CRM) fait pour vous', raison: "Refusez, à trois exceptions près, dont un métier qui n'entre pas dans une fiche client. Ailleurs, vous paieriez ce qu'un éditeur entretient déjà." },
-        { slug: 'lovable-vs-developpement-sur-mesure', pour: 'Vous avez monté une application sans développeur', raison: "Gardez-la pour montrer et tester. Dès que de vrais clients y entrent, un développeur doit relire le code." },
+        { slug: 'meilleurs-crm-pme', pour: 'Vos clients tiennent encore dans un tableur', raison: 'Pipedrive en petite équipe, HubSpot si le marketing le partage, Salesforce en grande. Écrivez votre suivi en une page avant de choisir.' },
+        { slug: 'claude-code-vs-codex-vs-vibe', pour: 'Vos développeurs veulent une IA qui code', raison: "Prenez celle de l'abonnement déjà payé, ou Mistral Vibe si le code doit rester en Europe. Sans personne pour relire, aucune." },
         { slug: 'geo-vs-seo', pour: 'Vous voulez être cité par ChatGPT', raison: "Payez d'abord des pages que Google trouve (SEO). Le travail sur les assistants (GEO) attend un relevé de leurs réponses." },
       ] },
 

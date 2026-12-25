@@ -56,7 +56,7 @@ export const data: LeadMagnetPage = {
     { q: "Does it replace a paid GEO audit?", a: "No. It gives the starting point. A paid audit brings time, a comparison with your competitors and a ranking of pages to rework." },
     { q: "What happens to my email address?", a: "It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click." },
   ],
-  relatedPages: ["/ressources/guides/audit-geo-pme", "/services/systeme-acquisition", "/ressources/outils/grille-audit-site-internet"],
+  relatedPages: ["/ressources/guides/audit-geo-pme", "/services/referencement-ia", "/ressources/outils/grille-audit-site-internet"],
   seoTitle_fr: "Audit de visibilité dans les IA : grille GEO (PDF)",
   seoTitle_en: "AI search visibility audit grid: GEO (free PDF)",
   seoDescription_fr: "Grille d'audit GEO en PDF : accès des robots, contenu de votre page d'offre, réponses de quatre assistants IA, fiche de relevé. Sans outil payant.",

@@ -231,10 +231,9 @@ export default {
     { id: 'articles-lies', h2: 'Articles pour aller plus loin',
       corps: [
         { puces: [
-            "[Le lancement du 21 octobre 2026 : ce qu'Anthropic a annoncé](/blog/claude-duet-lancement-21-octobre-2026)",
+            "[Le guide Claude Duet : accès, prix et limites en France](/ressources/guides/claude-duet)",
             '[Claude Duet ou Claude Cowork : la différence](/blog/claude-duet-ou-claude-cowork)',
             '[Le guide ChatGPT dots, France et Europe comprises](/ressources/guides/chatgpt-dots)',
-            '[Règles personnalisées et approbations : comment cadrer un dot](/blog/chatgpt-dots-regles-personnalisees-approbations)',
             '[Combien coûte un agent toujours actif](/blog/cout-agent-ia-toujours-actif)'] }] },
     { id: 'suites', h2: 'Pour aller plus loin',
       affiches: [

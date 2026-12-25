@@ -63,8 +63,7 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
       kicker: { en: 'AUTOMATION AND AI AGENTS', fr: 'AUTOMATISATION ET AGENTS IA' },
       label: { en: 'Automation and AI agents', fr: 'Automatisation et agents IA' },
       items: [
-        { href: '/services/systemes-operationnels-ia', label: { en: 'AI automation for SMEs', fr: 'Automatisation IA pour PME' }, featured: true },
-        { href: '/services/automatisations', label: { en: 'Process automation', fr: 'Automatisation des processus' } },
+        { href: '/services/systemes-operationnels-ia', label: { en: 'AI automation agency', fr: "Agence d'automatisation IA" }, featured: true },
         { href: '/services/automatisation-n8n', label: { en: 'n8n agency', fr: 'Agence n8n' } },
         { href: '/services/automatisation-make', label: { en: 'Make agency', fr: 'Agence Make' } },
         { href: '/services/agents-ia', label: { en: 'AI agents', fr: 'Agents IA' } },
@@ -87,22 +86,20 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
         { href: '/services/applications-internes', label: { en: 'Internal applications', fr: 'Applications internes' } },
         { href: '/services/mvp-saas', label: { en: 'SaaS MVP', fr: 'MVP SaaS' } },
         { href: '/services/application-mobile', label: { en: 'Mobile app', fr: 'Application mobile' } },
-        { href: '/services/portail-client', label: { en: 'Client portal', fr: 'Portail client' } },
-        { href: '/services/back-office-sur-mesure', label: { en: 'Custom back office', fr: 'Back-office sur mesure' } },
+        { href: '/services/erp-crm-sur-mesure', label: { en: 'Custom ERP and CRM', fr: 'ERP et CRM sur mesure' } },
         { href: '/services/donnees-reporting', label: { en: 'Data and reporting', fr: 'Données et reporting' } },
-        { href: '/services/centralisation-donnees', label: { en: 'Data centralisation', fr: 'Centralisation des données' } },
       ],
     },
     {
       kicker: { en: 'WEBSITE, SEO AND BRAND', fr: 'SITE WEB, SEO ET MARQUE' },
       label: { en: 'Website, SEO and brand', fr: 'Site web, SEO et marque' },
       items: [
-        { href: '/services/systeme-acquisition', label: { en: 'Website, search and brand', fr: 'Site, référencement et marque' } },
+        { href: '/services/ia-marketing', label: { en: 'AI marketing', fr: 'IA marketing' } },
+        { href: '/services/publicite-en-ligne', label: { en: 'Online advertising', fr: 'Publicité en ligne' } },
         { href: '/services/site-web-ia', label: { en: 'Web agency', fr: 'Agence site web' } },
         { href: '/services/webflow', label: { en: 'Webflow agency', fr: 'Agence Webflow' } },
         { href: '/services/wordpress', label: { en: 'WordPress agency', fr: 'Agence WordPress' } },
         { href: '/services/shopify', label: { en: 'Shopify agency', fr: 'Agence Shopify' } },
-        { href: '/services/lovable', label: { en: 'Lovable agency', fr: 'Agence Lovable' } },
         { href: '/services/sur-mesure-headless', label: { en: 'Custom website', fr: 'Site sur mesure' } },
         { href: '/services/landing-pages-tunnels', label: { en: 'Landing pages and funnels', fr: 'Landing pages et tunnels' } },
         { href: '/services/site-internet-artisan', label: { en: 'Website for tradespeople', fr: 'Site internet pour artisan' } },
@@ -144,12 +141,8 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
       kicker: { en: 'SALES TOOLING', fr: 'OUTILS COMMERCIAUX' },
       label: { en: 'Sales tooling', fr: 'Outils commerciaux' },
       items: [
-        { href: '/services/systeme-commercial', label: { en: 'Sales tooling', fr: 'Outils commerciaux' } },
         { href: '/services/prospection-automatisee', label: { en: 'Automated prospecting, overview', fr: "Prospection automatisée, vue d'ensemble" } },
         { href: '/services/prospection-linkedin', label: { en: 'LinkedIn prospecting', fr: 'Prospection LinkedIn' } },
-        { href: '/services/social-selling-ia', label: { en: 'Social selling with AI', fr: "Social selling avec l'IA" } },
-        { href: '/services/automatisation-reseaux-sociaux', label: { en: 'Social media', fr: 'Réseaux sociaux' } },
-        { href: '/services/cold-email-b2b', label: { en: 'B2B cold email', fr: 'Cold email B2B' } },
         { href: '/services/crm-scoring-routing', label: { en: 'CRM, scoring and routing', fr: 'CRM, scoring et routing' } },
         { href: '/services/sequences-de-suivi', label: { en: 'Follow-up sequences', fr: 'Séquences de suivi' } },
       ],
@@ -170,20 +163,10 @@ export const MM_OFFRES_NEW: MegaMenu = {
   },
   cols: [
     {
-      kicker: { en: 'BY PROBLEM', fr: 'PAR PROBLÈME' },
-      label: { en: 'By problem', fr: 'Par problème' },
-      items: [
-        { href: '/cas-usages/standardiser-processus', label: { en: 'Standardize processes', fr: "Automatiser l'administratif" } },
-        { href: '/cas-usages/centraliser-donnees', label: { en: 'Centralize data', fr: 'Centraliser données et reporting' } },
-        { href: '/cas-usages/generer-plus-de-leads', label: { en: 'Generate more leads', fr: 'Automatiser le suivi commercial' } },
-      ],
-    },
-    {
       kicker: { en: 'BY FUNCTION', fr: 'PAR FONCTION' },
       label: { en: 'By function', fr: 'Par fonction' },
       items: [
         { href: '/cas-usages/support-sav', label: { en: 'Customer service and after-sales', fr: 'Service client et SAV' } },
-        { href: '/cas-usages/finance-comptabilite', label: { en: 'Finance and accounting', fr: 'Finance et comptabilité' } },
         { href: '/cas-usages/rh', label: { en: 'Human resources', fr: 'Ressources humaines' } },
       ],
     },
@@ -219,8 +202,6 @@ export const MM_CASES_NEW: MegaMenu = {
       label: { en: 'Internal projects', fr: 'Projets internes' },
       items: [
         { href: '/cas-clients/waimia-os', label: { en: 'Waimia OS', fr: 'Waimia OS' } },
-        { href: '/cas-clients/virtuoseos', label: { en: 'VirtuoseOS', fr: 'VirtuoseOS' } },
-        { href: '/cas-clients/prototypes-internes', label: { en: 'Internal prototypes', fr: 'Prototypes internes' } },
       ],
     },
   ],
@@ -276,7 +257,7 @@ export const MM_RESOURCES: MegaMenu = {
         { href: '/ressources/outils/grille-audit-site-internet', label: { en: 'Website audit grid (PDF)', fr: "Grille d'audit de site internet (PDF)" } },
         { href: '/ressources/guides/mcp-claude', label: { en: 'MCP guide: connecting Claude to your tools', fr: 'Guide MCP : brancher Claude à vos outils' } },
         { href: '/blog/ai-act-pme-utilisatrice-ia', label: { en: 'AI Act: the timeline for an SME', fr: 'AI Act : le calendrier pour une PME' } },
-        { href: '/ressources/guides/roi-automatisation', label: { en: 'Guide: computing automation ROI', fr: "Guide : calculer le ROI d'une automatisation" } },
+        { href: '/ressources/guides/cout-projet-ia-pme', label: { en: 'Guide: the cost of an AI project', fr: "Guide : le coût d'un projet IA" } },
         { href: '/ressources/guides/taches-a-automatiser-pme', label: { en: 'Guide: which tasks to automate first', fr: "Guide : quelles tâches automatiser d'abord" } },
         { href: '/ressources/comparatifs/n8n-vs-make', label: { en: 'n8n or Make', fr: 'n8n ou Make' } },
         { href: '/ressources/comparatifs/claude-vs-chatgpt-pme', label: { en: 'Claude or ChatGPT at work', fr: 'Claude ou ChatGPT en entreprise' } },
@@ -372,7 +353,7 @@ export const FOOTER_COLS: FooterCol[] = [
   {
     heading: { en: 'Automation and AI', fr: 'Automatisation et IA' },
     items: [
-      { href: '/services/automatisations', label: { en: 'Process automation', fr: 'Automatisation des processus' } },
+      { href: '/services/systemes-operationnels-ia', label: { en: 'AI automation agency', fr: "Agence d'automatisation IA" } },
       { href: '/services/automatisation-n8n', label: { en: 'n8n agency', fr: 'Agence n8n' } },
       { href: '/services/automatisation-make', label: { en: 'Make agency', fr: 'Agence Make' } },
       { href: '/services/agents-ia', label: { en: 'AI agents', fr: 'Agents IA' } },
@@ -383,7 +364,6 @@ export const FOOTER_COLS: FooterCol[] = [
       { href: '/services/applications-internes', label: { en: 'Business applications', fr: 'Applications métier' } },
       { href: '/services/donnees-reporting', label: { en: 'Data and reporting', fr: 'Données et reporting' } },
       { href: '/services/consultant-ia-claude', label: { en: 'AI consultant', fr: 'Consultant IA' } },
-      { href: '/services/systeme-commercial', label: { en: 'Sales tooling', fr: 'Outils commerciaux' } },
       { href: '/services/prospection-automatisee', label: { en: 'Automated prospecting, overview', fr: "Prospection automatisée, vue d'ensemble" } },
       { href: '/services/crm-scoring-routing', label: { en: 'CRM, scoring and routing', fr: 'CRM, scoring et routing' } },
     ],
@@ -398,7 +378,6 @@ export const FOOTER_COLS: FooterCol[] = [
       { href: '/agence/methode', label: { en: 'Method', fr: 'Méthode' } },
       { href: '/cas-usages', label: { en: 'Use cases', fr: "Cas d'usage" } },
       { href: '/cas-usages/support-sav', label: { en: 'Customer service and after-sales', fr: 'Service client et SAV' } },
-      { href: '/cas-usages/finance-comptabilite', label: { en: 'Finance and accounting', fr: 'Finance et comptabilité' } },
       { href: '/cas-usages/rh', label: { en: 'Human resources', fr: 'Ressources humaines' } },
       { href: '/formations', label: { en: 'Training', fr: 'Formations' } },
       { href: '/ressources/outils/calculateur-roi-ia', label: { en: 'AI ROI calculator', fr: 'Calculateur ROI IA' } },
@@ -410,7 +389,7 @@ export const FOOTER_COLS: FooterCol[] = [
   {
     heading: { en: 'Website, SEO and brand', fr: 'Site web, SEO et marque' },
     items: [
-      { href: '/services/systeme-acquisition', label: { en: 'Website, search and brand', fr: 'Site, référencement et marque' } },
+      { href: '/services/ia-marketing', label: { en: 'AI marketing', fr: 'IA marketing' } },
       { href: '/services/site-web-ia', label: { en: 'Web agency', fr: 'Agence site web' } },
       { href: '/services/seo-geo-contenu', label: { en: 'SEO and organic search agency', fr: 'Agence SEO et référencement naturel' } },
     ],
@@ -470,9 +449,9 @@ export const FOOTER_LEAN: FooterCol[] = [
   {
     heading: { en: 'Automation and AI', fr: 'Automatisation et IA' },
     items: [
-      { href: '/services/systemes-operationnels-ia', label: { en: 'Automation and AI agents', fr: 'Automatisation et agents IA' } },
-      footerItem('/services/systeme-commercial'),
-      footerItem('/services/systeme-acquisition'),
+      footerItem('/services/systemes-operationnels-ia'),
+      footerItem('/services/prospection-automatisee'),
+      footerItem('/services/ia-marketing'),
       { href: '/services', label: { en: 'All services', fr: 'Tous les services' } },
     ],
   },
@@ -601,7 +580,7 @@ export const SIX_SERVICES = [
     label: { en: 'Process automation', fr: 'Automatisation des processus' },
     body: { en: 'n8n and Make workflows that remove re-keying between your tools: data entered once flows everywhere it is needed.', fr: 'Des workflows n8n et Make qui suppriment la ressaisie entre vos outils : une donnée saisie une fois circule partout où elle est utile.' },
     connectors: { en: 'n8n · Make · API', fr: 'n8n · Make · API' },
-    href: '/services/automatisations',
+    href: '/services/systemes-operationnels-ia',
   },
   {
     k: '02',

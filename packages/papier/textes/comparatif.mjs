@@ -68,7 +68,7 @@ export default {
         ["À l'année", '10 personnes × 20 $ × 12', '2 400 $'],
         ['Au mois', '10 personnes × 25 $ × 12', '3 000 $'],
       ] },
-      apres: ["Pendant l'essai, payez au mois. Chez OpenAI, un siège ajouté à l'année vous engage jusqu'au terme.", "Le détail est dans [les offres et prix de Claude](/ressources/guides/claude-fonctionnalites-pme), et dans [Claude Team ou ChatGPT Business, offre par offre](/blog/claude-chatgpt-mistral-offres-equipe).", "Reste la mise en place : écrire les règles, relier vos logiciels, former l'équipe. Je la chiffre sur devis, dès 2 000 € HT, selon le nombre de logiciels à relier ([mes tarifs](/tarifs))."] },
+      apres: ["Pendant l'essai, payez au mois. Chez OpenAI, un siège ajouté à l'année vous engage jusqu'au terme.", "Le détail est dans [les offres et prix de Claude](/ressources/guides/claude-fonctionnalites-pme), et dans [Claude Team ou ChatGPT Business, offre par offre](/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme).", "Reste la mise en place : écrire les règles, relier vos logiciels, former l'équipe. Je la chiffre sur devis, dès 2 000 € HT, selon le nombre de logiciels à relier ([mes tarifs](/tarifs))."] },
 
     { id: 'donnees', fond: 'papier', 
       h2: "Vos données entraînent-elles l'IA, et où sont-elles stockées ?",

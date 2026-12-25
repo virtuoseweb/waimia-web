@@ -48,7 +48,7 @@ export default {
       colonnes: [['Publiez', 'Une illustration qu’on ne prendra pas pour une photo'], ['Signalez', "Une scène réaliste qui n'a jamais eu lieu"], ['Évitez', 'Un faux client, un faux salarié, un chantier inventé']],
       p: [
         "Un texte à écrire dans l'image, un fond à retirer : ChatGPT. Un objet à changer sans toucher au reste : Gemini. Une ambiance : Midjourney, dès 10 $ par mois. Au-delà d'un million de dollars de chiffre d'affaires, il impose au moins l'offre Pro, à 60 $ ([Midjourney](https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans), lu le 24 décembre 2026).",
-        "Droits et données sont comparés dans [IA image en entreprise](/ressources/guides/ia-image-entreprise). Pour une publicité, voyez [quelle mention afficher](/blog/ai-act-article-50-images-publicitaires)."] },
+        "Droits et données sont comparés dans [IA image en entreprise](/ressources/guides/ia-image-entreprise). Pour une publicité, voyez [quelle mention afficher](/ressources/guides/chatbot-transparence-article-50)."] },
 
     { id: 'video', fond: 'papier', 
       h2: 'Vidéo : faut-il un plan, un avatar ou un doublage ?',

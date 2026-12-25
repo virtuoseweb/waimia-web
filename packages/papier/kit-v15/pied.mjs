@@ -1,7 +1,7 @@
 import { toits as ligne } from './calques.mjs'; import { IDENTITE } from './base.mjs';
 const S = 'https://waimia.com';
 const COL = [
-  ['Aussi chez Waimia', [['Agence automatisation IA', '/services/systemes-operationnels-ia'], ['Consultant IA', '/services/consultant-ia-claude'], ['Données et reporting', '/services/donnees-reporting'], ['Agence SEO et contenu', '/services/seo-geo-contenu'], ['Agence GEO, référencement IA', '/services/referencement-ia'], ['Outils commerciaux', '/services/systeme-commercial'], ['Acquisition client B2B', '/services/systeme-acquisition'], ['Conformité RGPD et AI Act', '/conformite-ia'], ['Tous les services', '/services']]],
+  ['Aussi chez Waimia', [['Agence automatisation IA', '/services/systemes-operationnels-ia'], ['Consultant IA', '/services/consultant-ia-claude'], ['Données et reporting', '/services/donnees-reporting'], ['Agence SEO et contenu', '/services/seo-geo-contenu'], ['Agence GEO, référencement IA', '/services/referencement-ia'], ['Prospection automatisée', '/services/prospection-automatisee'], ['IA marketing', '/services/ia-marketing'], ['Conformité RGPD et AI Act', '/conformite-ia'], ['Tous les services', '/services']]],
   ['Se décider', [['Audit IA PME', '/audit-ia-pme'], ['Tarifs agence IA', '/tarifs'], ['Cas clients', '/cas-clients'], ['Cas d’usage', '/cas-usages'], ['Contact', '/contact']]],
   ['Le studio', [['L’agence', '/agence'], ['Simon Beros', '/equipe/simon-beros'], ['La méthode', '/agence/methode'], ['Implantations', '/implantations'], ['Blog', '/blog'], ['Actualités', '/actualites']]],
 ];

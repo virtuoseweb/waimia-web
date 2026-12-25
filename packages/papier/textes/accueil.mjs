@@ -2,12 +2,12 @@ import cat from '../donnees/catalogue.mjs';
 
 // « Par où commencer » : [adresse, titre, ce qu'on y trouve, les rôles à qui la page sert]. Une page retirée du site sort de la liste ; son type vient du catalogue
 const ROLES = ['Je dirige', 'Je tiens les comptes', 'Je gère les équipes', "Je m'occupe des outils"];
-const TYPE = { cases: 'Cas client', services: 'Service', 'cas-usages': "Cas d'usage", formations: 'Formation', comparatifs: 'Comparatif', diagnostics: 'Diagnostic', guides: 'Guide', outils: 'Outil', article: 'Article' };
+const TYPE = { cases: 'Cas client', services: 'Service', secteurs: 'Métier', 'cas-usages': "Cas d'usage", formations: 'Formation', comparatifs: 'Comparatif', diagnostics: 'Diagnostic', guides: 'Guide', outils: 'Outil', article: 'Article' };
 const SERVIES = new Map([['/audit-ia-pme', 'services'], ...cat.filter((c) => !c.noindex).map((c) => [c.url, c.genre])]); // la page de l'audit n'est dans aucune collection
 const LIGNES = [
   ['/cas-clients/amploi', 'Cas client Amploi', 'Du formulaire à HubSpot en six semaines.', [0, 3]],
   ['/audit-ia-pme', "Comment se passe l'audit", 'Le déroulé minute par minute, et ce que vous recevez.', [0, 1]],
-  ['/cas-usages/finance-comptabilite', 'Finance et comptabilité', "Ce que l'IA prend en charge, ce qui reste au comptable.", [1]],
+  ['/secteurs/comptabilite', "L'IA en comptabilité", 'De la pièce réclamée à la révision : sept tâches, leur outil et leur risque.', [1]],
   ['/cas-usages/rh', 'Ressources humaines', 'Arrivées, départs, rappels, paie et congés.', [2]],
   ['/formations/automatisation', 'Formation automatisation', 'Relier vos logiciels vous-même, sans prestataire.', [2, 3]],
   ['/ressources/comparatifs/n8n-vs-make', 'n8n ou Make', 'Facturation, hébergement, maintenance, puis un verdict par cas.', [3]],
@@ -71,7 +71,7 @@ export default {
       arrets: [
         { corvee: 'Recopier un devis en facture', nom: 'Automatisation', h3: 'Un devis accepté crée sa facture',
           p: "Vos logiciels se transmettent les données, sans nouvelle saisie. Nous les relions avec [n8n](/services/automatisation-n8n) ou Make, deux outils faits pour cela, et vous gardez les enchaînements, documentés.",
-          liens: [['Automatisation des processus', '/services/automatisations'], ["Agence d'automatisation IA", '/services/systemes-operationnels-ia']] },
+          liens: [["Agence d'automatisation IA", '/services/systemes-operationnels-ia'], ['Automatisation Make', '/services/automatisation-make']] },
         { corvee: 'Répondre aux mêmes messages', nom: 'Agents IA', h3: 'La réponse est prête, reste à la valider',
           p: "L'agent s'appuie sur l'IA générative, Claude ou OpenAI : il lit vos messages, trie les demandes et rédige la réponse. Rien ne part sans votre accord. Vous seul payez et signez.",
           preuve: "Chez [Brow.X](/cas-clients/brow-x-professionnel), une boutique en ligne, l'agent de service après-vente est en test, en conditions réelles. Simon le corrige encore.",
@@ -89,7 +89,7 @@ export default {
           p: 'WordPress, Shopify ou sur mesure, selon qui fera vivre le site. En option, chaque demande arrive dans votre CRM, le logiciel de suivi client.',
           prix: 'Site vitrine : 2 000 € HT. Boutique en ligne : 5 000 € HT.',
           preuve: "Chez Createca, un centre d'art-thérapie, l'équipe demande en français, un agent modifie le site, attend l'accord, puis publie.",
-          liens: [['Agence site web', '/services/site-web-ia'], ['Système commercial B2B', '/services/systeme-commercial']] },
+          liens: [['Agence site web', '/services/site-web-ia'], ['Automatisation CRM', '/services/crm-scoring-routing']] },
       ] },
 
     { id: 'methode', fond: 'papier, table bleue', 

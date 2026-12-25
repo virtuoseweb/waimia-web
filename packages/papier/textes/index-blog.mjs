@@ -46,7 +46,7 @@ export default {
         { slug: 'comptes-ia-personnels-depart-salarie', court: "Départ d'un salarié et\u00a0IA" },
         { slug: 'agent-ia-entreprise-exemples', court: 'Agents\u00a0IA par\u00a0fonction' },
         { slug: 'facture-electronique-reception-pme', court: 'Facture électronique' },
-        { slug: 'audit-site-internet-pme', court: 'Audit de site' },
+        { slug: 'refonte-site-seo-sans-perdre-trafic', court: 'Refonte de site' },
       ] },
 
     { id: 'metiers', fond: 'bleu, nuit',
@@ -54,8 +54,8 @@ export default {
       h2: 'Votre métier est-il traité ?',
       legende: `**${M(metiers)} articles partent d'un métier précis.** Chacun donne cinq consignes à copier. La page du secteur est à côté, quand elle existe.`,
       tetes: ['Métier', "Ce que l'article traite", 'Lecture', 'Le secteur'],
-      absent: { h3: "Votre métier n'y est pas ?", p: "Partez de la tâche, elle se ressemble d'un métier à l'autre :",
-        portes: [['relancer un devis', '/blog/automatiser-relance-devis-n8n'], ['saisir les factures', '/blog/saisie-automatique-factures-pme'], ['trier les e-mails', '/blog/trier-emails-entrant-claude-n8n']] } },
+      absent: { h3: "Votre métier n'y est pas ?", p: "Il a peut-être déjà [sa page parmi les métiers](/secteurs). Sinon, partez de la tâche, elle se ressemble de l'un à l'autre :",
+        portes: [['relancer un devis', '/blog/automatiser-relance-devis-n8n'], ['saisir les factures', '/ressources/guides/automatisation-comptable'], ['trier les e-mails', '/blog/trier-emails-entrant-claude-n8n']] } },
 
     { id: 'genres', fond: 'papier',
       h2: "Un blog d'intelligence artificielle, quatre sortes d'articles",
@@ -63,9 +63,9 @@ export default {
       intro: "Selon que vous voulez faire, choisir, vérifier ou réfléchir, vous n'ouvrirez pas le même. Tous citent leurs sources ; quand une méthode a un coût ou une limite, ils les donnent.",
       sortes: [
         { t: 'Des tutoriels pas\u00a0à\u00a0pas', slug: 'automatiser-relance-devis-n8n', p: 'La relance de devis avec n8n' },
-        { t: "Des comparatifs d'offres", slug: 'claude-chatgpt-mistral-offres-equipe', p: 'Claude Team, ChatGPT Business et Mistral Vibe Team' },
+        { t: "Des comparatifs d'offres", slug: 'chatgpt-pro-ou-business-petite-equipe', p: 'ChatGPT Pro ou Business, pour une petite équipe' },
         { t: 'Des grilles de lecture', slug: 'ai-act-pme-utilisatrice-ia', p: "L'AI\u00a0Act pour une PME qui utilise ChatGPT ou Claude" },
-        { t: 'Et des essais', slug: 'applications-internes-build-vs-buy-pme', p: 'Développer un outil sur mesure ou acheter un SaaS' },
+        { t: 'Et des essais', slug: 'remplacer-excel-par-une-application', p: 'Garder son tableur, ou en faire une application' },
       ],
       fin: [
         "Les articles se regroupent par [thème](#themes), avec un guide pour commencer. Les [actualités de l'IA](/actualites) ont leur propre page, avec l'heure et les sources de chaque\u00a0billet.",
@@ -78,9 +78,9 @@ export default {
       lignes: [
         { theme: 'claude', couleur: 'var(--b52)', p: `${premier} abonnement prendre, quoi confier à Claude au bureau, comment écrire une consigne que toute l'équipe réutilise. ChatGPT, Copilot et Gemini y sont aussi traités.`, guide: { type: 'Commencer par le guide', t: 'Claude IA : le guide complet', slug: 'claude-ia' } },
         { theme: 'agents', couleur: 'var(--c-agents)', p: "Ce qu'un agent traite seul, la nuit et le week-end compris, ce qui attend un humain, et comment lui ouvrir vos logiciels sans donner vos mots de passe.", guide: { type: 'Commencer par le guide', t: "Définition d'un agent IA", slug: 'agent-ia-definition' } },
-        { theme: 'automatisation', couleur: 'var(--b76)', p: "Des tutoriels avec n8n, un outil qui relie vos logiciels : la relance de devis, la veille, le tri des e-mails. Et deux questions avant de commencer : n8n ou Zapier, et où ranger vos clés d'accès. Pour confier le travail : [notre agence d'automatisation IA](/services/systemes-operationnels-ia).", guide: { type: 'Commencer par le guide', t: "Les tâches à automatiser d'abord", slug: 'taches-a-automatiser-pme' } },
+        { theme: 'automatisation', couleur: 'var(--b76)', p: "Des tutoriels avec n8n, un outil qui relie vos logiciels : la relance de devis, la veille, le tri des e-mails. Et deux questions avant de commencer : ce que coûte Make, et combien laisser dépenser à l'IA. Pour confier le travail : [notre agence d'automatisation IA](/services/systemes-operationnels-ia).", guide: { type: 'Commencer par le guide', t: "Les tâches à automatiser d'abord", slug: 'taches-a-automatiser-pme' } },
         { theme: 'acquisition', couleur: 'var(--c-sites)', p: 'Être trouvé par Google, cité par ChatGPT et par Perplexity, et demander aux IA de ne pas apprendre sur vos pages.', guide: { type: 'Commencer par le guide', t: "L'audit GEO à faire soi-même", slug: 'audit-geo-pme' } },
-        { theme: 'conformite', couleur: 'var(--c-conseil)', p: "Les deux règlements européens, sur l'IA (AI\u00a0Act) et sur les données personnelles (RGPD), cas par cas : une image de publicité, des avis clients à analyser, un questionnaire de sécurité à remplir.", guide: { type: "Commencer par l'article", t: "L'AI\u00a0Act pour une PME qui utilise ChatGPT ou Claude", slug: 'ai-act-pme-utilisatrice-ia' } },
+        { theme: 'conformite', couleur: 'var(--c-conseil)', p: "Les deux règlements européens, sur l'IA (AI\u00a0Act) et sur les données personnelles (RGPD), cas par cas : une réunion à transcrire, des avis clients à analyser, un questionnaire de sécurité à remplir.", guide: { type: "Commencer par l'article", t: "L'AI\u00a0Act pour une PME qui utilise ChatGPT ou Claude", slug: 'ai-act-pme-utilisatrice-ia' } },
       ] },
 
     { id: 'newsletter', fond: 'bleu, jour',

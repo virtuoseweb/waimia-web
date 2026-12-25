@@ -32,7 +32,8 @@ test('chaque article finit sur l’appel de quinze minutes, puis sur ce que son 
 });
 
 test('un cas client mène à d’autres cas, et chacun est atteint depuis un autre', async () => {
-  const recus = new Set(), ids = contenus('cases').map((c) => c.id);
+  const recus = new Set(), ids = contenus('cases').map((c) => c.id).filter((id) => !CODE.REDIRECTED_PATHS[`/cas-clients/${id}`]); // un cas fondu dans un autre n'a plus de page
+  assert.ok(ids.length >= 8, `${ids.length} cas en ligne`);
   for (const id of ids) {
     const autres = adresses(await monte('cases', id)).filter((u) => /^\/cas-clients\/./.test(u) && u !== `/cas-clients/${id}`);
     assert.ok(new Set(autres).size >= 2, `${id} : ${autres}`);

@@ -60,7 +60,7 @@ export const MARKET_CASE_LABEL = {
 
 export const MARKET_CASE_FUNCTION_LABEL: Record<MarketCaseFunction, { fr: string; en: string; href: string }> = {
   'support-sav': { fr: 'Support et SAV', en: 'Support and after-sales', href: '/cas-usages/support-sav' },
-  'finance-comptabilite': { fr: 'Finance et comptabilité', en: 'Finance and accounting', href: '/cas-usages/finance-comptabilite' },
+  'finance-comptabilite': { fr: 'Finance et comptabilité', en: 'Finance and accounting', href: '/secteurs/comptabilite' },
   rh: { fr: 'Ressources humaines', en: 'Human resources', href: '/cas-usages/rh' },
 };
 

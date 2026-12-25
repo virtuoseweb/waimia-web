@@ -76,6 +76,7 @@
     "check:menu-labels": "npx tsx scripts/check-menu-labels.mjs",
     "check:card-images": "node scripts/check-card-images.mjs",
     "check:silos": "node scripts/check-silos.mjs",
+    "check:adresses-redirigees": "node scripts/check-adresses-redirigees.mjs",
     "check:lead-magnet-silo": "node scripts/check-lead-magnet-silo.mjs",
     "gen:lastmod": "node scripts/gen-lastmod.mjs",
     "seo:routine": "node scripts/seo-routine/run.mjs",

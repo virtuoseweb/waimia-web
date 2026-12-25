@@ -79,7 +79,7 @@ test('suivi des mots-clés : correspondance sans casse ni accents, page classée
   assert.equal(n8n.impressions, 135);
   assert.equal(n8n.rankedPage, '/services/automatisation-n8n');
   assert.equal(n8n.onTarget, true);
-  assert.deepEqual(n8n.cannibalisation, ['/services/automatisation-n8n', '/blog/avis-n8n-vs-zapier-2026']);
+  assert.deepEqual(n8n.cannibalisation, ['/services/automatisation-n8n', '/ressources/comparatifs/n8n-vs-make']);
   assert.equal(formation.visible, true, '« Formation N8N » correspond à « formation n8n »');
   assert.equal(formation.previousPosition, null);
   assert.equal(prix.rankedPage, '/tarifs');

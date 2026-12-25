@@ -106,7 +106,7 @@ export default {
       h2: 'Former, faire construire ou attendre : nous vous dirons lequel',
       options: [
         { h3: 'Formez', p: "La compétence doit rester chez vous, et l'équipe s'en servira dans les trois mois." },
-        { h3: 'Faites construire', p: "Il vous faut plusieurs automatisations avant d'avoir eu le temps d'apprendre. Confiez-nous [l'automatisation des processus](/services/automatisations), puis formez ceux qui la maintiendront." },
+        { h3: 'Faites construire', p: "Il vous faut plusieurs automatisations avant d'avoir eu le temps d'apprendre. Confiez-nous [l'automatisation des processus](/services/systemes-operationnels-ia), puis formez ceux qui la maintiendront." },
         { h3: 'Attendez', p: "Aucune tâche à confier à l'IA pour l'instant. Ce qui ne se pratique pas s'oublie." },
       ],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
@@ -118,7 +118,7 @@ export default {
         { q: 'Faut-il avoir choisi un outil avant de se former ?', r: ["Oui, et ouvert des comptes professionnels. Sinon, l'équipe apprend un outil qu'elle n'utilisera pas, ou s'exerce sur des comptes personnels. L'audit gratuit sert à choisir."] },
         { q: 'Formez-vous à Microsoft Copilot ?', r: ["Non. Si vos licences sont déjà payées, la formation IA en entreprise sert à écrire vos règles et à choisir la première tâche. Sinon, lisez d'abord [Claude ou Microsoft Copilot](/blog/claude-microsoft-copilot-pme)."] },
         { q: 'Vos formations IA sont-elles certifiées Qualiopi ?', r: ["Akigora, l'organisme, est certifié et porte l'administratif ; Waimia apporte le formateur et le contenu. Qualiopi ne dit pas si un programme vous convient : lisez-le avant de signer."] },
-        { q: 'Nos salariés peuvent-ils utiliser leur CPF ?', r: ["Non, nous ne présentons pas ces sessions comme éligibles. Le CPF peut payer une formation « qui permet d'obtenir une certification professionnelle reconnue » ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F10705), fiche du 27 juin 2026). Lisez d'abord nos vérifications sur [la formation IA et le CPF](/blog/formation-ia-cpf-qualiopi)."] },
+        { q: 'Nos salariés peuvent-ils utiliser leur CPF ?', r: ["Non, nous ne présentons pas ces sessions comme éligibles. Le CPF peut payer une formation « qui permet d'obtenir une certification professionnelle reconnue » ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F10705), fiche du 27 juin 2026). Lisez d'abord nos vérifications sur [la formation IA et le CPF](/ressources/guides/financement-formation-ia-opco)."] },
         { q: 'Et pour former une seule personne ?', r: ["Oui, au prix de la session. Comparez d'abord avec une session inter-entreprises, à date fixe, chez un autre organisme."] },
         { q: "La loi oblige-t-elle à former son équipe à l'IA ?", r: ["Elle demande des mesures pour développer la maîtrise de l'IA chez ceux qui s'en servent : c'est l'article 4 du règlement européen. Ni formation précise ni certificat ne sont imposés ([Commission européenne](https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers), page lue le 23 décembre 2026). Gardez une trace datée de vos mesures."] },
       ] },

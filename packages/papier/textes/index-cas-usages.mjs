@@ -3,7 +3,11 @@ import cat from '../donnees/catalogue.mjs';
 // Derrière chaque porte, les cas d'usage servis. Une page publiée demain n'a pas encore sa ligne plus bas : elle prend son titre et sa description,
 // et la porte de sa famille (une page qui cite des entreprises d'un même service parle d'un service).
 const PORTE = { 'support-sav': 'service', 'finance-comptabilite': 'service', rh: 'service', 'generer-plus-de-leads': 'entre-deux', 'centraliser-donnees': 'entre-deux', 'standardiser-processus': 'entre-deux' };
-const PAGES = cat.filter((c) => c.genre === 'cas-usages' && !c.noindex), CAS = [...Object.keys(PORTE).filter((s) => PAGES.some((c) => c.slug === s)), ...PAGES.map((c) => c.slug).filter((s) => !PORTE[s])];
+const PAGES = cat.filter((c) => c.genre === 'cas-usages' && !c.noindex);
+// Un usage dont la page a rejoint celle qui vend la réponse, ou celle du métier, y mène
+const CHEZ = { 'finance-comptabilite': '/secteurs/comptabilite', 'generer-plus-de-leads': '/services/crm-scoring-routing', 'centraliser-donnees': '/services/donnees-reporting', 'standardiser-processus': '/services/systemes-operationnels-ia' };
+const ou = (slug) => PAGES.find((c) => c.slug === slug)?.url || cat.find((c) => c.url === CHEZ[slug] && !c.noindex)?.url;
+const CAS = [...Object.keys(PORTE).filter(ou), ...PAGES.map((c) => c.slug).filter((s) => !PORTE[s])];
 const porteDe = (slug) => PORTE[slug] || (PAGES.find((c) => c.slug === slug)?.marche?.length ? 'service' : 'entre-deux'), derriere = (p) => CAS.filter((s) => porteDe(s) === p), regle = (p) => `slug dans [${derriere(p).join(', ')}]`;
 const court = (c) => c.titre.split(/ : | · /)[0].trim(), phrase = (t) => (t.match(/^.{20,}?[.!?](?=\s|$)/) || [t])[0];
 const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix'][n] || String(n); const M = (n) => L(n)[0].toUpperCase() + L(n).slice(1); const rang = ['', 'première', 'deuxième', 'troisième', 'quatrième', 'cinquième', 'sixième', 'septième', 'huitième', 'neuvième', 'dixième', 'onzième', 'douzième', 'treizième'];
@@ -18,15 +22,15 @@ const ENTREES = {
   'standardiser-processus': ['Procédures', "Une manière de faire que seule une personne connaît."],
 };
 const LIGNES = {
-  'support-sav': { cas: '[Automatisation du service client](/cas-usages/support-sav)', premiere: 'Trier les messages qui arrivent.', erreur: "Un message atterrit dans la mauvaise pile. Le client n'a rien reçu.", reste: 'Rembourser, faire un geste, répondre à un litige.' },
-  'finance-comptabilite': { cas: '[IA pour expert-comptable et service comptable](/cas-usages/finance-comptabilite)', premiere: 'Réclamer les pièces qui manquent.', erreur: "Une relance de trop est dans la liste. Vous la rayez avant qu'elle parte.", reste: 'Valider, déclarer, payer.' },
-  rh: { cas: '[Automatisation RH](/cas-usages/rh)', premiere: "Préparer l'arrivée d'un salarié.", erreur: "Un accès manque le premier matin. Vous l'ouvrez.", reste: 'Choisir un candidat, évaluer un salarié.' },
-  'generer-plus-de-leads': { cas: '[Automatiser le suivi commercial](/cas-usages/generer-plus-de-leads)', premiere: 'Créer une fiche pour chaque demande.', erreur: 'Une demande part au mauvais commercial. Il la passe au bon.', reste: "Le prix, la priorité et l'envoi." },
-  'centraliser-donnees': { cas: '[Centraliser ses données pour le reporting](/cas-usages/centraliser-donnees)', premiere: 'Définir chaque chiffre, puis relier deux ou trois logiciels.', erreur: "Un même client est compté deux fois. L'écart se voit, vous corrigez la règle.", reste: 'Trancher entre deux définitions.' },
-  'standardiser-processus': { cas: '[Standardiser les procédés administratifs](/cas-usages/standardiser-processus)', premiere: 'Ouvrir un dossier avec un seul formulaire.', erreur: 'La même faute revient à chaque dossier. Une règle à corriger, une fois.', reste: 'Accorder une exception, valider un paiement.' },
+  'support-sav': { cas: 'Automatisation du service client', premiere: 'Trier les messages qui arrivent.', erreur: "Un message atterrit dans la mauvaise pile. Le client n'a rien reçu.", reste: 'Rembourser, faire un geste, répondre à un litige.' },
+  'finance-comptabilite': { cas: "L'IA en comptabilité", premiere: 'Réclamer les pièces qui manquent.', erreur: "Une relance de trop est dans la liste. Vous la rayez avant qu'elle parte.", reste: 'Valider, déclarer, payer.' },
+  rh: { cas: 'Automatisation RH', premiere: "Préparer l'arrivée d'un salarié.", erreur: "Un accès manque le premier matin. Vous l'ouvrez.", reste: 'Choisir un candidat, évaluer un salarié.' },
+  'generer-plus-de-leads': { cas: 'Automatiser le suivi commercial', premiere: 'Créer une fiche pour chaque demande.', erreur: 'Une demande part au mauvais commercial. Il la passe au bon.', reste: "Le prix, la priorité et l'envoi." },
+  'centraliser-donnees': { cas: 'Centraliser ses données pour le reporting', premiere: 'Définir chaque chiffre, puis relier deux ou trois logiciels.', erreur: "Un même client est compté deux fois. L'écart se voit, vous corrigez la règle.", reste: 'Trancher entre deux définitions.' },
+  'standardiser-processus': { cas: 'Automatiser les procédés administratifs', premiere: 'Ouvrir un dossier avec un seul formulaire.', erreur: 'La même faute revient à chaque dossier. Une règle à corriger, une fois.', reste: 'Accorder une exception, valider un paiement.' },
 };
-const entrees = CAS.map((slug) => { const c = PAGES.find((x) => x.slug === slug), [nom, dit] = ENTREES[slug] || [court(c), phrase(c.meta || c.titre)]; return { slug, nom, dit }; });
-const lignes = Object.fromEntries(CAS.map((slug) => { const c = PAGES.find((x) => x.slug === slug); return [slug, LIGNES[slug] || { cas: `[${court(c)}](${c.url})` }]; }));
+const entrees = CAS.map((slug) => { const c = PAGES.find((x) => x.slug === slug), [nom, dit] = ENTREES[slug] || [court(c), phrase(c.meta || c.titre)]; return { slug, nom, dit, ou: ou(slug) }; });
+const lignes = Object.fromEntries(CAS.map((slug) => { const c = PAGES.find((x) => x.slug === slug); const l = LIGNES[slug] || { cas: court(c) }; return [slug, { ...l, cas: `[${l.cas}](${ou(slug)})` }]; }));
 
 // Trois projets à ouvrir. L'un d'eux dépublié, la section le perd et ne compte plus que les autres
 const PROJETS = [

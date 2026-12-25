@@ -89,7 +89,7 @@ export default {
     { id: 'suites', fond: 'pâle', 
       h2: 'Trois pages pour préparer votre site',
       portes: [
-        { metier: 'sites', type: 'Article', titre: 'Corriger ou refaire son site ?', raison: 'Pour trancher, une fois les cinq gestes faits.', href: '/blog/audit-site-internet-pme' },
+        { metier: 'sites', type: 'Outil', titre: "Grille d'audit de site internet", raison: 'Pour trancher, une fois les cinq gestes faits.', href: '/ressources/outils/grille-audit-site-internet' },
         { metier: 'sites', type: 'Guide', titre: "Le cahier des charges d'un site internet", raison: 'Dix rubriques, et un exemple à copier.', href: '/ressources/guides/cahier-des-charges-site-internet' },
         { metier: 'sites', type: 'Comparatif', titre: 'GEO ou SEO : où investir', raison: 'Google ou ChatGPT, quand il faut choisir.', href: '/ressources/comparatifs/geo-vs-seo' }] },
 

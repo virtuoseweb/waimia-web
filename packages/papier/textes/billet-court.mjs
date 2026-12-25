@@ -24,7 +24,7 @@ export default {
     { id: 'trois-produits', h2: 'Trois outils en une phrase chacun',
       corps: [
         { p: "Cowork, c'était l'agent de Claude Desktop qui travaille dans vos fichiers et vos outils. Depuis le 16 septembre 2026, il se fond dans la conversation sur Pro et Max : vous formulez une demande et Claude choisit de répondre ou de prendre la tâche. Sur Team et Enterprise, Cowork reste pour l'instant un mode à part." },
-        { p: "Duet est une application séparée, sortie de l'aperçu de recherche le 10 décembre 2026, présentée dans [la note sur son lancement](/blog/claude-duet-lancement-21-octobre-2026)." },
+        { p: "Duet est une application séparée, sortie de l'aperçu de recherche le 10 décembre 2026, présentée dans [notre guide de Claude Duet](/ressources/guides/claude-duet)." },
         { p: "Managed Agents est un service d'API, en bêta publique depuis le 8 avril 2026. Anthropic y héberge la boucle d'agent, c'est-à-dire le programme qui enchaîne les étapes et appelle les outils, et un bac à sable, un environnement isolé où l'agent lit, écrit et exécute du code. Un événement de votre système ou un calendrier le déclenche." }] },
     { id: 'tableau', h2: 'Duet, Cowork, Managed Agents : le tableau',
       corps: [
@@ -77,7 +77,7 @@ export default {
         { p: "Avec Duet, l'agent juge seul qu'un sujet vous concerne. Il repère la facture qui échoue avant vous, et c'est tout son intérêt. Mais Anthropic reconnaît qu'il peut mal interpréter une conversation ou mal juger l'urgence." },
         { p: "Entre un agent dont je connais le déclencheur et un agent dont il faudrait auditer le jugement, je prends le premier, et c'est pourquoi Duet passe en dernier pour une équipe." },
         { p: "Deux autres critères tranchent vite. L'administration d'abord : un administrateur Team ou Enterprise règle Cowork ; Duet reste l'assistant d'une personne, même si le propriétaire d'un compte Team peut l'activer ou le couper ; Managed Agents se pilote dans le code." },
-        { p: "Les données ensuite : d'après les pages d'Anthropic, aucune des trois voies ne propose de stockage en Europe, et pour Duet, ni l'annonce ni la page de sécurité ne mentionnent la localisation (voir [Claude Duet en France : accès, RGPD et questions à poser](/blog/claude-duet-france-acces-rgpd))." },
+        { p: "Les données ensuite : d'après les pages d'Anthropic, aucune des trois voies ne propose de stockage en Europe, et pour Duet, ni l'annonce ni la page de sécurité ne mentionnent la localisation (voir Claude Duet en France : accès, RGPD et questions à poser)." },
         { p: "Duet et Managed Agents partagent une brique : selon Anthropic, Duet reprend la conception des identifiants de Managed Agents, ce qui l'empêche de voir directement vos mots de passe et vos jetons. Les deux produits ont cela en commun, pas leur usage." }] },
     { id: 'quand-cowork', h2: 'Cowork, le choix par défaut',
       corps: [

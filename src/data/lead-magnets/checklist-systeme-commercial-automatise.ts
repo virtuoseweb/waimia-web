@@ -58,7 +58,7 @@ export const data: LeadMagnetPage = {
     { q: "Does it cover email prospecting rules?", a: "No. It deals with incoming requests and how they are followed up, not with finding new clients. It is not legal advice." },
     { q: "What happens to my email address?", a: "It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click." },
   ],
-  relatedPages: ["/ressources/guides/devis-automatise", "/services/systeme-commercial", "/ressources/outils/calculateur-roi-ia"],
+  relatedPages: ["/ressources/guides/devis-automatise", "/services/prospection-automatisee", "/ressources/outils/calculateur-roi-ia"],
   seoTitle_fr: "Checklist d'un système commercial automatisé (PDF)",
   seoTitle_en: "Automated sales system checklist (free PDF)",
   seoDescription_fr: "Checklist en PDF pour automatiser votre système commercial : demandes, CRM, relances, devis, mesure. Vérifications et signaux d'alerte. Gratuit.",

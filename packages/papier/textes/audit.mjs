@@ -69,10 +69,10 @@ export default {
       libelles: ['Nous demanderons', 'Vous aurez en tête'],
       choix: [
         { service: 'Je ne sais pas encore', demande: "Ce que quelqu'un ressaisit, relance, vérifie ou recopie chaque semaine.", apporte: 'Votre semaine. Une grille classe cinq tâches en dix minutes, sans e-mail.', lien: ['Grille des tâches à automatiser', '/ressources/outils/grille-taches-a-automatiser'] },
-        { service: 'Comptabilité', demande: 'Qui saisit les factures, et votre logiciel accepte-t-il un import ou une API (la prise qui le relie aux autres) ?', apporte: "Le nom du logiciel et le nombre de pièces par mois. Un logiciel fermé peut arrêter un projet.", lien: ["Cas d'usage : la comptabilité", '/cas-usages/finance-comptabilite'] },
-        { service: 'Commercial', demande: 'Où arrivent les demandes, et qui sait quels devis dorment ?', apporte: "Une réponse franche sur votre CRM, le suivi des clients. S'il n'est pas rempli, l'automatisation ne le sauvera pas.", lien: ['Automatiser le suivi des leads', '/cas-usages/generer-plus-de-leads'] },
+        { service: 'Comptabilité', demande: 'Qui saisit les factures, et votre logiciel accepte-t-il un import ou une API (la prise qui le relie aux autres) ?', apporte: "Le nom du logiciel et le nombre de pièces par mois. Un logiciel fermé peut arrêter un projet.", lien: ["L'IA en comptabilité", '/secteurs/comptabilite'] },
+        { service: 'Commercial', demande: 'Où arrivent les demandes, et qui sait quels devis dorment ?', apporte: "Une réponse franche sur votre CRM, le suivi des clients. S'il n'est pas rempli, l'automatisation ne le sauvera pas.", lien: ['Automatiser le suivi des leads', '/services/crm-scoring-routing'] },
         { service: 'Service client', demande: 'Quelle question revient le plus, et où se trouve la réponse ?', apporte: 'Le nombre de demandes par semaine. Sous une dizaine, une FAQ et des réponses types suffisent.', lien: ['Automatiser le service client', '/cas-usages/support-sav'] },
-        { service: 'Direction', demande: 'Qui recalcule le chiffre du mois, et combien de versions circulent ?', apporte: 'Le temps que votre équipe passe à le sortir.', lien: ['Centraliser ses données', '/cas-usages/centraliser-donnees'] },
+        { service: 'Direction', demande: 'Qui recalcule le chiffre du mois, et combien de versions circulent ?', apporte: 'Le temps que votre équipe passe à le sortir.', lien: ['Centraliser ses données', '/services/donnees-reporting'] },
       ] },
 
     { id: 'apres', fond: 'nuit', 

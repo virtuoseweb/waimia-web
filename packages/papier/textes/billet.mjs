@@ -48,12 +48,12 @@ export default {
         { p: "Des situations types, pas des cas clients. Les logiciels cités sont à essayer d'abord, sans classement." },
         { forme: 'exemples', quand: 'Le standard ne suffit plus quand', lignes: [
           { scene: 'devis', h3: 'Devis et ventes', fait: 'Elle chiffre selon vos règles, envoie le devis, suit la signature et relance.', cale: 'une seule personne connaît les règles de prix : options, coefficients, métrés.', voir: 'À essayer : [Pipedrive ou HubSpot](/ressources/comparatifs/meilleurs-crm-pme) pour les ventes, Obat ou Tolteck pour [le bâtiment](/secteurs/batiment). Sinon, le [devis automatisé](/ressources/guides/devis-automatise).' },
-          { scene: 'planning', h3: 'Planning et interventions', fait: "Elle affecte les interventions, garde la trace et s'ouvre sur le téléphone du technicien.", cale: 'le planning se ressaisit chaque semaine et finit en doubles réservations.', voir: 'À essayer : Praxedo. Sinon, le [back-office sur mesure](/services/back-office-sur-mesure).',
+          { scene: 'planning', h3: 'Planning et interventions', fait: "Elle affecte les interventions, garde la trace et s'ouvre sur le téléphone du technicien.", cale: 'le planning se ressaisit chaque semaine et finit en doubles réservations.', voir: 'À essayer : Praxedo. Sinon, le [back-office sur mesure](/services/applications-internes).',
             avant: "Les comptes rendus arrivent par messagerie, l'assistante les recopie pour facturer.", apres: 'Le technicien dépose compte rendu et photos depuis son téléphone, et la ligne de facture se prépare.' },
-          { scene: 'chantier', h3: 'Suivi de chantier', fait: "Elle réunit l'avancement, les photos, les réserves et les comptes rendus.", cale: 'votre client téléphone pour savoir où en sont les travaux.', voir: 'À essayer : Batappli, Obat ou Graneet ([six logiciels de chantier comparés](/ressources/comparatifs/logiciel-gestion-chantier-btp)). Sinon, le [portail client sur mesure](/services/portail-client).' },
+          { scene: 'chantier', h3: 'Suivi de chantier', fait: "Elle réunit l'avancement, les photos, les réserves et les comptes rendus.", cale: 'votre client téléphone pour savoir où en sont les travaux.', voir: 'À essayer : Batappli, Obat ou Graneet ([six logiciels de chantier comparés](/ressources/comparatifs/logiciel-gestion-chantier-btp)). Sinon, le portail client sur mesure.' },
           { scene: 'stocks', h3: 'Stocks', fait: 'Elle compte les entrées et les sorties, alerte avant la rupture et se relie à la facturation.', cale: 'vos kits, vos lots ou vos lieux de stockage obligent à tenir un second fichier.', voir: "À essayer : Odoo, qui gère lots et entrepôts. Sinon, l'[ERP et CRM sur mesure](/services/erp-crm-sur-mesure)." },
           { scene: 'rh', h3: 'Ressources humaines', fait: 'Elle suit les congés, les arrivées et les départs.', cale: '**Ici, achetez** : un logiciel du marché suffit le plus souvent.', voir: "À essayer : Lucca ou PayFit. Pour le reste, l'[automatisation RH](/cas-usages/rh)." }] },
-        { p: "Pour faire seulement passer des données d'un outil à l'autre, une [automatisation](/services/automatisations) suffit." }] },
+        { p: "Pour faire seulement passer des données d'un outil à l'autre, une [automatisation](/services/systemes-operationnels-ia) suffit." }] },
 
     { id: 'choisir', court: 'Acheter ou développer', h2: 'Achetez par défaut : quand faire développer ?',
       table: { legende: 'Ce que vous obtenez', tetes: ['Critère', 'Logiciel du marché', 'Application sur mesure'], lignes: [
@@ -69,7 +69,7 @@ export default {
             defaut: { t: 'Par défaut, achetez.', p: "Une seule raison à droite suffit à en parler, s'il y a quelqu'un pour porter le projet." },
             garder: { t: 'Gardez-le.', p: "Votre logiciel fait le travail, il n'y a rien à développer.", lien: 'Le jour où il vieillira : [garder, réécrire ou remplacer](/ressources/guides/refonte-logiciel-metier).' },
             acheter: { t: 'Achetez.', p: 'Rien ne justifie encore de construire.', lien: "Avant d'acheter, écrivez votre besoin : [le modèle à remplir](/ressources/outils/modele-cahier-des-charges-application-metier)." },
-            attendre: { t: 'Pas encore.', p: "Vous avez une raison. Il faut aussi quelqu'un pour cadrer et tester.", lien: '[Le calcul complet, en quatre questions](/blog/applications-internes-build-vs-buy-pme).' },
+            attendre: { t: 'Pas encore.', p: "Vous avez une raison. Il faut aussi quelqu'un pour cadrer et tester.", lien: '[Le calcul sur 36 mois est plus bas](#prix).' },
             discuter: { t: 'Le sur-mesure se discute.', p: "Vous avez une raison, et quelqu'un pour la porter. En 15 min, je vous donne mon avis.", boutons: [['15 min avec Simon', 'APPEL']] } } },
         { forme: 'table' },
         { h3: 'Application web ou application mobile ?' },
@@ -80,7 +80,7 @@ export default {
     { id: 'prix', court: 'Prix', h2: 'Combien coûte une application métier ?',
       corps: [
         { p: "Achetée, elle coûte un abonnement ou une licence, au tarif de l'éditeur." },
-        { p: "Chez Waimia, une [première version](/blog/poc-ou-mvp-differences-pme) sur mesure se chiffre sur devis, **dès 2 000 € HT**, mise en service comprise. Le prix monte avec le nombre de logiciels à brancher et l'état de vos données ([tous les tarifs](/tarifs))." },
+        { p: "Chez Waimia, une [première version](/services/mvp-saas) sur mesure se chiffre sur devis, **dès 2 000 € HT**, mise en service comprise. Le prix monte avec le nombre de logiciels à brancher et l'état de vos données ([tous les tarifs](/tarifs))." },
         { p: "Le délai est écrit dans votre devis. Repère : six semaines pour le site des Carnets de Montpellier, espace membre compris." },
         { note: ['Avant de demander un devis', "[Combien coûte un logiciel métier sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure), avec les prix de trois prestataires.", "[Modèle de cahier des charges d'une application métier](/ressources/outils/modele-cahier-des-charges-application-metier), pour écrire votre besoin."] },
         { p: 'Pour comparer, posez les deux additions sur 36 mois, hors taxes.' },
@@ -97,7 +97,7 @@ export default {
 
     { id: 'suites', forme: 'le quai : trois affiches', h2: 'Trois pages pour décider',
       affiches: [
-        { href: '/blog/applications-internes-build-vs-buy-pme', metier: 'apps', arret: 'Applications métier', court: 'Développer ou acheter', raison: 'Si vous hésitez encore, le calcul complet en quatre questions.' },
+        { href: '/blog/combien-coute-logiciel-metier-sur-mesure', metier: 'apps', arret: 'Budget', court: "Prix d'un logiciel métier", raison: 'Si le devis vous inquiète : trois prestataires comparés, et le calcul sur cinq ans.' },
         { href: '/services/applications-internes', metier: 'apps', arret: 'Sur mesure', court: 'Application sur mesure', raison: 'Si le sur-mesure se justifie : ce que je construis, et à quel prix.' },
         { href: '/ressources/outils/calculateur-roi-ia', metier: 'bleu', arret: 'Calculateur', court: 'Calculer le gain', raison: 'Un chiffre à montrer à votre associé.' }] },
 

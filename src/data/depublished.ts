@@ -27,6 +27,26 @@ export const DEPUBLISHED_SERVICES: Readonly<Record<string, string>> = {
   // Fusion S69 (D26, 7 décembre 2026) : les deux déclinaisons sont versées dans la page mère.
   'reporting-automatise': 'donnees-reporting',
   'tableau-de-bord-direction': 'donnees-reporting',
+  // Fusions du 25/12/2026 (plan SEO : une question, une page) · bloc écrit par fusions.mjs
+  // Une seule agence d'automatisation : quatre pages se partageaient la même demande.
+  automatisations: 'systemes-operationnels-ia',
+  'implementation-ia-pme': 'systemes-operationnels-ia',
+  // Un seul logiciel sur mesure : quatre pages vendaient la même chose à la même personne.
+  'back-office-sur-mesure': 'applications-internes',
+  'developpement-sur-mesure': 'applications-internes',
+  'portail-client': 'applications-internes',
+  lovable: 'mvp-saas',
+  // Une seule page de prospection : cinq vendaient le même abonnement ; LinkedIn et les relances gardent la leur.
+  'systeme-commercial': 'prospection-automatisee',
+  'cold-email-b2b': 'prospection-automatisee',
+  'social-selling-ia': 'prospection-linkedin',
+  // Une page pour le marketing, une pour la landing page, annonces Google Ads comprises.
+  'automatisation-reseaux-sociaux': 'ia-marketing',
+  'systeme-acquisition': 'ia-marketing',
+  'landing-page-google-ads': 'landing-pages-tunnels',
+  // Réunir ses données, les suivre et les interroger : une page par besoin, celle du service.
+  'centralisation-donnees': 'donnees-reporting',
+  // Fin du bloc des fusions du 25/12/2026
 };
 
 export const DEPUBLISHED_SERVICE_IDS: ReadonlySet<string> = new Set(Object.keys(DEPUBLISHED_SERVICES));
@@ -58,7 +78,7 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/ressources/comparatifs/site-web-intelligent-vs-wordpress': '/services/site-web-ia',
   '/cas-usages/reduire-temps-cms': '/services/site-web-ia',
   // Cas d'usage reporting fusionné dans la centralisation des données.
-  '/cas-usages/reduire-reporting': '/cas-usages/centraliser-donnees',
+  '/cas-usages/reduire-reporting': '/services/donnees-reporting',
   // Studio solo : la page équipe est la page du fondateur.
   '/equipe': '/equipe/simon-beros',
   // Article pilier renommé (slug sans jargon interne) : 301 vers la nouvelle URL.
@@ -91,9 +111,9 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/ressources/guides/grok': '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme',
   '/ressources/guides/deepseek': '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme',
   '/blog/ia-sav-pme': '/cas-usages/support-sav',
-  '/ressources/guides/claude-finance-pme': '/cas-usages/finance-comptabilite',
-  '/blog/workflow-ia-exemples-pme': '/services/automatisations',
-  '/blog/automatisation-processus-metiers-pme': '/services/automatisations',
+  '/ressources/guides/claude-finance-pme': '/secteurs/comptabilite',
+  '/blog/workflow-ia-exemples-pme': '/services/systemes-operationnels-ia',
+  '/blog/automatisation-processus-metiers-pme': '/services/systemes-operationnels-ia',
   '/ressources/guides/combien-coute-un-agent-ia-pme': '/ressources/guides/cout-projet-ia-pme',
   '/ressources/guides/claude-tpe': '/ressources/guides/claude-pme',
   '/ressources/guides/ai-act-pme-calendrier': '/blog/ai-act-pme-utilisatrice-ia',
@@ -122,6 +142,84 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/ressources/comparatifs/n8n-vs-make-vs-zapier': '/ressources/comparatifs/n8n-vs-make',
   // Fiche retirée avec l'accord de Simon (24 décembre 2026) ; fichier de contenu supprimé.
   '/cas-clients/isabelle-diaz-naturopathe': '/cas-clients',
+  // Fusions du 25/12/2026 (plan SEO : une question, une page) · bloc écrit par fusions.mjs
+  // Une seule agence d'automatisation : quatre pages se partageaient la même demande.
+  '/cas-usages/standardiser-processus': '/services/systemes-operationnels-ia',
+  // Un seul logiciel sur mesure : quatre pages vendaient la même chose à la même personne.
+  '/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche': '/services/erp-crm-sur-mesure',
+  '/ressources/comparatifs/lovable-vs-developpement-sur-mesure': '/services/mvp-saas',
+  '/blog/applications-internes-build-vs-buy-pme': '/blog/application-metier-exemples-pme',
+  '/blog/poc-ou-mvp-differences-pme': '/services/mvp-saas',
+  // Une seule page de prospection : cinq vendaient le même abonnement ; LinkedIn et les relances gardent la leur.
+  '/blog/ia-equipe-commerciale': '/services/prospection-automatisee',
+  '/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil': '/services/sequences-de-suivi',
+  // Réunir ses données, les suivre et les interroger : une page par besoin, celle du service.
+  '/cas-usages/centraliser-donnees': '/services/donnees-reporting',
+  '/cas-usages/generer-plus-de-leads': '/services/crm-scoring-routing',
+  '/ressources/guides/exports-erp-assistant-ia': '/services/donnees-reporting',
+  '/ressources/guides/second-cerveau-entreprise': '/services/base-de-connaissance-ia',
+  '/blog/ia-zendesk-intercom-vs-assistant': '/services/agent-support-client',
+  '/blog/cabler-son-crm-en-10-jours': '/services/crm-scoring-routing',
+  // Un article par métier concurrençait la page de ce métier : elle reprend ses faits et ses sources.
+  '/cas-usages/finance-comptabilite': '/secteurs/comptabilite',
+  '/blog/ia-agence-immobiliere': '/secteurs/immobilier',
+  '/blog/dossier-competences-ia-esn': '/secteurs/esn',
+  '/blog/ia-editeur-saas': '/secteurs/startup-logiciel',
+  '/blog/ia-entreprise-de-proprete': '/secteurs/services-b2b',
+  '/blog/ia-entretiens-annuels-cse-rgpd': '/cas-usages/rh',
+  '/blog/ia-organisme-de-formation': '/secteurs/formation',
+  '/blog/ia-cabinet-comptable': '/secteurs/comptabilite',
+  '/blog/ia-esn': '/secteurs/esn',
+  // Quatre articles de formation par fonction deviennent la page qui la vend ; le financement, un seul guide.
+  '/blog/formation-ia-cpf-qualiopi': '/ressources/guides/financement-formation-ia-opco',
+  '/blog/formation-ia-finance-pme': '/formations/ia-entreprise',
+  '/blog/formation-ia-generative-pme': '/formations/ia-entreprise',
+  '/blog/formation-ia-marketing-pme': '/formations/ia-entreprise',
+  '/blog/formation-ia-rh-pme': '/formations/ia-entreprise',
+  // Le métier de Simon s'explique là où il se vend ; les deux projets internes arrêtés, avec Waimia OS.
+  '/cas-clients/prototypes-internes': '/cas-clients/waimia-os',
+  '/cas-clients/virtuoseos': '/cas-clients/waimia-os',
+  '/blog/architecte-ia-role-pme': '/services/consultant-ia-claude',
+  '/blog/forward-deployed-engineer': '/services/consultant-ia-claude',
+  // Une nouveauté d'éditeur n'est pas un article durable : elle entre dans le guide de son outil, tenu à jour.
+  '/ressources/guides/claude-en-panne': '/ressources/guides/claude-ia',
+  '/ressources/guides/mode-agent-chatgpt-agents-claude': '/ressources/guides/chatgpt',
+  '/blog/chatgpt-skydive-mac-entreprise': '/ressources/guides/chatgpt',
+  '/blog/claude-managed-agents-amazon-bedrock': '/ressources/guides/claude-managed-agents',
+  '/blog/claude-meetings-pme': '/blog/transcription-reunions-ia-salaries',
+  '/blog/claude-projets-coordinateur-team': '/ressources/guides/claude-ia',
+  '/blog/claude-sheets-whiteboards-data': '/ressources/guides/claude-ia',
+  '/blog/gpt-6-2-astra-sol-pme': '/modeles-ia',
+  '/blog/gpt-6-3-astra-pme': '/modeles-ia',
+  '/blog/installer-hermes-agent-premier-agent': '/ressources/guides/hermes-agent',
+  '/blog/mistral-5-nano-flash-pme': '/ressources/guides/mistral-ai',
+  '/blog/plugin-make-claude': '/ressources/guides/mcp-claude',
+  '/blog/securiser-openclaw-checklist': '/ressources/guides/openclaw',
+  '/blog/chatgpt-dots-regles-personnalisees-approbations': '/ressources/guides/chatgpt-dots',
+  '/blog/claude-duet-france-acces-rgpd': '/ressources/guides/claude-duet',
+  '/blog/claude-duet-lancement-21-octobre-2026': '/ressources/guides/claude-duet',
+  '/blog/hermes-agent-v0-22-modeles-locaux-connecteurs': '/ressources/guides/hermes-agent',
+  '/blog/openclaw-2-0-migration-changements': '/ressources/guides/openclaw',
+  // Un comparatif par choix à faire, un article par question : les doublons rejoignent la page principale.
+  '/blog/claude-code-gitlab-ci': '/blog/agent-de-code-ci-github-actions',
+  '/blog/dust-vs-agent-sur-mesure': '/blog/dust-avis-prix',
+  '/blog/claude-chatgpt-mistral-offres-equipe': '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme',
+  // n8n et Make : installer, comprendre, réparer et veiller, une page pour chacun.
+  '/ressources/guides/nod-n8n': '/blog/n8n-c-est-quoi',
+  '/blog/automatiser-veille-claude-n8n': '/blog/veille-reglementaire-automatisee-pme',
+  '/blog/make-gestion-erreurs-ia': '/blog/workflow-erreur-n8n-ia',
+  '/blog/n8n-self-healing-workflows': '/blog/workflow-erreur-n8n-ia',
+  '/blog/cles-api-automatisation-securite-pme': '/blog/acces-agent-ia-identifiants-pme',
+  // Le budget, les aides et le gain : un guide ou un outil par question.
+  '/blog/saisie-automatique-factures-pme': '/ressources/guides/automatisation-comptable',
+  // Site internet et conformité : la question à côté se lit sur la page principale.
+  '/blog/questionnaire-securite-portail-achat': '/blog/questionnaire-securite-ia',
+  '/blog/ai-act-article-50-images-publicitaires': '/ressources/guides/chatbot-transparence-article-50',
+  '/blog/ai-caiq-questionnaire-ia': '/blog/questionnaire-securite-ia',
+  '/blog/audit-site-internet-pme': '/ressources/outils/grille-audit-site-internet',
+  '/blog/cahier-des-charges-refonte-site': '/ressources/guides/cahier-des-charges-site-internet',
+  '/blog/faux-avis-ia': '/blog/analyser-avis-clients-ia-rgpd',
+  // Fin du bloc des fusions du 25/12/2026
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

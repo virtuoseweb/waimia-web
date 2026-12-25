@@ -63,7 +63,7 @@ export default {
           { nom: 'Créer le brouillon Gmail', p: "Le brouillon attend dans Gmail. C'est vous qui l'envoyez." },
           { nom: 'À traiter à la main', p: 'Un doute, une panne ? Le message part dans la feuille « A traiter », avec le motif.' }] },
       h2: "Notre stack IA pour PME : quand nous prenons l'outil, quand nous le laissons",
-      intro: "Une [automatisation](/services/automatisations) avant un agent IA, si elle suffit. Un logiciel du marché avant du sur-mesure. Les dix outils sont dessinés.",
+      intro: "Une [automatisation](/services/systemes-operationnels-ia) avant un agent IA, si elle suffit. Un logiciel du marché avant du sur-mesure. Les dix outils sont dessinés.",
       table: { legende: "Étage par étage, de l'automatisation au site", tetes: ['Outil', 'Nous le prenons si', 'Nous le laissons si'], etages: [3, 3, 2, 2], lignes: [
         ['Make, [trier ses e-mails pas à pas](/ressources/guides/tutoriel-make-tri-emails-claude)', "Votre équipe veut corriger l'automatisation elle-même", 'Vos données ne doivent pas quitter votre serveur'],
         [`n8n, [${NB ? '' : 'des '}${MODELES} à importer](/ressources/templates-n8n)`, 'Dix étapes, des milliers de départs par mois, ou votre serveur', "Vous reliez deux logiciels : Make suffit"],

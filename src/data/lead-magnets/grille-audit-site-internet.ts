@@ -97,7 +97,7 @@ export const data: LeadMagnetPage = {
     },
   ],
   relatedPages: [
-    '/blog/audit-site-internet-pme',
+    '/ressources/guides/refonte-site-internet',
     '/ressources/guides/cahier-des-charges-site-internet',
     '/services/site-web-ia',
     '/services/audit-seo-technique',

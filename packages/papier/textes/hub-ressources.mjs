@@ -25,7 +25,7 @@ export default {
           { t: 'Un comparatif', p: "Ne garder qu'un assistant, et savoir dire pourquoi.", slug: 'chatgpt-claude-gemini-perplexity-pme' },
           { t: 'Un outil', p: 'Écrire la règle. Neuf articles déjà rédigés, à mettre à votre nom, en Word ou en PDF.', slug: 'charte-ia-entreprise' },
           { t: 'Un article', p: 'Savoir ce que deviennent leurs anciennes conversations.', slug: 'fusionner-chatgpt-personnel-business' },
-          { t: 'Une actualité', p: "Décider si le nouveau modèle mérite un essai, et ce qu'il vaut mieux laisser éteint.", slug: 'gpt-6-3-astra-pme' },
+          { t: 'Une actualité', p: "Vérifier en trois questions que l'IA a le droit de lire vos fichiers clients.", slug: 'cepd-interet-legitime-ia-lignes-directrices' },
         ],
       } },
 
@@ -44,7 +44,7 @@ export default {
       h2: 'Nous vendons du sur mesure, et certaines de ces pages vous en dissuadent',
       intro: "Ce sont les conseils d'une agence, lisez-les comme tels. Voici trois phrases que nous avons publiées et qui ne nous rapportent rien.",
       citations: [
-        { sur: 'Les logiciels sur mesure', q: "« Je conseille d'acheter plus souvent qu'on ne le croit. »", ou: '[Développer ou acheter une application interne](/blog/applications-internes-build-vs-buy-pme)' },
+        { sur: 'Les logiciels sur mesure', q: '« Si un logiciel du marché fait le travail sans contournement, achetez-le. »', ou: '[Combien coûte un logiciel métier sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure)' },
         { sur: 'Les agents IA', q: "« Mais si vos étapes sont toujours les mêmes, je déconseille l'agent : un workflow est plus fiable et moins cher. »", ou: '[Claude Managed Agents, prix et limites](/ressources/guides/claude-managed-agents)' },
         { sur: "L'automatisation", q: "« Je déconseille d'automatiser quand vous faites moins d'un devis par semaine, quand chaque devis demande une visite ou une étude, ou quand vos prix ne sont écrits nulle part. »", ou: '[Automatiser ses devis](/ressources/guides/devis-automatise)' },
       ],
@@ -97,7 +97,7 @@ export default {
       lignes: [
         { t: 'Claude et ChatGPT', q: 'Quel compte ?', p: "Dès que deux personnes y déposent des documents de l'entreprise, prenez un compte d'équipe. [Claude IA, le guide complet](/ressources/guides/claude-ia) dit où poser la limite. Pour le relier à vos logiciels, nous pouvons [intégrer Claude](/services/integration-claude)." },
         { t: 'Les agents IA', q: 'Que fera-t-il sans vous demander ?', p: "Lisez d'abord ce qui sépare [un agent IA d'un chatbot](/ressources/guides/agent-ia-definition). Une tâche s'y prête ? Voyez nos [agents IA pour PME](/services/agents-ia)." },
-        { t: "L'automatisation", q: 'Quelle tâche, avant quel outil ?', p: "Le guide des [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme) la fait choisir avec une grille. Pas le temps ? Nous pouvons [automatiser vos processus](/services/automatisations)." },
+        { t: "L'automatisation", q: 'Quelle tâche, avant quel outil ?', p: "Le guide des [tâches à automatiser](/ressources/guides/taches-a-automatiser-pme) la fait choisir avec une grille. Pas le temps ? Nous pouvons [automatiser vos processus](/services/systemes-operationnels-ia)." },
         { t: 'La loi', q: 'Qui utilise quoi, et pour quoi faire ?', p: "Vos obligations changent avec l'usage. L'article sur [l'AI Act pour une PME](/blog/ai-act-pme-utilisatrice-ia) donne une grille à remplir." },
         { t: 'Le budget', q: "De quelle aide avez-vous besoin ?", p: "Audit, cadrage, formation, travail payé à l'heure : [choisir un accompagnement IA](/ressources/guides/accompagnement-ia-pme) les compare, et dit où s'arrêter." },
       ] },
@@ -106,8 +106,8 @@ export default {
       h2: 'Nos réponses à quatre questions posées à Google',
       intro: "La réponse, puis la page à lire.",
       cas: [
-        { q: 'Agent IA sur mesure ou logiciel SaaS du marché : lequel revient le moins cher sur un an ?', r: `L'abonnement : Dust, par exemple, coûte 1 440 € HT par an à cinq personnes, 2 880 € à dix. Un premier agent sur mesure part de ${euros(PREMIER + 12 * ENTRETIEN)} HT la première année : ${euros(PREMIER)} pour le construire, ${euros(ENTRETIEN)} par mois pour l'héberger et le maintenir. L'usage du modèle d'IA s'ajoute. L'un aide chacun, l'autre travaille seul : voyez [Dust ou agent sur mesure](/blog/dust-vs-agent-sur-mesure).` },
-        { q: 'Quelle alternative no-code pour créer un logiciel métier sur mesure ?', r: "Lovable, qui écrit l'application à partir de vos phrases, suffit pour montrer une idée vite. Avant d'y mettre de vrais clients, lisez [Lovable ou développement sur mesure](/ressources/comparatifs/lovable-vs-developpement-sur-mesure)." },
+        { q: 'Agent IA sur mesure ou logiciel SaaS du marché : lequel revient le moins cher sur un an ?', r: `L'abonnement : Dust, par exemple, coûte 1 440 € HT par an à cinq personnes, 2 880 € à dix. Un premier agent sur mesure part de ${euros(PREMIER + 12 * ENTRETIEN)} HT la première année : ${euros(PREMIER)} pour le construire, ${euros(ENTRETIEN)} par mois pour l'héberger et le maintenir. L'usage du modèle d'IA s'ajoute. L'un aide chacun, l'autre travaille seul : voyez [ce que vaut Dust en PME](/blog/dust-avis-prix).` },
+        { q: 'Quelle alternative no-code pour créer un logiciel métier sur mesure ?', r: "Lovable, qui écrit l'application à partir de vos phrases, suffit pour montrer une idée vite. Avant d'y mettre de vrais clients, faites [reprendre le prototype par un développeur](/services/mvp-saas)." },
         { q: 'Quel logiciel de GED avec IA pour une PME ?', r: "Pour interroger quelques dizaines de pages, un projet Claude suffit. Au-delà, une [base de connaissance IA](/services/base-de-connaissance-ia) répond d'après vos documents et cite ses sources." },
         { q: 'Quelle agence no-code pour une PME B2B ?', r: "Celle qui montre un outil en service, vous remet les accès sur demande et déconseille parfois le sien. Nos outils : Lovable, et Make ou n8n pour relier vos logiciels. Pour comparer : [dix critères, huit agences et la nôtre](/ressources/guides/choisir-agence-ia-pme)." },
       ],

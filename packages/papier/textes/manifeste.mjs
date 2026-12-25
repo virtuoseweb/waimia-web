@@ -17,7 +17,7 @@ export default {
       nette: "Le goulot n'est presque jamais le modèle. Ce sont les données, les règles, et l'humain qui sait quand débrancher.",
       suite: [
         "Le centre de recherche RAND a interrogé 65 spécialistes : en tête des échecs, un problème mal compris, puis des données qui manquent ([étude de 2024](https://www.rand.org/pubs/research_reports/RRA2680-1.html), lue le 24 décembre 2026).",
-        "Un prototype montre que c'est possible ; un pilote traite vos vraies commandes ([quel test avant de financer](/blog/poc-ou-mvp-differences-pme))."] },
+        "Un prototype montre que c'est possible ; un pilote traite vos vraies commandes ([quel test avant de financer](/services/mvp-saas))."] },
 
     { id: 'phrases', fond: 'clair', 
       h2: 'Sept phrases qui font signer, et que nous ne dirons pas',
@@ -38,14 +38,14 @@ export default {
       texte: [
         "VirtuoseOS devait remplacer une pile de logiciels : suivi commercial, factures, prospection, publication. Au 7 décembre 2026, il compte 129 écrans et un seul service extérieur connecté. L'écran de réglage de HubSpot, un logiciel de suivi client, existait. Derrière, il n'y avait rien.",
         "Je l'ai abandonné, puis recommencé de zéro. La leçon : un circuit qui marche du début à la fin, avant de dessiner l'écran suivant. Votre pilote suit la même règle."],
-      suite: "Je n'ai pas effacé la preuve : [le bilan de VirtuoseOS](/cas-clients/virtuoseos) est en ligne.",
+      suite: "Je n'ai pas effacé la preuve : [le bilan de VirtuoseOS](/cas-clients/waimia-os) est en ligne.",
       signature: 'Simon Beros' },
 
     { id: 'couche', fond: 'papier', 
       h2: 'Nous faisons le travail qui ne se voit pas',
       intro: "Un seul interlocuteur, du premier appel à la mise en service.",
       lignes: [
-        ['[Automatisation des processus](/services/automatisations)', "La commande passe de l'e-mail à votre logiciel de gestion sans être recopiée."],
+        ['[Automatisation des processus](/services/systemes-operationnels-ia)', "La commande passe de l'e-mail à votre logiciel de gestion sans être recopiée."],
         ['[Agents IA](/services/agents-ia)', "L'agent lit le message, prépare la réponse et attend votre accord."],
         ['[Intégration de Claude](/services/integration-claude)', 'Comptes ouverts, droits réglés, un référent formé chez vous.'],
         ['[Applications métier](/services/applications-internes)', "Un outil à vous remplace le tableur devenu trop fragile."],

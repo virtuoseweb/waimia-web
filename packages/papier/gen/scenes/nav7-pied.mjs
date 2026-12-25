@@ -1,6 +1,6 @@
 import { textes } from '../../kit-v15/textes.mjs'; import { toits as ligne } from '../../kit-v15/calques.mjs'; import { P } from '../../kit-v15/couleurs.mjs'; import { jsPied5 } from '../../kit-v15/pied5.mjs'; import { S } from './nav7-entete.mjs';
 const T = (await textes('navigation-globale')).pied, L = T.lettre;
-export const SORTIS = ['/services', '/tarifs', '/cas-clients', '/blog', '/actualites', '/services/consultant-ia-claude', '/services/donnees-reporting', '/services/systeme-commercial', '/services/systeme-acquisition'];
+export const SORTIS = ['/services', '/tarifs', '/cas-clients', '/blog', '/actualites', '/services/consultant-ia-claude', '/services/donnees-reporting', '/services/prospection-automatisee', '/services/ia-marketing'];
 const chemin = (u) => u.replace(S, ''), tous = T.colonnes.flatMap((c) => c.liens.map((l) => chemin(l.slug))); for (const u of SORTIS) if (!tous.includes(u)) throw new Error(`pied : ${u} n’y est plus, à enlever de SORTIS`);
 const COL = T.colonnes.map((c) => ({ ...c, liens: c.liens.filter((l) => !SORTIS.includes(chemin(l.slug))) })), PROFILS = T.profils.filter(([, u]) => !/linkedin/.test(u));
 const lien = (l, ici) => `<li><a href="${/^http/.test(l.slug) ? l.slug : S + l.slug}"${ici && chemin(l.slug) === ici ? ' aria-current="page"' : ''}>${l.mention ? `<span>${l.nom}<small>${l.mention}</small></span>` : l.nom}</a></li>`;

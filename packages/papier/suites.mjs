@@ -23,9 +23,10 @@ export function intentionDe(CODE, id, d) {
 export function suitesDe({ CODE, contenus, collection, slug, donnees, intention, corps }) {
   if (intention?.formations.length) return [{ label_fr: 'Formations', links: intention.formations }];
   if (collection === 'cases') {
-    const rang = (c) => c.data.card?.order ?? 99, tous = [...contenus('cases')].sort((a, b) => rang(a) - rang(b)), nature = (c) => c.data.kind === 'interne';
-    const moi = tous.find((c) => c.id === slug), siens = tous.filter((c) => nature(c) === nature(moi)), i = siens.indexOf(moi);
-    // les suivants dans l'ordre de la liste, puis le début : chaque cas mène à d'autres, aucun ne reste à l'écart
+    const rang = (c) => c.data.card?.order ?? 99, tous = contenus('cases').filter((c) => c.id === slug || !c.data.seo?.noindex).sort((a, b) => rang(a) - rang(b)), nature = (c) => c.data.kind === 'interne';
+    // un projet seul de sa sorte (un seul projet interne) tourne avec les autres : à part, aucun cas n'y mènerait
+    const moi = tous.find((c) => c.id === slug), memes = tous.filter((c) => nature(c) === nature(moi)), siens = Math.min(memes.length, tous.length - memes.length) === 1 ? tous : memes, i = siens.indexOf(moi);
+    // les suivants dans l'ordre de la liste, puis le début : chaque cas mène à d'autres, aucun ne reste à l'écart. Un cas retiré du site n'y est pas
     const autres = [...siens.slice(i + 1), ...siens.slice(0, i), ...tous.filter((c) => nature(c) !== nature(moi))].slice(0, 3);
     return [{ label_fr: 'Autres réalisations', links: autres.map((c) => ({ href: `/cas-clients/${c.id}`, label_fr: espaces(c.data.title_fr) })) }];
   }

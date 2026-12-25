@@ -39,8 +39,8 @@ const FOUNDER_NAME = 'Simon Beros';
 /** Pages hub de services (miroir de src/lib/seo/service-catalog.ts → SERVICE_HUB_PATHS). */
 const HUB_PATHS = new Set([
   '/services/systemes-operationnels-ia',
-  '/services/systeme-commercial',
-  '/services/systeme-acquisition',
+  '/services/prospection-automatisee',
+  '/services/ia-marketing',
 ]);
 
 const VERBOSE = process.argv.includes('--report');

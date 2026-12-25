@@ -1,8 +1,8 @@
 const S = 'https://waimia.com', AUDIT = `${S}/contact?offer=audit-ia-pme&amp;intent=audit`;
 export const CASES = [
-  ['copie', 'Recopier d’un logiciel à l’autre', 'recopier des informations d’un logiciel à l’autre', 'v', '/services/automatisations', 'Automatisation', 'auto'],
+  ['copie', 'Recopier d’un logiciel à l’autre', 'recopier des informations d’un logiciel à l’autre', 'v', '/services/systemes-operationnels-ia', 'Automatisation', 'auto'],
   ['memes', 'Répondre dix fois à la même question', 'répondre toujours aux mêmes questions', 'v', '/services/agents-ia', 'Agents IA', 'agents'],
-  ['relance', 'Relancer les devis et les factures', 'relancer les devis et les factures', 'v', '/services/automatisations', 'Automatisation', 'auto'],
+  ['relance', 'Relancer les devis et les factures', 'relancer les devis et les factures', 'v', '/services/sequences-de-suivi', 'Relances automatiques', 'auto'],
   ['tableur', 'Tenir un tableur que tout le monde craint', 'tenir un tableur devenu fragile', 'v', '/services/applications-internes', 'Applications sur mesure', 'apps'],
   ['site', 'Un site qui n’amène pas de demandes', 'Notre site n’amène pas de demandes.', 'p', '/services/site-web-ia', 'Site internet', 'sites'],
   ['regles', 'Une équipe qui utilise l’IA sans règles', 'L’équipe utilise l’IA sans règles communes.', 'p', '/formations', 'Formations', 'conseil'],

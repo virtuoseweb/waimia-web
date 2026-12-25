@@ -122,8 +122,8 @@ export function technologiesSections(lang: Lang) {
     kicker_en: '§ How we choose',
     h2_fr: 'Aucun outil n\'est imposé par principe.',
     h2_en: 'Le plus simple qui fait le travail.',
-    body1_fr: 'On part de votre métier, de vos outils et de votre budget. Une <a href="/services/automatisations">automatisation</a> à règles fixes passe avant un <a href="/services/agents-ia">agent IA</a> quand elle suffit ; un outil du marché passe avant une <a href="/services/applications-internes">application sur mesure</a> quand il fait le travail.',
-    body1_en: 'Aucun outil n\'est imposé par principe. On part de votre métier, de vos outils et de votre budget. Une <a href="/services/automatisations">automatisation</a> à règles fixes passe avant un <a href="/services/agents-ia">agent IA</a> quand elle suffit ; un outil du marché passe avant une <a href="/services/applications-internes">application sur mesure</a> quand il fait le travail.',
+    body1_fr: 'On part de votre métier, de vos outils et de votre budget. Une <a href="/services/systemes-operationnels-ia">automatisation</a> à règles fixes passe avant un <a href="/services/agents-ia">agent IA</a> quand elle suffit ; un outil du marché passe avant une <a href="/services/applications-internes">application sur mesure</a> quand il fait le travail.',
+    body1_en: 'Aucun outil n\'est imposé par principe. On part de votre métier, de vos outils et de votre budget. Une <a href="/services/systemes-operationnels-ia">automatisation</a> à règles fixes passe avant un <a href="/services/agents-ia">agent IA</a> quand elle suffit ; un outil du marché passe avant une <a href="/services/applications-internes">application sur mesure</a> quand il fait le travail.',
     body2_fr: 'Le principe qui ne change pas : vous gardez le code, les workflows et la documentation. Vous pouvez reprendre le système en interne ou le confier à un autre prestataire.',
     body2_en: 'Le principe qui ne change pas : vous gardez le code, les workflows et la documentation. Vous pouvez reprendre le système en interne ou le confier à un autre prestataire.',
   } satisfies SectionByType<'branded-callout'>;

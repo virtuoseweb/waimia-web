@@ -57,9 +57,9 @@ export default {
         { p: "Pour déployer Claude dans l'équipe avec les bons réglages, artefacts compris, c'est le service [Claude en entreprise](/services/integration-claude). Pour savoir où Claude a sa place dans vos tâches, l'[audit IA gratuit](/audit-ia-pme) dure 45 minutes en visio : vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés." }] },
     { id: 'suites', h2: 'À lire ensuite',
       affiches: [
-        { href: '/blog/claude-duet-lancement-21-octobre-2026', titre: "Claude Duet : ce qu'Anthropic a lancé le 21 octobre 2026", raison: 'Claude Duet, lancé par Anthropic le 21 octobre 2026 : ce qui a été annoncé, ce qui a changé le 10 décembre et ce qui manque encore à une PME en France.' },
+        { href: '/ressources/guides/claude-duet', titre: "Claude Duet, l'agent qui prend l'initiative", raison: "Inclus dès l'offre Pro, pas encore ouvert en France : quatre voies en attendant." },
         { href: '/blog/claude-microsoft-copilot-pme', titre: 'Claude Copilot : ce que ça change en PME', raison: "Claude dans Microsoft Copilot : ce qui a changé en Europe le 9 décembre 2026, les réglages à vérifier, dans l'ordre, et quand prendre Claude en direct." },
-        { href: '/blog/claude-sheets-whiteboards-data', titre: "Claude Sheets, Whiteboards et Data, lancés le 10 novembre 2026 : ce qu'une PME règle avant de s'en servir", raison: 'Le tableur et le tableau blanc de Claude sont sortis de bêta : réglages de partage par offre, limites face à Excel, rétention zéro, échéance du 6 janvier.' }] },
+        { href: '/ressources/guides/claude-ia', titre: 'Comment bien utiliser Claude IA ?', raison: "Huit endroits où l'ouvrir, un essai de trente minutes, et ce qui ne se confie pas." }] },
     { id: 'questions', h2: 'Questions fréquentes',
       questions: [
         { q: 'Claude Design est-il supprimé ?', r: [

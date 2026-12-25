@@ -118,8 +118,8 @@ export default {
       h2: 'Trois phrases à lire avant de croire un résultat',
       citations: [
         { ou: 'Sur le [calculateur](/ressources/outils/calculateur-roi-ia)', q: "« Une heure récupérée n'est une économie que si elle est réaffectée »", suite: "L'[audit IA gratuit de 45 minutes](/audit-ia-pme) vérifie avec vous l'hypothèse la plus fragile, la part automatisable." },
-        { ou: 'Sur la [grille des tâches à automatiser](/ressources/outils/grille-taches-a-automatiser)', q: '« Le classement dit où regarder, pas combien vous gagnerez. »', suite: "Une fois la première ligne choisie, nous pouvons [automatiser ce processus](/services/automatisations) et vous laisser la marche à suivre quand il s'arrête." },
-        { ou: 'Sur le [modèle de tableau de bord](/ressources/outils/modele-tableau-de-bord-pme)', q: '« Un indicateur sans formule écrite est un chiffre que chacun lit à sa façon. »', suite: 'Quand les formules sont écrites, nous réunissons vos données et tenons [vos tableaux de bord](/services/donnees-reporting) à jour.' },
+        { ou: 'Sur la [grille des tâches à automatiser](/ressources/outils/grille-taches-a-automatiser)', q: '« Le classement dit où regarder, pas combien vous gagnerez. »', suite: "Une fois la première ligne choisie, nous pouvons [automatiser ce processus](/services/systemes-operationnels-ia) et vous laisser la marche à suivre quand il s'arrête." },
+        { ou: 'Sur le [modèle de tableau de bord](/ressources/outils/modele-tableau-de-bord-pme)', q: "« L'outil vient après les définitions. »", suite: 'Quand les formules sont écrites, nous réunissons vos données et tenons [vos tableaux de bord](/services/donnees-reporting) à jour.' },
       ] },
 
     { id: 'absent', fond: 'papier', 

@@ -27,7 +27,7 @@
       "volume": 1000,
       "difficulty": 31,
       "cpc": 2.71,
-      "target": "/services/automatisations",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "automatisation",
       "priority": 2
     },
@@ -35,7 +35,7 @@
       "query": "automatisation des processus",
       "volume": 690,
       "difficulty": 36,
-      "target": "/services/automatisations",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "automatisation",
       "priority": 2
     },
@@ -43,7 +43,7 @@
       "query": "automatisation des processus métiers",
       "volume": 60,
       "difficulty": 36,
-      "target": "/blog/automatisation-processus-metiers-pme",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "automatisation",
       "priority": 2
     },
@@ -51,7 +51,7 @@
       "query": "workflow ia",
       "volume": 260,
       "difficulty": 12,
-      "target": "/blog/workflow-ia-exemples-pme",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "automatisation",
       "priority": 2
     },
@@ -76,7 +76,7 @@
       "query": "logiciel sur mesure",
       "volume": 845,
       "difficulty": 17,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2
     },
@@ -84,7 +84,7 @@
       "query": "développement logiciel sur mesure",
       "volume": 604,
       "difficulty": 23,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 1
     },
@@ -182,7 +182,7 @@
       "query": "crm sur mesure",
       "volume": 216,
       "difficulty": null,
-      "target": "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
+      "target": "/services/erp-crm-sur-mesure",
       "cluster": "commercial",
       "priority": 2
     },
@@ -706,7 +706,7 @@
       "query": "ia expert comptable",
       "volume": 117,
       "difficulty": 17,
-      "target": "/cas-usages/finance-comptabilite",
+      "target": "/secteurs/comptabilite",
       "cluster": "secteurs",
       "priority": 2
     },
@@ -730,7 +730,7 @@
       "query": "automatisation comptabilité",
       "volume": 20,
       "difficulty": null,
-      "target": "/cas-usages/finance-comptabilite",
+      "target": "/secteurs/comptabilite",
       "cluster": "secteurs",
       "priority": 3
     },
@@ -764,7 +764,7 @@
       "query": "forward deployed engineer",
       "volume": 880,
       "difficulty": 18,
-      "target": "/blog/forward-deployed-engineer",
+      "target": "/services/consultant-ia-claude",
       "cluster": "methode",
       "priority": 1
     },
@@ -772,7 +772,7 @@
       "query": "architecte ia",
       "volume": 200,
       "difficulty": 18,
-      "target": "/blog/architecte-ia-role-pme",
+      "target": "/services/consultant-ia-claude",
       "cluster": "methode",
       "priority": 3
     },
@@ -871,7 +871,7 @@
       "volume": 80,
       "difficulty": 6,
       "cpc": 5.02,
-      "target": "/blog/formation-ia-cpf-qualiopi",
+      "target": "/ressources/guides/financement-formation-ia-opco",
       "cluster": "formation",
       "priority": 2
     },
@@ -1291,7 +1291,7 @@
       "volume": 1000,
       "difficulty": 21,
       "cpc": 3.82,
-      "target": "/blog/formation-ia-cpf-qualiopi",
+      "target": "/ressources/guides/financement-formation-ia-opco",
       "cluster": "formation",
       "priority": 2
     },
@@ -1308,7 +1308,7 @@
       "query": "formation ia générative pme",
       "volume": 10,
       "difficulty": null,
-      "target": "/blog/formation-ia-generative-pme",
+      "target": "/formations/ia-entreprise",
       "cluster": "formation",
       "priority": 2,
       "source": "Ajout du 5 novembre 2026 (création du jour, calendrier éditorial) ; « formation ia générative » reste ciblée sur /formations"
@@ -1317,7 +1317,7 @@
       "query": "formation ia obligatoire",
       "volume": 20,
       "difficulty": null,
-      "target": "/blog/formation-ia-generative-pme",
+      "target": "/formations/ia-entreprise",
       "cluster": "formation",
       "priority": 3,
       "source": "Ajout du 5 novembre 2026 (création du jour : article 4 de l'AI Act réécrit par l'omnibus)"
@@ -1327,7 +1327,7 @@
       "volume": 226,
       "difficulty": 23,
       "cpc": 5.32,
-      "target": "/blog/formation-ia-marketing-pme",
+      "target": "/formations/ia-entreprise",
       "cluster": "formation",
       "priority": 2
     },
@@ -1336,7 +1336,7 @@
       "volume": 350,
       "difficulty": 46,
       "cpc": 4.82,
-      "target": "/blog/formation-ia-rh-pme",
+      "target": "/formations/ia-entreprise",
       "cluster": "formation",
       "priority": 2
     },
@@ -1345,7 +1345,7 @@
       "volume": 188,
       "difficulty": 16,
       "cpc": 4.63,
-      "target": "/blog/formation-ia-finance-pme",
+      "target": "/formations/ia-entreprise",
       "cluster": "formation",
       "priority": 2
     },
@@ -1408,7 +1408,7 @@
       "volume": 86,
       "difficulty": 33,
       "cpc": 0,
-      "target": "/ressources/guides/ai-act-pme-calendrier",
+      "target": "/blog/ai-act-pme-utilisatrice-ia",
       "cluster": "conformité",
       "priority": 2
     },
@@ -1435,7 +1435,7 @@
       "volume": 4400,
       "difficulty": 76,
       "cpc": 2.27,
-      "target": "/ressources/guides/ai-act-pme-calendrier",
+      "target": "/blog/ai-act-pme-utilisatrice-ia",
       "cluster": "conformité",
       "priority": 2
     },
@@ -1646,7 +1646,7 @@
       "query": "claude finance",
       "volume": 40,
       "difficulty": 17,
-      "target": "/ressources/guides/claude-finance-pme",
+      "target": "/secteurs/comptabilite",
       "cluster": "claude",
       "priority": 2
     },
@@ -1770,7 +1770,7 @@
       "query": "plugin make claude",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/plugin-make-claude",
+      "target": "/ressources/guides/mcp-claude",
       "cluster": "make",
       "priority": 3,
       "source": "Actualité du 27 novembre 2026 (plugin Make pour Claude annoncé le 26 novembre) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -1887,7 +1887,7 @@
       "query": "audit site internet",
       "volume": 1300,
       "difficulty": 31,
-      "target": "/blog/audit-site-internet-pme",
+      "target": "/ressources/outils/grille-audit-site-internet",
       "cluster": "audit",
       "priority": 2,
       "source": "Semrush France, Positions de noiise.com, export du 9 octobre 2026, ligne 12724"
@@ -1950,7 +1950,7 @@
       "query": "cahier des charges refonte site internet",
       "volume": 136,
       "difficulty": 21,
-      "target": "/blog/cahier-des-charges-refonte-site",
+      "target": "/ressources/guides/cahier-des-charges-site-internet",
       "cluster": "web",
       "priority": 3,
       "source": "Semrush France, Positions de noiise.com, export du 9 octobre 2026, ligne 380"
@@ -2076,7 +2076,7 @@
       "query": "ia pme industrielle",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-pme-industrielle",
+      "target": "/secteurs/industrie-logistique",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /secteurs/industrie, publié le 28 octobre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2094,7 +2094,7 @@
       "query": "ia cabinet comptable",
       "volume": 30,
       "difficulty": null,
-      "target": "/blog/ia-cabinet-comptable",
+      "target": "/secteurs/comptabilite",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /secteurs/comptabilite, publié le 27 octobre 2026"
@@ -2103,7 +2103,7 @@
       "query": "ia artisan bâtiment",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-artisan-batiment",
+      "target": "/secteurs/batiment",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /secteurs/batiment, publié le 27 octobre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2112,7 +2112,7 @@
       "query": "ia e-commerçant",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-e-commercant",
+      "target": "/secteurs/e-commerce",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /secteurs/e-commerce (qui garde « ia e-commerce »), publié le 29 octobre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2121,7 +2121,7 @@
       "query": "ia organisme de formation",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/ia-organisme-de-formation",
+      "target": "/secteurs/formation",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), sans page secteur (/secteurs/formation est dépubliée), publié le 29 octobre 2026"
@@ -2139,7 +2139,7 @@
       "query": "ia sav pme",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/ia-sav-pme",
+      "target": "/cas-usages/support-sav",
       "cluster": "service-client",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /cas-usages/support-sav ; « service client ia » reste à /services/agent-support-client ; publié le 30 octobre 2026"
@@ -2148,7 +2148,7 @@
       "query": "ia équipe commerciale",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/ia-equipe-commerciale",
+      "target": "/services/prospection-automatisee",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /cas-usages/generer-plus-de-leads, rédigé le 31 octobre 2026"
@@ -2166,7 +2166,7 @@
       "query": "ia éditeur saas",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/ia-editeur-saas",
+      "target": "/secteurs/startup-logiciel",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /secteurs/startup-logiciel, rédigé le 1er novembre 2026 ; « ia éditeur de logiciel » renvoie des éditeurs de code par IA (SERP lue le 1er novembre 2026)"
@@ -2175,7 +2175,7 @@
       "query": "ia pour esn",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-esn",
+      "target": "/secteurs/esn",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier » (décision de Simon du 26 octobre 2026), satellite de /secteurs/esn, rédigé le 1er novembre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2193,7 +2193,7 @@
       "query": "claude sheets",
       "volume": 20,
       "difficulty": null,
-      "target": "/blog/claude-sheets-whiteboards-data",
+      "target": "/ressources/guides/claude-ia",
       "cluster": "claude",
       "priority": 2,
       "source": "Veille du 12 novembre 2026 : annonce Anthropic du 10 novembre 2026 (claude.com) ; requête cherchée le 12 novembre 2026 (IT-Connect, JustGeek, Martin Cid, NXUS, KultureGeek se classent)"
@@ -2220,7 +2220,7 @@
       "query": "claude for manufacturing",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/claude-for-manufacturing-pme",
+      "target": "/secteurs/industrie-logistique",
       "cluster": "claude",
       "priority": 2,
       "source": "Veille du 13 novembre 2026 : annonce Anthropic du 12 novembre 2026 ; requête cherchée le 15 novembre 2026 (claude.com, Manufacturing Dive, unite.ai, logistiqueformation.fr, pasqualepillitteri.it se classent)"
@@ -2229,7 +2229,7 @@
       "query": "claude meetings",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/claude-meetings-pme",
+      "target": "/blog/transcription-reunions-ia-salaries",
       "cluster": "claude",
       "priority": 2,
       "source": "Veille du 13 novembre 2026 : aide de Claude « Use Claude Meetings » et annonce Anthropic du 12 novembre 2026 ; requête cherchée le 13 novembre 2026 (Clubic, ZDNet, com-quotidiens.fr, TekyMag, Brief IA se classent) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2238,7 +2238,7 @@
       "query": "dossier de compétences ia",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/dossier-competences-ia-esn",
+      "target": "/secteurs/esn",
       "cluster": "secteurs",
       "priority": 3,
       "source": "Calendrier éditorial, entrée idee-dossier-competences-ia-esn (recherche du 1er novembre 2026), rédigé le 11 novembre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2247,7 +2247,7 @@
       "query": "claude team vs chatgpt business",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/claude-chatgpt-mistral-offres-equipe",
+      "target": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "cluster": "claude",
       "priority": 2,
       "source": "Page pivot de la série « IA par métier », créée le 1er novembre 2026 à la demande de Simon ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2265,7 +2265,7 @@
       "query": "price lovable",
       "volume": 390,
       "difficulty": 27,
-      "target": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "target": "/services/mvp-saas",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Semrush France, export lucasfonseque.fr, 9 octobre 2026"
@@ -2328,7 +2328,7 @@
       "query": "poc mvp",
       "volume": 70,
       "difficulty": 8,
-      "target": "/blog/poc-ou-mvp-differences-pme",
+      "target": "/services/mvp-saas",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Semrush France, export lucasfonseque.fr, 9 octobre 2026"
@@ -2346,7 +2346,7 @@
       "query": "chatgpt shopping",
       "volume": 210,
       "difficulty": 23,
-      "target": "/blog/chatgpt-shopping-e-commerce",
+      "target": "/secteurs/e-commerce",
       "cluster": "geo",
       "priority": 2,
       "source": "Semrush France, Positions de noiise.com, 9 octobre 2026"
@@ -2436,7 +2436,7 @@
       "query": "saisie automatique factures",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/saisie-automatique-factures-pme",
+      "target": "/ressources/guides/automatisation-comptable",
       "cluster": "automatisation",
       "priority": 2,
       "source": "Satellite du guide factures fournisseurs, planifié le 16 octobre 2026 ; volume absent des exports du 23/11 au 2/12/2026; cible renseignée le 5 novembre 2026 (création du jour)"
@@ -2463,7 +2463,7 @@
       "query": "claude duet france",
       "volume": 30,
       "difficulty": null,
-      "target": "/blog/claude-duet-france-acces-rgpd",
+      "target": "/ressources/guides/claude-duet",
       "cluster": "claude",
       "priority": 2,
       "source": "Ajout du 24 octobre 2026 pour les pages Duet, dots, Hermes Agent et OpenClaw"
@@ -2544,7 +2544,7 @@
       "query": "openclaw 2.0",
       "volume": 90,
       "difficulty": null,
-      "target": "/blog/openclaw-2-0-migration-changements",
+      "target": "/ressources/guides/openclaw",
       "cluster": "agents-ia",
       "priority": 1,
       "source": "Ajout du 24 octobre 2026 pour les pages Duet, dots, Hermes Agent et OpenClaw"
@@ -2652,7 +2652,7 @@
       "query": "installer openclaw",
       "volume": 170,
       "difficulty": null,
-      "target": "/blog/openclaw-2-0-migration-changements",
+      "target": "/ressources/guides/openclaw",
       "cluster": "agents-ia",
       "priority": 3,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui)"
@@ -2679,7 +2679,7 @@
       "query": "claude duet rgpd",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/claude-duet-france-acces-rgpd",
+      "target": "/ressources/guides/claude-duet",
       "cluster": "claude",
       "priority": 2,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2688,7 +2688,7 @@
       "query": "anthropic duet",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/claude-duet-lancement-21-octobre-2026",
+      "target": "/ressources/guides/claude-duet",
       "cluster": "claude",
       "priority": 2,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2697,7 +2697,7 @@
       "query": "chatgpt dots europe",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/chatgpt-dots-europe-disponibilite",
+      "target": "/ressources/guides/chatgpt-dots",
       "cluster": "agents-ia",
       "priority": 1,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2706,7 +2706,7 @@
       "query": "chatgpt dots règles",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/chatgpt-dots-regles-personnalisees-approbations",
+      "target": "/ressources/guides/chatgpt-dots",
       "cluster": "agents-ia",
       "priority": 2,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2715,7 +2715,7 @@
       "query": "installer hermes agent",
       "volume": 20,
       "difficulty": null,
-      "target": "/blog/installer-hermes-agent-premier-agent",
+      "target": "/ressources/guides/hermes-agent",
       "cluster": "agents-ia",
       "priority": 1,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui)"
@@ -2724,7 +2724,7 @@
       "query": "hermes agent v0.22",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/hermes-agent-v0-22-modeles-locaux-connecteurs",
+      "target": "/ressources/guides/hermes-agent",
       "cluster": "agents-ia",
       "priority": 3,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui)"
@@ -2733,7 +2733,7 @@
       "query": "openclaw 2.0 migration",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/openclaw-2-0-migration-changements",
+      "target": "/ressources/guides/openclaw",
       "cluster": "agents-ia",
       "priority": 2,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2742,7 +2742,7 @@
       "query": "sécuriser openclaw",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/securiser-openclaw-checklist",
+      "target": "/ressources/guides/openclaw",
       "cluster": "agents-ia",
       "priority": 1,
       "source": "Ajout du 24 octobre 2026 (offre agents IA open source et billets d'appui)"
@@ -2805,7 +2805,7 @@
       "query": "faux avis ia",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/faux-avis-ia",
+      "target": "/blog/analyser-avis-clients-ia-rgpd",
       "cluster": "conformite",
       "priority": 2,
       "source": "Ajout du 6 novembre 2026 (création de la page, entrée du calendrier) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2832,7 +2832,7 @@
       "query": "ai-caiq",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/ai-caiq-questionnaire-ia",
+      "target": "/blog/questionnaire-securite-ia",
       "cluster": "conformite",
       "priority": 2,
       "source": "Ajout du 16 novembre 2026 (création de la page, entrée idee-ai-caiq-questionnaire-ia)"
@@ -2841,7 +2841,7 @@
       "query": "clé api sécurité automatisation",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/cles-api-automatisation-securite-pme",
+      "target": "/blog/acces-agent-ia-identifiants-pme",
       "cluster": "automatisation",
       "priority": 2,
       "source": "Ajout du 8 novembre 2026 (création de la page, entrée idee-cles-api-automatisations-secrets) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2859,7 +2859,7 @@
       "query": "image publicitaire ia obligation de signaler",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ai-act-article-50-images-publicitaires",
+      "target": "/ressources/guides/chatbot-transparence-article-50",
       "cluster": "conformite",
       "priority": 2,
       "source": "Ajout du 9 novembre 2026 (création de la page, entrée idee-ai-act-article-50-images-publicitaires) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2895,7 +2895,7 @@
       "query": "gpt-6.2",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/gpt-6-2-astra-sol-pme",
+      "target": "/modeles-ia",
       "cluster": "claude",
       "priority": 2,
       "source": "Création du 19 novembre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2904,7 +2904,7 @@
       "query": "gpt-6.2 astra",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/gpt-6-2-astra-sol-pme",
+      "target": "/modeles-ia",
       "cluster": "claude",
       "priority": 2,
       "source": "Création du 19 novembre 2026 ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2976,7 +2976,7 @@
       "query": "ia zendesk ou chatgpt service client",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-zendesk-intercom-vs-assistant",
+      "target": "/services/agent-support-client",
       "cluster": "service-client",
       "priority": 3,
       "source": "Calendrier, entrée idee-ia-module-outil-tickets-vs-assistant (création du 28 novembre 2026) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -2985,7 +2985,7 @@
       "query": "export erp ia",
       "volume": null,
       "difficulty": null,
-      "target": "/ressources/guides/exports-erp-assistant-ia",
+      "target": "/services/donnees-reporting",
       "cluster": "methode",
       "priority": 3,
       "source": "Calendrier, entrée idee-exports-erp-pour-ia (création du 29 novembre 2026) ; SERP lue le 29 novembre 2026 : the-intelligence-academy.com, dasolo.ai, coupler.io, frenchweb.fr, plantemoran.com parlent de qualité des données sans dire quels exports, quel format ni comment contrôler les jointures ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3003,7 +3003,7 @@
       "query": "nouveaux projets claude team",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/claude-projets-coordinateur-team",
+      "target": "/ressources/guides/claude-ia",
       "cluster": "claude",
       "priority": 2,
       "source": "Veille du 1er décembre 2026 : annonce Anthropic et notes de version de Claude du 30 novembre 2026 ; requête cherchée le 1er décembre 2026 (unite.ai, neomanex.com, startuphub.ai, superpowerdaily.com, claude.com se classent) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3012,7 +3012,7 @@
       "query": "n8n self-healing",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/n8n-self-healing-workflows",
+      "target": "/blog/workflow-erreur-n8n-ia",
       "cluster": "n8n",
       "priority": 2,
       "source": "Veille du 2 décembre 2026 : annonce n8n « Introducing Self-healing workflows » du 1er décembre 2026 ; requête cherchée le 2 décembre 2026 (docs.n8n.io, community.n8n.io, dev.to, inite.ai, urgent.news se classent ; aucune page en français, aucun concurrent de competitors.json) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3029,7 +3029,7 @@
       "query": "claude managed agents bedrock",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/claude-managed-agents-amazon-bedrock",
+      "target": "/ressources/guides/claude-managed-agents",
       "cluster": "claude",
       "priority": 2,
       "source": "Veille du 4 décembre 2026 : annonce AWS du 1er décembre 2026 et billet Anthropic du 2 décembre 2026 ; requête cherchée le 4 décembre 2026 (magica.com, rohitai.com, unite.ai, dev.classmethod.jp se classent ; aucune page en français, aucun concurrent de competitors.json) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3056,7 +3056,7 @@
       "query": "make gestion des erreurs",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/make-gestion-erreurs-ia",
+      "target": "/blog/workflow-erreur-n8n-ia",
       "cluster": "automatisation",
       "priority": 2,
       "source": "Entrée idee-make-gestion-erreurs-appels-ia du calendrier ; requête cherchée le 6 décembre 2026 (aide de Make en tête, aedigitalagency.com, getbatch.fr, flowpaja.com, agentland.fr, lelab0.com en français ; aucun concurrent de competitors.json) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3182,7 +3182,7 @@
       "query": "développement sur-mesure",
       "volume": 700,
       "difficulty": null,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Table S45 du pack SEO/GEO (02/12/2026) : volume et KD tirés des exports Ahrefs et Semrush du dossier (annexe M, M.10), pas de l'export Semrush d'octobre ; page cible à créer : pilier `services/developpement-sur-mesure` de la carte L (L.4 n° 4)"
@@ -3299,7 +3299,7 @@
       "query": "clé api claude",
       "volume": 105,
       "difficulty": null,
-      "target": "/blog/cles-api-automatisation-securite-pme",
+      "target": "/blog/acces-agent-ia-identifiants-pme",
       "cluster": "conformite",
       "priority": 2,
       "source": "Table S45 du pack SEO/GEO (02/12/2026) : volume et KD tirés des exports Ahrefs et Semrush du dossier (annexe M, M.10), pas de l'export Semrush d'octobre"
@@ -3335,7 +3335,7 @@
       "query": "automatisation de la saisie comptable",
       "volume": 110,
       "difficulty": null,
-      "target": "/blog/saisie-automatique-factures-pme",
+      "target": "/ressources/guides/automatisation-comptable",
       "cluster": "automatisation",
       "priority": 2,
       "source": "Table S45 du pack SEO/GEO (02/12/2026) : volume et KD tirés des exports Ahrefs et Semrush du dossier (annexe M, M.10), pas de l'export Semrush d'octobre"
@@ -3344,7 +3344,7 @@
       "query": "centralisation des données",
       "volume": 150,
       "difficulty": 0,
-      "target": "/services/centralisation-donnees",
+      "target": "/services/donnees-reporting",
       "cluster": "conseil",
       "priority": 1,
       "source": "Table S45 du pack SEO/GEO (02/12/2026) : volume et KD tirés des exports Ahrefs et Semrush du dossier (annexe M, M.10), pas de l'export Semrush d'octobre"
@@ -3380,7 +3380,7 @@
       "query": "landing page google ads",
       "volume": 112,
       "difficulty": 0,
-      "target": "/services/landing-page-google-ads",
+      "target": "/services/landing-pages-tunnels",
       "cluster": "web",
       "priority": 1,
       "source": "Table S45 du pack SEO/GEO (02/12/2026) : volume et KD tirés des exports Ahrefs et Semrush du dossier (annexe M, M.10), pas de l'export Semrush d'octobre"
@@ -3425,7 +3425,7 @@
       "query": "agent ia comptable",
       "volume": 50,
       "difficulty": 0,
-      "target": "/cas-usages/finance-comptabilite",
+      "target": "/secteurs/comptabilite",
       "cluster": "secteurs",
       "priority": 3,
       "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:5096 (tâches I1, M8)"
@@ -3542,7 +3542,7 @@
       "query": "automatisation comptable",
       "volume": 218,
       "difficulty": 0,
-      "target": "/cas-usages/finance-comptabilite",
+      "target": "/secteurs/comptabilite",
       "cluster": "secteurs",
       "priority": 3,
       "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4960 (tâche I1)"
@@ -3731,7 +3731,7 @@
       "query": "mode agent chatgpt",
       "volume": 52,
       "difficulty": null,
-      "target": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "target": "/ressources/guides/chatgpt",
       "cluster": "claude",
       "priority": 2,
       "source": "Pack SEO/GEO du 6/12/2026, backlog P03 tâche K5 (volume 300) ; tâche K8, ajouté le 7 décembre 2026 ; KD absent du pack"
@@ -3740,7 +3740,7 @@
       "query": "agent ia chatgpt",
       "volume": 193,
       "difficulty": null,
-      "target": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "target": "/ressources/guides/chatgpt",
       "cluster": "claude",
       "priority": 3,
       "source": "Pack SEO/GEO du 6/12/2026, backlog P03 tâche K5 (volume 300) ; tâche K8, ajouté le 7 décembre 2026 ; KD absent du pack"
@@ -3749,7 +3749,7 @@
       "query": "chatgpt agent",
       "volume": 75,
       "difficulty": null,
-      "target": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "target": "/ressources/guides/chatgpt",
       "cluster": "claude",
       "priority": 3,
       "source": "Pack SEO/GEO du 6/12/2026, backlog P03 tâche K5 (volume 250) ; tâche K8, ajouté le 7 décembre 2026 ; KD absent du pack"
@@ -3776,7 +3776,7 @@
       "query": "nod n8n",
       "volume": null,
       "difficulty": null,
-      "target": "/ressources/guides/nod-n8n",
+      "target": "/blog/n8n-c-est-quoi",
       "cluster": "automatisation",
       "priority": 2,
       "source": "Entrée idee-guide-nod-n8n-agent-personnel du calendrier (demande de Simon du 2 décembre 2026) ; requête cherchée le 7 décembre 2026 (activepieces.com, agence-scroll.com, matthiasfrank.de, ryandoser.com, remio.ai ; en français websolutis.com, jonlabs.ch, solvetus.com, lorisgautier.fr ; aucun concurrent de competitors.json) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3803,7 +3803,7 @@
       "query": "ia entretien annuel",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-entretiens-annuels-cse-rgpd",
+      "target": "/cas-usages/rh",
       "cluster": "conformite",
       "priority": 2,
       "source": "Entrée idee-ia-entretiens-annuels-cse-rgpd du calendrier ; requête et variantes cherchées le 10 décembre 2026 (fr.adp.com, cnil.fr, editions-tissot.fr, welcometothejungle.com, factorial.fr ; concurrents claudin.tech, tensoria.fr) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3812,7 +3812,7 @@
       "query": "questionnaire sécurité portail fournisseur",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/questionnaire-securite-portail-achat",
+      "target": "/blog/questionnaire-securite-ia",
       "cluster": "conformite",
       "priority": 2,
       "source": "Entrée idee-portail-achat-questionnaire-securite du calendrier ; requête et variantes cherchées le 11 décembre 2026 (orbiqhq.com, secureframe.com, leto.legal, ayinedjimi-consultants.fr ; concurrent tensoria.fr ; documentation SAP, Coupa, CyberVadis) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3830,7 +3830,7 @@
       "query": "claude code gitlab",
       "volume": 40,
       "difficulty": null,
-      "target": "/blog/claude-code-gitlab-ci",
+      "target": "/blog/agent-de-code-ci-github-actions",
       "cluster": "claude",
       "priority": 2,
       "source": "Entrée idee-claude-code-gitlab-ci du calendrier ; requête et variantes cherchées le 12 décembre 2026 (code.claude.com gitlab-ci-cd, docs.gitlab.com, about.gitlab.com, augmentcode.com ; aucune page chez les concurrents suivis)"
@@ -3839,7 +3839,7 @@
       "query": "gpt-6.3 astra",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/gpt-6-3-astra-pme",
+      "target": "/modeles-ia",
       "cluster": "conseil",
       "priority": 2,
       "source": "Actualité du 12 décembre 2026 (annonce OpenAI du 11 décembre 2026, veille runbook 4.0) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3848,7 +3848,7 @@
       "query": "ia entreprise de nettoyage",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/ia-entreprise-de-proprete",
+      "target": "/secteurs/services-b2b",
       "cluster": "secteurs",
       "priority": 2,
       "source": "Série « IA par métier », entrée idee-ia-metier-services-b2b recentrée sur la propreté le 13 décembre 2026 ; SERP lue le 13 décembre 2026 (éditeurs de logiciels de nettoyage, HubSpot ; aucune page chez les concurrents suivis) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3875,7 +3875,7 @@
       "query": "chatgpt skydive",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/chatgpt-skydive-mac-entreprise",
+      "target": "/ressources/guides/chatgpt",
       "cluster": "agents",
       "priority": 2,
       "source": "Veille du 16 décembre 2026 (annonce OpenAI du 14 décembre, non couverte) ; SERP lue le 16 décembre 2026 (aide d'OpenAI, tensoria.fr, entreprisma.fr, actualitecloud.com, lemondeinformatique.fr, blogdumoderateur.com) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3893,7 +3893,7 @@
       "query": "mistral 5",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/mistral-5-nano-flash-pme",
+      "target": "/ressources/guides/mistral-ai",
       "cluster": "conformite",
       "priority": 2,
       "source": "Veille du 18 décembre 2026 (annonce de Mistral AI du 17 décembre, non couverte) ; SERP lue le 18 décembre 2026 (mistral.ai, briefia.fr, nglobenews.com, shattered.io, apiyi.com, siliconangle.com) ; volume absent des exports du 23/11 au 2/12/2026"
@@ -3920,7 +3920,7 @@
       "query": "ia agence immobilière",
       "volume": 10,
       "difficulty": null,
-      "target": "/blog/ia-agence-immobiliere",
+      "target": "/secteurs/immobilier",
       "cluster": "conseil",
       "priority": 2,
       "source": "Calendrier, série « IA par métier » (idee-ia-metier-immobilier) ; SERP lue le 21 décembre 2026 (impli.fr, clickup.com, resources.rework.com, pretto.fr, innowise.com, tensoria.fr)"
@@ -4199,7 +4199,7 @@
       "query": "claude en panne",
       "volume": 162,
       "difficulty": null,
-      "target": "/ressources/guides/claude-en-panne",
+      "target": "/ressources/guides/claude-ia",
       "cluster": "claude",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : recommandations Ahrefs et Semrush du pack"
@@ -4370,7 +4370,7 @@
       "query": "formation ia certifiante",
       "volume": 700,
       "difficulty": 52,
-      "target": "/blog/formation-ia-cpf-qualiopi",
+      "target": "/ressources/guides/financement-formation-ia-opco",
       "cluster": "formation",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : pack SEO/GEO du 6/12/2026"
@@ -4442,7 +4442,7 @@
       "query": "automatisation réseaux sociaux",
       "volume": 20,
       "difficulty": null,
-      "target": "/services/automatisation-reseaux-sociaux",
+      "target": "/services/ia-marketing",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4451,7 +4451,7 @@
       "query": "back office sur mesure",
       "volume": null,
       "difficulty": null,
-      "target": "/services/back-office-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4460,7 +4460,7 @@
       "query": "cold email b2b",
       "volume": 50,
       "difficulty": 20,
-      "target": "/services/cold-email-b2b",
+      "target": "/services/prospection-automatisee",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4478,7 +4478,7 @@
       "query": "agence lovable",
       "volume": 10,
       "difficulty": null,
-      "target": "/services/lovable",
+      "target": "/services/mvp-saas",
       "cluster": "web",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4487,7 +4487,7 @@
       "query": "portail client sur mesure",
       "volume": 20,
       "difficulty": null,
-      "target": "/services/portail-client",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4514,7 +4514,7 @@
       "query": "social selling ia",
       "volume": 0,
       "difficulty": null,
-      "target": "/services/social-selling-ia",
+      "target": "/services/prospection-linkedin",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : carte thématique S65"
@@ -4532,7 +4532,7 @@
       "query": "implémentation ia pme",
       "volume": 0,
       "difficulty": null,
-      "target": "/services/implementation-ia-pme",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "conseil",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : H1 de la page"
@@ -4541,7 +4541,7 @@
       "query": "acquisition client b2b",
       "volume": null,
       "difficulty": null,
-      "target": "/services/systeme-acquisition",
+      "target": "/services/ia-marketing",
       "cluster": "marketing",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4550,7 +4550,7 @@
       "query": "développement commercial b2b",
       "volume": 70,
       "difficulty": null,
-      "target": "/services/systeme-commercial",
+      "target": "/services/prospection-automatisee",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : carte thématique S65"
@@ -4721,7 +4721,7 @@
       "query": "virtuoseos",
       "volume": 0,
       "difficulty": null,
-      "target": "/cas-clients/virtuoseos",
+      "target": "/cas-clients/waimia-os",
       "cluster": "agence",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4739,7 +4739,7 @@
       "query": "centraliser ses données",
       "volume": 0,
       "difficulty": null,
-      "target": "/cas-usages/centraliser-donnees",
+      "target": "/services/donnees-reporting",
       "cluster": "donnees",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4748,7 +4748,7 @@
       "query": "suivi des leads",
       "volume": 50,
       "difficulty": null,
-      "target": "/cas-usages/generer-plus-de-leads",
+      "target": "/services/crm-scoring-routing",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -4757,7 +4757,7 @@
       "query": "standardiser les opérations",
       "volume": null,
       "difficulty": null,
-      "target": "/cas-usages/standardiser-processus",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "automatisation",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; origine : top 10 GSC, 2026-W50"
@@ -4883,7 +4883,7 @@
       "query": "second cerveau en entreprise",
       "volume": 0,
       "difficulty": null,
-      "target": "/ressources/guides/second-cerveau-entreprise",
+      "target": "/services/base-de-connaissance-ia",
       "cluster": "agents-ia",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -5063,7 +5063,7 @@
       "query": "développer ou acheter un outil métier",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/applications-internes-build-vs-buy-pme",
+      "target": "/blog/application-metier-exemples-pme",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -5072,7 +5072,7 @@
       "query": "automatiser les relances b2b sans commercial",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil",
+      "target": "/services/sequences-de-suivi",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -5081,7 +5081,7 @@
       "query": "automatiser sa veille avec n8n",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/automatiser-veille-claude-n8n",
+      "target": "/blog/veille-reglementaire-automatisee-pme",
       "cluster": "automatisation",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; origine : H1 de la page"
@@ -5090,7 +5090,7 @@
       "query": "configurer son crm en 10 jours",
       "volume": 0,
       "difficulty": null,
-      "target": "/blog/cabler-son-crm-en-10-jours",
+      "target": "/services/crm-scoring-routing",
       "cluster": "commercial",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; origine : table S45 du pack SEO/GEO"
@@ -5126,7 +5126,7 @@
       "query": "dust vs agent sur mesure",
       "volume": null,
       "difficulty": null,
-      "target": "/blog/dust-vs-agent-sur-mesure",
+      "target": "/blog/dust-avis-prix",
       "cluster": "agents-ia",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; origine : H1 de la page"
@@ -5684,7 +5684,7 @@
       "query": "agence de génération de leads",
       "volume": 880,
       "difficulty": 14,
-      "target": "/services/systeme-acquisition",
+      "target": "/services/ia-marketing",
       "cluster": "marketing",
       "priority": 1,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -5711,7 +5711,7 @@
       "query": "agence social selling",
       "volume": 390,
       "difficulty": 17,
-      "target": "/services/social-selling-ia",
+      "target": "/services/prospection-linkedin",
       "cluster": "commercial",
       "priority": 1,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6035,7 +6035,7 @@
       "query": "crm assurance",
       "volume": 689,
       "difficulty": null,
-      "target": "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
+      "target": "/services/erp-crm-sur-mesure",
       "cluster": "commercial",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6044,7 +6044,7 @@
       "query": "crm transport",
       "volume": 300,
       "difficulty": null,
-      "target": "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
+      "target": "/services/erp-crm-sur-mesure",
       "cluster": "commercial",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6107,7 +6107,7 @@
       "query": "agence développement logiciel",
       "volume": 1000,
       "difficulty": null,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6116,7 +6116,7 @@
       "query": "creation logiciel sur mesure",
       "volume": 422,
       "difficulty": null,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6323,7 +6323,7 @@
       "query": "agence transformation digitale",
       "volume": 1000,
       "difficulty": 19,
-      "target": "/services/implementation-ia-pme",
+      "target": "/services/systemes-operationnels-ia",
       "cluster": "conseil",
       "priority": 3,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6413,7 +6413,7 @@
       "query": "agence web intranet",
       "volume": 70,
       "difficulty": 12,
-      "target": "/services/portail-client",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 1,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6476,7 +6476,7 @@
       "query": "développement ia sur mesure",
       "volume": 300,
       "difficulty": null,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6809,7 +6809,7 @@
       "query": "entreprise de développement web",
       "volume": 480,
       "difficulty": 22,
-      "target": "/services/developpement-sur-mesure",
+      "target": "/services/applications-internes",
       "cluster": "application-metier",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"

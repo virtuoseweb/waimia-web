@@ -53,7 +53,7 @@ export default {
                 'Générer des images ou des vidéos pour le site, les réseaux, une publicité',
                 'Déployeur',
                 "Article 50, paragraphe 4 : un contenu qui ressemble à des personnes, objets, lieux, entités ou événements existants et paraîtrait authentique (un hypertrucage, article 3, point 60) doit être signalé, au plus tard à la première exposition. Selon la FAQ, « existants » couvre aussi ce qui pourrait exister. Elle précise que le marquage technique du fournisseur ne remplace pas votre mention visible, et que le public visé compte dans l'appréciation.",
-                "Signaler visiblement une image réaliste d'une personne ou d'une scène qui pourrait passer pour une photo. Une illustration que personne ne prendra pour une photo est moins exposée ; en cas de doute, signalez. Détail pour la publicité : [images publicitaires générées par IA](/blog/ai-act-article-50-images-publicitaires)."],
+                "Signaler visiblement une image réaliste d'une personne ou d'une scène qui pourrait passer pour une photo. Une illustration que personne ne prendra pour une photo est moins exposée ; en cas de doute, signalez. Détail pour la publicité : [images publicitaires générées par IA](/ressources/guides/chatbot-transparence-article-50)."],
               [
                 "Publier un article, un communiqué, une newsletter écrits avec l'IA",
                 'Déployeur',
@@ -68,7 +68,7 @@ export default {
                 'Trier des CV, évaluer des candidats, suivre la performance de salariés',
                 "Déployeur, ou fournisseur si vous changez la destination d'un outil généraliste",
                 "Annexe III, point 4 : haut risque. L'article 26 s'applique à partir du 2 décembre 2027 (article 113, troisième alinéa, point c). L'article 6, paragraphe 3 prévoit des exceptions, jamais en cas de profilage de personnes.",
-                "Je déconseille de brancher un assistant généraliste sur du tri de candidatures sans faire qualifier l'usage. Voir [le chatbot RH](/cas-usages/rh) et [la formation IA RH](/blog/formation-ia-rh-pme)."],
+                "Je déconseille de brancher un assistant généraliste sur du tri de candidatures sans faire qualifier l'usage. Voir [le chatbot RH](/cas-usages/rh) et [la formation IA en entreprise](/formations/ia-entreprise)."],
               [
                 'Déduire les émotions de salariés, par exemple depuis leur voix ou leur visage',
                 'Déployeur',
@@ -79,7 +79,7 @@ export default {
     { id: 'haut-risque', h2: 'Le haut risque : les obligations à date fixe',
       corps: [
         { p: "L'[annexe III](https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3), point 4, range dans le haut risque les systèmes destinés au recrutement et à la sélection (annonces ciblées, tri et filtrage des candidatures, évaluation des candidats) et ceux qui servent à décider de conditions de travail, de promotion ou de rupture, à répartir des tâches selon le comportement individuel, ou à suivre et évaluer la performance et le comportement des salariés." },
-        { p: "La Commission cite comme exemple un logiciel de tri de CV. Plus près du quotidien d'une PME de services, un outil qui choisit les remplaçants en classant les agents selon leurs absences passées peut relever du même point : c'est le cas que nous détaillons pour une [entreprise de propreté](/blog/ia-entreprise-de-proprete)." },
+        { p: "La Commission cite comme exemple un logiciel de tri de CV. Plus près du quotidien d'une PME de services, un outil qui choisit les remplaçants en classant les agents selon leurs absences passées peut relever du même point : c'est le cas que nous détaillons pour une [entreprise de propreté](/secteurs/services-b2b)." },
         { p: "Ce qu'une PME peut automatiser en recrutement sans entrer dans cette catégorie est décrit sur la page [IA recrutement en PME](/secteurs/rh-recrutement)." },
         { p: "Côté date, c'est l'[article 113](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113), troisième alinéa, point c, i : le 2 décembre 2027 pour les systèmes classés haut risque au titre de l'annexe III, après report par l'omnibus." },
         { p: "À cette date, l'[article 26](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-26) demande notamment au déployeur d'utiliser le système selon la notice, d'y affecter une supervision humaine compétente, de conserver les journaux au moins six mois quand il les contrôle, et d'informer les représentants du personnel et les salariés avant un usage au travail. La liste complète figure dans l'article 26." },
@@ -88,7 +88,7 @@ export default {
     { id: 'hors-sujet', h2: 'Ce qui ne vous concerne pas, tant que vous restez déployeur',
       corps: [
         { puces: [
-            "Le marquage technique des contenus générés ([article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), paragraphe 2) vise les fournisseurs de systèmes d'IA qui génèrent du son, de l'image, de la vidéo ou du texte. Ceux qui étaient déjà sur le marché avant le 2 août 2026 avaient jusqu'au 2 décembre 2026 ([article 111](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111), paragraphe 4). Votre mention visible d'un hypertrucage reste due, elle : une agence immobilière qui meuble virtuellement une pièce le signale sur la photo, comme nous le détaillons pour [l'IA en agence immobilière](/blog/ia-agence-immobiliere).",
+            "Le marquage technique des contenus générés ([article 50](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50), paragraphe 2) vise les fournisseurs de systèmes d'IA qui génèrent du son, de l'image, de la vidéo ou du texte. Ceux qui étaient déjà sur le marché avant le 2 août 2026 avaient jusqu'au 2 décembre 2026 ([article 111](https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-111), paragraphe 4). Votre mention visible d'un hypertrucage reste due, elle : une agence immobilière qui meuble virtuellement une pièce le signale sur la photo, comme nous le détaillons pour [l'IA en agence immobilière](/secteurs/immobilier).",
             "Les obligations de l'article 26 ne vous concernent pas si aucun de vos usages n'est à haut risque.",
             "Le marquage CE et l'évaluation de conformité d'un système à haut risque sont des obligations du fournisseur."] }] },
     { id: 'allegements-pme', h2: "Ce que l'AI Act allège pour une PME, et ce qu'il n'allège pas",
@@ -228,7 +228,7 @@ export default {
         [
           "CEN-CENELEC, EN 18286:2026 publiée au Journal officiel de l'UE (15 octobre 2026), lu le 26 octobre 2026",
           'https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-10-15-en-18286-2026-published-in-ojeu/']] },
-    { id: 'suites', affiches: [{ href: '/blog/formation-ia-rh-pme' }, { href: '/blog/agent-ia-entreprise-exemples' }] },
+    { id: 'suites', affiches: [{ href: '/formations/ia-entreprise' }, { href: '/blog/agent-ia-entreprise-exemples' }] },
     { id: 'questions', questions: [
         { q: "Une PME qui utilise ChatGPT ou Claude est-elle concernée par l'AI Act ?", r: [
             "Oui, comme déployeur : l'article 3 désigne ainsi qui utilise un système d'IA sous sa propre autorité, dans un cadre professionnel. Ses obligations sont plus légères que celles d'un fournisseur : maîtrise de l'IA du personnel (article 4), transparence ciblée (article 50) et, pour un usage à haut risque comme le tri de CV, l'article 26 à partir du 2 décembre 2027."] },

@@ -15,7 +15,7 @@ export default {
       h2: 'Automatisation comptable : commencez par la pièce qui manque',
       reponse: "L'automatisation comptable prend en charge ce qui précède l'écriture : réclamer la pièce qui manque, la ranger, lire la facture, proposer un compte. Un collaborateur relit et valide. Commencez par les relances : aucune écriture n'en dépend, et l'essai se fait sur un exercice déjà clos.",
       attente: { h3: 'Ce qui dort au compte 471', p: "Un paiement sans justificatif y patiente. Le plan comptable ne l'admet qu'« à titre exceptionnel » et demande de le solder « dans les moindres délais possibles » ([ANC, article 1214-47](https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf), version du 1er janvier 2026). Vos collaborateurs le savent. Il leur manque une réponse du client." },
-      suite: "Aller la chercher, sans oublier personne, est un travail pour l'[automatisation de vos processus](/services/automatisations)." },
+      suite: "Aller la chercher, sans oublier personne, est un travail pour l'[automatisation de vos processus](/services/systemes-operationnels-ia)." },
 
     { id: 'logiciel', fond: 'clair', 
       h2: "Sur Pennylane ou ACD, activez d'abord la relance du logiciel",
@@ -96,7 +96,7 @@ export default {
       engagement: { h3: "Ce que nous signons", p: "« Garder confidentielles les informations reçues pendant la durée du contrat et pendant 2 ans après son terme » ([conditions de vente](/cgv), article 10). Ce n'est pas le secret professionnel, et l'audit vient avant le contrat : n'y nommez aucun client." },
       texte: ["La relance suit des règles : à chaque paiement sans pièce, elle prépare un message d'après un texte que vous avez approuvé. Aucun modèle d'IA ne lit le dossier, [n8n](/services/automatisation-n8n) suffit.",
         "Lire une facture demande ensuite un modèle comme Claude : la pièce part chez son éditeur. La CNIL conseille d'y éviter autant que possible les données personnelles ([questions-réponses de la CNIL](https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative))."],
-      ordre: { h3: "Ce que rappelle l'Ordre", p: "« Pas de mails clients, de FEC, de DSN… non anonymisés dans des sites non maîtrisés », écrit son Conseil national dans [sa notice sur ChatGPT](https://www.experts-comptables.fr/sites/default/files/assets/files/COMMENT%20UTILISER%20CHATGPT%20-%20A4_p%C3%A0p.pdf). Voyez aussi [le secret professionnel en détail](/cas-usages/finance-comptabilite)." },
+      ordre: { h3: "Ce que rappelle l'Ordre", p: "« Pas de mails clients, de FEC, de DSN… non anonymisés dans des sites non maîtrisés », écrit son Conseil national dans [sa notice sur ChatGPT](https://www.experts-comptables.fr/sites/default/files/assets/files/COMMENT%20UTILISER%20CHATGPT%20-%20A4_p%C3%A0p.pdf)." },
       ecrit: { h3: 'Écrit avant de brancher', l: ["Ce que l'outil lit, dossier par dossier.", 'Où il tourne, et où part le résultat.', 'Ce que le fournisseur du modèle conserve.'] } },
 
     { id: 'essai', fond: 'papier', 
