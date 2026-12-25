@@ -1,5 +1,5 @@
 // textes/cas-client-sprinkable.mjs : /cas-clients/sprinkable-airess. Deuxième contenu du modèle « cas client » (le premier, textes/cas-client.mjs, raconte Amploi depuis la version 7).
-// Copie du module de la version 6, à deux corrections près (24/12/2026) : les cartes Balzeo et Les Carnets, et leurs faits, suivent les réponses de Simon, points F et G.
+// Copie du module de la version 6, à deux corrections près (24/12/2026) : les cartes Balzeo et Les Carnets, et leurs faits, suivent les décisions du 24/12/2026.
 // Idée de la page : trois mots techniques deviennent clairs dès qu'on leur pose la bonne question. Le lecteur en fait l'expérience sur un métier qui n'est pas le sien, puis il pense au sien.
 // En arrivant, le lecteur pense : « encore une agence qui affiche des logos ; mon métier, elle n'y comprendra rien ». En partant : « en deux minutes j'ai compris un métier dont j'ignorais tout ; il saura expliquer le mien ».
 // Une seule action : réserver l'audit gratuit.
@@ -24,13 +24,13 @@ export default {
 
   // Versés à la fiche, section 6, avec leur source. Rien d'autre n'entre dans la page.
   faits: [
-    ["Site vitrine : 2 000 € HT, prix fixe ; une page de plus 150 € HT ; relier le CRM 500 € HT. La grille complète des sites est sur la page Tarifs", "réponses de Simon du 23/12/2026 ; briefs/TEXTES.md, « Une seule parole », point 19"],
+    ["Site vitrine : 2 000 € HT, prix fixe ; une page de plus 150 € HT ; relier le CRM 500 € HT. La grille complète des sites est sur la page Tarifs", "décision du 23/12/2026"],
     ["Compris dans un site vitrine : 5 pages, un formulaire, la mesure d'audience, deux séries de retours, une session pour apprendre à publier", 'src/content/services/site-web-ia/wordpress.json, sections[11].tiers[0] et sections[6].items[5]'],
     ["Entretien d'un site dès 79 € HT par mois, facultatif", 'src/data/pricing.ts, WEB_PRICING_EUR ; textes/tarifs.mjs ; wordpress.json, faq_fr[3]'],
     ["Site du groupe Sprinkable fait « de A à Z » par nous ; « mise en place du blog structuré du site » d'Airess, dont Sprinkable est la « maison mère »", "liste des réalisations fournie par Simon le 19/11/2026, publiée sur son ancien site : dépôt sitewebastro, origin/main, src/data/realisations.ts:45-54, lu le 24 décembre 2026"],
     ["Le guide du blog est daté du 13 juin 2025", 'https://airess.net/blog/, lu le 22 décembre 2026 (fiche, section 6)'],
     ['Page relue et corrigée le 24 décembre 2026', 'date de la reprise des textes'],
-    ["Le client peut reprendre le code, le modifier et le confier à quelqu'un d'autre ; les méthodes et composants réutilisables restent à Waimia", "réponses de Simon du 23/12/2026"],
+    ["Le client peut reprendre le code, le modifier et le confier à quelqu'un d'autre ; les méthodes et composants réutilisables restent à Waimia", "décision du 23/12/2026"],
     ['Waimia a créé sous WordPress le site du groupe Sprinkable et le blog d’Airess ; ni la fréquentation ni les demandes ne sont mesurées', 'cases/sprinkable-airess.json, impact_fr et body_sections[0]'],
     ['Sprinkable annonce lui-même « plus de 20 ans » d’expérience dans la protection incendie et la logistique : une déclaration du client, écrite comme telle', 'sprinkable.com, lu le 22 décembre 2026 (../drive/fiches/cas-client.md, sections 4 et 6)'],
     ['Airess appartient au groupe Sprinkable : « Deux sites, un groupe », « Sprinkable est le groupe »', 'cases/sprinkable-airess.json, approachHeading_fr et faq_fr[1] ; sprinkable.com, « le Groupe Sprinkable […] avec des solutions comme Airess »'],
@@ -46,7 +46,7 @@ export default {
 
     ['Pour et contre WordPress, repris mot pour mot', 'wordpress.json, sections[4]'],
     ['Ce que l’audit regarde sur un site : le trajet d’une demande, du formulaire à la personne qui la traite ; la plateforme ; la vitesse sur mobile. La refonte n’est jamais proposée par défaut', 'src/data/audit-ia-pme.ts:196-202'],
-    ['Balzeo : vitesse relevée avec Google PageSpeed le 10 avril 2026 ; Les Carnets de Montpellier : 2 000 membres et plus de 4 000 inscrits à la lettre, décembre 2026 ; le site est gratuit', 'réponses de Simon du 24/12/2026 à 15 h 47, points F et G (briefs/TEXTES.md)'],
+    ['Balzeo : vitesse relevée avec Google PageSpeed le 10 avril 2026 ; Les Carnets de Montpellier : 2 000 membres et plus de 4 000 inscrits à la lettre, décembre 2026 ; le site est gratuit', 'décisions du 24/12/2026'],
     ['Amploi, 6 semaines, du cadrage à la mise en ligne ; Balzeo, migration en 8 semaines, de 5,2 à 2,4 s sur mobile', 'cases/amploi.json, cases/balzeo.json'],
     ['Desangles Peinture, artisan dans le Gers : de la page 6 à la page 1 de Google sur de nombreux mots-clés locaux, en dix semaines', 'cases/desangles-peinture.json, contextStatement_fr'],
     ['Démonstration : le site d’Amploi, vu par un visiteur, par Google, puis par un robot d’IA', 'textes/demonstration.mjs, sections[2]'],

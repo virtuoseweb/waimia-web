@@ -12,7 +12,7 @@
 export default {
   page: { modele: 'comparatif', route: '/ressources/comparatifs/claude-duet-vs-chatgpt-dots', title: 'Claude Duet vs ChatGPT dots : comparatif pour une PME', ressource: 'grille-cadrage-agent-ia', theme: 'agents', publie: '2026-10-24', maj: '2026-12-24', affiche: 'claude-duet-metronomes' },
   faits: [
-    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "réponses de Simon du 23/12/2026"],],
+    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "décision du 23/12/2026"],],
   sections: [
     { id: 'heros',
       h1: 'Claude Duet vs ChatGPT dots : lequel pour une PME ?',

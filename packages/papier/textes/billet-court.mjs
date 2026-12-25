@@ -5,7 +5,7 @@
 export default {
   page: { modele: 'billet', route: '/blog/claude-duet-ou-claude-cowork', requete: 'claude duet ou cowork', title: 'Claude Duet ou Cowork : différences et choix en PME', ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-10-24', maj: '2026-12-24', affiche: 'choisir-agence-ia-drapeaux' },
   faits: [
-    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "réponses de Simon du 23/12/2026"],],
+    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "décision du 23/12/2026"],],
   sections: [
     { id: 'heros', h1: 'Claude Duet ou Cowork : lequel choisir ?',
       lede: "Pour une PME française, je choisis Cowork : c'est la seule des trois voies disponible en France sans développeur.",
