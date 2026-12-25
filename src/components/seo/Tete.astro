@@ -1,0 +1,83 @@
+---
+// Contenu de <head> commun aux deux enveloppes (layouts/Base.astro et layouts/Papier.astro).
+// Les valeurs viennent de lib/seo/tete.ts. Slot `polices` : préchargements propres à l'enveloppe ;
+// slot par défaut : ce que l'enveloppe ajoute après le référencement.
+import { SEO } from 'astro-seo';
+import JsonLd from './JsonLd.astro';
+import { SITE } from '../../site.config';
+import type { Tete } from '../../lib/seo/tete';
+
+interface Props {
+  tete: Tete;
+}
+const { tete } = Astro.props;
+const { lang, pageTitle, description, canonicalUrl, robotsNoindex, ogImage, ogType, markdownHref, themeColor } = tete;
+// Le script /_vercel/insights n'existe que sur Vercel : hors Vercel (build local, E2E), rien n'est injecté.
+const onVercel = Boolean(process.env.VERCEL);
+---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<meta name="theme-color" content={themeColor} />
+<meta name="color-scheme" content="light" />
+<meta name="format-detection" content="telephone=no" />
+
+<SEO
+  title={pageTitle}
+  description={description}
+  noindex={robotsNoindex}
+  canonical={canonicalUrl}
+  openGraph={{
+    basic: {
+      title: pageTitle,
+      type: ogType,
+      image: ogImage,
+      url: canonicalUrl,
+    },
+    optional: {
+      description: description,
+      siteName: SITE.name,
+      locale: lang === 'fr' ? 'fr_FR' : 'en_US',
+    },
+    image: {
+      url: ogImage,
+      width: 1200,
+      height: 630,
+      type: 'image/png',
+      alt: pageTitle,
+    },
+  }}
+  twitter={{
+    card: 'summary_large_image',
+    title: pageTitle,
+    description: description,
+    image: ogImage,
+    imageAlt: pageTitle,
+  }}
+/>
+
+{/* Aucun hreflang : site monolingue FR, la langue est portée par <html lang> (décision D27, 7 décembre 2026).
+    twitter:site n'est pas émis : le compte déclaré dans site.config n'existe pas sur X (404 vérifié le 4 octobre 2026). */}
+<link rel="alternate" type="application/rss+xml" title="Waimia · Blog" href="/rss.xml" />
+{markdownHref && <link rel="alternate" type="text/markdown" href={markdownHref} />}
+
+{/* Favicons + PWA manifest · nouveau mark PNG (identité géométrique) */}
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+<link rel="manifest" href="/manifest.json" />
+
+<slot name="polices" />
+
+{/* JSON-LD : Organization + WebSite + blocs de la page (cf lib/seo/page-schema.ts) */}
+<JsonLd data={tete.jsonLd} />
+
+{/* Sitemap & RSS */}
+<link rel="sitemap" href="/sitemap-index.xml" />
+
+<slot />
+{/* Umami Cloud (offre Hobby, sans cookie) : parcours, entonnoirs et UTM de tous les visiteurs.
+    Production seulement (`data-domains`) : ni le local ni un autre hôte ne sont comptés. */}
+{onVercel && (
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="28ad2e51-a08d-4a77-88b0-5820e08b267a" data-domains="waimia.com"></script>
+)}
