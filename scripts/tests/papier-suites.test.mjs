@@ -53,3 +53,16 @@ test('les listes du blog et des cas clients gardent leur chemin vers les service
     assert.deepEqual(maillage.groups.flatMap((g) => g.links.map((l) => l.href)).filter((u) => !dits.has(u)), [], nom);
   }
 });
+
+test('un article dessiné demande sa ressource sur place, et ses questions passent dans les données structurées', async () => {
+  const { DESSINEES } = await import('../../packages/papier/rend.mjs');
+  const ou = { blog: '/blog/', guides: '/ressources/guides/', comparatifs: '/ressources/comparatifs/' }; let vus = 0;
+  for (const [route, nom] of Object.entries(DESSINEES)) for (const [collection, prefixe] of Object.entries(ou)) {
+    if (!route.startsWith(prefixe)) continue;
+    const { contenu, page, dessinee } = await papier.page(collection, route.slice(prefixe.length));
+    vus += 1; assert.equal(dessinee, nom, route);
+    if (nom !== 'billet') assert.match(page.corps, /action="\/api\/lead-magnet"/, route); // le billet met son calculateur à la place du document
+    assert.ok(contenu.sections.some((x) => x.bloc === 'questions' && x.liste.length > 2), `${route} : questions`);
+  }
+  assert.ok(vus > 5);
+});

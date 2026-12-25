@@ -304,6 +304,8 @@ export function rendUnique(nom, { ressources = {}, relance = false, dates = {} }
     }
     const { page, contenu, signee } = gardees.get(nom);
     const assemblee = navigation(page, contenu.page.route);
+    // la ressource au milieu d'un article dessiné se demande sur place, comme dans les autres articles
+    if (contenu.page.ressource) assemblee.corps = demande(assemblee.corps, { slug: contenu.page.ressource, ressources });
     return { contenu, signee, page: { ...enPage(branche(assemblee, { slugDe: slugDe(contenu), ressources, relance })), aVoir: [] } };
   });
 }
