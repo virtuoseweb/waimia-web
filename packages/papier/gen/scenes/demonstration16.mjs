@@ -16,7 +16,7 @@ PLAN.demonstration = {
   suites: (s) => [{ entiere: 1, id: s.id, bloc: 'suite', h2: s.h2, portes: s.portes }],
 };
 export const propres = {
-  difference: { fond: 'nuit', rend: difference, h: difference.h, visuel: 1 }, 'bloc:plateau': { fond: 'nuit', rend: difference, h: difference.h, visuel: 1 }, trouve: { fond: 'pale', rend: trouve, h: trouve.h, visuel: 1 }, ia: { fond: ['sites', 'jour'], rend: ia, h: ia.h, visuel: 1 }, test: { fond: 'pale', rend: test, h: test.h, visuel: 1 }, 'bloc:cocher': { fond: 'pale', rend: cocher, h: cocher.h, visuel: 1 }, mesures: { fond: 'pale', rend: mesures, h: mesures.h, visuel: 1 }, prix: { fond: ['sites', 'jour'], rend: prix, h: prix.h, visuel: 1 }, 'bloc:etapes': { fond: 'papier', rend: etapes, h: etapes.h, visuel: 1 },
+  difference: { fond: 'nuit', rend: difference, h: difference.h, visuel: 1, si: (s) => s.bloc === 'plateau' }, 'bloc:plateau': { fond: 'nuit', rend: difference, h: difference.h, visuel: 1 }, trouve: { fond: 'pale', rend: trouve, h: trouve.h, visuel: 1 }, ia: { fond: ['sites', 'jour'], rend: ia, h: ia.h, visuel: 1 }, test: { fond: 'pale', rend: test, h: test.h, visuel: 1 }, 'bloc:cocher': { fond: 'pale', rend: cocher, h: cocher.h, visuel: 1 }, mesures: { fond: 'pale', rend: mesures, h: mesures.h, visuel: 1 }, prix: { fond: ['sites', 'jour'], rend: prix, h: prix.h, visuel: 1 }, 'bloc:etapes': { fond: 'papier', rend: etapes, h: etapes.h, visuel: 1 },
 };
 export function finir(S) { verresEssai(S); tiroirs(S); soir(S); }
 export const css = [cssVerre, cssTrouve, cssTest, cssMesures, cssFin, cssAvant, cssSoir].join('\n');

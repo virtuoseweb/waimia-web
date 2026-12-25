@@ -28,6 +28,7 @@ const serre = (h) => h.replace(/<[^>]+>|[^<]+/g, (m) => (m[0] === '<' ? m : m.re
 const TITRES = /<(th|summary)\b[^>]*>[\s\S]*?<\/\1>|(?<=<div class="gl-mars-f"[^>]*>)<p>[\s\S]*?<\/p>/g;
 export const finir = (S, { M, mod }) => {
   const V = scene(M, mod), de = (id) => (M !== mod && M.sections.find((s) => s.id === id)) || null, ou = (repere) => Object.keys(S).find((k) => S[k].includes(repere)); S.heros = pose(S.heros, V);
+  const qs = mod.sections.find((x) => x.bloc === 'questions')?.id; if (qs) S.heros = S.heros.replaceAll('href="#questions"', `href="#${qs}"`);
   const manque = V.lignes.find((l) => l.manque && l.date), q = manque ? [manque.date, manque.nom] : null;
   if (S['compte-471']) S['compte-471'] = S['compte-471'].replace('<!--gl:lits-->', () => (q ? lits(q, 630, 'gl-lits-g') + lits(q, 476, 'gl-lits-m') : ''));
   if (S.logiciel) S.logiciel = S.logiciel.replace('<!--gl:editeurs-->', () => editeurs(de('logiciel')));
