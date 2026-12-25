@@ -41,5 +41,6 @@ export const finir = (S, { M, mod }) => {
   if (S.audit) S.audit = S.audit.replace(/<section[^>]*class="cloture[^>]*>/, (x) => x + leSoir(mod));
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--cu:[\w-]+-->/g, '');
 };
+export const cssSite = '.cu-tb-n{margin-top:12px;max-width:46em;font-size:17px;line-height:1.42;color:var(--encre)}@media (max-width:900px){.cu-tb-n{padding:0 6px;font-size:16px}}';
 export const script = [jsBillet, jsGeste];
 export const css = `.page{--grain:url(${GRAIN.uri})}:where(.page) :where(p,li,dd,td,.cu-ce,.r-raison){text-wrap-style:pretty}` + cssGens + cssMur + cssReponse + cssOuverture + cssOu + cssGeste + cssPilote + cssBrowx + cssGarantie + cssLitige + cssMarche + cssPrix + cssFin;

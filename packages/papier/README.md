@@ -1,31 +1,61 @@
 # `@waimia/papier` : le nouveau design
 
-Ce paquet monte les pages du nouveau design en HTML complet, ordinateur et téléphone. Le site ne l'utilise pas encore : aucune route Astro ne l'appelle, waimia.com ne change pas.
+Ce paquet monte les pages du nouveau design en HTML complet, ordinateur et téléphone. Le site ne s'en sert pas encore : aucune route Astro publiée ne l'appelle, waimia.com ne change pas.
 
 ```bash
-node rendre.mjs                      # monte les pages dans .tmp/pages (une page : node rendre.mjs accueil-v17)
+node essai.mjs blog/mon-article      # monte un contenu du site et dit ce qui ne va pas : phrase perdue, image absente, ancre morte, titre abîmé
+node essai.mjs                       # la même chose pour tout le site, une minute environ (Node 22.15 ou plus récent)
+node rendre.mjs                      # monte les maquettes dans .tmp/pages (une page : node rendre.mjs accueil-v17)
 node rendre.mjs --verifier           # compare chaque fichier à empreintes.json, code 1 au premier écart
 node rendre.mjs --ecrire             # refait empreintes.json, après un changement voulu
-node bin/importe.mjs --tout          # relit tout src/content et signale chaque contenu qui ne se pose pas dans un modèle
-node bin/importe.mjs services site-web-ia    # écrit le texte d'un contenu dans .tmp/importe
+node bin/importe.mjs services site-web-ia    # écrit le texte converti d'un contenu dans .tmp/importe
 ```
 
 | Dossier | Contenu |
 | --- | --- |
 | `pages.json` | les 46 modèles, leur version et leur module |
 | `gen/` | un module par page, les scènes et les affiches (`gen/scenes/`) |
-| `textes/` | le texte de chaque page |
+| `textes/` | le texte des 46 pages témoins ; une page du site lit le sien dans `src/content` |
 | `kit-v15/` | les pièces communes : couleurs, titres, en-tête, pied, trait, mouvement |
-| `donnees/` | le catalogue des pages, leurs titres courts, le cadrage des affiches |
-| `bin/` | le convertisseur de contenu et la lecture des affiches |
-| `rend.mjs` | `rend(modele, contenu)` : une page prête pour le site, avec ses images, ses liens relatifs et son `<main>` |
-| `images.json` | l'image du site derrière chaque adresse `/_blob/…` ; les captures ajoutées pour ce design sont dans `public/images/papier/` |
+| `donnees/` | la liste des pages, leurs titres courts, le cadrage des affiches |
+| `bin/` | le convertisseur de contenu, la liste des pages, la lecture des affiches |
+| `site.mjs` | la porte entre le site et le paquet : `ouvre()`, puis `page(collection, slug)` |
+| `rend.mjs` | une page prête pour le site : images servies, liens relatifs, `<main>`, menu et pied communs |
+| `images.json` | l'image du site derrière chaque adresse de maquette ; les captures ajoutées pour ce design sont dans `public/images/papier/` |
 
 Les affiches viennent de `scripts/illustrations/svg/` : modifier un dessin change les empreintes.
 
+## Mettre une page du site dans le nouveau design
+
+L'interrupteur est le fichier de route. Il garde sa tête et ses données structurées, et remplace son gabarit :
+
+```astro
+---
+import { pagePapier } from '../../lib/papier';
+import Papier from '../../layouts/Papier.astro';
+const { page, jsonLd } = await pagePapier('secteurs', slug);
+---
+<Papier title={titre} description={description} jsonLd={[article, ...jsonLd]} page={page} />
+```
+
+- `src/lib/papier.ts` donne au paquet les collections passées par leurs schémas et le code du site. `jsonLd` porte ce que la page montre : fil d'Ariane, questions, vidéos.
+- `src/layouts/Papier.astro` pose la tête, la police, les cookies et les statistiques. Ni `global.css` ni `ClientRouter`.
+- La liste des pages, les pages voisines et le cadrage d'un dessin récent se calculent à chaque construction. En `dev`, relancer le serveur après un changement de contenu.
+- Revenir en arrière : remettre l'ancienne route.
+
+## Ce que la page change à son contenu
+
+- Un article s'ouvre sur la première phrase de sa réponse. Sa description reste dans la tête de la page.
+- Boutons de l'ouverture, ressource principale, pages voisines et clôture prennent les mots du modèle.
+- Les anciens dessins placés dans le texte des guides et des comparatifs ne sont pas repris ; les captures et les vidéos le sont.
+- Un troisième lien vers la même page redevient du texte, ou quitte la liste s'il y était seul.
+
+Tout le reste du texte doit se lire sur la page : `essai.mjs` le contrôle phrase par phrase.
+
 ## Ce qui manque avant la mise en ligne
 
-- `rendre.mjs` sort les pages dans l'enveloppe des maquettes ; `rend.mjs` les prépare pour le site, mais aucun gabarit Astro ne les reçoit : ni balises de référencement, ni données structurées, ni police hébergée, ni formulaire branché.
-- `rend.mjs` ne monte pas encore les articles.
-- `donnees/catalogue.json` est un relevé du 24 décembre 2026, pas une lecture du site.
-- Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante.
+- Les formulaires (contact, ressource, lettre) ne partent pas encore vers `/api/`.
+- La police Schibsted Grotesk n'est pas dans `public/fonts/`.
+- `/secteurs` et `/modeles-ia` n'existent pas encore, et le menu y renvoie.
+- Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Deux calculateurs attendent le leur.
+- Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.

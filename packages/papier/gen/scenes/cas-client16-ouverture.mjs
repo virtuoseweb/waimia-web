@@ -27,7 +27,7 @@ export const reponse = (m) => { const D = m.D; if (!D) return ''; const sg = (/<
 
 export function ouvre(m) {
   const t = nu(m.source.h1 || ''), C = clientDe(m.page), A = titre(t, { large: 1312, haut: 178, max: 92, min: 40 }), B = titre(t, { large: 352, haut: 150, max: 40, min: 25, pas: .5, lignes: t.length < 60 ? 3 : 5 });
-  const li = m.faits.slice(0, 4).map((f) => { const [a, b, u] = Array.isArray(f) ? f : ['', f], hors = /^https?:/.test(u || ''), x = `<span>${a}</span> <b>${b}${hors ? sortie : ''}</b>`; return `<li>${hors || /^[#/]/.test(u || '') ? `<a href="${u}">${x}</a>` : `<div>${x}</div>`}</li>`; }).join('');
+  const li = m.faits.slice(0, 4).map((f) => { const [a, b, u] = Array.isArray(f) ? f : ['', f], hors = /^https?:/.test(u || ''), x = `<span>${a}</span> <b>${b}${hors ? sortie : ''}</b>`; return `<li${nu(b).length > 62 ? ' class="cc-long"' : ''}>${hors || /^[#/]/.test(u || '') ? `<a href="${u}">${x}</a>` : `<div>${x}</div>`}</li>`; }).join('');
   const pv = (/\s*<span class="lede-2">((?:(?!<span)[\s\S]){1,44})<\/span>\s*$/.exec(m.lede || '') || [])[1] || '', lede = pv ? m.lede.replace(/\s*<span class="lede-2">(?:(?!<span)[\s\S]){1,44}<\/span>\s*$/, '') : m.lede;
   const heros = `${m.entete.replace('sur-hero', 'sur-hero sur-clair')}<section class="heros claire cc-h" id="heros" aria-labelledby="cc-t" style="${teinte('bleu', 'jour')};--co:${n(A.corps)};--rg:${n(A.rang)};--nb:${(A.l || [1]).length};--cot:${n(B.corps)};--rgt:${n(B.rang)};--nt:${(B.l || [1, 2, 3, 4]).length}">
 <div class="cc-fo">${svg('0 0 1440 900', lointain(C.loin))}</div>

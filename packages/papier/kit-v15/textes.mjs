@@ -9,7 +9,7 @@ export const typo = (t) => soude(t)
   .replace(/'/g, '’').replace(/\.\.\./g, '…')
   .replace(/ ([:;?!»])/g, `${N}$1`).replace(/« /g, `«${N}`)
   .replace(/(\d) (?=\d{3}(?!\d))/g, `$1${N}`)
-  .replace(/(\d) (?=[€%$])/g, `$1${N}`).replace(new RegExp(`(\\d) (?=(?:${UNITES})(?![\\wÀ-ÿ]))`, 'g'), `$1${N}`)
+  .replace(/(\d) (?=[€%$])/g, `$1${N}`).replace(new RegExp(`(\\d) (?=(?:${UNITES})(?![\\wÀ-ÿ’]))`, 'g'), `$1${N}`)
   .replace(/(\dh|\d&nbsp;h) (?=\d)/g, `$1${N}`).replace(/([€$]) (?=HT\b)/g, `$1${N}`).replace(/(?<![\wÀ-ÿ])([A-Za-zÀ-ÿ]{2,6}) par (\1)(?![\wÀ-ÿ])/gi, `$1${N}par${N}$2`);
 export const balises = (t) => t
   .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, a, u) => `<a href="${adresse(u)}">${a}</a>`)

@@ -5,6 +5,7 @@ export const ouvre = laOuverture;
 const tout = (S, repere, f) => { for (const k of Object.keys(S)) if (S[k].includes(repere)) S[k] = S[k].replaceAll(repere, () => f(k)); };
 export const finir = (S, { M, mod }) => { const C = clientDe(mod.page, M), de = (id) => M?.sections.find((s) => s.id === id) || {};
   tout(S, '<!--cc:mur-->', () => leMur(C));
+  { const nom = nu(de('heros').h1 || '').split(/ ?: /)[0]; S.heros = S.heros.replace('<span class="cc-vue"></span>', () => `<span class="cc-vue"><span class="cc-nom" aria-hidden="true" style="--c:${Math.max(...nom.split(' ').map((x) => x.length), 5)}">${riche(nom)}</span></span>`); }
   const nomme = (/aria-current="page">([\s\S]*?)<\/span>/.exec(Object.values(S).join('')) || [])[1] || ''; tout(S, '<!--cc:nom-->', () => nomme);
   const D = mod.sections.find((s) => s.bloc === 'direct'), a = de(D?.id).attentes, f = (D?.faits || []).length; if (D) { let suite = ''; const ou = Object.keys(S).find((k) => S[k].includes('<!--cc:droite-->')); if (ou && !f) S[ou] = S[ou].replace(/<!--cc:suite\(-->([\s\S]*?)<!--\)cc:suite-->/, (_, h) => { suite = h; return ''; }); tout(S, '<!--cc:droite-->', () => (a ? attentes(a, suite) : f ? faits(D.faits) : photo(C, suite))); }
   const mt = mod.sections.find((s) => s.bloc === 'montrer'); if (mt) { const x = mt.liste[0], V = scene({ C, img: x.img, alt: nu(x.alt || ''), N: (x.points || []).length }); tout(S, '<!--cc:page-->', () => V.html); S[mt.id] = S[mt.id].replace(' data-pin', `${V.longue ? ' data-longue' : ''} style="${V.style}"`); const t = de(mt.id); if (t.appel) { delete S[`${mt.id}-2`]; tout(S, '<!--cc:talon-->', () => appel(t)); } }
@@ -32,4 +33,5 @@ export const propres = { voir, 'bloc:montrer': voir };
 export const place = () => '';
 const jsAppui = "document.querySelectorAll('.cc-app').forEach((b)=>{const s=b.closest('.cc-st');b.hidden=false;b.addEventListener('click',()=>{s.classList.remove('va');void s.offsetWidth;s.classList.add('va')})});";
 export const script = [jsEnvois, jsAppui];
+export const cssSite = '.cc-vue:has(>.cc-nom){container-type:inline-size}.cc-nom{position:absolute;inset:0;display:grid;place-content:center;padding:0 5cqi;text-align:center;text-wrap:balance;font-family:var(--titre);font-weight:800;font-size:min(15cqi,calc(90cqi/var(--c)/.62));line-height:.98;letter-spacing:-.035em;color:var(--champ)}@media (min-width:901px){.cc-fa .cc-long b{font-size:15px;line-height:1.2}.cc-fa .cc-long span{font-size:15px;line-height:1.2}}';
 export const css = cssTube + cssGens + cssOuverture + cssVoir + cssEnvois + cssMesure + cssLecture + cssFin + cssPage;

@@ -12,7 +12,6 @@ import { ouverturePapier } from './kit-v15/scenes/papiers.mjs';
 import { PAGES } from './gen/scenes/plans15.mjs';
 import { remplacer7 } from './gen/scenes/nav7-monter.mjs';
 import * as sousService from './gen/scenes/sous-service16.mjs';
-import * as serviceAutonome from './gen/scenes/service-autonome16.mjs';
 import * as secteur from './gen/scenes/secteur16.mjs';
 import * as casClient from './gen/scenes/cas-client16.mjs';
 import * as casUsage from './gen/scenes/cas-usage16.mjs';
@@ -28,6 +27,7 @@ import * as comparatif from './gen/scenes/comparatif15-modele.mjs';
 import * as actualite from './gen/scenes/actualite15-modele.mjs';
 import { importe as lisArticle, texteDe as texteArticle } from './gen/scenes/billet-importe.mjs';
 import { texteDe as texteGuide } from './gen/scenes/guide-importe.mjs';
+import { FORMES_SITE, COTES_SITE, cssSite } from './gen/scenes/importe-formes.mjs';
 
 ferme('rend.mjs');
 
@@ -36,8 +36,8 @@ const lis = (f) => JSON.parse(fs.readFileSync(path.join(ICI, f), 'utf8'));
 const IMAGES = lis('images.json');
 const CATALOGUE = new Map(LISTE.map((p) => [p.url, p]));
 const COMMUNE = {};
-// un modèle sans scène propre prend l'ouverture commune
-const SCENES = { 'sous-service': sousService, 'service-autonome': serviceAutonome, 'service-pilier': COMMUNE, secteur, 'cas-client': casClient, 'cas-usage': casUsage, demonstration, implantation, landing, formation, outil, legal, 'hub-formations': COMMUNE, 'agence-fond': COMMUNE, remerciement: COMMUNE };
+// un modèle sans scène propre prend l'ouverture commune. « service-autonome » aussi : l'ouverture dessinée pour l'agent vocal ne tient qu'avec ses mots
+const SCENES = { 'sous-service': sousService, 'service-autonome': COMMUNE, 'service-pilier': COMMUNE, secteur, 'cas-client': casClient, 'cas-usage': casUsage, demonstration, implantation, landing, formation, outil, legal, 'hub-formations': COMMUNE, 'agence-fond': COMMUNE, remerciement: COMMUNE };
 // un article n'a pas de scène : son modèle lit le texte entier et place lui-même ses images. [modèle, classe de la page]
 const ARTICLES = { billet: [billet, 'bi'], guide: [guide, 'bi gu'], comparatif: [comparatif, 'bi gu cq'], actualite: [actualite, 'bi gu jn'] };
 // le site distingue les outils à télécharger des calculateurs ; ces derniers n'ont pas encore leur modèle
@@ -96,7 +96,7 @@ async function article(modele, { page: p, sections }, donnees) {
     voir.push(`pas de dessin pour cette page : celui de ${voisine.url} le remplace`);
     texte.page.affiche = voisine.affiche;
   }
-  const y = await M.monter(texte, { dire: () => {} });
+  const y = await M.monter(texte, { dire: () => {}, ...(modele === 'billet' ? {} : { formes: FORMES_SITE, cotesDe: COTES_SITE, plus: cssSite(texte.sections) }) });
   return { page: compose({ titre: y.titre, sections: y.sections, css: y.css, script: y.script, classe }), voir: [...voir, ...y.voir] };
 }
 
@@ -109,7 +109,7 @@ function scene(modele, M) {
   S.prepare?.(M);
   const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
   S.finir?.(y.sections, { M, mod: M });
-  return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || ''), script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
+  return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || '') + (S.cssSite || ''), script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
 }
 
 // une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro

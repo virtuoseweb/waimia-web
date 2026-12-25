@@ -40,4 +40,5 @@ export const finir = (S, { M, mod }) => { const L = mod.sections, de = (id) => L
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--tm:[\w:-]+-->/g, '');
   if (!charge(mod).some((c) => c.g === 'cv')) for (const k of Object.keys(S)) S[k] = S[k].replaceAll(dessin('cv'), dessin('feuille')); };
 const FEUILLE = `.page{--grain:url(${GRAIN.uri})}` + cssGens + cssOutils + cssOuverture + cssCorps + cssExemple + cssExercice + cssSuite + cssPreuve + cssErreur + cssDecision + cssFin + cssAilleurs + cssMouvement.replace('/*tm:suite*/', () => mouvementExemple + mouvementPreuve + mouvementErreur + mouvementSuite + mouvementDecision + mouvementFin);
+export const cssSite = '.tm-v .tm-dl{font-family:var(--titre);font-weight:800;font-size:20px;line-height:1.2;letter-spacing:-.012em;margin-bottom:10px;color:var(--encre)}@media (max-width:900px){.tm-v .tm-dl{font-size:18px;margin-bottom:6px}}';
 export let css = FEUILLE; garde(() => css, (v) => { css = v; });

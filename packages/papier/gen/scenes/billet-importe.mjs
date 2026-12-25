@@ -6,6 +6,8 @@ export const ligne = (h) => deco(resolu(h).replace(/<code[^>]*>([\s\S]*?)<\/code
 export const nMots = (s) => (s.replace(/\]\([^)]*\)/g, '').match(/[\p{L}\d][\p{L}\d’'.,/-]*/gu) || []).length;
 export const phrases = (s) => { const r = []; let d = 0; for (const m of s.matchAll(/(?<=[.!?…](?: ?»)?(?:\*\*)?(?:\))?) (?=[A-ZÀ-ÝŒ«[*`\d])/g)) { const a = s.slice(d, m.index); if (/(?:\b(?:M|MM|Mme|art|p|n°|vs|etc|cf|ex|no|al)\.)$/i.test(a) || (a.match(/\(/g) || []).length > (a.match(/\)/g) || []).length || (a.match(/«/g) || []).length > (a.match(/»/g) || []).length || (a.match(/\*\*/g) || []).length % 2) continue; r.push(a); d = m.index + 1; } r.push(s.slice(d)); return r; };
 export const decoupe = (s, max = 60) => { if (nMots(s) <= max) return [s]; const r = []; for (const p of phrases(s)) { if (r.length && nMots(`${r.at(-1)} ${p}`) <= max) r[r.length - 1] += ` ${p}`; else r.push(p); } if (r.length > 1 && nMots(r.at(-1)) < 9) { const f = r.pop(); r[r.length - 1] += ` ${f}`; } return r; };
+const RESERVES = new Set(['heros', 'reponse', 'suites', 'questions', 'cloture', 'sources']);
+export const idDe = (id) => (RESERVES.has(id) ? `partie-${id}` : id);
 const items = (h) => [...h.matchAll(/<li\b[^>]*>([\s\S]*?)<\/li>/g)].map((m) => ligne(m[1]));
 export function blocs(html, vu = {}) {
   const r = []; let fin = 0;
@@ -15,7 +17,7 @@ export function blocs(html, vu = {}) {
     if (k === 'h2' || k === 'h3') r.push({ [k]: ligne(x), id: /id="([^"]+)"/.exec(att)?.[1] });
     else if (k === 'p') { const s = ligne(x); if (s) for (const p of decoupe(s)) r.push({ p }); }
     else if (k === 'ul' || k === 'ol') { if (/<(ul|ol)\b/.test(x)) (vu.imbriquees ??= []).push(x.slice(0, 80)); r.push({ [k === 'ul' ? 'puces' : 'etapes']: items(x) }); }
-    else if (k === 'table') { const R = [...x.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map((l) => [...l[1].matchAll(/<(?:td|th)\b[^>]*>([\s\S]*?)<\/(?:td|th)>/g)].map((c) => ligne(c[1]))); r.push({ table: { tetes: R[0], lignes: R.slice(1) } }); }
+    else if (k === 'table') { const R = [...x.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g)].map((l) => [...l[1].matchAll(/<(?:td|th)\b[^>]*>([\s\S]*?)<\/(?:td|th)>/g)].map((c) => ligne(c[1]))); const legende = /<caption\b[^>]*>([\s\S]*?)<\/caption>/.exec(x)?.[1]; r.push({ table: { ...(legende ? { legende: ligne(legende) } : {}), tetes: R[0], lignes: R.slice(1) } }); }
     else if (k === 'pre') r.push({ code: deco(x.replace(/<[^>]+>/g, '')).replace(/^\n+|\s+$/g, '') });
     else if (k === 'blockquote') r.push({ citation: [...x.matchAll(/<p\b[^>]*>([\s\S]*?)<\/p>/g)].map((p) => ligne(p[1])).join(' ') || ligne(x) });
     else (vu.ignores ??= []).push(k);
@@ -24,11 +26,11 @@ export function blocs(html, vu = {}) {
 }
 export function importe(d) {
   const vu = {}, B = blocs((d.body_sections || []).filter((b) => b.type === 'editorial-prose').map((b) => b.html_fr).join('\n'), vu), dec = [], parties = []; const autres = (d.body_sections || []).filter((b) => b.type !== 'editorial-prose').map((b) => b.type); if (autres.length) dec.push(`blocs non repris : ${autres.join(', ')}`);
-  for (const b of B) { if (b.h2 !== undefined) parties.push({ id: b.id, h2: b.h2, corps: [] }); else { if (!parties.length) parties.push({ id: 'reponse', h2: '', corps: [] }); if (b.h3 !== undefined) delete b.id; parties.at(-1).corps.push(b); } }
+  for (const b of B) { if (b.h2 !== undefined) parties.push({ id: idDe(b.id), h2: b.h2, corps: [] }); else { if (!parties.length) parties.push({ id: 'reponse', h2: '', corps: [] }); if (b.h3 !== undefined) delete b.id; parties.at(-1).corps.push(b); } }
   const p0 = parties.shift(), reste = p0.corps.filter((b) => b.p).map((b) => b.p).join(' ').replace(/^\*\*(?:Réponse courte|En bref|L'essentiel) ?:\*\* (.)/i, (_, c) => c.toUpperCase()), ph = phrases(reste), hors = p0.corps.filter((b) => !b.p && !b.puces), bref = p0.corps.find((b) => b.puces)?.puces || [];
   let lede = '', rep = ''; const apres = [];
   if (ph.length > 1) { lede = ph.shift(); while (ph.length && nMots(rep) < 40 && nMots(`${rep} ${ph[0]}`) <= 60) rep = `${rep} ${ph.shift()}`.trim(); if (!rep) rep = ph.shift(); apres.push(...decoupe(ph.join(' ')).filter(Boolean)); }
-  if (!lede) { dec.push('chapô : la première partie n’a pas de paragraphe, la méta description servie en tient lieu'); lede = d.description_fr; }
+  if (!lede) { dec.push('chapô : la première partie n’a pas de paragraphe, la méta description servie en tient lieu'); lede = d.description_fr; apres.push(...ph.filter(Boolean)); }
   if (!rep) dec.push('réponse directe de 40 à 60 mots : absente de l’article servi'); else if (nMots(rep) < 40 || nMots(rep) > 60) dec.push(`réponse directe : ${nMots(rep)} mots (40 à 60)`);
   if (bref.length < 3 || bref.length > 5) dec.push(`trois à cinq repères : l’article servi en donne ${bref.length}`);
   if (/^(en bref|l'essentiel|réponse courte)/i.test(p0.h2) || !p0.h2) dec.push(`titre de la réponse : « ${p0.h2} » ne répond pas à la requête`);
