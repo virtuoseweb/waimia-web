@@ -92,7 +92,7 @@ export default {
       annonce: 'Un exemple, les agents IA : le même sujet, un guide par étape.',
       bornes: [
         { t: 'Comprendre', p: 'Tout le monde en parle. Est-ce pour vous ?', slug: 'agent-ia-definition' },
-        { t: 'Chiffrer', p: 'Combien, et lequel, avant de signer ?', slug: 'rpa-ou-agent-ia' },
+        { t: 'Chiffrer', p: 'Combien coûte-t-il quand il tourne tous les jours ?', slug: 'claude-managed-agents' },
         { t: 'Déployer', p: "C'est décidé. Comment le mettre en route ?", slug: 'agent-sav-architecture' },
       ] },
 
@@ -102,8 +102,8 @@ export default {
       citations: [
         { ou: 'Dans le devis : qui surveillera ensuite ?', q: '« La supervision est le poste que les devis oublient »', guide: "[Coût d'un projet IA](/ressources/guides/cout-projet-ia-pme)" },
         { ou: 'Dans le calcul du gain', q: "« Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. »", guide: '[Factures fournisseurs](/ressources/guides/automatisation-factures-fournisseurs-pme)' },
-        { ou: 'Des mois plus tard', q: '« une automatisation casse quand un outil connecté change »', guide: "[Retour sur investissement (ROI) d'une automatisation](/ressources/guides/roi-automatisation)" },
-        { ou: "Sur l'abonnement d'équipe de Claude (Team)", q: '« Les sièges vides. Team se facture par siège, ouvert ou non. »', guide: "[Coût d'une intégration Claude](/ressources/guides/cout-integration-claude-pme)" },
+        { ou: 'Des mois plus tard', q: '« Le tri se dégrade en silence quand les catégories changent. »', guide: '[Trier ses e-mails avec Make et Claude](/ressources/guides/tutoriel-make-tri-emails-claude)' },
+        { ou: "Sur l'abonnement d'équipe que personne n'ouvre", q: "« Un outil que personne ne maîtrise reste sur l'étagère. »", guide: '[Déployer Claude dans une PME](/ressources/guides/claude-pme)' },
         { ou: "Combien de temps l'agent garde les conversations", q: "« C'est un oubli facile, parce que ces traces naissent sans que personne les ait décidées. »", guide: '[RGPD et agents IA](/ressources/guides/rgpd-agents-ia-checklist)' },
         { ou: 'Le nouveau site, encore caché à Google', q: "« L'oubli le plus bête : laisser en ligne le réglage qui interdit au moteur de lire le site, posé pendant les essais. »", guide: '[Refonte de site internet](/ressources/guides/refonte-site-internet)' },
       ] },
@@ -152,7 +152,7 @@ export default {
         l: [
           ['Comment utiliser Claude ?', '[Claude IA, le guide complet](/ressources/guides/claude-ia)'],
           ['Combien coûte Claude ?', '[Les prix de Claude pour une PME](/ressources/guides/claude-fonctionnalites-pme)'],
-          ['Comment installer n8n ?', '[Installer n8n en une commande](/ressources/guides/installer-n8n), pour relier vos logiciels'],
+          ['Comment installer n8n ?', '[n8n sur votre serveur, ou dans le cloud](/ressources/guides/n8n-auto-heberge-rgpd), pour relier vos logiciels'],
           ["Comment intégrer l'IA dans une entreprise ?", "[Les formes d'accompagnement](/ressources/guides/accompagnement-ia-pme)"],
           ['ChatGPT au bureau, est-ce réglementé ?', "[L'AI Act pour une PME](/blog/ai-act-pme-utilisatrice-ia)"],
         ],

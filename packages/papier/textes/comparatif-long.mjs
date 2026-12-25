@@ -234,7 +234,7 @@ export default {
             "[Le guide Claude Duet : accès, prix et limites en France](/ressources/guides/claude-duet)",
             '[Claude Duet ou Claude Cowork : la différence](/blog/claude-duet-ou-claude-cowork)',
             '[Le guide ChatGPT dots, France et Europe comprises](/ressources/guides/chatgpt-dots)',
-            '[Combien coûte un agent toujours actif](/blog/cout-agent-ia-toujours-actif)'] }] },
+            '[Agent toujours actif : open source ou propriétaire](/blog/agents-ia-toujours-actifs-pme)'] }] },
     { id: 'suites', h2: 'Pour aller plus loin',
       affiches: [
         { href: '/ressources/guides/claude-duet', titre: 'Claude Duet', raison: "Ce que fait l'agent d'Anthropic, ses garde-fous déclarés et ses limites." },

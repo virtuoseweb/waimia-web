@@ -85,7 +85,7 @@ export default {
         { t: 'Comptez les écarts champ par champ', d: 'Un IBAN faux et un libellé faux ne pèsent pas pareil.' },
         { t: 'Décidez', d: 'Par exemple, avoirs et scans relus à chaque fois, le reste selon le seuil.' }],
       apres: ["Votre tableau d'écarts tient sur une feuille : une ligne par facture, une colonne par champ, et dans chaque case juste, faux ou absent. Demandez le même à tout prestataire."],
-      marge: [["Votre éditeur change de modèle d'IA ?", 'Refaites le test : [Gemini Helium](/blog/gemini-helium-pme), chez Google, lit les PDF autrement.']] },
+      marge: [["Votre éditeur change de modèle d'IA ?", 'Refaites le test : [Gemini Helium](/ressources/guides/gemini), chez Google, lit les PDF autrement.']] },
 
     { id: 'grille', fond: 'nuit', 
       h2: 'La grille qui peut vous répondre « pas un agent »',
@@ -115,7 +115,7 @@ export default {
         { h3: 'Un logiciel suffit si', l: ['les exceptions du test sont rares (une sur dix), ou toutes différentes ;', "l'imputation suit des règles simples ;", 'et il se branche à votre comptabilité.'] },
         { h3: 'Un agent se discute si', l: ['le temps perdu tient à une règle propre à votre métier ;', 'ou le logiciel ne lit pas vos commandes ;', 'ou vos pièces ne sont pas toutes des factures.'] },
         { h3: 'Aucun des deux si', l: ['vous recevez quelques dizaines de factures par mois ;', 'ou elles ont toutes la même forme.'] }],
-      apres: ["Vous hésitez entre les deux premiers ? Voyez [quand acheter et quand faire développer](/blog/application-metier-exemples-pme#choisir). Dans le dernier cas, saisir à la main ou passer par [une automatisation](/services/systemes-operationnels-ia) à règle fixe coûte moins cher. Des robots cliquent aussi à l'écran (RPA) : voyez [RPA ou agent IA : comment choisir](/ressources/guides/rpa-ou-agent-ia)."] },
+      apres: ["Vous hésitez entre les deux premiers ? Voyez [quand acheter et quand faire développer](/blog/application-metier-exemples-pme#choisir). Dans le dernier cas, saisir à la main ou passer par [une automatisation](/services/systemes-operationnels-ia) à règle fixe coûte moins cher. Des robots cliquent aussi à l'écran (RPA) : voyez [RPA ou agent IA : comment choisir](/blog/agent-ia-vs-automatisation-classique-2026)."] },
 
     { id: 'prix', fond: 'papier', 
       h2: "Dès 0 € en logiciel, dès 2 000 € HT sur mesure : quel budget ?",
@@ -127,7 +127,7 @@ export default {
         ['Avoirs, scans, nouveaux fournisseurs', '30 factures à 10 min au lieu de 2', '4 h de plus'],
         ['Temps libéré', '15 h, moins 5 h, moins 4 h', '6 h, pas 10'],
       ] },
-      apres: ["Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. À une sur dix, vous gagnez 8 heures ; à une sur deux, plus rien.", "Calculez votre retour sur investissement dans le [calculateur de ROI de l'IA](/ressources/outils/calculateur-roi-ia). Si l'économie ne couvre pas l'outil, gardez la saisie. La méthode : [ROI d'une automatisation](/ressources/guides/roi-automatisation)."] },
+      apres: ["Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. À une sur dix, vous gagnez 8 heures ; à une sur deux, plus rien.", "Calculez votre retour sur investissement dans le [calculateur de ROI de l'IA](/ressources/outils/calculateur-roi-ia). Si l'économie ne couvre pas l'outil, gardez la saisie. La méthode est sur la même page."] },
 
     { id: 'suites', fond: 'rue, nuit', 
       h2: "Ensuite : vous raccorder, me confier votre règle, ou faire le calcul",

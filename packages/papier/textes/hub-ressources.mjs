@@ -24,7 +24,7 @@ export default {
           { t: 'Un guide', p: "Ouvrir des comptes d'entreprise, du prix du siège aux premiers réglages.", slug: 'chatgpt-business' },
           { t: 'Un comparatif', p: "Ne garder qu'un assistant, et savoir dire pourquoi.", slug: 'chatgpt-claude-gemini-perplexity-pme' },
           { t: 'Un outil', p: 'Écrire la règle. Neuf articles déjà rédigés, à mettre à votre nom, en Word ou en PDF.', slug: 'charte-ia-entreprise' },
-          { t: 'Un article', p: 'Savoir ce que deviennent leurs anciennes conversations.', slug: 'fusionner-chatgpt-personnel-business' },
+          { t: 'Un article', p: 'Savoir ce que ces comptes emportent le jour où un salarié part.', slug: 'comptes-ia-personnels-depart-salarie' },
           { t: 'Une actualité', p: "Vérifier en trois questions que l'IA a le droit de lire vos fichiers clients.", slug: 'cepd-interet-legitime-ia-lignes-directrices' },
         ],
       } },

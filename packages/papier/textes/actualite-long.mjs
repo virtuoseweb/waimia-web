@@ -116,7 +116,7 @@ export default {
             "Mesurer la consommation du pilote avant le 31 janvier 2027, fin des limites promotionnelles, puis seulement décider d'élargir."] },
         { p: "Si vous n'avez pas d'administrateur en interne et passez par un infogérant, demandez-lui si Gemini Beta est activé chez vous et qui peut créer des minis d'équipe, puis faites-vous remettre la liste des agents existants et de leurs responsables." },
         { p: "Côté salariés, une consigne suffit pour commencer : on essaie le Gemini agent sur son propre travail, et on ne partage à un mini que ce qu'on partagerait à un stagiaire arrivé le matin même. Notre [modèle de charte IA pour PME](/ressources/outils/charte-ia-entreprise) donne la trame pour l'écrire." },
-        { p: 'Les agents externes, eux, changent de régime le 1er février 2027 : Claude, ChatGPT ou un workflow n8n branchés sur Gmail et Drive devront passer par les serveurs MCP de Google. Notre billet sur [la règle de Google pour les agents IA sur Gmail et Drive](/blog/google-workspace-agents-ia-mcp) donne le tableau par montage.' }] },
+        { p: 'Les agents externes, eux, changent de régime le 1er février 2027 : Claude, ChatGPT ou un workflow n8n branchés sur Gmail et Drive devront passer par les serveurs MCP de Google. Notre [guide de Gemini](/ressources/guides/gemini) dit ce que cela change pour chaque montage.' }] },
     { id: 'ne-pas-activer', h2: "Ne l'activez pas si…",
       corps: [
         { puces: [
@@ -126,11 +126,11 @@ export default {
             "personne chez vous n'a le temps de tenir la liste des minis et de leurs responsables."] },
         { p: "Évitez aussi d'activer Gemini Beta pour toute l'organisation d'un coup, de laisser chaque salarié créer son mini d'équipe pour voir, ou de brancher un processus client sur une préversion sans support. Pour un agent qui tourne sur vos données avec des journaux que vous gardez, notre page [agents IA](/services/agents-ia) décrit comment nous travaillons." },
         { p: 'Pour comparer les agents toujours actifs du marché, notre comparatif [Duet, dots, Hermes ou OpenClaw pour une PME](/blog/agents-ia-toujours-actifs-pme) pose les critères.' },
-        { p: "Si vos salariés se servent déjà de Gems, Google les remplace par des compétences réutilisables : notre billet sur [les Gems Gemini remplacés par les compétences](/blog/gems-gemini-competences-workspace) donne le calendrier. Pour trier les tâches de votre équipe qui méritent un mini, l'[audit IA gratuit](/audit-ia-pme) passe vos processus en revue." }] },
+        { p: "Si vos salariés se servent déjà de Gems, Google les remplace par des compétences réutilisables : [notre guide de Gemini](/ressources/guides/gemini) donne le calendrier. Pour trier les tâches de votre équipe qui méritent un mini, l'[audit IA gratuit](/audit-ia-pme) passe vos processus en revue." }] },
     { id: 'suites', h2: 'À lire ensuite',
       affiches: [
         { href: '/blog/agents-ia-toujours-actifs-pme', titre: 'Agent IA toujours actif : Duet, dots, Hermes, OpenClaw, que choisir en PME', raison: 'Agent IA open source ou propriétaire en entreprise : Claude Duet, ChatGPT dots, Hermes Agent, OpenClaw. Données, contrôle, maintenance, coût, garde-fous.' },
-        { href: '/blog/gems-gemini-competences-workspace', titre: 'Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace', raison: 'Gems Gemini remplacés par les compétences : dates pour Workspace, Gems personnels supprimés le 17 décembre 2026, où reconstruire, réglages admin.' },
+        { href: '/ressources/guides/gemini', titre: 'Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace', raison: 'Gems Gemini remplacés par les compétences : dates pour Workspace, Gems personnels supprimés le 17 décembre 2026, où reconstruire, réglages admin.' },
         { href: '/blog/comptes-ia-personnels-depart-salarie', titre: "Départ d'un salarié : que faire de ses comptes d'IA personnels", raison: "ChatGPT, Claude, Mistral : ce que deviennent les conversations d'un salarié qui part, les 4 questions à poser avant son départ, ce qu'on ne peut pas exiger." }] },
     { id: 'questions', h2: 'Questions fréquentes',
       questions: [

@@ -79,7 +79,7 @@ export default {
       ],
       fragile: `L'hypothèse fragile, c'est la moitié. Avec ${ex.bas} %, le plafond tombe à ${nb(B.plafond)} €. Faites les deux calculs avant de signer un devis.`,
       mention: "Le résultat découle de vos hypothèses : ce n'est pas une promesse de gain.",
-      suite: "Refaites-le avec vos chiffres dans le [calculateur de ROI](/ressources/outils/calculateur-roi-ia), en deux minutes. Le guide du [ROI d'une automatisation](/ressources/guides/roi-automatisation) reprend tout, du chronométrage au seuil de rentabilité." },
+      suite: "Refaites-le avec vos chiffres dans le [calculateur de ROI](/ressources/outils/calculateur-roi-ia), en deux minutes. Sa page reprend toute la méthode, du chronométrage au seuil de rentabilité." },
 
     { id: 'six', fond: 'clair', 
       h2: `Avant de signer, de payer ou de refaire : ${L(choisis.length)} outils à ouvrir`,

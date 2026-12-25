@@ -83,7 +83,7 @@ export default {
       corps: [
         { p: "Prenez-le dès que vous savez décrire le résultat : le rapport du lundi bâti sur trois exports, la première lecture d'un lot de contrats, une réunion résumée en actions. Il convient aussi à une équipe Team ou Enterprise qui veut des réglages partagés, un administrateur et des droits par dossier." },
         { p: 'Garder la main sur le déclenchement est déjà une protection : rien ne part sans demande.' },
-        { p: "Il est praticable aujourd'hui en France, sur macOS comme sur Windows (voir [Claude Cowork sur Windows](/blog/claude-cowork-windows)). Passez en mode Manual, et gardez-le jusqu'à ce que l'équipe ait vu plusieurs tâches se dérouler sans accroc." }] },
+        { p: "Il est praticable aujourd'hui en France, sur macOS comme sur Windows (voir [notre guide de Claude Cowork](/ressources/guides/claude-cowork)). Passez en mode Manual, et gardez-le jusqu'à ce que l'équipe ait vu plusieurs tâches se dérouler sans accroc." }] },
     { id: 'quand-duet', h2: "Duet, le jour où l'accès s'ouvre",
       corps: [
         { p: "Il répond à un problème précis : non pas une tâche, mais trop de sujets à suivre entre la boîte de réception, l'agenda, les relances et les alertes de paiement. Vous l'adoptez en connaissance de cause, comme l'assistant d'une personne et non d'une équipe, dans un produit dont le périmètre bougera." },
@@ -127,7 +127,7 @@ export default {
           'Anthropic, Managed Agents : politiques de permission, lues le 15 octobre 2026',
           'https://platform.claude.com/docs/en/managed-agents/permission-policies'],
         ['Anthropic, résidence des données, lue le 15 octobre 2026', 'https://platform.claude.com/docs/en/manage-claude/data-residency']] },
-    { id: 'suites', affiches: [{ href: '/blog/creer-agent-ia-claude' }, { href: '/blog/claude-cowork-windows' }, { href: '/blog/agents-ia-toujours-actifs-pme' }] },
+    { id: 'suites', affiches: [{ href: '/blog/creer-agent-ia-claude' }, { href: '/ressources/guides/claude-cowork' }, { href: '/blog/agents-ia-toujours-actifs-pme' }] },
     { id: 'questions', questions: [
         { q: 'Quelle différence entre Claude Duet et Claude Cowork ?', r: [
             "Cowork, aujourd'hui fondu dans Claude, exécute la tâche que vous lui donnez, dans vos fichiers et vos outils, y compris selon un calendrier. Duet prend l'initiative : il surveille vos applications, vous écrit quand c'est utile et travaille sur sa propre machine virtuelle.",
