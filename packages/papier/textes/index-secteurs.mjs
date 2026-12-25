@@ -39,7 +39,7 @@ const L = (n) => ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept
 const N = TOUS.length;
 
 export default {
-  page: { modele: 'index-secteurs', route: '/secteurs', requete: '', title: `IA par secteur : ${N} métiers, les tâches à automatiser` },
+  page: { modele: 'index-secteurs', route: '/secteurs', requete: '', title: `IA par secteur : ${N} métiers, les tâches à automatiser`, description: `IA par secteur, pour ${N} métiers de TPE et PME : la première tâche à confier, celle à garder à la main et un exemple à vérifier, du bâtiment à l'avocat.` },
 
 
   sections: [
@@ -93,7 +93,7 @@ export default {
     { id: 'absent', fond: 'papier', 
       h2: 'Vous ne voyez pas votre secteur ?',
       texte: `Alors partez de la tâche. [Les ${L(usages)} cas d'usage](/cas-usages) se choisissent par service ou par problème, quel que soit votre métier.`,
-      agence: { h3: "Votre client demande de l'IA, et vous êtes son agence", p: "Nous construisons aussi sous votre marque. Inbound Value, cliente et partenaire, est elle-même une agence : le serveur relié à une IA que nous lui avons construit tourne dans son propre espace. [Parlons de votre client](/contact)." },
+      agence: { h3: "Votre client demande de l'IA, et vous êtes son agence", p: "Nous construisons aussi [sous votre marque](/secteurs/agence). Inbound Value, cliente et partenaire, est elle-même une agence : le serveur relié à une IA que nous lui avons construit tourne dans son propre espace. [Parlons de votre client](/contact)." },
       ressource: { h3: 'Aucune tâche ne vous vient ?', p: "Répondez aux dix questions du [diagnostic de maturité IA](/ressources/diagnostics/maturite-ia). Vous saurez quel point traiter d'abord, sans laisser d'e-mail." } },
 
     { id: 'cloture', fond: 'rue, matin', 

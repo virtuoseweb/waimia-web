@@ -1,5 +1,5 @@
 export default {
-  page: { modele: 'modeles-ia', route: '/modeles-ia', requete: 'modèles ia', title: "Modèles d'IA en entreprise : texte, image, vidéo, voix" },
+  page: { modele: 'modeles-ia', route: '/modeles-ia', requete: 'modèles ia', title: "Modèles d'IA en entreprise : texte, image, vidéo, voix", description: "Modèles d'IA en entreprise, usage par usage : lequel choisir pour un texte, une image, une vidéo ou une voix, à quel prix, et ce qu'il faut vérifier avant." },
 
 
   sections: [
