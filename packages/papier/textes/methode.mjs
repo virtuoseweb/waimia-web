@@ -3,7 +3,7 @@ export default {
 
   sections: [
     { id: 'heros', fond: 'nuit (sombre)', 
-      fil: [['Accueil', '/'], ['Le studio', '/agence'], ['Méthode']],
+      fil: [['Accueil', '/'], ['L’agence', '/agence'], ['Méthode']],
       h1: 'Mission IA en 4 étapes : audit, pilote, mesure, transfert.',
       gloses: ['gratuit, 45 minutes', 'votre premier système, dès 2 000 € HT', 'avant, puis après la mise en service', 'votre équipe reprend la main'],
       reponse: "Le pilote, c'est votre premier système : un outil d'intelligence artificielle (IA) en service sur une de vos tâches. Vous nous la passez au départ, vous la reprenez à la fin, avec quelqu'un chez vous qui sait régler l'outil. Waimia travaille pour les TPE et les PME, et Simon Beros mène le tout.",

@@ -108,11 +108,11 @@ export default {
       id: 'plateforme',
       titre: "Si vous refaites, choisissez selon qui fera vivre le site",
       cartes: [
-        { point: "WordPress", comment: "Votre équipe le connaît déjà, ou vous avez besoin d'extensions précises.", alerte: "Extensions et mises à jour sont à surveiller.", source: false },
-        { point: "Webflow", comment: "Un site de quelques dizaines de pages, au design soigné, avec peu d'outils à relier.", alerte: "L'export ne reprend pas les contenus. Demandez qui détient le compte.", source: false },
+        { point: "Un site codé, avec un assistant IA", comment: "Rapide, sans extension. Vous demandez un changement par écrit, l'assistant le prépare, vous validez. C'est notre choix.", alerte: "Demandez à pouvoir reprendre le code et le confier à quelqu'un d'autre.", source: false },
+        { point: "WordPress", comment: "Vous en avez déjà un que l'équipe connaît, ou une extension précise vous est indispensable.", alerte: "Extensions et mises à jour sont à surveiller.", source: false },
+        { point: "Webflow", comment: "Votre site y est déjà, de quelques dizaines de pages, avec peu d'outils à relier.", alerte: "L'export ne reprend pas les contenus. Demandez qui détient le compte.", source: false },
         { point: "Shopify", comment: "La vente en ligne fait l'essentiel de votre activité.", alerte: "Applications et commissions de paiement s'ajoutent à la facture.", source: false },
         { point: "Lovable", comment: "Vous voulez vite une maquette qui fonctionne, pour tester une idée.", alerte: "Le code se relit avant toute mise en ligne.", source: false },
-        { point: "Un site codé", comment: "La vitesse et les liens avec vos outils passent avant tout.", alerte: "Prévoyez l'outil qui permettra à votre équipe de modifier les pages.", source: false },
       ],
     },
     {

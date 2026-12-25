@@ -1,3 +1,5 @@
+import { duSite, euros } from '../donnees/code.mjs';
+const { WEB_PRICING_EUR: { extra: OPTIONS } } = await duSite();
 export default {
   page: { modele: 'cas-client', route: '/cas-clients/amploi', requete: 'amploi', title: 'Amploi : site Astro livré en 6 semaines, PageSpeed 100/100' },
 
@@ -17,7 +19,7 @@ export default {
 
     { id: 'realise', fond: 'sombre', 
       h2: "En six semaines : un site, un chemin pour les demandes, un agent qui publie",
-      reponse: "Waimia, agence IA à Bordeaux, a construit le site d'Amploi, entreprise adaptée de Beauvais et de Cergy. Chaque demande s'inscrit seule dans HubSpot, son CRM : le logiciel où l'équipe suit ses clients. Un agent Claude, l'IA d'Anthropic, écrit et met en ligne les textes que l'équipe lui confie.",
+      reponse: "[Waimia, agence IA](/) à Bordeaux, a construit le site d'Amploi, entreprise adaptée de Beauvais et de Cergy. Chaque demande s'inscrit seule dans HubSpot, son CRM : le logiciel où l'équipe suit ses clients. Un agent Claude, l'IA d'Anthropic, écrit et met en ligne les textes que l'équipe lui confie.",
       attentes: { tetes: ["Ce qu'Amploi attendait", "Ce qu'elle a reçu"], lignes: [
         ['Un site à la hauteur de ses clients', "Des pages que l'équipe compose à la souris"],
         ['Des demandes ni recopiées, ni perdues', 'Un formulaire relié à HubSpot'],
@@ -64,7 +66,7 @@ export default {
 
     { id: 'decision', fond: 'papier', 
       h2: 'Site codé ou WordPress : demandez-vous qui va publier',
-      intro: ["Nous construisons les deux. Chez Amploi, un agent écrit et met en ligne : les pages sont donc des fichiers, qu'il ouvre et corrige. [WordPress](/services/wordpress) est pensé pour quelqu'un assis devant son éditeur."],
+      intro: ["Un site neuf, nous l'écrivons en code ; un site WordPress qui vous convient se garde. Chez Amploi, un agent écrit et met en ligne : les pages sont donc des fichiers, qu'il ouvre et corrige. [WordPress](/services/wordpress) est pensé pour quelqu'un assis devant son éditeur."],
       table: { legende: 'Site codé ou WordPress, selon qui publie', tetes: ['Ce qui les sépare', 'Un site codé, comme Amploi', 'Un site WordPress'], lignes: [
         ['Qui publie', "Un agent Claude, ou l'équipe à la souris", 'Votre équipe, si elle le connaît déjà'],
         ['Son point fort', "Des pages préparées à l'avance, qui s'ouvrent vite", 'Des extensions éprouvées : réservation, annuaire, adhésion'],
@@ -80,9 +82,9 @@ export default {
         ['Le lien vers votre CRM', "Chaque demande s'y inscrit seule", '500 €'],
         ["L'agent qui publie", 'Mise en service et formation comprises', 'Dès 2 000 €, sur devis'],
         ["L'entretien du site, facultatif", "30 € d'hébergement compris", "Dès 79 € par mois, 99 € avec l'agent"],
-      ], note: "Le budget d'Amploi n'est pas publié. Textes, photos et nom de domaine restent à votre charge. Pour une boutique : [tous nos tarifs](/tarifs)." },
+      ], note: `Le budget d'Amploi n'est pas publié. Le nom de domaine reste à votre charge, comme les textes et les images, sauf à nous les confier : ${euros(OPTIONS.contenu)} HT par page. Pour une boutique : [tous nos tarifs](/tarifs).` },
       pour: { h3: 'Prenez un site codé quand', l: ['Vous voulez publier en parlant à un agent.', 'Vos clients vous cherchent sur leur téléphone.'] },
-      contre: { h3: 'Évitez le site codé quand', l: ["Votre équipe connaît déjà WordPress et publie souvent."] },
+      contre: { h3: 'Évitez le site codé quand', l: ["Votre équipe tient bien son WordPress et publie souvent : gardez-le."] },
       suite: "Le délai est écrit sur votre bon de commande ou votre devis. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre ; l'entretien s'arrête quand vous voulez." },
 
     { id: 'questions', fond: 'papier', 

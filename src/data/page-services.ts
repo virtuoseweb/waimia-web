@@ -12,10 +12,11 @@
  * Une page déclare autant d'offres qu'elle a de prix d'entrée ; une offre sans nom prend celui de la prestation.
  *
  * Une page absente d'ici donne son titre et son champ `seo.serviceType`, sans prix : c'est le cas des formations, dont les
- * prix sont dans le bloc `Course`. Un service, un métier ou une campagne sans ligne est refusé par
+ * prix sont dans le bloc `Course`. Un service, un métier, une campagne ou une prestation de Bordeaux sans ligne est refusé par
  * scripts/tests/service-offer.test.mjs, qui relit aussi chaque ligne sur sa page. Au build : scripts/check-jsonld.mjs.
  */
 import {
+  CLAUDE_TEAM_SETUP,
   PILOT_FLOOR_EUR,
   SALES_SYSTEM_FLOOR_EUR,
   SCOPING_SPRINT_EUR,
@@ -41,7 +42,7 @@ const des = (price: number, name?: string): PageOffer => ({ name, pricing: { kin
 const fixe = (price: number, name?: string): PageOffer => ({ name, pricing: { kind: 'fixed', price } });
 const parMois = (price: number, name?: string): PageOffer => ({ name, pricing: { kind: 'monthly', price } });
 
-const { site, app, extra, waas, maintenance, pack, ads } = WEB_PRICING_EUR;
+const { site, app, extra, waas, maintenance, pack, ads, seo } = WEB_PRICING_EUR;
 
 /** « Dès 2 000 € HT, sur devis » : un premier système en service. */
 const SUR_DEVIS = [des(PILOT_FLOOR_EUR)];
@@ -50,6 +51,7 @@ const CADRAGE = fixe(SCOPING_SPRINT_EUR, 'Cadrage de dix heures, facultatif');
 const VITRINE = fixe(site.vitrine, 'Site vitrine, cinq pages');
 const BOUTIQUE = fixe(site.boutique, 'Boutique en ligne');
 const COMPLET = fixe(site.complet, 'Site complet');
+const SEO_LEGER = parMois(seo.leger, 'SEO et GEO Léger, articles et suivi');
 const VISIBILITE = parMois(pack.visibilite, 'Pack Visibilité, référencement');
 const ACQUISITION = parMois(pack.acquisition, 'Pack Acquisition, référencement et publicité');
 const TOUT_EN_UN = parMois(pack.toutenun, 'Pack Tout-en-un');
@@ -130,9 +132,9 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
     offers: SUR_DEVIS,
   },
   '/services/licences-claude-team-enterprise': {
-    name: 'Configuration de Claude Team et Enterprise pour PME',
-    serviceType: 'Réglage des licences Claude Team et Enterprise pour PME : organisation, rôles et plafonds de dépense',
-    offers: [CADRAGE],
+    name: 'Installation de Claude Team et Enterprise pour PME',
+    serviceType: "Installation de Claude Team pour PME : sièges, sécurité, règles d'usage, skills et prise en main ; Claude Enterprise sur devis",
+    offers: [fixe(CLAUDE_TEAM_SETUP.price, "Installation de Claude Team, jusqu'à dix personnes")],
   },
   '/services/integration-chatgpt-openai': {
     name: "Intégration de ChatGPT et d'OpenAI pour PME",
@@ -146,6 +148,11 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   },
 
   // ─── Services : logiciels et données ───
+  '/services/agence-no-code': {
+    name: 'Outils no-code pour TPE et PME',
+    serviceType: "Outils sans code pour TPE et PME : automatisation, base partagée, tableau de bord et petite application, avec Claude, Make, n8n, Airtable ou Notion",
+    offers: SUR_DEVIS,
+  },
   '/services/applications-internes': {
     name: 'Logiciel et application métier sur mesure pour PME',
     serviceType: 'Développement de logiciel métier sur mesure pour PME : back-office, outil interne et espace client',
@@ -197,27 +204,38 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   // ─── Services : sites internet ───
   '/services/site-web-ia': {
     name: 'Création et refonte de site internet pour PME',
-    serviceType: 'Création et refonte de sites internet pour PME, à prix fixe : Webflow, Framer, WordPress, WooCommerce, Shopify, site sur mesure',
+    serviceType: "Création, refonte et migration de sites internet pour PME, à prix fixe : site Astro, boutique Shopify, reprise d'un site WordPress, Wix ou Webflow",
     offers: [VITRINE, BOUTIQUE, COMPLET],
   },
   '/services/wordpress': {
-    name: 'Création et refonte de site WordPress pour PME',
-    serviceType: 'Création, refonte et maintenance de sites WordPress et de boutiques WooCommerce pour PME',
-    offers: [VITRINE, fixe(site.boutique, 'Boutique WooCommerce'), COMPLET],
+    name: 'Agent IA, réparation ou migration de site WordPress pour PME',
+    serviceType: 'Freelance WordPress pour PME : agent IA branché sur le site, réparation, entretien et migration',
+    offers: [
+      des(PILOT_FLOOR_EUR, 'Agent branché sur un site WordPress'),
+      fixe(site.vitrine, "Migration d'un site WordPress, cinq pages"),
+      fixe(site.boutique, "Migration d'une boutique WooCommerce vers Shopify"),
+      fixe(site.complet, "Migration d'un site WordPress, site complet"),
+      parMois(maintenance.essentielle, 'Entretien du site WordPress'),
+    ],
   },
   '/services/webflow': {
-    name: 'Création et refonte de site Webflow pour PME',
-    serviceType: "Création et refonte de sites Webflow pour PME, que l'équipe modifie sans code",
-    offers: [VITRINE, COMPLET],
+    name: 'Agent IA ou migration pour un site Webflow, Framer ou Wix',
+    serviceType: 'Pour PME : agent IA branché sur un site Webflow, Framer ou Wix, et migration de ces sites',
+    offers: [
+      des(PILOT_FLOOR_EUR, 'Agent branché sur un site Webflow, Framer ou Wix'),
+      fixe(site.vitrine, 'Migration, cinq pages'),
+      fixe(site.boutique, "Migration d'une boutique vers Shopify"),
+      fixe(site.complet, 'Migration, site complet'),
+    ],
   },
   '/services/shopify': {
     name: 'Création et refonte de boutique Shopify pour PME',
     serviceType: 'Boutiques Shopify pour PME : création, refonte et migration depuis WooCommerce ou PrestaShop',
-    offers: [BOUTIQUE, parMois(waas.boutique, 'Boutique par abonnement')],
+    offers: [BOUTIQUE, parMois(waas.boutique, 'Boutique par abonnement'), des(PILOT_FLOOR_EUR, 'Agent branché sur une boutique Shopify')],
   },
   '/services/sur-mesure-headless': {
     name: 'Développement de site web sur mesure pour PME',
-    serviceType: 'Développement web sur mesure pour PME : site codé en Astro, CMS headless et code remis',
+    serviceType: 'Développement web sur mesure pour PME : site Astro, contenus dans Git et assistant IA pour les modifier',
     offers: [VITRINE, COMPLET, fixe(app.mvp, 'MVP ou SaaS')],
   },
   '/services/site-internet-artisan': {
@@ -234,6 +252,11 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
     name: 'Création de site internet pour expert-comptable',
     serviceType: "Création de site internet et référencement pour cabinets d'expertise comptable",
     offers: [fixe(site.vitrine)],
+  },
+  '/services/site-internet-restaurant': {
+    name: 'Création de site internet pour restaurant',
+    serviceType: 'Création et refonte de site internet pour restaurants : carte, horaires, demande de table et langues',
+    offers: [VITRINE, parMois(waas.vitrine, 'Site vitrine par abonnement')],
   },
   '/services/landing-pages-tunnels': {
     name: 'Création de landing page pour PME',
@@ -259,7 +282,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   '/services/seo-geo-contenu': {
     name: 'Référencement naturel (SEO) pour PME',
     serviceType: "Référencement naturel pour PME : audit technique, contenus et SEO local, suivis jusqu'à la demande",
-    offers: [VISIBILITE, ACQUISITION, TOUT_EN_UN],
+    offers: [SEO_LEGER, VISIBILITE, ACQUISITION, TOUT_EN_UN],
   },
   '/services/audit-seo-technique': {
     name: 'Audit SEO technique pour PME',
@@ -269,12 +292,12 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   '/services/redaction-seo-contenu': {
     name: 'Rédaction SEO pour PME',
     serviceType: 'Rédaction SEO pour PME : intention de recherche, brief, relecture signée et mise à jour',
-    offers: [VISIBILITE, ACQUISITION, TOUT_EN_UN],
+    offers: [SEO_LEGER, VISIBILITE, ACQUISITION, TOUT_EN_UN],
   },
   '/services/referencement-ia': {
     name: 'Référencement IA (GEO) pour PME',
     serviceType: 'Référencement IA pour PME : pages citables par ChatGPT, Perplexity et Gemini, citations relevées avant et après',
-    offers: [VISIBILITE, ACQUISITION],
+    offers: [SEO_LEGER, VISIBILITE, ACQUISITION],
   },
   '/services/seo-local': {
     name: 'SEO local pour PME et artisans',
@@ -283,8 +306,24 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   },
   '/services/publicite-en-ligne': {
     name: 'Gestion de campagnes Google Ads et Meta Ads pour PME',
-    serviceType: "Publicité en ligne pour PME : Google Ads, Meta, TikTok et Pinterest, pages d'arrivée comprises",
-    offers: [parMois(ads.essentiel, 'Gestion Essentiel, deux canaux'), parMois(ads.croissance, 'Gestion Croissance, quatre canaux')],
+    serviceType: 'Publicité en ligne pour PME : Google Ads, Google Local Services, Meta, TikTok, Pinterest et ChatGPT',
+    offers: [
+      parMois(ads.leger, 'Gestion Léger, un canal et un petit budget'),
+      parMois(ads.essentiel, 'Gestion Essentiel, deux canaux'),
+      parMois(ads.croissance, 'Gestion Croissance, quatre canaux'),
+    ],
+  },
+
+  // ─── Bordeaux, sur place : rendu par l'établissement, pour sa métropole (src/lib/papier-montre.ts → serviceLocal) ───
+  '/implantations/bordeaux/agence-web': {
+    name: 'Création et refonte de site internet pour TPE et PME à Bordeaux',
+    serviceType: 'Sites vitrines, boutiques en ligne et sites complets pour TPE et PME, à prix fixe, rendez-vous sur place compris',
+    offers: [VITRINE, BOUTIQUE, COMPLET],
+  },
+  '/implantations/bordeaux/consultant-seo': {
+    name: 'Référencement naturel (SEO) pour TPE et PME à Bordeaux',
+    serviceType: 'Référencement local et naturel pour TPE et PME : articles, pages, fiche Google et suivi des positions',
+    offers: [SEO_LEGER, VISIBILITE, fixe(extra.seo, "Étude et jusqu'à dix pages, avec un site fait ou suivi par nous")],
   },
 
   // ─── Métiers ───

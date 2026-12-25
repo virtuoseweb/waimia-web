@@ -1,134 +1,103 @@
 {
-  "$comment": "Lu par l'annexe B de 32-strategie.md. en_attente_de_page : requêtes des quatre pages que Simon n'a pas encore décidées (32-, 1.4) ; le jour où une page est créée, ses requêtes passent dans docs/seo/keywords.json et quittent ce fichier. a_deplacer_a_la_creation : requêtes déjà suivies, portées en attendant par une page servie (from), et qui passeront à la page créée (target). sans_page : requêtes mesurées qu'aucune page ne vise, avec la raison. volume et difficulty : définis dans docs/seo/keywords.json ; null = non mesuré. Les listes a_reporter_au_lot_L1 et requetes_principales sont vides depuis le 25/12/2026 : tout est dans keywords.json.",
-  "en_attente_de_page": [
-    {
-      "query": "création site internet bordeaux",
-      "volume": 500,
-      "difficulty": 27,
-      "target": "/implantations/bordeaux/agence-web",
-      "cluster": "villes",
-      "priority": 2,
-      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 47"
-    },
-    {
-      "query": "création site internet restaurant",
-      "volume": 250,
-      "difficulty": 19,
-      "target": "/services/site-internet-restaurant",
-      "cluster": "web",
-      "priority": 1,
-      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"
-    },
-    {
-      "query": "création site internet hotel",
-      "volume": 210,
-      "difficulty": 19,
-      "target": "/services/site-internet-restaurant",
-      "cluster": "web",
-      "priority": 2,
-      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
-    },
-    {
-      "query": "agence no code",
-      "volume": 1600,
-      "difficulty": 21,
-      "target": "/services/agence-no-code",
-      "cluster": "application-metier",
-      "priority": 1,
-      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
-    },
-    {
-      "query": "agence nocode",
-      "volume": 720,
-      "difficulty": 25,
-      "target": "/services/agence-no-code",
-      "cluster": "application-metier",
-      "priority": 2,
-      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
-    },
-    {
-      "query": "freelance no code",
-      "volume": 140,
-      "difficulty": 12,
-      "target": "/services/agence-no-code",
-      "cluster": "application-metier",
-      "priority": 2,
-      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
-    }
-  ],
-  "a_deplacer_a_la_creation": [
-    {
-      "query": "agence web bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/agence-web"
-    },
-    {
-      "query": "agence ads bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/agence-web"
-    },
-    {
-      "query": "agence sea bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/agence-web"
-    },
-    {
-      "query": "agence digital bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/agence-web"
-    },
-    {
-      "query": "agence seo bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/consultant-seo"
-    },
-    {
-      "query": "agence référencement bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/consultant-seo"
-    },
-    {
-      "query": "consultant seo bordeaux",
-      "from": "/implantations/bordeaux",
-      "target": "/implantations/bordeaux/consultant-seo"
-    }
-  ],
+  "$comment": "Lu par l'annexe B de 32-strategie.md. en_attente_de_page : requêtes d'une page décidée qui n'est pas encore servie (32-, 1.4) ; le jour où elle l'est, ses requêtes passent dans docs/seo/keywords.json et quittent ce fichier. a_deplacer_a_la_creation : requêtes déjà suivies, portées en attendant par une page servie (from), et qui passeront à la page créée (target). sans_page : requêtes mesurées qu'aucune page ne vise, avec la raison ; celles d'un article neuf (32-, 8.2) nomment sa semaine. volume et difficulty : définis dans docs/seo/keywords.json ; la difficulté est celle d'Ahrefs quand la raison le dit ; null = non mesuré.",
+  "en_attente_de_page": [],
+  "a_deplacer_a_la_creation": [],
   "sans_page": [
     {
-      "query": "logiciel gestion pme",
-      "volume": 2100,
-      "difficulty": null,
-      "raison": "attend le relevé du 15/04/2027 (comparatif, si la page « logiciel sur mesure » monte)"
+      "query": "quel cms",
+      "volume": 320,
+      "difficulty": 10,
+      "raison": "article neuf de 2026-W53"
     },
     {
-      "query": "logiciel gestion entreprise",
-      "volume": 900,
-      "difficulty": null,
-      "raison": "attend le relevé du 15/04/2027 (même comparatif)"
+      "query": "meilleur cms",
+      "volume": 390,
+      "difficulty": 22,
+      "raison": "même article, 2026-W53"
+    },
+    {
+      "query": "logiciel gestion commerciale",
+      "volume": 450,
+      "difficulty": 12,
+      "raison": "article neuf de 2027-W01 ; difficulté Ahrefs"
     },
     {
       "query": "logiciel de gestion commercial",
       "volume": 800,
-      "difficulty": null,
-      "raison": "attend le relevé du 15/04/2027 (même comparatif)"
+      "difficulty": 2,
+      "raison": "même article, 2027-W01 ; difficulté Ahrefs"
     },
     {
-      "query": "meilleure agence seo",
-      "volume": 1600,
+      "query": "logiciel gestion entreprise",
+      "volume": 900,
+      "difficulty": 10,
+      "raison": "même article, 2027-W01 ; difficulté Ahrefs"
+    },
+    {
+      "query": "logiciel gestion pme",
+      "volume": 2100,
       "difficulty": 35,
-      "raison": "attend le relevé du 15/04/2027 (guide de choix, premières places tenues par des sites d'autorité 42 à 72)"
+      "raison": "même article, 2027-W01 ; difficulté Ahrefs"
     },
     {
-      "query": "meilleur consultant seo",
-      "volume": 400,
-      "difficulty": 20,
-      "raison": "attend le relevé du 15/04/2027 (même guide)"
+      "query": "pennylane avis",
+      "volume": 1100,
+      "difficulty": 2,
+      "raison": "article neuf de 2027-W02 ; difficulté Ahrefs"
+    },
+    {
+      "query": "pennylane tarif",
+      "volume": 2200,
+      "difficulty": 2,
+      "raison": "même article, 2027-W02 ; difficulté Ahrefs"
     },
     {
       "query": "comment choisir son agence seo",
       "volume": 170,
       "difficulty": 9,
-      "raison": "attend le relevé du 15/04/2027 (même guide)"
+      "raison": "article neuf de 2027-W03"
+    },
+    {
+      "query": "meilleur consultant seo",
+      "volume": 400,
+      "difficulty": 20,
+      "raison": "même article, 2027-W03"
+    },
+    {
+      "query": "meilleure agence seo",
+      "volume": 1600,
+      "difficulty": 35,
+      "raison": "même article, 2027-W03 ; premières places tenues par des sites d'autorité 42 à 72"
+    },
+    {
+      "query": "comment répondre à un avis google",
+      "volume": 320,
+      "difficulty": 20,
+      "raison": "article neuf de 2027-W04"
+    },
+    {
+      "query": "logiciel de ticketing",
+      "volume": 500,
+      "difficulty": 1,
+      "raison": "article neuf de 2027-W05 ; difficulté Ahrefs"
+    },
+    {
+      "query": "outil de ticketing",
+      "volume": 400,
+      "difficulty": 1,
+      "raison": "même article, 2027-W05 ; difficulté Ahrefs"
+    },
+    {
+      "query": "comment trouver une adresse mail",
+      "volume": 590,
+      "difficulty": 20,
+      "raison": "article neuf suivant, sans date"
+    },
+    {
+      "query": "comment choisir son agence web",
+      "volume": 194,
+      "difficulty": null,
+      "raison": "article neuf suivant, sans date"
     },
     {
       "query": "création site internet thérapeute",

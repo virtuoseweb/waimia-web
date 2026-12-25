@@ -60,7 +60,7 @@ export default {
         { nom: 'Createca', p: "Cinq skills tiennent le site à jour. L'équipe écrit ce qu'elle veut en français, Claude prépare, elle confirme.", lien: ['Createca et ses cinq skills', '/cas-clients/createca'] },
         { nom: 'Amploi', p: "Un agent Claude suit les consignes de l'équipe, écrit la page et la publie. Une heure d'échange, au lieu de douze heures de publication (notre estimation, décembre 2026).", lien: ['Amploi et ses skills de contenu', '/cas-clients/amploi'] },
       ],
-      precision: "Voilà des skills en service, comme ceux que vous écrirez au niveau 2. Une équipe formée par nous ? Celle de [Balzeo](/cas-clients/balzeo), qui tient seule sa boutique en ligne. Sur Claude, aucun avis de stagiaire n'est encore publié : jugez Simon pendant l'audit gratuit, sur une de vos tâches." },
+      precision: "Voilà des skills en service, comme ceux que vous écrirez au niveau 2. Une équipe formée par nous ? Celle de [Balzeo](/cas-clients/balzeo), qui tient seule sa boutique en ligne. Simon a aussi animé deux sessions de groupe, de vingt personnes chacune, et il forme en tête-à-tête ou à deux quand il livre un projet. Sur Claude, aucun avis de stagiaire n'est encore publié : jugez Simon pendant l'audit gratuit, sur une de vos tâches." },
 
     { id: 'academy', fond: 'clair', 
       h2: "Les cours gratuits d'Anthropic ne parlent pas de vos dossiers",

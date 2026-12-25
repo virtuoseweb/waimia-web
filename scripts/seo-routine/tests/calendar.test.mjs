@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { CALENDAR_FILE, FIELDS, validateCalendar, weeksAhead } from '../check-calendar.mjs';
+import { CALENDAR_FILE, FIELDS, RULE_SINCE, validateCalendar, weeksAhead } from '../check-calendar.mjs';
 import { addWeeks, isoWeek, isoWeekMonday } from '../lib/util.mjs';
 import { targetExists } from '../lib/targets.mjs';
 
@@ -126,13 +126,28 @@ test('calendrier : moins de deux semaines d\'avance avertit sans faire échouer'
   assert.equal(weeksAhead(revisionsOnly, '2026-W41'), 6);
 });
 
-test('calendrier : entrée planifiée en retard avertit, une semaine chargée non (plus de plafond depuis le 11/11/2026)', () => {
+test('calendrier : entrée planifiée en retard avertit', () => {
   const late = run([...sixWeeks(), entry({ id: 'retard', urlCible: '/blog/retard', semainePrevue: '2026-W40' })]);
   assert.deepEqual(late.errors, []);
   assert.ok(late.warnings.some((m) => m.includes('semaine passée')));
-  const extra = Array.from({ length: 7 }, (_, i) => entry({ id: `c${i}`, urlCible: `/blog/c${i}` }));
-  const crowded = run([...sixWeeks(), ...extra]);
-  assert.ok(!crowded.warnings.some((m) => m.includes('plafond')));
+});
+
+test('calendrier : un article neuf par semaine, ni zéro ni deux (décision du 25/12/2026)', () => {
+  const second = entry({ id: 'second', urlCible: '/blog/second', semainePrevue: '2026-W43' });
+  const crowded = run([...sixWeeks(), ...stock(), second]);
+  assert.deepEqual(crowded.errors, []);
+  assert.deepEqual(crowded.warnings, ['2026-W43 : 2 articles neufs, 1 par semaine']);
+  // Une page complétée ne tient pas lieu d'article neuf, et n'en prend pas la place.
+  const revision = { ...second, type: 'révision' };
+  const existing = { targetExists: (p) => p === '/blog/second' };
+  assert.deepEqual(run([...sixWeeks(), ...stock(), revision], existing).warnings, []);
+  const missing = run([...sixWeeks().filter((e) => e.semainePrevue !== '2026-W43'), ...stock(), revision], existing);
+  assert.deepEqual(missing.warnings, ['2026-W43 : aucun article neuf planifié, 1 par semaine']);
+  // Publié compte à partir de la semaine de la règle, pas avant.
+  const twice = (w) => [1, 2].map((i) => entry({ id: `p${i}`, urlCible: `/blog/p${i}`, statut: 'publié', pr: i, semainePrevue: w }));
+  const at = (w) => run([...sixWeeks(), ...stock(), ...twice(w)], { targetExists: (p) => /^\/blog\/p\d$/.test(p) }).warnings;
+  assert.deepEqual(at('2026-W40'), []);
+  assert.deepEqual(at(RULE_SINCE), [`${RULE_SINCE} : 2 articles neufs, 1 par semaine`]);
 });
 
 test('calendrier : le fichier du repo est valide et ne vise que des pages réelles pour ses révisions', async () => {

@@ -1,11 +1,11 @@
 export default {
-  page: { modele: 'manifeste', route: '/manifesto', requete: '', title: "Manifeste Waimia · L'IA en production, pas en démonstration", description: "Le manifeste du studio Waimia\u00a0: automatisations et agents IA mis en production, mesurés, puis remis au client avec le code. Ce qu'on fait, ce qu'on refuse." },
+  page: { modele: 'manifeste', route: '/manifesto', requete: '', title: "Manifeste Waimia · L'IA en production, pas en démonstration", description: "Le manifeste de l'agence Waimia\u00a0: automatisations et agents IA mis en production, mesurés, puis remis au client avec le code. Ce qu'on fait, ce qu'on refuse." },
 
   sections: [
     { id: 'heros', fond: 'rue, jour (clair)', 
-      fil: [['Accueil', '/'], ['Le studio', '/agence'], ['Manifeste']],
+      fil: [['Accueil', '/'], ['L’agence', '/agence'], ['Manifeste']],
       h1: "Manifeste Waimia : l'IA en production, pas en démonstration.",
-      reponse: "Le manifeste de Waimia tient en une phrase : une intelligence artificielle utile tourne en production, sur votre travail de tous les jours. Le studio refuse trois choses : le prototype qui reste une démonstration, l'agent qui agit sans trace ni validation, la dépendance au prestataire. Le métier reste chez vous, et vous pouvez reprendre le code.",
+      reponse: "Le manifeste de Waimia tient en une phrase : une intelligence artificielle utile tourne en production, sur votre travail de tous les jours. L'agence refuse trois choses : le prototype qui reste une démonstration, l'agent qui agit sans trace ni validation, la dépendance au prestataire. Le métier reste chez vous, et vous pouvez reprendre le code.",
       suite: 'Un refus gratuit ne vaut rien. Voici sept phrases barrées, et ce que chacune nous coûte.',
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ['Voir la méthode', '/agence/methode']],
       mention: '45 minutes en visio avec Simon. Vous saurez, par écrit, laquelle de vos idées mérite un vrai essai.' },

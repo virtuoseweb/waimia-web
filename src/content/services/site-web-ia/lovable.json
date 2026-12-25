@@ -94,11 +94,11 @@
     },
     {
       "q": "Lovable ou Webflow, WordPress, Shopify : lequel choisir ?",
-      "a": "Lovable pour une application : comptes, données, logique métier. Webflow ou WordPress pour un site de contenu que l'équipe marketing fait vivre ; Shopify pour une boutique. Si vous hésitez, l'audit gratuit tranche selon ce que le projet doit faire et qui le fera évoluer."
+      "a": "Lovable pour une application : comptes, données, logique métier. Pour un site de contenu, un site écrit avec Astro, que l'équipe modifie en parlant à une IA ; pour une boutique, Shopify. Si vous hésitez, l'audit gratuit tranche selon ce que le projet doit faire et qui le fera évoluer."
     },
     {
       "q": "Combien ça coûte ?",
-      "a": "Un site Lovable coûte {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle offre convient. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement."
+      "a": "Refaire avec Astro un site né sur Lovable coûte {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle offre convient. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement."
     }
   ],
   "faq_en": [
@@ -185,7 +185,7 @@
       "metrics": [
         {
           "value": "Dès {{prix.web.site.vitrine}} € HT",
-          "label_fr": "un site Lovable de cinq pages ; un SaaS vendu à vos clients : MVP à {{prix.web.app.mvp}} € HT",
+          "label_fr": "votre site né sur Lovable, refait avec Astro, en cinq pages ; un SaaS vendu à vos clients : MVP à {{prix.web.app.mvp}} € HT",
           "label_en": "a five-page Lovable site; a SaaS sold to your customers: MVP at €{{prix.web.app.mvp.en}} excl. VAT",
           "emphasis": true
         },
@@ -304,7 +304,7 @@
         "Vous voulez choisir le framework ou la base de données : Lovable n'en laisse pas le choix.",
         "Il vous faut une application native sur les boutiques d'applications : Lovable propose une application web progressive ou un habillage Capacitor, pas de build natif.",
         "Plusieurs développeurs doivent travailler en parallèle : Lovable n'édite qu'une branche à la fois.",
-        "Vous voulez un site de contenu que l'équipe marketing édite seule : Webflow ou WordPress sont plus adaptés."
+        "Vous voulez un site de contenu que l'équipe modifie seule : un site écrit avec Astro, qu'elle modifie en parlant à une IA, convient mieux."
       ],
       "avoid_items_en": [
         "The app holds customer, employee or patient data and nobody will review the access rules.",
@@ -441,7 +441,7 @@
         {
           "label_fr": "Webflow",
           "label_en": "Webflow",
-          "meta_fr": "Site de contenu que l'équipe édite seule, design précis",
+          "meta_fr": "Un site qui existe déjà : le garder et lui parler, ou en partir",
           "meta_en": "Content site your team edits alone, precise design",
           "media_src": "/images/illustrations/ds/webflow-colleur-affiches-paper.webp",
           "media_alt_fr": "Illustration : un colleur d'affiches pose de grandes feuilles sur un panneau, bloc après bloc, depuis une échelle",
@@ -451,7 +451,7 @@
         {
           "label_fr": "WordPress",
           "label_en": "WordPress",
-          "meta_fr": "Écosystème d'extensions, équipes qui le connaissent, maintenance à prévoir",
+          "meta_fr": "Un site qui existe déjà : le garder et lui parler, le réparer, ou en partir",
           "meta_en": "Extension ecosystem, teams that know it, maintenance to plan for",
           "media_src": "/images/illustrations/ds/wordpress-coeur-et-extensions-paper.webp",
           "media_alt_fr": "Illustration : une rotonde centrale reliée à ses annexes, comme un WordPress et ses extensions",
@@ -522,7 +522,7 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un site ou une application Lovable",
       "h2_en": "How much a Lovable site or app costs",
-      "lede_fr": "Un site Lovable a le prix de nos autres sites : fixe, sans devis. Un logiciel vendu à vos propres clients (SaaS) relève du MVP, à prix fixe lui aussi. L'audit gratuit de 45 minutes en visio sert à choisir.",
+      "lede_fr": "Un site né sur Lovable se refait avec Astro, au prix de nos autres sites : fixe, sans devis. Un logiciel vendu à vos propres clients (SaaS) relève du MVP, à prix fixe lui aussi. L'audit gratuit de 45 minutes en visio sert à choisir.",
       "lede_en": "A Lovable site has the same price as our other sites: fixed, with no quote. Software sold to your own customers (SaaS) is an MVP, also at a fixed price. The free 45-minute audit by video call is enough to choose.",
       "tiers": [
         {
@@ -532,7 +532,7 @@
           "period_fr": "HT · une fois",
           "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Cinq pages sur Lovable, code repris et relu",
+            "Votre site né sur Lovable, refait avec Astro : cinq pages",
             "Code synchronisé sur GitHub et remis",
             "Formulaire de contact, RGPD et mesure d'audience",
             "Domaine, HTTPS et une session de prise en main"
@@ -652,13 +652,13 @@
         },
         {
           "q_fr": "Lovable ou Webflow, WordPress, Shopify : lequel choisir ?",
-          "a_fr": "Lovable pour une application : comptes, données, logique métier. Webflow ou WordPress pour un site de contenu que l'équipe marketing fait vivre ; Shopify pour une boutique. Si vous hésitez, l'audit gratuit tranche selon ce que le projet doit faire et qui le fera évoluer.",
+          "a_fr": "Lovable pour une application : comptes, données, logique métier. Pour un site de contenu, un site écrit avec Astro, que l'équipe modifie en parlant à une IA ; pour une boutique, Shopify. Si vous hésitez, l'audit gratuit tranche selon ce que le projet doit faire et qui le fera évoluer.",
           "q_en": "Lovable or Webflow, WordPress, Shopify: which one?",
           "a_en": "Lovable for an application: accounts, data, business logic. Webflow or WordPress for a content site your marketing team runs; Shopify for a shop. If you hesitate, the free audit settles it based on what the project must do and who will evolve it."
         },
         {
           "q_fr": "Combien ça coûte ?",
-          "a_fr": "Un site Lovable coûte {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle offre convient. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement.",
+          "a_fr": "Refaire avec Astro un site né sur Lovable coûte {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle offre convient. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement.",
           "q_en": "How much does it cost?",
           "a_en": "A Lovable site costs €{{prix.web.site.vitrine.en}} excl. VAT for five pages, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, €{{prix.web.extra.page.en}} for one more page. Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which plan fits. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
         }

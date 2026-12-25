@@ -9,7 +9,7 @@ export default {
 
   sections: [
     { id: 'heros', fond: 'nuit (sombre)', 
-      fil: [['Accueil', '/'], ['Le studio', '/agence'], ['Stack et technologies']],
+      fil: [['Accueil', '/'], ['L’agence', '/agence'], ['Stack et technologies']],
       h1: 'Stack IA pour PME : les outils, couche par couche.',
       reponse: "Une stack IA pour PME est l'ensemble des outils qui relient vos logiciels et y font travailler l'intelligence artificielle. Chez Waimia, n8n ou Make enchaînent les tâches ; Claude ou OpenAI font tourner les agents, qui lisent, trient et rédigent. Vos logiciels restent en place, et vous pouvez reprendre le code.",
       suite: "Notre règle : l'outil le plus simple qui fait le travail. Un premier système, avec une personne formée chez vous : dès 2 000 € HT, délai écrit au devis. La moitié à la commande, l'autre moitié à la livraison.",
@@ -73,8 +73,8 @@ export default {
         ['Mistral, [son assistant Vibe, ex-Le Chat](/ressources/guides/mistral-ai)', "Un client réclame un éditeur européen", "Personne chez vous ne coupera l'apprentissage"],
         ['PostgreSQL, une [base de données](/services/donnees-reporting)', 'Vos chiffres sont dispersés entre plusieurs logiciels', 'Un seul logiciel les contient et fait de bons rapports'],
         ['React, une [application sur mesure](/services/applications-internes)', 'Aucun logiciel du marché ne fait le travail', "Deux personnes s'en serviraient de temps en temps"],
-        ['Astro, un [site codé](/services/site-web-ia)', 'Le site doit parler à vos outils internes', 'Votre équipe veut en changer la structure seule'],
-        ['WordPress, Webflow ou Shopify', 'Votre équipe doit publier ou vendre sans développeur', "Il vous faut un espace client"],
+        ['Astro, un [site codé](/services/site-web-ia)', 'Vous partez de zéro : votre équipe le modifie en parlant à une IA', 'Votre équipe veut en changer la structure seule'],
+        ['WordPress, Webflow ou Shopify', 'Votre site est déjà dessus, ou vous ouvrez une boutique', 'Vous partez de zéro, sans rien à vendre en ligne'],
       ] },
       note: "Vous hésitez entre deux outils ? En 45 minutes de visio, nous regardons vos logiciels. Vous recevez notre avis par écrit.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT']] },
@@ -95,9 +95,9 @@ export default {
       questions: [
         { q: 'Combien par mois, tout compris ?', r: ["Exemple, un tri d'e-mails : Make à 11 $, le modèle à [moins de 10 dollars pour 300 messages](/services/agents-ia), notre forfait à 99 € HT. Soit moins de 120 € par mois, mise en service à part ([tarifs](/tarifs)). Le forfait n'est facultatif que si vous reprenez l'hébergement."] },
         { q: 'n8n ou Make ?', r: ["Comptez les étapes. Huit étapes, 1 000 départs par mois : 11 $ chez Make, 20 € chez n8n. Dix étapes, 10 000 départs : environ 100 000 crédits chez Make, quand l'offre à 11 $ en compte 10 000 ; ici, prenez n8n, à 50 €.", "Prix par mois, payés à l'année, relevés le 25 décembre 2026. Le calcul entier : [n8n ou Make, critère par critère](/ressources/comparatifs/n8n-vs-make)."] },
-        { q: 'Claude ou ChatGPT ?', r: ["Celui que vos équipes utilisent déjà. Sinon Claude, par habitude de studio : notre comparatif [Claude ou ChatGPT](/ressources/comparatifs/claude-vs-chatgpt-pme) ne les classe pas."] },
-        { q: 'Où passent nos données ?', r: ["Claude les stocke aux États-Unis, Mistral dans l'Union européenne par défaut, n8n en ligne à Francfort. Chez Make, vous choisissez l'Union européenne ou les États-Unis en créant le compte ; chez OpenAI, la région Europe en ouvrant le projet.", "Par défaut, vos textes n'entraînent ni Claude (offres pour entreprises et API), ni OpenAI (API et ChatGPT Business). Chez Mistral, c'est à vous de le refuser, sauf en offre Enterprise (pages des éditeurs, décembre 2026)."] },
-        { q: 'Et si nous nous quittons ?', r: ["Une automatisation n8n ou Make s'exporte en un fichier et se rouvre ailleurs, connexions à refaire (vérifié le 24 décembre 2026).", "Si le studio s'arrête, un partenaire prend le relais, sans délai promis. Rien ne vous oblige à l'attendre : vous reprenez le code et les accès quand vous le demandez."] }] },
+        { q: 'Claude ou ChatGPT ?', r: ["Celui que vos équipes utilisent déjà. Sinon Claude : Simon s'en sert tous les jours et le trouve meilleur. C'est un avis d'utilisateur ; notre comparatif [Claude ou ChatGPT](/ressources/comparatifs/claude-vs-chatgpt-pme) dit où ChatGPT gagne."] },
+        { q: 'Où passent nos données ?', r: ["Un compte Claude les stocke aux États-Unis ; chez Amazon Bedrock ou Google Cloud, Claude peut tourner en Europe. [Mistral](/services/integration-mistral-ai) les garde dans l'Union européenne par défaut, n8n en ligne à Francfort. Chez Make, vous choisissez l'Union européenne ou les États-Unis en créant le compte ; chez OpenAI, la région Europe en ouvrant le projet.", "Par défaut, vos textes n'entraînent ni Claude (offres pour entreprises et API), ni OpenAI (API et ChatGPT Business). Chez Mistral, c'est à vous de le refuser, sauf en offre Enterprise (pages des éditeurs, décembre 2026)."] },
+        { q: 'Et si nous nous quittons ?', r: ["Une automatisation n8n ou Make s'exporte en un fichier et se rouvre ailleurs, connexions à refaire (vérifié le 24 décembre 2026).", "Si l'agence s'arrête, un partenaire prend le relais, sans délai promis. Rien ne vous oblige à l'attendre : vous reprenez le code et les accès quand vous le demandez."] }] },
 
     { id: 'cloture', fond: 'nuit (sombre)', 
       h2: "Montrez-nous vos logiciels, nous vous dirons lequel brancher d'abord",

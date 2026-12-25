@@ -393,6 +393,8 @@ const implantations = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/implantations' }),
   schema: z.object({
     ...baseFields,
+    // Une ville, ou une prestation rendue dans celle du siège : « bordeaux/agence-web » est servie à /implantations/bordeaux/agence-web.
+    slug: z.string().regex(/^[a-z0-9-]+(?:\/[a-z0-9-]+)?$/, 'kebab-case lowercase, un niveau de plus au plus'),
     ...taxonomyFields,
     sections: sectionsArraySchema.optional(),
   }),

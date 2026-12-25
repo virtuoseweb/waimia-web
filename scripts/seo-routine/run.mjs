@@ -30,6 +30,7 @@ import { buildSummary } from './lib/summary.mjs';
 import { collectPerformance } from './gsc-performance.mjs';
 import { collectIndex } from './gsc-index.mjs';
 import { collectNews } from './gsc-news.mjs';
+import { collectGenerativeAi } from './gsc-generative-ai.mjs';
 import { submitSitemap } from './gsc-sitemap.mjs';
 import { runIndexNow } from './indexnow.mjs';
 import { runIndexingApi } from './indexing-api.mjs';
@@ -52,6 +53,9 @@ const STEPS = [
   { name: 'gsc-index', run: () => collectIndex({ today: now }) },
   // Discover, Google Actualités, onglet Actualités : vides tant que Google n'y montre pas le site.
   { name: 'gsc-news', run: () => collectNews({ today: now }) },
+  // Aperçus IA et Mode IA : une part de gsc-performance, sans position ni requête. Après les deux autres étapes
+  // Search Analytics : si elle épuisait le quota de charge, elle ne leur prendrait rien.
+  { name: 'gsc-generative-ai', run: () => collectGenerativeAi({ today: now }) },
   { name: 'gsc-sitemap', run: () => submitSitemap({ dryRun }) },
   { name: 'indexnow', run: () => runIndexNow({ dryRun, persist: !dryRun }) },
   // Après gsc-index : les URL relevées non indexées pendant ce run passent en premier.
@@ -104,6 +108,7 @@ const summary = buildSummary({
   perf: outputs['gsc-performance'],
   index: outputs['gsc-index'],
   news: outputs['gsc-news'],
+  generativeAi: outputs['gsc-generative-ai'],
   sitemap: outputs['gsc-sitemap'],
   indexnow: outputs.indexnow,
   indexingApi: outputs['indexing-api'],

@@ -87,7 +87,7 @@
     },
     {
       "q": "Peut-on étaler le paiement du site ?",
-      "a": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil."
+      "a": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, et le site reste à nous pendant ce temps. Ensuite, vous l'achetez {{prix.web.waas.rachat}} € HT, vous continuez, ou vous arrêtez et il s'éteint. Payé une fois, il est à vous dès la livraison : il ne coûte plus que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris) et son nom de domaine."
     },
     {
       "q": "Faut-il le même site pour un plombier, un électricien et un maçon ?",
@@ -103,7 +103,7 @@
     },
     {
       "q": "Et si je veux changer de prestataire ?",
-      "a": "Le nom de domaine et la fiche Google sont à votre nom : ils partent avec vous. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
+      "a": "Le nom de domaine et la fiche Google sont à votre nom : ils partent avec vous. Un site acheté aussi : vous reprenez le code, vous le modifiez, vous le confiez à quelqu'un d'autre. Un site par abonnement reste à nous tant que vous ne l'avez pas racheté."
     }
   ],
   "faq_en": [
@@ -150,7 +150,7 @@
       "kicker_en": "§ Website for tradespeople",
       "h1_fr": "Création de <i class=\"acc\">site internet</i> pour artisan : cinq pages, un prix fixe",
       "h1_en": "<i class=\"acc\">Website design</i> for tradespeople: five pages, one fixed price",
-      "lede_fr": "Vingt heures, le chauffe-eau fuit. Votre client tape « plombier » et sa commune sur son téléphone. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit les pages qui le décident à appeler, pour {{prix.web.site.vitrine}} € HT.",
+      "lede_fr": "Vingt heures, le chauffe-eau fuit. Votre client tape « plombier » et sa commune sur son téléphone. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit les pages qui le décident à appeler, pour {{prix.web.site.vitrine}} € HT. En dix semaines, Desangles Peinture, dans le Gers, est passé de la page 6 à la page 1 de Google sur de nombreuses recherches locales, avec un site plus complet.",
       "lede_en": "Eight in the evening, the water heater is leaking. Your customer types “plumber” and the name of their town into a phone. Our <a href=\"/services/site-web-ia\">web agency</a> builds the pages that make them call, for €{{prix.web.site.vitrine.en}} excl. VAT.",
       "badges": [
         {
@@ -177,9 +177,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
+        "label_fr": "Voir ce qu'a fait Desangles Peinture",
         "label_en": "How the audit works",
-        "href": "/audit-ia-pme#site-web-logiciel",
+        "href": "/cas-clients/desangles-peinture",
         "variant": "ghost"
       },
       "founder": {
@@ -219,7 +219,7 @@
         },
         {
           "value": "Page 1",
-          "label_fr": "de Google pour un peintre du Gers parti de la page 6, avec un site de plus de cinq pages (relevé en 2026)",
+          "label_fr": "de Google pour Desangles Peinture, parti de la page 6, avec un site de plus de cinq pages (relevé en 2026)",
           "label_en": "of Google for a painter in the Gers who started on page 6, with a website of more than five pages (measured in 2026)",
           "emphasis": false
         },
@@ -228,6 +228,35 @@
           "label_fr": "HT la page de plus, pour une commune ou un autre métier",
           "label_en": "excl. VAT per extra page, for another town or another trade",
           "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "case-split",
+      "kicker_fr": "§ Un peintre dans le Gers",
+      "kicker_en": "§ A painter in the Gers",
+      "title_fr": "« On me trouve enfin sur Google quand on cherche un peintre dans le coin. »",
+      "title_en": "“People finally find me on Google when they look for a painter nearby.”",
+      "body_fr": "Desangles Peinture, artisan peintre dans le Gers, a pris plus que cinq pages : une par ville, une par prestation, sa fiche Google reprise. « Le site me ramène des demandes, ce qu'il ne faisait pas avant. »",
+      "body_en": "Desangles Peinture took more than five pages: one per town, one per service, and the Google profile reworked. “The site brings me inquiries, which it never did before.”",
+      "cta_label_fr": "Lire le cas Desangles Peinture →",
+      "cta_label_en": "Read the Desangles Peinture case →",
+      "cta_href": "/cas-clients/desangles-peinture",
+      "results": [
+        {
+          "value": "6 → 1",
+          "label_fr": "page de Google sur de nombreuses recherches locales (relevé en 2026)",
+          "label_en": "Google page on many local searches (measured in 2026)"
+        },
+        {
+          "value": "10",
+          "label_fr": "semaines, de l'audit au suivi des positions, entièrement à distance",
+          "label_en": "weeks, from the audit to rank tracking, entirely remotely"
+        },
+        {
+          "value": "5,0",
+          "label_fr": "la note de sa fiche, sur 12 avis",
+          "label_en": "his profile's rating, from 12 reviews"
         }
       ]
     },
@@ -300,35 +329,6 @@
       ]
     },
     {
-      "type": "case-split",
-      "kicker_fr": "§ Un peintre dans le Gers",
-      "kicker_en": "§ A painter in the Gers",
-      "title_fr": "« On me trouve enfin sur Google quand on cherche un peintre dans le coin. »",
-      "title_en": "“People finally find me on Google when they look for a painter nearby.”",
-      "body_fr": "Desangles Peinture a pris plus que cinq pages : une par ville, une par prestation, sa fiche Google reprise. « Le site me ramène des demandes, ce qu'il ne faisait pas avant. »",
-      "body_en": "Desangles Peinture took more than five pages: one per town, one per service, and the Google profile reworked. “The site brings me inquiries, which it never did before.”",
-      "cta_label_fr": "Lire le cas Desangles Peinture →",
-      "cta_label_en": "Read the Desangles Peinture case →",
-      "cta_href": "/cas-clients/desangles-peinture",
-      "results": [
-        {
-          "value": "6 → 1",
-          "label_fr": "page de Google sur de nombreuses recherches locales (relevé en 2026)",
-          "label_en": "Google page on many local searches (measured in 2026)"
-        },
-        {
-          "value": "10",
-          "label_fr": "semaines, de l'audit au suivi des positions, entièrement à distance",
-          "label_en": "weeks, from the audit to rank tracking, entirely remotely"
-        },
-        {
-          "value": "5,0",
-          "label_fr": "la note de sa fiche, sur 12 avis",
-          "label_en": "his profile's rating, from 12 reviews"
-        }
-      ]
-    },
-    {
       "type": "process-steps",
       "background": "paper-2",
       "kicker_fr": "§ Comment ça se passe",
@@ -357,9 +357,9 @@
         {
           "title_fr": "La construction",
           "title_en": "The build",
-          "meta_fr": "Webflow, Framer ou WordPress",
+          "meta_fr": "Un site que l'on change en parlant",
           "meta_en": "Webflow, Framer or WordPress",
-          "body_fr": "L'outil dépend de ce que vous voudrez changer seul. Vous recevez une première version, à ouvrir sur votre téléphone.",
+          "body_fr": "« Ajoute le chantier de samedi, avec ces quatre photos. » Vous l'écrirez à un assistant IA, Claude, Codex, Mistral ou Gemini : il prépare, vous dites oui. C'est déjà ainsi chez Createca, avec Claude ou Codex. Vous recevez une première version, à ouvrir sur votre téléphone.",
           "body_en": "The tool depends on what you will want to change yourself. You get a first version to open on your phone."
         },
         {
@@ -400,7 +400,7 @@
             "Les cinq pages, lisibles sur un téléphone",
             "Formulaire, règles sur les données personnelles et mesure d'audience",
             "Deux séries de retours et la prise en main",
-            "À votre charge : textes, photos, nom de domaine et abonnement à l'outil",
+            "À votre charge : textes, photos, nom de domaine, et un compte chez un assistant IA. Écrits et illustrés par nous : {{prix.web.extra.contenu}} € HT de plus par page",
             "Ce bouton réserve l'audit, il ne commande rien : 45 minutes, puis notre avis écrit"
           ],
           "features_en": [
@@ -449,7 +449,7 @@
           "period_fr": "HT par mois",
           "period_en": "excl. VAT per month",
           "features_fr": [
-            "Chaque mois, trois pages retravaillées et deux articles",
+            "Chaque mois, trois pages retravaillées et 30 articles ; aucun ne paraît sans votre accord",
             "L'entretien du site compris",
             "Trois mois d'engagement, puis vous arrêtez quand vous voulez",
             "Aucune place promise dans Google : personne n'en vend"
@@ -527,7 +527,7 @@
         {
           "q_fr": "Peut-on étaler le paiement du site ?",
           "q_en": "Can I spread the cost of the website?",
-          "a_fr": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil.",
+          "a_fr": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, et le site reste à nous pendant ce temps. Ensuite, vous l'achetez {{prix.web.waas.rachat}} € HT, vous continuez, ou vous arrêtez et il s'éteint. Payé une fois, il est à vous dès la livraison : il ne coûte plus que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris) et son nom de domaine.",
           "a_en": "Yes, with the subscription website: €{{prix.web.waas.vitrine.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
         },
         {
@@ -551,7 +551,7 @@
         {
           "q_fr": "Et si je veux changer de prestataire ?",
           "q_en": "What if I want to change provider?",
-          "a_fr": "Le nom de domaine et la fiche Google sont à votre nom : ils partent avec vous. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "a_fr": "Le nom de domaine et la fiche Google sont à votre nom : ils partent avec vous. Un site acheté aussi : vous reprenez le code, vous le modifiez, vous le confiez à quelqu'un d'autre. Un site par abonnement reste à nous tant que vous ne l'avez pas racheté.",
           "a_en": "The domain name and the Google profile are in your name: they leave with you. You can take the code, change it and hand it to someone else."
         }
       ]

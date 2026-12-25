@@ -352,7 +352,7 @@
   "/cas-clients/izakaya-marrakech": {
     "court": "Izakaya Marrakech",
     "titre": "Izakaya Marrakech : site en trois langues",
-    "raison": "Français, anglais, arabe, et 27 plats lisibles par les moteurs. Version de présentation."
+    "raison": "Un restaurant livré : sa carte de 27 plats, lisible en français, en anglais et en arabe."
   },
   "/cas-clients/les-carnets-de-montpellier": {
     "court": "Carnets de Montpellier",
@@ -433,6 +433,16 @@
     "court": "Bordeaux",
     "titre": "Agence IA à Bordeaux, siège de Waimia",
     "raison": "Le siège, 221 avenue de la République. L'audit gratuit se passe en visio."
+  },
+  "/implantations/bordeaux/agence-web": {
+    "court": "Agence web",
+    "titre": "Agence web à Bordeaux, à prix fixe",
+    "raison": "Celui qui vient à votre bureau construit le site. Trois prix, déplacement compris."
+  },
+  "/implantations/bordeaux/consultant-seo": {
+    "court": "Consultant SEO",
+    "titre": "Consultant SEO à Bordeaux",
+    "raison": "Des articles chaque mois, vos positions suivies, et trois mois pour en juger."
   },
   "/implantations/dijon": {
     "court": "Dijon",
@@ -794,6 +804,11 @@
     "titre": "RGPD et agents IA : 12 points à vérifier",
     "raison": "Base légale, registre, contrat, analyse d'impact, et quand appeler un juriste."
   },
+  "/ressources/guides/site-statique-ou-dynamique": {
+    "court": "Site statique ou dynamique",
+    "titre": "Site statique ou dynamique : que choisir ?",
+    "raison": "SSG, SSR, ISR, PPR : sept cas de PME, 24 mots expliqués, sept questions à poser avant de signer."
+  },
   "/ressources/guides/taches-a-automatiser-pme": {
     "court": "Tâches à automatiser",
     "titre": "Quelles tâches automatiser en premier ?",
@@ -1067,12 +1082,12 @@
   "/services/landing-pages-tunnels": {
     "court": "Landing pages",
     "titre": "Création de landing page pour PME",
-    "raison": "150 € HT la page de plus, à prix fixe. Relier son formulaire à votre CRM coûte 500 € HT."
+    "raison": "150 € HT la page avec vos textes, 100 € de plus si nous l'écrivons et l'illustrons."
   },
   "/services/licences-claude-team-enterprise": {
     "court": "Licences Claude",
     "titre": "Licences Claude Team et Enterprise",
-    "raison": "Vous payez Anthropic en direct, nous réglons les accès, les rôles et les plafonds."
+    "raison": "Claude Team installé jusqu'à dix personnes : 999 € HT, et l'abonnement payé à Anthropic."
   },
   "/services/maintenance-growth": {
     "court": "Maintenance de site web",
@@ -1097,22 +1112,22 @@
   "/services/publicite-en-ligne": {
     "court": "Publicité en ligne",
     "titre": "Agence Google Ads et Meta Ads pour PME",
-    "raison": "Dès 990 € HT par mois, budget publicitaire en plus. Vous voyez d'où vient chaque demande."
+    "raison": "Dès 400 € HT par mois, annonces payées à part. Google, Local Services, Meta ou ChatGPT."
   },
   "/services/redaction-seo-contenu": {
     "court": "Rédaction SEO",
     "titre": "Agence de rédaction SEO pour PME",
-    "raison": "Une requête par page, un brouillon préparé par l'IA, puis relu et signé par une personne."
+    "raison": "Dès 300 € HT par mois : 5 articles, préparés par l'IA, relus et signés par une personne."
   },
   "/services/referencement-ia": {
     "court": "Référencement IA (GEO)",
     "titre": "Agence GEO et référencement IA pour PME",
-    "raison": "Citations relevées avant et après dans ChatGPT, Perplexity et Gemini, sans en promettre."
+    "raison": "Dès 300 € HT par mois : vos citations dans ChatGPT et Gemini relevées, sans en promettre."
   },
   "/services/seo-geo-contenu": {
     "court": "Agence SEO",
     "titre": "Agence SEO et référencement naturel pour PME",
-    "raison": "Trois pages optimisées et deux articles par mois, dès 649 € HT, suivis jusqu'à la demande."
+    "raison": "5 articles par mois à 300 € HT, ou 30 et le site retravaillé à 649 €."
   },
   "/services/seo-local": {
     "court": "SEO local",
@@ -1132,12 +1147,12 @@
   "/services/site-web-ia": {
     "court": "Création de site internet",
     "titre": "Création de site internet pour PME",
-    "raison": "Vitrine, boutique ou site complet : un prix fixe pour chacun, écrit sur la page Tarifs."
+    "raison": "Vitrine, boutique ou complet : un prix fixe, et un site modifié en parlant à une IA."
   },
   "/services/sur-mesure-headless": {
     "court": "Site codé sur mesure",
-    "titre": "Développement web sur mesure pour PME",
-    "raison": "Pages rapides et intégrations métier, quand Webflow, WordPress ou Shopify ne suffit pas."
+    "titre": "Développement web sur mesure, avec Astro",
+    "raison": "Un site Astro rangé dans Git, que votre équipe modifie en parlant à une IA."
   },
   "/services/systemes-operationnels-ia": {
     "court": "Agence d'automatisation IA",
@@ -1145,14 +1160,14 @@
     "raison": "Du workflow à l'application métier : une tâche dès 2 000 € HT, un ensemble dès 7 000 €."
   },
   "/services/webflow": {
-    "court": "Agence Webflow",
-    "titre": "Agence Webflow pour PME",
-    "raison": "Votre équipe corrige un texte sans développeur. Prix fixe, compte à votre nom sur demande."
+    "court": "Webflow, Framer et Wix",
+    "titre": "Webflow, Framer, Wix : garder ou partir",
+    "raison": "Lui parler depuis Claude ou ChatGPT, ou partir : ce qui s'exporte, et le prix."
   },
   "/services/wordpress": {
     "court": "Freelance WordPress",
-    "titre": "Freelance WordPress pour PME",
-    "raison": "Un site repris ou créé à prix fixe, que votre équipe apprend à modifier."
+    "titre": "WordPress : garder, réparer ou quitter",
+    "raison": "Un avis sur votre site, puis un agent branché dessus, ou une migration à prix fixe."
   },
   "/services/application-mobile": {
     "court": "Application mobile",
@@ -1173,5 +1188,15 @@
     "court": "Site internet pour expert-comptable",
     "titre": "Site internet pour expert-comptable",
     "raison": "Vos missions, un ordre de prix, vos logiciels : ce qu'un dirigeant compare avant l'appel."
+  },
+  "/services/agence-no-code": {
+    "court": "Agence no-code",
+    "titre": "Agence no-code pour TPE et PME",
+    "raison": "Claude, Make, n8n, Airtable ou Notion : l'outil qui suffit, et ce qu'il ne fera pas."
+  },
+  "/services/site-internet-restaurant": {
+    "court": "Site internet pour restaurant",
+    "titre": "Site internet pour restaurant",
+    "raison": "Une carte qui se lit au téléphone, les bons horaires, une table demandée en direct."
   }
 }

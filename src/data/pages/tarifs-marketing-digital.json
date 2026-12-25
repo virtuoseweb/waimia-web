@@ -1,7 +1,7 @@
 {
   "title_fr": "Prix d'un site internet et du marketing digital, sans devis",
   "title_en": "Digital marketing pricing: fixed prices, no quote",
-  "description_fr": "Tarifs marketing digital à prix fixe : site web dès {{prix.web.site.vitrine}} € HT, maintenance dès {{prix.web.maintenance.essentielle}} € HT/mois, packs SEO et publicité. Application mobile sur devis.",
+  "description_fr": "Tarifs marketing digital à prix fixe : site web dès {{prix.web.site.vitrine}} € HT, maintenance dès {{prix.web.maintenance.essentielle}} € par mois, SEO dès {{prix.web.seo.leger}} €, publicité dès {{prix.web.ads.leger}} €. Application mobile sur devis.",
   "description_en": "Digital marketing pricing at fixed prices: website from €{{prix.web.site.vitrine.en}} ex VAT, maintenance from €{{prix.web.maintenance.essentielle.en}} ex VAT/month, SEO and advertising packs. Mobile app on quote.",
   "sections": [
     {
@@ -30,7 +30,7 @@
       "background": "paper",
       "kicker_fr": "§ Marketing digital",
       "kicker_en": "§ Digital marketing",
-      "lede_fr": "Un projet a un prix fixe, sans abonnement. La maintenance, le développement et la gestion de votre activité en ligne se prennent en abonnement. Aucun devis, sauf pour l'application mobile : chaque prix est écrit.",
+      "lede_fr": "Un projet a un prix fixe, sans abonnement. La maintenance, le développement, le référencement et la publicité se prennent en abonnement. Aucun devis, sauf pour l'application mobile : chaque prix est écrit.",
       "lede_en": "A project has a fixed price, with no subscription. Maintenance, development and running your online business come as subscriptions. No quote, except for a mobile app: every price is written down.",
       "tabs": [
         {
@@ -48,7 +48,7 @@
               "period_fr": "HT · une fois",
               "period_en": "ex VAT · one-off",
               "features_fr": [
-                "Webflow, Framer ou WordPress selon votre besoin",
+                "Écrit avec Astro, dans un dépôt Git : votre équipe le modifie en parlant à un assistant IA",
                 "Une maquette à valider avant la construction",
                 "Formulaire de contact, RGPD et mesure d'audience",
                 "Deux tours de retouches, formation à la prise en main",
@@ -80,7 +80,7 @@
               "period_fr": "HT · une fois",
               "period_en": "ex VAT · one-off",
               "features_fr": [
-                "Shopify, ou WooCommerce avec Stripe",
+                "Sur Shopify, avec déménagement depuis WooCommerce ou PrestaShop",
                 "Paiement et livraison configurés, pages légales",
                 "Reliée à un de vos outils : agenda, facturation ou CRM léger",
                 "Une maquette à valider, trois tours de retouches, formation de l'équipe",
@@ -136,16 +136,16 @@
               "eyebrow_en": "Subscription",
               "title_fr": "Site par abonnement",
               "title_en": "Website as a service",
-              "body_fr": "Créé, hébergé et maintenu, sans frais de mise en place.",
+              "body_fr": "Créé, hébergé et entretenu, sans rien payer au départ.",
               "body_en": "Built, hosted and maintained, with no setup fee.",
               "price": "Dès {{prix.web.waas.vitrine}} €",
               "period_fr": "HT / mois",
               "period_en": "ex VAT / month",
               "features_fr": [
                 "Cinq pages {{prix.web.waas.vitrine}} €, 6 à 12 pages {{prix.web.waas.pages12}} €, boutique {{prix.web.waas.boutique}} €, environ 20 pages {{prix.web.waas.pages20}} € HT par mois",
-                "Hébergement, maintenance et petites modifications inclus",
-                "Engagement de 24 mois, puis résiliation à tout moment",
-                "Ce que devient le site à l'arrêt : écrit dans le contrat"
+                "Hébergement, entretien et petites modifications compris",
+                "24 mois d'engagement, et le site reste à nous",
+                "Ensuite, au choix : l'acheter {{prix.web.waas.rachat}} € HT, continuer, ou arrêter, et il s'éteint"
               ],
               "features_en": [
                 "Five pages €{{prix.web.waas.vitrine.en}}, 6 to 12 pages €{{prix.web.waas.pages12.en}}, shop €{{prix.web.waas.boutique.en}}, about 20 pages €{{prix.web.waas.pages20.en}} ex VAT a month",
@@ -165,7 +165,7 @@
             "kicker_en": "Fixed-price options",
             "title_fr": "Aucun devis : additionnez le site et vos options",
             "title_en": "No quote: add up the website and your options",
-            "body_fr": "Le prix ne dépend pas de la taille de votre entreprise. Chaque option a son prix dans le tableau ci-dessous, suivi de deux exemples. Textes, photos, nom de domaine et abonnements aux outils (Webflow, Framer, Shopify) restent à votre charge. L'entretien est facultatif : dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € de frais d'hébergement compris. Un bon de commande reprend ce total et le délai.",
+            "body_fr": "Le prix ne dépend pas de la taille de votre entreprise. Chaque option a son prix dans le tableau ci-dessous, suivi de deux exemples. Les textes et les images sont les vôtres ; pour {{prix.web.extra.contenu}} € HT par page, nous écrivons, illustrons et animons à votre place. Le nom de domaine, l'abonnement à votre assistant IA et celui de Shopify restent à votre charge. L'entretien est facultatif : dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € de frais d'hébergement compris. Un bon de commande reprend ce total et le délai.",
             "body_en": "The price does not depend on how big your company is. Each option has its price in the table below, followed by two examples. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. Maintenance is optional: from €{{prix.web.maintenance.essentielle.en}} ex VAT a month, €{{prix.hebergement}} of hosting costs included. An order form states this total and the timeline.",
             "cta": {
               "label_fr": "Voir la création de site →",
@@ -276,7 +276,7 @@
               "period_fr": "HT / mois",
               "period_en": "ex VAT / month",
               "features_fr": [
-                "WordPress, Shopify, WooCommerce, Webflow, Framer, Lovable, CMS headless",
+                "Sur un site Astro, une boutique Shopify ou votre site actuel : WordPress, Webflow, Framer, Wix, Lovable",
                 "Corrections, évolutions et intégrations",
                 "Suivi par WhatsApp, point hebdomadaire en visio",
                 "Essai gratuit sur une première demande"
@@ -344,6 +344,35 @@
           "label_en": "Win customers",
           "cards": [
             {
+              "eyebrow_fr": "Référencement · abonnement",
+              "eyebrow_en": "Search · subscription",
+              "title_fr": "SEO et GEO Léger",
+              "title_en": "SEO et GEO Léger",
+              "body_fr": "Des articles, et le relevé de votre visibilité.",
+              "body_en": "Des articles, et le relevé de votre visibilité.",
+              "price": "{{prix.web.seo.leger}} €",
+              "period_fr": "HT / mois",
+              "period_en": "ex VAT / month",
+              "features_fr": [
+                "{{prix.web.seo.articles}} articles par mois, relus, avec leurs sources",
+                "Mots-clés, positions et liens reçus, relevés chaque mois",
+                "Citations dans Google, ChatGPT et Gemini",
+                "3 mois d'engagement ; ni entretien, ni pages retravaillées"
+              ],
+              "features_en": [
+                "{{prix.web.seo.articles}} articles par mois, relus, avec leurs sources",
+                "Mots-clés, positions et liens reçus, relevés chaque mois",
+                "Citations dans Google, ChatGPT et Gemini",
+                "3 mois d'engagement ; ni entretien, ni pages retravaillées"
+              ],
+              "cta": {
+                "label_fr": "Choisir cette formule →",
+                "label_en": "Choose this plan →",
+                "href": "/contact?offer=marketing-digital&intent=seo-leger",
+                "variant": "ghost"
+              }
+            },
+            {
               "eyebrow_fr": "Pack · abonnement",
               "eyebrow_en": "Pack · subscription",
               "title_fr": "Pack Visibilité",
@@ -355,7 +384,7 @@
               "period_en": "ex VAT / month",
               "features_fr": [
                 "Maintenance Essentielle et amélioration continue",
-                "3 pages optimisées et 2 articles par mois, 30 mots-clés suivis",
+                "30 articles et 3 pages retravaillées par mois, 30 mots-clés suivis",
                 "Search Console, indexation, 8 annuaires par mois"
               ],
               "features_en": [
@@ -414,7 +443,7 @@
                 "Tout le Pack Acquisition, maintenance Boutique",
                 "Publicité et conversion sur 4 canaux, 4 tests A/B par mois",
                 "E-mails, devis, fournisseurs, catalogue, stock et SAV gérés",
-                "Jusqu'à 150 demandes et 40 fiches produits par mois"
+                "150 demandes et 40 fiches produits par mois. Au-delà, les demandes sont traitées sans supplément ; deux mois de suite, un nouveau prix est proposé"
               ],
               "features_en": [
                 "Everything in Acquisition, Shop maintenance",
@@ -429,19 +458,49 @@
               }
             },
             {
-              "eyebrow_fr": "Gestion de business en ligne as a service",
-              "eyebrow_en": "Online business management as a service",
-              "title_fr": "Essentiel",
+              "eyebrow_fr": "Publicité · abonnement",
+              "eyebrow_en": "Advertising · subscription",
+              "title_fr": "Publicité Léger",
+              "title_en": "Light",
+              "body_fr": "Un canal, pour tester une demande avec un petit budget.",
+              "body_en": "One channel, to test demand on a small budget.",
+              "price": "{{prix.web.ads.leger}} €",
+              "period_fr": "HT / mois",
+              "period_en": "ex VAT / month",
+              "features_fr": [
+                "Au choix : Google Ads, Google Local Services, Meta, TikTok, Pinterest ou ChatGPT",
+                "Moins de 400 € d'annonces par mois, payées à part",
+                "Réglage au départ : {{prix.web.ads.reglage}} € HT, une fois",
+                "3 mois d'engagement"
+              ],
+              "features_en": [
+                "Au choix : Google Ads, Google Local Services, Meta, TikTok, Pinterest ou ChatGPT",
+                "Moins de 400 € d'annonces par mois, payées à part",
+                "Réglage au départ : {{prix.web.ads.reglage}} € HT, une fois",
+                "3 mois d'engagement"
+              ],
+              "cta": {
+                "label_fr": "Choisir cette formule →",
+                "label_en": "Choose this plan →",
+                "href": "/contact?offer=marketing-digital&intent=ads-leger",
+                "variant": "ghost"
+              }
+            },
+            {
+              "eyebrow_fr": "Publicité · abonnement",
+              "eyebrow_en": "Advertising · subscription",
+              "title_fr": "Publicité Essentiel",
               "title_en": "Essential",
-              "body_fr": "Nous pilotons votre acquisition sur deux canaux.",
+              "body_fr": "Deux canaux, avec leurs visuels et leurs pages d'arrivée.",
               "body_en": "We run your acquisition on two channels.",
               "price": "{{prix.web.ads.essentiel}} €",
               "period_fr": "HT / mois",
               "period_en": "ex VAT / month",
               "features_fr": [
-                "Deux canaux parmi Google Ads, Meta, TikTok, Pinterest",
-                "Visuels et vidéos publicitaires, landing pages, tests A/B",
-                "Rétention par e-mail et SMS, reporting hebdomadaire"
+                "Deux canaux au choix, dans la même liste",
+                "Visuels, vidéos et pages d'arrivée, essais comparés",
+                "Relances par e-mail et SMS, un point chaque semaine",
+                "Sans frais de départ, 3 mois d'engagement"
               ],
               "features_en": [
                 "Two channels among Google Ads, Meta, TikTok, Pinterest",
@@ -456,19 +515,20 @@
               }
             },
             {
-              "eyebrow_fr": "Gestion de business en ligne as a service",
-              "eyebrow_en": "Online business management as a service",
-              "title_fr": "Croissance",
+              "eyebrow_fr": "Publicité · abonnement",
+              "eyebrow_en": "Advertising · subscription",
+              "title_fr": "Publicité Croissance",
               "title_en": "Growth",
-              "body_fr": "Les quatre canaux, pilotés ensemble.",
+              "body_fr": "Quatre canaux, réglés ensemble.",
               "body_en": "All four channels, run together.",
               "price": "{{prix.web.ads.croissance}} €",
               "period_fr": "HT / mois",
               "period_en": "ex VAT / month",
               "features_fr": [
-                "Tout l'Essentiel",
-                "Google Ads, Meta, TikTok et Pinterest ensemble",
-                "Feuille de route d'expérimentations élargie, priorité"
+                "Tout Publicité Essentiel",
+                "Quatre canaux au choix",
+                "Davantage d'essais, vos demandes en priorité",
+                "3 mois d'engagement"
               ],
               "features_en": [
                 "Everything in Essential",
@@ -488,7 +548,7 @@
             "kicker_en": "Pack options",
             "title_fr": "Prospection {{prix.web.option.prospection}} € HT/mois, avec ou sans pack · netlinking {{prix.web.option.netlinking}} € HT le lot de 3 liens",
             "title_en": "Prospecting €{{prix.web.option.prospection.en}} ex VAT/month · link building €{{prix.web.option.netlinking.en}} ex VAT per batch of 3 links",
-            "body_fr": "Packs, prospection et liens : engagement de 3 mois, puis résiliation à tout moment ; chaque pack coûte 14 à 18 % de moins que ses éléments séparés. La gestion de business en ligne se prend sans frais de mise en place ; sa durée se fixe avec vous avant le départ. Le budget publicitaire est payé directement aux plateformes. Aucune position n'est promise sur Google.",
+            "body_fr": "Référencement, packs, prospection et liens : engagement de 3 mois, puis résiliation à tout moment. La publicité s'engage aussi sur 3 mois, et seule Publicité Léger a des frais de départ. Les annonces se paient directement aux plateformes, sans commission pour nous. Aucune position n'est promise sur Google.",
             "body_en": "Packs and options: 3-month commitment, then cancel at any time; each pack costs 14 to 18% less than its parts. Online business management has no setup fee. Ad spend is paid directly to the platforms. No Google ranking is promised.",
             "cta": {
               "label_fr": "Voir la publicité en ligne →",
@@ -638,7 +698,7 @@
       "kicker_en": "§ Options",
       "heading_fr": "Les options d'un site, chacune à prix fixe",
       "heading_en": "Website options, each at a fixed price",
-      "caption_fr": "Prix hors taxes, payés une fois, à ajouter au prix du site. Ils valent aussi plus tard, pour un site fait ou suivi par nous. Le vôtre est tenu par quelqu'un d'autre ? Nous le regardons avant de donner un prix.",
+      "caption_fr": "Prix hors taxes, payés une fois, à ajouter au prix du site. Ils valent aussi plus tard, pour un site fait ou suivi par nous. Le vôtre est tenu par quelqu'un d'autre ? Nous le regardons avant de donner un prix. Une page faite par nous arrive écrite, illustrée et animée ; pour un dessin ou un écran animé créé de zéro, prenez l'option à part.",
       "caption_en": "Prices excl. VAT, paid once, added to the price of the site.",
       "columns_fr": [
         "Option",
@@ -655,6 +715,11 @@
           "{{prix.web.extra.page.nom}}",
           "{{prix.web.extra.page.recu}}",
           "{{prix.web.extra.page}} €"
+        ],
+        [
+          "{{prix.web.extra.contenu.nom}}",
+          "{{prix.web.extra.contenu.recu}}",
+          "{{prix.web.extra.contenu}} €"
         ],
         [
           "{{prix.web.extra.langue.nom}}",
@@ -712,6 +777,11 @@
           "{{prix.web.extra.page.nom.en}}",
           "{{prix.web.extra.page.recu.en}}",
           "€{{prix.web.extra.page.en}}"
+        ],
+        [
+          "{{prix.web.extra.contenu.nom.en}}",
+          "{{prix.web.extra.contenu.recu.en}}",
+          "€{{prix.web.extra.contenu.en}}"
         ],
         [
           "{{prix.web.extra.langue.nom.en}}",
@@ -822,13 +892,13 @@
         {
           "q_fr": "Combien coûte un site internet ?",
           "q_en": "How much does a website cost?",
-          "a_fr": "Trois prix fixes, sans devis : {{prix.web.site.vitrine}} € HT pour une vitrine de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages. Une page de plus coûte {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT. Domaine, textes, photos et abonnements d'outils s'ajoutent. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.vitrine}} € HT par mois.",
+          "a_fr": "Trois prix fixes, sans devis : {{prix.web.site.vitrine}} € HT pour une vitrine de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages. Une page de plus coûte {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT. Le nom de domaine est à votre charge. Les textes et les images aussi, sauf à nous les confier : {{prix.web.extra.contenu}} € HT par page. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.vitrine}} € HT par mois.",
           "a_en": "Three fixed prices, with no quote: €{{prix.web.site.vitrine.en}} ex VAT for a five-page showcase, €{{prix.web.site.boutique.en}} ex VAT for an online shop of up to 200 products, €{{prix.web.site.complet.en}} ex VAT for a complete website of about 20 pages. One more page costs €{{prix.web.extra.page.en}} ex VAT, one language €{{prix.web.extra.langue.en}} ex VAT. Domain, copy, photos and tool subscriptions come on top. With no up-front payment, the subscription website starts at €{{prix.web.waas.vitrine.en}} ex VAT a month."
         },
         {
           "q_fr": "Quel est le prix d'un site internet vitrine ?",
           "q_en": "Quel est le prix d'un site internet vitrine ?",
-          "a_fr": "{{prix.web.site.vitrine}} € HT pour cinq pages, payés une fois. Ce prix comprend une maquette, deux tours de retouches, le formulaire de contact et la mesure d'audience. Il est le même pour un [site d'artisan](/services/site-internet-artisan) et pour le [site d'un cabinet comptable](/services/site-internet-expert-comptable) ; chaque page de plus coûte {{prix.web.extra.page}} € HT.",
+          "a_fr": "{{prix.web.site.vitrine}} € HT pour cinq pages, payés une fois. Ce prix comprend une maquette, deux tours de retouches, le formulaire de contact et la mesure d'audience. Il est le même pour un [site d'artisan](/services/site-internet-artisan) et pour le [site d'un cabinet comptable](/services/site-internet-expert-comptable) ; chaque page de plus coûte {{prix.web.extra.page}} € HT avec vos textes et vos images. Vous préférez que nous l'écrivions, l'illustrions et l'animions ? Comptez {{prix.web.extra.contenu}} € HT de plus par page.",
           "a_en": "{{prix.web.site.vitrine}} € HT pour cinq pages, payés une fois. Ce prix comprend une maquette, deux tours de retouches, le formulaire de contact et la mesure d'audience. Il est le même pour un [site d'artisan](/services/site-internet-artisan) et pour le [site d'un cabinet comptable](/services/site-internet-expert-comptable) ; chaque page de plus coûte {{prix.web.extra.page}} € HT."
         },
         {
@@ -852,13 +922,13 @@
         {
           "q_fr": "Puis-je avoir un site sans payer de mise en place ?",
           "q_en": "Can I get a website with no setup fee?",
-          "a_fr": "Oui, avec le site web par abonnement : de {{prix.web.waas.vitrine}} € HT par mois pour cinq pages à {{prix.web.waas.pages20}} € HT par mois pour environ 20 pages, hébergement, maintenance et petites modifications inclus, engagement de 24 mois puis résiliation à tout moment. Ce que devient le site à l'arrêt est écrit dans le contrat.",
+          "a_fr": "Oui, avec le site web par abonnement : de {{prix.web.waas.vitrine}} € HT par mois pour cinq pages à {{prix.web.waas.pages20}} € HT par mois pour environ 20 pages, hébergement, maintenance et petites modifications inclus, avec 24 mois d'engagement. Le site reste à nous. Ensuite, vous l'achetez {{prix.web.waas.rachat}} € HT, vous continuez, ou vous arrêtez et il s'éteint. Le calcul est fait sur la page [création de site internet](/services/site-web-ia#acheter-ou-abonnement) : acheter tout de suite coûte moins cher si vous comptez le garder.",
           "a_en": "Yes, with the website subscription: from €{{prix.web.waas.vitrine.en}} ex VAT a month for five pages to €{{prix.web.waas.pages20.en}} ex VAT a month for about 20 pages, hosting, maintenance and small edits included, 24-month commitment then cancellation at any time."
         },
         {
           "q_fr": "Que contient chaque pack ?",
           "q_en": "What does each pack include?",
-          "a_fr": "Le Pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) entretient votre site et améliore sa visibilité. Le Pack Acquisition ({{prix.web.pack.acquisition}} € HT par mois) y ajoute des liens sponsorisés, la publicité, les tests A/B et la communication. Le Pack Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois) y ajoute la gestion de vos e-mails, devis, fournisseurs, catalogue, stock et SAV : 150 demandes par mois au plus. Chaque pack coûte de 14 à 18 % de moins que ses éléments pris séparément.",
+          "a_fr": "Le Pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) écrit 30 articles par mois, reprend trois pages et entretient votre site. Le Pack Acquisition ({{prix.web.pack.acquisition}} € HT par mois) y ajoute des liens sponsorisés, la publicité, les tests A/B et la communication. Le Pack Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois) y ajoute la gestion de vos e-mails, devis, fournisseurs, catalogue, stock et SAV : 150 demandes par mois. Au-delà, elles sont traitées sans supplément ; si cela dure deux mois de suite, nous vous proposons un nouveau prix. Pour des articles seuls, SEO et GEO Léger en écrit {{prix.web.seo.articles}} par mois à {{prix.web.seo.leger}} € HT, et relève vos positions et vos citations. Dans les deux cas, un article répond à une question que l'on cherche et que votre site ne traite pas ; une page complétée compte pour un article.",
           "a_en": "The Visibility pack (€{{prix.web.pack.visibilite.en}} ex VAT a month) maintains your site and improves its visibility. The Acquisition pack (€{{prix.web.pack.acquisition.en}} ex VAT a month) adds sponsored links, advertising, A/B tests and communication. The All-in-one pack (€{{prix.web.pack.toutenun.en}} ex VAT a month) adds the handling of your emails, quotes, suppliers, catalogue, stock and after-sales. Each pack costs 14 to 18% less than its parts taken separately."
         },
         {

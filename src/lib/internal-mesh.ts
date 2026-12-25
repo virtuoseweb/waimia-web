@@ -107,6 +107,8 @@ const CASE_SERVICES: Record<string, string[]> = {
   '/cas-clients/inbound-value': ['/services/agents-ia'],
   // cases/brow-x-professionnel.json : « Brow.X : agent IA pour le SAV ».
   '/cas-clients/brow-x-professionnel': ['/services/agent-support-client'],
+  // cases/izakaya-marrakech.json : « Izakaya Marrakech : site de restaurant en trois langues ».
+  '/cas-clients/izakaya-marrakech': ['/services/site-internet-restaurant'],
 };
 
 type Topic =
@@ -258,6 +260,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/comparatifs/claude-platform-vs-openai-platform': { label_fr: 'Claude Platform ou OpenAI Platform', label_en: 'Claude Platform or OpenAI Platform', kind: 'comparatif', topics: ['claude', 'agents'] },
   '/cas-clients/createca': { label_fr: 'Cas client : Createca', label_en: 'Case: Createca', kind: 'cas-client', topics: ['web', 'agents'] },
   '/ressources/comparatifs/claude-code-vs-codex-vs-vibe': { label_fr: 'Claude Code, Codex, Cursor ou Mistral Vibe', label_en: 'Claude Code, Codex or Mistral Vibe', kind: 'comparatif', topics: ['claude', 'applications'] },
+  '/services/agence-no-code': { label_fr: 'Agence no-code pour TPE et PME', label_en: 'No-code agency', kind: 'service', topics: ['applications', 'automatisation'] },
   '/services/applications-internes': { label_fr: 'Logiciel et application métier sur mesure', label_en: 'Custom business application', kind: 'service', topics: ['applications'] },
   '/services/mvp-saas': { label_fr: 'Développement de MVP SaaS', label_en: 'SaaS MVP development', kind: 'service', topics: ['applications', 'web'] },
   '/services/application-mobile': { label_fr: "Développement d'application mobile", label_en: 'Mobile app development', kind: 'service', topics: ['applications'] },
@@ -310,18 +313,21 @@ const PAGES: Record<string, PageDef> = {
   '/cas-clients/balzeo': { label_fr: 'Cas client : Balzeo', label_en: 'Case: Balzeo', kind: 'cas-client', topics: ['web'] },
   '/cas-clients/sprinkable-airess': { label_fr: 'Cas client : Sprinkable et Airess', label_en: 'Case: Sprinkable and Airess', kind: 'cas-client', topics: ['web'] },
   '/services/site-web-ia': { label_fr: 'Création de site internet', label_en: 'Web agency', kind: 'service', topics: ['web'] },
-  '/services/webflow': { label_fr: 'Agence Webflow', label_en: 'Webflow agency', kind: 'service', topics: ['web'] },
-  '/services/wordpress': { label_fr: 'Freelance WordPress', label_en: 'WordPress agency', kind: 'service', topics: ['web'] },
+  '/services/webflow': { label_fr: 'Site Webflow, Framer ou Wix', label_en: 'Webflow, Framer or Wix website', kind: 'service', topics: ['web'] },
+  '/services/wordpress': { label_fr: 'Freelance WordPress', label_en: 'WordPress freelancer', kind: 'service', topics: ['web'] },
   '/services/shopify': { label_fr: 'Agence Shopify et SEO', label_en: 'Shopify agency', kind: 'service', topics: ['web'] },
-  '/services/sur-mesure-headless': { label_fr: 'Développement web sur mesure', label_en: 'Custom website: Astro and headless CMS', kind: 'service', topics: ['web'] },
+  '/services/sur-mesure-headless': { label_fr: 'Développement web sur mesure', label_en: 'Custom web development with Astro', kind: 'service', topics: ['web'] },
   '/services/site-internet-artisan': { label_fr: 'Création de site internet pour artisan', label_en: 'Website design for tradespeople', kind: 'service', topics: ['web'] },
   '/services/site-internet-avocat': { label_fr: 'Création de site internet pour avocat', label_en: 'Website design for lawyers', kind: 'service', topics: ['web'] },
   '/services/site-internet-expert-comptable': { label_fr: 'Création de site internet pour expert-comptable', label_en: 'Website design for accountants', kind: 'service', topics: ['web'] },
+  '/services/site-internet-restaurant': { label_fr: 'Création de site internet pour restaurant', label_en: 'Website design for restaurants', kind: 'service', topics: ['web'] },
+  // Ce que le siège vend à Bordeaux : chaque page voisine avec les services de son sujet, pas avec les villes.
+  '/implantations/bordeaux/agence-web': { label_fr: 'Agence web à Bordeaux', label_en: 'Web agency in Bordeaux', kind: 'implantation', topics: ['web'] },
   '/services/landing-pages-tunnels': { label_fr: 'Création de landing page', label_en: 'Landing pages and funnels', kind: 'service', topics: ['web', 'acquisition'] },
   '/ressources/exemples-landing-pages': { label_fr: 'Landing page exemple : six pages réelles analysées', label_en: 'Landing page examples: six real pages analysed', kind: 'guide', topics: ['web'] },
   '/secteurs/agence': { label_fr: 'Sites et IA en marque blanche pour les agences', label_en: 'Website and AI for agencies', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/conseil': { label_fr: 'IA pour cabinet de conseil', label_en: 'Website and AI for consulting firms', kind: 'secteur', topics: ['web'], emit: false },
-  '/secteurs/esn': { label_fr: 'IA pour ESN', label_en: 'Website and AI for IT services firms', kind: 'secteur', topics: ['web'], emit: false },
+  '/secteurs/esn': { label_fr: 'IA pour ESN', label_en: 'Website and AI for IT services firms', kind: 'secteur', topics: ['claude'], emit: false },
   '/ressources/guides/refonte-site-internet': { label_fr: 'Refonte de site internet : le guide', label_en: 'Website redesign: the guide', kind: 'guide', topics: ['web'] },
 
   // ── Acquisition (suite) ──
@@ -333,6 +339,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/redaction-seo-contenu': { label_fr: 'Agence de rédaction SEO', label_en: 'SEO writing and content', kind: 'service', topics: ['acquisition'] },
   '/blog/contenu-ia-seo-google-penalise': { label_fr: 'Contenu IA et SEO : ce que Google pénalise', label_en: 'AI content and SEO: what Google penalises', kind: 'article', topics: ['acquisition'] },
   '/services/seo-local': { label_fr: 'Consultant SEO local', label_en: 'Local SEO', kind: 'service', topics: ['acquisition'] },
+  '/implantations/bordeaux/consultant-seo': { label_fr: 'Consultant SEO à Bordeaux', label_en: 'SEO consultant in Bordeaux', kind: 'implantation', topics: ['acquisition'] },
   '/blog/logiciel-seo-ia-pme': { label_fr: 'Logiciel SEO IA pour PME', label_en: 'AI SEO software for SMBs', kind: 'article', topics: ['acquisition'] },
   '/ressources/guides/mesurer-visibilite-ia-chatgpt': { label_fr: 'Mesurer sa visibilité dans ChatGPT : le protocole', label_en: 'Measuring your ChatGPT visibility: the protocol', kind: 'guide', topics: ['acquisition'] },
   '/blog/ai-mode-google-ai-overviews-pme': { label_fr: 'AI Mode et AI Overviews de Google : que faire en PME', label_en: 'Google AI Mode and AI Overviews: what a small business does', kind: 'article', topics: ['acquisition'] },
@@ -347,6 +354,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/comparatifs/formateur-ia-organisme-freelance-agence': { label_fr: 'Formateur IA : organisme, indépendant ou agence', label_en: 'AI trainer: training body, freelancer or agency', kind: 'comparatif', topics: ['formation', 'conseil'] },
   '/ressources/guides/refonte-logiciel-metier': { label_fr: "Refonte d'un logiciel métier : garder, réécrire, remplacer", label_en: 'Business software overhaul: keep, rebuild, replace', kind: 'guide', topics: ['applications'] },
   '/ressources/guides/cahier-des-charges-site-internet': { label_fr: 'Cahier des charges de site internet : le guide', label_en: 'Website specification: the guide', kind: 'guide', topics: ['web'] },
+  '/ressources/guides/site-statique-ou-dynamique': { label_fr: 'Site statique ou dynamique : le guide', label_en: 'Static or dynamic website: SSG, SSR, CSR, ISR and PPR explained', kind: 'guide', topics: ['web'] },
   '/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia': { label_fr: 'Cloud souverain français pour l\'IA : Scaleway, OVHcloud, Outscale', label_en: 'French sovereign cloud for AI: Scaleway, OVHcloud, Outscale', kind: 'article', topics: ['conformite'] },
   '/blog/ia-auto-hebergee-open-webui-pme': { label_fr: 'IA auto-hébergée avec Open WebUI : pour quelle PME', label_en: 'Self-hosted AI with Open WebUI: for which SMB', kind: 'article', topics: ['conformite', 'claude'] },
   '/blog/relance-factures-impayees-automatique-pme': { label_fr: 'Relancer les factures impayées automatiquement', label_en: 'Automate unpaid invoice reminders', kind: 'article', topics: ['automatisation', 'commercial'] },
@@ -395,7 +403,7 @@ const PAGES: Record<string, PageDef> = {
   '/technologies': { label_fr: 'Les technologies utilisées', label_en: 'Technologies used', kind: 'studio', topics: ['studio', 'automatisation'], emit: false },
   '/modeles-ia': { label_fr: "Quel modèle d'IA pour un texte, une image, une vidéo ou une voix", label_en: 'Which AI model for text, image, video or voice', kind: 'guide', topics: ['claude'], emit: false },
   '/manifesto': { label_fr: 'Le manifeste', label_en: 'The manifesto', kind: 'studio', topics: ['studio'], emit: false },
-  '/implantations': { label_fr: 'Où le studio intervient', label_en: 'Where the studio works', kind: 'implantation', topics: ['studio', 'acquisition'], emit: false },
+  '/implantations': { label_fr: 'Où l’agence intervient', label_en: 'Where the studio works', kind: 'implantation', topics: ['studio', 'acquisition'], emit: false },
   '/implantations/bordeaux': { label_fr: 'Agence IA à Bordeaux', label_en: 'AI agency in Bordeaux', kind: 'implantation', topics: ['studio', 'acquisition'] },
   '/implantations/montpellier': { label_fr: 'Agence IA à Montpellier', label_en: 'AI agency in Montpellier', kind: 'implantation', topics: ['studio', 'acquisition'] },
   '/implantations/lyon': { label_fr: 'Agence IA à Lyon', label_en: 'AI agency in Lyon', kind: 'implantation', topics: ['studio', 'acquisition'] },
@@ -669,6 +677,7 @@ const HUB_GROUPS: Record<string, Array<{ label_fr: string; label_en: string; hre
         '/services/site-internet-artisan',
         '/services/site-internet-avocat',
         '/services/site-internet-expert-comptable',
+        '/services/site-internet-restaurant',
       ],
     },
   ],
@@ -744,12 +753,12 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
   ],
   // ── S5 · Logiciel et application sur mesure ──
   [B + 'application-metier-exemples-pme']: [
-    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'applications-internes', S + 'mvp-saas', S + 'erp-crm-sur-mesure', S + 'application-mobile'] },
+    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'applications-internes', S + 'mvp-saas', S + 'erp-crm-sur-mesure', S + 'application-mobile', S + 'agence-no-code'] },
     { label_fr: 'Comparer et décider', label_en: 'Compare and decide', hrefs: [B + 'combien-coute-logiciel-metier-sur-mesure', G + 'refonte-logiciel-metier', B + 'remplacer-excel-par-une-application', O + 'modele-cahier-des-charges-application-metier'] },
     { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/waimia-os', '/cas-clients/les-carnets-de-montpellier'] },
   ],
   [S + 'applications-internes']: [
-    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'application-mobile', S + 'erp-crm-sur-mesure'] },
+    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'application-mobile', S + 'erp-crm-sur-mesure', S + 'agence-no-code'] },
     { label_fr: 'À lire avant de décider', label_en: 'Read before deciding', hrefs: [B + 'application-metier-exemples-pme', B + 'combien-coute-logiciel-metier-sur-mesure', G + 'refonte-logiciel-metier'] },
     { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/waimia-os', '/cas-clients/les-carnets-de-montpellier'] },
   ],

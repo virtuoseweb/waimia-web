@@ -37,7 +37,7 @@ export default {
         ['**Sans code** Des briques à assembler soi-même, comme Power Apps.', 'Le besoin est simple, à tester vite, et vous êtes déjà sous Microsoft 365.', 'Les accès réglés personne par personne, les gros volumes, le coût par siège.'],
         ['**Sur mesure** Écrit pour une seule entreprise.', "Le process vous est propre, ou l'outil doit se brancher aux autres.", "Un périmètre flou, une maintenance non prévue."]] },
       corps: [
-        { p: "Les deux premiers s'achètent, le troisième s'assemble, le dernier s'écrit pour vous. Arrêtez-vous au premier qui fait le travail." },
+        { p: "Les deux premiers s'achètent, le troisième [s'assemble sans code](/services/agence-no-code), le dernier s'écrit pour vous. Arrêtez-vous au premier qui fait le travail." },
         { forme: 'table' },
         { p: '« Bon choix quand » et « Ce qui casse » donnent mon avis.' },
         { p: "Power Apps, de Microsoft, se paie par utilisateur, ou par utilisateur et par application : comptez-les avant de choisir." },

@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { variation, compareKpi, selectStrikingDistance, selectLowCtr, trackKeywords, movers, toRow, expectedCtr } from '../lib/analysis.mjs';
+import { variation, compareKpi, selectStrikingDistance, selectLowCtr, trackKeywords, movers, toRow, expectedCtr, mergeAnchors } from '../lib/analysis.mjs';
 import { buildPeriods } from '../gsc-performance.mjs';
 import { diffIndexState, prioritize } from '../gsc-index.mjs';
 import { selectChanged } from '../indexnow.mjs';
@@ -12,6 +12,7 @@ import { buildAssertion, readServiceAccount, isConfigured } from '../gsc-auth.mj
 import { generateKeyPairSync, createVerify } from 'node:crypto';
 
 const data = JSON.parse(readFileSync(new URL('./fixtures/gsc-page-query.json', import.meta.url), 'utf8'));
+const anchors = JSON.parse(readFileSync(new URL('./fixtures/gsc-ancres.json', import.meta.url), 'utf8'));
 
 test('variation : delta, pourcentage, précédent nul ou absent', () => {
   assert.deepEqual(variation(150, 100), { current: 150, previous: 100, delta: 50, pct: 50 });
@@ -96,6 +97,28 @@ test('movers : hausses, baisses et pages disparues', () => {
   );
   assert.deepEqual(m.up.map((r) => [r.path, r.delta]), [['/a', 60]]);
   assert.deepEqual(m.down.map((r) => [r.path, r.delta]), [['/b', -40], ['/c', -20]]);
+});
+
+test('ancres : clics et impressions ajoutés à la page, position pondérée par les impressions', () => {
+  const page = 'https://waimia.com/blog/claude-pro-vs-team';
+  const of = (rows) => mergeAnchors(rows).filter((r) => r.page.startsWith(page));
+  assert.deepEqual(of(anchors.last28.byPage), [{ page, clicks: 16, impressions: 1171, ctr: 0.0137, position: 7 }]);
+  assert.deepEqual(of(anchors.previous28.byPage), [{ page, clicks: 17, impressions: 615, ctr: 0.0276, position: 7.1 }]);
+  // L'ordre de Google ne compte pas : une ancre rendue avant la page n'en prend pas la place.
+  assert.deepEqual(of([...anchors.last28.byPage].reverse()), of(anchors.last28.byPage));
+});
+
+test('ancres : une ligne par page et par requête, une ligne seule reste intacte, position absente reste null', () => {
+  const row = (page, query, impressions, position, clicks = 0) => ({ page: `https://waimia.com${page}`, query, clicks, impressions, ctr: 0, position });
+  const alone = row('/b', 'autre', 7, 3.3);
+  const rows = [row('/a', 'une', 30, 10, 3), row('/a#x', 'une', 10, 2, 1), row('/a#x', 'deux', 5, 4), alone];
+  const merged = mergeAnchors(rows);
+  assert.deepEqual(merged[0], { page: 'https://waimia.com/a', query: 'une', clicks: 4, impressions: 40, ctr: 0.1, position: 8 });
+  assert.deepEqual(merged.map((r) => [r.query, r.impressions]), [['une', 40], ['deux', 5], ['autre', 7]]);
+  assert.equal(merged[2], alone);
+  assert.equal(rows[0].impressions, 30, 'les lignes reçues ne sont pas modifiées');
+  assert.equal(mergeAnchors([{ ...row('/a', undefined, 9, null) }, { ...row('/a#x', undefined, 1, null) }])[0].position, null);
+  assert.deepEqual(mergeAnchors([{ page: null, impressions: 1 }, { page: null, impressions: 2 }]).map((r) => r.impressions), [3], 'jamais d\'exception : le résumé est hors du try des étapes');
 });
 
 test('toRow : ligne Search Analytics vers objet nommé', () => {
@@ -206,6 +229,45 @@ test('résumé : KPI, position 8 à 20 et mots-clés à partir des données Sear
   assert.deepEqual(summary.performance.strikingDistance.map((r) => r.path), ['/services/automatisation-n8n', '/formations/n8n', '/formations/make']);
   assert.equal(summary.keywords.visible, 1);
   assert.equal(summary.keywords.rows[0].positionDelta, -5.5);
+});
+
+// Le 23 décembre 2026, latest.json annonçait deux hausses : /blog/claude-pro-vs-team de 1 à 1 056 impressions et
+// /blog/application-metier-exemples-pme de 4 à 2 029. Une ancre avait pris la place de la page dans la période
+// précédente : la première était à 612, et la seconde, à 3 600, avait en réalité perdu 44 % de ses impressions.
+test('résumé : /blog/claude-pro-vs-team, 612 puis 1 056 impressions, ses ancres n\'écrasent plus la page', () => {
+  const none = { clicks: 0, impressions: 0, ctr: 0, position: 0 };
+  const period = (p) => ({ ...p, totals: none, byQuery: [] });
+  const perf = { periods: { last7: period(anchors.last28), previous7: period(anchors.previous28), last28: period(anchors.last28), previous28: period(anchors.previous28) } };
+  const before = structuredClone(perf);
+  const keyword = (query, target) => ({ query, target, cluster: 'claude', priority: 1, volume: 0, difficulty: 0 });
+  const { performance, keywords } = buildSummary({ week: '2026-W52', generatedAt: 'x', steps: {}, perf, keywords: [keyword('claude pro vs team', '/blog/claude-pro-vs-team'), keyword('applicatif métier', '/blog/application-metier-exemples-pme'), keyword('forward deployed engineer', '/blog/forward-deployed-engineer'), keyword('formation ia entreprise', '/formations/ia-entreprise')] });
+  const path = '/blog/claude-pro-vs-team';
+  const falling = '/blog/application-metier-exemples-pme';
+
+  // Ancres additionnées : 612 + 3 puis 1 056 + 115 ; 3 600 + 16 puis 2 029, sans ancre.
+  assert.deepEqual(performance.pageMovers, {
+    up: [{ path, impressions: 1171, previousImpressions: 615, delta: 556, position: 7, previousPosition: 7.1, clicks: 16 }],
+    down: [{ path: falling, impressions: 2029, previousImpressions: 3616, delta: -1587, position: 30.8, previousPosition: 30.4, clicks: 0 }],
+  });
+  assert.deepEqual(performance.topPages.map((r) => [r.path, r.impressions, r.clicks]), [[falling, 2029, 0], [path, 1171, 16]], 'les mêmes chiffres que dans les mouvements');
+  // CTR jugé sur la ligne propre de la page (1,52 %, au-dessus du seuil de 1,5 %) : ni une ancre à 33 impressions
+  // sans clic, ni la somme (1,37 %) ne la font passer pour faible.
+  assert.deepEqual(performance.lowCtrPages.map((r) => [r.path, r.impressions]), [[falling, 2029]]);
+  // Même règle pour la distance de frappe : la ligne propre de la page, même si une ancre passe les seuils.
+  const striking = (p) => buildSummary({ week: 'x', generatedAt: 'x', steps: {}, perf: p }).performance.strikingDistance.filter((r) => r.query === 'claude pro vs team');
+  const own = [{ query: 'claude pro vs team', path, position: 10.9, impressions: 18, clicks: 1, ctr: 0.0556 }];
+  assert.deepEqual(striking(perf), own);
+  const seen = structuredClone(perf);
+  seen.periods.last28.byPageQuery.push({ page: `https://waimia.com${path}#prix`, query: 'claude pro vs team', clicks: 0, impressions: 60, ctr: 0, position: 9 });
+  assert.deepEqual(striking(seen), own);
+
+  const [team, applicatif, engineer, formation] = keywords.rows;
+  assert.deepEqual([team.position, team.previousPosition, team.positionDelta, team.impressions], [10.2, 8.8, 1.4, 26]);
+  assert.equal(applicatif.previousPosition, 35.3, '167 impressions en position 37,3 et 12 en position 7');
+  assert.equal(team.cannibalisation, null, 'une page et ses ancres ne se cannibalisent pas');
+  assert.equal(engineer.cannibalisation, null, 'deux écritures de la requête, une seule page');
+  assert.deepEqual(formation.cannibalisation, ['/formations', '/formations/ia-entreprise']);
+  assert.deepEqual(perf, before, 'le relevé de Google n\'est pas modifié');
 });
 
 test('compte de service : absence, JSON invalide, base64, assertion JWT vérifiable', () => {

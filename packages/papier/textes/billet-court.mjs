@@ -77,7 +77,7 @@ export default {
         { p: "Avec Duet, l'agent juge seul qu'un sujet vous concerne. Il repère la facture qui échoue avant vous, et c'est tout son intérêt. Mais Anthropic reconnaît qu'il peut mal interpréter une conversation ou mal juger l'urgence." },
         { p: "Entre un agent dont je connais le déclencheur et un agent dont il faudrait auditer le jugement, je prends le premier, et c'est pourquoi Duet passe en dernier pour une équipe." },
         { p: "Deux autres critères tranchent vite. L'administration d'abord : un administrateur Team ou Enterprise règle Cowork ; Duet reste l'assistant d'une personne, même si le propriétaire d'un compte Team peut l'activer ou le couper ; Managed Agents se pilote dans le code." },
-        { p: "Les données ensuite : d'après les pages d'Anthropic, aucune des trois voies ne propose de stockage en Europe, et pour Duet, ni l'annonce ni la page de sécurité ne mentionnent la localisation." },
+        { p: "Les données ensuite : chez Anthropic, aucune des trois voies ne stocke en Europe, et pour Duet, ni l'annonce ni la page de sécurité ne mentionnent la localisation. Managed Agents existe aussi [sur Amazon Bedrock](/ressources/guides/claude-managed-agents), en aperçu, avec un stockage dans la région européenne choisie." },
         { p: "Duet et Managed Agents partagent une brique : selon Anthropic, Duet reprend la conception des identifiants de Managed Agents, ce qui l'empêche de voir directement vos mots de passe et vos jetons. Les deux produits ont cela en commun, pas leur usage." }] },
     { id: 'quand-cowork', h2: 'Cowork, le choix par défaut',
       corps: [

@@ -11,9 +11,9 @@ export default {
 
   sections: [
     { id: 'heros', fond: 'rue, jour (clair)', img: '/images/simon/simon-beros.webp',
-      fil: [['Accueil', '/'], ['Le studio', '/agence'], ['Simon Beros']],
+      fil: [['Accueil', '/'], ['L’agence', '/agence'], ['Simon Beros']],
       h1: 'Simon Beros, ingénieur en systèmes IA',
-      reponse: "Je suis Simon Beros, et [Waimia](/) est mon studio. Je conçois et je construis des systèmes d'intelligence artificielle pour les TPE et PME : des automatisations, des agents IA, des applications métier, que je mets en production moi-même. Waimia est une agence IA basée à Bordeaux et active à distance partout en France.",
+      reponse: "Je suis Simon Beros, et [Waimia](/) est mon agence. Je conçois et je construis des systèmes d'intelligence artificielle pour les TPE et PME : des automatisations, des agents IA, des applications métier, que je mets en production moi-même. Waimia est une agence IA basée à Bordeaux et active à distance partout en France.",
       suite: "Vous venez sans doute d'un article que j'ai signé. Avant de me croire, lisez [ce que je vous déconseille de m'acheter](#contre).",
       boutons: [['15 min avec Simon', 'APPEL']],
       mention: 'Appel direct avec Simon, sans commercial. Gratuit, 15 minutes, pour une question précise.',

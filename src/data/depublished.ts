@@ -85,7 +85,7 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/blog/essai-pillar-ia-pme-2026': '/blog/ia-pme-guide-complet-2026',
   // Articles hors positionnement (agence web / marketing).
   '/blog/landing-page-qui-convertit-methode-2026': '/services/landing-pages-tunnels',
-  '/blog/webflow-vs-wordpress-vs-site-code-ia-2026': '/services/site-web-ia',
+  '/blog/webflow-vs-wordpress-vs-site-code-ia-2026': '/services/webflow',
   // Article publicitaire retiré sans redirection (9 impressions GSC, était en production) :
   // vers la page publicité, republiée à la fusion VirtuoseWeb (23 novembre 2026).
   '/blog/google-ads-vs-meta-ads-pme-2026': '/services/publicite-en-ligne',

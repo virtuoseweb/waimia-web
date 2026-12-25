@@ -1,158 +1,306 @@
-# G1 · E-mails aux éditeurs de listicles
+# G1 · Listes d'agences : les pages, les contacts, les messages
 
-Brouillons pour Simon. Rien n'est envoyé. L'envoi, la recherche des adresses et la décision de payer une inclusion restent à Simon.
+État au 25 décembre 2026. Rien n'est envoyé : chaque envoi est fait par Simon. Rien ne s'achète (décision du 25 décembre 2026).
 
-Tâche : G1 du lot G (rapport du pack, chap. 10, action G1). Le registre `24-tri-R2.tsv` et la checklist du rapport nomment le fichier `docs/seo/outreach/listicles.md` ; ce livrable est écrit à `docs/seo/netlinking/g1-emails-listicles.md` comme demandé par le brief du lot. À aligner dans le registre.
+Pourquoi ces listes : les assistants IA nomment une petite agence surtout quand un autre site la cite. ChatGPT recommande Waimia parce que Move On la cite ([relevé des 10 et 11 décembre](../geo-releve-2026-12-10.md)).
 
-## À savoir avant d'envoyer
+## Avant d'envoyer
 
-1. **Adresses des éditeurs : aucune dans les sources.** Chaque e-mail porte `[adresse à trouver]` et `[prénom du contact]`. Aucun nom de contact n'est inventé.
-2. **Clients cités : accord à obtenir.** Le plan d'annuaires interdit de nommer un client sans son accord écrit (`backlinks-annuaires.md:65`). Les trois références ci-dessous sont des cas publiés sur waimia.com, mais chaque mention est marquée `[client à confirmer]` : retirer la ligne si l'accord manque.
-3. **Pas de certification Claude.** Le rapport propose de citer « Claude Certified Architect dès obtention » (RC:1627). Elle n'est pas obtenue (RC:7226) et la formule est interdite par la règle de fond (`ROUTINE.md:305`). Elle n'apparaît nulle part ici.
-4. **Qualiopi** : formule exacte de la règle, « Formations dispensées via Akigora, organisme certifié Qualiopi » (`ROUTINE.md:305`). Jamais « CPF » ni « éligible ».
-5. **Inclusions payantes.** Le rapport signale que certains éditeurs facturent (RC:1681, « 0 à quelques centaines d'euros »). Le budget autorité est de 300 à 600 € sur 6 mois pour l'ensemble (RC:307, D5). Les e-mails demandent le tarif avant tout engagement ; aucun montant n'est promis.
-6. **Sortlist et La Fabrique du Net** reçoivent aussi une fiche (G2). Ici, la demande vise l'équipe éditoriale et les pages de classement ; le texte de la fiche vit dans `g2-fiches-annuaires.md`. Créer ou compléter la fiche avant d'écrire, pour que le lien du mail aboutisse sur du contenu.
-7. **« Waimia n'y figure pas ».** Les e-mails 1 et 5 affirment l'absence de Waimia du billet ou du classement ; le rapport la constate (RC:1620). Un classement change : vérifier sur la page de l'éditeur le jour de l'envoi, et retirer la phrase si Waimia y est.
-8. **Logo.** Le seul fichier trouvé est `public/og/logo.svg` : un pictogramme carré de 128 px, pas un logotype complet. À confirmer avec Simon avant de le joindre (voir questions en fin de fichier).
+1. Commencer par les fiches de [G2](g2-fiches-annuaires.md). La première étape, la boîte contact@waimia.com, donne une adresse au nom de l'agence.
+2. Envoyer à partir du lundi 4 janvier 2027 : entre Noël et le jour de l'an, un message se perd. Deux par jour, dans l'ordre.
+3. Rouvrir la page visée le jour de l'envoi. Si elle a changé, changer la phrase qui la décrit.
+4. Une seule relance, dix jours plus tard. Si la réponse est un tarif, remercier et s'arrêter.
+5. Noter l'envoi dans le tableau du bas. Les réponses se gardent ailleurs : ce dépôt est public.
 
-## Paragraphe de présentation (prêt à coller)
+Ce que les messages ne disent jamais : partenaire d'Anthropic, certifié, numéro un, un délai promis, un client en test, un prix qui n'est pas sur [/tarifs](https://waimia.com/tarifs).
 
-Version courte, pour un formulaire ou un commentaire :
+## Les dix messages, dans l'ordre d'envoi
 
-> Waimia est un studio IA français basé à Bordeaux. Il conçoit, intègre et fait tourner des agents IA, des automatisations (n8n, Make) et des logiciels sur mesure pour les PME et ETI, avec une spécialité : l'écosystème Claude d'Anthropic. Audit gratuit de 45 minutes, sprint de cadrage à prix fixe, tarifs publiés sur waimia.com/tarifs.
+### 1. Move On
 
-Version longue, pour l'e-mail ou une fiche éditoriale :
+- Page : [Les meilleures agences IA pour PME en France en 2026](https://move-on.agency/guides/agences-ia-pme-france/)
+- Destinataire : L'équipe Move On, adresse de l'éditeur (mentions légales). Autre voie : le formulaire <https://move-on.agency/contact/>
+- Envoi : e-mail à `contact@codecircle.fr`
+- Objet : Votre guide des agences IA : trois corrections sur Waimia
 
-> Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les PME et ETI. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n. Fondé par Simon Beros, qui conçoit et déploie lui-même les systèmes, le studio est basé à Bordeaux et intervient dans toute la France. Les prix sont publics : audit gratuit de 45 minutes, sprint de cadrage à 999 € HT (10 heures, prix fixe), pilote à partir de 2 000 € HT, maintenance à partir de 99 € HT par mois. Formations dispensées via Akigora, organisme certifié Qualiopi : 2 000 € HT la session de 10 heures, 4 000 € HT la session de 20 heures, prix par session et non par participant.
+```text
+Bonjour,
 
-Ligne optionnelle de réalisations, à n'ajouter qu'avec l'accord de chaque client :
+Je suis Simon Beros, de Waimia, l'une des 13 agences de votre guide « Les meilleures agences IA pour PME ». Trois points ont changé depuis votre relevé du 6 novembre :
 
-> Réalisations publiées sur waimia.com/cas-clients : un serveur MCP pour l'agence Inbound Value `[client à confirmer]`, un agent IA sur Notion et une base de connaissance sur Drive pour Les Carnets de Montpellier `[client à confirmer]`, un site Astro livré en 6 semaines pour Amploi, PageSpeed 100/100 mesuré le 5 octobre 2026 `[client à confirmer]`. Un agent de service après-vente est en cours chez Brow.X Professionnel (e-commerce Shopify), avec validation humaine avant chaque envoi `[client à confirmer]`.
+1. Le siège est à Bordeaux, maintenant aussi dans mes mentions légales.
+2. Le cadrage à 999 € HT est devenu facultatif. Je le déduis du projet signé sous 30 jours. Votre guide sur le prix d'un audit écrit que ma page ne le précise pas : elle le fait désormais.
+3. Je publie plus de trois cas clients.
 
-Les chiffres des cas portent sur le site livré (Amploi) ; le cas Carnets de Montpellier chiffre aussi son volet site (40+ articles, 2 000 membres et plus de 4 000 inscrits à la lettre en décembre 2026), pas l'agent IA. Ne pas les présenter comme des résultats d'IA.
+La grille à jour : https://waimia.com/tarifs
 
-## Les six e-mails
+Pouvez-vous corriger ces trois points dans vos guides ? Si un autre détail vous semble flou, écrivez-moi.
 
-Expéditeur : Simon Beros, `contact@virtuoseweb.fr`, +33 6 20 61 56 93 (`src/site.config.ts:23,27`). Aucune adresse `@waimia.com` : le domaine n'a pas de MX (`dig +short MX waimia.com` vide le 06/12/2026 ; `backlinks-annuaires.md:81` ; leçon « Adresse e-mail affichée » de `AGENTS.md`).
+Simon Beros, Waimia
+```
 
-### 1. codeur.com · billet « agences d'automatisation IA »
+### 2. Koïno
 
-Cible : `codeur.com/blog/agences-automatisation-ia`, DR 77, classé sur « agence automatisation ia » (RC:626, RC:1627). Codeur est aussi une plateforme à abonnement (109,90 € HT par mois pour une agence, `backlinks-annuaires.md:133`) : ne rien souscrire sans Simon.
+- Page : [TOP 10 des agences IA à Bordeaux (2026)](https://www.koino.fr/articles/top-10-agences-ia-bordeaux-2026)
+- Destinataire : Maxence Morin, auteur, cofondateur et président. Autre voie : le formulaire <https://www.koino.fr/contact>
+- Envoi : e-mail à `contact@koino.fr`
+- Objet : Top 10 des agences IA à Bordeaux : Waimia y a son siège
 
-**À** : `[adresse à trouver]`
-**Objet** : Waimia, studio d'automatisation IA à Bordeaux : une place dans votre billet ?
+```text
+Bonjour,
 
-Bonjour `[prénom du contact]`,
+Votre top 10 des agences IA à Bordeaux ne garde que des implantations vérifiables dans la région. Celle de Waimia l'est : siège au 221 avenue de la République, à Bordeaux.
 
-Je dirige Waimia, un studio IA basé à Bordeaux. Votre billet sur les agences d'automatisation IA se classe sur la requête « agence automatisation ia », et Waimia n'y figure pas.
+Il manque un cas à la liste. Pour une très petite entreprise, vous indiquez Natural-Net, à éviter pour un agent complexe. Chez BeTomorrow, l'agent prêt à l'emploi démarre à 17 000 € HT. Je travaille entre les deux : un premier agent IA dès 2 000 € HT, avec Claude ou n8n, mis en service et expliqué à une personne de l'équipe. Je le conçois et je le construis seul.
 
-Nous construisons des automatisations n8n et Make, des agents IA avec validation humaine et des intégrations de Claude pour des PME et ETI. Ce qui peut intéresser vos lecteurs : nos prix sont publics (audit gratuit de 45 minutes, sprint de cadrage à 999 € HT, pilote dès 2 000 € HT) et nos réalisations sont en ligne, sur waimia.com/cas-clients.
+Les projets, un par page : https://waimia.com/cas-clients
 
-Pouvez-vous étudier un ajout ? Je vous envoie le texte de présentation qui convient à votre format. Si l'inclusion est payante, dites-moi le tarif avant : je ne m'engage pas sans le connaître.
+Pouvez-vous noter Waimia sur vos six critères ? S'il en manque un, dites-moi lequel.
 
-Simon Beros, Waimia · contact@virtuoseweb.fr · +33 6 20 61 56 93
+Simon Beros, Waimia
+```
 
-### 2. La Fabrique du Net · classement « intelligence artificielle »
+### 3. Digitiz
 
-Cible : `lafabriquedunet.fr/agences/…intelligence-artificielle`, DR 76 (RC:1627). Le gratuit n'offre aucun lien déclaré, le Premium coûte 139 € HT par mois (`backlinks-annuaires.md:31`, `:115`). Le rapport ne retient le Premium que si les demandes suivent (RC:3023).
+- Page : [Les 10 meilleurs consultants IA freelance en France](https://digitiz.fr/consultants-ia-freelance/)
+- Destinataire : Loïc Frissard, auteur et fondateur, adresse affichée dans l'encadré de l'auteur. Autre voie : contact@digitiz.fr, adresse donnée par le site pour entrer dans l'annuaire
+- Envoi : e-mail à l'adresse affichée dans l'encadré de l'auteur, ou contact@digitiz.fr
+- Objet : Consultants IA freelance : un indépendant à Bordeaux
 
-**À** : `[adresse à trouver]`
-**Objet** : Waimia, agence IA à Bordeaux : fiche et classement
+```text
+Bonjour Loïc,
 
-Bonjour `[prénom du contact]`,
+Votre sélection de consultants IA freelance va du Havre à Pau, sans personne à Bordeaux. J'y travaille seul, en mon nom (Waimia est ma marque), pour des TPE et des PME.
 
-Je viens de créer (ou de compléter) la fiche de Waimia sur La Fabrique du Net `[lien de la fiche, après publication]`. Waimia est un studio IA basé à Bordeaux : agents IA, automatisations, logiciels sur mesure, avec une spécialité sur Claude et n8n.
+Vous conseillez de vérifier les cas publiés et la suite du projet. Mes cas nomment le client et disent quand un chiffre a été mesuré, ou s'il est estimé. La suite est écrite aussi : un entretien dès 99 € HT par mois, sans engagement. Un premier système démarre à 2 000 € HT. Je construis surtout des agents avec Claude et des automatisations n8n.
 
-Je souhaite figurer dans votre classement des agences en intelligence artificielle. Deux éléments pour vous faciliter la vérification : un fondateur identifiable, qui réalise lui-même les missions, et des tarifs publiés sans détour (audit gratuit de 45 minutes, sprint de cadrage 999 € HT, pilote dès 2 000 € HT).
+Les projets : https://waimia.com/cas-clients
 
-Quels critères appliquez-vous pour entrer dans le classement ? Et que change l'offre Premium, concrètement, pour la place dans la liste ?
+Voulez-vous m'ajouter à la sélection ? Je vous envoie ma fiche dans votre format, références et date de création comprises.
 
-Simon Beros, Waimia · contact@virtuoseweb.fr · +33 6 20 61 56 93
+Simon Beros
+```
 
-### 3. Sortlist · pages « intelligence artificielle »
+### 4. AI Automation DB
 
-Cible : `sortlist.fr/s/intelligence-artificielle/paris-fr`, DR 76 (RC:624). Sortlist capte environ 20 % du trafic de la requête « agence ia » (RC:221). Le profil gratuit n'a pas de lien ; le lien est réservé à Sortlist+ à 129 € par mois (page .com, `backlinks-annuaires.md:31`, `:116`). Ce message ne remplace pas la fiche : la créer d'abord.
+- Page : [Waimia (agency profile)](https://www.aiautomationdb.com/ai-automation-agencies/waimia)
+- Destinataire : Formulaire de contact du site : nom, e-mail, adresse du site (facultatif), message
+- Envoi : par le [formulaire](https://www.aiautomationdb.com/contact)
+- Objet : Waimia listing: four corrections
 
-**À** : `[adresse à trouver]`
-**Objet** : Waimia (Bordeaux) : référencement dans la catégorie intelligence artificielle
+```text
+Hello,
 
-Bonjour `[prénom du contact]`,
+I run Waimia, an AI agency listed in your directory. Four facts on that profile are wrong or out of date, and the first one loses enquiries:
 
-Waimia est un studio IA indépendant, basé à Bordeaux, pour les PME et ETI de toute la France. Ma fiche Sortlist est en ligne `[lien]`. J'aimerais comprendre comment elle peut apparaître dans les pages « intelligence artificielle », y compris pour Bordeaux.
+1. The email shown does not work. Please replace it with contact@virtuoseweb.fr.
+2. Headquarters: Bordeaux, France, not Montpellier.
+3. The business was registered in October 2020. The Waimia brand dates from 2024.
+4. Pricing: the audit is free, a first system starts at EUR 2,000 excl. VAT, and the EUR 999 scoping sprint is now optional.
 
-Mes services : agents IA, automatisations n8n et Make, intégration de Claude, logiciels sur mesure, formation des équipes. Les prix sont publics sur waimia.com/tarifs. Les réalisations peuvent être documentées dans la fiche `[client à confirmer, un seul nom au départ]`.
+Every price is public: https://waimia.com/tarifs
 
-Un indépendant peut-il être référencé dans ces pages, et sur quels critères ? Si un avis client est requis, dites-le-moi : je le demande aux clients concernés plutôt que de remplir la fiche avec du vide.
+One more detail: I work alone, so the team is one person. Could you update the profile? Tell me if you need a proof for any of these points.
 
-Simon Beros, Waimia · contact@virtuoseweb.fr · +33 6 20 61 56 93
+Thank you,
+Simon Beros
+```
 
-### 4. Cloudlist · comparatif « agence dev IA »
+### 5. Impli
 
-Cible : `cloudlist.fr/comparatif/agence-dev-ia`, DR 31, environ 2 domaines référents sur la page (RC:624, RC:1627). Cité par le Mode IA de Google sur « quelle agence pour intégrer Claude dans une PME en France » (RC:3780).
+- Page : [Trouvez un expert Claude Code capable de faire avancer vos projets](https://www.impli.fr/expert/claude-code)
+- Destinataire : Édouard et Arnaud, fondateurs ; Agathe, partenariats. Formulaire du site : nom, société, téléphone, e-mail, besoin
+- Envoi : par le [formulaire](https://www.impli.fr/contact)
+- Objet : Page « Expert Claude Code » : un premier profil
 
-**À** : `[adresse à trouver]`
-**Objet** : Intégration de Claude et agents IA en PME : Waimia pour votre comparatif
+```text
+Bonjour Édouard, bonjour Arnaud,
 
-Bonjour `[prénom du contact]`,
+Sur votre page « Trouvez un expert Claude Code », l'aperçu des experts est vide : aucun profil n'apparaît. Je propose le mien.
 
-Votre comparatif « agence dev IA » apparaît dans les réponses de Google sur l'intégration de Claude en PME. C'est précisément ce que fait Waimia : configuration de Claude, connecteurs, charte d'usage, formation d'un référent, puis agents et automatisations quand le besoin est clair.
+Je suis indépendant à Bordeaux. Pour Createca, un centre d'art-thérapie, j'ai écrit cinq skills Claude qui tiennent lieu de logiciel d'administration. L'équipe demande une modification en français. L'agent la prépare, vérifie les pages, attend un accord, puis publie. Je construis aussi des automatisations n8n, et mes prix sont publics.
 
-Le studio est basé à Bordeaux, dirigé par Simon Beros, qui conçoit et déploie lui-même. Pour un comparatif, ce qui se vérifie : sprint de cadrage à 999 € HT pour 10 heures, pilote dès 2 000 € HT, audit gratuit de 45 minutes, le tout publié sur waimia.com/tarifs. Réalisations : waimia.com/cas-clients.
+Le projet en détail : https://waimia.com/cas-clients/createca
 
-Souhaitez-vous ajouter Waimia ? Je peux fournir la description, le logo et les éléments chiffrés dans votre format.
+Comment rejoint-on vos freelances : un échange, un test, une commission ? Je préfère connaître les conditions avant de créer un profil. Un appel de quinze minutes me va.
 
-Simon Beros, Waimia · contact@virtuoseweb.fr · +33 6 20 61 56 93
+Simon Beros, Waimia
+```
 
-### 5. koino · « Top 10 agences IA » 2026
+### 6. We Call Shotgun
 
-Cible : `koino.fr`, top 10 des agences IA 2026, DR 32, classé n° 11 sur « agence ia » (RC:1627, RC:7265). Cité par le Mode IA de Google sur trois prompts, dont « agence n8n en France pour une PME » et « meilleure agence IA à Bordeaux » (RC:3780 à 3793). Le rapport met koino en priorité (RC:53).
+- Page : [The best AI consulting firms in France, by the job you need done](https://wecallshotgun.com/blog/meilleurs-cabinets-conseil-ia-france-2026)
+- Destinataire : Toni Dos Santos, auteur et cofondateur. Le site répond en français
+- Envoi : e-mail à `hello@wecallshotgun.com`
+- Objet : Cabinets IA en France : un prix public pour un outil construit
 
-**À** : `[adresse à trouver]`
-**Objet** : Waimia, agence n8n et Claude à Bordeaux : une demande d'ajout
+```text
+Bonjour Toni,
 
-Bonjour `[prénom du contact]`,
+Votre guide des cabinets IA en France donne trois repères de prix : un diagnostic, une formation, un accompagnement. Aucun pour un outil construit. Et aux plus petites entreprises, il indique l'annuaire de France Num, sans nommer de prestataire.
 
-Waimia est une agence IA bordelaise pour PME et ETI : n8n et Make, agents IA, intégration de Claude, logiciels sur mesure. Je ne figure pas dans votre classement des agences IA, et je vous écris pour demander à y entrer, ou pour savoir ce qui manque à mon dossier.
+J'y suis référencé. Je dirige seul Waimia, à Bordeaux. Je construis des agents avec Claude et des automatisations n8n, dès 2 000 € HT pour un premier système, mise en service comprise. Vous écrivez ne pas développer de logiciel : nos métiers se complètent.
 
-Trois éléments utiles pour juger : les tarifs sont publics (audit gratuit de 45 minutes, sprint de cadrage 999 € HT, pilote dès 2 000 € HT) ; un cas publié montre un agent IA de service après-vente en cours de déploiement, avec validation humaine avant chaque envoi `[client à confirmer : Brow.X]` ; un autre, réalisé, est un serveur MCP pour une agence partenaire `[client à confirmer : Inbound Value]`.
+La grille est publique : https://waimia.com/tarifs
 
-Une conversation de dix minutes suffit si cela vous arrange. Et si l'ajout est payant, donnez-moi le tarif, je déciderai ensuite.
+Pouvez-vous citer Waimia parmi les cabinets qui construisent des outils, avec ce repère de prix ?
 
-Simon Beros, Waimia · contact@virtuoseweb.fr · +33 6 20 61 56 93
+Simon Beros
+```
 
-### 6. Le Quotidien des Entreprises · sélection 2026
+### 7. Le Quotidien des Entreprises
 
-Cible : `lequotidiendesentreprises.fr`, sélection 2026 pour les ETI, DR 37, environ 1 domaine référent (RC:626, RC:1627). Média, pas annuaire : le ton est celui d'une proposition d'information, sans exiger la place.
+- Page : [Les 3 meilleures agences SEO à Bordeaux en 2027](https://www.lequotidiendesentreprises.fr/entreprises/les-3-meilleures-agences-seo-a-bordeaux-en-2027/)
+- Destinataire : Axel Galtier, auteur. Adresse de la rédaction, ouverte aux propositions de tribune
+- Envoi : e-mail à `contact@lequotidiendesentreprises.fr`
+- Objet : Après vos agences SEO de Bordeaux, les agences IA ?
 
-**À** : `[adresse à trouver]`
-**Objet** : Sélection 2026 des prestataires IA pour les ETI : Waimia
+```text
+Bonjour Axel Galtier,
 
-Bonjour `[prénom du contact]`,
+Dans votre classement des agences SEO de Bordeaux, une seule affiche ses prix. Pour les agences IA de la ville, je n'ai pas trouvé d'équivalent dans vos pages. La question y est pourtant la même.
 
-Votre sélection 2026 de prestataires IA pour les ETI se lit sur la requête « agence automatisation ia ». Je dirige Waimia, studio IA à Bordeaux, qui travaille pour des PME et des ETI : agents IA, automatisations, logiciels sur mesure, formation des équipes.
+Je dirige l'une d'elles, Waimia, où je travaille seul : mon intérêt est déclaré. Je peux vous ouvrir mes chiffres : ce que contient un premier système à 2 000 € HT, ce que coûte une première année avec l'entretien, et les projets que je refuse.
 
-Si l'angle vous intéresse, je peux vous donner de la matière plutôt qu'une plaquette : le coût réel d'un premier système (sprint de cadrage 999 € HT, pilote dès 2 000 € HT, maintenance dès 99 € HT par mois) et ce qui casse en premier quand une ETI branche un agent sur ses outils. Réalisations en ligne sur waimia.com/cas-clients.
+Ma grille complète : https://waimia.com/tarifs
 
-Un échange téléphonique serait le plus simple. Me préciserez-vous si la sélection est ouverte à de nouveaux prestataires ?
+Un tel sujet vous intéresserait-il pour 2027 ? Je réponds par écrit ou au téléphone, et vous comparez avec qui vous voulez.
 
-Simon Beros, Waimia · contact@virtuoseweb.fr · +33 6 20 61 56 93
+Simon Beros
+```
 
-## Questions pour Simon
+### 8. Cloudlist
 
-1. Quelles sont les adresses (ou formulaires de contact) de chaque éditeur ? Aucune n'est dans les sources.
-2. Quels clients acceptent d'être nommés dans ces e-mails : Inbound Value, Les Carnets de Montpellier, Amploi, Brow.X Professionnel ? Sans accord, les lignes `[client à confirmer]` sautent.
-3. Le logo à joindre : `public/og/logo.svg` (pictogramme 128 px) convient-il, ou existe-t-il un logotype complet ?
-4. Jusqu'à quel montant acceptez-vous une inclusion payante, sachant que le budget autorité du rapport est de 300 à 600 € sur 6 mois pour tous les chantiers ?
-5. « Fait lui-même les missions » : l'affirmation est tirée de la voix éditoriale de Simon (`04-voix-redactionnelle.md`, section 2) et de la page tarifs. Vous la maintenez dans des e-mails extérieurs ?
+- Page : [Comparatif des agences Claude et Claude Code en France](https://www.cloudlist.fr/comparatif/agences-claude/)
+- Destinataire : La rédaction. Formulaire « Contacter l'équipe éditoriale » ; une adresse figure aussi dans les mentions légales
+- Envoi : par le [formulaire](https://www.cloudlist.fr/contact-regie/)
+- Objet : Comparatif des agences Claude : Waimia, à Bordeaux
 
-## Sources
+```text
+Bonjour,
 
-`RC` = `/private/tmp/claude-501/-Users-simonberos-waimia-web/5a527c91-c31e-409b-a9f5-d80bd831a808/scratchpad/pack-dl/rapport-complet.md` (rapport du pack). `WT` = le worktree `netlinking-geo`.
+Votre comparatif des agences Claude décrit onze prestataires avec la même grille, sans indication de budget. Je vous propose Waimia, que je dirige seul à Bordeaux pour des TPE et des PME.
 
-- Les six éditeurs, leur DR et l'argumentaire : RC:1627. Requête « agence automatisation ia » et « agence ia » : RC:624, RC:626. Priorité koino, impli, La Fabrique du Net, Sortlist : RC:53. Citations du Mode IA : RC:3780, RC:3793. koino classé n° 11 : RC:7265. Sortlist 20 % du trafic : RC:221. Absence de Waimia des listicles : RC:1620.
-- Énoncé d'entité : RC:884. Qualiopi via Akigora : RC:1738 et `docs/seo/ROUTINE.md:305`. Certification Claude non obtenue : RC:7226.
-- Budget autorité : RC:307 (D5). Inclusions payantes possibles : RC:1681. Premium La Fabrique du Net 139 € HT : RC:3023, `docs/seo/backlinks-annuaires.md:31`.
-- Prix : `src/data/pricing.ts` : plancher 2 000 € HT (`:28`, `:292`), sprint 999 € HT et 10 h (`:288`, `:289`), formations 10 h à 2 000 € et 20 h à 4 000 € par session (`:217` à `:220`, `:225` à `:228`), maintenance dès 99 € HT par mois (`:112`). Audit gratuit de 45 minutes : `src/data/pages/tarifs.json:29`.
-- Cas : `src/content/cases/inbound-value.json:34`, `les-carnets-de-montpellier.json:25`, `amploi.json:26`, `brow-x-professionnel.json:30`.
-- Coordonnées : `src/site.config.ts:23`, `:27`. Fiche d'identité et accord client : `docs/seo/backlinks-annuaires.md:65`.
-- Voix : `docs/directives/04-voix-redactionnelle.md`.
+Selon vos trois critères. L'offre : relier Claude aux outils d'une entreprise, avec un prix de départ publié. Les compétences : serveurs MCP, skills, agents. Les éléments publics : un serveur MCP livré à l'agence Inbound Value, cinq skills livrés au centre Createca.
+
+Je ne suis pas partenaire Anthropic : le programme demande dix personnes certifiées.
+
+L'offre en détail : https://waimia.com/services/integration-claude
+
+Souhaitez-vous examiner cette candidature à votre prochaine mise à jour ? Je remplis votre grille si vous me l'envoyez.
+
+Simon Beros
+```
+
+### 9. Les Makers
+
+- Page : [Agences de création d'agents IA en France : notre sélection 2027 par taille d'entreprise](https://lesmakers.fr/agence-creation-agent-ia/)
+- Destinataire : Matthieu Verne, auteur. Formulaire du site : nom, e-mail, message
+- Envoi : par le [formulaire](https://lesmakers.fr/contact/)
+- Objet : Agents IA pour une TPE : une deuxième adresse, à Bordeaux
+
+```text
+Bonjour Matthieu,
+
+Votre sélection d'agences d'agents IA range les prestataires par taille d'entreprise. Pour les TPE et les artisans, elle ne donne qu'une agence web des Bouches-du-Rhône. Je vous propose une deuxième adresse : Waimia, l'agence IA que je tiens seul à Bordeaux.
+
+Vous conseillez de demander à voir un agent en service chez un client comparable. En voici un : un historien, qui tient un média local, confie à un agent la recherche dans ses documents. Chez moi, un premier agent démarre à 2 000 € HT.
+
+Le cas : https://waimia.com/cas-clients/les-carnets-de-montpellier
+
+Pouvez-vous l'examiner pour la ligne TPE ? Je n'achète pas de mention, mais je réponds à toutes vos questions.
+
+Simon Beros
+```
+
+### 10. Codeur.com
+
+- Page : [Les meilleures agences d'automatisation IA](https://www.codeur.com/blog/agences-automatisation-ia/)
+- Destinataire : Léna Buffa, autrice. Autre voie : le formulaire <https://www.codeur.com/contact-form>
+- Envoi : e-mail à `contact@codeur.com`
+- Objet : Agences d'automatisation IA : une fiche avec ses prix
+
+```text
+Bonjour Léna,
+
+Votre sélection d'agences d'automatisation IA s'adresse aussi aux TPE, et aucune des neuf fiches n'indique de prix. C'est souvent leur première question.
+
+Je dirige seul Waimia, une agence IA de Bordeaux, et mes prix sont publics : un premier système dès 2 000 € HT, un entretien dès 99 € HT par mois, sans engagement. Un exemple livré : chez Amploi, l'équipe donne un sujet, un agent écrit la page et la met en ligne. Douze heures de publication tiennent en une heure d'échange, selon notre estimation de décembre 2026.
+
+Le cas complet : https://waimia.com/cas-clients/amploi
+
+Voulez-vous ajouter Waimia ? Je cherche une place rédactionnelle, pas un article sponsorisé.
+
+Simon Beros
+```
+
+## Les pages contrôlées
+
+Chaque page a été ouverte le 25 décembre 2026, et le mot « Waimia » cherché dans son texte. Deux exceptions, car ces sites refusent les robots. De La Fabrique du Net, nous avons vu des copies d'archive : la liste de Bordeaux du 12 juillet 2026, les tarifs du 19 novembre 2026. De Sortlist, seulement la page d'inscription, dans une copie du 13 août 2025.
+
+« Non dit » veut dire que la page n'annonce ni prix ni inscription : l'éditeur choisit.
+
+### Listes et comparatifs
+
+| Page | Auteur et date affichés | Waimia citée | Entrée | Contact public |
+| --- | --- | --- | --- | --- |
+| [Move On, agences IA pour PME](https://move-on.agency/guides/agences-ia-pme-france/) et cinq autres guides | L'équipe Move On, relevé du 06/11/2026 | **Oui, dans six guides** | Non dit : cinq critères écrits, sans classement | contact@codecircle.fr, [formulaire](https://move-on.agency/contact/) |
+| [Koïno, top 10 à Bordeaux](https://www.koino.fr/articles/top-10-agences-ia-bordeaux-2026) | Maxence Morin, 15/08/2026, mis à jour le 01/12/2026 | Non | Non dit : six critères publiés | contact@koino.fr, [formulaire](https://www.koino.fr/contact) |
+| Koïno, cinq autres listes : [France](https://www.koino.fr/articles/top-10-des-agences-ia-en-france-2026-tarifs-clients-exemples), [n8n](https://www.koino.fr/articles/top-10-agences-n8n-france-2026-comparatif), [automatisation](https://www.koino.fr/articles/meilleures-agences-automatisation-ia-france-2026), [agents](https://www.koino.fr/articles/top-10-agences-developpement-agent-ia-sur-mesure-2026), [diagnostic](https://www.koino.fr/articles/diagnostic-ia-pme-top-10-agences-cabinets-2026) | Maxence Morin, 2026 | Non | Non dit | Idem |
+| [Digitiz, consultants IA freelance](https://digitiz.fr/consultants-ia-freelance/) | Loïc Frissard, 18/11/2026 | Non | Non dit : aucune place partenaire sur la page ; le contact du site reçoit les demandes d'inscription à l'annuaire | contact@digitiz.fr, [formulaire](https://digitiz.fr/contact/) |
+| [Digitiz, agences IA](https://digitiz.fr/agences-ia/) | Loïc Frissard, 26/10/2026, mis à jour le 16/12/2026 | Non | Partenariat pour 8 places sur 16, étiquetées « Agence partenaire » ; non dit pour les autres | Idem |
+| [Digitiz, agences SEO](https://digitiz.fr/agences-seo/) | Loïc Frissard, 16/10/2026 | Non | Partenariat pour 10 places sur 22 | Idem |
+| [Digitiz, agences Google Ads](https://digitiz.fr/agences-google-ads/) | Loïc Frissard, 23/12/2026 | Non | Partenariat pour 8 places sur 23 | Idem |
+| [Digitiz, agences GEO](https://digitiz.fr/agences-geo/) et [no-code](https://digitiz.fr/agences-no-code/) | Loïc Frissard, 16/12 et 15/12/2026 | Non | Partenariat pour 9 places sur 18 dans la liste GEO | Idem |
+| [AI Automation DB, fiche Waimia](https://www.aiautomationdb.com/ai-automation-agencies/waimia) | La rédaction, sans date | **Oui**, avec des faits à corriger | Gratuite | [Formulaire](https://www.aiautomationdb.com/contact) |
+| [Impli, expert Claude Code](https://www.impli.fr/expert/claude-code) | Impli, sans date | Non | Non dit : conditions à demander | [Formulaire](https://www.impli.fr/contact) |
+| Impli, agences [n8n](https://www.impli.fr/agences/n8n), [automatisation](https://www.impli.fr/agences/automatisation), [IA](https://www.impli.fr/agences/ia), [agents IA](https://www.impli.fr/agences/agents-ia) | Édouard, 2026 | Non | Non dit : une place payée porte la mention « sponsorisé » ou « partenaire » | Idem |
+| [Impli, agences Claude](https://www.impli.fr/agences/claude) | Édouard, 2026 | Non | Impossible : partenaires d'Anthropic seulement | Idem |
+| [We Call Shotgun, cabinets IA en France](https://wecallshotgun.com/blog/meilleurs-cabinets-conseil-ia-france-2026) | Toni Dos Santos, 12/06/2026, mis à jour le 22/12/2026 | Non | Non dit : corrections reçues par écrit | hello@wecallshotgun.com |
+| [Le Quotidien des Entreprises, agences SEO à Bordeaux](https://www.lequotidiendesentreprises.fr/entreprises/les-3-meilleures-agences-seo-a-bordeaux-en-2027/) | Axel Galtier, 01/12/2026 | Non | Non dit : critères publiés ; articles sponsorisés vendus à part | contact@lequotidiendesentreprises.fr |
+| [Cloudlist, agences Claude](https://www.cloudlist.fr/comparatif/agences-claude/) et [développement IA](https://www.cloudlist.fr/comparatif/agence-dev-ia/) | La rédaction, 16/10 et 14/10/2026 | Non | Non dit : trois critères publiés ; offres de visibilité payantes à part | [Formulaire](https://www.cloudlist.fr/contact-regie/) |
+| [Les Makers, agents IA par taille d'entreprise](https://lesmakers.fr/agence-creation-agent-ia/) | Matthieu Verne, 16/12/2026 | Non | Non dit : une seule des quatre agences y a un lien | [Formulaire](https://lesmakers.fr/contact/) |
+| [Codeur.com, automatisation IA](https://www.codeur.com/blog/agences-automatisation-ia/) | Léna Buffa, 18/02/2026, mis à jour le 07/12/2026 | Non | Non dit : places payées signalées « Sponsorisé » | contact@codeur.com, [formulaire](https://www.codeur.com/contact-form) |
+
+### Annuaires
+
+| Annuaire | Waimia citée | Entrée | Suite |
+| --- | --- | --- | --- |
+| [Entreprise.ai](https://entreprise.ai/) | Non | Gratuite, aucune place payante | Fiche prête, G2 |
+| [La Fabrique du Net](https://www.lafabriquedunet.fr/), top 9 des agences IA à Bordeaux, Joseph-Désiré Adjembimande | Non, sur la copie de juillet 2026 | Gratuite ; options payantes | Fiche prête, G2 |
+| [Cofounderbase](https://www.cofounderbase.com/agency/waimia-com/) | **Oui**, avec des faits à corriger | Gratuite ; options payantes | Texte prêt, G2 |
+| [Sortlist](https://www.sortlist.fr/) | Non vérifié : liste fermée aux robots, à regarder à l'inscription | Gratuite ; réponses aux projets payantes | Fiche prête, G2 |
+| [France Num](https://www.francenum.gouv.fr/activateurs/beros-simon) | **Oui** | Gratuite | Texte prêt, G2 |
+| [Claude Partners](https://claudepartners.fr/) | Non | Gratuite, 20 % de commission si une mission démarre ; service sans lien avec Anthropic | Plus tard |
+
+### Pages écartées
+
+Aucune ne cite Waimia.
+
+| Page | Entrée | Contact public | Pourquoi écartée |
+| --- | --- | --- | --- |
+| [Salesdorado, intégrateurs CRM](https://salesdorado.com/crm/integrateurs-crm/), Maxime Ben Bouaziz, 26/11/2026 | Impossible | [Formulaire](https://salesdorado.com/contact/) | Un intégrateur de moins de dix salariés y est remplacé. Le site prend des auteurs invités : voir [G5](g5-contenus-invites.md) |
+| [Comparateur-IA, annuaire des agences](https://comparateur-ia.com/agences-ia/) | Payante : 39 € TTC | [Formulaire](https://comparateur-ia.com/agences-ia/inscription/) | Rien ne s'achète |
+| [French Tech Bordeaux](https://www.frenchtechbordeaux.com/adhesion) | Payante : 150 € par an au moins | Formulaire d'adhésion | Rien ne s'achète |
+| [L'Essentiel de l'Éco, top 10 des agences IA](https://lessentieldeleco.fr/10190-top-10-des-meilleures-agences-ia-en-france-en-2027/), David Bayle, 18/12/2026 | Non dit | redaction@lessentieldeleco.fr | Dix agences nationales. La rubrique Tribunes nous convient mieux : voir G5 |
+| [Le Quotidien des Entreprises, rubrique Zoom](https://www.lequotidiendesentreprises.fr/), deux sélections d'agences IA, Marc-Etienne Bayle, 21/09 et 19/12/2026 | Non dit | contact@lequotidiendesentreprises.fr | Le message porte sur un sujet bordelais, plus utile à ses lecteurs |
+| [Jedha, agences d'automatisation](https://www.jedha.co/formation-ia/meilleures-agences-automatisation-no-code), Julien Fournari, 15/12/2026 | Non dit | Admissions de l'école seulement | Personne à qui écrire |
+| [Blog IA, top 10 des agences](https://blog-ia.com/top-10-agences-ia-france/), 22/09/2026 | Non dit | Aucun trouvé | Personne à qui écrire |
+| [Tool Advisor, agences web à Bordeaux](https://tool-advisor.fr/agence-web/agence-web-bordeaux/), Marika Moliner, 22/04/2025 | Non dit | hello@tool-advisor.fr | Agences web, liste d'avril 2025 |
+| [Catalogue de solutions IA de la DGE et de Hub France IA](https://www.entreprises.gouv.fr/la-dge/actualites/la-dge-et-hub-france-ia-publient-une-liste-de-solutions-dia-adaptees-aux-pme-et) | Impossible | | Réservé aux éditeurs de solutions ; l'appel est clos |
+| Guides et classements tenus par des agences ou des formateurs : [Ethanolle](https://ethanolle.com/meilleure-agence-ia/), [Tensoria](https://tensoria.fr/blog/top-agences-automatisation-n8n-france), [Techsy](https://techsy.io/fr/blog/agence-automatisation-ia), [Ayautomate](https://www.ayautomate.com/fr/blog/meilleures-agences-automatisation-ia-france), [Blck Alpaca](https://blckalpaca.at/fr/blog/comparatif-des-agences-n8n-criteres-de-choix-et-couts-2026), [Plateya](https://www.plateya.fr/blog/detail/quelle-agence-pour-installer-claude-ia-en-entreprise-guide-2026), [The Intelligence Academy](https://www.the-intelligence-academy.com/blog/comparatif-agences-developpement-ia-agents-ia) | Non dit | | Tenus par des concurrents, sans inscription proposée |
+
+## Suivi
+
+| N° | Éditeur | Envoyé le | Page modifiée le |
+| --- | --- | --- | --- |
+| 1 | Move On | | |
+| 2 | Koïno | | |
+| 3 | Digitiz | | |
+| 4 | AI Automation DB | | |
+| 5 | Impli | | |
+| 6 | We Call Shotgun | | |
+| 7 | Le Quotidien des Entreprises | | |
+| 8 | Cloudlist | | |
+| 9 | Les Makers | | |
+| 10 | Codeur.com | | |

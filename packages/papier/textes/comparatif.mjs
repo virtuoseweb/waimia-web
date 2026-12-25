@@ -1,3 +1,6 @@
+import { duSite, euros } from '../donnees/code.mjs';
+const { CLAUDE_TEAM_SETUP } = await duSite(), INSTALLATION = `${euros(CLAUDE_TEAM_SETUP.price)} HT`;
+
 export default {
   page: { modele: 'comparatif', route: '/ressources/comparatifs/claude-vs-chatgpt-pme', requete: '', title: 'Claude vs ChatGPT en entreprise 2026 : prix, données, outils' },
 
@@ -14,7 +17,7 @@ export default {
     { id: 'reponse', fond: 'papier', 
       h2: 'Claude vs ChatGPT : lequel gagne dans votre cas ?',
       reponse: "Claude ou ChatGPT en entreprise : gardez celui que votre équipe ouvre déjà le plus, et passez à l'offre d'équipe. Le prix est le même, 20 dollars par personne et par mois à l'année, hors taxes. ChatGPT gagne pour les images, Microsoft Teams et, sous condition, le stockage en Europe. Claude gagne pour relier votre propre logiciel, même sur téléphone.",
-      suite: "Vous partez de zéro ? J'installe [Claude en entreprise](/services/integration-claude), parce que je l'utilise chaque jour et que je le connais mieux. Ce n'est pas un jugement sur ChatGPT.",
+      suite: `Vous partez de zéro ? Prenez Claude, c'est mon avis d'utilisateur : je m'en sers chaque jour et je le trouve meilleur. Pour dix personnes au plus, j'[installe Claude Team](/services/licences-claude-team-enterprise) à prix fixe, ${INSTALLATION}. Relier vos logiciels, c'est [un projet d'intégration](/services/integration-claude), sur devis.`,
       bref: [['Le budget', "Toute l'équipe en Standard, le Premium pour quelques-uns", '#prix'], ['Vos données', 'Le danger vient des comptes personnels', '#donnees'], ['Vos logiciels', 'Cinq à vérifier avant de payer', '#outils'], ['Un doute', 'Deux semaines, trois tâches, 150 dollars', '#essai']],
       sommaire: [['Votre cas', '#peser'], ['Ligne par ligne', '#criteres'], ['Le prix', '#prix'], ['Vos données', '#donnees'], ["Le guide d'achat", '#guide'], ['Vos logiciels', '#outils'], ["L'essai", '#essai'], ['Questions', '#questions']] },
 
@@ -68,7 +71,7 @@ export default {
         ["À l'année", '10 personnes × 20 $ × 12', '2 400 $'],
         ['Au mois', '10 personnes × 25 $ × 12', '3 000 $'],
       ] },
-      apres: ["Pendant l'essai, payez au mois. Chez OpenAI, un siège ajouté à l'année vous engage jusqu'au terme.", "Le détail est dans [les offres et prix de Claude](/ressources/guides/claude-fonctionnalites-pme), et dans [ce que contient l'offre d'équipe de chaque éditeur](/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme#offres-equipe).", "Reste la mise en place : écrire les règles, relier vos logiciels, former l'équipe. Avec Claude, elle commence par la [configuration de Claude Team](/services/licences-claude-team-enterprise). Je la chiffre sur devis, dès 2 000 € HT, selon le nombre de logiciels à relier ([mes tarifs](/tarifs))."] },
+      apres: ["Pendant l'essai, payez au mois. Chez OpenAI, un siège ajouté à l'année vous engage jusqu'au terme.", "Le détail est dans [les offres et prix de Claude](/ressources/guides/claude-fonctionnalites-pme), et dans [ce que contient l'offre d'équipe de chaque éditeur](/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme#offres-equipe).", `Reste la mise en place. Pour une équipe de dix sur Claude, comptez ${INSTALLATION}, une fois : l'[installation](/services/licences-claude-team-enterprise) comprend les sièges, la sécurité, les règles d'usage, trois skills et deux heures de prise en main. Relier vos logiciels se chiffre à part, sur devis, dès 2 000 € HT ([mes tarifs](/tarifs)).`] },
 
     { id: 'donnees', fond: 'papier', 
       h2: "Vos données entraînent-elles l'IA, et où sont-elles stockées ?",
@@ -76,7 +79,7 @@ export default {
       gestes: [
         { h3: 'Fermez les comptes personnels', p: "Le contrat de l'entreprise ne les couvre pas. Invitez chacun dans l'offre d'équipe. Si l'adresse e-mail est la même, ChatGPT peut [copier l'historique](/ressources/guides/chatgpt-business#migrer) et laisse le compte personnel ouvert ; Claude [en transfère l'essentiel](https://support.claude.com/fr/articles/9267400-deplacer-votre-compte-claude-personnel-vers-une-organisation-team-ou-enterprise), puis ferme ce compte, sans retour. Écrivez ensuite la règle avec mon [modèle de charte IA](/ressources/outils/charte-ia-entreprise)." },
         { h3: 'Coupez le bouton « pouce »', p: "Chez Claude, un pouce levé ou baissé envoie la conversation à Anthropic, qui la garde jusqu'à [cinq ans](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training) et peut entraîner ses modèles avec. Dans Claude Team, le réglage « Rate chats » le retire à toute l'équipe. Chez ChatGPT Business, un pouce [n'autorise pas l'entraînement](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance), sauf accord de votre organisation." },
-        { h3: "Pour l'Europe, lisez l'écran de commande", p: "ChatGPT Business y stocke-t-il vos échanges ? La page tarifs d'OpenAI répond non, [son aide répond oui](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored), si la région vous est proposée. Elle ne se change plus ensuite, et une copie reste un temps aux États-Unis. Côté Claude, l'Europe passe par l'API, l'accès des développeurs, chez Amazon ou Google." }],
+        { h3: "Pour l'Europe, lisez l'écran de commande", p: "ChatGPT Business y stocke-t-il vos échanges ? La page tarifs d'OpenAI répond non, [son aide répond oui](https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored), si la région vous est proposée. Elle ne se change plus ensuite, et une copie reste un temps aux États-Unis. Côté Claude, un compte stocke vos échanges aux États-Unis. Pour l'Europe, il faut le faire tourner chez [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html) ou [Google Cloud](https://docs.cloud.google.com/gemini/platform/resources/data-residency), une installation à part." }],
       marge: [['Un message supprimé', 'Il quitte les serveurs sous 30 jours chez les deux, sauf obligation légale ou de sécurité. Aides des éditeurs, lues le 23 décembre 2026.']] },
 
     { id: 'guide', fond: 'nuit', 

@@ -59,12 +59,12 @@ export default {
       corps: [
         { forme: 'choisir', oui: { t: 'Choisissez Waimia si', l: [
               'Vous voulez une formation intra-entreprise, sur les tâches et les documents de votre équipe',
-              "L'outil visé est Claude, ChatGPT, n8n, Make ou l'automatisation, ou Claude Code pour un projet à développer",
+              "L'outil visé est Claude, ChatGPT, n8n ou [Make](/formations/make), ou bien [l'automatisation](/formations/automatisation) en général, ou [Claude Code](/formations/claude-code) pour un projet à développer",
               'Vous acceptez que la prise en charge se vérifie au cadrage avec Akigora et votre OPCO, sans promesse'] }, non: { t: 'Choisissez ailleurs si', l: [
               'Un salarié veut une certification reconnue à faire valoir : nous ne présentons pas nos sessions comme éligibles au CPF',
               'Vous cherchez une session ouverte à date fixe : toutes nos formations sont en intra-entreprise',
               "Vous exigez un suivi écrit après la session : nos formations n'en incluent pas ; le plan de [montée en compétence](/ressources/outils/plan-montee-en-competence-ia-equipe) se suit seul"] } },
-        { p: 'Notre avis, avec les limites de ce que nous proposons.' }] },
+        { p: "Notre avis, avec les limites de ce que nous proposons. Nous avons déjà donné deux sessions de groupe, de vingt personnes chacune, et nous formons en tête-à-tête ou à deux à la livraison d'un projet." }] },
     { id: 'six-questions-a-ecrire-dans', h2: 'Six questions à écrire dans votre demande de devis',
       corps: [
         { forme: 'cocher', liste: [

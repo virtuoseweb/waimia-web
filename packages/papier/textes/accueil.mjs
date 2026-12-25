@@ -14,11 +14,11 @@ const LIGNES = [
   ['/ressources/diagnostics/maturite-ia', 'Diagnostic de maturité IA', 'Votre niveau, et le point à traiter en premier.', [0, 1, 2]],
 ].filter(([u]) => SERVIES.has(u));
 const CHOIX = ROLES.map((_, r) => LIGNES.flatMap(([, , , roles], i) => (roles.includes(r) ? [i] : [])));
-const VILLES = cat.filter((c) => c.genre === 'implantations' && !c.noindex).length;
+const VILLES = cat.filter((c) => c.genre === 'implantations' && !c.noindex && !c.slug.includes('/')).length; // une ville, sans les prestations de Bordeaux (bordeaux/agence-web)
 const L = (n) => ['zéro', 'une', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix', 'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize'][n] || String(n);
 
 export default {
-  page: { modele: 'accueil', route: '/', requete: 'agence ia', title: 'Waimia, Agence IA pour PME\u00a0: automatisation et agents', description: 'Agence IA pour PME\u00a0: on audite vos processus, puis on met en production automatisations, agents IA et applications métier. Code remis. Audit gratuit 45 min.' },
+  page: { modele: 'accueil', route: '/', requete: 'agence ia', title: 'Agence IA pour PME\u00a0: automatisation, agents, logiciels', description: 'Agence IA pour PME\u00a0: on audite vos processus, puis on met en production automatisations, agents IA et applications métier. Code remis. Audit gratuit 45 min.' },
 
 
   sections: [
@@ -86,7 +86,7 @@ export default {
           preuve: `À distance, ou sur site dans [${L(VILLES)} villes en France](/implantations).`,
           liens: [['Conseil IA', '/services/consultant-ia-claude'], ['Formations IA', '/formations']] },
         { corvee: 'Appeler pour changer le site', nom: 'Sites web', h3: 'Rapides et reliés à votre CRM',
-          p: 'WordPress, Shopify ou sur mesure, selon qui fera vivre le site. En option, chaque demande arrive dans votre CRM, le logiciel de suivi client.',
+          p: 'Un site que votre équipe modifie en parlant à un assistant IA, ou Shopify pour vendre. En option, chaque demande arrive dans votre CRM, le logiciel de suivi client.',
           prix: 'Site vitrine : 2 000 € HT. Boutique en ligne : 5 000 € HT.',
           preuve: "Chez Createca, un centre d'art-thérapie, l'équipe demande en français, un agent modifie le site, attend l'accord, puis publie.",
           liens: [['Création de site internet', '/services/site-web-ia'], ['Intégration CRM', '/services/crm-scoring-routing']] },

@@ -78,7 +78,8 @@ export function selectLowCtr(rows, { minImpressions = THRESHOLDS.lowCtrMinImpres
     .slice(0, limit);
 }
 
-function pathOf(url) {
+/** Chemin d'une URL, sans barre finale (« / » pour l'accueil). */
+export function pathOf(url) {
   try {
     const p = new URL(url).pathname.replace(/\/$/, '');
     return p || '/';
@@ -87,10 +88,42 @@ function pathOf(url) {
   }
 }
 
+/** Ligne d'une adresse à ancre (`/page#section`), que Google compte à part de la page. */
+export const isAnchor = (row) => String(row.page).includes('#');
+
+/**
+ * Une ligne par page, et par requête quand les lignes en ont une : clics et impressions des ancres
+ * s'ajoutent à ceux de la page, la position est la moyenne pondérée par les impressions (`null` si
+ * Google n'en donne pas). Une ligne seule est rendue telle quelle. À appliquer avant toute comparaison
+ * de périodes par page : sinon une ancre à 1 impression prend la place de la page entière.
+ */
+export function mergeAnchors(rows) {
+  const groups = new Map();
+  for (const r of rows) {
+    const key = JSON.stringify([pathOf(r.page), r.query]);
+    groups.set(key, [...(groups.get(key) ?? []), r]);
+  }
+  return [...groups.values()].map((group) => {
+    if (group.length === 1) return group[0];
+    const total = (value) => group.reduce((sum, r) => sum + value(r), 0);
+    const page = group.find((r) => !isAnchor(r)) ?? group[0];
+    const clicks = total((r) => r.clicks);
+    const impressions = total((r) => r.impressions);
+    return {
+      ...page,
+      clicks,
+      impressions,
+      ctr: round(clicks / impressions, 4) ?? 0,
+      position: page.position === null ? null : round(total((r) => r.position * r.impressions) / impressions, 1),
+    };
+  });
+}
+
 /**
  * Suivi des mots-clés : pour chaque requête suivie, la page la mieux exposée dans Search
  * Console (correspondance exacte après normalisation), sa position, et l'écart avec la
- * période précédente. `cannibalisation` = une autre page que la cible se classe.
+ * période précédente. `cannibalisation` = les pages classées quand il y en a plusieurs ; deux lignes
+ * d'une même page (deux écritures de la requête) n'en font pas une.
  */
 export function trackKeywords(keywords, pageQueryRows, previousPageQueryRows = []) {
   const index = (rows) => {
@@ -111,6 +144,7 @@ export function trackKeywords(keywords, pageQueryRows, previousPageQueryRows = [
     const top = best(rows);
     const before = best(prev.get(key));
     const rankedPath = top ? pathOf(top.page) : null;
+    const pages = [...new Set(rows.map((r) => pathOf(r.page)))];
     return {
       query: k.query,
       cluster: k.cluster,
@@ -126,12 +160,15 @@ export function trackKeywords(keywords, pageQueryRows, previousPageQueryRows = [
       clicks: rows.reduce((s, r) => s + r.clicks, 0),
       rankedPage: rankedPath,
       onTarget: top ? rankedPath === k.target : null,
-      cannibalisation: rows.length > 1 ? rows.map((r) => pathOf(r.page)).filter((p, i, a) => a.indexOf(p) === i) : null,
+      cannibalisation: pages.length > 1 ? pages : null,
     };
   });
 }
 
-/** Plus fortes hausses et baisses d'impressions entre deux périodes, par clé (page ou requête). */
+/**
+ * Plus fortes hausses et baisses d'impressions entre deux périodes, par clé (page ou requête). Attend
+ * une seule ligne par clé : des pages passent d'abord par mergeAnchors.
+ */
 export function movers(currentRows, previousRows, key, { limit = 10, minImpressions = 5 } = {}) {
   const prev = new Map(previousRows.map((r) => [r[key], r]));
   const seen = new Set();

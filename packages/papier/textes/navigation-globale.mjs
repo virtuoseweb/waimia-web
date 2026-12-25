@@ -90,7 +90,7 @@ export default {
           { nom: "Cas d'usage", slug: '/cas-usages' },
           { nom: 'Contact', slug: '/contact', mention: 'Appel direct avec Simon, sans commercial.' },
         ] },
-        { titre: 'Le studio', liens: [
+        { titre: 'Waimia', liens: [
           { nom: "L'agence", slug: '/agence' },
           { nom: 'Simon Beros', slug: '/equipe/simon-beros' },
           { nom: 'La méthode', slug: '/agence/methode' },
@@ -101,7 +101,7 @@ export default {
       ],
       lettre: {
         titre: 'La lettre de Waimia',
-        p: 'Les notes de terrain du studio, une fois par mois au plus. Jamais de promotion, désinscription en un clic.',
+        p: 'Les notes de terrain de l’agence, une fois par mois au plus. Jamais de promotion, désinscription en un clic.',
         champ: 'Votre e-mail',
         exemple: 'prenom@entreprise.fr',
         envoyer: "S'abonner",

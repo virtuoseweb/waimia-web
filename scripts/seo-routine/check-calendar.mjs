@@ -7,7 +7,7 @@
  *     une entrée mesurée porte son résultat, une entrée abandonnée dit pourquoi ;
  *   - avertissements (ne font pas échouer) : stock de moins de 14 livraisons, moins de 2 semaines d'avance couvertes par une
  *     livraison planifiée (page neuve ou page complétée), entrée planifiée dont la semaine est passée, création dont la page existe
- *     déjà, semaine au-delà du plafond de créations ou de révisions.
+ *     déjà, semaine à venir sans article neuf, ou qui en a plus d'un.
  * Sort en code 1 s'il y a au moins une erreur. Usage : node scripts/seo-routine/check-calendar.mjs
  */
 import { join } from 'node:path';
@@ -27,12 +27,12 @@ const TEXT_FIELDS = ['titreProvisoire', 'requeteCible', 'intention', 'angle', 'm
 
 /** Cadence de la session (docs/seo/ROUTINE.md, section 4). */
 export const MIN_WEEKS_AHEAD = 2;
-/** Plus de plafond de créations (décision de Simon du 11/11/2026, runbook section 4) : la
- * qualité (section 5) limite seule le volume. */
-export const MAX_CREATIONS_PER_WEEK = Infinity;
+/** Un article neuf par semaine, jamais deux (décision de Simon du 25/12/2026, runbook section 4) ; les autres jours complètent une page existante. */
+export const CREATIONS_PER_WEEK = 1;
+/** Première semaine tenue à cette règle : à partir d'elle, une création déjà publiée compte aussi. */
+export const RULE_SINCE = '2026-W53';
 /** Stock minimal de livraisons à faire (idées, planifiées, en cours), pages complétées comprises : une question, une page (runbook, section 4). */
 export const MIN_STOCK = 14;
-export const MAX_REVISIONS_PER_WEEK = Infinity;
 
 const isText = (v) => typeof v === 'string' && v.trim().length > 0;
 export const isCreation = (entry) => !EXISTING_PAGE_TYPES.includes(entry.type);
@@ -107,17 +107,19 @@ export function validateCalendar(calendar, { now = new Date(), targetExists = ()
     if (['mesuré', 'abandonné'].includes(e.statut) && !isText(e.resultat)) err(`statut « ${e.statut} » sans \`resultat\` (la mesure, ou la raison de l'abandon)`);
   });
 
-  // Cadence : plafond par semaine, sur ce qui reste à faire.
-  const byWeek = new Map();
+  // Cadence : un article neuf par semaine, ni zéro dans les semaines à venir, ni deux.
+  const creations = new Map();
   for (const e of entries) {
-    if (!['planifié', 'en cours'].includes(e?.statut) || !e.semainePrevue) continue;
-    const slot = byWeek.get(e.semainePrevue) ?? { creations: 0, revisions: 0 };
-    slot[isCreation(e) ? 'creations' : 'revisions'] += 1;
-    byWeek.set(e.semainePrevue, slot);
+    if (!e || typeof e !== 'object' || !e.semainePrevue || !isCreation(e)) continue;
+    const done = ['publié', 'mesuré'].includes(e.statut) && e.semainePrevue >= RULE_SINCE;
+    if (done || ['planifié', 'en cours'].includes(e.statut)) creations.set(e.semainePrevue, (creations.get(e.semainePrevue) ?? 0) + 1);
   }
-  for (const [w, slot] of [...byWeek].sort()) {
-    if (slot.creations > MAX_CREATIONS_PER_WEEK) warnings.push(`${w} : ${slot.creations} créations planifiées, plafond ${MAX_CREATIONS_PER_WEEK}`);
-    if (slot.revisions > MAX_REVISIONS_PER_WEEK) warnings.push(`${w} : ${slot.revisions} révisions planifiées, plafond ${MAX_REVISIONS_PER_WEEK}`);
+  for (const [w, n] of [...creations].sort()) {
+    if (n > CREATIONS_PER_WEEK) warnings.push(`${w} : ${n} articles neufs, ${CREATIONS_PER_WEEK} par semaine`);
+  }
+  for (let i = 1; i <= MIN_WEEKS_AHEAD; i += 1) {
+    const w = addWeeks(week, i);
+    if (!creations.has(w)) warnings.push(`${w} : aucun article neuf planifié, ${CREATIONS_PER_WEEK} par semaine`);
   }
 
   const stock = entries.filter((e) => e && typeof e === 'object' && ACTIVE_STATUTS.includes(e.statut)).length;

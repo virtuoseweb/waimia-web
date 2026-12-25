@@ -1,5 +1,5 @@
 {
-  "$comment": "Calendrier éditorial de la routine SEO/GEO (docs/seo/ROUTINE.md, section 4). Tenu par la session hebdomadaire : elle livre les entrées de la semaine, passe les livrées à « publié » avec la PR, juge les publiées depuis deux collectes (« mesuré », avec le résultat), ajoute les idées et replanifie pour garder au moins 6 semaines d'avance. Champs : id · type (article, guide, comparatif, page service, cas d'usage, page locale, révision, fusion) · titreProvisoire · requeteCible · intention · urlCible (chemin, existant ou à créer) · angle (ce que la page apportera que les premiers résultats n'ont pas) · sourcesALire · semainePrevue (AAAA-Www, null permis pour une idée) · statut (idée, planifié, en cours, publié, mesuré, abandonné) · pr · mesureAttendue · resultat · origine (la donnée du repo qui justifie l'entrée). Amorce du 5 octobre 2026 : toutes les entrées viennent de docs/seo/keywords.json, de docs/seo/journal.md (entrée 2026-W41), de docs/seo/data/latest.json (collecte du 4 octobre 2026), de docs/seo/feeds.json et de docs/seo/competitors.json. Aucune recherche en ligne n'a été faite pour l'amorce : chaque angle est une hypothèse, à confirmer ou à remplacer par la recherche de la session avant d'écrire. Les états d'indexation et les positions cités datent de la collecte du 4 octobre 2026 : la session les relit dans la collecte de sa semaine. Aucun volume de recherche n'est recopié ici (ils sont dans keywords.json). Vérification : node scripts/seo-routine/check-calendar.mjs",
+  "$comment": "Calendrier éditorial de la routine SEO/GEO (docs/seo/ROUTINE.md, section 4). Cadence (Simon, 25 décembre 2026) : chaque jour une page existante complétée, celles de docs/state/32-strategie.md, 6.5, d'abord ; un seul article neuf par semaine. Tenu par la session hebdomadaire : elle livre les entrées de la semaine, passe les livrées à « publié » avec la PR, juge les publiées depuis deux collectes (« mesuré », avec le résultat), ajoute les idées et replanifie pour garder au moins 2 semaines d'avance. Champs : id · type (article, guide, comparatif, page service, cas d'usage, page locale, révision, fusion) · titreProvisoire · requeteCible · intention · urlCible (chemin, existant ou à créer) · angle (ce que la page apportera que les premiers résultats n'ont pas) · sourcesALire · semainePrevue (AAAA-Www, null permis pour une idée) · statut (idée, planifié, en cours, publié, mesuré, abandonné) · pr · mesureAttendue · resultat · origine (la donnée du repo qui justifie l'entrée). Amorce du 5 octobre 2026 : toutes les entrées viennent de docs/seo/keywords.json, de docs/seo/journal.md (entrée 2026-W41), de docs/seo/data/latest.json (collecte du 4 octobre 2026), de docs/seo/feeds.json et de docs/seo/competitors.json. Aucune recherche en ligne n'a été faite pour l'amorce : chaque angle est une hypothèse, à confirmer ou à remplacer par la recherche de la session avant d'écrire. Les états d'indexation et les positions cités datent de la collecte du 4 octobre 2026 : la session les relit dans la collecte de sa semaine. Aucun volume de recherche n'est recopié ici (ils sont dans keywords.json). Vérification : node scripts/seo-routine/check-calendar.mjs",
   "amorce": "2026-10-05",
   "entries": [
     {
@@ -5601,12 +5601,12 @@
       "requeteCible": "claude pme",
       "intention": "Déployer Claude dans une PME : offres, réglages, usages.",
       "urlCible": "/ressources/guides/claude-pme",
-      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction. Page gelée : title, description et H1 ne changent pas avant le relevé du 22 janvier 2027 ; seul le texte peut être repris.",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite), suspendue jusqu'au bilan : la page a gardé son texte le 25 décembre 2026, elle sert donc de témoin (docs/state/32-strategie.md, 6.1). Au bilan du 22 février 2027 au plus tôt : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire. D'ici là, seule une erreur de fait se corrige.",
       "sourcesALire": [
         "Premiers résultats de « claude pme », lus le jour de la révision",
         "git log de src/content/guides/claude-pme.json"
       ],
-      "semainePrevue": "2026-W53",
+      "semainePrevue": "2027-W08",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "« claude pme » : position 20,3 au 20 décembre 2026 (15,8 au 23 novembre). Attendu : position sous 16. À juger deux collectes après la correction.",
@@ -5639,7 +5639,7 @@
       "requeteCible": "application métier sur mesure",
       "intention": "Trouver un prestataire pour une application métier sur mesure.",
       "urlCible": "/services/applications-internes",
-      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit). Fait le 25 décembre 2026 (PR #400) : le service et le billet ont chacun leur requête, leur title et leur H1 ; trois autres services rejoignent la page. À juger deux collectes après.",
+      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit). Fait le 25 décembre 2026 (PR #400) : le service et le billet ont chacun leur requête, leur title et leur H1 ; trois autres services rejoignent la page. À juger deux collectes après. Mesure corrigée le 25 décembre 2026 au soir : le relevé W52 disait le billet en hausse, de 4 à 2 029 impressions ; il est en baisse, de 3 616 à 2 029 sur 28 jours, et recule à chaque relevé depuis W48 (3 597, 3 375, 2 884, 2 128, 2 029). Ses lignes à ancre étaient comptées à part. La suite est dans w53-revision-application-metier-exemples.",
       "sourcesALire": [
         "Premiers résultats de « application métier sur mesure »"
       ],
@@ -5757,14 +5757,14 @@
       "requeteCible": "claude gratuit",
       "intention": "Savoir ce que permet l'offre gratuite de Claude.",
       "urlCible": "/ressources/guides/claude-gratuit",
-      "angle": "Runbook 4.0, point 5 : la page nomme Sonnet 5.5 (4 occurrences) ; depuis le 21 décembre 2026, Sonnet 5.6 est le modèle par défaut de l'offre gratuite (journal des nouveautés de Claude). Correction factuelle et relecture de la page tarifs.",
+      "angle": "Runbook 4.0, point 5 : la page nomme Sonnet 5.5 (4 occurrences) ; depuis le 21 décembre 2026, Sonnet 5.6 est le modèle par défaut de l'offre gratuite (journal des nouveautés de Claude). Correction factuelle et relecture de la page tarifs. Fait le 25 décembre 2026 : guide réécrit, Sonnet 5.6 nommé, plus aucune mention de Sonnet 5.5.",
       "sourcesALire": [
         "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
         "https://claude.com/pricing"
       ],
-      "semainePrevue": "2026-W53",
-      "statut": "planifié",
-      "pr": null,
+      "semainePrevue": "2026-W52",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/pull/401",
       "mesureAttendue": "Mentions du modèle de l'offre gratuite à jour ; position de « claude gratuit » relevée dans la collecte du 27 décembre 2026, stable ou meilleure deux collectes après.",
       "resultat": null,
       "origine": "Veille du 22 décembre 2026 ; rg « Sonnet 5.5 » dans src/content/guides/claude-gratuit.json : 4 occurrences. Hors délai de 48 h : plafond de 3 révisions de la semaine 2026-W52 atteint (fusion du 21, hub prix du 22, quel-modele planifié). Ajouté le 22 décembre 2026."
@@ -5823,6 +5823,158 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Veille du 25 décembre 2026 : annonce « Turn ideas into physical objects with Claude 3D Builds » (claude.com/blog, 21 décembre 2026, lue le 25), non couverte par le site ; offre individuelle, pas d'événement majeur pour une PME au sens de 4.0. Volume non mesuré."
+    },
+    {
+      "id": "w53-revision-application-metier-exemples",
+      "type": "révision",
+      "titreProvisoire": "Application métier : reprendre le billet qui perd ses impressions",
+      "requeteCible": "application métier",
+      "intention": "Comprendre ce qu'est une application métier, voir des exemples, savoir quand la faire construire.",
+      "urlCible": "/blog/application-metier-exemples-pme",
+      "angle": "Première page de la semaine : elle amène des acheteurs et recule à chaque relevé depuis W48. Lire les premiers résultats de « application métier », « logiciel métier » et « application métier définition » ; dire ce que les pages passées devant répondent et que le billet ne dit pas ; le compléter en tête, sans toucher à l'offre, qui reste au service. Le texte a déjà été complété le 25 décembre 2026 : partir de cette version, ne rien défaire avant le bilan (docs/state/32-strategie.md, 6.1).",
+      "sourcesALire": [
+        "Premiers résultats de « application métier », « logiciel métier » et « application métier définition », lus le jour de la révision",
+        "docs/seo/data/2026-W48 à 2026-W52, gsc-performance.json, lignes à ancre additionnées"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Requêtes suivies, 28 jours du 26 octobre au 22 novembre puis du 23 novembre au 20 décembre 2026 : « application métier » 680 puis 543 impressions, position 26,9 puis 28,5 ; « logiciel métier » 221 puis 15 ; « application métier définition » 295 puis 334, position 23,0 puis 41,6. Attendu au bilan : « application métier » sous 25, et la page au-dessus de 2 029 impressions.",
+      "resultat": null,
+      "origine": "docs/seo/data/2026-W52/gsc-performance.json, byPage et byPageQuery, lignes à ancre additionnées : page de 3 616 à 2 029 impressions. Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w53-comparatif-quel-cms-choisir",
+      "type": "comparatif",
+      "titreProvisoire": "Quel CMS choisir pour une PME, et quand s'en passer",
+      "requeteCible": "quel cms",
+      "intention": "Choisir l'outil d'un site neuf, ou décider de garder celui qu'on a.",
+      "urlCible": "/ressources/comparatifs/quel-cms-choisir",
+      "angle": "Hypothèse à vérifier dans les résultats : ils rangent des outils par notes. Apport : trois questions (qui modifie le site, combien de pages, ce qu'on paie dans trois ans), puis la position de Waimia, dite comme telle : garder son CMS et le piloter par l'IA, ou un site en fichiers que l'équipe modifie en parlant à un assistant. Lie /services/sur-mesure-headless, /services/wordpress et /ressources/guides/site-statique-ou-dynamique, sans répéter leur texte ; « webflow ou wordpress » appartient à /services/webflow, que l'article lie aussi.",
+      "sourcesALire": [
+        "Premiers résultats de « quel cms » et « meilleur cms »",
+        "Pages de prix de WordPress.com, Webflow, Wix, Shopify, lues le jour de la rédaction",
+        "src/content/cases/createca.json, src/content/cases/amploi.json"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "resultat": null,
+      "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w01-comparatif-logiciel-gestion-commerciale",
+      "type": "comparatif",
+      "titreProvisoire": "Logiciel de gestion commerciale d'une PME : acheter, relier ou faire faire",
+      "requeteCible": "logiciel gestion commerciale",
+      "intention": "Choisir un logiciel de devis, factures, stocks et ventes, ou savoir quand il faut du sur-mesure.",
+      "urlCible": "/ressources/comparatifs/logiciel-gestion-commerciale-pme",
+      "angle": "Hypothèse à vérifier dans les résultats : des listes d'éditeurs. Apport : ce que chaque logiciel laisse à faire à la main, ce qui se relie, et le seuil où une application à soi coûte moins. Ne répète pas /ressources/comparatifs/meilleurs-crm-pme ni /ressources/comparatifs/logiciel-gestion-chantier-btp ; lie /services/applications-internes et /services/erp-crm-sur-mesure.",
+      "sourcesALire": [
+        "Premiers résultats de « logiciel gestion commerciale », « logiciel gestion entreprise » et « logiciel gestion pme »",
+        "Pages de prix et de fonctions des éditeurs cités, lues le jour de la rédaction"
+      ],
+      "semainePrevue": "2027-W01",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "resultat": null,
+      "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w02-article-pennylane-avis-prix",
+      "type": "article",
+      "titreProvisoire": "Pennylane : avis, prix, et ce qu'il laisse à faire",
+      "requeteCible": "pennylane avis",
+      "intention": "Décider si Pennylane suffit à une petite entreprise, et ce qu'il coûte vraiment.",
+      "urlCible": "/blog/pennylane-avis-prix",
+      "angle": "Même forme que /blog/dust-avis-prix et /blog/make-avis-prix : prix lu chez l'éditeur, ce que l'outil fait, ce qu'il ne fait pas, quand le garder, quand l'entourer d'automatisations. Aucun avis de client inventé ; Waimia n'est pas partenaire. Lie /ressources/guides/automatisation-comptable et /ressources/guides/automatisation-factures-fournisseurs-pme.",
+      "sourcesALire": [
+        "Premiers résultats de « pennylane avis » et « pennylane tarif »",
+        "Page de prix et aide de Pennylane, lues le jour de la rédaction"
+      ],
+      "semainePrevue": "2027-W02",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "resultat": null,
+      "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w03-guide-choisir-agence-seo",
+      "type": "guide",
+      "titreProvisoire": "Comment choisir son agence SEO : les questions à poser avant de signer",
+      "requeteCible": "comment choisir son agence seo",
+      "intention": "Comparer des agences de référencement sans être du métier.",
+      "urlCible": "/ressources/guides/choisir-agence-seo",
+      "angle": "Hypothèse à vérifier dans les résultats : des agences qui se classent elles-mêmes premières. Apport : dix questions et la réponse qui doit faire fuir, ce qu'un devis doit écrire, ce qu'on doit pouvoir mesurer soi-même dans Search Console ; Waimia s'y applique la grille, sans se noter. Voisin à ne pas répéter : /ressources/guides/choisir-agence-ia-pme.",
+      "sourcesALire": [
+        "Premiers résultats de « comment choisir son agence seo », « meilleur consultant seo » et « meilleure agence seo »",
+        "src/content/cases/desangles-peinture.json"
+      ],
+      "semainePrevue": "2027-W03",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "resultat": null,
+      "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w04-article-repondre-avis-google",
+      "type": "article",
+      "titreProvisoire": "Répondre à un avis Google, bon ou mauvais : quoi écrire, quoi ne jamais écrire",
+      "requeteCible": "comment répondre à un avis google",
+      "intention": "Répondre vite et bien à un avis, surtout quand il est injuste.",
+      "urlCible": "/blog/repondre-avis-google",
+      "angle": "Hypothèse à vérifier dans les résultats : des modèles de réponse à copier. Apport : la règle de Google sur les avis et le signalement, un modèle par cas, ce qu'un assistant peut préparer et ce qu'une personne doit relire. Lie /services/seo-local et /blog/analyser-avis-clients-ia-rgpd.",
+      "sourcesALire": [
+        "Premiers résultats de « comment répondre à un avis google »",
+        "Aide de Google Business Profile sur les avis, lue le jour de la rédaction"
+      ],
+      "semainePrevue": "2027-W04",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "resultat": null,
+      "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w05-comparatif-logiciel-ticketing",
+      "type": "comparatif",
+      "titreProvisoire": "Logiciel de ticketing : lequel pour une petite équipe",
+      "requeteCible": "logiciel de ticketing",
+      "intention": "Choisir un outil pour suivre les demandes des clients sans en perdre.",
+      "urlCible": "/ressources/comparatifs/logiciel-ticketing-pme",
+      "angle": "Hypothèse à vérifier dans les résultats : des listes d'outils pour grandes équipes. Apport : quand une boîte partagée suffit, trois outils comparés sur les fonctions que leur éditeur documente, ce qu'un agent IA y ajoute et ce qu'il ne doit pas décider. Lie /services/agent-support-client et /cas-usages/support-sav.",
+      "sourcesALire": [
+        "Premiers résultats de « logiciel de ticketing » et « outil de ticketing »",
+        "Pages de prix des outils cités, lues le jour de la rédaction"
+      ],
+      "semainePrevue": "2027-W05",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "resultat": null,
+      "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
+    },
+    {
+      "id": "w52-guide-site-statique-ou-dynamique",
+      "type": "guide",
+      "titreProvisoire": "Site statique ou dynamique : SSG, SSR, CSR, ISR et PPR",
+      "requeteCible": "site statique ou dynamique",
+      "intention": "Comprendre comment une page est fabriquée, et ce que cela change pour la vitesse, le coût et Google.",
+      "urlCible": "/ressources/guides/site-statique-ou-dynamique",
+      "angle": "Demandé par Simon le 25 décembre 2026 : SSG, SSR, ISR, CSR et PPR expliqués à un dirigeant, avec vingt-quatre définitions. L'offre reste sur /services/sur-mesure-headless, que le guide lie sans la répéter.",
+      "sourcesALire": [
+        "src/content/guides/site-statique-ou-dynamique.json, champ sources : documentations lues le jour de la rédaction"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/pull/403",
+      "mesureAttendue": "Page indexée et premières impressions sur sa requête, deux collectes après la mise en production ; /services/sur-mesure-headless garde les siennes.",
+      "resultat": null,
+      "origine": "Demande de Simon du 25 décembre 2026, publié le 26. Requête suggérée par Google, absente des exports du 10 novembre au 2 décembre 2026 : son volume est inconnu. Aucune page du site ne répondait à la question."
     }
   ]
 }

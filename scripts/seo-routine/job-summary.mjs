@@ -20,6 +20,15 @@ if (!s) {
     const k = s.performance.kpi.last28;
     lines.push(`Search Console, 28 jours : ${k.clicks.current} clics (${k.clicks.delta >= 0 ? '+' : ''}${k.clicks.delta}), ${k.impressions.current} impressions (${k.impressions.delta >= 0 ? '+' : ''}${k.impressions.delta}), position moyenne ${k.position.current ?? 'n.d.'}.`);
   }
+  // Si ce script tombait, le workflow ne commiterait pas les données : rien n'est supposé présent.
+  const ai = s.generativeAi;
+  if (ai?.kpi?.last28) {
+    const { clicks, impressions } = ai.kpi.last28;
+    const signed = (n) => `${n >= 0 ? '+' : ''}${n}`;
+    lines.push(ai.hasData
+      ? `Réponses IA de Google, 28 jours : ${clicks.current} clics (${signed(clicks.delta)}), ${impressions.current} impressions (${signed(impressions.delta)}), pages montrées : ${ai.pageCount}. Déjà compris dans la ligne Search Console.`
+      : 'Réponses IA de Google, 28 jours : aucune impression renvoyée par Google.');
+  }
   if (s.indexation) lines.push(`Indexation : ${s.indexation.indexed} indexées sur ${s.indexation.inspected} inspectées, ${s.indexation.notIndexedCount} non indexées.`);
   if (s.news) {
     const parts = Object.entries(s.news.comparison).map(([type, c]) => `${type} ${c.hasData ? `${c.impressions.current} impressions, ${c.clicks.current} clics` : 'aucune donnée'}`);

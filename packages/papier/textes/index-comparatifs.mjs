@@ -50,7 +50,7 @@ export default {
 
     { id: 'juge', fond: 'papier', 
       h2: "Ces verdicts viennent d'une agence qui installe Claude par défaut",
-      texte: `Autant le savoir avant de nous lire. C'est un choix d'outillage, et il peut peser sur un verdict. Claude est en lice dans ${lettres(claude)} de ces ${lettres(n)} choix, et n'en gagne aucun sans condition. Voici de quoi nous contrôler.`,
+      texte: `Autant le savoir avant de nous lire. Simon s'en sert tous les jours et le trouve meilleur : cela peut peser sur un verdict. Claude est en lice dans ${lettres(claude)} de ces ${lettres(n)} choix, et n'en gagne aucun sans condition. Voici de quoi nous contrôler.`,
       points: [
         { t: 'Les prix', p: "Ils sont dans chaque comparatif, pris sur la page de l'éditeur, avec leur date. Recopiés ici, ils se périmeraient." },
         { t: 'Vos données', p: "Nous citons ce que l'éditeur s'engage à en faire. Cela pèse souvent plus que le tarif." },

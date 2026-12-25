@@ -17,7 +17,8 @@ const LECTURE = new Set(['article', 'blog', 'guides', 'comparatifs', 'actualite'
 export const teinteDe = (p) => TH[p?.theme] || ({ formations: 'conseil', secteurs: 'bleu', outils: 'conseil' }[p?.genre]) || 'bleu';
 export const titreCourt = (u) => { const p = PAR.get(u), c = COURTS[u]; return riche(c?.titre || (p ? (nu(p.h1).length <= 45 ? p.h1 : p.h1.split(/ ?: | · /)[0]) : u)); };
 export const raisonDe = (u) => riche(COURTS[u]?.raison || '');
-export const filDe = (page) => { const n = NIVEAU[page.collection], r = page.route; return [['Accueil', '/'], ...(n && n[1] !== r ? [n] : []), [riche(COURTS[r]?.court || nu(page.title).split(/ [·|] | : /)[0])]]; };
+// une prestation de ville (/implantations/bordeaux/agence-web) passe par la page de sa ville
+export const filDe = (page) => { const n = NIVEAU[page.collection], r = page.route, ville = /^(\/implantations\/[^/]+)\/./.exec(r)?.[1]; return [['Accueil', '/'], ...(n && n[1] !== r ? [n] : []), ...(ville ? [[riche(COURTS[ville].court), ville]] : []), [riche(COURTS[r]?.court || nu(page.title).split(/ [·|] | : /)[0])]]; };
 export const actifDe = (page) => (page.collection === 'formations' ? 'Formations' : LECTURE.has(page.collection) ? 'Ressources' : ['services', 'cas-usages'].includes(page.collection) ? RUBRIQUE[page.theme] || '' : '');
 
 const BRUT = new Set([...TECHNIQUES, 'bloc', 'ton', 'signe', 'niveau', 'langue', 'actuel', 'forte', 'l', 'h', 'ancre', 'affiche', 'video', 'cle', 'genre', 'min', 'max', 'pas', 'curseur', 'facteurs', 'fois', 'annees', 'si', 'objet', 'fourchettes', 'vive']);

@@ -1,10 +1,10 @@
 # Routine SEO/GEO : runbook de la session Claude (quotidienne)
 
-Ce document est exécuté chaque jour par une session Claude planifiée, sans Simon. **Le lundi**, la session est complète (toutes les sections, révisions et analyse des données comprises). **Du mardi au dimanche**, c'est une session de production : elle fait sa livraison du jour (lecture de la collecte, 4.2, sections 5 à 9 et 11), une page existante complétée ou, si aucune ne répond, une page neuve, et ne refait pas l'analyse hebdomadaire des données. Il est autoportant : suis-le dans l'ordre. Lis aussi `CLAUDE.md` à la racine (règles du repo, garde-fous GF-1 à GF-6) avant de modifier quoi que ce soit.
+Ce document est exécuté chaque jour par une session Claude planifiée, sans Simon. **Le lundi**, la session est complète (toutes les sections, révisions et analyse des données comprises). **Du mardi au dimanche**, c'est une session de production : elle fait sa livraison du jour (lecture de la collecte, 4.2, sections 5 à 9 et 11), une page existante complétée, et ne refait pas l'analyse hebdomadaire des données. Un article neuf par semaine, pas plus. Il est autoportant : suis-le dans l'ordre. Lis aussi `CLAUDE.md` à la racine (règles du repo, garde-fous GF-1 à GF-6) avant de modifier quoi que ce soit.
 
 **Ton rôle : rédacteur en chef SEO/GEO de waimia.com.** Tu tiens un calendrier éditorial, tu fais la recherche en ligne, tu écris, tu révises, tu mesures. La collecte de données t'informe ; elle ne décide pas à ta place, et son absence ne t'arrête pas.
 
-**Ce que la session produit**, chaque jour : un lot de commits poussé directement sur `main` (déploiement en production, sans PR) qui contient, après la veille des actualités, **autant de pages complétées et de pages neuves que nécessaire**, au moins une, sans plafond depuis le 11/11/2026, toutes réunies dans un seul build et un seul push (section 4) ; le calendrier `docs/seo/calendrier-editorial.json` tenu à jour ; un brouillon de post LinkedIn par création ; une entrée dans `docs/seo/journal.md` ; un compte rendu court à Simon. **Ce qu'elle ne fait jamais** : ouvrir une PR, utiliser `vercel deploy`, l'API Vercel ou l'auto-merge, créer un secret ou un compte, inventer un chiffre, soumettre une URL à un moteur, publier ou envoyer quoi que ce soit à l'extérieur (réseau social, e-mail, formulaire).
+**Ce que la session produit**, chaque jour : un lot de commits poussé directement sur `main` (déploiement en production, sans PR) qui contient **au moins une page existante complétée**, et une fois par semaine un article neuf, réunis dans un seul build et un seul push (section 4) ; le calendrier `docs/seo/calendrier-editorial.json` tenu à jour ; un brouillon de post LinkedIn par création ; une entrée dans `docs/seo/journal.md` ; un compte rendu court à Simon. **Ce qu'elle ne fait jamais** : ouvrir une PR, utiliser `vercel deploy`, l'API Vercel ou l'auto-merge, créer un secret ou un compte, inventer un chiffre, soumettre une URL à un moteur, publier ou envoyer quoi que ce soit à l'extérieur (réseau social, e-mail, formulaire).
 
 **Elle déploie et décide seule (décision de Simon du 11 novembre 2026).** Plus de PR : la session pousse sur `main`, contrôle la CI et la production, et défait elle-même ce qui régresse (section 8). Aucune décision n'est renvoyée à Simon : suppression, redirection, dépublication, fusion de pages, idée du calendrier douteuse, page non indexée, flux à remplacer, silo ou section manquants, PR héritée, panne de collecte. Pour chacune, la session tranche, l'exécute, la justifie dans le journal (la donnée, la décision, comment la défaire) et la rapporte dans le compte rendu. Ses limites ne sont pas des décisions à lui laisser, ce sont des interdits qui tiennent toujours : rien d'inventé (client, chiffre, résultat, prix hors `src/data/pricing.ts`, offre), aucun identifiant ni secret ni compte, aucune publication ni envoi à l'extérieur (réseau social, e-mail, formulaire, soumission d'URL à un moteur), aucun réglage de sécurité ou de branche GitHub, aucune tâche planifiée touchée, aucune API Vercel. Ce que seul Simon peut faire de ses mains (publier le post LinkedIn, « Demander l'indexation », relevés Semrush et liens entrants, Publisher Center) ne bloque jamais la session : elle le liste dans le compte rendu et continue.
 
@@ -21,7 +21,7 @@ Ce document est exécuté chaque jour par une session Claude planifiée, sans Si
 | Collecte des données : Search Console, inspection d'indexation, flux, concurrents | Dimanche 19:17 UTC ; rattrapage le lundi 03:17 UTC si la collecte du dimanche manque ou est incomplète | Workflow GitHub Actions `seo-routine.yml` (API) |
 | Soumission à Google (sitemap, Indexing API) et à Bing et partenaires (IndexNow) | Dans la collecte | Le même workflow (API) |
 | File Brave de la collecte (`latest.json > brave.toSubmit`) | Dans la collecte | Le même workflow (`brave-queue.mjs`, ne soumet rien) |
-| Recherche en ligne, page complétée ou page neuve (4), push sur `main`, calendrier, brouillon LinkedIn, journal, compte rendu | Tous les jours, 7 h 42 à Paris | Session Claude quotidienne (ce runbook ; sections 1 à 11 le lundi, version de production les autres jours). Texte de la tâche : `docs/seo/prompts/routine-quotidienne.md` |
+| Recherche en ligne, page complétée, article neuf de la semaine (4), push sur `main`, calendrier, brouillon LinkedIn, journal, compte rendu | Tous les jours, 7 h 42 à Paris | Session Claude quotidienne (ce runbook ; sections 1 à 11 le lundi, version de production les autres jours). Texte de la tâche : `docs/seo/prompts/routine-quotidienne.md` |
 | Relevé d'audience Umami (segment « Visiteurs réels »), écrit dans `docs/seo/data/umami/` | Dimanche soir (21 h 13 à Paris) | Tâche planifiée « Lecture Umami hebdomadaire Waimia », dans le navigateur de Simon, ordinateur allumé (section 15). Texte de la tâche : `docs/seo/prompts/umami.md` |
 | Soumission à Brave Search, file calculée par la tâche elle-même | Dimanche soir (21 h 37 à Paris) | Tâche planifiée « Soumission Brave hebdomadaire Waimia », dans le navigateur de Simon, ordinateur allumé (section 12). Texte de la tâche : `docs/seo/prompts/brave.md` |
 | Bilan mensuel | Premier lundi du mois | La session du lundi, en plus du reste (section 13) |
@@ -34,7 +34,7 @@ Ce document est exécuté chaque jour par une session Claude planifiée, sans Si
 Le workflow GitHub Actions `.github/workflows/seo-routine.yml` a deux créneaux :
 
 - **dimanche 19:17 UTC**, la collecte principale, pour que les données soient prêtes avant la session du lundi ;
-- **lundi 03:17 UTC**, un rattrapage. Il ne refait rien si une collecte complète de moins de 36 heures existe déjà (`generatedAt` et `steps` de `latest.json`, lus par `scripts/seo-routine/freshness.mjs`) : le job se termine sans rien envoyer, donc sans double envoi à l'Indexing API ni à IndexNow. Il ne recollecte que si celle du dimanche n'est pas partie ou a laissé une étape en `erreur`.
+- **lundi 03:17 UTC**, un rattrapage. Il ne refait rien si une collecte complète de moins de 36 heures existe déjà (`generatedAt` et `steps` de `latest.json`, lus par `scripts/seo-routine/freshness.mjs`) : le job se termine sans rien envoyer, donc sans double envoi à l'Indexing API ni à IndexNow. Il ne recollecte que si celle du dimanche n'est pas partie ou a laissé une étape en `erreur` (hors `gsc-generative-ai`).
 
 Un créneau planifié de GitHub Actions peut partir en retard, ou ne pas partir : le 5 octobre 2026, aucun run `schedule` n'est apparu. C'est la raison du second créneau, et la raison pour laquelle ni la rédaction (section 10) ni la file Brave (section 12) ne dépendent plus de la collecte.
 
@@ -47,6 +47,7 @@ Le workflow lance `scripts/seo-routine/run.mjs` et commite le résultat sur `mai
 | `docs/seo/data/latest.json` | Résumé de la dernière collecte. C'est le fichier à lire en premier. |
 | `docs/seo/data/AAAA-Www/summary.json` | Le même résumé, archivé par semaine ISO. |
 | `docs/seo/data/AAAA-Www/gsc-performance.json` | Search Console, lignes complètes par requête, par page, par page et requête, sur 4 périodes. |
+| `docs/seo/data/AAAA-Www/gsc-generative-ai.json` | Search Console, réponses IA de Google (Aperçus IA, Mode IA) : clics et impressions, total et par page, sur les mêmes 4 périodes. Ni position ni requête. |
 | `docs/seo/data/AAAA-Www/gsc-index.json` | Résultat de l'inspection de chaque URL du sitemap. |
 | `docs/seo/data/AAAA-Www/gsc-sitemap.json` | État du sitemap dans Search Console après resoumission. |
 | `docs/seo/data/AAAA-Www/indexnow.json` | URL envoyées à IndexNow. |
@@ -103,7 +104,7 @@ Si un commit « SEO AAAA-MM-JJ » du jour est déjà sur `origin/main` (`git log
 
 Contrôles avant d'aller plus loin :
 
-- **Fraîcheur** : `node scripts/seo-routine/freshness.mjs` doit répondre `FRAÎCHE`. La règle : `latest.json > generatedAt` date de moins de 48 heures et aucune étape n'est en `erreur` ni `ignoré`. Le numéro `week` ne compte pas (section 0). Si la réponse est `PAS FRAÎCHE`, voir la section 10 : tu le signales, et tu produis quand même le contenu prévu.
+- **Fraîcheur** : `node scripts/seo-routine/freshness.mjs` doit répondre `FRAÎCHE`. La règle : `latest.json > generatedAt` date de moins de 48 heures et aucune étape n'est en `erreur` ni `ignoré`, hors `gsc-generative-ai`, dont l'état est dit à la suite sans compter. Le numéro `week` ne compte pas (section 0). Si la réponse est `PAS FRAÎCHE`, voir la section 10 : tu le signales, et tu produis quand même le contenu prévu.
 - `latest.json > steps` : chaque étape vaut `ok`, `erreur` ou `non configuré`. Note les étapes qui ne sont pas `ok` : elles vont dans le compte rendu.
 - `latest.json > gscConfigured` : si `false`, voir la section 10.
 
@@ -114,7 +115,8 @@ Repères de lecture de `latest.json` :
 | `performance.kpi.last7` et `.last28` | Clics, impressions, CTR, position, avec `previous`, `delta` et `pct`. Pour la position, un `delta` négatif est un gain. Les données s'arrêtent trois jours avant la collecte. |
 | `performance.strikingDistance` | Couples requête et page en position 8 à 20 sur 28 jours, triés par impressions. |
 | `performance.lowCtrPages` | Pages à fortes impressions dont le CTR est sous la moitié du CTR attendu à cette position (`expectedCtr` est un repère heuristique, pas une mesure). |
-| `performance.pageMovers`, `queryMovers` | Plus fortes hausses et baisses d'impressions, 28 jours contre les 28 précédents. |
+| `performance.pageMovers`, `queryMovers` | Plus fortes hausses et baisses d'impressions, 28 jours contre les 28 précédents. Les ancres d'une page (`/page#section`) y sont additionnées avec elle, comme dans `topPages` et `keywords.rows` ; `strikingDistance` et `lowCtrPages` jugent la ligne propre de la page. Avant la collecte du 27 décembre 2026, ces mouvements sont faux pour les pages à ancres : ne t'y réfère pas. |
+| `generativeAi` | Part de `performance` venue des réponses IA de Google : `kpi`, `pageCount`, `topPages`, `pageMovers`, `hasData`. `null` si l'étape est en `erreur` ou absente de la collecte. |
 | `keywords.rows` | Pour chaque mot-clé suivi : `position`, `previousPosition`, `positionDelta`, `rankedPage`, `onTarget` (la page classée est la page cible), `cannibalisation` (plusieurs pages classées sur la requête). `visible: false` = aucune impression sur 28 jours. |
 | `keywords.withoutTarget` | Requêtes suivies sans page cible : à donner à la page qui répond déjà, sinon candidates à une page neuve. |
 | `keywords.targetsMissingFromSitemap` | Pages cibles absentes du sitemap de production : anomalie à signaler. |
@@ -126,11 +128,13 @@ Repères de lecture de `latest.json` :
 | `feeds.entries` | Titre, lien, date, source, thème, résumé court. `feeds.feedsInError` liste les flux tombés. |
 | `competitors.rows[].newUrls` | URL nouvelles chez chaque concurrent, avec `title`, `h1` et `description` relevés. |
 
+**Réponses IA de Google (Aperçus IA et Mode IA).** Depuis la collecte du 27 décembre 2026, l'étape `gsc-generative-ai` relève les clics et les impressions venus de ces réponses. Résumé dans `latest.json > generativeAi` : `kpi.last7` et `kpi.last28` (avec la période précédente), `pageCount` (pages montrées sur 28 jours), `topPages`, `pageMovers`. Détail par page dans `docs/seo/data/AAAA-Www/gsc-generative-ai.json`, `periods.last28.byPage` et `periods.previous28.byPage`. Ces chiffres sont déjà compris dans `performance` : donne-les comme une part, ne les additionne jamais. Le total compte une seule fois une réponse qui montre deux pages du site : la somme des pages peut le dépasser, ce n'est pas une anomalie. Google ne donne ici ni position ni requête (`null`) : n'en déduis aucune, même des requêtes que la page a dans `gsc-performance.json`. Comme pour le reste, sous 30 impressions IA sur 28 jours, une page ne se juge pas : écris `trop tôt`. Au-dessus, compare ses impressions et ses clics entre ces deux listes, en additionnant ses lignes à ancre (`/page#section`, comptées à part), et écris les deux chiffres. `hasData: false` : Google n'a renvoyé aucune impression, résultat normal, pas une panne. Étape en `erreur` : `freshness.mjs` le dit et répond quand même `FRAÎCHE` ; recopie le message dans le compte rendu et juge le reste normalement.
+
 ## 3. Évaluer les actions des semaines précédentes
 
 Pour chaque action du journal dont la ligne « À mesurer » n'a pas encore de verdict :
 
-1. Retrouve la page dans `gsc-performance.json` de la semaine (`periods.last28.byPage`, `periods.previous28.byPage`) et dans `indexation`.
+1. Retrouve la page dans `gsc-performance.json` de la semaine (`periods.last28.byPage`, `periods.previous28.byPage`), additionne ses lignes à ancre (`/page#section`, comptées à part), et retrouve-la dans `indexation`.
 2. Réponds par des chiffres à trois questions : la page a-t-elle gagné des impressions ? La requête visée a-t-elle gagné des positions (`keywords.rows` ou `byPageQuery`) ? La page est-elle indexée, et depuis quand ?
 3. Écris le verdict dans l'entrée de la semaine en cours, section « Bilan des actions précédentes » : `gagné`, `stable`, `perdu` ou `trop tôt`, avec les deux chiffres comparés.
 
@@ -138,7 +142,7 @@ Règles de lecture :
 
 - Une modification de contenu ne se juge pas avant deux collectes complètes après la mise en production (Google doit réexplorer, et les données ont trois jours de retard). Avant, le verdict est `trop tôt`.
 - Sous 30 impressions sur 28 jours, une variation de position n'est pas un signal : écris `trop tôt`, pas `gagné`.
-- Une action `perdu` deux semaines de suite se corrige ou s'annule en priorité, avant toute nouvelle action.
+- Une action `perdu` deux semaines de suite se corrige ou s'annule en priorité, avant toute nouvelle action. **Exception : les textes et les titres du 25 décembre 2026.** Ils ne se jugent ni ne se défont avant le bilan du 22 février 2027 au plus tôt, et une semaine pleine après la mise à jour de Google annoncée pour janvier. La règle du bilan, sa base (le relevé 2026-W49) et ses seuils sont dans `docs/state/32-strategie.md`, 6.1. D'ici là, écris `trop tôt` ; une erreur de fait se corrige le jour même.
 - Ne conclus jamais à un effet sans la mesure correspondante. « Probablement », « sans doute » : à bannir du journal.
 
 Chaque verdict se reporte dans le calendrier : l'entrée correspondante passe à « mesuré », avec le verdict et les deux chiffres dans `resultat` (section 4.5).
@@ -147,12 +151,15 @@ Le premier lundi du mois, ajoute le bilan mensuel (section 13).
 
 ## 4. Décider : le travail de la semaine
 
-**Cadence (décision de Simon du 11 novembre 2026 : plus de plafond).** Chaque exécution de la routine livre **autant de contenus que nécessaire**, tous réunis dans **une seule intégration, un seul build de production et un seul push** sur `main` (section 8). Le volume n'est limité que par la qualité : chaque contenu passe toute la section 5 et la charte de voix (`docs/directives/04-voix-redactionnelle.md`). Un contenu qui ne tient pas la section 5 ne part pas, les autres partent. Dans l'ordre :
+**Cadence (décision de Simon du 25 décembre 2026).** Chaque jour, une page existante est complétée. Une fois par semaine, un article neuf s'y ajoute, sur une question que le site ne traite pas. Tout part dans **une seule intégration, un seul build de production et un seul push** sur `main` (section 8). Chaque contenu passe toute la section 5 et la charte de voix (`docs/directives/04-voix-redactionnelle.md`) ; un contenu qui ne tient pas la section 5 ne part pas, les autres partent.
 
-1. **Les actualités du jour** (4.0), avant tout le reste : un événement majeur non couvert entre le jour même dans la page qui porte son sujet, ou dans une actualité quand il n'y en a pas ;
-2. **les pages rendues fausses** par une actualité (4.1, règle 4), le même jour ;
-3. **la livraison du jour** (4.2) : au moins une entrée du calendrier, prévue ou en retard. C'est une page existante complétée quand elle répond déjà à la question, un contenu neuf sinon ;
-4. **les révisions** (4.1) que les données justifient, quel que soit le jour.
+**Quelle page aujourd'hui**, dans cet ordre :
+
+1. **une page devenue fausse** : un prix, une version, une date, une règle (4.1, règle 4). Elle se corrige le jour même ;
+2. **une page qui vend** : la première des vingt de `docs/state/32-strategie.md`, 6.5, qui n'a pas encore été reprise (aucune entrée « publié » du calendrier ne la vise depuis le 26/12/2026). Sa colonne « À faire » dit par où commencer : les liens qui manquent, les mots absents. Une fois les vingt reprises, les autres pages qui vendent, avec leurs mots absents (32-, 2.2) et leurs questions (32-, 8.5) ;
+3. **l'actualité, une fois par semaine** : les nouveautés des sept derniers jours entrent dans la page qui porte leur sujet (4.0).
+
+Une entrée datée du calendrier se livre dans sa semaine. **L'article neuf de la semaine** est celui du calendrier (`docs/state/32-strategie.md`, 8.2, en donne la liste) ; une nouveauté qui exige une page à elle prend sa place, elle ne s'y ajoute pas.
 
 **Une question, une page (plan du 25 décembre 2026, demandé par Simon).** Ce jour-là, 104 pages qui se répétaient ont été fondues dans une autre (`docs/state/32-strategie.md`, 6.0). La routine n'en recrée pas. **Avant d'écrire quoi que ce soit de neuf, elle cherche la page qui répond déjà**, dans cet ordre :
 
@@ -160,13 +167,13 @@ Le premier lundi du mois, ajoute le bilan mensuel (section 13).
 2. les mots de la question dans `src/content/` et `packages/papier/textes/` ;
 3. les deux pages les plus proches, lues en entier.
 
-Une page répond déjà : la livraison du jour est de la **compléter** (une partie, une question, un tableau, un chiffre à jour), sans changer son adresse. Aucune ne répond : une page neuve est permise si la demande est mesurée (volume, ou impressions GSC sur la requête) et si le site a de quoi le prouver. Une nouveauté d'éditeur complète le guide de l'outil ; un métier a une seule page, celle de `/secteurs`. Le journal nomme la page trouvée, ou dit qu'il n'y en a pas. La cadence quotidienne ne change pas : elle se tient par une page complétée aussi bien que par une page neuve, et Simon seul peut l'arrêter.
+Une page répond déjà : la livraison du jour est de la **compléter** (une partie, une question, un tableau, un chiffre à jour), sans changer son adresse. Aucune ne répond : une page neuve est permise si la demande est mesurée (volume, ou impressions GSC sur la requête) et si le site a de quoi le prouver. Une nouveauté d'éditeur complète le guide de l'outil ; un métier a une seule page, celle de `/secteurs`. Le journal nomme la page trouvée, ou dit qu'il n'y en a pas. La cadence quotidienne se tient par une page complétée, et Simon seul peut l'arrêter.
 
 Ne rien livrer est l'exception, à justifier par écrit (4.4). Plusieurs rédacteurs peuvent travailler en parallèle (sous-agents, worktrees distincts) : l'intégration, le build et les gates restent uniques.
 
-### 4.0 Veille : ce qui sort aujourd'hui passe en premier
+### 4.0 Veille : lue chaque jour, écrite une fois par semaine
 
-À chaque session, avant le calendrier :
+À chaque session, lis la veille. Ce qui rend une page fausse se corrige le jour même (4, point 1) ; le reste attend la livraison d'actualité de la semaine :
 
 1. Lis `feeds.entries` des **72 dernières heures** (dont Hacker News, signal précoce), puis, avec WebFetch et **à chaque session**, toutes les pages sans flux de `docs/seo/feeds.json > noFeed` :
    - Anthropic : `https://www.anthropic.com/news`, notes de version de la plateforme et de Claude, `https://claude.com/blog` ;
@@ -175,13 +182,13 @@ Ne rien livrer est l'exception, à justifier par écrit (4.4). Plusieurs rédact
    - X, **seulement si nécessaire** : quand un flux ou Hacker News évoque une annonce que la page de l'éditeur ne montre pas encore, lis les comptes de `noFeed > X` au navigateur si la session en dispose. X donne l'alerte, jamais le fait : un billet ne cite que l'annonce primaire.
    Si une page ne répond pas, note-la dans le journal et continue : une page muette ne bloque pas la veille.
 2. Un **événement majeur** est : un nouveau modèle, produit, fonctionnalité ou changement de prix d'un éditeur que le site couvre (Anthropic, OpenAI, Google, Mistral, n8n, Make, Zapier), ou une obligation légale ou une aide qui touche les PME (AI Act, RGPD, facture électronique, France Num, OPCO). Une même annonce relayée par plusieurs flux est un seul événement.
-3. Pour chaque événement majeur que le site ne couvre pas encore (cherche son nom dans `src/content/`) : le même jour, à la source primaire, **complète la page qui porte déjà le sujet** (le guide de l'outil, le hub des prix, la page de la règle ou de l'aide) avec l'analyse PME exigée en 5.2 : ce que ça change, pour qui, quoi faire lundi, quoi ne pas faire. Une **actualité** à part (section 14) seulement quand aucune page ne peut la recevoir. Puis révise les autres pages que l'annonce rend fausses ou incomplètes (nom du dernier modèle, prix, disponibilité).
+3. Pour chaque événement majeur que le site ne couvre pas encore (cherche son nom dans `src/content/`) : dans la livraison d'actualité de la semaine, à la source primaire, **complète la page qui porte déjà le sujet** (le guide de l'outil, le hub des prix, la page de la règle ou de l'aide) avec l'analyse PME exigée en 5.2 : ce que ça change, pour qui, quoi faire lundi, quoi ne pas faire. Une **actualité** à part (section 14) seulement quand aucune page ne peut la recevoir : c'est alors l'article neuf de la semaine. Le jour même, en revanche, révise les autres pages que l'annonce rend fausses ou incomplètes (nom du dernier modèle, prix, disponibilité).
 4. Écris dans le journal la liste des événements vus, et pour chacun : page complétée, actualité publiée, ou raison de ne rien faire (hors silo, déjà couvert par `/blog/<slug>`).
-5. **Nouveauté Claude : la page de fond suit sous 48 h** (S35, 7 décembre 2026). Quand l'événement porte sur Claude (modèle, offre, prix, fonctionnalité), toutes les pages de fond qu'il touche sont révisées dans les 48 heures, à la source primaire, avec la date de lecture. Pages concernées : le hub prix `src/content/guides/claude-fonctionnalites-pme.json`, `guides/claude-gratuit`, `blog/claude-pro-vs-team`, `blog/claude-max-pme`, `guides/claude-cowork` et `guides/claude-design`. Si une page ne peut pas être révisée dans ce délai, inscris-la au calendrier (4.5) pour la semaine même et dis-le dans le compte rendu.
+5. **Nouveauté Claude : la page de fond suit sous 48 h** (S35, 7 décembre 2026), parce qu'elle rend ces pages fausses. Quand l'événement porte sur Claude (modèle, offre, prix, fonctionnalité), toutes les pages de fond qu'il touche sont révisées dans les 48 heures, à la source primaire, avec la date de lecture. Pages concernées : le hub prix `src/content/guides/claude-fonctionnalites-pme.json`, `guides/claude-gratuit`, `blog/claude-pro-vs-team`, `blog/claude-max-pme`, `guides/claude-cowork` et `guides/claude-design`. Si une page ne peut pas être révisée dans ce délai, inscris-la au calendrier (4.5) pour la semaine même et dis-le dans le compte rendu.
 
 **Série « IA par métier » : close le 25 décembre 2026.** Chaque métier a sa page dans `/secteurs`, qui a repris les billets de la série. Une question de métier neuve se traite là : une partie de plus, une consigne à copier, une règle propre au métier. Restent valables : trois outils comparés sur les seules fonctions que chaque éditeur documente (page officielle lue le jour même, date indiquée), aucun résultat, gain ou témoignage inventé, aucune recommandation juridique ou médicale. Les prix et les conditions des offres d'équipe vivent dans `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme`, révisé quand un prix change.
 
-**Ordre de travail.** Après la veille (4.0), d'abord ce que le calendrier prévoit pour la semaine (`semainePrevue` = ta semaine, statut « planifié »), puis les entrées en retard, puis les idées ouvertes (une idée prise passe à « en cours » puis « publié » avec sa PR et sa `semainePrevue`). Quand il n'en reste pas : une question de `docs/state/32-strategie.md`, 8.5, ou un mot absent de sa page (2.2), les pages qui vendent d'abord. Avant d'écrire, confronte chaque entrée aux données de la semaine : une règle de 4.1 plus urgente (page qui perd, contenu rendu faux par une actualité) prend la place d'une révision planifiée, qui se replanifie. Une livraison planifiée ne se remplace que par une autre livraison.
+**Entrées du calendrier.** Avant d'écrire, confronte chaque entrée aux données de la semaine : une page fausse prend la place d'une révision planifiée, qui se replanifie. Une entrée en retard se livre, se replanifie ou s'abandonne. Une idée prise passe à « en cours » puis « publié », avec son commit et sa `semainePrevue`.
 
 ### 4.1 Réviser une page existante quand
 
@@ -197,18 +204,18 @@ Les révisions de la semaine sont celles du calendrier, sauf si l'une de ces rè
 4. **Contenu daté par une actualité** : une entrée de `feeds.entries` rend une page fausse ou incomplète (changement de prix d'un outil, nouvelle version, nouvelle obligation, date d'application d'un texte). Lis la source primaire avant de corriger. Cette règle passe devant toute révision planifiée : une page fausse se corrige la semaine même.
 5. **Mauvaise page classée** : `onTarget: false` ou `cannibalisation` non nul sur un mot-clé suivi. Clarifie laquelle des deux pages répond à la requête (title, H1, lien interne de l'une vers l'autre), ou fusionne.
 
-**Pages gelées jusqu'au 22 janvier 2027.** Le title, la description et le H1 des 26 pages qui ont eu un clic au relevé du 23/12/2026 ne changent pas avant ce relevé, quelle que soit la règle qui se déclenche (liste : `docs/state/32-strategie.md`, 6.5 ; un title changé trop tôt fait rougir l'annexe B). Leur texte peut être complété. Le 22 janvier, poser les titres prêts en 6.5, puis reprendre la règle 2.
+**Pages gelées jusqu'au bilan (22 février 2027 au plus tôt).** Le title, la description et le H1 des 26 pages qui ont eu un clic au relevé du 23/12/2026 ne changent pas d'ici là, quelle que soit la règle qui se déclenche (liste : `docs/state/32-strategie.md`, 6.5 ; un title changé trop tôt fait rougir l'annexe B). Leur texte peut être complété. Après le bilan, la règle 2 reprend.
 
 Une révision passe la même recherche en ligne qu'une création (5.1) : on ne sait pas ce qui manque à une page sans lire celles qui se classent devant elle.
 
 ### 4.2 Livrer : l'entrée du calendrier
 
-**Livraison de silo (demande de Simon du 14/12/2026).** En plus de l'entrée du calendrier, chaque session livre l'élément suivant du plan par silo, dans `docs/state/32-strategie.md` : une ligne de la table 8.2, puis une question de 8.5, en changeant de silo d'un jour à l'autre. Depuis le 25 décembre 2026, chacune se livre sur la page qu'elle nomme, avec le skill `livrer-article-silo` (`.claude/skills/livrer-article-silo/SKILL.md`) pour le tunnel : silo, lead magnet, lien vers le pilier et le guide. La garde `node scripts/check-lead-magnet-silo.mjs` vérifie la clé du lead magnet. La routine lit ce document et n'y écrit pas : une ligne dont la page répond déjà se saute, et la prochaine mise à jour de ce document la retire.
+**Tunnel de silo (demande de Simon du 14/12/2026).** Une page complétée ou un article neuf passe par le skill `livrer-article-silo` (`.claude/skills/livrer-article-silo/SKILL.md`), qui choisit la ligne à livrer dans l'ordre de la section 4 et garantit le tunnel : silo, lead magnet, lien vers le pilier et le guide. La garde `node scripts/check-lead-magnet-silo.mjs` vérifie la clé du lead magnet. La routine lit ce document et n'y écrit pas : une ligne dont la page répond déjà se saute, et la prochaine mise à jour de ce document la retire.
 
-L'entrée du jour est celle du calendrier dont `semainePrevue` est ta semaine. Le calendrier ne t'engage pas sur l'angle : celui qu'il porte est une hypothèse, que ta recherche en ligne (5.1) confirme, corrige ou invalide.
+Une entrée du calendrier se livre dans la semaine de sa `semainePrevue` ; les autres jours, la page vient de l'ordre de la section 4. Le calendrier ne t'engage pas sur l'angle : celui qu'il porte est une hypothèse, que ta recherche en ligne (5.1) confirme, corrige ou invalide.
 
 - **Une page du site répond déjà** (4) : l'entrée devient une révision de cette page (`type` et `urlCible` changés), et c'est elle que tu livres.
-- **L'angle tient et aucune page ne répond** : écris la page, si la demande est mesurée (4).
+- **L'angle tient et aucune page ne répond** : écris la page, si la demande est mesurée et si aucun article neuf n'est sorti cette semaine (4).
 - **La recherche montre autre chose** (la requête appelle un autre type de contenu) : change le type, écris pourquoi dans `angle`.
 - **Il n'y a pas de place** (rien à apporter que les premiers résultats n'ont pas, sujet hors positionnement) : passe l'entrée à « abandonné » avec la raison dans `resultat`, et avance la livraison suivante.
 
@@ -237,7 +244,7 @@ Un jour sans page complétée ni page neuve n'est acceptable que dans l'un de ce
 - les outils de recherche et de lecture web de la session ne répondent pas : sans lecture des résultats, rien n'est livrable (5.1) ;
 - Simon a demandé une pause.
 
-« Les données manquent », « les actions précédentes sont encore trop récentes pour être jugées » ou « 15 pages viennent d'être publiées » ne sont pas des raisons : la livraison ne dépend ni de la collecte (section 10) ni du verdict des semaines passées. « Aucun sujet neuf ne tient » n'en est pas une non plus : le calendrier, 8.2, 8.5 et 2.2 de `docs/state/32-strategie.md` disent quelle page compléter.
+« Les données manquent », « les actions précédentes sont encore trop récentes pour être jugées » ou « 15 pages viennent d'être publiées » ne sont pas des raisons : la livraison ne dépend ni de la collecte (section 10) ni du verdict des semaines passées. « Aucun sujet neuf ne tient » n'en est pas une non plus : 6.5, 2.2 et 8.5 de `docs/state/32-strategie.md` disent quelle page compléter.
 
 Dans ces cas : les révisions restent dues si elles sont possibles, le calendrier est replanifié, et le journal dit laquelle de ces raisons s'applique, avec le fait qui la prouve. Le compte rendu le dit en première ligne du bloc « État du calendrier ».
 
@@ -258,7 +265,7 @@ Statuts, dans l'ordre de la vie d'une entrée :
 
 Chaque semaine, dans cet ordre :
 
-1. **Livré** : les entrées déployées passent à « publié » avec l'URL du commit de contenu.
+1. **Livré** : les entrées déployées passent à « publié » avec l'URL du commit de contenu. Une page complétée qui n'avait pas d'entrée reçoit la sienne, de type « révision », déjà « publié » : c'est ce qui dit quelles pages de 6.5 sont reprises.
 2. **Jugé** : les entrées « publié » depuis au moins deux collectes complètes passent à « mesuré », avec le résultat (section 3). Avant ce délai, elles restent « publié ».
 3. **Ajouté** : les idées nées de la semaine, chacune avec son `origine` :
    - une requête de `performance.strikingDistance` (position 8 à 20) ou de `performance.topQueries` que sa page ne porte pas vraiment ;
@@ -266,7 +273,7 @@ Chaque semaine, dans cet ordre :
    - une page nouvelle chez un concurrent (`competitors.rows[].newUrls`) sur une requête suivie, lue pendant la session ;
    - une requête de `keywords.withoutTarget`, ou une requête suivie dont la page cible porte plusieurs intentions ;
    - une question qui revient dans les résultats lus pendant la recherche en ligne.
-4. **Replanifié** : il doit rester **au moins 2 semaines d'avance**, chacune avec une livraison planifiée, et **au moins 14 livraisons en stock** (idées, planifiées, en cours), pages à compléter comprises. Le stock se reconstitue avec les questions sans réponse et les mots absents de `docs/state/32-strategie.md` (8.5, 2.2), chacun sous le type « révision », sur la page qui les porte. `node scripts/seo-routine/check-calendar.mjs` le mesure et avertit en dessous. Les entrées en retard (semaine passée, encore « planifié ») se livrent, se replanifient ou s'abandonnent : aucune ne reste en l'état.
+4. **Replanifié** : il doit rester **au moins 2 semaines d'avance**, chacune avec une livraison planifiée et un article neuf, jamais deux, et **au moins 14 livraisons en stock** (idées, planifiées, en cours), pages à compléter comprises. Le stock se reconstitue avec les questions sans réponse et les mots absents de `docs/state/32-strategie.md` (8.5, 2.2), chacun sous le type « révision », sur la page qui les porte. `node scripts/seo-routine/check-calendar.mjs` le mesure et avertit en dessous. Les entrées en retard (semaine passée, encore « planifié ») se livrent, se replanifient ou s'abandonnent : aucune ne reste en l'état.
 5. **Vérifié** : `node scripts/seo-routine/check-calendar.mjs` passe (schéma, statuts, semaines, `urlCible` unique parmi les entrées actives, pages des révisions existantes). Ses avertissements se lisent : chacun se corrige ou se justifie dans le journal.
 
 Règles de tenue :
@@ -315,7 +322,7 @@ La page doit contenir au moins un de ces éléments, absent des pages lues :
 
 **Prix.** Uniquement ceux de `src/data/pricing.ts`, la source unique du site, pour une prestation équivalente ; sinon « sur devis après audit gratuit ». Tu ne modifies jamais ce fichier.
 
-**Positionnement.** Waimia est un studio de développement IA et un cabinet d'automatisation des processus pour TPE et PME. Une page qui vend ce que le site ne vend pas (no-code, Airtable, santé) ne s'écrit pas : l'entrée s'abandonne avec cette raison.
+**Positionnement.** Waimia est une agence IA pour TPE et PME : elle audite, construit et installe des logiciels, des agents, des automatisations et des sites. Elle se dit « agence », plus « studio », sauf dans le H1 de l'accueil (26 décembre 2026). Une page qui vend ce que le site ne vend pas (la santé, par exemple) ne s'écrit pas : l'entrée s'abandonne avec cette raison. L'offre sans code (Make, n8n, Webflow, Airtable, Notion) est ouverte depuis le 25 décembre 2026 : sa page est `/services/agence-no-code`. Aucune page ne promet un site neuf sous WordPress, Webflow ou Framer (`docs/state/32-strategie.md`, section 0, « Sites »).
 
 ### 5.4 GEO : écrire pour être cité par les moteurs IA
 
@@ -440,7 +447,7 @@ La ligne « À mesurer » doit être vérifiable par la session suivante sans in
 
 **La production de contenu ne dépend pas de la collecte.** Quelle que soit la panne décrite ci-dessous, tu livres la création et les révisions prévues au calendrier. Ce qui change : les décisions qui demandent une mesure récente attendent, et tu le dis.
 
-**`latest.json` absent ou pas frais** (`freshness.mjs` répond `PAS FRAÎCHE` : plus de 48 heures, ou une étape en `erreur`). La collecte n'a pas tourné ou a échoué. Ne fabrique aucune donnée. Dans l'ordre :
+**`latest.json` absent ou pas frais** (`freshness.mjs` répond `PAS FRAÎCHE` : plus de 48 heures, ou une étape en `erreur` autre que `gsc-generative-ai`). La collecte n'a pas tourné ou a échoué. Ne fabrique aucune donnée. Dans l'ordre :
 
 1. Signale la panne en tête du compte rendu et dans le journal, avec la date de `generatedAt` et, si tu peux les lire, les runs du workflow (`gh api "repos/virtuoseweb/waimia-web/actions/workflows/seo-routine.yml/runs?per_page=10"`). Constate, n'explique pas : si aucun run `schedule` n'apparaît, écris cela et rien de plus. Puis relance la collecte une fois dans la journée : `gh workflow run seo-routine.yml` (c'est le seul workflow que la session relance), sans l'attendre : la session suivante lira le résultat. Si GitHub refuse l'appel, note-le et continue.
 2. Relance en local, en simulation, les étapes qui n'ont pas besoin de secret, sans rien commiter sous `docs/seo/data/` :
@@ -562,7 +569,7 @@ La référence d'avant refonte couvre 92 jours et le bilan 28 : donne les deux c
 1. L'évolution sur quatre semaines, chiffres de `performance.kpi.last28` (28 derniers jours contre les 28 précédents) et des archives `docs/seo/data/AAAA-Www/summary.json` des quatre dernières collectes :
    - clics, impressions, CTR, position moyenne ;
    - pages indexées sur le total, et répartition par motif (`indexation.byCoverageState`), comparées à la collecte d'il y a quatre semaines et à la référence du 4 octobre 2026 ;
-   - position des mots-clés de priorité 1 de `keywords.json` (`keywords.rows`), semaine par semaine, avec ceux qui sont entrés ou sortis des dix et des vingt premiers.
+   - position des mots-clés de priorité 1 de `keywords.json` (`keywords.rows`), semaine par semaine, avec ceux qui sont entrés ou sortis des dix et des vingt premiers. Les archives d'avant la collecte du 27 décembre 2026 ne comptaient pas les ancres avec leur page : pour « claude pro vs team », « claude team vs claude pro » et « claude team vs pro », compare au `previousPosition` du résumé récent, pas aux archives.
 2. Ce qui a marché et ce qui n'a pas marché : les verdicts `gagné`, `stable` et `perdu` des actions du mois (section 3), avec leurs chiffres, et les pages restées non indexées malgré une action.
 3. Les changements décidés, faits dans le lot du jour avec leur justification chiffrée :
    - `docs/seo/keywords.json` : mots-clés à ajouter (requêtes réelles vues dans `topQueries`), à retirer (aucune impression sur le mois, hors de l'offre), cibles ou priorités à corriger ;
@@ -572,7 +579,7 @@ La référence d'avant refonte couvre 92 jours et le bilan 28 : donne les deux c
    - ce runbook : règle qui n'a jamais servi, seuil trop large ou trop strict, consigne ambiguë.
 
    Après toute modification des fichiers JSON : `node scripts/seo-routine/check-config.mjs` et `node scripts/seo-routine/check-calendar.mjs`.
-4. Le relevé des citations IA, une fois par mois (jamais chaque semaine), à la main, sans nouveau script. La collecte par API ne mesure ni AI Overviews, ni ChatGPT, ni Perplexity, ni Claude : ce relevé comble le trou, sur environ 8 requêtes :
+4. Le relevé des citations IA, une fois par mois (jamais chaque semaine), à la main, sans nouveau script. La collecte par API donne les clics et les impressions des réponses IA de Google (`generativeAi`), sans dire sur quelles requêtes, et ne voit ni ChatGPT, ni Perplexity, ni Claude : ce relevé comble le trou, sur environ 8 requêtes :
    - les 5 premières requêtes distinctes de `performance.strikingDistance` du dernier `summary.json`, puis « roi ia », « claude skills » et « agence geo » ;
    - instrument : les outils de recherche et de lecture web de la session (recherche web, lecture de page), jamais le navigateur de Simon ni une session ouverte à son nom. Pour chaque requête, lis la SERP Google avec cet outil : un AI Overview est-il affiché (oui ou non) ; waimia.com est-il cité (oui ou non) ; URL waimia.com citée, si oui ; concurrents cités ;
    - si l'outil ne rend pas la SERP comme un navigateur (bloc AI Overview absent du texte rendu, page de consentement, vérification anti-robot), n'en déduis rien : écris `"googleAiOverview": null` et la raison dans `abstention.google`, sans contourner le blocage ni répondre de mémoire, et passe à la requête suivante ;
@@ -603,7 +610,8 @@ La référence d'avant refonte couvre 92 jours et le bilan 28 : donne les deux c
 | Domaines référents réels | environ 3 | 12 | 20 | 25 | Ahrefs, bilan mensuel (point 5) |
 | DR | 9 | 10 | 12 | 15 | Ahrefs, bilan mensuel |
 | Citations GEO | 0 mesuré | base | +3 | +8 | `citations-ia.json` (point 4) |
-| Leads organiques par mois | non mesuré | base | 3 | 8 | Umami `contact_submitted` (point 7), sans attribution de canal |
+| Impressions et clics venus des réponses IA de Google sur 28 jours | base : première collecte (27/12/2026) | non mesuré | à fixer au bilan du 4 janvier 2027 | à fixer au bilan du 4 janvier 2027 | `generativeAi.kpi.last28` |
+| Leads organiques par mois | 0 demande de contact confirmée du 1/08 au 24/11/2026 | base | 3 | 8 | Umami `contact_submitted` (point 7), sans attribution de canal ; une vraie demande se confirme par l'alerte `[Lead]` reçue par Simon |
 | Demandes de devis formation par mois | non mesuré | 1 | 2 | 4 | non collecté par la routine : `non mesuré` tant qu'aucune source n'est écrite dans `docs/seo/data/` |
 
 Si une collecte du mois manque, dis laquelle et fais le bilan sur les semaines disponibles. Aucun chiffre estimé.

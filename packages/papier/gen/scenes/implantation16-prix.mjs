@@ -4,7 +4,7 @@ const montant = (t, u) => { const m = /^(dès\s+)?(\d[\d\s\u00a0\u202f]*€)(\s+
 const billet = ([nom, prix, d], u) => `<div class="ip-bp-c"><h3>${u.passe(nom)}</h3><p class="ip-mt">${montant(prix, u)}</p><p class="ip-bp-t">${u.passe(d)}</p></div>`;
 const souche = ([nom, prix, d], u) => `<div class="ip-sou"><h3>${u.passe(`${nom} : ${prix.toLowerCase()}`)}</h3><p>${u.passe(d)}</p></div>`;
 export function tarif(s, u) {
-  const va = s.lignes.find(([n]) => /déplacement|sur place/i.test(n)), L = s.lignes.filter((l) => l !== va), f = L.findIndex(([n]) => /système/i.test(n));
+  const va = s.lignes.find(([n]) => /déplacement|sur place/i.test(n)), L = s.lignes.filter((l) => l !== va), f = L.findIndex(([n]) => (s.vedette ? n === s.vedette : /système/i.test(n)));
   return `<section class="ip-e" id="${s.id}" aria-labelledby="t-${s.id}" style="${teinte('bleu', 'jour')}"><h2 class="titre" id="t-${s.id}">${u.passe(s.h2)}</h2>${s.texte ? `<div class="prose">${u.paras(s.texte)}</div>` : ''}<ul class="ip-bps ip-bps-${L.length}">${L.map((l, i) => `<li class="ip-bp${i === f ? ` ip-bp-f${va ? '' : ' ip-bp-seul'}" data-visuel="` : ''}">${billet(l, u)}${i === f ? `${va ? souche(va, u) : ''}<span class="ip-bp-p" aria-hidden="true">${bas('ip-bande', '0 0 760 80', 'ip-bp-b')}${bas('ip-rame', '0 -100 560 100', 'ip-bp-r', '')}</span>` : ''}</li>`).join('')}</ul>${s.note ? `<p class="ip-e-n">${u.passe(s.note)}</p>` : ''}</section>`;
 }
 tarif.h = [1000, 760];

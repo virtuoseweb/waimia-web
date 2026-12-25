@@ -254,17 +254,28 @@ export const WEB_PRICING_EUR = {
   /** Site internet, payé une fois : un prix fixe par type de site, le même pour une TPE et une PME. */
   site: { vitrine: 2000, boutique: 5000, complet: 8900 },
   /** Options d'un site, à prix fixe. Leurs mots sont dans WEB_OPTIONS. */
-  extra: { page: 150, langue: 600, produits: 400, outil: 500, maquette: 400, retouches: 200, seo: 990, illustration: 250, illustrations: 900, motion: 500, reseaux: 600 },
-  /** Site web par abonnement, par mois, engagement 24 mois : 5 pages, 6 à 12 pages, boutique, environ 20 pages. */
-  waas: { vitrine: 149, pages12: 349, boutique: 449, pages20: 790 },
+  extra: { page: 150, contenu: 100, langue: 600, produits: 400, outil: 500, maquette: 400, retouches: 200, seo: 990, illustration: 250, illustrations: 900, motion: 500, reseaux: 600 },
+  /**
+   * Site web par abonnement, par mois, engagement 24 mois : 5 pages, 6 à 12 pages, boutique, environ 20 pages.
+   * Le site reste à Waimia ; `rachat` est le prix, payé une fois, pour l'acheter après les 24 mois (25 décembre 2026).
+   */
+  waas: { vitrine: 149, pages12: 349, boutique: 449, pages20: 790, rachat: 1000 },
   /** Maintenance légère de site, par mois, sans engagement. */
   maintenance: { essentielle: 79, boutique: 149, serenite: 249 },
   /** Développement et maintenance en abonnement, par mois. */
   dev: { standard: 1490, pro: 2290 },
+  /**
+   * SEO et GEO Léger, par mois, engagement 3 mois : `articles` articles par mois et le suivi par les données.
+   * `articlesVisibilite` : articles par mois du pack Visibilité (26 décembre 2026).
+   */
+  seo: { leger: 300, articles: 5, articlesVisibilite: 30 },
   /** Packs tout compris, par mois, engagement 3 mois. */
   pack: { visibilite: 649, acquisition: 2290, toutenun: 3290 },
-  /** Gestion de business en ligne (publicité, création, conversion), par mois, hors budget média. */
-  ads: { essentiel: 990, croissance: 1490 },
+  /**
+   * Gestion de la publicité, par mois, hors budget des annonces. `leger` : budget d'annonces de moins de `budgetLeger`
+   * euros par mois, `reglage` payé une fois au départ, trois mois d'engagement (25 décembre 2026).
+   */
+  ads: { leger: 400, essentiel: 990, croissance: 1490, reglage: 200, budgetLeger: 400 },
   /** Options à ajouter à un pack : prospection (par mois), netlinking (lot de 3 liens sponsorisés). */
   option: { prospection: 790, netlinking: 390 },
   /**
@@ -280,6 +291,7 @@ export const WEB_PRICING_EUR = {
 /** Les mots des options, une seule fois : nom et contenu, en français puis en anglais (jetons `.nom` et `.recu`). */
 export const WEB_OPTIONS: Record<keyof typeof WEB_PRICING_EUR.extra, readonly [string, string, string, string]> = {
   page: ['Une page de plus', 'Une page ajoutée à celles de votre offre', 'One more page', 'A page added to those in your plan'],
+  contenu: ['Une page faite par nous', "Ses textes, son illustration et son animation, au lieu des vôtres", 'One page made by us', 'Its copy, its illustration and its animation, instead of yours'],
   langue: ['Une langue de plus', 'Votre site dans une langue supplémentaire', 'One more language', 'Your site in an additional language'],
   produits: ['100 produits de plus', 'Un lot de 100 produits ajouté à votre boutique', '100 more products', 'A batch of 100 products added to your shop'],
   outil: ['Un outil relié', 'Votre CRM (le fichier de vos clients), votre ERP (ventes, stocks et compta) ou votre agenda, branché au site', 'One connected tool', 'Your CRM (your customer file), your ERP (sales, stock and accounts) or your calendar, connected to the site'],
@@ -306,7 +318,7 @@ export const WEB_EXAMPLES_EUR = {
  * « Prix en vigueur au… » : jetons `{{prix.maj}}` (fr) et `{{prix.maj.en}}` (en). À mettre à
  * jour à chaque changement de prix ou relecture de la grille.
  */
-export const PRICING_UPDATED_AT = '2026-12-24' as const;
+export const PRICING_UPDATED_AT = '2026-12-25' as const;
 
 /** Date longue d'un jour ISO : « 14 octobre 2026 » (fr) ou « 14 October 2026 » (en). */
 const longDate = (iso: string, lang: 'fr' | 'en') =>
@@ -321,6 +333,9 @@ const longDate = (iso: string, lang: 'fr' | 'en') =>
 export const SCOPING_SPRINT_EUR = 999 as const;
 export const SCOPING_SPRINT_HOURS = 10 as const;
 
+/** (Déclaré avant PRICING_TOKENS qui le lit.) Installation de Claude Team : prix fixe, en euros HT, jusqu'à `people` personnes (25 décembre 2026). */
+export const CLAUDE_TEAM_SETUP = { price: 999, people: 10, hours: 10 } as const;
+
 /** Pilote : prix d'entrée (= plancher de la grille). (Déclaré avant PRICING_TOKENS qui le lit.) */
 export const PILOT_FLOOR_EUR = PRICE_FLOOR_EUR;
 
@@ -334,6 +349,8 @@ const amount = (value: number, lang: 'fr' | 'en') =>
  */
 export const PRICING_TOKENS: Readonly<Record<string, string>> = {
   'prix.horaire': String(HOURLY_RATE_EUR),
+  'prix.claude.team': String(CLAUDE_TEAM_SETUP.price),
+  'prix.claude.team.personnes': String(CLAUDE_TEAM_SETUP.people),
   'prix.maj': longDate(PRICING_UPDATED_AT, 'fr'),
   'prix.maj.en': longDate(PRICING_UPDATED_AT, 'en'),
   'prix.maintenance.p1': String(MAINTENANCE_TIERS_EUR[0]),
@@ -402,7 +419,7 @@ export const PRICING_TOKENS: Readonly<Record<string, string>> = {
 /** Empreinte des valeurs : sale le digest du cache de contenu (un prix change → tout est relu). */
 export const PRICING_TOKENS_SIGNATURE = JSON.stringify(PRICING_TOKENS);
 
-const PRICING_TOKEN_RE = /\{\{\s*(prix\.[a-z0-9.]+)\s*\}\}/g;
+const PRICING_TOKEN_RE = /\{\{\s*(prix\.[a-zA-Z0-9.]+)\s*\}\}/g;
 
 /**
  * Résout les jetons `{{prix.*}}` dans toutes les chaînes d'une valeur (parcours profond,
