@@ -1,5 +1,5 @@
 import path from 'node:path'; import CATALOGUE from '../../donnees/catalogue.mjs';
-import { ecrire } from '../../kit-v15/page.mjs'; import { monte } from '../../kit-v15/moteur.mjs'; import { estAdresse } from '../../kit-v15/textes.mjs'; import { ouverturePapier } from '../../kit-v15/scenes/papiers.mjs';
+import { dire, ecrire } from '../../kit-v15/page.mjs'; import { monte } from '../../kit-v15/moteur.mjs'; import { estAdresse } from '../../kit-v15/textes.mjs'; import { ouverturePapier } from '../../kit-v15/scenes/papiers.mjs';
 import { PLAN, PAGES } from './plans15.mjs';
 const V2 = path.dirname(path.dirname(path.dirname(new URL(import.meta.url).pathname)));
 const CAT = new Map(CATALOGUE.map((p) => [p.url, p]));
@@ -62,8 +62,8 @@ export async function page(modele, version, o = {}) {
   for (const [id, a] of ancres) { const k = Object.keys(R.sections).find((x) => new RegExp(`<section[^>]*\\bid="${id}"`).test(R.sections[x])); if (!k) throw new Error(`ancre ${a} : section ${id} introuvable`); R.sections[k] = R.sections[k].replace(new RegExp(`(<section[^>]*\\bid="${id}"[^>]*>)`), `$1<span id="${a}" class="mo-anc"></span>`); }
   const [manque, ailleurs] = perdus(M, R.sections, F.sauf, chez);
   if (process.env.PLAN) console.table(R.plan);
-  for (const x of R.aVoir) console.log('à voir :', x);
-  console.log(`${modele} : ${M.sections.length} sections, hauteur comptée ${JSON.stringify(R.hauteur)}, ${manque.length} texte(s) absent(s)`); for (const [p, t] of manque) console.log(`  ABSENT ${p} : ${t.slice(0, 150)}`); for (const [p, t] of ailleurs) console.log(`  HORS DE SA SECTION ${p} : ${t}`);
-  ecrire({ modele, version, nom: F.nom, titre: M.page.title, css: R.css + (o.css || ''), sections: R.sections, script: [...R.script, ...[o.script || []].flat()], feuille: R.feuille });
-  if (manque.length && !process.env.SOUPLE) process.exitCode = 1;
+  for (const x of R.aVoir) dire('à voir :', x);
+  dire(`${modele} : ${M.sections.length} sections, hauteur comptée ${JSON.stringify(R.hauteur)}, ${manque.length} texte(s) absent(s)`); for (const [p, t] of manque) dire(`  ABSENT ${p} : ${t.slice(0, 150)}`); for (const [p, t] of ailleurs) dire(`  HORS DE SA SECTION ${p} : ${t}`);
+  const rendue = ecrire({ modele, version, contenu: mod, absents: manque, nom: F.nom, titre: M.page.title, css: R.css + (o.css || ''), sections: R.sections, script: [...R.script, ...[o.script || []].flat()], feuille: R.feuille });
+  if (manque.length && !rendue && !process.env.SOUPLE) process.exitCode = 1;
 }

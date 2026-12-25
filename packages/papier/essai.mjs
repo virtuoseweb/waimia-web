@@ -1,6 +1,7 @@
 // essai.mjs : monte des contenus du site sans construire le site, et dit ce qui ne va pas. À jouer après avoir écrit un contenu.
 //   node essai.mjs blog/mon-article             un contenu, ou tous ceux dont la clé répond au motif (^guides/, claude…)
 //   node essai.mjs                              tout le site, une minute environ
+//   node essai.mjs ^pages/                      les pages qui n'existent qu'une fois (index-secteurs, modeles-ia)
 //   node essai.mjs blog/mon-article --page      écrit aussi la page dans .tmp/essai, à ouvrir dans un navigateur
 // Code 1 si une page ne se monte pas, si une phrase du contenu manque, si une image, une ancre ou un titre ne va pas. Demande Node 22.15 ou plus récent.
 import fs from 'node:fs';
@@ -24,7 +25,7 @@ const affiche = (html) => decode(html.replace(/<(script|style)\b[\s\S]*?<\/\1>/g
 const LIEN = /\[([^\]]+)\]\(((?:[^()]|\([^()]*\))*)\)/g;
 
 function* textes(o, cle = '') {
-  if (typeof o === 'string') { if (!/^(\/|#|https?:|mailto:|tel:)\S*$/.test(o)) yield [cle, o]; }
+  if (typeof o === 'string') { if (!/^(?:(?:\/|#|https?:|mailto:|tel:)\S*$|slug dans \[)/.test(o)) yield [cle, o]; }
   else if (Array.isArray(o)) for (const x of o) yield* textes(x, cle);
   else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (!MUETS.has(k)) yield* textes(k === 'figure' ? v?.legende : v, k);
 }
@@ -61,20 +62,27 @@ function defauts({ sections }, { css, corps, script }) {
 }
 
 const debut = Date.now();
-const { papier, contenus, SITE, COLLECTIONS, MODELES } = await import('./hors-build.mjs').catch((e) => { console.error(e.message); process.exit(2); });
+const { papier, contenus, SITE, COLLECTIONS, MODELES, PAGES_UNIQUES } = await import('./hors-build.mjs').catch((e) => { console.error(e.message); process.exit(2); });
 
 const compte = { montees: 0, attente: 0, seules: 0, 'non servies': 0 }; let faux = 0;
+function rapporte(cle, { contenu, page }) {
+  const dit = [...defauts(contenu, page), ...(EN_ATTENTE.has(cle) ? [] : manques(contenu, page.corps))];
+  compte.montees++; if (EN_ATTENTE.has(cle)) compte.attente++;
+  if (dit.length) { faux++; console.log(`\n${cle}  (${contenu.page.modele}, ${contenu.page.route})`); dit.slice(0, 12).forEach((x) => console.log(`  ${x}`)); if (dit.length > 12) console.log(`  et ${dit.length - 12} autres`); }
+  if (AVEC_PAGE) { const f = path.join(ICI, '.tmp/essai', `${cle.replace(/\W+/g, '-')}.html`); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, `<!doctype html><html lang="fr-FR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${pathToFileURL(path.join(SITE, 'public'))}/"><title>${page.titre}</title><style>${page.css}</style></head><body>${page.corps.replace(/(\s(?:src|poster)=")\//g, '$1')}<script>(()=>{${page.script}\n})()</script></body></html>`); console.log(`  page : ${f}`); }
+}
 for (const collection of COLLECTIONS) for (const { id } of contenus(collection)) {
   const cle = `${collection}/${id}`; if (!motif.test(cle)) continue;
   try {
     const M = await papier.importe(collection, id);
     if (!M.page.route || M.aVoir?.some((x) => x.startsWith('page non servie'))) { compte['non servies']++; continue; }
     if (!MODELES.includes(M.page.modele)) { compte.seules++; continue; }
-    const { contenu, page } = await papier.page(collection, id), dit = [...defauts(contenu, page), ...(EN_ATTENTE.has(cle) ? [] : manques(contenu, page.corps))];
-    compte.montees++; if (EN_ATTENTE.has(cle)) compte.attente++;
-    if (dit.length) { faux++; console.log(`\n${cle}  (${M.page.modele}, ${M.page.route})`); dit.slice(0, 12).forEach((x) => console.log(`  ${x}`)); if (dit.length > 12) console.log(`  et ${dit.length - 12} autres`); }
-    if (AVEC_PAGE) { const f = path.join(ICI, '.tmp/essai', `${cle.replace(/\W+/g, '-')}.html`); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, `<!doctype html><html lang="fr-FR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="${pathToFileURL(path.join(SITE, 'public'))}/"><title>${page.titre}</title><style>${page.css}</style></head><body>${page.corps.replace(/(\s(?:src|poster)=")\//g, '$1')}<script>(()=>{${page.script}\n})()</script></body></html>`); console.log(`  page : ${f}`); }
+    rapporte(cle, await papier.page(collection, id));
   } catch (e) { if (EN_ATTENTE.has(cle)) { compte.attente++; continue; } faux++; console.log(`\n${cle}\n  ne se monte pas : ${e.message}`); }
+}
+for (const nom of PAGES_UNIQUES) {
+  if (!motif.test(`pages/${nom}`)) continue;
+  try { rapporte(`pages/${nom}`, await papier.unique(nom)); } catch (e) { faux++; console.log(`\npages/${nom}\n  ne se monte pas : ${e.message}`); }
 }
 console.log(`\n${compte.montees} page(s) montée(s), ${faux} à revoir ; ${compte.seules} page(s) sans modèle général, ${compte['non servies']} contenu(s) non servi(s), ${compte.attente} outil(s) en attente ; ${((Date.now() - debut) / 1000).toFixed(0)} s`);
 process.exit(faux ? 1 : 0);

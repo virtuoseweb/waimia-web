@@ -1,5 +1,8 @@
 import { textes, typo, AUDIT as A } from '../../kit-v15/textes.mjs'; import { toits } from '../../kit-v15/calques.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs';
 import { maison7, taille7, cssMaisons7, vert, lilas } from './nav7-maisons.mjs';
+import CATALOGUE from '../../donnees/catalogue.mjs';
+const combien = (genre) => CATALOGUE.filter((p) => p.genre === genre && !p.noindex).length, METIERS = combien('secteurs');
+const enLettres = ['Zéro', 'Un', 'Deux', 'Trois', 'Quatre', 'Cinq', 'Six', 'Sept', 'Huit', 'Neuf', 'Dix', 'Onze', 'Douze', 'Treize', 'Quatorze', 'Quinze', 'Seize', 'Dix-sept', 'Dix-huit', 'Dix-neuf', 'Vingt'];
 const T = await textes('navigation-globale'); export const S = 'https://waimia.com', AUDIT = A.replace(/&/g, '&amp;'), SEUIL = 1000;
 export const PAGES = {
   agents: ['Agents IA', '/services/agents-ia', "L'agent lit et prépare, vous validez.", 'agents'],
@@ -24,8 +27,8 @@ export const PAGES = {
   modeles: ['Modèles IA', '/modeles-ia', 'Quel modèle choisir pour une PME ?', 'mod', 'page à créer'],
 };
 export const PORTES = [
-  { id: 'services', nom: 'Services', u: '/services', tout: ['Tous les services', '52, rangés par ce qui coince.'], pages: ['agents', 'auto', 'claude', 'apps', 'site', 'marketing'] },
-  { id: 'metiers', nom: 'Métiers', u: '/secteurs', tout: ['Tous les métiers', 'Quatorze, et leur première tâche.'], pages: ['batiment', 'boutique', 'immobilier', 'comptabilite', 'juridique', 'industrie', 'entreprises'] },
+  { id: 'services', nom: 'Services', u: '/services', tout: ['Tous les services', `${combien('services')}, rangés par ce qui coince.`], pages: ['agents', 'auto', 'claude', 'apps', 'site', 'marketing'] },
+  { id: 'metiers', nom: 'Métiers', u: '/secteurs', tout: ['Tous les métiers', `${enLettres[METIERS] || METIERS}, et leur première tâche.`], pages: ['batiment', 'boutique', 'immobilier', 'comptabilite', 'juridique', 'industrie', 'entreprises'] },
   { id: 'tarifs', nom: 'Tarifs', u: '/tarifs', tout: ['', 'Les prix sont écrits, audit compris.'] },
   { id: 'cas', nom: 'Cas clients', u: '/cas-clients', tout: ['', 'Livrés ou en cours, et pour qui.'] },
   { id: 'ress', nom: 'Ressources', u: '/ressources', tout: ['Toutes les ressources', "Triées d'après ce que vous cherchez."], libre: 'En accès libre', pages: ['formations', 'guides', 'comparatifs', 'outils', 'blog', 'actualites', 'modeles'] },

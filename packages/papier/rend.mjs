@@ -3,7 +3,7 @@
 // Le site n'importe pas ce fichier lui-même : il passe par site.mjs, qui prépare d'abord la liste des pages.
 import fs from 'node:fs';
 import path from 'node:path';
-import { compose } from './kit-v15/page.mjs';
+import { compose, versLeSite } from './kit-v15/page.mjs';
 import { remettre } from './kit-v15/compteurs.mjs';
 import LISTE, { ferme } from './donnees/catalogue.mjs';
 import CADRES from './donnees/cadrages.mjs';
@@ -45,6 +45,9 @@ const ARTICLES = { billet: [billet, 'bi'], guide: [guide, 'bi gu'], comparatif: 
 // le site distingue les outils à télécharger des calculateurs ; ces derniers n'ont pas encore leur modèle
 const ALIAS = { 'outil-document': 'outil' };
 export const MODELES = [...Object.keys(SCENES), ...Object.keys(ARTICLES), ...Object.keys(ALIAS)];
+// Une page unique n'a pas de contenu dans src/content : son texte est dans textes/, son dessin dans le module de sa maquette
+const UNIQUES = { 'index-secteurs': () => import('./gen/index-secteurs-v5.mjs'), 'modeles-ia': () => import('./gen/modeles-ia-v6.mjs') };
+export const PAGES_UNIQUES = Object.keys(UNIQUES);
 
 const ouvertureCommune = Object.assign((m) => ouverturePapier(m), { h: ouverturePapier.h });
 const PHOTO = '/_blob/bc7dd80439284e33239c66b0a9e32f48', AVATAR = '/_blob/783a37e1c787f91a04c42ed89d31bd62';
@@ -90,7 +93,10 @@ const traits = (html) => {
   let part = 0; // dans un dessin ou une liste de choix, le mot reste nu
   const mots = (x, i) => {
     if (i % 2) part += /^<(?:svg|textarea|option|title)\b/i.test(x) && !x.endsWith('/>') ? 1 : /^<\/(?:svg|textarea|option|title)>/i.test(x) ? -1 : 0;
-    return i % 2 || part ? x : x.replace(MOT, '<bdi class="uni">$&</bdi>');
+    if (i % 2 || part || !x.includes(TRAIT)) return x;
+    // un bouton ou une étiquette en flex ferait du mot une case à part et mangerait l'espace voisin : la phrase reste d'un seul morceau
+    const y = x.replace(MOT, '<bdi class="uni">$&</bdi>');
+    return y === x || /^<bdi class="uni">[^<]*<\/bdi>$/.test(y) ? y : `<bdi>${y}</bdi>`;
   };
   const r = html.split(OPAQUE).map((x, i) => (i % 2 ? x : x.split(BALISE).map(mots).join(''))).join('').replaceAll(TRAIT, '-');
   if (part) throw new Error('page mal fermée : un dessin ou une liste de choix reste ouvert');
@@ -151,17 +157,33 @@ const slugDe = ({ page, sections }) => (id) => (id === 'f-ressource' && page.res
 // une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro.
 // ressources : { slug: { bouton, fichier } }, ce que le site envoie par e-mail ; relance : le site écrit-il trois jours plus tard ?
 let file = Promise.resolve();
+const aLaSuite = (f) => { const suite = file.then(() => { remettre(); return f(); }); file = suite.catch(() => {}); return suite; };
 export function rend(nom, contenu, donnees, { ressources = {}, relance = false } = {}) {
   if (!MODELES.includes(nom)) return Promise.reject(new Error(`modèle inconnu : ${nom}`));
   const modele = ALIAS[nom] || nom;
-  const suite = file.then(async () => {
-    remettre();
+  return aLaSuite(async () => {
     const { route, title } = contenu.page, { page, voir } = ARTICLES[modele] ? await article(modele, contenu, donnees) : scene(modele, structuredClone({ page: contenu.page, sections: contenu.sections }));
     if (!page.titre) throw new Error(`${route} : page sans titre (${title})`);
     const assemblee = navigation(page, route);
     if (ARTICLES[modele]) assemblee.corps = demande(assemblee.corps, { slug: contenu.page.ressource, ressources });
     return { ...enPage(branche(assemblee, { slugDe: slugDe(contenu), ressources, relance })), aVoir: [...(contenu.aVoir || []), ...voir] };
   });
-  file = suite.catch(() => {});
-  return suite;
+}
+
+// Le module d'une page unique ne s'exécute qu'une fois : ce qu'il rend est gardé
+const gardees = new Map();
+export function rendUnique(nom, { ressources = {}, relance = false } = {}) {
+  if (!UNIQUES[nom]) return Promise.reject(new Error(`page unique inconnue : ${nom}`));
+  return aLaSuite(async () => {
+    if (!gardees.has(nom)) {
+      const { default: texte } = await import(`./textes/${nom}.mjs`); let recue;
+      versLeSite((x) => { recue = x; });
+      try { await UNIQUES[nom](); } finally { versLeSite(null); }
+      if (!recue) throw new Error(`${nom} : la maquette n'a rien rendu`);
+      if (recue.absents.length) throw new Error(`${nom} : texte perdu au montage : ${recue.absents[0].join(' : ').slice(0, 200)}`);
+      gardees.set(nom, { page: recue.page, contenu: { page: { ...texte.page }, sections: recue.contenu?.sections || texte.sections } });
+    }
+    const { page, contenu } = gardees.get(nom);
+    return { contenu, page: { ...enPage(branche(navigation(page, contenu.page.route), { slugDe: slugDe(contenu), ressources, relance })), aVoir: [] } };
+  });
 }

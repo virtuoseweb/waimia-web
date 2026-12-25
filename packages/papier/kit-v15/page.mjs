@@ -10,7 +10,11 @@ export function compose({ titre, css = '', sections, classe = '', script = [], f
   for (const [r, quoi] of interdits) if (r.test(corps)) throw new Error(`${quoi} dans la page : ${corps.slice(Math.max(0, corps.search(r) - 60), corps.search(r) + 30)}`);
   return { titre, css: styles, corps, script: [jsAncres(), ...(corps.includes('class="lie"') ? [jsLiaisons()] : []), ...(copie ? [jsPapeterie()] : []), ...(feuille ? [jsFeuille(feuille)] : []), ...script].join('') };
 }
-export function ecrire({ modele, version, nom, ...page }) {
+let recoit = null;
+export const versLeSite = (f) => { recoit = f; };
+export const dire = (...x) => { if (!recoit) console.log(...x); };
+export function ecrire({ modele, version, nom, contenu, absents = [], ...page }) {
+  if (recoit) { recoit({ modele, contenu, absents, page: compose({ ...page, feuille: null }) }); return true; }
   const { titre, css, corps, script } = compose(page, process.env.SECTIONS ? process.env.SECTIONS.split(',') : undefined), tout = css.join('\n');
   const D = process.env.DOSSIER || path.join(V2, `pages/${modele}-v${version}/project`); fs.mkdirSync(D, { recursive: true });
   const base = `${nom}V${version}`, sorties = process.env.SORTIES ? JSON.parse(process.env.SORTIES) : [{ nom: base, m: 0, h: 900 }, { nom: `${base}Mobile`, m: 1, h: 844 }];

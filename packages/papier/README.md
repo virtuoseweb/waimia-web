@@ -1,6 +1,6 @@
 # `@waimia/papier` : le nouveau design
 
-Ce paquet monte les pages du nouveau design en HTML complet, ordinateur et téléphone. Le site ne s'en sert pas encore : aucune route Astro publiée ne l'appelle, waimia.com ne change pas.
+Ce paquet monte les pages du nouveau design en HTML complet, ordinateur et téléphone. Le site passe au nouveau design route par route : les quinze métiers, `/secteurs` et `/modeles-ia` d'abord (25 décembre 2026).
 
 ```bash
 node essai.mjs blog/mon-article      # monte un contenu du site et dit ce qui ne va pas : phrase perdue, image absente, ancre morte, titre abîmé
@@ -19,7 +19,7 @@ node bin/importe.mjs services site-web-ia    # écrit le texte converti d'un con
 | `kit-v15/` | les pièces communes : couleurs, titres, en-tête, pied, trait, mouvement |
 | `donnees/` | la liste des pages, leurs titres courts, le cadrage des affiches |
 | `bin/` | le convertisseur de contenu, la liste des pages, la lecture des affiches |
-| `site.mjs` | la porte entre le site et le paquet : `ouvre()`, puis `page(collection, slug)` |
+| `site.mjs` | la porte entre le site et le paquet : `ouvre()`, puis `page(collection, slug)` ou `unique(nom)` |
 | `rend.mjs` | une page prête pour le site : images servies, liens relatifs, `<main>`, menu et pied communs |
 | `formulaires.mjs` | où part chaque formulaire d'une page montée, et ses champs de garde |
 | `hors-build.mjs` | le même générateur ouvert sans construire le site, pour `essai.mjs` et les tests |
@@ -46,6 +46,10 @@ const { page, jsonLd } = await pagePapier('secteurs', slug);
 - La liste des pages, les pages voisines et le cadrage d'un dessin récent se calculent à chaque construction. En `dev`, relancer le serveur après un changement de contenu.
 - Revenir en arrière : remettre l'ancienne route.
 
+Une page qui n'existe qu'une fois (la liste des métiers, les modèles d'IA) n'a pas de contenu dans `src/content`. Son texte est dans `textes/`, titre et description compris, et sa route demande `pageUnique('index-secteurs')`. Pour en ajouter une : sa ligne dans `UNIQUES` (`rend.mjs`), une `description` dans son texte, sa route.
+
+Les pages voisines d'un métier se choisissent à la main, dans `SUITES_DU_METIER` (`src/lib/sector-cases.ts`). Les autres pages les prennent dans leur contenu, ou par ressemblance.
+
 ## Ce que la page change à son contenu
 
 - Un article s'ouvre sur la première phrase de sa réponse. Sa description reste dans la tête de la page.
@@ -71,9 +75,8 @@ Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à 
 - `src/components/seo/Provenance.astro` dit d'où vient la demande. Chaque page se charge en entier : on connaît la page précédente et la campagne, plus la page d'arrivée ni le parcours.
 - `scripts/tests/papier-formulaires.test.mjs` monte de vraies pages, remplit leurs formulaires et les envoie aux vraies routes.
 
-## Ce qui manque avant la mise en ligne
+## Ce qui manque pour les pages suivantes
 
 - Les formulaires des pages uniques (contact, diagnostic, lettre des articles, ressources) se branchent avec leur page.
-- `/secteurs` et `/modeles-ia` n'existent pas encore, et le menu y renvoie.
 - Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Trois outils (calculateur de rentabilité, prix des modèles, grille des tâches) attendent ce qu'on y remplit.
 - Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `formulaires.mjs`, `hors-build.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.

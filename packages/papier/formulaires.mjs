@@ -29,8 +29,8 @@ const REGLES = [
   }],
   // une page de campagne sans rien à choisir ne parle pas d'un choix ; son script laisse le navigateur juger l'adresse, qui accepterait « jean@gmail »
   [/\bclass="lt-fo"/, (a, d) => envoie(a, entreprise(d.includes('lt-fo-n0') ? d : d.replace(/<div class="lt-fo-ta">[\s\S]*?<\/div>/, '')).replace('type="email"', 'type="email" pattern="[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}"'), '/api/contact', cache('subject', 'audit') + cache('intent', 'audit'))],
-  // une recherche dans la page : rien ne part
-  [/\brole="search"/, (a, d) => `<form${a} data-form-local>${d}</form>`],
+  // une recherche ou un filtre dans la page : rien ne part
+  [/\brole="search"|\bclass="fi-f"/, (a, d) => `<form${a} data-form-local>${d}</form>`],
 ];
 
 // L'envoi joué de la maquette, et ce qui le remplace. Le reste de son script ne change pas : ses états, son enveloppe, ses mots.

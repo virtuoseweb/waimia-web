@@ -28,6 +28,12 @@ export function rend(
   /** Ce que le site sait envoyer. Un formulaire qui demande une ressource absente d'ici arrête la page. */
   options?: { ressources?: Record<string, { bouton: string; fichier: boolean }>; relance?: boolean },
 ): Promise<PagePapier>;
+/** Les pages qui n'existent qu'une fois. Leur texte est dans textes/, pas dans src/content. */
+export const PAGES_UNIQUES: string[];
+export function rendUnique(
+  nom: string,
+  options?: { ressources?: Record<string, { bouton: string; fichier: boolean }>; relance?: boolean },
+): Promise<{ contenu: Contenu; page: PagePapier }>;
 interface PageBrute { titre: string; css: string[]; corps: string; script: string }
 /** Remplace l'en-tête et le pied d'une maquette par ceux du site. `actif` : l'adresse de la page. */
 export function navigation(page: PageBrute, actif?: string): PageBrute;

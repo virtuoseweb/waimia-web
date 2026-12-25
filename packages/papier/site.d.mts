@@ -27,6 +27,8 @@ export interface Site {
 export interface Papier {
   importe(collection: string, slug: string): Promise<Contenu>;
   page(collection: string, slug: string): Promise<{ contenu: Contenu; page: PagePapier }>;
+  /** Une page qui n'existe qu'une fois et n'a pas de contenu dans src/content : 'index-secteurs', 'modeles-ia'. */
+  unique(nom: string): Promise<{ contenu: Contenu; page: PagePapier }>;
 }
 
 export const COLLECTIONS: string[];

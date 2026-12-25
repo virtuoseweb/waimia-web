@@ -121,11 +121,19 @@ function donneesDuCorps({ page: { route }, sections }: Contenu, { corps }: PageP
   ];
 }
 
+interface PageMontee { contenu: Contenu; page: PagePapier; jsonLd: Array<Record<string, unknown>> }
+
 /**
  * Une page du site dans le nouveau design. `slug` : l'adresse servie du contenu, sans le préfixe de sa collection.
  * `jsonLd` : les données structurées de son corps ; la route y ajoute les siennes (article, service…).
  */
-export async function pagePapier(collection: string, slug: string): Promise<{ contenu: Contenu; page: PagePapier; jsonLd: Array<Record<string, unknown>> }> {
+export async function pagePapier(collection: string, slug: string): Promise<PageMontee> {
   const { contenu, page } = await (await ouvrePapier()).page(collection, slug);
+  return { contenu, page, jsonLd: donneesDuCorps(contenu, page) };
+}
+
+/** Une page qui n'existe qu'une fois ('index-secteurs', 'modeles-ia') : son texte est dans packages/papier/textes. */
+export async function pageUnique(nom: string): Promise<PageMontee> {
+  const { contenu, page } = await (await ouvrePapier()).unique(nom);
   return { contenu, page, jsonLd: donneesDuCorps(contenu, page) };
 }
