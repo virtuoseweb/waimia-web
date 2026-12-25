@@ -13,7 +13,7 @@ export default {
     { id: 'heros', fond: 'bleu, jour', 
       h1: 'Tarif agence IA : automatisation et intégration pour PME',
       prix: [['Audit', e(0), `${MIN} minutes en visio`], ['Cadrage', ht(CADRAGE), `facultatif, ${SCOPING_SPRINT_HOURS} heures, déduit du projet`], ["Premier système", `Dès ${ht(PREMIER)}`, "sur devis, mise en service comprise"], ["Évolutions", ht(HOURLY_RATE_EUR), "de l'heure, après la livraison"]],
-      reponse: `Chez Waimia, agence d'intelligence artificielle pour TPE et PME, l'audit est gratuit. Un premier système commence à **${ht(PREMIER)}**. Plusieurs services reliés : dès ${ht(RELIES)}. Le prix monte avec le nombre de logiciels à brancher et l'état de vos données.`,
+      reponse: `Chez Waimia, agence d'intelligence artificielle pour TPE et PME, l'audit est gratuit. Un premier système commence à **${ht(PREMIER)}**. Plusieurs services reliés : dès ${ht(RELIES)}. Un système complet : ${ht(SYSTEME)} et plus. Le prix monte avec le nombre de logiciels à brancher et l'état de vos données.`,
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
       qui: `**Appel direct avec Simon, sans commercial.** Choisissez un créneau : ${MIN} minutes en visio, puis une cartographie écrite.` },
 
@@ -29,7 +29,7 @@ export default {
     { id: 'compris', fond: 'pâle', 
       h2: "Le devis couvre notre travail. L'usage de l'IA et vos logiciels se paient à part",
       dedans: { h3: 'Dans le devis', l: ['Le branchement à vos outils, les essais sur vos données.', "La mise en service, la formation d'une personne de chez vous.", 'Un journal : qui a fait quoi, et quand.', "Le code et sa documentation, à confier à qui vous voulez.", "Vos informations gardées confidentielles, jusqu'à 2 ans après le contrat."] },
-      dehors: { h3: "En plus du devis", l: ["L'usage du modèle d'IA, au coût réel : moins de 10 dollars par mois pour 300 messages ([le calcul](/services/agents-ia)).", "S'il faut n8n pour relier vos logiciels : un serveur réservé pour vous, au coût réel, sans marge, ou un compte à votre nom. Nous gérons les deux.", `L'hébergement et la maintenance du système, dès ${ht(FORFAITS[0])} par mois ; dès ${e(WEB.maintenance.essentielle)} pour un site.`, "Hors de Bordeaux, une journée sur place, au prix écrit sur le devis.", 'Vos logiciels : comptabilité, téléphonie, suivi client.'] },
+      dehors: { h3: "En plus du devis", l: ["L'usage du modèle d'IA, au coût réel : moins de 10 dollars par mois pour 300 messages ([le calcul](/services/agents-ia)).", "S'il faut n8n pour relier vos logiciels : un serveur réservé pour vous, au coût réel, sans marge, ou un compte à votre nom. Nous gérons les deux.", `L'hébergement et la maintenance du système, dès ${ht(FORFAITS[0])} par mois ; dès ${e(WEB.maintenance.essentielle)} pour un site.`, "Hors de Bordeaux Métropole, une journée sur place, au prix écrit sur le devis.", 'Vos logiciels : comptabilité, téléphonie, suivi client.'] },
       temps: { h3: 'Et votre temps', p: "Quelqu'un chez vous répond à nos questions et relit les essais." } },
 
     { id: 'facture', fond: 'nuit', 
@@ -44,7 +44,7 @@ export default {
 
     { id: 'preuve', fond: 'papier', 
       h2: "Chez Balzeo, l'entretien du site est passé de 500 à 80 € par mois",
-      intro: "D'après le client. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.",
+      intro: `D'après le client. Chez nous, l'entretien d'une boutique coûte ${ht(WEB.maintenance.boutique)} par mois. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.`,
       cas: [
         { nom: 'Balzeo, gourdes écoresponsables', p: "Huit semaines. Chaque mise à jour passait par un technicien ; l'équipe, formée, s'en charge seule.", lien: ['Balzeo : migration WordPress', '/cas-clients/balzeo'] },
         { nom: 'Les Carnets, média local', p: "Six semaines. 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).", lien: ['Les Carnets de Montpellier', '/cas-clients/les-carnets-de-montpellier'] },
@@ -95,7 +95,7 @@ export default {
         ['Des annonces sur Google et Meta', `Dès ${e(WEB.ads.essentiel)} par mois`, "Le budget des annonces s'ajoute"],
         ['Une prospection automatisée', `${e(WEB.option.prospection)} par mois`, `Essai gratuit sur ${SALES_SYSTEM_TRIAL_LEADS} contacts, engagement de 3 mois`],
       ], note: "Le détail des trois dernières lignes : [tarifs marketing digital](/tarifs/marketing-digital)" },
-      options: { h3: "Options d'un site, à prix fixe", l: [['Page de plus', e(OPTION.page)], ['Tour de retouches', e(OPTION.retouches)], ['Illustration', `${e(OPTION.illustration)}, ${e(OPTION.illustrations)} les cinq`], ['Maquette de plus', e(OPTION.maquette)], ['Lot de produits', e(OPTION.produits)], ['Écran animé', e(OPTION.motion)], ['Outil relié', e(OPTION.outil)], ['Langue', e(OPTION.langue)], ['Kit réseaux sociaux', e(OPTION.reseaux)], ['SEO et GEO, dix pages', e(OPTION.seo)]] } },
+      options: { h3: "Options d'un site fait ou suivi par nous, à prix fixe", l: [['Page de plus', e(OPTION.page)], ['Tour de retouches', e(OPTION.retouches)], ['Illustration', `${e(OPTION.illustration)}, ${e(OPTION.illustrations)} les cinq`], ['Maquette de plus', e(OPTION.maquette)], ['Lot de produits', e(OPTION.produits)], ['Écran animé', e(OPTION.motion)], ['Outil relié', e(OPTION.outil)], ['Langue', e(OPTION.langue)], ['Kit réseaux sociaux', e(OPTION.reseaux)], ['SEO et GEO, dix pages', e(OPTION.seo)]] } },
 
     { id: 'questions', fond: 'pâle', 
       h2: 'Le devis ne grimpe pas sans votre accord',

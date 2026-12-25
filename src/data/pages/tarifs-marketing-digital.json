@@ -144,7 +144,8 @@
               "features_fr": [
                 "Cinq pages {{prix.web.waas.vitrine}} €, 6 à 12 pages {{prix.web.waas.pages12}} €, boutique {{prix.web.waas.boutique}} €, environ 20 pages {{prix.web.waas.pages20}} € HT par mois",
                 "Hébergement, maintenance et petites modifications inclus",
-                "Engagement de 24 mois, puis résiliation à tout moment"
+                "Engagement de 24 mois, puis résiliation à tout moment",
+                "Ce que devient le site à l'arrêt : écrit dans le contrat"
               ],
               "features_en": [
                 "Five pages €{{prix.web.waas.vitrine.en}}, 6 to 12 pages €{{prix.web.waas.pages12.en}}, shop €{{prix.web.waas.boutique.en}}, about 20 pages €{{prix.web.waas.pages20.en}} ex VAT a month",
@@ -269,7 +270,7 @@
               "eyebrow_en": "Development as a service",
               "title_fr": "Standard",
               "title_en": "Standard",
-              "body_fr": "Une équipe de développement, une demande à la fois.",
+              "body_fr": "Un développeur, une demande à la fois.",
               "body_en": "A development team, one request at a time.",
               "price": "{{prix.web.dev.standard}} €",
               "period_fr": "HT / mois",
@@ -326,7 +327,7 @@
           "note": {
             "kicker_fr": "Sans engagement",
             "kicker_en": "No commitment",
-            "title_fr": "Maintenance légère ou équipe de développement",
+            "title_fr": "Maintenance légère, ou un développeur à la demande",
             "title_en": "Light maintenance or a development team",
             "body_fr": "Les trois maintenances se résilient sans engagement de durée. Chacune comprend {{prix.hebergement}} € de frais d'hébergement par mois ; au-delà, vous payez le coût réel, sans marge. Pour des évolutions plus larges, le développement as a service prend le relais, avec un essai gratuit sur une première demande. L'abonnement de votre outil (Webflow, Shopify) reste à votre charge.",
             "body_en": "The three maintenance plans can be cancelled with no minimum term. Each includes €{{prix.hebergement}} of hosting costs a month; beyond that, you pay the actual cost, with no margin. For larger changes, development as a service takes over, with a free trial on a first request. Your tool subscription (Webflow, Shopify) remains at your expense.",
@@ -412,7 +413,8 @@
               "features_fr": [
                 "Tout le Pack Acquisition, maintenance Boutique",
                 "Publicité et conversion sur 4 canaux, 4 tests A/B par mois",
-                "E-mails, devis, fournisseurs, catalogue, stock et SAV gérés"
+                "E-mails, devis, fournisseurs, catalogue, stock et SAV gérés",
+                "Jusqu'à 150 demandes et 40 fiches produits par mois"
               ],
               "features_en": [
                 "Everything in Acquisition, Shop maintenance",
@@ -482,11 +484,11 @@
             }
           ],
           "note": {
-            "kicker_fr": "Options d'un pack",
+            "kicker_fr": "Prospection et liens",
             "kicker_en": "Pack options",
-            "title_fr": "Prospection {{prix.web.option.prospection}} € HT/mois · netlinking {{prix.web.option.netlinking}} € HT le lot de 3 liens",
+            "title_fr": "Prospection {{prix.web.option.prospection}} € HT/mois, avec ou sans pack · netlinking {{prix.web.option.netlinking}} € HT le lot de 3 liens",
             "title_en": "Prospecting €{{prix.web.option.prospection.en}} ex VAT/month · link building €{{prix.web.option.netlinking.en}} ex VAT per batch of 3 links",
-            "body_fr": "Packs et options : engagement de 3 mois, puis résiliation à tout moment ; chaque pack coûte 14 à 18 % de moins que ses éléments séparés. La gestion de business en ligne se prend sans frais de mise en place. Le budget publicitaire est payé directement aux plateformes. Aucune position n'est promise sur Google.",
+            "body_fr": "Packs, prospection et liens : engagement de 3 mois, puis résiliation à tout moment ; chaque pack coûte 14 à 18 % de moins que ses éléments séparés. La gestion de business en ligne se prend sans frais de mise en place ; sa durée se fixe avec vous avant le départ. Le budget publicitaire est payé directement aux plateformes. Aucune position n'est promise sur Google.",
             "body_en": "Packs and options: 3-month commitment, then cancel at any time; each pack costs 14 to 18% less than its parts. Online business management has no setup fee. Ad spend is paid directly to the platforms. No Google ranking is promised.",
             "cta": {
               "label_fr": "Voir la publicité en ligne →",
@@ -636,7 +638,7 @@
       "kicker_en": "§ Options",
       "heading_fr": "Les options d'un site, chacune à prix fixe",
       "heading_en": "Website options, each at a fixed price",
-      "caption_fr": "Prix hors taxes, payés une fois, à ajouter au prix du site.",
+      "caption_fr": "Prix hors taxes, payés une fois, à ajouter au prix du site. Ils valent aussi plus tard, pour un site fait ou suivi par nous. Le vôtre est tenu par quelqu'un d'autre ? Nous le regardons avant de donner un prix.",
       "caption_en": "Prices excl. VAT, paid once, added to the price of the site.",
       "columns_fr": [
         "Option",
@@ -832,7 +834,7 @@
         {
           "q_fr": "Y a-t-il des devis ?",
           "q_en": "Are there quotes?",
-          "a_fr": "Dans un seul cas : l'application mobile, qui se chiffre sur devis après l'audit gratuit, à partir de {{prix.web.app.mobile}} € HT. Pour tout le reste, chaque offre décrit son périmètre et son prix. Les options d'un site ont un prix fixe, écrit dans le tableau : une page, une langue, une illustration, une étude SEO et GEO, un outil relié. Pour un MVP hors du périmètre décrit, l'audit gratuit de 45 minutes en visio sert à préciser ce qu'il faut construire, puis le prix fixe est écrit avant le démarrage.",
+          "a_fr": "Dans cette grille, un seul : l'application mobile, qui se chiffre sur devis après l'audit gratuit, à partir de {{prix.web.app.mobile}} € HT. Pour tout le reste, chaque offre décrit son périmètre et son prix. Les options d'un site ont un prix fixe, écrit dans le tableau : une page, une langue, une illustration, une étude SEO et GEO, un outil relié. Un travail hors de la grille, comme afficher les biens d'une agence immobilière depuis son logiciel, se chiffre sur devis. Pour un MVP hors du périmètre décrit, l'audit gratuit de 45 minutes en visio sert à préciser ce qu'il faut construire, puis le prix fixe est écrit avant le démarrage.",
           "a_en": "In one case only: the mobile app, which is quoted after the free audit, from €{{prix.web.app.mobile.en}} ex VAT. For everything else, each plan states its scope and its price. Website options have a fixed price, written in the table: a page, a language, an illustration, an SEO and GEO study, a connected tool. For an MVP outside the described scope, the free 45-minute audit by video call serves to pin down what has to be built, then the fixed price is written down before work starts."
         },
         {
@@ -850,13 +852,13 @@
         {
           "q_fr": "Puis-je avoir un site sans payer de mise en place ?",
           "q_en": "Can I get a website with no setup fee?",
-          "a_fr": "Oui, avec le site web par abonnement : de {{prix.web.waas.vitrine}} € HT par mois pour cinq pages à {{prix.web.waas.pages20}} € HT par mois pour environ 20 pages, hébergement, maintenance et petites modifications inclus, engagement de 24 mois puis résiliation à tout moment.",
+          "a_fr": "Oui, avec le site web par abonnement : de {{prix.web.waas.vitrine}} € HT par mois pour cinq pages à {{prix.web.waas.pages20}} € HT par mois pour environ 20 pages, hébergement, maintenance et petites modifications inclus, engagement de 24 mois puis résiliation à tout moment. Ce que devient le site à l'arrêt est écrit dans le contrat.",
           "a_en": "Yes, with the website subscription: from €{{prix.web.waas.vitrine.en}} ex VAT a month for five pages to €{{prix.web.waas.pages20.en}} ex VAT a month for about 20 pages, hosting, maintenance and small edits included, 24-month commitment then cancellation at any time."
         },
         {
           "q_fr": "Que contient chaque pack ?",
           "q_en": "What does each pack include?",
-          "a_fr": "Le Pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) entretient votre site et améliore sa visibilité. Le Pack Acquisition ({{prix.web.pack.acquisition}} € HT par mois) y ajoute des liens sponsorisés, la publicité, les tests A/B et la communication. Le Pack Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois) y ajoute la gestion de vos e-mails, devis, fournisseurs, catalogue, stock et SAV. Chaque pack coûte de 14 à 18 % de moins que ses éléments pris séparément.",
+          "a_fr": "Le Pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) entretient votre site et améliore sa visibilité. Le Pack Acquisition ({{prix.web.pack.acquisition}} € HT par mois) y ajoute des liens sponsorisés, la publicité, les tests A/B et la communication. Le Pack Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois) y ajoute la gestion de vos e-mails, devis, fournisseurs, catalogue, stock et SAV : 150 demandes par mois au plus. Chaque pack coûte de 14 à 18 % de moins que ses éléments pris séparément.",
           "a_en": "The Visibility pack (€{{prix.web.pack.visibilite.en}} ex VAT a month) maintains your site and improves its visibility. The Acquisition pack (€{{prix.web.pack.acquisition.en}} ex VAT a month) adds sponsored links, advertising, A/B tests and communication. The All-in-one pack (€{{prix.web.pack.toutenun.en}} ex VAT a month) adds the handling of your emails, quotes, suppliers, catalogue, stock and after-sales. Each pack costs 14 to 18% less than its parts taken separately."
         },
         {
@@ -874,13 +876,13 @@
         {
           "q_fr": "Gérez-vous mon compte LinkedIn ?",
           "q_en": "Do you manage my LinkedIn account?",
-          "a_fr": "Nous rédigeons et planifions vos publications. LinkedIn interdit les robots de connexion et de messages : les demandes de connexion et les échanges restent faits à la main, par vous ou sur votre validation.",
+          "a_fr": "Nous rédigeons et planifions vos publications. LinkedIn interdit les robots de connexion et de messages : les demandes de connexion et les messages sont préparés pour vous, et vous les envoyez depuis votre compte.",
           "a_en": "We write and schedule your posts. LinkedIn bans connection and messaging bots: connection requests and conversations stay manual, by you or with your approval."
         },
         {
           "q_fr": "Comment fonctionne la prospection ?",
           "q_en": "How does prospecting work?",
-          "a_fr": "Environ 10 recherches par jour ouvré avec Apollo et Pharow, des séquences d'e-mails B2B avec mention d'information et lien de désinscription, conformes aux règles de la CNIL, à {{prix.web.option.prospection}} € HT par mois en option d'un pack. Les crédits au-delà du forfait sont refacturés au coût réel.",
+          "a_fr": "Environ 10 recherches par jour ouvré avec Apollo et Pharow, des séquences d'e-mails B2B avec mention d'information et lien de désinscription, conformes aux règles de la CNIL, à {{prix.web.option.prospection}} € HT par mois, avec ou sans pack. Au-delà du forfait, rien ne part sans votre accord : les crédits de plus sont alors refacturés au coût réel.",
           "a_en": "About 10 searches per business day with Apollo and Pharow, B2B email sequences with an information notice and unsubscribe link, in line with CNIL rules, at €{{prix.web.option.prospection.en}} ex VAT a month as a pack option. Credits beyond the plan are re-billed at cost."
         },
         {
@@ -902,13 +904,13 @@
       "kicker_en": "§ First step",
       "h2_fr": "Un audit gratuit de 45 minutes pour choisir la <i>bonne offre</i>.",
       "h2_en": "A free 45-minute audit to pick the <i>right plan</i>.",
-      "subtitle_fr": "Ce n'est pas un devis : le prix reste celui affiché. L'audit se fait en visio et sert à choisir entre le site, la maintenance, un pack ou une application.",
+      "subtitle_fr": "Ce n'est pas un devis : le prix reste celui affiché. En visio, nous regardons votre site et ce qu'il doit vous amener. Vous recevez ensuite, par écrit, l'offre à prendre, ou aucune.",
       "subtitle_en": "It is not a quote: the price stays the one shown. The audit takes place by video call and is for choosing between a site, maintenance, a pack or an application.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",
           "label_en": "Book the free audit →",
-          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "href": "/contact?offer=marketing-digital&intent=audit",
           "variant": "primary"
         },
         {

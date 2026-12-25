@@ -129,7 +129,7 @@ jobs:
 
       # 999 € HT paie le sprint de cadrage : l'offre balisée, les descriptions et les badges le nomment.
       - name: Test · prix balisé des pages de service
-        run: node --test scripts/tests/service-offer.test.mjs
+        run: node --test scripts/tests/service-offer.test.mjs scripts/tests/check-jsonld.test.mjs
 
       # Dix modèles n8n téléchargeables : le code des nœuds et les expressions sont exécutés avec des
       # réponses de Claude simulées, puis comparés à la fiche de /ressources/templates-n8n.
@@ -197,6 +197,9 @@ jobs:
       # FAQ balisée seulement si visible, prix balisé seulement si affiché.
       - name: Gate JSON-LD (données structurées valides)
         run: node scripts/check-jsonld.mjs
+
+      - name: Un seul type par page, sans doublon (check-schema)
+        run: node scripts/check-schema.mjs
 
       # Chaque URL du sitemap : 200, indexable, canonique, non redirigée, explorable, lastmod réel.
       - name: Gate sitemap (sitemap / robots / noindex cohérents)

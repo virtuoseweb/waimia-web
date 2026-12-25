@@ -1,6 +1,6 @@
 {
   "title_fr": "Formation ChatGPT en entreprise · Waimia",
-  "seoTitle_fr": "Formation ChatGPT pour équipes : programme et prix",
+  "seoTitle_fr": "Formation ChatGPT en entreprise : programme et prix",
   "title_en": "ChatGPT training for companies · Waimia",
   "description_fr": "Formation ChatGPT en entreprise, trois niveaux : méthode commune, projets et plugins, puis API OpenAI et Codex. Prix par session. Via Akigora (Qualiopi).",
   "description_en": "In-company ChatGPT training, three levels: shared method, projects and plugins, then the OpenAI API and Codex. Priced per session. Via Akigora (Qualiopi).",
@@ -24,7 +24,7 @@
     },
     {
       "q": "Faut-il un abonnement payant à ChatGPT ?",
-      "a": "Nous le conseillons dès le niveau 1, à cause des données. ChatGPT Business s'ouvre à partir d'un seul poste et comprend Codex. Au niveau 2, il devient nécessaire, ou l'offre Enterprise : ce sont elles qui permettent de partager un plugin entre collègues."
+      "a": "Nous le conseillons dès le niveau 1, à cause des données. ChatGPT Business s'ouvre à partir d'un seul poste et comprend Codex. Au niveau 2, il vous faut Business ou Enterprise : ces offres permettent de partager un plugin entre collègues. À deux ou trois, comparez d'abord ChatGPT Pro et Business."
     },
     {
       "q": "Que vaut la formation quand OpenAI change ses écrans ?",
@@ -273,6 +273,12 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
+      "html_fr": "<h2 id=\"prerequis\">Prérequis, niveau par niveau</h2>\n<ul>\n<li><strong>Niveau 1.</strong> Aucun.</li>\n<li><strong>Niveau 2.</strong> Se servir déjà de ChatGPT chaque semaine.</li>\n<li><strong>Niveau 3.</strong> Python ou TypeScript et un compte OpenAI Platform, ou bien Git, un terminal et un accès à Codex.</li>\n</ul>\n<p>Un espace ChatGPT Business est conseillé dès le niveau 1, et nécessaire au niveau 2. Le délai d'accès, l'évaluation et l'accessibilité dépendent d'Akigora, qui porte la session : demandez-les avec le programme.</p>",
+      "html_en": "<h2 id=\"prerequis\">Prérequis, niveau par niveau</h2>\n<ul>\n<li><strong>Niveau 1.</strong> Aucun.</li>\n<li><strong>Niveau 2.</strong> Se servir déjà de ChatGPT chaque semaine.</li>\n<li><strong>Niveau 3.</strong> Python ou TypeScript et un compte OpenAI Platform, ou bien Git, un terminal et un accès à Codex.</li>\n</ul>\n<p>Un espace ChatGPT Business est conseillé dès le niveau 1, et nécessaire au niveau 2. Le délai d'accès, l'évaluation et l'accessibilité dépendent d'Akigora, qui porte la session : demandez-les avec le programme.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
       "html_fr": "<h2 id=\"donnees\">Vos données dans ChatGPT : d'abord, quitter les comptes personnels</h2>\n<p>Sur un compte personnel Free, Plus ou Pro, les conversations servent <a href=\"https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">par défaut à améliorer les modèles d'OpenAI</a>, sauf si chacun coupe le réglage. Dans un espace ChatGPT Business ou Enterprise, non. Ouvrez donc l'espace de l'entreprise avant la session. La règle, elle, s'écrit avec vous, et voici d'où nous partons.</p>\n<table><thead><tr><th>Le document</th><th>La règle de départ</th></tr></thead><tbody><tr><td>Une offre commerciale, un compte rendu interne</td><td>Oui, dans l'espace de l'entreprise</td></tr><tr><td>Un contrat, un dossier client</td><td>Oui, une fois les noms et les montants retirés</td></tr><tr><td>Une fiche de paie, une donnée de santé, un mot de passe</td><td>Non, quel que soit le compte</td></tr></tbody>\n</table>\n<p>Vous la corrigez avec nous, ligne par ligne, avant la première séance. Les exercices la respectent déjà.</p>",
       "html_en": "<h2 id=\"donnees\">Vos données dans ChatGPT : d'abord, quitter les comptes personnels</h2>\n<p>Sur un compte personnel Free, Plus ou Pro, les conversations servent <a href=\"https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">par défaut à améliorer les modèles d'OpenAI</a>, sauf si chacun coupe le réglage. Dans un espace ChatGPT Business ou Enterprise, non. Ouvrez donc l'espace de l'entreprise avant la session. La règle, elle, s'écrit avec vous, et voici d'où nous partons.</p>\n<table><thead><tr><th>Le document</th><th>La règle de départ</th></tr></thead><tbody><tr><td>Une offre commerciale, un compte rendu interne</td><td>Oui, dans l'espace de l'entreprise</td></tr><tr><td>Un contrat, un dossier client</td><td>Oui, une fois les noms et les montants retirés</td></tr><tr><td>Une fiche de paie, une donnée de santé, un mot de passe</td><td>Non, quel que soit le compte</td></tr></tbody>\n</table>\n<p>Vous la corrigez avec nous, ligne par ligne, avant la première séance. Les exercices la respectent déjà.</p>"
     },
@@ -292,7 +298,7 @@
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit",
         "label_en": "Faire le diagnostic",
-        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "href": "/contact?offer=chatgpt-formation&intent=audit",
         "variant": "primary"
       },
       "reassurance_fr": "45 minutes en visio. Vous saurez, par écrit, quel assistant convient et par quel niveau commencer.",
@@ -307,13 +313,13 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"gratuit\">Existe-t-il une formation ChatGPT gratuite ? Oui, celle d'OpenAI</h2>\n<p><a href=\"https://academy.openai.com/pages/courses\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI Academy</a> donne des cours gratuits à qui possède un compte ChatGPT. Le premier, AI Foundations, prend <a href=\"https://help.openai.com/en/articles/20001270-openai-academy-courses\" rel=\"noopener noreferrer\" target=\"_blank\">60 à 75 minutes</a> et se termine par un badge, qui n'est pas une certification. En français, France Num signale <a href=\"https://www.francenum.gouv.fr/formations/utilisez-chatgpt-pour-ameliorer-votre-productivite\" rel=\"noopener noreferrer\" target=\"_blank\">un cours gratuit d'OpenClassrooms</a> de deux heures. Il date d'avril 2024 et enseigne encore les GPT, retirés depuis.</p>\n<p>Pour une personne seule et curieuse, commencez par là. Ces cours n'ouvriront pas vos documents, et ils ne diront pas à l'équipe ce qu'elle a le droit d'y coller. C'est ce que vous payez chez nous.</p>\n<p>Vous avez toute une équipe à faire progresser, et rien de décidé ? Commencez par le <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, un PDF gratuit : vous y notez qui former en premier, sur quelle tâche, et ce que vous regarderez à 30 et à 90 jours.</p>",
+      "html_fr": "<h2 id=\"gratuit\">Existe-t-il une formation ChatGPT gratuite ? Oui, celle d'OpenAI</h2>\n<p><a href=\"https://academy.openai.com/pages/courses\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI Academy</a> donne des cours gratuits à qui possède un compte ChatGPT. Le premier, AI Foundations, prend <a href=\"https://help.openai.com/en/articles/20001270-openai-academy-courses\" rel=\"noopener noreferrer\" target=\"_blank\">60 à 75 minutes</a> et se termine par un badge, qui n'est pas une certification. En français, France Num signale <a href=\"https://www.francenum.gouv.fr/formations/utilisez-chatgpt-pour-ameliorer-votre-productivite\" rel=\"noopener noreferrer\" target=\"_blank\">un cours gratuit d'OpenClassrooms</a> de deux heures. Il date d'avril 2024 et enseigne encore les GPT, retirés depuis.</p>\n<p>Pour une personne seule et curieuse, commencez par là, avec notre <a href=\"/ressources/guides/chatgpt\">guide de ChatGPT</a>. Ces cours n'ouvriront pas vos documents, et ils ne diront pas à l'équipe ce qu'elle a le droit d'y coller. C'est ce que vous payez chez nous.</p>\n<p>Vous avez toute une équipe à faire progresser, et rien de décidé ? Commencez par le <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, un PDF gratuit : vous y notez qui former en premier, sur quelle tâche, et ce que vous regarderez à 30 et à 90 jours.</p>",
       "html_en": "<h2 id=\"gratuit\">Existe-t-il une formation ChatGPT gratuite ? Oui, celle d'OpenAI</h2>\n<p><a href=\"https://academy.openai.com/pages/courses\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI Academy</a> donne des cours gratuits à qui possède un compte ChatGPT. Le premier, AI Foundations, prend <a href=\"https://help.openai.com/en/articles/20001270-openai-academy-courses\" rel=\"noopener noreferrer\" target=\"_blank\">60 à 75 minutes</a> et se termine par un badge, qui n'est pas une certification. En français, France Num signale <a href=\"https://www.francenum.gouv.fr/formations/utilisez-chatgpt-pour-ameliorer-votre-productivite\" rel=\"noopener noreferrer\" target=\"_blank\">un cours gratuit d'OpenClassrooms</a> de deux heures. Il date d'avril 2024 et enseigne encore les GPT, retirés depuis.</p>\n<p>Pour une personne seule et curieuse, commencez par là. Ces cours n'ouvriront pas vos documents, et ils ne diront pas à l'équipe ce qu'elle a le droit d'y coller. C'est ce que vous payez chez nous.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2 id=\"preuve\">Chez Createca, cinq consignes suffisent à toute une équipe</h2>\n<p>Createca est un centre d'art-thérapie et un organisme de formation, à Bordeaux. L'équipe met son site à jour en français : elle demande, l'agent modifie, vérifie, résume, puis attend l'accord avant de publier. Cinq consignes y suffisent. Claude les lit, Codex aussi.</p>\n<p>Simon Beros, ingénieur en systèmes IA, les a écrites. C'est lui qui anime chaque session, sur des outils qu'il pratique, ChatGPT et l'API d'OpenAI compris. Nous n'avons pas encore d'avis de stagiaire à vous montrer sur ChatGPT. Le meilleur test reste l'audit gratuit : apportez une conversation ratée, et voyez ce qu'il en fait.</p>",
+      "html_fr": "<h2 id=\"preuve\">Pas encore d'avis sur cette formation : un cas voisin</h2>\n<p>Nous n'avons pas encore d'avis de stagiaire à vous montrer sur ChatGPT. Le cas le plus proche vient de Createca, centre d'art-thérapie et organisme de formation, à Bordeaux. L'équipe met son site à jour en français : elle demande, l'agent modifie, vérifie, résume, puis attend l'accord avant de publier. Cinq consignes y suffisent. Claude les lit, Codex aussi.</p>\n<p>Simon Beros, ingénieur en systèmes IA, les a écrites. C'est lui qui anime chaque session, sur des outils qu'il pratique, ChatGPT et l'API d'OpenAI compris. Le meilleur test reste l'audit gratuit : apportez une conversation ratée, Simon la reprendra avec vous.</p>",
       "html_en": "<h2 id=\"preuve\">Chez Createca, cinq consignes suffisent à toute une équipe</h2>\n<p>Createca est un centre d'art-thérapie et un organisme de formation, à Bordeaux. L'équipe met son site à jour en français : elle demande, l'agent modifie, vérifie, résume, puis attend l'accord avant de publier. Cinq consignes y suffisent. Claude les lit, Codex aussi.</p>\n<p>Simon Beros, ingénieur en systèmes IA, les a écrites. C'est lui qui anime chaque session, sur des outils qu'il pratique, ChatGPT et l'API d'OpenAI compris. Nous n'avons pas encore d'avis de stagiaire à vous montrer sur ChatGPT. Le meilleur test reste l'audit gratuit : apportez une conversation ratée, et voyez ce qu'il en fait.</p>"
     },
     {
@@ -347,13 +353,13 @@
           "href": "/ressources/guides/financement-formation-ia-opco"
         },
         {
-          "kicker_fr": "Formations",
-          "kicker_en": "Training",
-          "title_fr": "Toutes les formations",
-          "title_en": "All training courses",
-          "lead_fr": "Claude, ChatGPT, automatisation, n8n et Make.",
-          "lead_en": "Claude, ChatGPT, automation, n8n and Make.",
-          "href": "/formations"
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "ChatGPT Business",
+          "title_en": "ChatGPT Business",
+          "lead_fr": "Les prix, les sièges et les réglages d'un espace d'entreprise.",
+          "lead_en": "Les prix, les sièges et les réglages d'un espace d'entreprise.",
+          "href": "/ressources/guides/chatgpt-business"
         }
       ]
     },
@@ -372,7 +378,7 @@
         {
           "q_fr": "Faut-il un abonnement payant à ChatGPT ?",
           "q_en": "Is this a generative AI training?",
-          "a_fr": "Nous le conseillons dès le niveau 1, à cause des données. ChatGPT Business s'ouvre à partir d'un seul poste et comprend Codex. Au niveau 2, il devient nécessaire, ou l'offre Enterprise : ce sont elles qui permettent de partager un plugin entre collègues.",
+          "a_fr": "Nous le conseillons dès le niveau 1, à cause des données. ChatGPT Business s'ouvre à partir d'un seul poste et comprend Codex. Au niveau 2, il vous faut Business ou Enterprise : ces offres permettent de partager un plugin entre collègues. À deux ou trois, comparez d'abord <a href=\"/blog/chatgpt-pro-ou-business-petite-equipe\">ChatGPT Pro et Business</a>.",
           "a_en": "Yes. ChatGPT is a generative AI tool, and the training covers its use at work: writing good instructions (prompts), analysing a file, searching and checking sources, building a plugin. It does not cover model theory. Each exercise starts from a task your team already does."
         },
         {

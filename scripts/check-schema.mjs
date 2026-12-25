@@ -1,17 +1,17 @@
 /**
  * check-schema.mjs
- * Gate JSON-LD schema.org : anti-doublon singleton + assertions de presence cles.
- * Usage : node scripts/check-schema.mjs
+ * Gate JSON-LD schema.org : anti-doublon singleton + assertions de presence cles
+ * + ce que declare une page qui vend (lib/jsonld.mjs, regle partagee avec check-jsonld.mjs),
+ * sur toutes les pages, campagnes hors index comprises.
+ * Usage : node scripts/check-schema.mjs [--dist <dossier>]
  * Exit 0 = OK, 1 = violation, 2 = dist/client absent.
+ * Epreuve : scripts/tests/check-jsonld.test.mjs
  */
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
-import { join, relative, sep, dirname } from 'node:path'
-import { fileURLToPath } from 'node:url'
-
-const __dirname = dirname(fileURLToPath(import.meta.url))
-const ROOT = join(__dirname, '..')
-const DIST = join(ROOT, 'dist', 'client')
+import { join, relative, sep } from 'node:path'
+import { DIST } from './lib/dist-scan.mjs'
+import { sellingFaults, topLevel, typesOf } from './lib/jsonld.mjs'
 
 const LINE = '═'.repeat(68)
 const SEP  = '─'.repeat(68)
@@ -36,41 +36,20 @@ function walk (dir, predicate) {
 
 // ---------------------------------------------------------------------------
 // JSON-LD extraction : gere les 3 formes (objet, tableau, @graph)
+// Ne descend PAS dans les proprietes imbriquees (publisher, author, mainEntity, offers) : seuls les
+// @type de top-level sont comptes. Les schemas references via @id ne sont pas des doublons.
 // ---------------------------------------------------------------------------
 
 const LD_RE = /<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g
 
-function extractTypes (html) {
-  const types = []
-  let m
-  LD_RE.lastIndex = 0
-  while ((m = LD_RE.exec(html)) !== null) {
-    let parsed
+function extractBlocks (html) {
+  return [...html.matchAll(LD_RE)].flatMap(([, json]) => {
     try {
-      parsed = JSON.parse(m[1])
+      return topLevel(JSON.parse(json))
     } catch (_) {
-      continue
+      return []
     }
-    collectTypes(parsed, types)
-  }
-  return types
-}
-
-// Note : ne descend PAS dans les proprietes imbriquees (publisher, author, mainEntity, offers).
-// Seuls les @type de top-level sont comptes. Les schemas references via @id ne sont pas des doublons.
-function collectTypes (node, acc) {
-  if (Array.isArray(node)) {
-    node.forEach(n => collectTypes(n, acc))
-    return
-  }
-  if (!node || typeof node !== 'object') return
-  if (node['@graph']) {
-    node['@graph'].forEach(n => collectTypes(n, acc))
-    return
-  }
-  const t = node['@type']
-  if (Array.isArray(t)) acc.push(...t)
-  else if (t) acc.push(t)
+  })
 }
 
 // ---------------------------------------------------------------------------
@@ -218,14 +197,17 @@ let assertion_warnings = 0
 // --- Passe 1 : anti-doublon sur toutes les pages ---
 
 const pageTypesMap = new Map() // key -> types[]
+const selling_faults = [] // passe 3
 
 for (const file of htmlFiles) {
   const rel = relPath(file)
   // cle = chemin sans /index.html
   const key = rel === 'index.html' ? '' : rel.replace(/\/index\.html$/, '')
   const html = readFileSync(file, 'utf8')
-  const types = extractTypes(html)
+  const blocks = extractBlocks(html)
+  const types = blocks.flatMap(typesOf)
   pageTypesMap.set(key, types)
+  selling_faults.push(...sellingFaults({ pathname: `/${key}`, html, blocks }).map(f => ({ key, ...f })))
 
   const violations = checkDoublons(types, file)
   if (violations.length > 0) {
@@ -266,28 +248,34 @@ for (const assertion of ASSERTIONS) {
   }
 }
 
-// --- Passe 3 : une page métier vend (Service + BreadcrumbList requis sur toutes les pages secteurs/*, aucun Article) ---
+// --- Passe 3 : une page qui vend (métier, ville) porte sa prestation ou la fiche du siège, jamais un Article ;
+//     un service du catalogue s'ouvre sur la page ; un nom de service n'est pas un mot-clé ---
 
-let secteur_pages_checked = 0
+let vente_pages_checked = 0
 
 for (const [key, types] of pageTypesMap) {
-  // Cible : pages sous secteurs/ mais pas l'index secteurs lui-meme
-  if (!key.startsWith('secteurs/')) continue
+  // Cible : pages sous secteurs/ et implantations/, mais pas leurs index
+  if (!/^(?:secteurs|implantations)\//.test(key)) continue
 
-  secteur_pages_checked++
-  const typeSet = new Set(types)
-  const missing = ['Service', 'BreadcrumbList'].filter(t => !typeSet.has(t))
+  vente_pages_checked++
+  const required = [key === 'implantations/bordeaux' ? 'ProfessionalService' : 'Service', 'WebPage', 'BreadcrumbList']
+  const missing = required.filter(t => !types.includes(t))
 
-  if (missing.length > 0 || typeSet.has('Article')) {
-    console.error(`✗ PATTERN SECTEUR  ${key}  ${[missing.length > 0 && `manque: ${missing.join(', ')}`, typeSet.has('Article') && 'Article sur une page qui vend'].filter(Boolean).join(' ; ')}`)
+  if (missing.length > 0) {
+    console.error(`✗ PATTERN VENTE  ${key}  manque: ${missing.join(', ')}`)
     assertion_violations++
   } else {
-    console.log(`✓ pattern secteur  ${key}  [Service, BreadcrumbList]`)
+    console.log(`✓ pattern vente  ${key}  [${required.join(', ')}]`)
   }
 }
 
-if (secteur_pages_checked > 0) {
-  console.log(`   (${secteur_pages_checked} page(s) secteurs verifiees)`)
+if (vente_pages_checked > 0) {
+  console.log(`   (${vente_pages_checked} page(s) secteurs et implantations verifiees)`)
+}
+
+for (const { key, rule, msg } of selling_faults) {
+  console.error(`✗ VENTE (${rule})  ${key}  ${msg}`)
+  assertion_violations++
 }
 
 console.log(LINE)

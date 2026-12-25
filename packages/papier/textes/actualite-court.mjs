@@ -51,7 +51,7 @@ export default {
             'Déplacer dans Claude les projets et les design systems que vous utilisez encore.',
             "Redemander par écrit les validations qui n'existaient que dans les commentaires.",
             "Remplacer les liens publics temporaires envoyés à l'extérieur."] },
-        { p: "Pour cadrer l'usage de Claude dans toute l'entreprise, offres, réglages et règles, le plan d'ensemble est dans le [guide Claude pour PME](/ressources/guides/claude-pme), et le panorama des produits dans les [fonctionnalités de Claude pour une PME](/ressources/guides/claude-fonctionnalites-pme)." }] },
+        { p: "Pour cadrer l'usage de Claude dans toute l'entreprise, offres, réglages et règles, le plan d'ensemble est dans le [guide Claude pour PME](/ressources/guides/claude-pme), et ce que chaque abonnement ouvre dans le [tableau des fonctions de Claude](/ressources/guides/claude-fonctionnalites-pme#fonctions)." }] },
     { id: 'prochaine-etape', h2: 'Par où commencer chez vous',
       corps: [
         { p: "Pour déployer Claude dans l'équipe avec les bons réglages, artefacts compris, c'est le service [Claude en entreprise](/services/integration-claude). Pour savoir où Claude a sa place dans vos tâches, l'[audit IA gratuit](/audit-ia-pme) dure 45 minutes en visio : vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés." }] },

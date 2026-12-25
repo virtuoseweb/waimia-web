@@ -13,9 +13,9 @@ export default {
 
     { id: 'reponse', fond: 'papier', 
       h2: "Quel modèle d'IA choisir pour une PME ?",
-      reponse: "Pour une PME, commencez par l'assistant d'intelligence artificielle (IA) de la suite que vous payez déjà : Gemini avec Google Workspace, Copilot avec Microsoft 365. Sans contrat, prenez Claude Team ou ChatGPT Business, environ 20 € par personne et par mois (tarifs du 24 décembre 2026). La vidéo et la voix s'achètent à part, une fois la tâche choisie.",
+      reponse: "Pour une PME, commencez par l'assistant d'intelligence artificielle (IA) de la suite que vous payez déjà : Gemini avec Google Workspace, Copilot avec Microsoft 365. Sans contrat, prenez Claude Team ou ChatGPT Business, dès 21 € par personne et par mois à l'année (tarifs du 25 décembre 2026). La vidéo et la voix s'achètent à part, une fois la tâche choisie.",
       suite: "Pour le texte, j'installe [Claude en entreprise](/services/integration-claude) : c'est mon outillage de tous les jours. Je n'ai classé aucun de ces modèles ; vos documents le feront mieux que moi.",
-      bref: [['Texte', "L'assistant de votre suite ; sans contrat, Claude ou ChatGPT, environ 20 € par personne et par mois", '#texte'], ['Image', "ChatGPT Business, sans supplément ; Midjourney, dès 10 $ par mois", '#image'], ['Vidéo', "Synthesia pour un présentateur de synthèse, 19 € par mois ; un geste, lui, se filme", '#video'], ['Voix', "Google Meet en réunion ; ElevenLabs au téléphone, 0,08 $ la minute", '#voix']],
+      bref: [['Texte', "L'assistant de votre suite ; sans contrat, Claude ou ChatGPT, dès 21 € par personne et par mois", '#texte'], ['Image', "ChatGPT Business, sans supplément ; Midjourney, dès 10 $ par mois", '#image'], ['Vidéo', "Synthesia pour un présentateur de synthèse, 19 € par mois ; un geste, lui, se filme", '#video'], ['Voix', "Google Meet en réunion ; ElevenLabs au téléphone, 0,08 $ la minute", '#voix']],
       sommaire: [['Essayer une consigne', '#consigne'], ['Texte', '#texte'], ['Image', '#image'], ['Vidéo', '#video'], ['Voix', '#voix'], ["Ce qu'il faut vérifier", '#verifier'], ['Questions', '#questions']] },
 
     { id: 'consigne', fond: 'rue, nuit (sombre)', 
@@ -30,14 +30,14 @@ export default {
     { id: 'texte', fond: 'papier', 
       h2: 'Texte : quel assistant, selon ce que vous payez déjà ?',
       intro: 'Rédiger, résumer, analyser un document : commencez par là, le reste attendra.',
-      table: { legende: 'Un choix par défaut, et ce qui le ferait changer', tetes: ['Votre situation', 'Par défaut', "Par personne et par mois, lu chez l'éditeur le 24 décembre 2026", 'Sauf si'], lignes: [
+      table: { legende: 'Un choix par défaut, et ce qui le ferait changer', tetes: ['Votre situation', 'Par défaut', "Par personne et par mois, lu chez l'éditeur fin décembre 2026", 'Sauf si'], lignes: [
         ['Vous êtes sous Google Workspace', 'Gemini, déjà compris', '[13,60 €](https://workspace.google.com/intl/fr/pricing) pour toute la suite, en Business Standard', 'Vos documents sont rangés ailleurs'],
         ['Vous êtes sous Microsoft 365', 'Copilot Chat, selon votre licence, puis Copilot Business', '[18,20 € HT](https://www.microsoft.com/fr-fr/copilot/pricing/business) pour Copilot Business seul', 'Vos dossiers SharePoint sont ouverts à tout le monde'],
         ['Vos équipes sont habituées à ChatGPT', 'ChatGPT Business', '[21 €](https://openai.com/fr-FR/business/pricing/), dès une personne', 'Vos documents sont déjà chez Google ou Microsoft'],
-        ['Aucun contrat encore, et des logiciels à relier', 'Claude Team', '[20 $ HT](https://claude.com/pricing), environ 19 €, dès deux personnes', "Aucun connecteur n'existe pour votre logiciel"],
+        ['Aucun contrat encore, et des logiciels à relier', 'Claude Team', '[21,60 € TTC](https://claude.com/fr/pricing), dès deux personnes', "Aucun connecteur n'existe pour votre logiciel"],
         ['Un client exige un éditeur européen', 'Mistral Vibe Team', '[24,99 € HT](https://mistral.ai/fr/pricing/), au mois', "Vous n'avez personne pour couper l'entraînement"],
       ] },
-      note: "Seul le prix de Google comprend la messagerie et les documents : les autres s'ajoutent à votre suite. Engagement d'un an, sauf Mistral. Payés au mois, ChatGPT Business passe à 26 €, Claude Team à 25 $. « HT » figure quand l'éditeur le précise. Dollars convertis au cours de la Banque centrale européenne du 23 décembre 2026, promotions non comptées.",
+      note: "Seul le prix de Google comprend la messagerie et les documents : les autres s'ajoutent à votre suite. Engagement d'un an, sauf Mistral. Payés au mois, ChatGPT Business passe à 26 €, Claude Team à 25,25 €. « HT » ou « TTC » figure quand l'éditeur le précise ; les promotions ne sont pas comptées.",
       apres: [
         "Je n'ai mesuré la qualité d'aucun d'eux. Testez-en deux chez vous, sur dix documents réels, avec la même personne pour juger. Gardez celui qu'elle corrige le moins.",
         "Le détail est dans [les quatre assistants comparés](/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme), [Copilot, prix et limites](/blog/microsoft-365-copilot-avis-prix), [Gemini en entreprise](/ressources/guides/gemini) et [Mistral AI](/ressources/guides/mistral-ai)."] },
@@ -100,7 +100,7 @@ export default {
         { q: "Un modèle d'IA et un LLM, est-ce la même chose ?", r: ["Un modèle d'IA est un programme entraîné sur de grands volumes de données : d'une consigne, il tire un texte, une image, une vidéo ou une voix. Un LLM, grand modèle de langage, est celui qui écrit : il fait tourner ChatGPT, Claude ou Vibe, l'assistant de Mistral. Pour le reste, voyez [les définitions utiles à un dirigeant](/ressources/guides/llm-rag-dirigeant)."] },
         { q: "Combien coûte un modèle d'IA par l'API ?", r: [
           "L'API relie le modèle à votre propre outil et se paie au jeton, un morceau de mot. Prix d'un million de jetons lus, puis écrits, relevés le 24 décembre 2026 :",
-          "Trier et classer : Haiku 5.5 d'Anthropic ou GPT-6 Luna d'OpenAI, dès 0,10 et 0,50 $. Rédiger et répondre : Sonnet 5.6 ou GPT-6.2 Sol, 2 et 10 $. Le travail long : Opus 5.6, 4 et 20 $, puis Fable 5.2 ou GPT-6.3 Astra, 8 et 40 $.",
+          "Trier et classer : Haiku 5.5 d'Anthropic ou GPT-6 Luna d'OpenAI, dès 0,10 et 0,50 $. Rédiger et répondre : Sonnet 5.6 ou GPT-6.2 Sol, 2 et 10 $. Le travail long : Opus 5.6, 4 et 20 $, ou GPT-6.3 Astra, 8 et 40 $. Fable 5.2 coûte aussi 8 et 40 $, et Opus 5.6 passe devant lui aux dix épreuves où [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) note les deux.",
           "À prix égal, vos essais départagent. Pour 300 messages par mois, un [agent IA](/services/agents-ia) consomme moins de 10 dollars. Le [simulateur de prix des LLM](/ressources/outils/prix-llm-pme) fait le calcul sur votre volume."] },
         { q: 'Gemini ou Claude ?', r: ["Gemini si vos documents sont dans Google Workspace : un seul contrat, et rien à installer. Claude si vous voulez relier d'autres logiciels, puis confier une tâche entière à un agent."] },
         { q: 'Quelle IA pour générer des vidéos ?', r: ["Google Flow ou Runway pour un plan de quelques secondes, Synthesia ou HeyGen pour un présentateur. Les quatre s'essaient gratuitement. Pour publier, payez : [les conditions de HeyGen](https://www.heygen.com/terms), lues le 24 décembre 2026, interdisent l'usage commercial de l'offre gratuite."] },

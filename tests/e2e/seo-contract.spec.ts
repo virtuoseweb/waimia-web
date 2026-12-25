@@ -68,7 +68,8 @@ test("page service : citable sans JavaScript", async ({ browser }) => {
   // Auteur et date de mise à jour en HTML statique.
   const updated = page.locator("main .aussi-maj");
   await expect(updated).toHaveCount(1);
-  expect(await updated.locator("time").getAttribute("datetime")).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+  const day = await updated.locator("time").getAttribute("datetime");
+  expect(day).toMatch(/^\d{4}-\d{2}-\d{2}$/);
   expect(await updated.locator('a[rel="author"]').getAttribute("href")).toBe("/equipe/simon-beros");
 
   // FAQ lisible sans JS (details/summary) quand elle est balisée.
@@ -79,6 +80,13 @@ test("page service : citable sans JavaScript", async ({ browser }) => {
   expect(service.provider).toEqual({ "@id": "https://waimia.com/#organization" });
   expect(service.serviceType).toBeTruthy();
   expect(JSON.stringify(service.areaServed)).toContain("Bordeaux");
+  // La date et l'auteur affichés sont ceux que la page donne aux moteurs.
+  expect(ld.flat().find((b) => b["@type"] === "WebPage")).toMatchObject({
+    "@id": `https://waimia.com${SERVICE}#webpage`,
+    dateModified: day,
+    author: { "@id": "https://waimia.com/equipe/simon-beros#person" },
+    about: { "@id": service["@id"] },
+  });
   if (types.includes("FAQPage")) expect(await page.locator("main details").count()).toBeGreaterThan(0);
 
   // Maillage : « Sur le même sujet » donne au moins 3 pages du site (packages/papier/aussi.mjs).
@@ -86,14 +94,15 @@ test("page service : citable sans JavaScript", async ({ browser }) => {
   await context.close();
 });
 
-test("accueil : ProfessionalService avec la zone desservie, pas de fil d'Ariane", async ({ page }) => {
+test("accueil : la fiche du siège, à Bordeaux ; pas de fil d'Ariane", async ({ page }) => {
   await page.goto("/");
   const ld = await page.locator('script[type="application/ld+json"]').evaluateAll((els) => els.map((e) => JSON.parse(e.textContent || "{}")));
   const blocks = ld.flat();
   const local = blocks.find((b) => b["@type"] === "ProfessionalService");
   expect(local, "ProfessionalService sur l'accueil").toBeTruthy();
-  const cities = (local.areaServed as Array<{ name: string }>).map((a) => a.name);
-  for (const city of ["Bordeaux", "Montpellier", "Lyon", "Paris", "France"]) expect(cities).toContain(city);
+  expect(local.url).toBe("https://waimia.com/implantations/bordeaux");
+  expect(local.geo?.["@type"]).toBe("GeoCoordinates");
+  expect((local.areaServed as Array<{ name: string }>).map((a) => a.name)).toEqual(["Bordeaux Métropole", "France"]);
   expect(blocks.filter((b) => b["@type"] === "Organization").length).toBe(1);
   expect(blocks.filter((b) => b["@type"] === "BreadcrumbList").length).toBe(0);
 });

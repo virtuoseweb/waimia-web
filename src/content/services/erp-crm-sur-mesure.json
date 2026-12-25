@@ -41,7 +41,7 @@
     },
     {
       "name": "Dolibarr, ERP et CRM open source (site officiel), lu le 25 décembre 2026",
-      "url": "https://www.dolibarr.fr/",
+      "url": "https://www.dolibarr.org/?lang=fr",
       "type": "enterprise"
     },
     {
@@ -74,7 +74,7 @@
     },
     {
       "q": "À qui appartient le logiciel que vous écrivez ?",
-      "a": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Seules nos méthodes et nos briques réutilisables restent à Waimia. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront."
+      "a": "Après paiement complet, vous recevez le code et le droit de l'utiliser, de le modifier et de le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Nos briques réutilisables restent à Waimia ; vous vous en servez avec votre code. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront."
     },
     {
       "q": "Et si nous changeons d'avis en cours de route ?",
@@ -82,11 +82,11 @@
     },
     {
       "q": "En combien de temps le premier module est-il prêt ?",
-      "a": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
+      "a": "Nous le disons après avoir vu vos données, et le délai est écrit au devis, à titre indicatif. Un périmètre étroit et des fiches propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
     },
     {
       "q": "Que se passe-t-il si Waimia s'arrête ?",
-      "a": "Un partenaire prend le relais, et le code comme les comptes vous sont transférés. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite."
+      "a": "Le code et les comptes vous sont transférés, avec leur documentation, et un partenaire prend le relais. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite."
     }
   ],
   "faq_en": [
@@ -259,21 +259,21 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"cout\">Huit commerciaux pendant trois ans : ce que coûte chaque voie</h2>\n<p>Prix publics de décembre 2026, hors taxes et hors remises, avec un paiement à l'année, sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>La solution</th><th>Le calcul</th><th>Sur trois ans</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Premium</a></td><td>59 € × 8 postes × 36 mois</td><td>16 992 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Sales Hub Professional</a></td><td>90 à 100 $ × 8 × 36, plus 1 500 $ de mise en route obligatoire</td><td>27 420 à 30 300 $</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo, offre Personnalisé</a></td><td>44,90 € × 8 × 36</td><td>12 931 €</td></tr>\n<tr><td>Un module à côté de l'un d'eux</td><td>{{prix.pilote}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 5 564 €, en plus de l'abonnement</td></tr>\n<tr><td>Un CRM complet, écrit pour vous</td><td>{{prix.systeme}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 13 564 €, évolutions en plus</td></tr>\n</tbody></table>\n<p>Nos deux montants sont des planchers, calculés sur nos premiers prix. Un CRM complet demande souvent davantage : les droits, les relances, les rapports, la reprise des données.</p>\n<p>Le sur-mesure ne se décide donc pas sur l'abonnement économisé. Il se décide sur ce que l'outil actuel vous coûte ailleurs : les heures de ressaisie, le devis faux, la personne qui tient le tableur.</p>\n<p>Un cas renverse pourtant le calcul : beaucoup de lecteurs. Quarante postes Pipedrive Premium, dont trente-deux qui ouvrent une fiche par semaine, reviennent à 84 960 € en trois ans. Un logiciel à vous ne se paie pas par personne.</p>\n<p>Et chez les autres ? Les écarts sont grands. L'article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel sur mesure</a> donne les prix publiés, prestataire par prestataire.</p>",
+      "html_fr": "<h2 id=\"cout\">Huit commerciaux pendant trois ans : ce que coûte chaque voie</h2>\n<p>Prix publics de décembre 2026, hors taxes et hors remises, avec un paiement à l'année, sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>La solution</th><th>Le calcul</th><th>Sur trois ans</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Premium</a></td><td>59 € × 8 postes × 36 mois</td><td>16 992 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Sales Hub Professional</a></td><td>90 à 100 $ × 8 × 36, plus 1 500 $ de mise en route obligatoire</td><td>27 420 à 30 300 $</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo, offre Personnalisé</a></td><td>44,90 € × 8 × 36</td><td>12 931 €</td></tr>\n<tr><td>Un module à côté de l'un d'eux</td><td>{{prix.pilote}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 5 564 €, en plus de l'abonnement</td></tr>\n<tr><td>Un CRM complet, écrit pour vous</td><td>{{prix.systeme}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 13 564 €, évolutions en plus</td></tr>\n</tbody></table>\n<p>Nos deux montants sont des planchers, calculés sur nos premiers prix. Un CRM complet demande souvent davantage : les droits, les relances, les rapports, la reprise des données.</p>\n<p>Un ERP qui tient les ventes, les stocks et la production coûte bien plus : un prestataire français annonce 40 000 à 150 000 € pour un mini-ERP (<a href=\"https://www.ziema.fr/blog/combien-coute-logiciel-metier-sur-mesure\" rel=\"noopener noreferrer\" target=\"_blank\">Ziema</a>, août 2026). Raison de plus pour avancer un module à la fois.</p>\n<p>Le sur-mesure ne se décide donc pas sur l'abonnement économisé. Il se décide sur ce que l'outil actuel vous coûte ailleurs : les heures de ressaisie, le devis faux, la personne qui tient le tableur.</p>\n<p>Un cas renverse pourtant le calcul : beaucoup de lecteurs. Quarante postes Pipedrive Premium, dont trente-deux qui ouvrent une fiche par semaine, reviennent à 84 960 € en trois ans. Votre propre logiciel n'a pas d'abonnement par poste.</p>\n<p>Et chez les autres ? Les écarts sont grands. L'article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel sur mesure</a> donne les prix publiés, prestataire par prestataire.</p>",
       "html_en": "<h2 id=\"cout\">Huit commerciaux pendant trois ans : ce que coûte chaque voie</h2>\n<p>Prix publics de décembre 2026, hors taxes et hors remises, avec un paiement à l'année, sans le temps passé à régler l'outil.</p>\n<table><thead><tr><th>La solution</th><th>Le calcul</th><th>Sur trois ans</th></tr></thead><tbody>\n<tr><td><a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Pipedrive Premium</a></td><td>59 € × 8 postes × 36 mois</td><td>16 992 €</td></tr>\n<tr><td><a href=\"https://www.hubspot.fr/pricing/sales\" rel=\"noopener noreferrer\" target=\"_blank\">HubSpot Sales Hub Professional</a></td><td>90 à 100 $ × 8 × 36, plus 1 500 $ de mise en route obligatoire</td><td>27 420 à 30 300 $</td></tr>\n<tr><td><a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo, offre Personnalisé</a></td><td>44,90 € × 8 × 36</td><td>12 931 €</td></tr>\n<tr><td>Un module à côté de l'un d'eux</td><td>{{prix.pilote}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 5 564 €, en plus de l'abonnement</td></tr>\n<tr><td>Un CRM complet, écrit pour vous</td><td>{{prix.systeme}} € au départ, puis {{prix.maintenance.p1}} € d'entretien par mois</td><td>Dès 13 564 €, évolutions en plus</td></tr>\n</tbody></table>\n<p>Nos deux montants sont des planchers, calculés sur nos premiers prix. Un CRM complet demande souvent davantage : les droits, les relances, les rapports, la reprise des données.</p>\n<p>Le sur-mesure ne se décide donc pas sur l'abonnement économisé. Il se décide sur ce que l'outil actuel vous coûte ailleurs : les heures de ressaisie, le devis faux, la personne qui tient le tableur.</p>\n<p>Un cas renverse pourtant le calcul : beaucoup de lecteurs. Quarante postes Pipedrive Premium, dont trente-deux qui ouvrent une fiche par semaine, reviennent à 84 960 € en trois ans. Un logiciel à vous ne se paie pas par personne.</p>\n<p>Et chez les autres ? Les écarts sont grands. L'article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel sur mesure</a> donne les prix publiés, prestataire par prestataire.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"erp-pme\">Quand un ERP du marché suffit à une PME</h2>\n<p>Vous achetez, vous stockez, vous revendez ? Un ERP pour PME bien réglé fait l'affaire. <a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo</a> met toutes ses applications au même prix, 24,90 € HT par utilisateur et par mois à l'année. <a href=\"https://www.dolibarr.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a> est libre et s'installe chez vous ou en ligne. Un intégrateur ERP les règle ; nous relions déjà Odoo, et nous vérifions les autres avant le devis.</p>\n<p>Une <a href=\"/secteurs/industrie-logistique\">PME industrielle</a> a déjà le sien : nous le complétons. Quant aux <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a>, elles se lisent et se contrôlent avant d'y entrer, avec un outil à part.</p>\n<h2 id=\"metiers\">CRM assurance, CRM transport : ce que contient un outil écrit pour vous</h2>\n<p>Un CRM du marché range des affaires. Le vôtre part de ce que vous suivez vraiment.</p>\n<table><thead><tr><th>Votre métier</th><th>La fiche centrale</th><th>Ce que nous regardons d'abord</th></tr></thead><tbody>\n<tr><td>Courtier en assurance</td><td>Un contrat : l'assureur, l'échéance, les pièces à réclamer</td><td>S'il existe un logiciel de courtage pour votre spécialité. Puis la date de tri : <a href=\"https://cnil.fr/fr/les-durees-de-conservation-des-donnees-du-secteur-de-lassurance\" rel=\"noopener noreferrer\" target=\"_blank\">trois ans au plus</a> pour un prospect qui n'a rien signé</td></tr>\n<tr><td>Transporteur</td><td>Une tournée : la lettre de voiture, le client, le litige</td><td>Votre logiciel d'exploitation. Il garde les tournées, le CRM s'y branche</td></tr>\n<tr><td>Entreprise du bâtiment</td><td>Un chantier : le devis, l'avancement, les réserves</td><td>Les logiciels de chantier du marché, avant d'écrire quoi que ce soit</td></tr>\n</tbody></table>\n<p>Autour de cette fiche : vos étapes, vos règles de prix, qui voit et qui valide, l'auteur et la date de chaque changement. Vous recevez aussi la liste des données gardées, leur raison et leur durée. Un CRM s'inscrit <a href=\"https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement\" rel=\"noopener noreferrer\" target=\"_blank\">au registre RGPD</a>, même en dessous de 250 salariés.</p>",
+      "html_fr": "<h2 id=\"erp-pme\">ERP sur mesure ou Odoo : quand un logiciel du marché suffit</h2>\n<p>Un ERP sur mesure est un logiciel de gestion écrit pour une seule entreprise : ventes, stocks, achats et factures y suivent ses règles. Vous achetez, vous stockez, vous revendez ? Un ERP du marché bien réglé fait l'affaire. <a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo</a> met toutes ses applications au même prix, 24,90 € HT par utilisateur et par mois à l'année. <a href=\"https://www.dolibarr.org/?lang=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a> est libre et s'installe chez vous ou en ligne. Un intégrateur ERP les règle. Nous relions déjà Odoo ; pour un vieil ERP, adressez-vous plutôt à son éditeur.</p>\n<p>Une <a href=\"/secteurs/industrie-logistique\">PME industrielle</a> a déjà le sien : nous le complétons. Quant aux <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a>, elles se lisent et se contrôlent avant d'y entrer, avec un outil à part.</p>\n<h2 id=\"metiers\">CRM assurance, CRM transport : ce que contient un outil écrit pour vous</h2>\n<p>Un CRM du marché range des affaires. Le vôtre part de ce que vous suivez vraiment.</p>\n<table><thead><tr><th>Votre métier</th><th>La fiche centrale</th><th>Ce que nous regardons d'abord</th></tr></thead><tbody>\n<tr><td>Courtier en assurance</td><td>Un contrat : l'assureur, l'échéance, les pièces à réclamer</td><td>S'il existe un logiciel de courtage pour votre spécialité. Puis la date de tri : <a href=\"https://cnil.fr/fr/les-durees-de-conservation-des-donnees-du-secteur-de-lassurance\" rel=\"noopener noreferrer\" target=\"_blank\">trois ans au plus</a> pour un prospect qui n'a rien signé</td></tr>\n<tr><td>Transporteur</td><td>Une tournée : la lettre de voiture, le client, le litige</td><td>Votre logiciel d'exploitation. Il garde les tournées, le CRM s'y branche</td></tr>\n<tr><td>Entreprise du bâtiment</td><td>Un chantier : le devis, l'avancement, les réserves</td><td>Les logiciels de chantier du marché, avant d'écrire quoi que ce soit</td></tr>\n</tbody></table>\n<p>Autour de cette fiche : vos étapes, vos règles de prix, qui voit et qui valide, l'auteur et la date de chaque changement. Vous recevez aussi la liste des données gardées, leur raison et leur durée. Un CRM s'inscrit <a href=\"https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement\" rel=\"noopener noreferrer\" target=\"_blank\">au registre RGPD</a>, même en dessous de 250 salariés.</p>",
       "html_en": "<h2 id=\"erp-pme\">Quand un ERP du marché suffit à une PME</h2>\n<p>Vous achetez, vous stockez, vous revendez ? Un ERP pour PME bien réglé fait l'affaire. <a href=\"https://www.odoo.com/fr_FR/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Odoo</a> met toutes ses applications au même prix, 24,90 € HT par utilisateur et par mois à l'année. <a href=\"https://www.dolibarr.fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Dolibarr</a> est libre et s'installe chez vous ou en ligne. Un intégrateur ERP les règle ; nous relions déjà Odoo, et nous vérifions les autres avant le devis.</p>\n<p>Une <a href=\"/secteurs/industrie-logistique\">PME industrielle</a> a déjà le sien : nous le complétons. Quant aux <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">factures fournisseurs</a>, elles se lisent et se contrôlent avant d'y entrer, avec un outil à part.</p>\n<h2 id=\"metiers\">CRM assurance, CRM transport : ce que contient un outil écrit pour vous</h2>\n<p>Un CRM du marché range des affaires. Le vôtre part de ce que vous suivez vraiment.</p>\n<table><thead><tr><th>Votre métier</th><th>La fiche centrale</th><th>Ce que nous regardons d'abord</th></tr></thead><tbody>\n<tr><td>Courtier en assurance</td><td>Un contrat : l'assureur, l'échéance, les pièces à réclamer</td><td>S'il existe un logiciel de courtage pour votre spécialité. Puis la date de tri : <a href=\"https://cnil.fr/fr/les-durees-de-conservation-des-donnees-du-secteur-de-lassurance\" rel=\"noopener noreferrer\" target=\"_blank\">trois ans au plus</a> pour un prospect qui n'a rien signé</td></tr>\n<tr><td>Transporteur</td><td>Une tournée : la lettre de voiture, le client, le litige</td><td>Votre logiciel d'exploitation. Il garde les tournées, le CRM s'y branche</td></tr>\n<tr><td>Entreprise du bâtiment</td><td>Un chantier : le devis, l'avancement, les réserves</td><td>Les logiciels de chantier du marché, avant d'écrire quoi que ce soit</td></tr>\n</tbody></table>\n<p>Autour de cette fiche : vos étapes, vos règles de prix, qui voit et qui valide, l'auteur et la date de chaque changement. Vous recevez aussi la liste des données gardées, leur raison et leur durée. Un CRM s'inscrit <a href=\"https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement\" rel=\"noopener noreferrer\" target=\"_blank\">au registre RGPD</a>, même en dessous de 250 salariés.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"preuve\">Notre premier logiciel maison avait 129 écrans. Nous l'avons arrêté</h2>\n<p>Nous n'avons pas de CRM complet à vous montrer chez un client. Nous en avons écrit un pour nous : suivi commercial, fiches clients, factures, tout au même endroit. Au relevé du 7 décembre 2026, il comptait 129 écrans, 146 tables, et un seul service extérieur réellement branché. Beaucoup de pages, peu de choses qui allaient jusqu'au bout.</p>\n<p>J'en ai tiré la règle que nous appliquons à votre devis : un module à la fois. Il se branche à vos outils, et votre équipe s'en sert avant que le suivant commence. La suite de ce premier essai s'appelle <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, notre projet interne, encore en construction.</p>",
+      "html_fr": "<h2 id=\"preuve\">Un module à la fois : la leçon de notre propre CRM</h2>\n<p>Nous n'avons pas de CRM complet à vous montrer chez un client. Nous en avons écrit un pour nous : suivi commercial, fiches clients, factures, tout au même endroit. Au relevé du 7 décembre 2026, il comptait 129 écrans, 146 tables, et un seul service extérieur réellement branché. Beaucoup de pages, peu de choses qui allaient jusqu'au bout.</p>\n<p>J'en ai tiré la règle que nous appliquons à votre devis : un module à la fois. Il se branche à vos outils, et votre équipe s'en sert avant que le suivant commence. La suite de ce premier essai s'appelle <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, notre projet interne, encore en construction.</p>",
       "html_en": "<h2 id=\"preuve\">Notre premier logiciel maison avait 129 écrans. Nous l'avons arrêté</h2>\n<p>Nous n'avons pas de CRM complet à vous montrer chez un client. Nous en avons écrit un pour nous : suivi commercial, fiches clients, factures, tout au même endroit. Au relevé du 7 décembre 2026, il comptait 129 écrans, 146 tables, et un seul service extérieur réellement branché. Beaucoup de pages, peu de choses qui allaient jusqu'au bout.</p>\n<p>J'en ai tiré la règle que nous appliquons à votre devis : un module à la fois. Il se branche à vos outils, et votre équipe s'en sert avant que le suivant commence. La suite de ce premier essai s'appelle <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, notre projet interne, encore en construction.</p>"
     },
     {
@@ -340,14 +340,14 @@
       "kicker_en": "§ Prix",
       "h2_fr": "CRM ou ERP sur mesure : dès {{prix.pilote}} € HT pour un premier module",
       "h2_en": "CRM ou ERP sur mesure : dès {{prix.pilote}} € HT pour un premier module",
-      "lede_fr": "Le prix suit le nombre d'écrans, les logiciels à relier et l'état des données à reprendre. Il est écrit dans le devis, avec le délai.",
+      "lede_fr": "Comptez au moins {{prix.pilote}} € HT pour un module, {{prix.deploiement}} € pour plusieurs services reliés, {{prix.systeme}} € pour un CRM ou un ERP complet. Le prix suit le nombre d'écrans, les logiciels à relier et l'état des données à reprendre.",
       "lede_en": "Le prix suit le nombre d'écrans, les logiciels à relier et l'état des données à reprendre. Il est écrit dans le devis, avec le délai.",
       "tiers": [
         {
           "name_fr": "Un module à côté de votre outil",
           "name_en": "Un module à côté de votre outil",
-          "price": "{{prix.pilote}} €",
-          "period_fr": "à partir de · HT, sur devis",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
           "period_en": "à partir de · HT, sur devis",
           "features_fr": [
             "L'étape que votre logiciel ne sait pas faire",
@@ -362,10 +362,34 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=erp-crm-sur-mesure&intent=premier-module",
             "variant": "primary"
           },
           "featured": true
+        },
+        {
+          "name_fr": "Plusieurs services reliés",
+          "name_en": "Plusieurs services reliés",
+          "price": "Dès {{prix.deploiement}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
+          "features_fr": [
+            "Commandes, stock et factures lisent la même fiche",
+            "Vos logiciels gardés, reliés à une base commune",
+            "Un tableau montre où en est chaque dossier"
+          ],
+          "features_en": [
+            "Commandes, stock et factures lisent la même fiche",
+            "Vos logiciels gardés, reliés à une base commune",
+            "Un tableau montre où en est chaque dossier"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=erp-crm-sur-mesure&intent=services-relies",
+            "variant": "ghost"
+          },
+          "featured": false
         },
         {
           "name_fr": "Un CRM ou un ERP complet",
@@ -416,7 +440,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. L'entretien commence à {{prix.maintenance.p1}} € HT par mois, dont {{prix.hebergement}} € de frais d'hébergement. Une évolution se chiffre à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez.",
+      "footnote_fr": "Quelle carte est la vôtre ? L'audit gratuit, 45 minutes en visio, vous le dit par écrit. La moitié à la commande, l'autre moitié à la livraison. Le délai, indicatif, est écrit dans le devis. L'entretien commence à {{prix.maintenance.p1}} € HT par mois, dont {{prix.hebergement}} € de frais d'hébergement. Une évolution se chiffre à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez.",
       "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. L'entretien commence à {{prix.maintenance.p1}} € HT par mois, dont {{prix.hebergement}} € de frais d'hébergement. Une évolution se chiffre à {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez."
     },
     {
@@ -441,7 +465,7 @@
         },
         {
           "q_fr": "À qui appartient le logiciel que vous écrivez ?",
-          "a_fr": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Seules nos méthodes et nos briques réutilisables restent à Waimia. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront.",
+          "a_fr": "Après paiement complet, vous recevez le code et le droit de l'utiliser, de le modifier et de le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Nos briques réutilisables restent à Waimia ; vous vous en servez avec votre code. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront.",
           "q_en": "À qui appartient le logiciel que vous écrivez ?",
           "a_en": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Vos données sont à vous depuis le premier jour. Seules nos méthodes et nos briques réutilisables restent à Waimia. Avec un CRM du marché, vérifiez l'export avant de souscrire : c'est par là que vos fiches ressortiront."
         },
@@ -453,13 +477,13 @@
         },
         {
           "q_fr": "En combien de temps le premier module est-il prêt ?",
-          "a_fr": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire.",
+          "a_fr": "Nous le disons après avoir vu vos données, et le délai est écrit au devis, à titre indicatif. Un périmètre étroit et des fiches propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire.",
           "q_en": "En combien de temps le premier module est-il prêt ?",
           "a_en": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
         },
         {
           "q_fr": "Que se passe-t-il si Waimia s'arrête ?",
-          "a_fr": "Un partenaire prend le relais, et le code comme les comptes vous sont transférés. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite.",
+          "a_fr": "Le code et les comptes vous sont transférés, avec leur documentation, et un partenaire prend le relais. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite.",
           "q_en": "Que se passe-t-il si Waimia s'arrête ?",
           "a_en": "Un partenaire prend le relais, et le code comme les comptes vous sont transférés. Demandez la même chose à tout prestataire avant de signer : un logiciel que personne ne maintient vieillit vite."
         }

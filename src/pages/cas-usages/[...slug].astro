@@ -7,6 +7,7 @@ import type { CollectionEntry } from 'astro:content';
 import { getLiveCollection } from '../../lib/live-collection';
 import Papier from '../../layouts/Papier.astro';
 import { articleDe, pagePapier } from '../../lib/papier';
+import { buildWebPage, webPageId } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
 export async function getStaticPaths() {
@@ -18,12 +19,15 @@ type Props = { entry: CollectionEntry<'cas-usages'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
 const url = `${SITE.url}/cas-usages/${entry.id}`;
-const { page, jsonLd } = await pagePapier('cas-usages', entry.id);
+const { contenu, page, jsonLd } = await pagePapier('cas-usages', entry.id);
+// Un texte à lire, et la page qui le porte : l'article la désigne au lieu d'en déclarer une seconde.
+const articleLd = articleDe(d, url, { mainEntityOfPage: { '@id': webPageId(url) } });
+const pageLd = buildWebPage({ url, name: d.title_fr, dateModified: contenu.page.maj });
 ---
 <Papier
   title={d.seoTitle_fr ?? d.title_fr}
   description={d.description_fr}
-  jsonLd={[articleDe(d, url), ...jsonLd]}
+  jsonLd={[pageLd, articleLd, ...jsonLd]}
   noindex={d.seo?.noindex}
   page={page}
 />

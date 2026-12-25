@@ -451,9 +451,9 @@ export type EngagementPricing =
 
 export interface EngagementOffer {
   id: string;
-  /** Libellé tel qu'affiché sur /tarifs. */
+  /** Le nom que /tarifs lui donne, à la lettre : un nom absent de la page est refusé par le gate check-jsonld. */
   name: string;
-  /** Ce que l'offre comprend, en une phrase (affiché sur /tarifs). */
+  /** Ce que l'offre comprend, en une phrase. */
   description?: string;
   pricing: EngagementPricing;
 }
@@ -467,37 +467,38 @@ export const ENGAGEMENT_OFFERS: readonly EngagementOffer[] = [
   },
   {
     id: 'sprint-cadrage',
-    name: 'Sprint de cadrage',
+    name: `Cadrage, ${SCOPING_SPRINT_HOURS} heures`,
     pricing: { kind: 'fixed', price: SCOPING_SPRINT_EUR },
   },
   {
     id: 'pilote',
-    name: 'Pilote',
+    name: 'Premier système',
     pricing: { kind: 'from', price: PILOT_FLOOR_EUR },
   },
   {
     id: 'deploiement',
-    name: 'Déploiement sur mesure',
+    name: 'Relier plusieurs services',
     pricing: { kind: 'from', price: DEPLOYMENT_FLOOR_EUR },
   },
   ...MAINTENANCE_PLANS.map(
     (plan): EngagementOffer => ({
       id: `maintenance-${plan.id}`,
-      name: `Accompagnement continu : ${plan.name.fr}`,
+      name: plan.name.fr,
       description: plan.summary.fr,
       pricing: { kind: 'monthly', price: plan.price },
     }),
   ),
   {
     id: 'taux-horaire',
-    name: 'Interventions hors forfait',
+    name: 'Évolutions',
+    description: "À l'heure, après la livraison.",
     pricing: { kind: 'hourly', price: HOURLY_RATE_EUR },
   },
   ...TRAINING_FORMATS.map(
     (format): EngagementOffer => ({
       id: `formation-${format.id}`,
-      name: `Formation, format ${format.hours} heures`,
-      description: `${TRAINING_PRICE_NOTE.fr}.`,
+      name: 'Formations IA',
+      description: `Session de ${format.hours} heures. ${TRAINING_PRICE_NOTE.fr}.`,
       pricing: { kind: 'fixed', price: format.price },
     }),
   ),
@@ -561,13 +562,13 @@ export const CUSTOM_ESTIMATE_QUESTIONS: readonly EstimateQuestion[] = [
       },
       {
         id: 'portail',
-        label: { fr: 'Portail client ou extranet', en: 'Client portal or extranet' },
-        hours: { min: 40, max: 80 },
+        label: { fr: 'Espace client ou extranet', en: 'Client portal or extranet' },
+        hours: { min: 20, max: 80 },
       },
       {
         id: 'back-office',
-        label: { fr: 'Back-office, CRM ou ERP', en: 'Back office, CRM or ERP' },
-        hours: { min: 60, max: 120 },
+        label: { fr: 'CRM, ERP ou système complet', en: 'CRM, ERP or full system' },
+        hours: { min: 101, max: 160 },
       },
       {
         id: 'mvp-saas',

@@ -261,7 +261,7 @@ const G9: Record<G9View, {
       { href: '/ressources/guides/agent-ia-definition', phrase_fr: 'Ce qui distingue un agent IA d\'un chatbot, son coût d\'usage et les questions à poser à un vendeur.', phrase_en: 'What sets an AI agent apart from a chatbot, its running cost and the questions to ask a vendor.' },
       { href: '/ressources/guides/cout-projet-ia-pme', phrase_fr: 'Huit postes de coût, avec des prix publics d\'API, de licences et de serveur.', phrase_en: 'Eight cost items, with public API, licence and server prices.' },
       { href: '/ressources/guides/rgpd-agents-ia-checklist', phrase_fr: 'Douze points à vérifier avant de déployer un agent IA qui traite des données personnelles.', phrase_en: 'Twelve points to check before deploying an AI agent that handles personal data.' },
-      { href: '/ressources/guides/choisir-agence-ia-pme', phrase_fr: 'Dix critères pour choisir une agence IA, appliqués à huit agences et à la nôtre.', phrase_en: 'Ten criteria to choose an AI agency, applied to eight agencies and to ours.' },
+      { href: '/ressources/guides/choisir-agence-ia-pme', phrase_fr: 'Huit agences IA comparées, avec leurs prix publics et les limites de la nôtre.', phrase_en: 'Ten criteria to choose an AI agency, applied to eight agencies and to ours.' },
     ],
     groups_h2_fr: 'Les guides par thème',
     groups: [

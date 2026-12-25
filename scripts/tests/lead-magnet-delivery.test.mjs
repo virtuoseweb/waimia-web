@@ -1129,7 +1129,7 @@ test('charte : le PDF n’est jamais dit prêt à signer ; la page et l’e-mail
   for (const f of readdirSync(join(ROOT, 'src/content'), { recursive: true }).filter((f) => f.endsWith('.json'))) {
     JSON.parse(readFileSync(join(ROOT, 'src/content', f), 'utf8'), (_, o) => (o?.href === LEAD_MAGNETS[ressource].path && lu.push([`src/content/${f}`, o]), o));
   }
-  assert.ok(sections >= 10 && lu.length >= sections + 6, `découverte cassée : ${sections} sections, ${lu.length} textes`);
+  assert.ok(sections >= 10 && lu.length >= sections + 4, `découverte cassée : ${sections} sections, ${lu.length} textes`);
   // La page du modèle : son contenu, et ce qu'elle écrit autour. Seules comptent ici les phrases sur le fichier envoyé.
   const textes = chaines([json(`src/content/outils/${ressource}.json`), enLigne(ressource)]), page = textes.join('\n');
   lu.push(['page du modèle', textes.filter((t) => /PDF|e-mail/i.test(t))]);

@@ -1,13 +1,14 @@
 ---
 // Route · /formations/<slug> · une page par formation, dans le nouveau design ; la liste est dans index.astro.
 // Le contenu reste dans src/content/formations. @waimia/papier en tire la page.
-// Données structurées : Service et Course. Durée et prix viennent de TRAINING_FORMATS, que la page affiche.
+// Données structurées : la page, le Service et le Course. Durée et prix viennent de TRAINING_FORMATS, que la page affiche.
 export const prerender = true;
 
 import Papier from '../../layouts/Papier.astro';
 import { listFormations } from '../../lib/formations';
 import { pagePapier } from '../../lib/papier';
-import { buildCourse, buildService } from '../../lib/seo/schema-builder';
+import { serviceDe } from '../../lib/papier-montre';
+import { buildCourse, buildWebPage } from '../../lib/seo/schema-builder';
 import { TRAINING_FORMATS } from '../../data/pricing';
 import { SITE } from '../../site.config';
 
@@ -16,8 +17,11 @@ export const getStaticPaths = () =>
 
 const { entry } = Astro.props;
 const d = entry.data;
-const url = `${SITE.url}/formations/${entry.id}`;
-const serviceLd = buildService({ name: d.title_fr, description: d.description_fr, url, serviceType: d.seo?.serviceType });
+const route = `/formations/${entry.id}`;
+const url = `${SITE.url}${route}`;
+const { contenu, page, jsonLd } = await pagePapier('formations', entry.id);
+const serviceLd = serviceDe(route, d, page);
+const pageLd = buildWebPage({ url, name: d.title_fr, dateModified: contenu.page.maj, about: serviceLd });
 const courseLd = buildCourse({
   name: d.title_fr.split(' · ')[0],
   description: d.description_fr,
@@ -27,12 +31,11 @@ const courseLd = buildCourse({
   formats: TRAINING_FORMATS,
   deliveredBy: { name: 'Akigora', description: 'Organisme certifié Qualiopi' },
 });
-const { page, jsonLd } = await pagePapier('formations', entry.id);
 ---
 <Papier
   title={d.seoTitle_fr ?? d.title_fr}
   description={d.description_fr}
-  jsonLd={[serviceLd, courseLd, ...jsonLd]}
+  jsonLd={[pageLd, serviceLd, courseLd, ...jsonLd]}
   noindex={d.seo?.noindex}
   page={page}
 />

@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Logiciel et application métier sur mesure pour PME · Waimia",
-  "seoTitle_fr": "Logiciel métier sur mesure pour PME : dès {{prix.pilote}} € HT",
+  "seoTitle_fr": "Logiciel et application métier sur mesure : dès {{prix.pilote}} € HT",
   "title_en": "Custom software and business application for SMEs · Waimia",
-  "description_fr": "Logiciel métier sur mesure pour PME : votre tableur devient une application reliée à vos logiciels. Back-office ou espace client, dès {{prix.pilote}} € HT.",
+  "description_fr": "Logiciel et application métier sur mesure pour PME : votre tableur devient un outil relié à vos logiciels, code remis. Dès {{prix.pilote}} € HT, audit gratuit.",
   "description_en": "Custom business application agency for SMBs, wired to your tools. Optional scoping sprint €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days.",
   "slug": "applications-internes",
   "publishedAt": "2026-07-13T00:00:00.000Z",
@@ -33,7 +33,7 @@
     },
     {
       "q": "L'application se branche-t-elle à notre CRM, à notre ERP, à notre facturation ?",
-      "a": "Oui, quand le logiciel a une API, une porte prévue pour les autres programmes ; sinon, par un export programmé. Votre système d'information reste en place. Nous vérifions avant le devis ce que chaque outil laisse lire et écrire. Simon a déjà relié Pipedrive, HubSpot, Odoo, PayFit et Graneet."
+      "a": "Oui, quand le logiciel a une API, une porte prévue pour les autres programmes ; sinon, par un export programmé. Votre système d'information reste en place. Nous vérifions avant le devis ce que chaque outil laisse lire et écrire. Simon a déjà relié HubSpot (chez Amploi), Pipedrive, Odoo, PayFit et Graneet."
     },
     {
       "q": "Un logiciel écrit avec l'aide de l'IA est-il fiable ?",
@@ -108,7 +108,7 @@
           "label_en": "Wired to your data"
         },
         {
-          "label_fr": "Délai écrit au devis",
+          "label_fr": "Essayé sur vos vrais dossiers",
           "label_en": "Source code handed over"
         },
         {
@@ -145,25 +145,25 @@
       "metrics": [
         {
           "value": "Dès {{prix.pilote}} € HT",
-          "label_fr": "le premier module, sur devis",
+          "label_fr": "Le premier module, sur devis",
           "label_en": "the optional scoping sprint, fixed price, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "Dès {{prix.maintenance.p1}} € HT",
-          "label_fr": "l'entretien, chaque mois, {{prix.hebergement}} € d'hébergement compris",
+          "value": "Dès {{prix.maintenance.p1}} € HT par mois",
+          "label_fr": "L'entretien, {{prix.hebergement}} € d'hébergement compris",
           "label_en": "the timeline for the build, which you read before signing",
           "emphasis": false
         },
         {
           "value": "Écrit au devis",
-          "label_fr": "le délai, que vous lisez avant de signer",
+          "label_fr": "Le délai, indicatif, que vous lisez avant de signer",
           "label_en": "the application runs on our accounts, or on yours if you ask",
           "emphasis": false
         },
         {
           "value": "Remis",
-          "label_fr": "le code : vous pouvez le modifier ou le confier à quelqu'un d'autre",
+          "label_fr": "Le code, à modifier ou à confier à qui vous voulez",
           "label_en": "the code is handed over: you can change it or give it to someone else",
           "emphasis": false
         }
@@ -173,25 +173,25 @@
       "type": "definition-extract",
       "background": "paper",
       "anchor": "reponse-courte",
-      "kicker_fr": "Combien coûte un logiciel métier sur mesure, et quand vaut-il mieux que l'achat ?",
+      "kicker_fr": "Qu'est-ce qu'une application métier, et combien coûte-t-elle sur mesure ?",
       "kicker_en": "Combien coûte un logiciel métier sur mesure, et quand vaut-il mieux que l'achat ?",
-      "statement_fr": "Un logiciel métier sur mesure suit vos règles, du devis à la facture. Waimia, agence de développement logiciel à Bordeaux, le construit pour des TPE et des PME. Le premier module coûte dès {{prix.pilote}} € HT, sur devis. Il vaut mieux que l'achat quand vous contournez votre outil tous les jours ; sinon, achetez.",
+      "statement_fr": "Une application métier, ou logiciel métier, gère le cœur de votre activité : devis, commandes, interventions. Sur mesure, elle suit vos règles au lieu de celles d'un éditeur. Waimia, agence de développement logiciel à Bordeaux, construit le premier module dès {{prix.pilote}} € HT, sur devis. Faites-la développer si vous contournez votre outil tous les jours ; sinon, achetez.",
       "statement_en": "Un logiciel métier sur mesure suit vos règles, du devis à la facture. Waimia, agence de développement logiciel à Bordeaux, le construit pour des TPE et des PME. Le premier module coûte dès {{prix.pilote}} € HT, sur devis. Il vaut mieux que l'achat quand vous contournez votre outil tous les jours ; sinon, achetez.",
       "specs": [
         {
-          "label_fr": "Paie, comptabilité, signature, messagerie : achetez, l'éditeur suit la loi à votre place",
+          "label_fr": "Paie, comptabilité, signature, messagerie : un logiciel du marché, par abonnement ; l'éditeur suit la loi à votre place",
           "label_en": "Paie, comptabilité, signature, messagerie : achetez, l'éditeur suit la loi à votre place"
         },
         {
-          "label_fr": "Deux logiciels qui ne se parlent pas : faites-les relier, sans nouvel outil à apprendre",
+          "label_fr": "Deux logiciels qui ne se parlent pas : un lien entre les deux, dès {{prix.pilote}} € HT, sans nouvel outil à apprendre",
           "label_en": "Deux logiciels qui ne se parlent pas : faites-les relier, sans nouvel outil à apprendre"
         },
         {
-          "label_fr": "Un suivi simple, à quelques-uns : un outil sans code suffit",
+          "label_fr": "Un suivi simple, à quelques-uns : un outil sans code, par abonnement",
           "label_en": "Un suivi simple, à quelques-uns : un outil sans code suffit"
         },
         {
-          "label_fr": "Un travail qui n'appartient qu'à vous, contourné chaque jour dans un tableur : faites développer",
+          "label_fr": "Un travail qui n'appartient qu'à vous, contourné chaque jour dans un tableur : une application sur mesure, dès {{prix.pilote}} € HT le premier module",
           "label_en": "Un travail qui n'appartient qu'à vous, contourné chaque jour dans un tableur : faites développer"
         }
       ]
@@ -306,7 +306,7 @@
       "kicker_en": "§ Method and lead times",
       "h2_fr": "Vous essayez chaque écran sur vos vrais dossiers",
       "h2_en": "From the audit to the first version: how a project runs",
-      "intro_fr": "Un écran en service vaut mieux que dix écrans promis. Le délai est écrit dans votre devis. Repère : six semaines pour les Carnets de Montpellier, site et espace membre compris.",
+      "intro_fr": "Nous livrons module par module. Le délai, indicatif, est écrit dans votre devis. Repère : six semaines pour les Carnets de Montpellier, site et espace membre compris.",
       "intro_en": "The timeline is written in your quote, which you read before signing.",
       "steps": [
         {
@@ -346,7 +346,7 @@
           "title_en": "Livrer, puis corriger",
           "meta_fr": "15 jours ouvrés",
           "meta_en": "15 jours ouvrés",
-          "body_fr": "C'est le temps que vous avez pour signaler un défaut. Ensuite, un écran de plus s'estime en heures, à {{prix.horaire}} € HT, et vous validez avant que nous commencions.",
+          "body_fr": "C'est le temps que vous avez pour signaler un défaut. Ensuite, une correction se paie comme un ajout : {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez.",
           "body_en": "C'est le temps que vous avez pour signaler un défaut. Ensuite, un écran de plus s'estime en heures, à {{prix.horaire}} € HT, et vous validez avant que nous commencions."
         }
       ]
@@ -357,7 +357,7 @@
       "anchor": "prix",
       "kicker_fr": "Prix",
       "kicker_en": "Prix",
-      "h2_fr": "Un logiciel métier sur mesure coûte dès {{prix.pilote}} € HT, sur devis",
+      "h2_fr": "Un logiciel métier sur mesure : {{prix.pilote}} € HT au minimum, sur devis",
       "h2_en": "Un logiciel métier sur mesure coûte dès {{prix.pilote}} € HT, sur devis",
       "lede_fr": "Trois choses font le prix : les écrans, vos données, les logiciels à relier. Ailleurs, le <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">prix d'un logiciel sur mesure</a> va de 3 000 à plus de 150 000 €.",
       "lede_en": "Trois choses font le prix : les écrans, vos données, les logiciels à relier. Ailleurs, le <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">prix d'un logiciel sur mesure</a> va de 3 000 à plus de 150 000 €.",
@@ -365,8 +365,8 @@
         {
           "name_fr": "Votre premier module",
           "name_en": "Votre premier module",
-          "price": "{{prix.pilote}} €",
-          "period_fr": "à partir de, sur devis · HT",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
           "period_en": "à partir de, sur devis · HT",
           "features_fr": [
             "Un écran ou un parcours en service : saisir une commande, suivre un dossier",
@@ -383,7 +383,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
             "label_en": "Réserver l'audit gratuit",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=applications-internes&intent=premier-module",
             "variant": "primary"
           },
           "featured": true
@@ -417,8 +417,8 @@
         {
           "name_fr": "Chaque mois, ensuite",
           "name_en": "Chaque mois, ensuite",
-          "price": "{{prix.maintenance.p1}} €",
-          "period_fr": "à partir de · HT par mois",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
           "period_en": "à partir de · HT par mois",
           "features_fr": [
             "Un contrôle par mois, {{prix.hebergement}} € de frais d'hébergement compris",
@@ -441,7 +441,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Vous arrêtez en route ? Vous ne devez que la première. Un espace client démarre au même prix et atteint {{prix.systeme}} € HT, ou plus, quand il relie plusieurs logiciels. Nos prix sont en vigueur au {{prix.maj}} ; ceux d'ailleurs ont été publiés en 2026 par trois prestataires.",
+      "footnote_fr": "L'audit gratuit, 45 minutes en visio, vous dit par écrit par quel écran commencer. La moitié à la commande, l'autre moitié à la livraison. Vous arrêtez en route ? Vous ne devez que la première. Un outil d'équipe de trois à cinq écrans, avec un agent, revient à 4 000 € HT, prix indicatif. Un espace client va de {{prix.pilote}} à {{prix.systeme}} € HT, ou plus quand il relie plusieurs logiciels. Nos prix sont en vigueur au {{prix.maj}} ; ceux d'ailleurs ont été publiés en 2026 par trois prestataires.",
       "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Vous arrêtez en route ? Vous ne devez que la première. Un espace client démarre au même prix et atteint {{prix.systeme}} € HT, ou plus, quand il relie plusieurs logiciels. Nos prix sont en vigueur au {{prix.maj}} ; ceux d'ailleurs ont été publiés en 2026 par trois prestataires."
     },
     {
@@ -469,7 +469,7 @@
       "layout": "rows",
       "kicker_fr": "Un client, après la livraison",
       "kicker_en": "Un client, après la livraison",
-      "h2_fr": "Chez Balzeo, la boutique se gère sans technicien",
+      "h2_fr": "Un avis client, sur une boutique en ligne",
       "h2_en": "Chez Balzeo, la boutique se gère sans technicien",
       "testimonials": [
         {
@@ -505,7 +505,7 @@
         {
           "q_fr": "L'application se branche-t-elle à notre CRM, à notre ERP, à notre facturation ?",
           "q_en": "L'application se branche-t-elle à notre CRM, à notre ERP, à notre facturation ?",
-          "a_fr": "Oui, quand le logiciel a une API, une porte prévue pour les autres programmes ; sinon, par un export programmé. Votre système d'information reste en place. Nous vérifions avant le devis ce que chaque outil laisse lire et écrire. Simon a déjà relié Pipedrive, HubSpot, Odoo, PayFit et Graneet.",
+          "a_fr": "Oui, quand le logiciel a une API, une porte prévue pour les autres programmes ; sinon, par un export programmé. Votre système d'information reste en place. Nous vérifions avant le devis ce que chaque outil laisse lire et écrire. Simon a déjà relié HubSpot (chez Amploi), Pipedrive, Odoo, PayFit et Graneet.",
           "a_en": "Oui, quand le logiciel a une API, une porte prévue pour les autres programmes ; sinon, par un export programmé. Votre système d'information reste en place. Nous vérifions avant le devis ce que chaque outil laisse lire et écrire. Simon a déjà relié Pipedrive, HubSpot, Odoo, PayFit et Graneet."
         },
         {

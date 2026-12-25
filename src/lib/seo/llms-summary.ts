@@ -21,6 +21,7 @@ import {
   TRAINING_PRICE_NOTE,
   formatEur,
 } from '../../data/pricing';
+import { ORGANIZATION_DESCRIPTION } from './schema-builder';
 import { serviceDomains } from './service-catalog';
 
 // Nombre de domaines écrit en lettres : il suit le nombre de colonnes du menu Solutions.
@@ -29,8 +30,8 @@ const NUMBER_WORDS_FR = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six'
 // Espace insécable fine (formatEur) → espace simple : sortie texte brut pour les modèles.
 const eur = (value: number) => formatEur(value).replace(/[  ]/g, ' ');
 
-/** Résumé d'une phrase (citation en tête de llms.txt et de llms-full.txt). */
-export const LLMS_SUMMARY = `${SITE.name} est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les TPE et PME. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.`;
+/** Résumé en tête de llms.txt et de llms-full.txt : la phrase d'identité du JSON-LD, à la lettre près. */
+export const LLMS_SUMMARY = ORGANIZATION_DESCRIPTION;
 
 /** Paragraphes de contexte, dans l'ordre : offre, parcours et prix, formations, garde-fous, contact. */
 export function llmsDetails(): string[] {

@@ -36,7 +36,7 @@ export default {
       p: ["Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques, par une plateforme agréée. Une PME devra émettre les siennes sous cette forme à partir du 1er septembre 2027."],
       frise: [['1er septembre 2026', 'Toutes les entreprises reçoivent ; les grandes et les intermédiaires (ETI) émettent'], ['1er septembre 2027', 'PME et microentreprises émettent']],
       note: "Source : [fiche 1 de la DGFiP, l'administration fiscale](https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf), juin 2026. Une PME dont le groupe déclare la TVA pour toutes ses sociétés (« assujetti unique ») émet dès 2026 ([loi n° 2022-1157, article 26](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000053546715)).",
-      apres: ["Vos fournisseurs PME enverront donc encore des PDF. Ne les refusez pas pour cette raison, si l'achat est réel et la facture complète ([guide pratique de la DGFiP](https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf), décembre 2026).", "Pas encore raccordé ? J'ai écrit [que faire pour recevoir vos factures fournisseurs](/blog/facture-electronique-reception-pme)."],
+      apres: ["Vos fournisseurs PME enverront donc encore des PDF. Ne les refusez pas pour cette raison, si l'achat est réel et la facture complète ([guide pratique de la DGFiP](https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf), décembre 2026).", "Pas encore raccordé ? J'ai écrit [comment choisir votre plateforme agréée](/blog/facture-electronique-reception-pme)."],
       marge: [['Vous êtes en retard ?', "Aucune sanction pour les manquements de 2026. Dès 2027, l'administration regarde si vous avez engagé la démarche (DGFiP, décembre 2026)."]] },
 
     { id: 'etapes', fond: 'papier', 
@@ -85,7 +85,7 @@ export default {
         { t: 'Comptez les écarts champ par champ', d: 'Un IBAN faux et un libellé faux ne pèsent pas pareil.' },
         { t: 'Décidez', d: 'Par exemple, avoirs et scans relus à chaque fois, le reste selon le seuil.' }],
       apres: ["Votre tableau d'écarts tient sur une feuille : une ligne par facture, une colonne par champ, et dans chaque case juste, faux ou absent. Demandez le même à tout prestataire."],
-      marge: [["Votre éditeur change de modèle d'IA ?", 'Refaites le test : [Gemini Helium](/blog/gemini-helium-pme), chez Google, lit les PDF autrement.']] },
+      marge: [["Votre éditeur change de modèle d'IA ?", 'Refaites le test : [Gemini Helium](/ressources/guides/gemini#helium), chez Google, lit les PDF autrement.']] },
 
     { id: 'grille', fond: 'nuit', 
       h2: 'La grille qui peut vous répondre « pas un agent »',
@@ -115,7 +115,7 @@ export default {
         { h3: 'Un logiciel suffit si', l: ['les exceptions du test sont rares (une sur dix), ou toutes différentes ;', "l'imputation suit des règles simples ;", 'et il se branche à votre comptabilité.'] },
         { h3: 'Un agent se discute si', l: ['le temps perdu tient à une règle propre à votre métier ;', 'ou le logiciel ne lit pas vos commandes ;', 'ou vos pièces ne sont pas toutes des factures.'] },
         { h3: 'Aucun des deux si', l: ['vous recevez quelques dizaines de factures par mois ;', 'ou elles ont toutes la même forme.'] }],
-      apres: ["Vous hésitez entre les deux premiers ? Voyez [quand acheter et quand faire développer](/blog/application-metier-exemples-pme#choisir). Dans le dernier cas, saisir à la main ou passer par [une automatisation](/services/systemes-operationnels-ia) à règle fixe coûte moins cher. Des robots cliquent aussi à l'écran (RPA) : voyez [RPA ou agent IA : comment choisir](/ressources/guides/rpa-ou-agent-ia)."] },
+      apres: ["Vous hésitez entre les deux premiers ? Voyez [quand acheter et quand faire développer](/blog/application-metier-exemples-pme#choisir). Dans le dernier cas, saisir à la main ou passer par [une automatisation](/services/systemes-operationnels-ia) à règle fixe coûte moins cher. Des robots cliquent aussi à l'écran (RPA) : voyez [RPA ou agent IA : comment choisir](/blog/agent-ia-vs-automatisation-classique-2026#rpa)."] },
 
     { id: 'prix', fond: 'papier', 
       h2: "Dès 0 € en logiciel, dès 2 000 € HT sur mesure : quel budget ?",
@@ -127,12 +127,12 @@ export default {
         ['Avoirs, scans, nouveaux fournisseurs', '30 factures à 10 min au lieu de 2', '4 h de plus'],
         ['Temps libéré', '15 h, moins 5 h, moins 4 h', '6 h, pas 10'],
       ] },
-      apres: ["Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. À une sur dix, vous gagnez 8 heures ; à une sur deux, plus rien.", "Calculez votre retour sur investissement dans le [calculateur de ROI de l'IA](/ressources/outils/calculateur-roi-ia). Si l'économie ne couvre pas l'outil, gardez la saisie. La méthode : [ROI d'une automatisation](/ressources/guides/roi-automatisation)."] },
+      apres: ["Tout tient aux exceptions, ces factures que l'outil lit mal et qu'une personne reprend. À une sur dix, vous gagnez 8 heures ; à une sur deux, plus rien.", "Calculez votre retour sur investissement dans le [calculateur de ROI de l'IA](/ressources/outils/calculateur-roi-ia). Si l'économie ne couvre pas l'outil, gardez la saisie. La méthode est sur la même page."] },
 
     { id: 'suites', fond: 'rue, nuit', 
       h2: "Ensuite : vous raccorder, me confier votre règle, ou faire le calcul",
       affiches: [
-        { href: '/blog/facture-electronique-reception-pme', slug: 'facture-electronique-reception-boite-unique', metier: 'bleu', arret: 'Automatisation', court: 'Recevoir ses factures', titre: 'Facture électronique PME : que faire pour recevoir ses factures fournisseurs ?', raison: "Vous n'avez pas encore de plateforme agréée.", minutes: 9 },
+        { href: '/blog/facture-electronique-reception-pme', slug: 'facture-electronique-reception-boite-unique', metier: 'bleu', arret: 'Automatisation', court: 'Plateforme agréée', titre: 'Facturation électronique : quelle plateforme agréée pour une PME ?', raison: "Vous n'avez pas encore de plateforme agréée.", minutes: 9 },
         { href: '/services/agent-traitement-documents', slug: 'agent-traitement-documents-convoyeur', metier: 'agents', arret: 'Agents IA', court: 'Traitement de documents', titre: 'Automatisation des factures par un agent IA de traitement de documents', raison: 'Votre test bute sur une règle propre à votre métier.' },
         { href: '/ressources/outils/calculateur-roi-ia', slug: 'calculateur-roi-pompe', metier: 'bleu', arret: 'Calculateur', court: 'Calculer le gain', titre: 'Calcul du ROI IA : temps récupérable et budget maximal', raison: 'Vous voulez votre propre chiffre avant de décider.' }] },
 
@@ -140,7 +140,7 @@ export default {
       h2: 'Automatisation des factures fournisseurs : six questions fréquentes',
       questions: [
         { q: 'À quoi faire attention en choisissant un outil ?', r: ['À trois réponses, à obtenir par écrit. Que fait-il quand un IBAN change ? Où partent les données de vos factures ? Comment reprenez-vous vos pièces en partant ? Pour les données, suivez ma [liste de contrôle RGPD pour agents IA](/ressources/guides/rgpd-agents-ia-checklist).'] },
-        { q: 'Existe-t-il une plateforme agréée gratuite ?', r: ["Oui. Dext a un compte gratuit qui reçoit les factures électroniques, sans lire vos PDF ([aide de Dext](https://help.dext.com/fr/articles/340843-qu-est-ce-que-dext-facturation), octobre 2026). Qonto affiche son outil de facturation à 0 € par mois ; demandez si la lecture des PDF est comprise."] },
+        { q: 'Existe-t-il une plateforme agréée gratuite ?', r: ["Oui, plusieurs. Dext a un compte gratuit qui reçoit les factures électroniques, sans lire vos PDF ([aide de Dext](https://help.dext.com/fr/articles/340843-qu-est-ce-que-dext-facturation), octobre 2026). Qonto affiche son outil de facturation à 0 € par mois ; demandez si la lecture des PDF est comprise. J'en compare cinq, [avec ce qui s'y paie ensuite](/blog/facture-electronique-reception-pme#gratuite)."] },
         { q: "J'ai reçu deux fois la même facture : laquelle payer ?", r: ["Une seule. Comparez numéro, fournisseur, montants et coordonnées bancaires, puis marquez l'autre comme doublon : c'est le conseil de la DGFiP (décembre 2026). Si seul l'IBAN diffère, suspendez le paiement et appelez."] },
         { q: "L'outil remplace-t-il mon expert-comptable ?", r: ["Non. Il prépare la saisie, il ne la certifie pas. Parlez-en à votre cabinet avant de choisir, c'est lui qui reprendra les écritures. De son côté, voici [ce qu'un cabinet délègue à l'IA et ce qu'il signe](/secteurs/comptabilite)."] },
         { q: "Quelle solution pour les factures fournisseurs d'une ETI de 500 personnes ?", r: ["Je travaille avec des TPE et des PME. Dans une ETI de 500 personnes, gardez les cinq étapes, avec un approbateur par service et un rapprochement fait dans l'ERP, qui réunit achats, stocks et comptabilité."] },

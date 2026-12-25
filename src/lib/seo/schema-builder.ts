@@ -9,7 +9,8 @@
 
 import { SITE } from '../../site.config';
 import founderData from '../../content/authors/simon-beros.json';
-import { ENGAGEMENT_OFFERS, SCOPING_SPRINT_EUR, TRAINING_PRICE_NOTE, engagementOffer, type EngagementPricing } from '../../data/pricing';
+import { ENGAGEMENT_OFFERS, TRAINING_PRICE_NOTE, type EngagementPricing } from '../../data/pricing';
+import type { PageOffer } from '../../data/page-services';
 
 const SITE_URL = SITE.url;
 
@@ -26,16 +27,9 @@ interface BuildServiceInput {
   audience?: string;
   /** URL absolue de la page service. */
   url?: string;
+  /** Offres déjà construites (`buildPageOffers`, `buildOffer`) : seulement des prix que la page affiche. */
   offers?: JsonLdObject | JsonLdObject[];
-  /**
-   * Fourchette de prix lisible (ex. "2000-10000€"). schema.org rattache `priceRange`
-   * à LocalBusiness, pas à Service ; on l'expose en texte (toléré par les moteurs)
-   * ET, si min/max sont déduits, via un Offer.priceSpecification valide sur Service.
-   */
-  priceRange?: string;
-  priceMin?: number;
-  priceMax?: number;
-  /** Page hub : catalogue des services enfants (pages réelles). */
+  /** Page hub : catalogue des services enfants que la page montre (src/lib/papier-montre.ts → servicesMontres). */
   catalog?: { name: string; services: Array<{ name: string; url: string }> };
 }
 
@@ -123,9 +117,18 @@ export const SCHEMA_IDS = {
   founder: `${SITE_URL}/equipe/simon-beros#person`,
 } as const;
 
-/** Description courte de l'entreprise (positionnement du brief, pas une identité « Claude »). */
-export const ORGANIZATION_DESCRIPTION =
-  "Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les TPE et PME. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.";
+/**
+ * La phrase d'identité lue par les moteurs : Organization, WebSite, ProfessionalService et tête de /llms.txt. Elle ne s'écrit
+ * qu'ici, et dit « agence IA », le mot que tapent les clients.
+ */
+export const ORGANIZATION_DESCRIPTION = `${SITE.name} est une agence IA française, basée à ${SITE.city}, qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les TPE et PME. Elle est spécialisée dans l’écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d’Akigora). Fondée par ${founderData.title_fr}, elle intervient dans toute la France.`;
+
+/** Slug d'une ville, tel qu'il est servi sous /implantations. */
+export const citySlug = (city: string): string =>
+  city.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-');
+
+/** Slug de la page implantation de l'adresse d'activité (ville de SITE.city). */
+export const HQ_CITY_SLUG = citySlug(SITE.city);
 
 /** Zone desservie : missions à distance ou sur site dans ces villes, et partout en France. */
 export const AREA_SERVED: JsonLdObject[] = [
@@ -185,6 +188,19 @@ function postalAddress(): JsonLdObject {
     addressCountry: SITE.country,
   };
 }
+
+/**
+ * Position de cette adresse, au numéro : Base Adresse Nationale, lue le 25 décembre 2026 (score 0,99). Un déménagement
+ * change les deux : scripts/tests/check-jsonld.test.mjs garde la réponse de la BAN et refuse un écart d'un millième.
+ * https://api-adresse.data.gouv.fr/search/?q=221+avenue+de+la+République+33200+Bordeaux
+ */
+const HQ_GEO: JsonLdObject = { '@type': 'GeoCoordinates', latitude: 44.839371, longitude: -0.611148 };
+
+/** Zone de l'établissement : sa métropole d'abord, le reste du pays à distance. Les villes ont chacune leur page et leur `Service`. */
+const HQ_AREA_SERVED: JsonLdObject[] = [
+  { '@type': 'AdministrativeArea', name: 'Bordeaux Métropole' },
+  { '@type': 'Country', name: 'France' },
+];
 
 function buildOrganization(): JsonLdObject {
   return {
@@ -248,8 +264,8 @@ function buildWebSite(lang: Lang = 'fr'): JsonLdObject {
 }
 
 /**
- * ProfessionalService : l'entité « prestataire local ». Adresse = adresse d'activité,
- * `areaServed` = villes réellement desservies. Émis sur l'accueil et les pages implantation.
+ * ProfessionalService : l'établissement, à son adresse d'activité. Sa page est celle de sa ville, et non l'accueil.
+ * Émis sur l'accueil, le contact et cette page (page-schema.ts).
  */
 function buildLocalBusiness(): JsonLdObject {
   return {
@@ -259,17 +275,40 @@ function buildLocalBusiness(): JsonLdObject {
     name: SITE.name,
     alternateName: SITE.legalName,
     description: ORGANIZATION_DESCRIPTION,
-    url: `${SITE_URL}/`,
+    url: `${SITE_URL}/implantations/${HQ_CITY_SLUG}`,
     image: LOGO_URL,
     logo: LOGO_URL,
     telephone: SITE.telE164,
     email: SITE.email,
     address: postalAddress(),
-    areaServed: AREA_SERVED,
+    geo: HQ_GEO,
+    areaServed: HQ_AREA_SERVED,
     parentOrganization: { '@id': SCHEMA_IDS.organization },
     sameAs: [...SITE.sameAs],
   };
 }
+
+/**
+ * JSON-LD `WebPage` d'une page de service, de métier, de formation, de ville ou de cas d'usage : la page elle-même, à côté de
+ * ce dont elle parle. `dateModified` : la date que la page affiche, jamais une autre (gate check-jsonld). `about` : le nœud
+ * principal de la page, référencé par son `@id`.
+ */
+function buildWebPage(input: { url: string; name: string; dateModified?: string; about?: JsonLdObject }): JsonLdObject {
+  return withContext({
+    '@type': 'WebPage',
+    '@id': webPageId(input.url),
+    url: input.url,
+    name: input.name,
+    inLanguage: 'fr-FR',
+    ...(input.dateModified ? { dateModified: input.dateModified } : {}),
+    author: { '@id': FOUNDER.id },
+    isPartOf: { '@id': SCHEMA_IDS.website },
+    ...(input.about?.['@id'] ? { about: { '@id': input.about['@id'] } } : {}),
+  });
+}
+
+/** `@id` de la page elle-même : un article la désigne par lui (`mainEntityOfPage`) au lieu d'en déclarer une seconde. */
+export const webPageId = (url: string): string => `${url}#webpage`;
 
 export interface BuildPersonInput {
   /** Slug de la fiche auteur (`/equipe/<slug>`). */
@@ -363,10 +402,13 @@ function withContext(schema: JsonLdObject): JsonLdObject {
 
 // ─── Prix (source unique des nœuds Offer) ────────────────────────────────────
 // Tous les prix du site sont hors taxes : `valueAddedTaxIncluded: false` partout.
-// Aucun montant n'est écrit ici : ils viennent de src/data/pricing.ts ou du contenu de la
-// page (champ `seo.priceMin` du service, affiché par sa section de prix).
+// Aucun montant n'est écrit ici : ils viennent de src/data/pricing.ts, directement (/tarifs, formations)
+// ou par la ligne de la page dans src/data/page-services.ts.
 
-/** Spécification de prix d'une offre, selon sa nature (ferme, « dès », mensuel, horaire). */
+/**
+ * Spécification de prix d'une offre, selon sa nature. Un prix fixe se dit deux fois (`price` et sa spécification) ; un prix par
+ * mois ou à l'heure ne se dit qu'avec son unité, sinon 649 € par mois se lirait 649 €.
+ */
 function priceFields(pricing: EngagementPricing): JsonLdObject {
   const base = { priceCurrency: 'EUR', valueAddedTaxIncluded: false };
   switch (pricing.kind) {
@@ -383,13 +425,11 @@ function priceFields(pricing: EngagementPricing): JsonLdObject {
       };
     case 'monthly':
       return {
-        price: pricing.price,
         priceCurrency: 'EUR',
         priceSpecification: { '@type': 'UnitPriceSpecification', price: pricing.price, unitCode: 'MON', ...base },
       };
     case 'hourly':
       return {
-        price: pricing.price,
         priceCurrency: 'EUR',
         priceSpecification: { '@type': 'UnitPriceSpecification', price: pricing.price, unitCode: 'HUR', ...base },
       };
@@ -397,44 +437,16 @@ function priceFields(pricing: EngagementPricing): JsonLdObject {
 }
 
 /**
- * Offre d'une page service à partir de ses prix affichés (`seo.priceMin` / `seo.priceMax`,
- * `seo.priceRange` pour l'unité). « Dès X € » → `minPrice` seul : jamais de plafond inventé.
- * Un prix mensuel (« €/mois », « € HT par mois ») sort en `UnitPriceSpecification` (unitCode MON).
- * Exception : le prix du sprint de cadrage ne paie que le cadrage. L'offre porte alors son nom et
- * son prix fixe ; la réalisation est sur devis, donc sans prix balisé.
+ * Offres d'une page qui vend (src/data/page-services.ts) : prix de départ, prix fixe ou prix mensuel, comme la page l'affiche.
+ * Une offre sans nom porte celui de la prestation. Jamais de plafond déduit : « dès 2 000 € » donne `minPrice` seul.
  */
-function buildServiceOffer(input: {
-  name: string;
-  url?: string;
-  priceMin?: number;
-  priceMax?: number;
-  priceRange?: string;
-}): JsonLdObject | undefined {
-  if (input.priceMin == null && input.priceMax == null) return undefined;
-  const monthly = /(?:\/|par)\s*mois/i.test(input.priceRange ?? '');
-  if (input.priceMin === SCOPING_SPRINT_EUR && input.priceMax == null && !monthly) {
-    const sprint = engagementOffer('sprint-cadrage');
-    return {
-      '@type': 'Offer',
-      name: sprint.name,
-      ...(input.url ? { url: input.url } : {}),
-      ...priceFields(sprint.pricing),
-    };
-  }
-  return {
+function buildPageOffers(offers: readonly PageOffer[], page: { name: string; url?: string }): JsonLdObject[] {
+  return offers.map(({ name, pricing }) => ({
     '@type': 'Offer',
-    name: input.name,
-    ...(input.url ? { url: input.url } : {}),
-    priceCurrency: 'EUR',
-    priceSpecification: {
-      '@type': monthly ? 'UnitPriceSpecification' : 'PriceSpecification',
-      priceCurrency: 'EUR',
-      ...(input.priceMin != null ? { minPrice: input.priceMin } : {}),
-      ...(input.priceMax != null ? { maxPrice: input.priceMax } : {}),
-      ...(monthly ? { unitCode: 'MON' } : {}),
-      valueAddedTaxIncluded: false,
-    },
-  };
+    name: name ?? page.name,
+    ...(page.url ? { url: page.url } : {}),
+    ...priceFields(pricing),
+  }));
 }
 
 export interface CatalogService {
@@ -481,7 +493,7 @@ function buildServicesHubCatalog(
 
 /**
  * Catalogue des offres de /tarifs, ligne pour ligne, depuis src/data/pricing.ts
- * (ENGAGEMENT_OFFERS). Chaque montant balisé est affiché sur la page (gate check-jsonld).
+ * (ENGAGEMENT_OFFERS). Chaque nom et chaque montant se lisent sur la page (gate check-jsonld).
  */
 function buildPricingCatalog(name: string, url: string): JsonLdObject {
   return withContext({
@@ -514,21 +526,12 @@ function buildService(
       ? { name: inputOrName, description: description ?? '', provider, areaServed }
       : inputOrName;
 
-  // `priceRange` n'est PAS une propriété de Service dans schema.org (elle appartient à
-  // LocalBusiness) : elle n'est pas émise, elle sert seulement à lire l'unité (« /mois »).
-  // Le prix passe par `offers`, et seulement si la page fournit un prix (donc l'affiche).
-  const offers =
-    input.offers ??
-    buildServiceOffer({
-      name: input.name,
-      url: input.url,
-      priceMin: input.priceMin,
-      priceMax: input.priceMax,
-      priceRange: input.priceRange,
-    });
+  // Une offre seule s'écrit sans liste ; une page peut en avoir plusieurs (un abonnement et un projet).
+  const offers = [input.offers ?? []].flat();
 
   return withContext({
     '@type': 'Service',
+    ...(input.url ? { '@id': `${input.url}#service` } : {}),
     name: input.name,
     description: input.description,
     provider: input.provider ?? ORGANIZATION_REF,
@@ -536,7 +539,7 @@ function buildService(
     serviceType: input.serviceType || input.name,
     ...(input.audience ? { audience: { '@type': 'Audience', audienceType: input.audience } } : {}),
     ...(input.url ? { url: input.url } : {}),
-    ...(offers ? { offers } : {}),
+    ...(offers.length > 0 ? { offers: offers.length === 1 ? offers[0] : offers } : {}),
     ...(input.catalog && input.catalog.services.length > 0
       ? { hasOfferCatalog: buildServiceCatalog(input.catalog.name, input.catalog.services) }
       : {}),
@@ -544,22 +547,17 @@ function buildService(
 }
 
 /**
- * Présence dans une ville SANS bureau (Lyon, Paris…) : `Service` fourni par l'Organization,
- * `areaServed` = la ville, AUCUNE adresse postale (un `ProfessionalService` sans adresse est
- * signalé par Semrush). L'adresse n'existe que sur l'entité du siège (buildLocalBusiness).
+ * Présence dans une ville SANS bureau (Lyon, Paris…) : un service rendu à distance par l'Organization, `areaServed` = la
+ * ville, AUCUNE adresse postale (un `ProfessionalService` sans adresse est signalé par Semrush). L'adresse n'existe que
+ * sur l'entité du siège (buildLocalBusiness).
  */
-function buildCityService(input: { city: string; url: string; description?: string }): JsonLdObject {
-  return withContext({
-    '@type': 'Service',
-    '@id': `${input.url}#service-local`,
-    name: `Waimia à ${input.city}`,
+function buildCityService(input: { city: string; url: string; description: string }): JsonLdObject {
+  return buildService({
+    name: `Automatisation et agents IA pour PME à ${input.city}, à distance`,
+    description: input.description,
     url: input.url,
-    description:
-      input.description ??
-      `Automatisation, agents IA et systèmes sur mesure pour les PME de ${input.city}, conçus et déployés à distance par Waimia.`,
-    serviceType: 'Automatisation et agents IA pour PME',
-    areaServed: { '@type': 'City', name: input.city },
-    provider: ORGANIZATION_REF,
+    serviceType: 'Automatisation, agents IA et formation pour PME, à distance',
+    areaServed: [{ '@type': 'City', name: input.city }],
   });
 }
 
@@ -1300,12 +1298,13 @@ export {
   buildPersonFromAuthor,
   buildProfilePage,
   buildProductSchema,
-  buildServiceOffer,
+  buildPageOffers,
   buildServiceCatalog,
   buildServicesHubCatalog,
   buildPricingCatalog,
   buildCityService,
   buildContactPage,
+  buildWebPage,
   buildFAQPage,
   buildService,
 };

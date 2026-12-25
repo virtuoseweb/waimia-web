@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Intégrateur CRM pour PME · Waimia",
-  "seoTitle_fr": "Intégrateur CRM pour PME : HubSpot, Pipedrive, Odoo",
+  "seoTitle_fr": "Intégrateur CRM PME : HubSpot, Pipedrive, Odoo, dès {{prix.pilote}} €",
   "title_en": "CRM automation and custom CRM for SMEs · Waimia",
   "description_fr": "Intégrateur CRM pour PME : données nettoyées, demandes du site inscrites seules, notées et affectées, équipe formée. Dès {{prix.pilote}} € HT, audit gratuit.",
   "description_en": "CRM automation: records with no retyping, leads scored and assigned to the right rep, follow-ups triggered. HubSpot, Pipedrive, Odoo. Free audit.",
@@ -25,7 +25,7 @@
   "faq_fr": [
     {
       "q": "En combien de temps un CRM est-il en place ?",
-      "a": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
+      "a": "Comptez une dizaine de jours ouvrés si vous remettez en ordre vous-même un CRM déjà en place, avec les huit étapes données plus haut. Quand nous le faisons, le délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
     },
     {
       "q": "Agence CRM, consultant CRM ou intégrateur : quelle différence ?",
@@ -41,7 +41,7 @@
     },
     {
       "q": "Marketing automation : c'est quoi, et quand une PME en a-t-elle besoin ?",
-      "a": "Le marketing automation envoie un message selon ce que fait un contact : il télécharge un document, il reçoit la suite trois jours après. Cela devient utile quand vos fiches sont à jour, que vos contacts savent pourquoi vous leur écrivez, et que vous avez de quoi leur dire. Avant cela, faites partir vos devis plus vite : notre guide du devis automatisé explique comment."
+      "a": "Le marketing automation envoie un message après un geste précis d'un contact : une demande, un rendez-vous, un devis reçu. Attendez que vos fiches soient à jour ; en dessous de cinq devis par mois, un rappel dans l'agenda suffit. Le détail est sur la page agence IA marketing et marketing automation. Avant cela, faites partir vos devis plus vite : notre guide du devis automatisé explique comment."
     },
     {
       "q": "Combien de temps peut-on garder un prospect dans son CRM ?",
@@ -84,9 +84,9 @@
       "background": "paper",
       "kicker_fr": "§ Intégrateur CRM",
       "kicker_en": "§ CRM automation",
-      "h1_fr": "Intégrateur CRM pour PME : un CRM que l'équipe remplit vraiment",
+      "h1_fr": "Intégrateur CRM pour PME : moins de champs, moins de ressaisie",
       "h1_en": "CRM automation and <i class=\"acc\">AI CRM</i> for SMBs",
-      "lede_fr": "Votre CRM, le logiciel qui garde vos clients et vos échanges, est payé depuis deux ans. La vraie liste, elle, vit dans un tableur, sur le poste de quelqu'un. Nous nettoyons vos fiches, nous relions votre site et votre messagerie, puis nous formons l'équipe.",
+      "lede_fr": "Votre CRM, le logiciel qui garde vos clients et vos échanges, est payé depuis deux ans. La vraie liste, elle, vit dans un tableur, sur le poste de quelqu'un. Nous nettoyons un premier lot de fiches, nous branchons une entrée, puis nous formons un référent chez vous.",
       "lede_en": "CRM automation hands to the CRM what your salespeople do by hand: create the record, score and assign the lead. Waimia, a CRM integrator, configures HubSpot, Pipedrive or Odoo for SMBs whose requests get lost.",
       "badges": [
         {
@@ -94,7 +94,7 @@
           "label_en": "Records with no retyping"
         },
         {
-          "label_fr": "Vos fiches nettoyées d'abord",
+          "label_fr": "Un premier lot de fiches nettoyé",
           "label_en": "Lead scoring"
         },
         {
@@ -144,7 +144,7 @@
         },
         {
           "value": "{{prix.web.extra.outil}} € HT",
-          "label_fr": "Relier un site que nous construisons, prix fixe",
+          "label_fr": "Relier un site fait ou suivi par nous, prix fixe",
           "label_en": "we work on the tool in place",
           "emphasis": false
         },
@@ -161,7 +161,7 @@
       "background": "paper-2",
       "question_fr": "Que fait un intégrateur CRM, et combien coûte une mise en place ?",
       "question_en": "Que fait un intégrateur CRM, et combien coûte une mise en place ?",
-      "answer_fr": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Un premier branchement coûte dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise.",
+      "answer_fr": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Comptez {{prix.pilote}} € HT au minimum pour un premier branchement, sur devis, formation de votre référent comprise.",
       "answer_en": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Un premier branchement coûte dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise."
     },
     {
@@ -220,7 +220,7 @@
       "kicker_en": "§ Dans cet ordre",
       "h2_fr": "Configurer votre CRM : huit étapes, dans cet ordre",
       "h2_en": "Configurer votre CRM : huit étapes, dans cet ordre",
-      "intro_fr": "L'ordre compte plus que l'outil. Si vous le faites vous-même, comptez une dizaine de jours ouvrés sur un CRM déjà en place. Avec nous, le prix et le délai sont écrits dans votre devis.",
+      "intro_fr": "L'ordre compte plus que l'outil. Comptez une dizaine de jours ouvrés si vous le faites vous-même, sur un CRM déjà en place. Avec nous, le prix est ferme ; le délai, indicatif, est écrit au devis.",
       "intro_en": "L'ordre compte plus que l'outil. Si vous le faites vous-même, comptez une dizaine de jours ouvrés sur un CRM déjà en place. Avec nous, le prix et le délai sont écrits dans votre devis.",
       "steps": [
         {
@@ -301,7 +301,7 @@
       "background": "paper",
       "kicker_fr": "§ Ce qui casse",
       "kicker_en": "§ Ce qui casse",
-      "h2_fr": "Ce qui casse en premier, et comment nous l'évitons",
+      "h2_fr": "Ce qui casse dans un CRM, par ordre de gravité, et comment nous l'évitons",
       "h2_en": "Ce qui casse en premier, et comment nous l'évitons",
       "items": [
         {
@@ -355,8 +355,8 @@
         {
           "name_fr": "Votre CRM remis en route",
           "name_en": "Votre CRM remis en route",
-          "price": "{{prix.pilote}} €",
-          "period_fr": "à partir de · HT, sur devis",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
           "period_en": "à partir de · HT, sur devis",
           "features_fr": [
             "Champs et étapes remis à plat, un extrait de vos fiches nettoyé",
@@ -373,7 +373,7 @@
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "href": "/contact?offer=crm-scoring-routing&intent=premier-branchement",
             "variant": "primary"
           },
           "featured": true
@@ -405,8 +405,8 @@
         {
           "name_fr": "Puis chaque mois",
           "name_en": "Puis chaque mois",
-          "price": "{{prix.maintenance.p1}} €",
-          "period_fr": "à partir de · HT",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
           "period_en": "à partir de · HT",
           "features_fr": [
             "Analyse, compte rendu et contrôle des coûts",
@@ -429,7 +429,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, payée à son éditeur, et l'abonnement à n8n ou à Make, les outils qui relient vos logiciels. L'usage du modèle d'IA est refacturé au coût réel, sans marge. Nous construisons aussi votre site ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
+      "footnote_fr": "L'audit gratuit, 45 minutes en visio, vous dit par écrit s'il faut régler votre CRM ou en changer. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage du modèle d'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le premier branchement, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n ni l'usage de l'IA. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
       "footnote_en": "Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, payée à son éditeur, et l'abonnement à n8n ou à Make, les outils qui relient vos logiciels. L'usage du modèle d'IA est refacturé au coût réel, sans marge. Nous construisons aussi votre site ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT."
     },
     {
@@ -468,7 +468,7 @@
       "items": [
         {
           "q_fr": "En combien de temps un CRM est-il en place ?",
-          "a_fr": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines.",
+          "a_fr": "Comptez une dizaine de jours ouvrés si vous remettez en ordre vous-même un CRM déjà en place, avec les huit étapes données plus haut. Quand nous le faisons, le délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines.",
           "q_en": "En combien de temps un CRM est-il en place ?",
           "a_en": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
         },
@@ -492,7 +492,7 @@
         },
         {
           "q_fr": "Marketing automation : c'est quoi, et quand une PME en a-t-elle besoin ?",
-          "a_fr": "Le marketing automation envoie un message selon ce que fait un contact : il télécharge un document, il reçoit la suite trois jours après. Cela devient utile quand vos fiches sont à jour, que vos contacts savent pourquoi vous leur écrivez, et que vous avez de quoi leur dire. Avant cela, faites partir vos devis plus vite : notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> explique comment.",
+          "a_fr": "Le marketing automation envoie un message après un geste précis d'un contact : une demande, un rendez-vous, un devis reçu. Attendez que vos fiches soient à jour ; en dessous de cinq devis par mois, un rappel dans l'agenda suffit. Le détail est sur la page <a href=\"/services/ia-marketing\">agence IA marketing et marketing automation</a>. Avant cela, faites partir vos devis plus vite : notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> explique comment.",
           "q_en": "Marketing automation : c'est quoi, et quand une PME en a-t-elle besoin ?",
           "a_en": "Le marketing automation envoie un message selon ce que fait un contact : il télécharge un document, il reçoit la suite trois jours après. Cela devient utile quand vos fiches sont à jour, que vos contacts savent pourquoi vous leur écrivez, et que vous avez de quoi leur dire. Avant cela, faites partir vos devis plus vite : notre guide du <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a> explique comment."
         },
@@ -534,13 +534,13 @@
           "href": "/services/erp-crm-sur-mesure"
         },
         {
-          "kicker_fr": "Comparatif",
-          "kicker_en": "Comparatif",
-          "title_fr": "Quel CRM choisir pour une PME ?",
-          "title_en": "Quel CRM choisir pour une PME ?",
-          "lead_fr": "Les prix, les limites, et un avis par façon de vendre.",
-          "lead_en": "Les prix, les limites, et un avis par façon de vendre.",
-          "href": "/ressources/comparatifs/meilleurs-crm-pme"
+          "kicker_fr": "Cas client",
+          "kicker_en": "Cas client",
+          "title_fr": "Amploi : site relié à HubSpot",
+          "title_en": "Amploi : site relié à HubSpot",
+          "lead_fr": "Chaque demande du site s'inscrit seule dans le fichier clients.",
+          "lead_en": "Chaque demande du site s'inscrit seule dans le fichier clients.",
+          "href": "/cas-clients/amploi"
         }
       ]
     },
