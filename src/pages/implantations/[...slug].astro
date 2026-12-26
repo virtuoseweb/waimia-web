@@ -1,11 +1,12 @@
 ---
-// Route · /implantations/<ville> · une page par ville, dans le nouveau design.
-// Le contenu reste dans src/content/implantations. @waimia/papier en tire la page.
+// Route · /implantations/<ville> · une page par ville, dans le nouveau design ; et /implantations/bordeaux/<prestation>, ce que
+// l'établissement vend sur place. Le contenu reste dans src/content/implantations. @waimia/papier en tire la page.
 export const prerender = true;
 
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Papier from '../../layouts/Papier.astro';
 import { pagePapier } from '../../lib/papier';
+import { serviceLocal } from '../../lib/papier-montre';
 import { AREA_SERVED, HQ_CITY_SLUG, buildCityService, buildLocalBusiness, buildWebPage, citySlug } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
 
@@ -17,14 +18,18 @@ export async function getStaticPaths() {
 type Props = { entry: CollectionEntry<'implantations'> };
 const { entry } = Astro.props as Props;
 const d = entry.data;
-const url = `${SITE.url}/implantations/${entry.id}`;
+const route = `/implantations/${entry.id}`;
+const url = `${SITE.url}${route}`;
 
-// Le siège porte son adresse. Ailleurs, aucun bureau : le service est rendu à distance, avec la ville pour zone.
-const ville = AREA_SERVED.find((a) => a['@type'] === 'City' && citySlug(String(a.name)) === entry.id);
-if (!ville) throw new Error(`/implantations/${entry.id} : ville absente d'AREA_SERVED (src/lib/seo/schema-builder.ts)`);
-const localLd = entry.id === HQ_CITY_SLUG ? buildLocalBusiness() : buildCityService({ city: String(ville.name), url, description: d.description_fr });
+const [slugVille, prestation] = entry.id.split('/');
+const ville = AREA_SERVED.find((a) => a['@type'] === 'City' && citySlug(String(a.name)) === slugVille);
+if (!ville) throw new Error(`${route} : ville absente d'AREA_SERVED (src/lib/seo/schema-builder.ts)`);
 
 const { contenu, page, jsonLd } = await pagePapier('implantations', entry.id);
+// Le siège porte son adresse, et ce qu'il vend sur place a ses prix. Ailleurs, aucun bureau : le service est rendu à distance, avec la ville pour zone.
+const localLd = prestation
+  ? serviceLocal(route, d, page)
+  : slugVille === HQ_CITY_SLUG ? buildLocalBusiness() : buildCityService({ city: String(ville.name), url, description: d.description_fr });
 const pageLd = buildWebPage({ url, name: d.title_fr, dateModified: contenu.page.maj, about: localLd });
 ---
 <Papier

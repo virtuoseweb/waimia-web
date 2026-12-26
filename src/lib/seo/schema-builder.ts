@@ -197,7 +197,7 @@ function postalAddress(): JsonLdObject {
 const HQ_GEO: JsonLdObject = { '@type': 'GeoCoordinates', latitude: 44.839371, longitude: -0.611148 };
 
 /** Zone de l'établissement : sa métropole d'abord, le reste du pays à distance. Les villes ont chacune leur page et leur `Service`. */
-const HQ_AREA_SERVED: JsonLdObject[] = [
+export const HQ_AREA_SERVED: JsonLdObject[] = [
   { '@type': 'AdministrativeArea', name: 'Bordeaux Métropole' },
   { '@type': 'Country', name: 'France' },
 ];

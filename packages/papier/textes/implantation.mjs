@@ -1,4 +1,6 @@
 import PREMIERES from '../donnees/premieres-taches.mjs';
+import { duSite, euros } from '../donnees/code.mjs';
+const { WEB_PRICING_EUR: { site, extra, maintenance, pack, seo }, HOSTING_INCLUDED_EUR: hebergement } = await duSite();
 
 const PRIX = {
   lignes: [
@@ -17,7 +19,7 @@ const PROJETS = {
   balzeo: { titre: 'Balzeo, gourdes vendues en ligne', p: "L'équipe tient sa boutique sans technicien. Sur téléphone, elle s'ouvre en 2,4 s au lieu de 5,2 (Google PageSpeed, 10 avril 2026).", lien: '[Balzeo](/cas-clients/balzeo)' },
   amploi: { titre: 'Amploi, visites médicales des salariés', p: "Les demandes du site arrivent seules dans le fichier clients, et un agent IA rédige les contenus. Vitesse du site : 100 sur 100 (Google PageSpeed, 5 octobre 2026).", lien: '[Amploi](/cas-clients/amploi)' },
   airess: { titre: 'Sprinkable et Airess, protection incendie', p: "Trois réseaux d'eau contre l'incendie, expliqués sur deux sites à qui n'y connaît rien. Livrés ; rien n'a été mesuré.", lien: '[Sprinkable et Airess](/cas-clients/sprinkable-airess)' },
-  izakaya: { titre: 'Izakaya, restaurant à Marrakech', p: "Un site en français, en anglais et en arabe, avec une carte que Google sait lire. Encore en version de présentation : mission en cours.", lien: '[Izakaya Marrakech](/cas-clients/izakaya-marrakech)' } };
+  izakaya: { titre: 'Izakaya, restaurant à Marrakech', p: "Un site livré en français, en anglais et en arabe, avec une carte que Google sait lire. Vitesse sur téléphone : 99 sur 100 (Lighthouse, 10 décembre 2026).", lien: '[Izakaya Marrakech](/cas-clients/izakaya-marrakech)' } };
 const METIERS = { titre: 'Dans votre métier, nous commençons par', liste: [
   { t: 'Bâtiment', tache: 'La relance des devis', p: 'Elle ne demande aucune décision de prix.', lien: '[IA pour artisans du bâtiment](/secteurs/batiment)' },
   { t: 'Comptabilité', tache: 'La relance des pièces manquantes', p: "Aucune écriture n'en dépend.", lien: '[IA pour cabinets comptables](/secteurs/comptabilite)' },
@@ -38,6 +40,59 @@ const CHEZ = {
 };
 const metiersDe = (ville) => (CHEZ[ville] ? { titre: METIERS.titre, liste: CHEZ[ville].map(([m, t, p]) => ({ objet: m, t, tache: PREMIERES[m].replace(/\.$/, ''), p, lien: `[${PAGE_METIER[m]}](/secteurs/${m})` })) } : METIERS);
 
+// Ce que l'établissement de Bordeaux vend sur place, une page par prestation (/implantations/bordeaux/agence-web) : ses prix, ses preuves et ses métiers
+// prennent la place de ceux des villes. Le texte de la page, lui, est dans src/content/implantations/bordeaux/.
+const PRESTATIONS = {
+  'bordeaux/agence-web': {
+    signets: [['aides', 'Aides']],
+    prix: {
+      h2: 'Création de site internet à Bordeaux : trois prix fixes', vedette: 'Site vitrine',
+      lignes: [
+        ['Déplacement', 'Compris', "À Bordeaux et dans la métropole. Pour Libourne, Arcachon ou le Médoc, une journée s'ajoute."],
+        ['Site vitrine', `${euros(site.vitrine)} HT`, "Cinq pages, une maquette à valider, deux tours de retouches, un formulaire et la mesure d'audience."],
+        ['Boutique en ligne', `${euros(site.boutique)} HT`, "Sur Shopify, jusqu'à 200 produits, paiement et livraison réglés, un de vos outils relié."],
+        ['Site complet', `${euros(site.complet)} HT`, 'Une vingtaine de pages en deux langues, cinq illustrations, dix pages écrites pour Google.'],
+        ['Entretien, facultatif', `Dès ${euros(maintenance.essentielle)} HT par mois`, `Mises à jour, sauvegardes et ${euros(hebergement.vercel + hebergement.base)} d'hébergement compris. Vous arrêtez quand vous voulez.`]],
+      note: "La moitié à la commande, l'autre moitié à la livraison. Les textes et les photos viennent de vous. [Additionnez votre site et ses options](/tarifs/marketing-digital#additionnez)" },
+    projets: {
+      h2: 'Trois sites à ouvrir, dont un dans notre quartier',
+      texte: "Ouvrez-les sur votre téléphone, puis demandez à Simon de vous mettre en relation avec l'un des trois : il lui demande d'abord son accord.",
+      raison: "Un savoir-faire manque ? Simon appelle un partenaire, et vous gardez le même interlocuteur.",
+      cartes: [
+        { titre: "Createca, centre d'art-thérapie à Bordeaux", p: "Livré en octobre 2026 et noté 100 sur 100 en accessibilité sur les pages mesurées (Lighthouse). Son histoire est racontée plus bas.", lien: '[Createca](/cas-clients/createca)' },
+        { titre: 'Balzeo, boutique de gourdes', p: "Passée sous WooCommerce en huit semaines. Sur téléphone, la boutique s'ouvre en 2,4 s au lieu de 5,2 (Google PageSpeed, 10 avril 2026).", lien: '[Balzeo](/cas-clients/balzeo)' },
+        { titre: 'Amploi, visites médicales des salariés', p: "Six semaines pour le site, ses formulaires et leur lien avec le fichier clients.", lien: '[Amploi](/cas-clients/amploi)' }] },
+    metiers: { titre: 'Votre métier décide de la première page', liste: [
+      { objet: 'batiment', t: 'Artisan', tache: 'Montrer le dernier chantier, pas une photo de catalogue', p: 'On regarde le travail, puis on appelle.', lien: "[Site internet d'artisan](/services/site-internet-artisan)" },
+      { objet: 'juridique', t: 'Avocat', tache: "Partir des règles de l'Ordre, avant la mise en page", p: 'Aucune comparaison avec un confrère, par exemple.', lien: "[Site internet d'avocat](/services/site-internet-avocat)" },
+      { objet: 'comptabilite', t: 'Expert-comptable', tache: 'Dire à qui vous parlez : artisans, médecins ou commerces', p: 'Un créateur cherche le cabinet de son métier.', lien: "[Site internet d'expert-comptable](/services/site-internet-expert-comptable)" }] } },
+  'bordeaux/consultant-seo': {
+    signets: [['trois-mois-ce-qui-est', 'Trois mois'], ['fiche-google', 'Fiche Google']],
+    prix: {
+      h2: `${euros(seo.leger)} ou ${euros(pack.visibilite)} HT par mois : ce que chaque prix achète`, vedette: 'SEO et GEO Léger',
+      texte: ["Nous avons ouvert neuf pages de consultants et d'agences SEO de Bordeaux, en décembre 2026. Sept donnent un prix par mois, de 200 à 3 000 €. Une seule dit combien d'heures il achète. Aucune ne dit combien de pages. Posez la question à chacun ; voici notre réponse.",
+        `Chaque mois, le Léger ajoute ${seo.articles} articles et les chiffres ; le pack en ajoute ${seo.articlesVisibilite}, reprend trois pages et entretient le site.`],
+      lignes: [
+        ['Déplacement', 'Compris', "Le premier rendez-vous de travail se tient chez vous, à Bordeaux ou dans la métropole."],
+        ['SEO et GEO Léger', `${euros(seo.leger)} HT par mois`, `${seo.articles} articles par mois, pensés pour Google (SEO) et pour les réponses des IA (GEO). Avec les chiffres : ce que tapent vos clients, vos positions, vos concurrents, vos liens, vos citations.`],
+        ['Pack Visibilité', `${euros(pack.visibilite)} HT par mois`, `${seo.articlesVisibilite} articles par mois, trois pages reprises, huit annuaires, trente recherches suivies, l'entretien du site et un point mensuel.`],
+        ['Avec un site neuf', `${euros(extra.seo)} HT`, "L'étude et jusqu'à dix pages écrites pour Google, payées une fois. Une option, sur un site que nous faisons ou suivons."],
+        ['Audit', 'Gratuit', 'En visio, sur les recherches de vos clients.']],
+      note: "Trois mois d'engagement, puis plus aucun. Une page déjà en ligne que nous complétons compte pour un article. Ce qui est publié reste sur votre site. [Les prix du référencement et de la publicité](/tarifs/marketing-digital)" },
+    projets: {
+      h2: 'Deux sites montés dans Google, et un tout neuf à Bordeaux',
+      texte: "Les deux premiers, dans le Gers et à Montpellier, ont été faits au projet. Ils ne disent rien de votre recherche à Bordeaux. SEO et GEO Léger est neuf : aucun client à montrer encore.",
+      raison: 'Celui qui choisit les recherches à viser écrit aussi les pages, et les met en ligne.',
+      cartes: [
+        { titre: 'Desangles Peinture, artisan dans le Gers', p: "En dix semaines, de la page 6 à la page 1 de Google sur de nombreuses recherches locales (relevé en 2026). Le nombre de demandes n'a pas été relevé.", lien: '[Desangles Peinture](/cas-clients/desangles-peinture)' },
+        { titre: "Les Carnets de Montpellier, média d'un historien", p: 'Trois mois après l’ouverture, plus de quarante articles et une place dans les dix premiers sur « histoire montpellier » (relevé en 2026).', lien: '[Les Carnets de Montpellier](/cas-clients/les-carnets-de-montpellier)' },
+        { titre: "Createca, centre d'art-thérapie à Bordeaux", p: "Ouvert en octobre 2026, noté 99 sur 100 en vitesse mobile (Lighthouse, page d'accueil). Ses visites ne sont pas mesurées.", lien: '[Createca](/cas-clients/createca)' }] },
+    metiers: { titre: 'Ce que tapent vos clients, selon ce que vous vendez', liste: [
+      { objet: 'batiment', t: 'Artisan', tache: 'Un métier et une commune', p: 'Une page par type de chantier, avec le vôtre en photo.', lien: '[SEO local](/services/seo-local)' },
+      { objet: 'e-commerce', t: 'Boutique', tache: 'Un produit et son usage', p: "La fiche répond à la question avant de proposer l'achat.", lien: '[Rédaction SEO](/services/redaction-seo-contenu)' },
+      { objet: 'conseil', t: 'Cabinet, conseil', tache: "Une question, des semaines avant d'appeler", p: 'Un article y répond, et votre nom est dessus.', lien: '[Référencement IA](/services/referencement-ia)' }] } },
+};
+
 export default {
   page: { modele: 'implantation', route: '/implantations/toulouse', requete: 'agence ia toulouse', title: 'Agence IA à Toulouse : n8n, agents IA et formation' },
 
@@ -54,7 +109,7 @@ export default {
 
     { id: 'reponse', fond: 'papier', 
       h2: 'Une agence IA pour Toulouse, installée à Bordeaux',
-      reponse: "Waimia est une agence IA pour TPE et PME, installée à Bordeaux. Pour une entreprise de Toulouse, Simon Beros, ingénieur en systèmes IA, relie les logiciels entre eux avec n8n ou Make, construit des agents d'intelligence artificielle et des applications, et forme les équipes. Le travail se fait à distance, sans bureau ni équipe sur place.",
+      reponse: "Waimia est une [agence IA pour TPE et PME](/), installée à Bordeaux. Pour une entreprise de Toulouse, Simon Beros, ingénieur en systèmes IA, relie les logiciels entre eux avec n8n ou Make, construit des agents d'intelligence artificielle et des applications, et forme les équipes. Le travail se fait à distance, sans bureau ni équipe sur place.",
       suite: "Une [automatisation n8n](/services/automatisation-n8n) s'installe à distance, même sur vos serveurs." },
 
     { id: 'distance', fond: 'clair', 
@@ -136,6 +191,8 @@ export default {
 export const COMMUN = {
   prix: { h2: 'Un premier système dès 2 000 € HT, la journée {v} en plus', h2Siege: 'Un premier système dès 2 000 € HT, déplacement compris', ...PRIX },
   venir: 'Une journée {v} est facturée en plus, au prix écrit sur le devis.',
+  venirSiege: 'À Bordeaux et dans la métropole, le déplacement est compris.',
+  prestations: PRESTATIONS,
   chezNous: ['Déplacement', 'Compris', "À Bordeaux, nous venons chez vous sans supplément. L'audit, lui, se passe en visio."],
   cadrage: ['Cadrage, si vous le voulez', '999 € HT', '10 heures pour décrire le système avant de le construire. Déduites du projet signé sous 30 jours.'],
   projets: {

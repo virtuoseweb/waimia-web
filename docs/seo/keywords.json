@@ -3103,7 +3103,7 @@
       "difficulty": 19,
       "target": "/services/webflow",
       "cluster": "web",
-      "priority": 2,
+      "priority": 3,
       "source": "Table S45 du pack SEO/GEO (02/12/2026) : volume et KD tirés des exports Ahrefs et Semrush du dossier (annexe M, M.10), pas de l'export Semrush d'octobre"
     },
     {
@@ -5567,7 +5567,7 @@
       "query": "agence seo bordeaux",
       "volume": 1882,
       "difficulty": 26,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo",
       "cluster": "villes",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -5576,16 +5576,16 @@
       "query": "agence web bordeaux",
       "volume": 900,
       "difficulty": 20,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web",
       "cluster": "villes",
-      "priority": 2,
+      "priority": 1,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
     },
     {
       "query": "agence ads bordeaux",
       "volume": 720,
       "difficulty": 14,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web",
       "cluster": "villes",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6845,7 +6845,7 @@
       "query": "agence référencement bordeaux",
       "volume": 720,
       "difficulty": 13,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo",
       "cluster": "villes",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6854,16 +6854,16 @@
       "query": "consultant seo bordeaux",
       "volume": 700,
       "difficulty": 17,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo",
       "cluster": "villes",
-      "priority": 2,
+      "priority": 1,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
     },
     {
       "query": "agence sea bordeaux",
       "volume": 590,
       "difficulty": 10,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web",
       "cluster": "villes",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6890,7 +6890,7 @@
       "query": "agence digital bordeaux",
       "volume": 390,
       "difficulty": 12,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web",
       "cluster": "villes",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
@@ -6899,10 +6899,73 @@
       "query": "expert seo bordeaux",
       "volume": 390,
       "difficulty": 22,
-      "target": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo",
       "cluster": "villes",
       "priority": 2,
       "source": "Ajoutée le 22/12/2026 ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "création site internet bordeaux",
+      "volume": 500,
+      "difficulty": 27,
+      "target": "/implantations/bordeaux/agence-web",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "création site internet gironde",
+      "volume": 210,
+      "difficulty": 9,
+      "target": "/implantations/bordeaux/agence-web",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "refonte site internet bordeaux",
+      "volume": 100,
+      "difficulty": null,
+      "target": "/implantations/bordeaux/agence-web",
+      "cluster": "villes",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "référencement naturel bordeaux",
+      "volume": 590,
+      "difficulty": 27,
+      "target": "/implantations/bordeaux/consultant-seo",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "référencement bordeaux",
+      "volume": 390,
+      "difficulty": 22,
+      "target": "/implantations/bordeaux/consultant-seo",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "freelance seo bordeaux",
+      "volume": 210,
+      "difficulty": 23,
+      "target": "/implantations/bordeaux/consultant-seo",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "audit seo bordeaux",
+      "volume": 90,
+      "difficulty": 14,
+      "target": "/implantations/bordeaux/consultant-seo",
+      "cluster": "villes",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
     },
     {
       "query": "création site internet plombier",
@@ -7495,7 +7558,7 @@
       "difficulty": 8,
       "target": "/services/webflow",
       "cluster": "web",
-      "priority": 2,
+      "priority": 3,
       "source": "Ajoutée le 25/12/2026 (plan de pages) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
     },
     {
@@ -7504,7 +7567,7 @@
       "difficulty": 21,
       "target": "/services/webflow",
       "cluster": "web",
-      "priority": 2,
+      "priority": 3,
       "source": "Ajoutée le 25/12/2026 (plan de pages) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
     },
     {
@@ -7533,6 +7596,257 @@
       "cluster": "secteurs",
       "priority": 2,
       "source": "Ajoutée le 25/12/2026, à l'ouverture de la page à Google ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "création site internet restaurant",
+      "volume": 250,
+      "difficulty": 19,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 1,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"
+    },
+    {
+      "query": "création site internet hotel",
+      "volume": 210,
+      "difficulty": 19,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence no code",
+      "volume": 1600,
+      "difficulty": 21,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence nocode",
+      "volume": 720,
+      "difficulty": 25,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "freelance no code",
+      "volume": 140,
+      "difficulty": 12,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence developpement no code",
+      "volume": 390,
+      "difficulty": 28,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence low code",
+      "volume": 210,
+      "difficulty": 19,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "outils nocode",
+      "volume": 320,
+      "difficulty": 31,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "création site internet pour restaurant",
+      "volume": 96,
+      "difficulty": null,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence web restauration",
+      "volume": 83,
+      "difficulty": null,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "creation site internet pizzeria",
+      "volume": 90,
+      "difficulty": null,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "comment créer un site internet de restaurant",
+      "volume": 60,
+      "difficulty": null,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "site statique ou dynamique",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 1,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "différence site statique et dynamique",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "site statique",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "ssg ssr",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "ssr vs csr",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "jamstack",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "ttfb",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/site-statique-ou-dynamique",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée avec sa page, le 25/12/2026 ; absente des exports Ahrefs et Semrush du 10/11 au 2/12/2026, proposée par les suggestions de Google ; jugée sur ses impressions GSC"
+    },
+    {
+      "query": "webflow ou wordpress",
+      "volume": 260,
+      "difficulty": 11,
+      "target": "/services/webflow",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "webflow prix",
+      "volume": 140,
+      "difficulty": 17,
+      "target": "/services/webflow",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "webflow mcp",
+      "volume": 110,
+      "difficulty": 36,
+      "target": "/services/webflow",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "refonte site internet webflow",
+      "volume": 100,
+      "difficulty": 7,
+      "target": "/services/webflow",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "headless cms",
+      "volume": 720,
+      "difficulty": 17,
+      "target": "/services/sur-mesure-headless",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "astro js",
+      "volume": 480,
+      "difficulty": 22,
+      "target": "/services/sur-mesure-headless",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "cms sur mesure",
+      "volume": 110,
+      "difficulty": 7,
+      "target": "/services/sur-mesure-headless",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "wordpress intelligence artificielle",
+      "volume": 90,
+      "difficulty": 15,
+      "target": "/services/wordpress",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agent ia wordpress",
+      "volume": 20,
+      "target": "/services/wordpress",
+      "cluster": "web",
+      "priority": 3,
+      "source": "Ajoutée le 26/12/2026 (pages WordPress, Webflow et Astro refaites) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
     }
   ]
 }

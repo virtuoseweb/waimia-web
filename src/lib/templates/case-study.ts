@@ -103,7 +103,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
               ? { label_fr: 'Projet', label_en: 'Project', value: data.client }
               : { label_fr: 'Client', label_en: 'Client', value: data.ndaProtected ? 'Confidentiel' : data.client },
             { label_fr: 'Secteur', label_en: 'Sector', value: data.sector_fr },
-            data.kind === 'interne'
+            // « Livré », « Réalisé » et « En cours » disent où en est le projet, pas combien de temps il a pris.
+            data.kind === 'interne' || /^(en cours|livré|réalisé)$/i.test(data.duration)
               ? { label_fr: 'État', label_en: 'Status', value: data.duration }
               : { label_fr: 'Durée', label_en: 'Duration', value: data.duration },
             { label_fr: 'Stack', label_en: 'Stack', value: data.stack.slice(0, 3).join(' · ') },

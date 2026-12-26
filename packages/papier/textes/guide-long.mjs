@@ -1,20 +1,27 @@
 // textes/guide-long.mjs : /ressources/guides/claude-pme. Importé tel quel par gen/scenes/guide-importe.mjs depuis la page servie, mise à jour le 2026-12-23. Mot pour mot : aucune phrase n'a été écrite.
 // Faits, ressource et dates repris à la main le 25/12/2026, d'après la page servie : un nouvel import les effacerait.
 // Ce que le modèle remplit seul : affiche et sa place, teinte, corps du titre, durée, date, onglets, ressource du milieu, affiches et raisons de la suite, pages voisines.
+// Prix de l'installation de Claude Team : src/data/pricing.ts, comme sur les pages montées par le contenu.
 // À DÉCIDER · questions : 18 (5 à 7)
 // À DÉCIDER · titre de 72 signes : « Diagnostic Claude en PME ou TPE : six questions avant d'ouvrir un compte »
 // À DÉCIDER · titre de 93 signes : « Utiliser Claude au quotidien : sept bonnes pratiques à montrer à l'équipe la première semaine »
+import { duSite, euros } from '../donnees/code.mjs';
+const { CLAUDE_TEAM_SETUP } = await duSite(), INSTALLATION = `${euros(CLAUDE_TEAM_SETUP.price)} HT`;
+
 export default {
   page: { modele: 'guide', route: '/ressources/guides/claude-pme', title: 'Déployer Claude en PME : guide, coût et plan sur 90 jours', ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-06-29', maj: '2026-12-24', affiche: 'claude-pme-hub-carrefour' },
   faits: [
-    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "décision du 23/12/2026"],],
+    ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "décision du 23/12/2026"],
+    [`Installation de Claude Team : ${INSTALLATION}, prix fixe, dix personnes au plus, dix heures dont deux de prise en main`, "décision du 25/12/2026"],],
   sections: [
     { id: 'heros',
       h1: 'Déployer Claude dans votre PME : le guide complet',
       lede: "Pour déployer Claude dans une PME, on part d'un process, pas de l'outil : une tâche répétée chaque semaine, à faible risque et mesurable, sur des comptes professionnels (Team dès deux personnes), avec une règle d'usage écrite. Comptez environ 90 jours pour un usage d'équipe." },
     { id: 'reponse', h2: 'Comment déployer Claude dans une PME ?',
       reponse: "**Déploiement de Claude.** Claude, l'assistant d'Anthropic, se déploie en PME à partir d'un process, pas de l'outil : une tâche répétée chaque semaine, à faible risque et mesurable. On ouvre des comptes professionnels (Team dès deux personnes), on écrit une règle d'usage, on mesure le temps passé avant et après.",
-      corps: [{ p: "Une fois ce premier cas tenu, on forme l'équipe et on étend. Comptez environ 90 jours pour un usage d'équipe." }],
+      corps: [
+        { p: `Vous êtes dix au plus et personne n'a le temps d'ouvrir les comptes ? L'[installation de Claude Team](/services/licences-claude-team-enterprise) coûte ${INSTALLATION}, à prix fixe : sièges, sécurité, règles d'usage, trois skills écrits avec vous et deux heures de prise en main. L'abonnement se paie en plus, à Anthropic.` },
+        { p: "Une fois ce premier cas tenu, on forme l'équipe et on étend. Comptez environ 90 jours pour un usage d'équipe." }],
       bref: ['7 guides détaillés, un par sujet', 'Faits sourcés, prix datés', '4 ressources gratuites par e-mail'] },
     { id: 'diagnostic-claude-en-pme-ou', h2: "Diagnostic Claude en PME ou TPE : six questions avant d'ouvrir un compte",
       corps: [
@@ -177,7 +184,7 @@ export default {
         { h3: '3. Le temps interne' },
         { p: "C'est le poste que personne ne budgète. Choisir le cas, écrire la règle d'usage, préparer le contexte, former, mesurer : comptez le temps d'un référent pendant trois mois, et celui des personnes qui écrivent les procédures avec lui. Mon estimation, qui n'est pas une mesure : quelques heures par semaine pour le référent pendant le pilote, davantage s'il faut nettoyer des données." },
         { h3: "4. L'accompagnement, si vous en prenez un" },
-        { p: "Il n'est pas obligatoire, et la section suivante dit quand il ne sert à rien. Chez Waimia, l'audit est gratuit, le sprint de cadrage, facultatif, coûte 999 € HT pour 10 heures, et un premier système se chiffre sur devis, dès 2 000 € HT. Après la livraison, une évolution se paie 99 € HT de l'heure. Tous les prix sont publics sur la page [tarifs](/tarifs)." },
+        { p: `Il n'est pas obligatoire, et la section suivante dit quand il ne sert à rien. Chez Waimia, l'audit est gratuit. L'installation de Claude Team coûte ${INSTALLATION} jusqu'à dix personnes. Un premier système, relié à vos logiciels, se chiffre sur devis, dès 2 000 € HT. Si son périmètre est flou, un cadrage facultatif de 10 heures, à 999 € HT lui aussi, l'écrit d'abord. Après la livraison, une évolution se paie 99 € HT de l'heure. Tous les prix sont publics sur la page [tarifs](/tarifs).` },
         { p: 'Les [licences Claude](/services/licences-claude-team-enterprise), elles, se paient directement à Anthropic.' },
         { p: "Pour poser ces quatre postes sur votre cas, le [guide d'achat Claude pour PME](/ressources/outils/guide-achat-claude-pme) calcule trois budgets types, pour 5, 15 et 40 personnes, et compare Team à Enterprise pour 40 personnes." }] },
     { id: 'claude-tpe', h2: 'Claude pour une TPE : quel compte, quels premiers usages',
@@ -207,7 +214,7 @@ export default {
         { p: "Claude se cadre comme n'importe quel logiciel en ligne. Ce qui expose une PME, c'est l'usage sans règle. Cinq points à régler, par ordre d'urgence." },
         { puces: [
             "Les comptes personnels. Sur Free, Pro et Max, les conditions grand public s'appliquent : chaque utilisateur règle lui-même si ses échanges servent à l'entraînement (conservation jusqu'à 5 ans s'il accepte, 30 jours sinon). Sur Team, Enterprise et l'API, pas d'entraînement par défaut. Des fichiers clients sur un compte gratuit personnel : c'est le premier risque à fermer. Les limites de l'offre gratuite et la clause d'usage non commercial des conditions européennes sont détaillées dans le guide [Claude gratuit](/ressources/guides/claude-gratuit).",
-            "Le lieu de stockage. Les apps Claude stockent les données aux États-Unis par défaut, sans hébergement européen proposé par Anthropic début octobre 2026. Anthropic affiche SOC 2 Type 2, ISO 27001 et un accord de traitement des données (DPA). Si vos contrats imposent l'Europe, la voie est l'API via AWS Bedrock ou Google Vertex, ce qui change d'architecture et de budget.",
+            "Le lieu de stockage. Avec un compte Claude, quelle que soit l'offre, les données sont stockées aux États-Unis. Anthropic affiche SOC 2 Type 2, ISO 27001 et un accord de traitement des données (DPA). Si vos contrats imposent l'Europe, Claude peut tourner chez [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html) ou [Google Cloud](https://docs.cloud.google.com/gemini/platform/resources/data-residency), réglé pour l'Union européenne : c'est un autre contrat, facturé à l'usage, et une installation à prévoir.",
             "Les connecteurs. Un connecteur donne des droits réels sur un outil. Lecture seule d'abord, un compte de service dédié plutôt que celui d'un dirigeant, et l'option « Always allow » laissée désactivée tant que les actions permises ne sont pas listées.",
             "L'agent qui agit. Une tâche confiée à Claude modifie de vrais fichiers. Sur Team, le réglage d'origine est Auto : il enchaîne les étapes sans vous interroger. Passez en Manual, où il demande avant d'agir, pour tout ce qui envoie un message, paie ou supprime.",
             "L'historique local de Cowork. Il n'est pas soumis à la politique de rétention standard, et les administrateurs ne peuvent ni le gérer ni le supprimer centralement. Si votre registre prévoit une durée de conservation, il faut une consigne écrite côté postes."] },
@@ -230,7 +237,7 @@ export default {
     { id: 'faire-seul-se-faire-accompagner', h2: 'Faire seul, se faire accompagner ou faire faire',
       corps: [
         { p: "Trois options existent. Aucune n'est meilleure dans l'absolu : le bon choix dépend de ce qui vous manque." },
-        { p: "**Faire seul** marche quand le besoin est simple et que quelqu'un a du temps : moins de dix personnes, de la rédaction et de la synthèse, aucune donnée sensible, aucun connecteur métier. Nos guides gratuits, la [checklist des 90 jours](/ressources/outils/checklist-90-jours-claude) et les guides détaillés suffisent. Si c'est votre cas, nous vous le dirons." },
+        { p: "**Faire seul** marche quand le besoin est simple et que quelqu'un a du temps : moins de cinq personnes, de la rédaction et de la synthèse, aucune donnée sensible, aucun connecteur métier. Nos guides gratuits, la [checklist des 90 jours](/ressources/outils/checklist-90-jours-claude) et les guides détaillés suffisent. Si c'est votre cas, nous vous le dirons." },
         { p: "**Se faire accompagner** sert quand vous savez où aller mais pas dans quel ordre, ou quand l'équipe doit monter en compétence. C'est le rôle d'un [consultant IA indépendant](/services/consultant-ia-claude) (état des lieux, cas d'usage chiffrés, feuille de route, règles d'usage) ou d'une [formation Claude](/formations/claude) construite sur vos propres tâches plutôt que sur un catalogue." },
         { p: "**Faire faire** se justifie quand Claude doit [lire ou écrire dans votre CRM](/services/crm-scoring-routing), votre ERP ou votre messagerie, quand il faut un plugin privé diffusé par groupe, ou quand personne en interne n'a le temps. C'est l'[intégration de Claude en entreprise](/services/integration-claude) : offre, connecteurs, consignes partagées, charte et référent formé, livrés et documentés." },
         { p: "Dans les trois cas, le premier pas peut être l'[audit IA gratuit](/audit-ia-pme) : 45 minutes pour savoir laquelle de ces voies vous concerne, y compris quand la réponse est « faites-le vous-même »." }] },
@@ -239,9 +246,14 @@ export default {
         { table: { tetes: ['Option', 'Le bon choix si', 'Ce que ça coûte', 'Ce que vous gardez'], lignes: [
               [
                 'Faire seul',
-                "Moins de dix personnes, rédaction et synthèse, aucune donnée sensible, quelqu'un a du temps",
+                "Moins de cinq personnes, rédaction et synthèse, aucune donnée sensible, quelqu'un a du temps",
                 'Les licences et le temps du référent ; les guides, la checklist et le pack de skills sont gratuits',
                 'La compétence, tant que le référent reste'],
+              [
+                'Installation de Claude Team',
+                "Dix personnes au plus, aucun logiciel à relier, personne n'a le temps de tout régler",
+                `${INSTALLATION}, prix fixe, licences en plus`,
+                "Des comptes réglés, une page de règles d'usage, trois skills"],
               [
                 'Conseil',
                 'Vous ne savez pas par où commencer ni dans quel ordre ; plusieurs services sont concernés',
@@ -261,7 +273,7 @@ export default {
     { id: 'six-cas-ou-vous-n', h2: "Six cas où vous n'avez pas besoin de Waimia",
       corps: [
         { forme: 'cocher', liste: [
-            'Vous êtes moins de dix, sans connecteur métier, et vos usages sont la rédaction et la synthèse : Team Standard, nos guides gratuits et la checklist suffisent.',
+            'Vous êtes moins de cinq, sans connecteur métier, et vos usages sont la rédaction et la synthèse : Team Standard, nos guides gratuits et la checklist suffisent.',
             "Vous cherchez un ou deux skills personnels : le pack gratuit de [huit skills prêts](/ressources/outils/pack-skills-claude-pme) et une demi-journée font l'affaire.",
             "Un développeur relit déjà chaque changement et vos secrets sont protégés : la formation gratuite d'Anthropic sur Claude Code et le guide dédié suffisent pour démarrer.",
             'Vous faites trois decks par an avec un modèle PowerPoint propre : une offre Team et une prise en main suffisent pour Claude Design.',
@@ -274,7 +286,7 @@ export default {
             { t: 'Audit gratuit de 45 minutes', p: [
                 '**Gratuit.** Vos usages actuels, vos données, vos outils. On vous dit si Claude est le bon outil, quelle offre prendre et si vous avez besoin de nous. Parfois, la réponse est non.'] },
             { t: "Sprint de cadrage, si le périmètre est flou", p: [
-                "**999 € HT, 10 h.** Cartographie des cas d'usage, choix du cas pilote, répartition des sièges, premières règles d'usage, chiffrage de la suite."] },
+                "**999 € HT, 10 h.** Cartographie des cas d'usage, choix du cas pilote, chiffrage de la suite. L'installation de Claude Team est au même prix, mais c'est un autre travail : elle met les comptes en service."] },
             { t: 'Pilote en conditions réelles', p: [
                 "**Dès 2 000 € HT, sur devis.** Configuration de l'organisation, consignes et skills du cas pilote, connecteurs en lecture seule si besoin, mesure avant et après."] },
             { t: 'Formation et référent', p: [
@@ -298,7 +310,7 @@ export default {
             "Le détail des offres est dans notre guide des prix de Claude ; trois budgets calculés pour 5, 15 et 40 personnes sont dans le guide d'achat en PDF."] },
         { q: 'Quelle offre Claude choisir pour une petite équipe ?', r: [
             "Dès deux personnes qui mettent des documents de travail dans Claude, Team plutôt que des comptes Pro individuels : conditions commerciales (pas d'entraînement sur vos données par défaut), administration et authentification unique. Premium seulement pour les profils intensifs. Enterprise quand il faut provisionner les comptes, auditer les accès et régler la rétention.",
-            "Si vos données doivent rester en Europe, ce n'est pas une question d'offre : il faut passer par l'API via AWS Bedrock ou Google Vertex."] },
+            "Si vos données doivent rester en Europe, aucune de ces offres ne convient : il faut faire tourner Claude chez Amazon Bedrock ou Google Cloud, réglé pour l'Union européenne. L'application de bureau peut s'y brancher."] },
         { q: 'Claude Enterprise (Claude entreprise) : est-ce utile à une PME ?', r: [
             "Souvent, Team suffit : l'offre s'ouvre dès 2 sièges. Claude Enterprise se justifie quand il faut provisionner les comptes, auditer les accès et régler la rétention. En décembre 2026, Anthropic l'affiche en dollars, hors taxes : 20 $ par siège et par mois à l'année, plus l'usage au tarif de l'API.",
             "La comparaison de Team et d'Enterprise, chiffrée pour 40 personnes, est dans notre guide d'achat en PDF."] },
@@ -312,7 +324,7 @@ export default {
             "Gardez pour plus tard les envois au nom de quelqu'un, et pour vous les paiements et les décisions irréversibles."] },
         { q: 'Nos données sont-elles protégées, et restent-elles en Europe ?', r: [
             "Sur Team, Enterprise et l'API, Anthropic n'entraîne pas ses modèles sur vos données par défaut, et un DPA est disponible. Sur Free, Pro et Max, cela dépend d'un réglage de chaque utilisateur.",
-            "Les apps Claude stockent les données aux États-Unis par défaut, sans hébergement européen proposé par Anthropic début octobre 2026 ; la résidence en Europe passe par l'API via AWS Bedrock ou Google Vertex. Autre point : l'historique local de Cowork échappe à la rétention gérée par les administrateurs."] },
+            "Avec un compte Claude, elles sont stockées aux États-Unis. Elles peuvent rester en Europe si Claude tourne chez Amazon Bedrock ou Google Cloud, ou dans Microsoft Copilot avec le bon réglage, possible depuis le 9 décembre 2026. Autre point : l'historique local de Cowork échappe à la rétention gérée par les administrateurs."] },
         { q: 'Combien de temps avant de voir un résultat ?', r: [
             "Sur un cas bien choisi, un premier gain se mesure après quatre à six semaines d'usage réel, à condition d'avoir noté le temps passé avant. Le plan ci-dessus compte 90 jours pour passer d'un premier cas à un usage d'équipe, gouverné et mesuré."] },
         { q: 'Faut-il former les équipes ?', r: [
@@ -329,9 +341,9 @@ export default {
             'Notre comparatif Claude ou ChatGPT pour une PME pose les critères ; ici, on part du principe que vous avez retenu Claude.'] },
         { q: 'Intégrateur, consultant ou formation : que choisir ?', r: [
             "Cela dépend de ce qui vous manque. Si vous savez quoi faire mais pas comment le brancher, c'est de l'intégration. Si vous ne savez pas encore par où commencer ni dans quel ordre, c'est du conseil. Si l'outil est en place mais peu utilisé, c'est de la formation.",
-            'Et si vous êtes moins de dix, sans connecteur métier ni donnée sensible, nos guides gratuits et la checklist des 90 jours suffisent souvent.'] },
+            'Et si vous êtes moins de cinq, sans connecteur métier ni donnée sensible, nos guides gratuits et la checklist des 90 jours suffisent souvent.'] },
         { q: 'Qui fait quoi si Waimia déploie Claude chez nous ?', r: [
-            "Nous commençons par un audit gratuit de 45 minutes. Si un déploiement se justifie, un premier système se chiffre sur devis, dès 2 000 euros HT. Quand le périmètre est flou, un sprint de cadrage (999 euros HT pour 10 heures) choisit d'abord l'offre et les sièges, et pose les règles d'usage. Après la livraison, une évolution se paie 99 euros HT de l'heure.",
+            `Nous commençons par un audit gratuit de 45 minutes. Dix personnes au plus et aucun logiciel à relier ? Nous installons Claude Team pour ${INSTALLATION}, à prix fixe. Pour un système relié à vos outils, c'est un devis, dès 2 000 € HT ; si son périmètre est flou, un cadrage facultatif de 10 heures, au même prix que l'installation, l'écrit d'abord. Après la livraison, une évolution se paie 99 € HT de l'heure.`,
             'Vous gardez les comptes, la configuration, les consignes et la documentation : vous pouvez changer de prestataire.'] },
         { q: 'Comment mesurer le retour sur investissement ?', r: [
             "En notant, avant de déployer, le temps passé et le taux d'erreur sur le cas pilote, puis en comparant après quatre à six semaines d'usage réel. Le gain se lit en heures rendues, en délais raccourcis et en tâches qui ne reviennent plus. Mettez-le en face du coût complet : sièges, usage, temps de mise en place.",

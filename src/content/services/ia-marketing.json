@@ -4,7 +4,7 @@
   "title_en": "AI marketing agency for small businesses · Waimia",
   "seoTitle_fr": "Agence marketing IA pour TPE et PME : prix par besoin",
   "seoTitle_en": "AI marketing agency: where to start, and at what price",
-  "description_fr": "Agence IA marketing pour TPE et PME : site, SEO, publicité, e-mails, marketing automation. Par quoi commencer, dès {{prix.web.site.vitrine}} € HT une fois ou {{prix.web.pack.visibilite}} € par mois.",
+  "description_fr": "Agence IA marketing pour TPE et PME : site, SEO, publicité, e-mails, marketing automation. Par quoi commencer, dès {{prix.web.site.vitrine}} € HT une fois ou {{prix.web.seo.leger}} € par mois.",
   "description_en": "AI marketing agency for small businesses: website, SEO, ads, email, marketing automation. Where to start, from €{{prix.web.site.vitrine.en}} once or €{{prix.web.pack.visibilite.en}} a month.",
   "slug": "ia-marketing",
   "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -60,7 +60,7 @@
     },
     {
       "q": "Quel budget prévoir en plus pour les annonces ?",
-      "a": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Vous payez Google ou Meta directement, et nous ne prenons aucune commission."
+      "a": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Notre formule Publicité Léger se prend sous 400 € d'annonces par mois. Vous payez les plateformes directement, et nous ne prenons aucune commission."
     },
     {
       "q": "C'est quoi, le webmarketing ?",
@@ -76,7 +76,7 @@
     },
     {
       "q": "À qui appartiennent le site, les textes et les comptes ?",
-      "a": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
+      "a": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Un site acheté l'est aussi ; pris en abonnement, il reste à nous jusqu'au rachat ({{prix.web.waas.rachat}} € HT, après 24 mois). Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
     }
   ],
   "faq_en": [
@@ -161,7 +161,7 @@
       "background": "paper-2",
       "question_fr": "Que fait une agence IA marketing, et par quoi commencer ?",
       "question_en": "Where should you start with an AI marketing agency?",
-      "answer_fr": "Une agence IA marketing s'occupe de votre site, de votre référencement, de vos annonces et de vos e-mails : l'intelligence artificielle prépare, une personne valide. Waimia commence par ce qui vous fait perdre des demandes : des devis jamais relancés, dès {{prix.pilote}} € HT sur devis, ou un formulaire que personne ne suit. Le référencement ({{prix.web.pack.visibilite}} € HT par mois) et la publicité ({{prix.web.ads.essentiel}} €) viennent ensuite.",
+      "answer_fr": "Une agence IA marketing s'occupe de votre site, de votre référencement, de vos annonces et de vos e-mails : l'intelligence artificielle prépare, une personne valide. Waimia commence par ce qui vous fait perdre des demandes : des devis jamais relancés, dès {{prix.pilote}} € HT sur devis, ou un formulaire que personne ne suit. Le référencement (dès {{prix.web.seo.leger}} € HT par mois) et la publicité (dès {{prix.web.ads.leger}} €) viennent ensuite.",
       "answer_en": "Start with what makes you lose leads today. A form nobody follows up is connected to your customer records for €{{prix.web.extra.outil.en}} excl. VAT, on top of a website. Quotes never chased call for a first system, from €{{prix.pilote.en}} excl. VAT, on quote. Search visibility and advertising come next, from €{{prix.web.pack.visibilite.en}} excl. VAT a month."
     },
     {
@@ -183,14 +183,14 @@
           "emphasis": false
         },
         {
-          "value": "{{prix.web.pack.visibilite}} € HT par mois",
+          "value": "Dès {{prix.web.seo.leger}} € HT par mois",
           "label_fr": "Votre référencement, dans Google et dans les réponses des IA",
           "label_en": "excl. VAT per month: your visibility, in Google and in AI answers",
           "emphasis": false
         },
         {
-          "value": "{{prix.web.ads.essentiel}} € HT par mois",
-          "label_fr": "Votre publicité, hors budget des annonces",
+          "value": "Dès {{prix.web.ads.leger}} € HT par mois",
+          "label_fr": "Votre publicité sur un canal, hors budget des annonces",
           "label_en": "excl. VAT per month: your advertising, ad budget not included",
           "emphasis": false
         }
@@ -201,7 +201,7 @@
       "background": "paper",
       "maxWidth": "wide",
       "anchor": "par-quoi-commencer",
-      "html_fr": "<h2>Trouvez votre ligne : elle dit par quoi commencer, et à quel prix</h2>\n<p>Arrêtez-vous à la première ligne qui vous ressemble.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous faisons d'abord</th><th>Ce que ça coûte, hors taxes</th></tr></thead><tbody>\n<tr><td>Des demandes arrivent, puis se perdent dans une boîte mail</td><td>Un formulaire relié à votre fichier clients : une fiche par demande, avec son origine</td><td>{{prix.web.extra.outil}} €, une fois, si votre site est fait ou suivi par nous. Sinon, chiffré après l'avoir regardé</td></tr>\n<tr><td>Vous envoyez au moins cinq devis par mois, sans les relancer</td><td>La relance des devis : des messages que vous validez, arrêtés dès la réponse</td><td>Dès {{prix.pilote}} €, sur devis</td></tr>\n<tr><td>Vous n'avez pas de site, ou le vôtre est dépassé</td><td>Un site, avec formulaire et mesure d'audience</td><td>Une fois : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique en ligne, {{prix.web.site.complet}} € le site complet</td></tr>\n<tr><td>Votre site est à jour, mais Google ne le montre pas</td><td>Le référencement : trois pages améliorées et deux articles par mois</td><td>{{prix.web.pack.visibilite}} € par mois, trois mois au moins</td></tr>\n<tr><td>Il vous faut des demandes sans attendre</td><td><a href=\"/services/publicite-en-ligne\">La publicité en ligne</a> sur deux canaux, pages comprises</td><td>{{prix.web.ads.essentiel}} € par mois, budget des annonces en plus</td></tr>\n<tr><td>Vous savez nommer les entreprises que vous visez</td><td><a href=\"/services/prospection-automatisee\">La prospection automatisée</a> : les e-mails partent pour vous ; les messages LinkedIn sont prêts, vous les envoyez depuis votre compte</td><td>{{prix.commercial}} € par mois, trois mois au moins ; essai gratuit sur {{prix.commercial.essai}} contacts</td></tr>\n<tr><td>Vous voulez confier l'ensemble</td><td><a href=\"/tarifs/marketing-digital\">Un pack</a> : référencement, publicité et contenus</td><td>{{prix.web.pack.acquisition}} € ou {{prix.web.pack.toutenun}} € par mois, trois mois au moins</td></tr>\n<tr><td>Vous hésitez entre deux lignes</td><td><a href=\"/audit-ia-pme\">L'audit</a> en visio : vous saurez, par écrit, laquelle prendre</td><td>Gratuit</td></tr>\n</tbody></table>",
+      "html_fr": "<h2>Trouvez votre ligne : elle dit par quoi commencer, et à quel prix</h2>\n<p>Arrêtez-vous à la première ligne qui vous ressemble.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous faisons d'abord</th><th>Ce que ça coûte, hors taxes</th></tr></thead><tbody>\n<tr><td>Des demandes arrivent, puis se perdent dans une boîte mail</td><td>Un formulaire relié à votre fichier clients : une fiche par demande, avec son origine</td><td>{{prix.web.extra.outil}} €, une fois, si votre site est fait ou suivi par nous. Sinon, chiffré après l'avoir regardé</td></tr>\n<tr><td>Vous envoyez au moins cinq devis par mois, sans les relancer</td><td>La relance des devis : des messages que vous validez, arrêtés dès la réponse</td><td>Dès {{prix.pilote}} €, sur devis</td></tr>\n<tr><td>Vous n'avez pas de site, ou le vôtre est dépassé</td><td>Un site, avec formulaire et mesure d'audience</td><td>Une fois : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique en ligne, {{prix.web.site.complet}} € le site complet</td></tr>\n<tr><td>Votre site est à jour, mais Google ne le montre pas</td><td><a href=\"/services/seo-geo-contenu#leger-ou-visibilite\">Le référencement</a> : {{prix.web.seo.articles}} articles par mois, ou 30 et trois pages retravaillées</td><td>{{prix.web.seo.leger}} € ou {{prix.web.pack.visibilite}} € par mois, trois mois au moins</td></tr>\n<tr><td>Il vous faut des demandes sans attendre</td><td><a href=\"/services/publicite-en-ligne\">La publicité en ligne</a>, sur Google, sur les réseaux ou dans ChatGPT</td><td>Dès {{prix.web.ads.leger}} € par mois pour un canal, plus {{prix.web.ads.reglage}} € de réglage au départ ; {{prix.web.ads.essentiel}} € pour deux, pages comprises. Budget des annonces en plus, trois mois au moins</td></tr>\n<tr><td>Vous savez nommer les entreprises que vous visez</td><td><a href=\"/services/prospection-automatisee\">La prospection automatisée</a> : les e-mails partent pour vous ; les messages LinkedIn sont prêts, vous les envoyez depuis votre compte</td><td>{{prix.commercial}} € par mois, trois mois au moins ; essai gratuit sur {{prix.commercial.essai}} contacts</td></tr>\n<tr><td>Vous voulez confier l'ensemble</td><td><a href=\"/tarifs/marketing-digital\">Un pack</a> : référencement, publicité et contenus</td><td>{{prix.web.pack.acquisition}} € ou {{prix.web.pack.toutenun}} € par mois, trois mois au moins</td></tr>\n<tr><td>Vous hésitez entre deux lignes</td><td><a href=\"/audit-ia-pme\">L'audit</a> en visio : vous saurez, par écrit, laquelle prendre</td><td>Gratuit</td></tr>\n</tbody></table>",
       "html_en": "<h2>Find your row: it tells you where to start, and at what price</h2>\n<p>Stop at the first row that sounds like you.</p>\n<table><thead><tr><th>Your situation</th><th>What we do first</th><th>What it costs, excl. VAT</th></tr></thead><tbody><tr><td>Leads come in, then get lost in an inbox</td><td><a href=\"/services/landing-pages-tunnels\">A form connected to your customer records</a>: one record per lead, with its source</td><td>€{{prix.web.extra.outil.en}}, once, on top of a website</td></tr><tr><td>You send at least five quotes a month and never follow them up</td><td><a href=\"/services/sequences-de-suivi\">Quote follow-ups</a>: messages you approve, stopped as soon as the client replies</td><td>From €{{prix.pilote.en}}, on quote</td></tr><tr><td>You have no website, or yours is out of date</td><td><a href=\"/services/site-web-ia\">A website</a>, with a form and audience measurement</td><td>Once: €{{prix.web.site.vitrine.en}} for a showcase website, €{{prix.web.site.boutique.en}} for an online shop, €{{prix.web.site.complet.en}} for a complete website</td></tr><tr><td>Your website is up to date, but Google does not show it</td><td><a href=\"/services/seo-geo-contenu\">Search visibility</a>: three pages improved and two articles a month</td><td>€{{prix.web.pack.visibilite.en}} a month, for at least three months</td></tr><tr><td>You need leads without waiting</td><td><a href=\"/services/publicite-en-ligne\">Online advertising</a> on two channels, landing pages included</td><td>€{{prix.web.ads.essentiel.en}} a month, ad budget on top</td></tr><tr><td>You can name the companies you are targeting</td><td><a href=\"/services/prospection-automatisee\">Automated prospecting</a>: emails go out for you, a person sends the LinkedIn messages</td><td>€{{prix.commercial}} a month, for at least three months; free trial on {{prix.commercial.essai}} contacts</td></tr><tr><td>You want to hand over the whole thing</td><td><a href=\"/tarifs/marketing-digital\">A pack</a>: search, advertising and content</td><td>€{{prix.web.pack.acquisition.en}} or €{{prix.web.pack.toutenun.en}} a month, for at least three months</td></tr><tr><td>You are torn between two rows</td><td><a href=\"/audit-ia-pme\">The audit</a> by video call, which ranks your projects in writing</td><td>Free</td></tr></tbody></table>"
     },
     {
@@ -217,7 +217,7 @@
         {
           "title_fr": "Site et pages de campagne",
           "title_en": "Website and landing pages",
-          "body_fr": "Vous partez de zéro : nous créons le site, hors textes, photos, nom de domaine et entretien. Nous suivons déjà le vôtre : une <a href=\"/services/landing-pages-tunnels\">landing page</a>, celle où mène une annonce, s'y ajoute pour {{prix.web.extra.page}} € HT.",
+          "body_fr": "Vous partez de zéro : nous créons le site, avec vos textes et vos images, ou les nôtres pour {{prix.web.extra.contenu}} € HT par page. Nous suivons déjà le vôtre : une <a href=\"/services/landing-pages-tunnels\">landing page</a>, celle où mène une annonce, s'y ajoute pour {{prix.web.extra.page}} € HT.",
           "body_en": "Starting from scratch: <a href=\"/services/site-web-ia\">website creation</a>, without copy, photos, domain name and upkeep. Otherwise, <a href=\"/services/landing-pages-tunnels\">a landing page</a>, the one an ad leads to, costs €{{prix.web.extra.page.en}} excl. VAT.",
           "format_fr": "Dès {{prix.web.site.vitrine}} € HT, une fois",
           "format_en": "From €{{prix.web.site.vitrine.en}} excl. VAT, once"
@@ -225,25 +225,25 @@
         {
           "title_fr": "Référencement dans Google (SEO)",
           "title_en": "Visibility in Google (SEO)",
-          "body_fr": "Vos clients vous cherchent, et Google montre vos concurrents. Nous améliorons vos pages, écrivons les articles et suivons trente mots-clés.",
+          "body_fr": "Vos clients vous cherchent, et Google montre vos concurrents. Nous écrivons les articles qui leur répondent et relevons vos positions. Le pack Visibilité reprend aussi vos pages.",
           "body_en": "Your clients search, and Google shows your competitors. We improve your pages, write the articles and track thirty keywords. That is our <a href=\"/services/seo-geo-contenu\">SEO and content</a> offer.",
-          "format_fr": "{{prix.web.pack.visibilite}} € HT par mois",
+          "format_fr": "Dès {{prix.web.seo.leger}} € HT par mois",
           "format_en": "€{{prix.web.pack.visibilite.en}} excl. VAT per month"
         },
         {
           "title_fr": "Référencement dans les réponses des IA (GEO)",
           "title_en": "Visibility in AI answers (GEO)",
-          "body_fr": "Vos clients interrogent aussi ChatGPT ou Gemini. Nous mettons vos pages en état d'être citées. Une <a href=\"/ressources/outils/grille-audit-visibilite-ia-geo\">grille d'audit de visibilité</a> vous laisse vérifier seul.",
+          "body_fr": "Vos clients interrogent aussi ChatGPT ou Gemini. Nous relevons leurs réponses et écrivons des textes faits pour y être cités. Une <a href=\"/ressources/outils/grille-audit-visibilite-ia-geo\">grille d'audit de visibilité</a> vous laisse vérifier seul.",
           "body_en": "Your clients also ask ChatGPT or Gemini. <a href=\"/services/referencement-ia\">AI search optimisation</a> gets your pages ready to be quoted. An <a href=\"/ressources/outils/grille-audit-visibilite-ia-geo\">audit grid</a> lets you check on your own.",
-          "format_fr": "Compris dans les {{prix.web.pack.visibilite}} € par mois",
+          "format_fr": "Compris dans le référencement",
           "format_en": "Included in the €{{prix.web.pack.visibilite.en}} per month"
         },
         {
-          "title_fr": "Publicité Google et Meta",
+          "title_fr": "Publicité Google, Meta et ChatGPT",
           "title_en": "Google and Meta ads",
-          "body_fr": "Il vous faut des demandes ce trimestre. Nous créons les annonces, leurs pages et les relances par e-mail ou SMS : c'est la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
+          "body_fr": "Il vous faut des demandes ce trimestre. Nous réglons les annonces et comptons les demandes qu'elles amènent. Un artisan peut aussi payer au contact, avec Google Local Services : tout est sur la page <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
           "body_en": "You need leads this quarter. We create the ads, their pages and the email or SMS follow-ups: that is <a href=\"/services/publicite-en-ligne\">online advertising</a>.",
-          "format_fr": "{{prix.web.ads.essentiel}} € HT par mois",
+          "format_fr": "Dès {{prix.web.ads.leger}} € HT par mois",
           "format_en": "€{{prix.web.ads.essentiel.en}} excl. VAT per month"
         },
         {
@@ -438,7 +438,7 @@
           "period_fr": "par mois · HT",
           "period_en": "per month · excl. VAT",
           "features_fr": [
-            "Trois pages améliorées et deux articles par mois",
+            "30 articles et trois pages retravaillées par mois",
             "Trente mots-clés suivis, huit inscriptions dans des annuaires",
             "Maintenance de votre site, {{prix.hebergement}} € d'hébergement compris",
             "Ni publicité ni réseaux sociaux"
@@ -493,7 +493,7 @@
             "Tout le pack Acquisition",
             "Publicité sur quatre canaux",
             "E-mails, devis, fournisseurs, stocks et service après-vente gérés",
-            "Jusqu'à 150 demandes par mois"
+            "150 demandes par mois ; au-delà, elles sont traitées sans supplément"
           ],
           "features_en": [
             "Everything in the Acquisition pack",
@@ -510,7 +510,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Trois mois d'engagement, puis vous arrêtez quand vous voulez. Chaque pack coûte 14 à 18 % de moins que ses éléments pris un par un. Le budget des annonces s'ajoute, payé aux plateformes.",
+      "footnote_fr": "Trois mois d'engagement, puis vous arrêtez quand vous voulez. En Tout-en-un, si vous dépassez 150 demandes deux mois de suite, nous vous proposons un nouveau prix. Le référencement seul commence à {{prix.web.seo.leger}} € HT par mois, avec SEO et GEO Léger. Le budget des annonces s'ajoute, payé aux plateformes.",
       "footnote_en": "Three-month commitment, then you stop whenever you want. The ad budget is paid on top."
     },
     {
@@ -536,8 +536,8 @@
         {
           "q_fr": "Quel budget prévoir en plus pour les annonces ?",
           "q_en": "Quel budget prévoir en plus pour les annonces ?",
-          "a_fr": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Vous payez Google ou Meta directement, et nous ne prenons aucune commission.",
-          "a_en": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Vous payez Google ou Meta directement, et nous ne prenons aucune commission."
+          "a_fr": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Notre formule Publicité Léger se prend sous 400 € d'annonces par mois. Vous payez les plateformes directement, et nous ne prenons aucune commission.",
+          "a_en": "Il dépend du prix du clic dans votre métier et votre zone. Nous l'estimons sur vos vrais mots-clés avant la première dépense. Notre formule Publicité Léger se prend sous 400 € d'annonces par mois. Vous payez les plateformes directement, et nous ne prenons aucune commission."
         },
         {
           "q_fr": "C'est quoi, le webmarketing ?",
@@ -560,8 +560,8 @@
         {
           "q_fr": "À qui appartiennent le site, les textes et les comptes ?",
           "q_en": "À qui appartiennent le site, les textes et les comptes ?",
-          "a_fr": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre.",
-          "a_en": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
+          "a_fr": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Un site acheté l'est aussi ; pris en abonnement, il reste à nous jusqu'au rachat ({{prix.web.waas.rachat}} € HT, après 24 mois). Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre.",
+          "a_en": "Les comptes publicitaires et ceux de vos réseaux sont à votre nom, et les textes sont à vous. Un site acheté l'est aussi ; pris en abonnement, il reste à nous jusqu'au rachat ({{prix.web.waas.rachat}} € HT, après 24 mois). Le site et les scénarios tournent sur nos comptes, avec un seul forfait d'entretien : celui des scénarios, dès {{prix.maintenance.p1}} € HT par mois, sans engagement. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code et le confier à quelqu'un d'autre."
         }
       ]
     },

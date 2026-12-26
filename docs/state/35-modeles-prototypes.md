@@ -942,7 +942,7 @@ Une ligne par route du registre 30-§4, triée par modèle puis par route. « T
 | 372 | `/blog/ia-rh-pme` | billet de blog | `hors-refonte` | 301 vers `/cas-usages/rh` |
 | 373 | `/blog/ia-sav-pme` | billet de blog | `hors-refonte` | 301 vers `/cas-usages/support-sav` |
 | 374 | `/blog/landing-page-qui-convertit-methode-2026` | billet de blog | `hors-refonte` | 301 vers `/services/landing-pages-tunnels` |
-| 375 | `/blog/webflow-vs-wordpress-vs-site-code-ia-2026` | billet de blog | `hors-refonte` | 301 vers `/services/site-web-ia` |
+| 375 | `/blog/webflow-vs-wordpress-vs-site-code-ia-2026` | billet de blog | `hors-refonte` | 301 vers `/services/webflow` |
 | 376 | `/blog/workflow-ia-exemples-pme` | billet de blog | `hors-refonte` | 301 vers `/services/automatisations` |
 | 377 | `/cas-usages/reduire-reporting` | cas d'usage | `hors-refonte` | 301 vers `/cas-usages/centraliser-donnees` |
 | 378 | `/cas-usages/reduire-temps-cms` | cas d'usage | `hors-refonte` | 301 vers `/services/site-web-ia` |

@@ -1,23 +1,23 @@
 import cat from '../donnees/catalogue.mjs';
 
-// Les villes qui ont leur page, par ordre alphabétique ; le nom vient de l'adresse : « aix-en-provence » s'écrit « Aix-en-Provence »
+// Les villes qui ont leur page, par ordre alphabétique, sans les prestations de Bordeaux (bordeaux/agence-web) ; le nom vient de l'adresse : « aix-en-provence » s'écrit « Aix-en-Provence »
 const nomDe = (slug) => slug.split('-').map((m) => (/^(?:en|sur|sous|la|le|les|de|du|des|aux?)$/.test(m) ? m : m[0].toUpperCase() + m.slice(1))).join('-');
-const VILLES = cat.filter((c) => c.genre === 'implantations' && !c.noindex).map((c) => [nomDe(c.slug), c.url]).sort(([a], [b]) => a.localeCompare(b, 'fr')).map(([nom, u]) => `[${nom}](${u})`).join(', ');
+const VILLES = cat.filter((c) => c.genre === 'implantations' && !c.noindex && !c.slug.includes('/')).map((c) => [nomDe(c.slug), c.url]).sort(([a], [b]) => a.localeCompare(b, 'fr')).map(([nom, u]) => `[${nom}](${u})`).join(', ');
 
 export default {
-  page: { modele: 'agence', route: '/agence', requete: '', title: "Waimia, studio IA indépendant\u00a0: de l'audit au code remis", description: 'Waimia, studio de développement IA indépendant à Bordeaux\u00a0: Simon Beros audite, construit et transfère code et workflows. Audit gratuit de 45 min en visio.' },
+  page: { modele: 'agence', route: '/agence', requete: '', title: "Waimia, agence IA indépendante\u00a0: de l'audit au code remis", description: 'Waimia, agence IA indépendante à Bordeaux\u00a0: Simon Beros audite, construit et transfère code et workflows. Audit gratuit de 45 min en visio.' },
 
 
   sections: [
     { id: 'heros', fond: 'rue, nuit (sombre)', img: '/images/simon/simon-beros.webp',
-      fil: [['Accueil', '/'], ['Le studio']],
-      h1: 'Un studio de développement IA. Solo, et assumé.',
+      fil: [['Accueil', '/'], ['L’agence']],
+      h1: 'Une agence IA indépendante. Solo, et assumé.',
       reponse: "Waimia est une [agence IA](/) pour TPE et PME, basée à Bordeaux et active à distance partout en France. Simon Beros y travaille seul : il audite vos processus, construit vos outils d'intelligence artificielle et les met en production. **Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.**",
       suite: "Automatisations, agents IA et applications métier pour TPE et PME. Nous vous remettons les clés en cours de route.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ['Voir la méthode', '/agence/methode']],
       qui: '**Appel direct avec Simon, sans commercial.** 45 minutes en visio, puis une cartographie écrite.',
       legende: "Simon Beros, ingénieur en systèmes IA",
-      reperes: [['Un seul interlocuteur', '#seul'], ['Quatre projets refusés', '#refus'], ["Si le studio s'arrête", '#arret'], ['Les quatre clés et le prix', '#cles']] },
+      reperes: [['Un seul interlocuteur', '#seul'], ['Quatre projets refusés', '#refus'], ["Si l'agence s'arrête", '#arret'], ['Les quatre clés et le prix', '#cles']] },
 
     { id: 'prototype', fond: 'papier', 
       h2: 'Nous commençons par la corvée du lundi',
@@ -27,7 +27,7 @@ export default {
         { h3: 'Un mois plus tard, lundi', p: "Il n'a pas resservi : il ne connaît pas vos prix. Les commandes du week-end se recopient toujours à la main." }],
       texte: [
         "Nous regardons faire la personne qui recopie, puis nous branchons un outil sur ce qu'elle utilise déjà : Excel, HubSpot, votre logiciel de gestion.",
-        "Il part en production sur de vraies commandes, avec une validation humaine là où une erreur coûte cher. Un prototype sans suite, nous le refusons : lisez [le manifeste du studio](/manifesto)."] },
+        "Il part en production sur de vraies commandes, avec une validation humaine là où une erreur coûte cher. Un prototype sans suite, nous le refusons : lisez [le manifeste de l'agence](/manifesto)."] },
 
     { id: 'seul', ancres: ['refus'], fond: 'clair', 
       h2: "Je construis moi-même, et je dis non à quatre projets",
@@ -52,7 +52,7 @@ export default {
           doc: ['Qui fait quoi', 'Dans quel outil', 'Avec quelle donnée', 'Où part le temps'], ouvre: "La discussion avec n'importe quel prestataire." },
         { h3: 'Le premier système, dès 2 000 € HT', cle: 'Le code', p: ["Ce prix vaut pour une seule tâche. Il monte avec le nombre de logiciels à brancher et l'état de vos données.", "Le délai est écrit dans votre devis. Repère : chez Amploi, le site, le lien avec HubSpot et les consignes de l'agent ont pris six semaines."],
           doc: ["Le code et les workflows, les suites d'actions entre vos logiciels.", "Faites avec n8n ou Make, elles s'exportent en un fichier et se rouvrent ailleurs, connexions à refaire."],
-          comptes: { q: 'Et les comptes, à quel nom ?', prix: "Hébergement et suivi : même forfait dans les deux cas, dès 99 € HT par mois, et nous en restons responsables.", jour: "Si le studio s'arrête", choix: [
+          comptes: { q: 'Et les comptes, à quel nom ?', prix: "Hébergement et suivi : même forfait dans les deux cas, dès 99 € HT par mois, et nous en restons responsables.", jour: "Si l'agence s'arrête", choix: [
             { nom: 'Chez nous', quand: 'par défaut', p: 'Vous attendez le transfert.' },
             { nom: 'À votre nom', quand: 'sur demande', p: 'Vous les avez déjà.' }] },
           ouvre: "La reprise par un autre développeur." },
@@ -66,7 +66,7 @@ export default {
       mention: '45 minutes en visio. La cartographie écrite est à vous, même sans suite.' },
 
     { id: 'arret', fond: 'nuit (sombre)', 
-      h2: "Si le studio s'arrête, le code et les comptes vous sont transférés",
+      h2: "Si l'agence s'arrête, le code et les comptes vous sont transférés",
       blocs: [
         { h3: 'Ce qui continue', p: "Simon travaille avec des partenaires à qui il peut confier un travail s'il est indisponible. Leur nom n'est pas publié. Ce qui ne dépend pas d'eux : le code, la documentation et, sur demande, des comptes à votre nom." },
         { h3: "Ce qui s'arrête", p: "Le chantier en cours, le temps qu'un partenaire le reprenne. Sa seconde moitié ne se paie qu'à la livraison. Ce qui tourne sur nos comptes attend le transfert." }],
@@ -102,10 +102,10 @@ export default {
         { q: 'Peut-on arrêter le forfait mensuel ?', r: ["Oui, quand vous voulez. Il comprend 30 € d'hébergement par mois : voir [les tarifs](/tarifs)."] },
         { q: 'Qui répond en cas de panne ?', r: ["Simon ; s'il est absent, un partenaire. Au forfait de 449 € HT par mois, un problème est pris en charge en moins de 24 heures."] },
         { q: 'Comment savoir si une agence IA est fiable ?', r: ["Demandez-lui : « Si vous disparaissez demain, que reste-t-il chez moi ? » Une réponse floue suffit à l'écarter. Neuf autres questions sont dans notre guide pour [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme)."] },
-        { q: 'Waimia ou Wimea ?', r: ["Waimia, parfois écrit Wimea. Vous cherchiez le studio IA de Bordeaux, vous y êtes."] }] },
+        { q: 'Waimia ou Wimea ?', r: ["Waimia, parfois écrit Wimea. Vous cherchiez l'agence IA de Bordeaux, vous y êtes."] }] },
 
     { id: 'cloture', fond: 'rue, nuit (sombre)', 
-      h2: "Voyons si un studio solo suffit à votre projet",
+      h2: "Voyons si une agence d'une personne suffit à votre projet",
       texte: ["Décrivez-nous votre corvée du lundi. Si un logiciel ou une équipe plus grande fait mieux l'affaire, vous le saurez."],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
       mention: "Choisissez un créneau : 45 minutes en visio, puis votre cartographie écrite, même si c'est non." },

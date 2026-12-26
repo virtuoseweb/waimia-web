@@ -7,7 +7,7 @@ import type { Contenu, PagePapier } from '@waimia/papier';
 import { PAGE_SERVICES } from '../data/page-services';
 import { SITE } from '../site.config';
 import { faqPage } from './seo';
-import { buildPageOffers, buildService, type CatalogService } from './seo/schema-builder';
+import { HQ_AREA_SERVED, HQ_CITY_SLUG, SCHEMA_IDS, buildPageOffers, buildService, type CatalogService } from './seo/schema-builder';
 import { hubChildren } from './seo/service-catalog';
 
 const sansMarques = (s: string): string => s
@@ -70,4 +70,13 @@ export function serviceDe(route: string, d: Vendue, page: PagePapier) {
     offers: buildPageOffers(offers, { name, url }),
     ...(services.length ? { catalog: { name, services } } : {}),
   });
+}
+
+/**
+ * Le `Service` d'une prestation locale (/implantations/bordeaux/agence-web) : rendu par l'établissement de Bordeaux, pour sa métropole.
+ * La fiche de l'établissement reste sur la page de la ville : ici, son identifiant la désigne. Une ville sans bureau n'a pas de prestation locale.
+ */
+export function serviceLocal(route: string, d: Vendue, page: PagePapier) {
+  if (!route.startsWith(`/implantations/${HQ_CITY_SLUG}/`)) throw new Error(`${route} : une prestation locale demande un établissement, et le seul est à ${SITE.city}`);
+  return { ...serviceDe(route, d, page), provider: { '@id': SCHEMA_IDS.localBusiness }, areaServed: HQ_AREA_SERVED.slice(0, 1) };
 }

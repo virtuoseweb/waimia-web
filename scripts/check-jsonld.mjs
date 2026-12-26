@@ -6,7 +6,8 @@
  *   1. syntaxe       : chaque <script type="application/ld+json"> est du JSON valide ;
  *   2. vocabulaire   : @context schema.org, @type connu, aucune valeur vide/null ;
  *   3. requis        : propriétés requises par type (schema.org + exigences Google) ;
- *   4. références    : tout { "@id": … } pointe une entité émise sur la page ;
+ *   4. références    : tout { "@id": … } pointe une entité émise sur la page ; une seule exception, l'établissement de Bordeaux,
+ *                      désigné par ce qu'il vend sur place, et décrit sur la page de la ville ;
  *   5. unicité       : une seule Organization, WebSite, BreadcrumbList, FAQPage par page ;
  *   6. couverture    : chaque type de page porte les blocs attendus (Service sur une
  *                      page service, Article + auteur Person sur un article, fil d'Ariane
@@ -32,7 +33,8 @@
  *                      dit ce qui est vendu, et à qui, jamais un mot-clé seul (« Avocat IA ») ; un service de
  *                      catalogue a son lien sur la page, sous le nom affiché (lib/jsonld.mjs → sellingFaults) ;
  *  15. villes        : le siège a sa fiche (sa page, sa position) ; les autres villes, un service rendu à
- *                      distance, dont la zone est la ville.
+ *                      distance, dont la zone est la ville ; ce que le siège vend sur place (/implantations/bordeaux/…) est un
+ *                      service rendu par l'établissement, pour sa métropole, sans seconde fiche.
  *
  * Usage : node scripts/check-jsonld.mjs [--dist <dossier>] [--report] [--json]
  * Exit  : 0 propre · 1 erreur(s) · 2 dist/client absent.
@@ -42,7 +44,7 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { scanDist, isIndexable, textOf, normalizePath, SITE_ORIGIN, DIST } from './lib/dist-scan.mjs';
-import { ARTICLE_TYPES, BLOG_ARTICLE_TYPES, CITY_PATH, mainOf, sellingFaults, squash, topLevel, typesOf, walkNodes } from './lib/jsonld.mjs';
+import { ARTICLE_TYPES, BLOG_ARTICLE_TYPES, CITY_PATH, LOCAL_SERVICE_PATH, mainOf, sellingFaults, squash, topLevel, typesOf, walkNodes } from './lib/jsonld.mjs';
 import { dayLabel } from '../src/lib/seo/lastmod.mjs';
 
 const SITE_NAME = 'Waimia';
@@ -104,6 +106,8 @@ const WEBSITE_ID = `${SITE_ORIGIN}/#website`;
 // Couplage : « bordeaux » doit rester le slug de SITE.city (src/site.config.ts, HQ_CITY_SLUG dans
 // src/lib/seo/schema-builder.ts) ; ce script .mjs ne peut pas importer ces modules TypeScript.
 const HQ_PATH = '/implantations/bordeaux';
+/** Zone de ce que le siège vend sur place (HQ_AREA_SERVED, src/lib/seo/schema-builder.ts). */
+const HQ_ZONE = 'Bordeaux Métropole';
 /** Pages qui affichent leur date de mise à jour et leur auteur : elles portent un WebPage daté. */
 const DATED_PATH = /^\/(?:services|secteurs|formations|implantations|cas-usages)\/.+/;
 /** Propriétés qui doivent RÉFÉRENCER l'Organization du site (jamais en recopier une). */
@@ -138,6 +142,7 @@ const COVERAGE = [
   // Siège (Bordeaux) : ProfessionalService avec adresse. Autres villes, sans bureau : Service (areaServed).
   [(p) => p === HQ_PATH, [['ProfessionalService']], 'page implantation du siège'],
   [(p) => CITY_PATH.test(p) && p !== HQ_PATH, [['Service']], 'page implantation (ville desservie)'],
+  [(p) => LOCAL_SERVICE_PATH.test(p), [['Service']], 'prestation du siège'],
   [(p) => /^\/audit-/.test(p), [['Service']], "page d'audit"],
   [(p) => p === '/tarifs', [['OfferCatalog']], 'tarifs'],
   [(p) => p === '/services', [['OfferCatalog']], 'catalogue des services'],
@@ -186,10 +191,10 @@ function checkPage(page) {
       const where = `${bt.join('+')}${path ? '.' + path : ''}`;
       const nt = typesOf(node);
 
-      // Référence pure { "@id": … } : doit pointer une entité de la page.
+      // Référence pure { "@id": … } : doit pointer une entité de la page. L'établissement a sa fiche sur la page de sa ville, et là seulement.
       const keys = Object.keys(node);
       if (keys.length === 1 && keys[0] === '@id') {
-        if (!ids.has(node['@id'])) err('références', `${where} référence ${node['@id']}, entité absente de la page`);
+        if (!ids.has(node['@id']) && !(node['@id'] === HQ_ID && LOCAL_SERVICE_PATH.test(page.pathname))) err('références', `${where} référence ${node['@id']}, entité absente de la page`);
         continue;
       }
 
@@ -243,8 +248,9 @@ function checkPage(page) {
       if (nt.includes('Organization') && path && (node.name === SITE_NAME || node['@id'] === ORG_ID)) {
         err('identité', `${where} : deuxième nœud Organization « ${SITE_NAME} » sur la page`);
       }
-      if (nt.includes('Service') && !path && node.provider?.['@id'] !== ORG_ID) {
-        err('identité', `${where} (Service) : provider doit référencer ${ORG_ID}`);
+      const provider = LOCAL_SERVICE_PATH.test(page.pathname) ? HQ_ID : ORG_ID;
+      if (nt.includes('Service') && !path && node.provider?.['@id'] !== provider) {
+        err('identité', `${where} (Service) : provider doit référencer ${provider}`);
       }
       if (nt.includes('ProfessionalService')) {
         if (node['@id'] === HQ_ID && !node.address) err('requis', `${where} : entité du siège sans adresse`);
@@ -384,6 +390,16 @@ function checkPage(page) {
       const zones = [].concat(s.areaServed ?? []).map((zone) => zone.name);
       if (zones.length !== 1 || !page.h1s.some((h) => squash(h).includes(squash(zones[0])))) err('villes', `Service : zone servie « ${zones.join(', ')} », et non la ville de la page`);
       if (!/à distance/i.test(`${s.name} ${s.serviceType}`)) err('villes', `Service « ${s.name} » : aucun bureau dans cette ville, dire « à distance »`);
+    }
+  }
+
+  // Ce que le siège vend sur place : un service pour sa métropole. Sa fiche n'est pas recopiée, et une ville sans bureau n'a pas de page de ce genre.
+  if (LOCAL_SERVICE_PATH.test(page.pathname)) {
+    if (!page.pathname.startsWith(`${HQ_PATH}/`)) err('villes', `prestation sur place dans une ville sans bureau : le seul établissement est à ${HQ_PATH}`);
+    if (blocks.some((b) => [...walkNodes(b)].some(({ node }) => typesOf(node).includes('ProfessionalService')))) err('villes', `seconde fiche de l'établissement : elle est sur ${HQ_PATH}, son identifiant suffit ici`);
+    for (const s of blocks.filter((b) => typesOf(b).includes('Service'))) {
+      const zones = [].concat(s.areaServed ?? []).map((zone) => zone.name);
+      if (zones.join() !== HQ_ZONE) err('villes', `Service : zone servie « ${zones.join(', ')} », et non ${HQ_ZONE}`);
     }
   }
 

@@ -13,10 +13,10 @@ const LIVRES = [
   { slug: 'les-carnets-de-montpellier', nom: 'Les Carnets de Montpellier, histoire locale', quoi: 'Média et agent IA', pour: 'On ne vous connaît que sur Facebook.', raison: 'Un historien a maintenant son site et ses lecteurs à lui. Un agent IA cherche dans ses documents à sa place.', plaque: { v: '4 000+', p: "inscrits à la lettre d'information (décembre 2026)", c: "Les Carnets : les inscrits à la lettre d'information." } },
   { slug: 'inbound-value', nom: 'Inbound Value, rendez-vous commerciaux', quoi: 'Outil relié à une IA', pour: 'Vos avis et vos cas clients dorment dans des dossiers.', raison: "Une IA en fait des pages de preuves. L'agence est cliente et partenaire ; la photo montre son site, fait par d'autres." },
   { slug: 'sprinkable-airess', nom: 'Sprinkable et Airess, protection incendie', quoi: 'Deux sites', pour: 'Votre offre se comprend mal.', raison: "Trois réseaux d'eau contre l'incendie, expliqués à qui n'y connaît rien." },
+  { slug: 'izakaya-marrakech', nom: 'Izakaya, restaurant à Marrakech', quoi: 'Site', pour: "Vos clients viennent d'ailleurs, et votre carte n'est qu'en français.", raison: 'Sa carte et sa demande de table existent en français, en anglais et en arabe.', plaque: { v: '99/100', p: 'pour la vitesse sur téléphone, page française (Lighthouse, 10 décembre 2026)', c: 'Izakaya : la note de vitesse sur téléphone.' } },
 ];
 const ATELIER = [
   { slug: 'brow-x-professionnel', etat: 'En test en conditions réelles', mot: 'En test.', dit: 'Brow.X : un agent IA, en test en conditions réelles.', nom: 'Brow.X, produits pour cils et sourcils', quoi: 'Agent IA', raison: "Un agent IA prépare les réponses aux clients ; l'équipe relit et envoie." },
-  { slug: 'izakaya-marrakech', etat: 'En cours, version de présentation', mot: 'En cours.', dit: 'Izakaya : un site, en version de présentation.', nom: 'Izakaya, restaurant à Marrakech', quoi: 'Site', raison: 'Un site en français, en anglais et en arabe.' },
   { slug: 'waimia-os', etat: 'Projet interne, en construction', nom: 'Waimia OS', quoi: 'Logiciel et agents IA', raison: "Un agent n'y sort pas des limites écrites pour lui et, par défaut, ce qui part vers l'extérieur attend une signature." },
 ];
 // Les cas des autres sont détaillés, avec leur source, sur la page du cas d'usage qui les cite. Celle de la comptabilité a rejoint la page du métier :
@@ -106,7 +106,7 @@ const FACETTES = [
   { nom: 'Votre métier', court: 'Métier', choix: [
     f('Artisan', 'Oui.', 'Un peintre du Gers, avec une page par ville et par prestation.', ['desangles-peinture']),
     f('Boutique', 'Oui.', 'Une boutique de gourdes. Et un agent IA, en test en conditions réelles.', ['balzeo', 'brow-x-professionnel', 'uklash-gorgias', 'cabau-gorgias']),
-    f('Restaurant', 'En cours.', 'Un site en trois langues, encore en version de présentation.', ['izakaya-marrakech']),
+    f('Restaurant', 'Oui.', 'Un restaurant de Marrakech, avec sa carte en trois langues.', ['izakaya-marrakech']),
     f('Santé', 'Oui.', "Les visites médicales des salariés, et un centre d'art-thérapie.", ['amploi', 'createca', 'bella-sante-tidio', 'envie-autonomie-lucca']),
     f('Culture', 'Oui.', "Un média d'histoire locale, et un centre qui forme à l'art-thérapie.", ['les-carnets-de-montpellier', 'createca']),
     f('Services', 'Oui.', 'Amploi, et une agence de rendez-vous commerciaux, Inbound Value.', ['amploi', 'inbound-value']),
@@ -122,7 +122,7 @@ const FACETTES = [
     f('Aider les salariés', 'Pas encore.', (n) => `Rien chez nous. ${dit(n.ailleurs, "entreprise l'a fait", "entreprises l'ont fait")} sans nous.`, ['le-roy-logistique-lucca', 'sipa-automobiles-lucca', 'claranet-heyteam', 'ibm-askhr']),
   ].flat() },
   { nom: 'Type de projet', court: 'Type', choix: [
-    f('Site', 'Oui.', (n) => `${dit(n.realise, 'projet livré', 'projets livrés')}, et un restaurant en version de présentation.`, ['amploi', 'les-carnets-de-montpellier', 'desangles-peinture', 'createca', 'sprinkable-airess', 'izakaya-marrakech'], 'Site'),
+    f('Site', 'Oui.', (n) => `${dit(n.realise, 'projet livré', 'projets livrés')}, du peintre du Gers au restaurant de Marrakech.`, ['amploi', 'les-carnets-de-montpellier', 'desangles-peinture', 'createca', 'sprinkable-airess', 'izakaya-marrakech'], 'Site'),
     f('Boutique en ligne', 'Oui.', 'Une marque de gourdes change sa boutique elle-même, sans technicien.', ['balzeo']),
     f('Agent IA', 'Oui.', "Chez Createca, il prépare, attend l'accord de l'équipe, puis publie.", ['amploi', 'les-carnets-de-montpellier', 'createca', 'brow-x-professionnel', 'waimia-os', 'uklash-gorgias', 'cabau-gorgias', 'bella-sante-tidio', 'klarna-openai', 'ibm-askhr'], 'Agent IA'),
     f('Outil sur mesure', 'Oui.', (n) => `Un outil relié à une IA, chez Inbound Value. ${dit(n.interne, 'autre est à nous.', 'autres sont à nous.')}`, ['inbound-value', 'waimia-os'], 'Outil sur mesure'),
@@ -166,7 +166,7 @@ export default {
       atelier: {
         mot: 'En cours.', dit: `${dit(N.cours, 'projet', 'projets')}, ${N.cours > 1 ? 'chacun ' : ''}pour un client.`, nous: { mot: 'Chez nous.', dit: `${dit(internes, 'projet', 'projets')} à nous.` },
         h3: `${dit(atelier.length, 'projet', 'projets')} à l'atelier`,
-        p: `${dit(N.cours, "a un client et n'est pas fini", 'ont un client et ne sont pas finis')}. ${internes > 1 ? `Les ${L(internes)} autres sont à nous, et chacun a` : "L'autre est à nous, et il a"} changé notre façon de faire les vôtres.`,
+        p: `${N.cours > 1 ? `${M(N.cours)} ont un client et ne sont pas finis` : "L'un a un client et n'est pas fini"}. ${internes > 1 ? `Les ${L(internes)} autres sont à nous, et chacun a` : "L'autre est à nous, et il a"} changé notre façon de faire les vôtres.`,
         lignes: atelier,
       },
       reserve: {
@@ -199,6 +199,6 @@ export default {
       avis: "Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.",
       cadre: 'Ici, le vôtre.', cartel: 'Votre tâche',
       qui: '**Appel direct avec Simon, sans commercial.**',
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
+      maj: 'Page mise à jour le 25 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
   ],
 };

@@ -2,7 +2,7 @@
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Agence Google Ads et Meta Ads pour PME · Waimia",
   "title_en": "Google Ads and Meta Ads agency for SMEs · ROI-piloted",
-  "description_fr": "Agence Google Ads et Meta Ads pour PME : campagnes, visuels et pages d'arrivée, demandes comptées. Dès {{prix.web.ads.essentiel}} € HT par mois, budget publicitaire en plus.",
+  "description_fr": "Agence Google Ads et Meta Ads pour PME, annonces Local Services et ChatGPT aussi : trois formules, dès {{prix.web.ads.leger}} € HT par mois, budget publicitaire en plus.",
   "description_en": "Google Ads, Meta, TikTok or Pinterest run for you, with creatives, landing pages and A/B tests. From €{{prix.web.ads.essentiel.en}} a month excl. VAT, ad spend extra.",
   "slug": "publicite-en-ligne",
   "publishedAt": "2026-07-16T00:00:00.000Z",
@@ -13,7 +13,8 @@
     "google-ads",
     "meta-ads",
     "publicite-ia",
-    "acquisition-ia"
+    "acquisition-ia",
+    "chatgpt-ads"
   ],
   "sources": [
     {
@@ -46,23 +47,64 @@
       "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ",
       "type": "state",
       "publishedAt": "2026-04-29"
+    },
+    {
+      "name": "Aide Google Local Services, métiers ouverts en France, lue le 25 décembre 2026",
+      "url": "https://support.google.com/localservices/answer/6224841?hl=fr&co=GENIE.CountryCode%3DFR",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Local Services, exigences de sélection et de validation en France, lue le 25 décembre 2026",
+      "url": "https://support.google.com/localservices/answer/12174778?hl=fr&co=GENIE.CountryCode%3DFR",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Local Services, procédure de sélection : assurance, avis, casier judiciaire, lue le 25 décembre 2026",
+      "url": "https://support.google.com/localservices/answer/6226575?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Local Services, contacts facturés et avoirs, lue le 25 décembre 2026",
+      "url": "https://support.google.com/localservices/answer/7195435?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide OpenAI, pays où l'on peut ouvrir un compte publicitaire, lue le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide OpenAI, créer une campagne ChatGPT Ads : budget minimal, lue le 25 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, règles de la publicité dans ChatGPT, version du 21 décembre 2026",
+      "url": "https://openai.com/policies/ad-policies/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "name": "Aide Google Ads, annonces dans les Aperçus IA et le Mode IA, lue le 25 décembre 2026",
+      "url": "https://support.google.com/google-ads/answer/18826097?hl=fr",
+      "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Gestion de publicité en ligne : Google Ads, Meta, TikTok et Pinterest, en abonnement mensuel",
-    "priceRange": "990-1490€/mois",
-    "priceMin": 990,
+    "serviceType": "Gestion de publicité en ligne : Google Ads, Google Local Services, Meta, TikTok, Pinterest et ChatGPT, en abonnement mensuel",
+    "priceRange": "400-1490€/mois",
+    "priceMin": 400,
     "priceMax": 1490
   },
   "faq_fr": [
     {
       "q": "Freelance Google Ads, consultant SEA ou agence : qui choisir ?",
-      "a": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les annonces, les visuels et les pages sont compris dans le prix."
+      "a": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les visuels et les pages sont compris à partir d'Essentiel."
     },
     {
       "q": "Avez-vous des résultats à montrer en publicité ?",
-      "a": "Pas encore de cas client publié en publicité, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous."
+      "a": "Pas encore de cas client publié en publicité, Local Services et ChatGPT compris, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous."
     },
     {
       "q": "Faites-vous un audit de mes campagnes actuelles ?",
@@ -77,8 +119,8 @@
       "a": "Oui. Un traceur publicitaire demande l'accord du visiteur, selon la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Une partie des gens refuse, et la plateforme ne les voit pas. Nous comptons donc aussi ce qui arrive pour de vrai : les formulaires, les appels, les commandes."
     },
     {
-      "q": "Gérez-vous la publicité dans ChatGPT ?",
-      "a": "Elle ne fait pas partie des deux formules. C'est un test, à tenter quand Google ou Meta tournent déjà : le format, les prix et la marche à suivre sont dans notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>."
+      "q": "Et si mon budget d'annonces atteint 400 € par mois ?",
+      "a": "Vous prenez Essentiel : {{prix.web.ads.essentiel}} € HT par mois, sans frais de départ, pour deux canaux, leurs visuels, leurs pages d'arrivée et les relances. Croissance se justifie quand deux canaux rapportent déjà."
     }
   ],
   "faq_en": [
@@ -119,24 +161,24 @@
       "kicker_en": "§ Online advertising",
       "h1_fr": "Agence <i class=\"acc\">Google Ads</i> et Meta Ads : chaque demande a son coût",
       "h1_en": "Your ad budget, spent on the <i class=\"acc\">intents that pay off</i>.",
-      "lede_fr": "Vous avez sponsorisé trois publications, payé 200 €, reçu des « j'aime » et aucun appel. Une campagne se juge autrement : combien a coûté chaque demande, et combien sont devenues des clients. Nous réglons la vôtre sur ce chiffre, et nous coupons ce qui n'amène rien.",
+      "lede_fr": "Vous avez sponsorisé trois publications, payé 120 €, reçu des « j'aime » et aucun appel. Une campagne se juge autrement : combien a coûté chaque demande, et combien sont devenues des clients. Nous réglons la vôtre sur ce chiffre, et nous coupons ce qui n'amène rien.",
       "lede_en": "SEO builds the foundation, slowly. Online advertising buys the traffic right now, as long as you know what each euro returns. We run your Google Ads, Meta, TikTok or Pinterest campaigns on serious tracking, every click linked to a lead in your CRM.",
       "badges": [
         {
-          "label_fr": "Annonces, visuels et pages compris",
-          "label_en": "Google Ads · hot intent"
+          "label_fr": "Trois formules, dès {{prix.web.ads.leger}} € HT par mois",
+          "label_en": "Trois formules, dès {{prix.web.ads.leger}} € HT par mois"
         },
         {
           "label_fr": "Comptes à votre nom",
-          "label_en": "Meta · latent demand"
+          "label_en": "Comptes à votre nom"
         },
         {
           "label_fr": "Aucune commission sur le budget",
-          "label_en": "TikTok and Pinterest · discovery"
+          "label_en": "Aucune commission sur le budget"
         },
         {
-          "label_fr": "Un point chaque semaine",
-          "label_en": "Tracking wired to your CRM"
+          "label_fr": "Trois mois d'engagement",
+          "label_en": "Trois mois d'engagement"
         }
       ],
       "cta_sub_fr": "Appel direct avec Simon, 45 minutes en visio, gratuit. Vos campagnes tournent déjà ? Ouvrez le compte pendant l'appel : les recherches payées pour rien se voient vite, et vous en recevez la liste par écrit.",
@@ -163,8 +205,8 @@
       "anchor": "combien-coute",
       "question_fr": "Combien coûte une agence Google Ads ?",
       "question_en": "Combien coûte une agence Google Ads ?",
-      "answer_fr": "Une agence Google Ads règle vos campagnes, écrit les annonces et compte les demandes obtenues, au lieu des clics. Chez Waimia, la gestion coûte {{prix.web.ads.essentiel}} € HT par mois pour deux canaux, {{prix.web.ads.croissance}} € HT pour quatre. Le budget des annonces se paie en plus, directement à Google ou à Meta, sans commission pour nous.",
-      "answer_en": "Une agence Google Ads règle vos campagnes, écrit les annonces et compte les demandes obtenues, au lieu des clics. Chez Waimia, la gestion coûte {{prix.web.ads.essentiel}} € HT par mois pour deux canaux, {{prix.web.ads.croissance}} € HT pour quatre. Le budget des annonces se paie en plus, directement à Google ou à Meta, sans commission pour nous."
+      "answer_fr": "Une agence Google Ads règle vos campagnes, écrit les annonces et compte les demandes obtenues, au lieu des clics. Chez Waimia, la gestion coûte {{prix.web.ads.leger}} € HT par mois pour un canal et un petit budget, {{prix.web.ads.essentiel}} € pour deux canaux, {{prix.web.ads.croissance}} € pour quatre, trois mois au moins. Les annonces se paient en plus, sans commission pour nous.",
+      "answer_en": "Une agence Google Ads règle vos campagnes, écrit les annonces et compte les demandes obtenues, au lieu des clics. Chez Waimia, la gestion coûte {{prix.web.ads.leger}} € HT par mois pour un canal et un petit budget, {{prix.web.ads.essentiel}} € pour deux canaux, {{prix.web.ads.croissance}} € pour quatre, trois mois au moins. Les annonces se paient en plus, sans commission pour nous."
     },
     {
       "type": "proof-bar",
@@ -173,8 +215,8 @@
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.ads.essentiel}} € HT par mois",
-          "label_fr": "Gestion de deux canaux : annonces, visuels et pages d'arrivée compris",
+          "value": "Dès {{prix.web.ads.leger}} € HT par mois",
+          "label_fr": "La gestion d'un canal, pour moins de 400 € d'annonces par mois",
           "label_en": "HT par mois : deux canaux, les annonces, les visuels et les pages d'arrivée",
           "emphasis": true
         },
@@ -191,8 +233,8 @@
           "emphasis": false
         },
         {
-          "value": "Chaque semaine",
-          "label_fr": "Un point avec vous : ce qui a été coupé, ce qui a été renforcé, et pourquoi",
+          "value": "3 mois",
+          "label_fr": "L'engagement, le même pour les trois formules",
           "label_en": "par semaine : ce qui a été coupé, ce qui a été renforcé, et pourquoi",
           "emphasis": false
         }
@@ -203,7 +245,7 @@
       "background": "paper",
       "maxWidth": "wide",
       "anchor": "budget",
-      "html_fr": "<h2>Quel budget minimum pour commencer ? Faites ce calcul avant de signer</h2>\n<p>Prenons un clic à 2 €, et une demande tous les vingt clics. Ces deux chiffres changent d'un métier à l'autre ; le calcul, lui, reste le même.</p>\n<table><caption>Exemple de calcul, avec une gestion à {{prix.web.ads.essentiel}} € HT par mois. Ce n'est pas une moyenne du marché.</caption><thead><tr><th>Budget des annonces, par mois</th><th>Clics</th><th>Demandes</th><th>Une demande vous coûte, gestion comprise</th></tr></thead><tbody>\n<tr><td>400 €</td><td>200</td><td>10</td><td>139 €</td></tr>\n<tr><td>1 000 €</td><td>500</td><td>25</td><td>80 €</td></tr>\n<tr><td>2 000 €</td><td>1 000</td><td>50</td><td>60 €</td></tr>\n</tbody></table>\n<p>La question suivante est la seule qui compte : une demande à 80 €, est-ce rentable chez vous ? Pour une toiture, sans doute. Pour une coupe de cheveux, non.</p>\n<p>Autour de 1 000 € d'annonces par mois, les clics pèsent autant que la gestion : c'est notre repère pour prendre une agence. En dessous, lancez une seule campagne vous-même, ou commencez par le référencement. Vous dépenserez moins pour apprendre la même chose.</p>\n<p>Deux règles à connaître. Google peut dépenser jusqu'à deux fois votre budget un jour donné, mais <a href=\"https://support.google.com/google-ads/answer/2375423?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">jamais plus de 30,4 fois ce budget sur le mois</a>. Et un supplément s'ajoute aux annonces vues en France : 2 % chez Google, <a href=\"https://support.google.com/google-ads/answer/9750227?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">3 % à partir du 1er janvier 2027</a> ; 3 % chez Meta, <a href=\"https://www.facebook.com/business/help/1238737454289085\" rel=\"noopener noreferrer\" target=\"_blank\">selon son aide</a>.</p>",
+      "html_fr": "<h2>Quel budget minimum pour commencer ? Faites ce calcul avant de signer</h2>\n<p>Prenons un clic à 2 €, et une demande tous les vingt clics. Ces deux chiffres changent d'un métier à l'autre ; le calcul, lui, reste le même.</p>\n<table><caption>Exemple de calcul, hors taxes et hors réglage de départ. Ce n'est pas une moyenne du marché.</caption><thead><tr><th>Budget des annonces, par mois</th><th>La formule</th><th>Clics</th><th>Demandes</th><th>Une demande vous coûte, gestion comprise</th></tr></thead><tbody>\n<tr><td>320 €</td><td>Léger</td><td>160</td><td>8</td><td>90 €</td></tr>\n<tr><td>1 000 €</td><td>Essentiel</td><td>500</td><td>25</td><td>80 €</td></tr>\n<tr><td>2 000 €</td><td>Essentiel</td><td>1 000</td><td>50</td><td>60 €</td></tr>\n</tbody></table>\n<p>La question suivante est la seule qui compte : une demande à 90 €, est-ce rentable chez vous ? Pour une toiture, sans doute. Pour une coupe de cheveux, non.</p>\n<p>Sous 400 € d'annonces par mois, la gestion coûte autant que les annonces, ou plus. Prenez donc Léger pour une seule raison : savoir si des clients vous cherchent. Si vous avez du temps, une campagne lancée par vous-même le dira pour le prix des clics.</p>\n<p>Les trois mois de Léger reviennent à 1 400 € HT, réglage de départ compris, plus vos annonces. Ensuite, vous décidez : arrêter, continuer, ou passer à Essentiel.</p>\n<p>Deux règles à connaître. Google peut dépenser jusqu'à deux fois votre budget un jour donné, mais <a href=\"https://support.google.com/google-ads/answer/2375423?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">jamais plus de 30,4 fois ce budget sur le mois</a>. Et un supplément s'ajoute aux annonces vues en France : 2 % chez Google, <a href=\"https://support.google.com/google-ads/answer/9750227?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">3 % à partir du 1er janvier 2027</a> ; 3 % chez Meta, <a href=\"https://www.facebook.com/business/help/1238737454289085\" rel=\"noopener noreferrer\" target=\"_blank\">selon son aide</a>.</p>",
       "html_en": "<h2>Quel budget minimum pour commencer ? Faites ce calcul avant de signer</h2>\n<p>Prenons un clic à 2 €, et une demande tous les vingt clics. Ces deux chiffres changent d'un métier à l'autre ; le calcul, lui, reste le même.</p>\n<table><caption>Exemple de calcul, avec une gestion à {{prix.web.ads.essentiel}} € HT par mois. Ce n'est pas une moyenne du marché.</caption><thead><tr><th>Budget des annonces, par mois</th><th>Clics</th><th>Demandes</th><th>Une demande vous coûte, gestion comprise</th></tr></thead><tbody>\n<tr><td>400 €</td><td>200</td><td>10</td><td>139 €</td></tr>\n<tr><td>1 000 €</td><td>500</td><td>25</td><td>80 €</td></tr>\n<tr><td>2 000 €</td><td>1 000</td><td>50</td><td>60 €</td></tr>\n</tbody></table>\n<p>La question suivante est la seule qui compte : une demande à 80 €, est-ce rentable chez vous ? Pour une toiture, sans doute. Pour une coupe de cheveux, non.</p>\n<p>Autour de 1 000 € d'annonces par mois, les clics pèsent autant que la gestion : c'est notre repère pour prendre une agence. En dessous, lancez une seule campagne vous-même, ou commencez par le référencement. Vous dépenserez moins pour apprendre la même chose.</p>\n<p>Deux règles à connaître. Google peut dépenser jusqu'à deux fois votre budget un jour donné, mais <a href=\"https://support.google.com/google-ads/answer/2375423?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">jamais plus de 30,4 fois ce budget sur le mois</a>. Et un supplément s'ajoute aux annonces vues en France : 2 % chez Google, <a href=\"https://support.google.com/google-ads/answer/9750227?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">3 % à partir du 1er janvier 2027</a> ; 3 % chez Meta <a href=\"https://lafabrique.orange-business.com/actualite/49/25-meta-annonce-repercuter-la-taxe-gafa-sur-les-annonceurs-tour-d-horizon-de-ce-changement.htm\" rel=\"noopener noreferrer\" target=\"_blank\">depuis le 1er juillet 2026</a>.</p>"
     },
     {
@@ -213,11 +255,37 @@
       "colRatio": "2-3",
       "kicker_fr": "Les prix",
       "kicker_en": "§ Two plans",
-      "h2_fr": "Deux formules de gestion, le budget des annonces à part",
+      "h2_fr": "Trois formules de gestion, le budget des annonces à part",
       "h2_en": "Two plans to put your ad budget to work",
-      "lede_fr": "Un prix fixe par mois, sans frais de mise en place ni devis. La durée se fixe avec vous avant le départ, et la question des pauses aussi.",
+      "lede_fr": "Un prix fixe par mois, sans devis, avec trois mois d'engagement. Un canal, c'est un endroit où passent vos annonces : Google Ads, Google Local Services, Meta (Facebook et Instagram), TikTok, Pinterest ou ChatGPT.",
       "lede_en": "A fixed-price monthly subscription, with no setup fee and no quote: the free 45-minute audit by video call is enough to choose the plan. The ad budget is paid directly to the platforms, on top. You keep the accounts and the data.",
       "tiers": [
+        {
+          "name_fr": "Léger",
+          "name_en": "Light",
+          "price": "{{prix.web.ads.leger}} €",
+          "period_fr": "HT par mois",
+          "period_en": "/ month · excl. VAT",
+          "features_fr": [
+            "Un canal, au choix",
+            "Pour un budget d'annonces de moins de 400 € par mois",
+            "Un réglage au départ : {{prix.web.ads.reglage}} € HT, une fois",
+            "Pour tester une demande pendant trois mois, puis décider"
+          ],
+          "features_en": [
+            "Un canal, au choix",
+            "Pour un budget d'annonces de moins de 400 € par mois",
+            "Un réglage au départ : {{prix.web.ads.reglage}} € HT, une fois",
+            "Pour tester une demande pendant trois mois, puis décider"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=publicite-en-ligne&intent=audit",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
         {
           "name_fr": "Essentiel",
           "name_en": "Essential",
@@ -225,14 +293,14 @@
           "period_fr": "HT par mois",
           "period_en": "/ month · excl. VAT",
           "features_fr": [
-            "Deux canaux parmi Google Ads, Meta, TikTok et Pinterest",
+            "Deux canaux, au choix",
             "Les annonces, leurs visuels et leurs vidéos",
             "Les pages d'arrivée et leurs essais",
             "Les relances par e-mail et SMS",
             "Les chiffres sur WhatsApp et un point chaque semaine"
           ],
           "features_en": [
-            "Deux canaux parmi Google Ads, Meta, TikTok et Pinterest",
+            "Deux canaux, au choix",
             "Les annonces, leurs visuels et leurs vidéos",
             "Les pages d'arrivée et leurs essais",
             "Les relances par e-mail et SMS",
@@ -253,13 +321,13 @@
           "period_fr": "HT par mois",
           "period_en": "/ month · excl. VAT",
           "features_fr": [
-            "Les quatre canaux ensemble",
+            "Quatre canaux, au choix",
             "Tout ce que comprend Essentiel",
             "Davantage d'essais, planifiés avec vous",
             "Vos demandes traitées en priorité"
           ],
           "features_en": [
-            "Les quatre canaux ensemble",
+            "Quatre canaux, au choix",
             "Tout ce que comprend Essentiel",
             "Davantage d'essais, planifiés avec vous",
             "Vos demandes traitées en priorité"
@@ -273,7 +341,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Pendant l'audit gratuit, 45 minutes en visio, nous estimons le coût du clic sur vos vrais mots-clés ; vous recevez le calcul par écrit. Vous voulez aussi le référencement et l'entretien du site ? Les packs réunissent tout, dès {{prix.web.pack.acquisition}} € HT par mois, trois mois au moins. Le <a href=\"/tarifs/marketing-digital\">prix de la publicité</a>, gestion et budget séparés, est sur la grille des tarifs.",
+      "footnote_fr": "Les visuels et les pages d'arrivée sont compris à partir d'Essentiel. En Léger, une page faite pour l'annonce coûte {{prix.web.extra.page}} € HT avec vos textes, sur un site fait ou suivi par nous. Vous voulez aussi le référencement et l'entretien du site ? Les packs réunissent tout, dès {{prix.web.pack.acquisition}} € HT par mois. Le <a href=\"/tarifs/marketing-digital\">prix de la publicité</a>, gestion et budget séparés, est sur la grille des tarifs.",
       "footnote_en": "Prices excl. VAT, per month, no setup fee. The ad budget is separate: it is paid directly to the platforms (Google, Meta, TikTok, Pinterest), you keep control of it and we take no commission on it. Want organic search too? The Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month: two ad channels, 2 A/B tests a month, ongoing SEO, link building and communication) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month: four channels, 4 A/B tests, site maintenance and operations management) bring it all together, with a 3-month commitment, then cancellable. Details are on the Pricing page.",
       "anchor": "prix"
     },
@@ -320,8 +388,8 @@
         {
           "title_fr": "Préparer la page d'arrivée",
           "title_en": "Préparer la page d'arrivée",
-          "meta_fr": "Comprise",
-          "meta_en": "Comprise",
+          "meta_fr": "Comprise à partir d'Essentiel",
+          "meta_en": "Comprise à partir d'Essentiel",
           "body_fr": "Chaque annonce mène à une <a href=\"/services/landing-pages-tunnels\">landing page</a> qui répète sa promesse, au lieu de votre page d'accueil. Vous voulez juger la vôtre ? Voici <a href=\"/ressources/exemples-landing-pages\">six pages d'accueil de clients</a>, passées au crible.",
           "body_en": "Chaque annonce mène à une <a href=\"/services/landing-pages-tunnels\">landing page</a> qui répète sa promesse, au lieu de votre page d'accueil."
         },
@@ -336,8 +404,8 @@
         {
           "title_fr": "Couper et renforcer",
           "title_en": "Couper et renforcer",
-          "meta_fr": "Chaque semaine",
-          "meta_en": "Chaque semaine",
+          "meta_fr": "Tant que la campagne tourne",
+          "meta_en": "Tant que la campagne tourne",
           "body_fr": "Nous lisons les recherches qui ont déclenché vos annonces. Celles qui n'amènent rien sortent, leur budget passe aux autres.",
           "body_en": "Nous lisons les recherches qui ont déclenché vos annonces. Celles qui n'amènent rien sortent, leur budget passe aux autres."
         }
@@ -359,8 +427,22 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"canaux\">Google, Meta, TikTok ou Pinterest : le bon canal dépend de votre client</h2>\n<table><thead><tr><th>Votre client</th><th>Le canal</th><th>Ce qu'il vous faut</th></tr></thead><tbody>\n<tr><td>Il sait ce qu'il veut, et le cherche</td><td>Google Ads</td><td>Une offre nette, une page qui y répond</td></tr>\n<tr><td>Il ne cherche pas, mais se reconnaîtrait</td><td>Meta Ads : Facebook et Instagram</td><td>Des photos vraies, des clients qui racontent</td></tr>\n<tr><td>Il découvre en regardant des vidéos</td><td>TikTok</td><td>Des vidéos courtes, renouvelées souvent</td></tr>\n<tr><td>Il prépare un projet : maison, mariage, cadeau</td><td>Pinterest</td><td>Des images soignées, un catalogue</td></tr>\n</tbody></table>\n<p>Les trois derniers forment le social ads, la publicité sur les réseaux sociaux. Facebook Ads et Instagram Ads se règlent au même endroit, chez Meta. Commencez par un des deux canaux d'Essentiel, et ajoutez l'autre quand le premier a prouvé son coût.</p>",
+      "html_fr": "<h2 id=\"canaux\">Google, Meta, TikTok ou ChatGPT : le bon canal dépend de votre client</h2>\n<table><thead><tr><th>Votre client</th><th>Le canal</th><th>Ce qu'il vous faut</th></tr></thead><tbody>\n<tr><td>Il sait ce qu'il veut, et le cherche</td><td>Google Ads</td><td>Une offre nette, une page qui y répond</td></tr>\n<tr><td>Il cherche un artisan près de chez lui</td><td><a href=\"#local-services\">Google Local Services</a></td><td>Un métier admis, une assurance, une fiche Google</td></tr>\n<tr><td>Il ne cherche pas, mais se reconnaîtrait</td><td>Meta Ads : Facebook et Instagram</td><td>Des photos vraies, des clients qui racontent</td></tr>\n<tr><td>Il découvre en regardant des vidéos</td><td>TikTok</td><td>Des vidéos courtes, renouvelées souvent</td></tr>\n<tr><td>Il prépare un projet : maison, mariage, cadeau</td><td>Pinterest</td><td>Des images soignées, un catalogue</td></tr>\n<tr><td>Il demande conseil à une IA</td><td><a href=\"#assistants-ia\">ChatGPT</a></td><td>Une offre pour le grand public, du temps pour essayer</td></tr>\n</tbody></table>\n<p>Meta, TikTok et Pinterest forment le social ads, la publicité sur les réseaux sociaux. Facebook Ads et Instagram Ads se règlent au même endroit, chez Meta. Commencez par un seul canal, et ajoutez le suivant quand le premier a prouvé son coût.</p>",
       "html_en": "<h2 id=\"canaux\">Google, Meta, TikTok ou Pinterest : le bon canal dépend de votre client</h2>\n<table><thead><tr><th>Votre client</th><th>Le canal</th><th>Ce qu'il vous faut</th></tr></thead><tbody>\n<tr><td>Il sait ce qu'il veut, et le cherche</td><td>Google Ads</td><td>Une offre nette, une page qui y répond</td></tr>\n<tr><td>Il ne cherche pas, mais se reconnaîtrait</td><td>Meta Ads : Facebook et Instagram</td><td>Des photos vraies, des clients qui racontent</td></tr>\n<tr><td>Il découvre en regardant des vidéos</td><td>TikTok</td><td>Des vidéos courtes, renouvelées souvent</td></tr>\n<tr><td>Il prépare un projet : maison, mariage, cadeau</td><td>Pinterest</td><td>Des images soignées, un catalogue</td></tr>\n</tbody></table>\n<p>Les trois derniers forment le social ads, la publicité sur les réseaux sociaux. Facebook Ads et Instagram Ads se règlent au même endroit, chez Meta. Ouvrez un canal, puis un second quand le premier a prouvé son coût.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"local-services\">Google Local Services : l'artisan paie un contact, pas un clic</h2>\n<p>Ces annonces s'affichent en haut de Google quand quelqu'un cherche un dépannage ou des travaux près de chez lui. Il appelle ou écrit depuis l'annonce, et c'est ce contact que vous payez. En France, Google les ouvre à <a href=\"https://support.google.com/localservices/answer/6224841?hl=fr&co=GENIE.CountryCode%3DFR\" rel=\"noopener noreferrer\" target=\"_blank\">29 métiers de la maison</a> : plombier, électricien, chauffagiste, couvreur, menuisier, paysagiste, déménageur, ménage.</p>\n<ul>\n<li><strong>Votre métier n'y est peut-être pas.</strong> Serrurier, peintre, coiffeur, restaurant, avocat ou agence immobilière sont absents de la liste française. Google Ads reste alors le bon canal.</li>\n<li><strong>Google vérifie avant de publier.</strong> Il demande <a href=\"https://support.google.com/localservices/answer/12174778?hl=fr&co=GENIE.CountryCode%3DFR\" rel=\"noopener noreferrer\" target=\"_blank\">votre immatriculation, votre assurance responsabilité civile, une fiche Google validée</a>, la licence du métier quand la loi en exige une, et parfois un minimum d'avis. Le casier judiciaire <a href=\"https://support.google.com/localservices/answer/6226575?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">n'est contrôlé qu'au Canada et aux États-Unis</a>. Comptez trois à quatre semaines en moyenne.</li>\n<li><strong>Le prix d'un contact varie.</strong> Il dépend du métier, de la zone et des travaux. Vous fixez un budget par semaine, et l'annonce s'arrête à la limite du mois.</li>\n<li><strong>Décrochez.</strong> Un appel manqué pendant vos heures d'ouverture peut être facturé si la personne a attendu plus de vingt secondes. Et en Europe, Google <a href=\"https://support.google.com/localservices/answer/7195435?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">ne rembourse pas un mauvais contact</a> déjà facturé.</li>\n</ul>",
+      "html_en": "<h2 id=\"local-services\">Google Local Services : l'artisan paie un contact, pas un clic</h2>\n<p>Ces annonces s'affichent en haut de Google quand quelqu'un cherche un dépannage ou des travaux près de chez lui. Il appelle ou écrit depuis l'annonce, et c'est ce contact que vous payez. En France, Google les ouvre à <a href=\"https://support.google.com/localservices/answer/6224841?hl=fr&co=GENIE.CountryCode%3DFR\" rel=\"noopener noreferrer\" target=\"_blank\">29 métiers de la maison</a> : plombier, électricien, chauffagiste, couvreur, menuisier, paysagiste, déménageur, ménage.</p>\n<ul>\n<li><strong>Votre métier n'y est peut-être pas.</strong> Serrurier, peintre, coiffeur, restaurant, avocat ou agence immobilière sont absents de la liste française. Google Ads reste alors le bon canal.</li>\n<li><strong>Google vérifie avant de publier.</strong> Il demande <a href=\"https://support.google.com/localservices/answer/12174778?hl=fr&co=GENIE.CountryCode%3DFR\" rel=\"noopener noreferrer\" target=\"_blank\">votre immatriculation, votre assurance responsabilité civile, une fiche Google validée</a>, la licence du métier quand la loi en exige une, et parfois un minimum d'avis. Le casier judiciaire <a href=\"https://support.google.com/localservices/answer/6226575?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">n'est contrôlé qu'au Canada et aux États-Unis</a>. Comptez trois à quatre semaines en moyenne.</li>\n<li><strong>Le prix d'un contact varie.</strong> Il dépend du métier, de la zone et des travaux. Vous fixez un budget par semaine, et l'annonce s'arrête à la limite du mois.</li>\n<li><strong>Décrochez.</strong> Un appel manqué pendant vos heures d'ouverture peut être facturé si la personne a attendu plus de vingt secondes. Et en Europe, Google <a href=\"https://support.google.com/localservices/answer/7195435?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">ne rembourse pas un mauvais contact</a> déjà facturé.</li>\n</ul>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"assistants-ia\">ChatGPT prend vos annonces en France ; Gemini et le Mode IA, pas encore</h2>\n<table><thead><tr><th>Où</th><th>En France, fin décembre 2026</th><th>Ce que nous faisons</th></tr></thead><tbody>\n<tr><td>ChatGPT, versions gratuite et Go</td><td><a href=\"https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country\" rel=\"noopener noreferrer\" target=\"_blank\">Ouvert aux entreprises françaises</a>, à partir de <a href=\"https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads\" rel=\"noopener noreferrer\" target=\"_blank\">15 € par jour</a></td><td>Nous ouvrons le compte à votre nom et nous réglons la campagne</td></tr>\n<tr><td>Aperçus IA et Mode IA de Google</td><td>Au-dessus ou au-dessous de l'aperçu, oui. Dans la réponse, pas encore : Google <a href=\"https://support.google.com/google-ads/answer/18826097?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">cite douze pays</a>, aucun en Europe</td><td>Rien à acheter en plus : vos campagnes Google Ads y entreront d'elles-mêmes, nous les préparons</td></tr>\n<tr><td>Application Gemini</td><td>Google n'y décrit aucun format d'annonce</td><td>Nous ouvrirons ce canal dès que ce sera possible, sans date</td></tr>\n</tbody></table>\n<p>Dans ChatGPT, l'annonce s'affiche sous la réponse, sans la changer. À 15 € par jour, un mois entier demande environ 450 € d'annonces, au-dessus du plafond de Léger : avec cette formule, la campagne tourne vingt-six jours au plus.</p>\n<p>OpenAI <a href=\"https://openai.com/policies/ad-policies/\" rel=\"noopener noreferrer\" target=\"_blank\">refuse aussi des métiers</a>. En France, un avocat ne peut pas y faire de publicité, un soignant en général non plus, et un conseiller financier doit d'abord obtenir son accord. Une agence immobilière n'y montre pas un logement précis. Pour les autres, notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a> détaille un test en cinq étapes.</p>",
+      "html_en": "<h2 id=\"assistants-ia\">ChatGPT prend vos annonces en France ; Gemini et le Mode IA, pas encore</h2>\n<table><thead><tr><th>Où</th><th>En France, fin décembre 2026</th><th>Ce que nous faisons</th></tr></thead><tbody>\n<tr><td>ChatGPT, versions gratuite et Go</td><td><a href=\"https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country\" rel=\"noopener noreferrer\" target=\"_blank\">Ouvert aux entreprises françaises</a>, à partir de <a href=\"https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads\" rel=\"noopener noreferrer\" target=\"_blank\">15 € par jour</a></td><td>Nous ouvrons le compte à votre nom et nous réglons la campagne</td></tr>\n<tr><td>Aperçus IA et Mode IA de Google</td><td>Au-dessus ou au-dessous de l'aperçu, oui. Dans la réponse, pas encore : Google <a href=\"https://support.google.com/google-ads/answer/18826097?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">cite douze pays</a>, aucun en Europe</td><td>Rien à acheter en plus : vos campagnes Google Ads y entreront d'elles-mêmes, nous les préparons</td></tr>\n<tr><td>Application Gemini</td><td>Google n'y décrit aucun format d'annonce</td><td>Nous ouvrirons ce canal dès que ce sera possible, sans date</td></tr>\n</tbody></table>\n<p>Dans ChatGPT, l'annonce s'affiche sous la réponse, sans la changer. À 15 € par jour, un mois entier demande environ 450 € d'annonces, au-dessus du plafond de Léger : avec cette formule, la campagne tourne vingt-six jours au plus.</p>\n<p>OpenAI <a href=\"https://openai.com/policies/ad-policies/\" rel=\"noopener noreferrer\" target=\"_blank\">refuse aussi des métiers</a>. En France, un avocat ne peut pas y faire de publicité, un soignant en général non plus, et un conseiller financier doit d'abord obtenir son accord. Une agence immobilière n'y montre pas un logement précis. Pour les autres, notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a> détaille un test en cinq étapes.</p>"
     },
     {
       "type": "deliverables-grid",
@@ -373,10 +455,10 @@
       "lead_en": "Clean accounts under your credentials and a measurement that links spend to revenue, not a vanity report. You keep the accounts when we leave. Advertising in ChatGPT is outside this scope: it is a test, covered in the <a href=\"/ressources/guides/publicite-chatgpt\">guide to advertising in ChatGPT</a>.",
       "items": [
         {
-          "title_fr": "Les comptes Google Ads et Meta",
-          "title_en": "Les comptes Google Ads et Meta",
-          "body_fr": "Ouverts à votre nom et payés par vous, du premier jour au dernier.",
-          "body_en": "Ouverts à votre nom et payés par vous, du premier jour au dernier.",
+          "title_fr": "Les comptes publicitaires",
+          "title_en": "Les comptes publicitaires",
+          "body_fr": "Google, Meta, OpenAI : ouverts à votre nom et payés par vous, du premier jour au dernier.",
+          "body_en": "Google, Meta, OpenAI : ouverts à votre nom et payés par vous, du premier jour au dernier.",
           "format_fr": "À votre nom",
           "format_en": "À votre nom"
         },
@@ -436,8 +518,8 @@
           "label_en": "Personne ne rappelle dans la journée. Payer des clics ne sert à rien si personne ne fait le <a href=\"/services/agent-qualification-leads\">tri des demandes</a>."
         },
         {
-          "label_fr": "Votre carnet est plein : une campagne se met en pause, et reprend quand vous voulez.",
-          "label_en": "Votre carnet est plein : une campagne se met en pause, et reprend quand vous voulez."
+          "label_fr": "Votre carnet est plein : chaque clic de plus achète une demande que vous refuserez.",
+          "label_en": "Votre carnet est plein : chaque clic de plus achète une demande que vous refuserez."
         }
       ]
     },
@@ -452,14 +534,14 @@
         {
           "q_fr": "Freelance Google Ads, consultant SEA ou agence : qui choisir ?",
           "q_en": "Freelance Google Ads, consultant SEA ou agence : qui choisir ?",
-          "a_fr": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les annonces, les visuels et les pages sont compris dans le prix.",
-          "a_en": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les annonces, les visuels et les pages sont compris dans le prix."
+          "a_fr": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les visuels et les pages sont compris à partir d'Essentiel.",
+          "a_en": "Un consultant SEA conseille, et votre équipe règle. Un freelance Google Ads règle les campagnes, mais vous laisse souvent les visuels et les pages. Une agence réunit les deux. Chez Waimia, une seule personne tient vos réglages, et les visuels et les pages sont compris à partir d'Essentiel."
         },
         {
           "q_fr": "Avez-vous des résultats à montrer en publicité ?",
           "q_en": "Avez-vous des résultats à montrer en publicité ?",
-          "a_fr": "Pas encore de cas client publié en publicité, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous.",
-          "a_en": "Pas encore de cas client publié en publicité, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous."
+          "a_fr": "Pas encore de cas client publié en publicité, Local Services et ChatGPT compris, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous.",
+          "a_en": "Pas encore de cas client publié en publicité, Local Services et ChatGPT compris, et nous préférons vous le dire. Trois choses se vérifient sans nous croire. Les <a href=\"/cas-clients\">sites que nous avons livrés</a>, avec leurs mesures. Le calcul sur vos mots-clés, fait pendant l'audit, avant toute dépense. Et vos comptes, où vous lisez les mêmes chiffres que nous."
         },
         {
           "q_fr": "Faites-vous un audit de mes campagnes actuelles ?",
@@ -480,10 +562,10 @@
           "a_en": "Oui. Un traceur publicitaire demande l'accord du visiteur, selon la CNIL, l'autorité des données personnelles (<a href=\"https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses du 29 avril 2026</a>). Une partie des gens refuse, et la plateforme ne les voit pas. Nous comptons donc aussi ce qui arrive pour de vrai : les formulaires, les appels, les commandes."
         },
         {
-          "q_fr": "Gérez-vous la publicité dans ChatGPT ?",
-          "q_en": "Gérez-vous la publicité dans ChatGPT ?",
-          "a_fr": "Elle ne fait pas partie des deux formules. C'est un test, à tenter quand Google ou Meta tournent déjà : le format, les prix et la marche à suivre sont dans notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>.",
-          "a_en": "Elle ne fait pas partie des deux formules. C'est un test, à tenter quand Google ou Meta tournent déjà : le format, les prix et la marche à suivre sont dans notre guide de la <a href=\"/ressources/guides/publicite-chatgpt\">publicité dans ChatGPT</a>."
+          "q_fr": "Et si mon budget d'annonces atteint 400 € par mois ?",
+          "q_en": "Et si mon budget d'annonces atteint 400 € par mois ?",
+          "a_fr": "Vous prenez Essentiel : {{prix.web.ads.essentiel}} € HT par mois, sans frais de départ, pour deux canaux, leurs visuels, leurs pages d'arrivée et les relances. Croissance se justifie quand deux canaux rapportent déjà.",
+          "a_en": "Vous prenez Essentiel : {{prix.web.ads.essentiel}} € HT par mois, sans frais de départ, pour deux canaux, leurs visuels, leurs pages d'arrivée et les relances. Croissance se justifie quand deux canaux rapportent déjà."
         }
       ]
     },
@@ -498,8 +580,8 @@
           "kicker_en": "Service",
           "title_fr": "Référencement naturel pour PME",
           "title_en": "Référencement naturel pour PME",
-          "lead_fr": "Trois pages optimisées et deux articles par mois, suivis jusqu'à la demande.",
-          "lead_en": "Trois pages optimisées et deux articles par mois, suivis jusqu'à la demande.",
+          "lead_fr": "5 articles par mois, ou 30 et le site retravaillé, suivis jusqu'à la demande.",
+          "lead_en": "5 articles par mois, ou 30 et le site retravaillé, suivis jusqu'à la demande.",
           "href": "/services/seo-geo-contenu"
         },
         {
@@ -545,5 +627,5 @@
       ]
     }
   ],
-  "seoTitle_fr": "Agence Google Ads pour PME : dès {{prix.web.ads.essentiel}} € HT par mois"
+  "seoTitle_fr": "Agence Google Ads pour PME : dès {{prix.web.ads.leger}} € HT par mois"
 }

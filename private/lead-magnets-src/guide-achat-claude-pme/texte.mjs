@@ -20,7 +20,7 @@ export default {
       "15 personnes, dont trois gros utilisateurs : 583,20 € par mois.",
       "40 personnes, dont six gros utilisateurs : 1 382,40 € par mois.",
       "Les comptes gratuits, Pro ou Max ne sont pas prévus pour travailler en entreprise.",
-      "Dans toutes les formules, l'application stocke vos données aux États-Unis.",
+      "Un compte Claude stocke vos données aux États-Unis, quelle que soit la formule.",
     ],
   },
 
@@ -63,7 +63,7 @@ export default {
       },
       {
         si: "Si vous avez coché l'Europe ou le logiciel",
-        alors: "Prenez l'API, l'accès technique à Claude. L'Europe demande AWS Bedrock ou Google Vertex.",
+        alors: "Pour l'Europe, Amazon Bedrock ou Google Cloud. Pour le logiciel, l'API, l'accès technique à Claude.",
         lien: ['Relier Claude à vos logiciels', '/services/integration-claude'],
       },
       {
@@ -154,7 +154,7 @@ export default {
           ["Mélanger Standard et Premium ?", "Oui, dans la même organisation Team."],
           ["Réduire le nombre de sièges ?", "Oui, avec effet au prochain renouvellement, sans remboursement."],
           ["Nos données servent-elles à l'entraînement ?", "Non par défaut en Team et Enterprise. Un avis donné avec le pouce fait exception, et ce bouton se désactive."],
-          ["Où sont-elles stockées ?", "Aux États-Unis. Leur traitement peut aussi passer par l'Europe, l'Asie ou l'Australie."],
+          ["Où sont-elles stockées ?", "Aux États-Unis. Leur traitement peut aussi passer par l'Europe, l'Asie ou l'Australie. Pour tout garder en Europe : Amazon Bedrock ou Google Cloud."],
           ["Combien de temps ?", "Jusqu'à ce que l'utilisateur supprime la conversation, puis 30 jours au plus. Un avis avec le pouce, ou une conversation signalée pour abus, reste plus longtemps. Une durée au choix demande Enterprise."],
           ["Où est le contrat de sous-traitance des données ?", "Il est inclus dans les conditions commerciales, sous le nom de DPA."],
         ],
@@ -178,7 +178,7 @@ export default {
 
   suite: {
     titre: "Faites relire votre calcul avant d'acheter",
-    texte: "{{audit.promesse}} Nous ne revendons pas de licences.",
+    texte: "{{audit.promesse}} Nous ne revendons pas de licences : nous installons Claude Team à prix fixe, {{prix.claude.team}} € HT jusqu'à {{prix.claude.team.personnes}} personnes.",
     joindre: "Joignez votre fiche en répondant à notre e-mail : Simon la lit.",
     pages: [
       ['Fonctionnalités, formules et prix de Claude', '/ressources/guides/claude-fonctionnalites-pme', "La grille tenue à jour, formule par formule."],
@@ -192,11 +192,12 @@ export default {
     { qui: 'Anthropic', quoi: 'Prix de Claude en dollars hors taxes', date: 'relus le 24 décembre 2026', url: 'https://claude.com/pricing' },
     { qui: 'Anthropic', quoi: 'Formule Team', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/9266767-what-is-the-team-plan' },
     { qui: 'Anthropic', quoi: 'Sièges Team, achat et réduction', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans' },
-    { qui: 'Anthropic', quoi: "Crédits d'usage et plafonds", date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans' },
+    { qui: 'Anthropic', quoi: "Crédits d'usage et plafonds", date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/12005970' },
     { qui: 'Anthropic', quoi: "Crédits d'API compris dans Team", date: 'lue le 24 décembre 2026', url: 'https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers' },
-    { qui: 'Anthropic', quoi: 'Réglages de Cowork et du navigateur', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans' },
+    { qui: 'Anthropic', quoi: 'Réglages de Cowork et du navigateur', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/13455879' },
     { qui: 'Anthropic', quoi: 'Lieu de stockage des données', date: 'mise à jour le 15 juin 2026', url: 'https://privacy.claude.com/en/articles/7996890' },
-    { qui: 'Anthropic', quoi: "Durée de conservation des données d'une organisation", date: 'mise à jour le 1er juillet 2026', url: 'https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data' },
+    { qui: 'Anthropic', quoi: 'Claude en Europe, par cloud', date: 'lue le 26 décembre 2026', url: 'https://claude.com/regional-compliance' },
+    { qui: 'Anthropic', quoi: "Durée de conservation des données d'une organisation", date: 'mise à jour le 1er juillet 2026', url: 'https://privacy.claude.com/en/articles/7996866' },
     { qui: 'Anthropic', quoi: 'Conditions grand public pour les résidents européens', date: 'lues le 24 décembre 2026', url: 'https://www.anthropic.com/legal/consumer-terms' },
     { qui: 'Anthropic', quoi: 'Coût moyen de Claude Code par développeur', date: 'lue le 24 décembre 2026', url: 'https://code.claude.com/docs/en/costs' },
   ],

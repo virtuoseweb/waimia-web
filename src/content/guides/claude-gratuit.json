@@ -534,7 +534,7 @@
       "kicker_en": "§ Waimia's method",
       "h2_fr": "Comment sortir des comptes gratuits avec Waimia ?",
       "h2_en": "How do you move off free accounts with Waimia?",
-      "intro_fr": "Quatre étapes : la première est gratuite, la deuxième facultative et à prix fixe, la suite au prix du devis.",
+      "intro_fr": "Trois étapes : la première est gratuite, la deuxième à prix fixe jusqu'à dix personnes, la troisième facultative.",
       "intro_en": "Four steps: the first is free, the second optional and fixed-price, the rest on quote. Details on the Claude integration page.",
       "steps": [
         {
@@ -546,19 +546,11 @@
           "meta_en": "Free"
         },
         {
-          "title_fr": "Sprint de cadrage",
-          "title_en": "Scoping sprint",
-          "body_fr": "Règle d'usage écrite : ce qui peut passer dans Claude, ce qui ne passe jamais. Choix de l'offre et du nombre de sièges.",
-          "body_en": "A written usage rule: what may go into Claude, what never does. Choice of plan and number of seats.",
-          "meta_fr": "Facultatif · {{prix.sprint}} € HT pour 10 heures",
-          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT for 10 hours"
-        },
-        {
-          "title_fr": "Configuration et formation",
+          "title_fr": "Installation de Claude Team",
           "title_en": "Setup and training",
-          "body_fr": "Nous ouvrons l'organisation Team, réglons l'administration, posons les projets de référence et formons un référent interne.",
+          "body_fr": "Nous <a href=\"/services/licences-claude-team-enterprise\">ouvrons l'organisation Team</a>, réglons la sécurité et écrivons la règle d'usage avec vous : ce qui peut passer dans Claude, ce qui ne passe jamais. Trois skills et deux heures de prise en main sont compris. Au-delà de dix personnes, c'est un devis.",
           "body_en": "Team organisation, administration, reference projects, and training of an internal lead.",
-          "meta_fr": "Sur devis",
+          "meta_fr": "{{prix.claude.team}} € HT, prix fixe, jusqu'à dix personnes",
           "meta_en": "On quote"
         },
         {
@@ -566,7 +558,7 @@
           "title_en": "90-day review",
           "body_fr": "Nous mesurons l'usage par siège, le temps gagné sur les cas choisis et les comptes personnels encore actifs.",
           "body_en": "Usage per seat, time saved on chosen cases, personal accounts still active.",
-          "meta_fr": "Avant de renouveler",
+          "meta_fr": "Facultatif, sur devis",
           "meta_en": "Before renewal"
         }
       ]

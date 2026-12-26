@@ -1,3 +1,5 @@
+import { duSite, euros } from '../donnees/code.mjs';
+const { WEB_PRICING_EUR: { extra: OPTIONS } } = await duSite();
 export default {
   page: { modele: 'demonstration', route: '/demonstrations/site-web-intelligent', requete: '', title: 'Site web intelligent pour PME : la démonstration' },
 
@@ -63,7 +65,7 @@ export default {
     { id: 'mesures', fond: 'papier', 
       h2: "Balzeo s'ouvre deux fois plus vite sur téléphone",
       texte: ["Cette boutique de gourdes s'ouvrait en 5,2 secondes. Depuis son passage à WordPress, c'est 2,4 (Google PageSpeed, relevé du 10 avril 2026). La maintenance est tombée de 500 à 80 € par mois. [Le relevé avant et après](/cas-clients/balzeo)",
-        "**L'outil dépend de qui publiera** : WordPress si la personne le connaît, un site codé, comme Amploi, si la vitesse passe avant tout."],
+        "**Un site neuf, nous l'écrivons en code**, comme celui d'Amploi : votre équipe le modifie en parlant à un assistant IA. Un WordPress qui vous convient se garde."],
       citation: { texte: 'Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même.', auteur: 'Le fondateur de Balzeo' } },
 
     { id: 'prix', fond: 'clair', 
@@ -71,7 +73,7 @@ export default {
       lignes: [
         ["Un site vitrine", "2 000 € HT", "5 pages, une maquette, deux tours de retouches, un formulaire, la mesure d'audience. Page de plus : 150 € HT. Lien avec votre logiciel commercial : 500 € HT."],
         ["Ensuite, la maintenance", "Dès 79 € HT par mois", "Sans engagement. Le forfait comprend 30 € de frais d'hébergement par mois, assez pour la plupart des projets. Au-delà, vous payez le coût réel, sans marge."]],
-      note: "Pas de forfait si vous reprenez l'hébergement. Un site WordPress garde son hébergeur. Vous fournissez textes, photos et nom de domaine, à votre nom. Boutique ou site complet : [tous nos tarifs](/tarifs).",
+      note: `Pas de forfait si vous reprenez l'hébergement. Un site WordPress garde son hébergeur. Vous fournissez textes, images et nom de domaine, à votre nom ; pour ${euros(OPTIONS.contenu)} HT par page, nous écrivons, illustrons et animons. Boutique ou site complet : [tous nos tarifs](/tarifs).`,
       etapes: [
         ['Cadrer', 'Ce que vos clients cherchent, la page qui leur répond.'],
         ['Construire', "Vitesse et lecture par Google contrôlées avant l'ouverture."],

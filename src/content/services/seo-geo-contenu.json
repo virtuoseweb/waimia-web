@@ -4,11 +4,11 @@
   "seoTitle_fr": "Agence SEO pour PME : référencement naturel à prix fixe",
   "seoTitle_en": "SEO agency for SMEs: organic search at a fixed price",
   "title_en": "SEO and organic search agency for SMEs · Waimia",
-  "description_fr": "Agence SEO pour PME : audit technique, pages et articles écrits pour Google et pour les réponses des IA, SEO local. Référencement naturel dès {{prix.web.pack.visibilite}} € HT par mois.",
+  "description_fr": "Agence SEO pour PME : articles écrits pour Google et pour les réponses des IA, audit technique, SEO local. Référencement naturel dès {{prix.web.seo.leger}} € HT par mois.",
   "description_en": "SEO agency for SMEs: technical audit, reviewed content, local SEO, every visit tracked through to the request. Organic search from €{{prix.web.pack.visibilite.en}} excl. VAT a month.",
   "slug": "seo-geo-contenu",
   "publishedAt": "2026-06-13T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": "acquisition",
   "tags": [
     "seo-geo-contenu",
@@ -20,8 +20,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agence SEO et référencement naturel : audit technique, rédaction de contenus et SEO local, avec suivi des positions, des clics et des demandes",
-    "priceRange": "de 649 à 3 290 € HT par mois",
-    "priceMin": 649,
+    "priceRange": "de 300 à 3 290 € HT par mois",
+    "priceMin": 300,
     "priceMax": 3290
   },
   "faq_fr": [
@@ -31,7 +31,7 @@
     },
     {
       "q": "Agence SEO, consultant ou freelance : que choisir ?",
-      "a": "Le référencement mêle trois métiers : la technique, la rédaction et les liens. Un freelance en tient souvent un ou deux. Un consultant vous dit quoi faire, et votre équipe le fait. Une agence prend les trois en charge, mois après mois. Chez Waimia, vous gardez un seul interlocuteur, Simon, de l'audit au point mensuel ; s'il faut un autre savoir-faire, il appelle un partenaire."
+      "a": "Le référencement mêle trois métiers : la technique, la rédaction et les liens. Un freelance en tient souvent un ou deux. Un consultant vous dit quoi faire, et votre équipe le fait. Une agence prend les trois en charge, mois après mois. Chez Waimia, vous gardez un seul interlocuteur, Simon, de l'audit au point mensuel ; s'il faut un autre savoir-faire, il appelle un partenaire. Vous êtes dans la métropole de Bordeaux ? La page consultant SEO à Bordeaux dit ce que vous recevez en trois mois, et quand une agence fera mieux."
     },
     {
       "q": "Faut-il refaire mon site avant de faire du SEO ?",
@@ -47,7 +47,7 @@
     },
     {
       "q": "En quoi Waimia diffère-t-elle d'une agence SEO classique ?",
-      "a": "Vous parlez à celui qui fait le travail, et les prix sont publiés, avec trois mois d'engagement, puis plus aucun. Les contenus et les accès vous restent. Nous construisons aussi des automatisations : en option, une demande venue de Google entre seule dans votre CRM. Les campagnes payantes forment un autre volet, la publicité en ligne."
+      "a": "Vous parlez à celui qui fait le travail, et les prix sont publiés. Les contenus et les accès vous restent. En option, une demande venue de Google entre seule dans votre CRM. Les campagnes payantes forment un autre volet, la publicité en ligne."
     },
     {
       "q": "Le SEO est-il le bon investissement pour mon entreprise ?",
@@ -92,7 +92,7 @@
       "kicker_en": "§ SEO agency · organic search",
       "h1_fr": "Agence SEO pour PME : un référencement naturel suivi <i class=\"acc\">jusqu'à la demande</i>",
       "h1_en": "SEO and organic search agency for SMEs, tracked <i class=\"acc\">through to the request</i>.",
-      "lede_fr": "Nous rendons vos pages trouvables sur ce que vos clients cherchent, puis nous suivons positions, clics et demandes reçues. Packs mensuels dès {{prix.web.pack.visibilite}} € HT.",
+      "lede_fr": "Nous rendons vos pages trouvables sur ce que vos clients cherchent, puis nous suivons positions, clics et demandes reçues. Dès {{prix.web.seo.leger}} € HT par mois.",
       "lede_en": "Our SEO agency makes your pages findable for your customers' queries, then tracks each visit through to the request in your CRM. Fixed-price monthly packs from €{{prix.web.pack.visibilite.en}} excl. VAT.",
       "badges": [
         {
@@ -145,20 +145,20 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "{{prix.web.pack.visibilite}} € HT par mois",
-          "label_fr": "Pack Visibilité, 3 pages optimisées et 2 articles par mois",
+          "value": "Dès {{prix.web.seo.leger}} € HT par mois",
+          "label_fr": "SEO et GEO Léger : {{prix.web.seo.articles}} articles, et le relevé de vos positions",
           "label_en": "excl. VAT a month, Visibility pack: 3 optimised pages and 2 articles a month",
           "emphasis": true
         },
         {
-          "value": "Audit, contenu, réponses des IA, SEO local",
-          "label_fr": "Tout cela est compris dans le pack",
+          "value": "{{prix.web.pack.visibilite}} € HT par mois",
+          "label_fr": "Pack Visibilité : 30 articles, audit, SEO local, entretien",
           "label_en": "technical audit, content, AI SEO, local SEO",
           "emphasis": false
         },
         {
           "value": "Chaque mois",
-          "label_fr": "Positions, clics et demandes reçues, relevés avec vous",
+          "label_fr": "Positions et clics relevés, page par page",
           "label_en": "every visit tied to a tracked request",
           "emphasis": false
         },
@@ -175,7 +175,7 @@
       "background": "paper",
       "kicker_fr": "§ Que fait une agence SEO pour une PME, et à quel prix ?",
       "kicker_en": "§ What is organic search?",
-      "statement_fr": "Une agence SEO pour PME corrige votre site, écrit les pages que vos clients cherchent sur Google, puis suit les demandes qui en viennent. Chez Waimia, ce référencement naturel coûte {{prix.web.pack.visibilite}} € HT par mois, avec trois mois d'engagement : trois pages optimisées et deux articles par mois. Comptez plusieurs mois avant un effet ; aucune place n'est promise.",
+      "statement_fr": "Une agence SEO pour PME corrige votre site, écrit les pages que vos clients cherchent sur Google, puis suit les demandes qui en viennent. Chez Waimia, le référencement naturel coûte {{prix.web.seo.leger}} € HT par mois pour {{prix.web.seo.articles}} articles, {{prix.web.pack.visibilite}} € pour 30 articles et le travail sur votre site, trois mois au moins. Aucune place n'est promise.",
       "statement_en": "Organic search (<i class=\"acc\">SEO</i>) means making your pages findable and relevant for your customers' queries, without paying for the click. Combined with useful content and request tracking, it forms inbound marketing: the customer finds you, instead of you soliciting them."
     },
     {
@@ -186,7 +186,7 @@
       "kicker_en": "§ What we deliver",
       "title_fr": "Ce que nous livrons, et ce qui vous reste",
       "title_en": "What we deliver, and what you keep",
-      "lead_fr": "Les contenus sont publiés sur votre site et vous appartiennent.",
+      "lead_fr": "Visibilité comprend tout ce qui suit ; Léger, le plan, les articles et le suivi. Les contenus sont à vous.",
       "lead_en": "The content is published on your site and belongs to you.",
       "items": [
         {
@@ -206,9 +206,9 @@
           "format_en": "PLAN"
         },
         {
-          "title_fr": "Les pages réécrites",
+          "title_fr": "Les articles et les pages",
           "title_en": "The rewritten pages",
-          "body_fr": "Notre <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a> les écrit ; elles sont publiées sur votre site, avec leur balisage.",
+          "body_fr": "Notre <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a> les écrit, avec leurs sources ; ils paraissent sur votre site.",
           "body_en": "Écrites avec notre <a href=\"/services/redaction-seo-contenu\">rédaction SEO</a>, puis publiées sur votre site avec leur balisage.",
           "format_fr": "CONTENU",
           "format_en": "CONTENT"
@@ -224,7 +224,7 @@
         {
           "title_fr": "Le suivi",
           "title_en": "The tracking",
-          "body_fr": "Positions, clics et demandes reçues, discutés chaque mois. Relier ce suivi à votre CRM est une option : {{prix.web.extra.outil}} € HT sur un site fait ou suivi par nous.",
+          "body_fr": "Positions, clics et demandes reçues, relevés chaque mois. Relier ce suivi à votre CRM est une option : {{prix.web.extra.outil}} € HT sur un site fait ou suivi par nous.",
           "body_en": "Rankings, Search Console and the requests that reached the CRM, recorded at regular intervals.",
           "format_fr": "SUIVI",
           "format_en": "TRACKING"
@@ -232,7 +232,7 @@
         {
           "title_fr": "Le SEO local et les citations IA",
           "title_en": "Local SEO and AI citations",
-          "body_fr": "Compris aussi. Le <a href=\"/services/seo-local\">SEO local</a> : fiche Google, pages par ville, avis. Le <a href=\"/services/referencement-ia\">référencement IA</a> : vos pages mises en état d'être citées par ChatGPT, Gemini ou Perplexity.",
+          "body_fr": "Le <a href=\"/services/seo-local\">SEO local</a> : fiche Google, pages par ville, avis. Le <a href=\"/services/referencement-ia\">référencement IA</a> : vos pages mises en état d'être citées par ChatGPT, Gemini ou Perplexity.",
           "body_en": "Si vos clients sont dans une zone, le <a href=\"/services/seo-local\">SEO local</a> : fiche Google, pages par ville, avis. Si vos prospects interrogent les IA, le <a href=\"/services/referencement-ia\">référencement IA</a>.",
           "format_fr": "LOCAL ET IA",
           "format_en": "LOCAL AND AI"
@@ -294,7 +294,7 @@
           "num": "02",
           "title_fr": "Audit technique et sémantique",
           "title_en": "Technical and semantic audit",
-          "meta_fr": "Compris dans le pack",
+          "meta_fr": "Compris dans le pack Visibilité",
           "meta_en": "Ranked action list",
           "body_fr": "Indexation, structure, vitesse, liens entre vos pages : nous contrôlons tout, puis nous classons les actions.",
           "body_en": "Indexing, structure, speed and internal linking are checked. You get a ranked action list."
@@ -321,9 +321,9 @@
           "num": "05",
           "title_fr": "Suivi des demandes",
           "title_en": "Request tracking",
-          "meta_fr": "Point mensuel",
+          "meta_fr": "Chaque mois",
           "meta_en": "Monthly review",
-          "body_fr": "Positions, clics et demandes reçues se discutent au point mensuel. Comptez plusieurs mois avant un effet.",
+          "body_fr": "Positions, clics et demandes reçues sont relevés chaque mois. Comptez plusieurs mois avant un effet.",
           "body_en": "Rankings, Search Console and the requests that reached the CRM are discussed at the monthly review. Allow several months before an effect."
         }
       ]
@@ -332,19 +332,44 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"kpi-seo\">Quels KPI SEO suivre ? Quatre chiffres suffisent à une PME</h2>\n<p>Être bien placé ne suffit pas, encore faut-il qu'on vous écrive. Chaque mois, nous lisons ces indicateurs dans cet ordre :</p>\n<ul>\n<li>les demandes reçues, et la page par laquelle chacune est arrivée : le seul des quatre qui parle de vos ventes ;</li>\n<li>les clics, dans Search Console, l'outil gratuit de Google : qui a choisi votre page, et en tapant quoi ;</li>\n<li>les impressions, le nombre de fois où une page a été montrée : elles bougent avant les clics ;</li>\n<li>les pages indexées : une page que Google ignore ne sortira nulle part.</li>\n</ul>\n<p>Vous ignorez combien de vos pages Google a indexées ? <a href=\"/contact?offer=seo-geo-contenu&intent=audit\">Réservez l'audit gratuit</a>, 45 minutes en visio : vous le saurez par écrit.</p>\n<p>Les positions se lisent requête par requête. Un <a href=\"/services/site-internet-expert-comptable\">cabinet comptable</a> gagne ses clients sur des recherches locales et précises : une dizaine bien choisies lui suffisent.</p>\n<p>Quant aux notes d'autorité des outils, elles ne viennent pas de Google : elles servent à comparer deux sites, pas à juger un mois de travail.</p>\n<p>Tout cela prend des mois. S'il vous faut des rendez-vous plus tôt, la <a href=\"/services/prospection-automatisee\">prospection B2B</a> va chercher les clients au lieu de les attendre.</p>\n<h2 id=\"backlink\">Un backlink, c'est le lien d'un autre site vers le vôtre</h2>\n<p>Google s'en sert pour <a href=\"https://developers.google.com/search/docs/ranking/ranking-systems-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">savoir de quoi parle une page et si elle est utile</a>.</p>\n<p>Les premiers à obtenir sont déjà autour de vous : la page partenaires d'un fournisseur, l'annuaire de votre fédération, un ancien client, un article du journal local.</p>\n<p>Un guide que vos confrères citent en amène d'autres.</p>\n<p>Acheter des liens pour monter dans les résultats est <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">contraire aux règles de Google</a>.</p>\n<p>Un lien payé se déclare, avec la mention « sponsored » dans son code : c'est ainsi que nous posons ceux du pack Acquisition.</p>",
+      "html_fr": "<h2 id=\"kpi-seo\">Quels KPI SEO suivre ? Quatre chiffres suffisent à une PME</h2>\n<p>Être bien placé ne suffit pas, encore faut-il qu'on vous écrive. Chaque mois, nous lisons ces indicateurs dans cet ordre :</p>\n<ul>\n<li>les demandes reçues, et la page par laquelle chacune est arrivée : le seul des quatre qui parle de vos ventes ;</li>\n<li>les clics, dans Search Console, l'outil gratuit de Google : qui a choisi votre page, et en tapant quoi ;</li>\n<li>les impressions, le nombre de fois où une page a été montrée : elles bougent avant les clics ;</li>\n<li>les pages indexées : une page que Google ignore ne sortira nulle part.</li>\n</ul>\n<p>Vous ignorez combien de vos pages Google a indexées ? <a href=\"/contact?offer=seo-geo-contenu&intent=audit\">Réservez l'audit gratuit</a>, 45 minutes en visio : vous le saurez par écrit.</p>\n<p>Les positions se lisent requête par requête. Un <a href=\"/services/site-internet-expert-comptable\">cabinet comptable</a> gagne ses clients sur des recherches locales et précises : une dizaine bien choisies lui suffisent.</p>\n<p>Quant aux notes d'autorité des outils, elles ne viennent pas de Google : elles servent à comparer deux sites, pas à juger un mois de travail.</p>\n<p>Tout cela prend des mois. S'il vous faut des rendez-vous plus tôt, la <a href=\"/services/prospection-automatisee\">prospection B2B</a> va chercher les clients au lieu de les attendre.</p>\n<h2 id=\"backlink\">Un backlink, c'est le lien d'un autre site vers le vôtre</h2>\n<p>Google s'en sert pour <a href=\"https://developers.google.com/search/docs/ranking/ranking-systems-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">savoir de quoi parle une page et si elle est utile</a>.</p>\n<p>Les premiers à obtenir sont déjà autour de vous : la page partenaires d'un fournisseur, l'annuaire de votre fédération, un ancien client, un article du journal local.</p>\n<p>Un guide que vos confrères citent en amène d'autres.</p>\n<p>Acheter des liens pour monter dans les résultats est <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">contraire aux règles de Google</a>.</p>\n<p>Un lien payé se déclare, avec la mention « sponsored » dans son code : c'est ainsi que nous posons ceux du pack Acquisition.</p>\n<h2 id=\"leger-ou-visibilite\">{{prix.web.seo.articles}} ou 30 articles par mois : quelle formule prendre ?</h2>\n<p>Léger, si votre site est en état et si quelqu'un peut relire. Visibilité, si des pages sont aussi à reprendre.</p>\n<p>La règle est la même : un article répond à une question cherchée, que votre site ne traite pas. Une page complétée compte pour un article.</p>\n<p>Une personne relit chaque texte et en garde les sources, car Google <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr#scaled-content\" rel=\"noopener noreferrer\" target=\"_blank\">sanctionne les pages produites en nombre</a> et sans intérêt pour le lecteur.</p>\n<p>À 30 articles par mois, il faut 30 vraies questions. S'il n'en reste plus, nous complétons vos pages. <a href=\"/services/redaction-seo-contenu#combien-d-articles\">Le tableau</a> compare les deux.</p>",
       "html_en": "<h2 id=\"kpi-seo\">Quels KPI SEO suivre ? Quatre chiffres suffisent à une PME</h2>\n<p>Être bien placé ne suffit pas, encore faut-il qu'on vous écrive. Au point mensuel, nous lisons ces indicateurs dans cet ordre :</p>\n<ul>\n<li>les demandes reçues, et la page par laquelle chacune est arrivée : le seul des quatre qui parle de vos ventes ;</li>\n<li>les clics, dans Search Console, l'outil gratuit de Google : qui a choisi votre page, et en tapant quoi ;</li>\n<li>les impressions, le nombre de fois où une page a été montrée : elles bougent avant les clics ;</li>\n<li>les pages indexées : une page que Google ignore ne sortira nulle part.</li>\n</ul>\n<p>Les positions se lisent requête par requête. Un <a href=\"/services/site-internet-expert-comptable\">cabinet comptable</a> gagne ses clients sur des recherches locales et précises : une dizaine bien choisies lui suffisent. Quant aux notes d'autorité des outils, elles ne viennent pas de Google : elles servent à comparer deux sites, pas à juger un mois de travail.</p>\n<p>Tout cela prend des mois. S'il vous faut des rendez-vous plus tôt, la <a href=\"/services/prospection-automatisee\">prospection B2B</a> va chercher les clients au lieu de les attendre.</p>\n<h2 id=\"backlink\">Un backlink, c'est le lien d'un autre site vers le vôtre</h2>\n<p>Google s'en sert pour <a href=\"https://developers.google.com/search/docs/appearance/ranking-systems-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">savoir de quoi parle une page et si elle est utile</a>. Les premiers à obtenir sont déjà autour de vous : la page partenaires d'un fournisseur, l'annuaire de votre fédération, un client chez qui vous avez travaillé, un article du journal local. Un guide que vos confrères citent en amène d'autres.</p>\n<p>Acheter des liens pour monter dans les résultats est <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">contraire aux règles de Google</a>. Un lien payé se déclare, avec la mention « sponsored » dans son code : c'est ainsi que nous posons ceux du pack Acquisition.</p>"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ Trois packs, prix fixes",
+      "kicker_fr": "§ Prix fixes, sans devis",
       "kicker_en": "§ Three packs, fixed prices",
-      "h2_fr": "Combien coûte une agence SEO ? {{prix.web.pack.visibilite}} € HT par mois chez Waimia",
+      "h2_fr": "Combien coûte une agence SEO ? Dès {{prix.web.seo.leger}} € HT par mois chez Waimia",
       "h2_en": "Price of organic search",
-      "lede_fr": "Trois pages optimisées, deux articles et trente mots-clés suivis. Le <a href=\"/tarifs/marketing-digital\">prix est fixe</a>, sans devis, avec trois mois d'engagement ; Semrush et Ahrefs sont inclus.",
+      "lede_fr": "Léger écrit des articles ; Visibilité en écrit six fois plus et travaille aussi le site. Les <a href=\"/tarifs/marketing-digital\">prix sont fixes</a>, avec trois mois d'engagement.",
       "lede_en": "Ongoing SEO is sold as a monthly pack, at a fixed price with no quote. 3-month commitment, then cancellable. Semrush and Ahrefs are included.",
       "tiers": [
+        {
+          "name_fr": "SEO et GEO Léger",
+          "name_en": "SEO et GEO Léger",
+          "price": "{{prix.web.seo.leger}} €",
+          "period_fr": "par mois · HT",
+          "period_en": "per month · ex VAT",
+          "features_fr": [
+            "{{prix.web.seo.articles}} articles par mois, relus, avec leurs sources",
+            "Mots-clés : volume, difficulté, et ceux de vos concurrents",
+            "Positions, liens reçus et citations par les IA, relevés chaque mois",
+            "Ni entretien, ni pages retravaillées"
+          ],
+          "features_en": [
+            "{{prix.web.seo.articles}} articles par mois, relus, avec leurs sources",
+            "Mots-clés : volume, difficulté, et ceux de vos concurrents",
+            "Positions, liens reçus et citations par les IA, relevés chaque mois",
+            "Ni entretien, ni pages retravaillées"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=seo-geo-contenu&intent=seo-leger",
+            "variant": "ghost"
+          }
+        },
         {
           "name_fr": "Visibilité",
           "name_en": "Visibility",
@@ -353,8 +378,8 @@
           "period_en": "per month · ex VAT",
           "features_fr": [
             "Maintenance Essentielle du site et amélioration continue",
-            "3 pages optimisées et 2 articles par mois, écrits pour Google et pour être cités par ChatGPT, Gemini ou Perplexity",
-            "30 mots-clés suivis, Search Console",
+            "30 articles et 3 pages retravaillées par mois, pour Google et pour être cités par ChatGPT, Gemini ou Perplexity",
+            "30 mots-clés suivis, Search Console ; Semrush et Ahrefs inclus",
             "Vos nouvelles pages signalées à Google et à Bing",
             "8 inscriptions par mois dans des annuaires",
             "Point mensuel"
@@ -415,7 +440,7 @@
             "Maintenance Boutique, avec suivi SEO mensuel",
             "Publicité et conversion sur les 4 canaux, 4 tests A/B par mois",
             "Gestion des opérations : e-mails, devis, fournisseurs, catalogue, stock, SAV",
-            "Jusqu'à 150 demandes et 40 fiches produits par mois"
+            "150 demandes et 40 fiches produits par mois. Au-delà, les demandes sont traitées sans supplément ; deux mois de suite, un nouveau prix est proposé"
           ],
           "features_en": [
             "Everything in the Acquisition pack",
@@ -432,7 +457,7 @@
           }
         }
       ],
-      "footnote_fr": "Vous hésitez entre deux packs ? L'audit gratuit, 45 minutes en visio, vous répond par écrit. Pour comparer, l'agence <a href=\"https://www.eskimoz.fr/agence-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Eskimoz</a> annonce 1 600 à 5 000 € par mois pour une PME, création de liens comprise (décembre 2026). Chez nous, les liens viennent avec le pack Acquisition ou en option : {{prix.web.option.netlinking}} € HT le lot de trois liens sponsorisés, signalés comme tels. Chaque pack coûte 14 à 18 % de moins que ses éléments pris séparément. Sans pack, le suivi SEO mensuel (positions, Search Console, conseils écrits) est inclus dans la maintenance Boutique à {{prix.web.maintenance.boutique}} € HT par mois. Le budget publicitaire se paie directement aux plateformes.",
+      "footnote_fr": "Les relevés viennent de <a href=\"https://treg.to/ai-seo\" rel=\"noopener noreferrer\" target=\"_blank\">treg</a>, et de votre Search Console si vous nous l'ouvrez. Léger est neuf : pas encore de cas client. Pour comparer, l'agence <a href=\"https://www.eskimoz.fr/agence-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Eskimoz</a> annonce 1 600 à 5 000 € par mois pour une PME, création de liens comprise (décembre 2026). Chez nous, les liens viennent avec le pack Acquisition ou en option : {{prix.web.option.netlinking}} € HT le lot de trois liens sponsorisés, signalés comme tels.",
       "footnote_en": "Each pack costs 14 to 18% less than its parts bought separately. Link building option: €{{prix.web.option.netlinking.en}} excl. VAT per batch of 3 sponsored links, marked rel=\"sponsored\". Without a pack, monthly SEO monitoring (rankings, Search Console, written advice) is part of the Shop maintenance plan at €{{prix.web.maintenance.boutique.en}} excl. VAT a month. We promise no specific ranking. The ad budget is paid directly to the platforms."
     },
     {
@@ -470,8 +495,8 @@
         {
           "q_fr": "Agence SEO, consultant ou freelance : que choisir ?",
           "q_en": "Agence SEO, consultant ou freelance : que choisir ?",
-          "a_fr": "Le référencement mêle trois métiers : la technique, la rédaction et les liens. Un freelance en tient souvent un ou deux. Un consultant vous dit quoi faire, et votre équipe le fait. Une agence prend les trois en charge, mois après mois. Chez Waimia, vous gardez un seul interlocuteur, Simon, de l'audit au point mensuel ; s'il faut un autre savoir-faire, il appelle un partenaire.",
-          "a_en": "Le référencement mêle trois métiers : la technique, la rédaction et les liens. Un freelance en tient souvent un ou deux. Un consultant vous dit quoi faire, et votre équipe le fait. Une agence prend les trois en charge, mois après mois. Chez Waimia, vous gardez un seul interlocuteur, Simon, de l'audit au point mensuel ; s'il faut un autre savoir-faire, il appelle un partenaire."
+          "a_fr": "Le référencement mêle trois métiers : la technique, la rédaction et les liens. Un freelance en tient souvent un ou deux. Un consultant vous dit quoi faire, et votre équipe le fait. Une agence prend les trois en charge, mois après mois. Chez Waimia, vous gardez un seul interlocuteur, Simon, de l'audit au point mensuel ; s'il faut un autre savoir-faire, il appelle un partenaire. Vous êtes dans la métropole de Bordeaux ? La page <a href=\"/implantations/bordeaux/consultant-seo\">consultant SEO à Bordeaux</a> dit ce que vous recevez en trois mois, et quand une agence fera mieux.",
+          "a_en": "Le référencement mêle trois métiers : la technique, la rédaction et les liens. Un freelance en tient souvent un ou deux. Un consultant vous dit quoi faire, et votre équipe le fait. Une agence prend les trois en charge, mois après mois. Chez Waimia, vous gardez un seul interlocuteur, Simon, de l'audit au point mensuel ; s'il faut un autre savoir-faire, il appelle un partenaire. Vous êtes dans la métropole de Bordeaux ? La page <a href=\"/implantations/bordeaux/consultant-seo\">consultant SEO à Bordeaux</a> dit ce que vous recevez en trois mois, et quand une agence fera mieux."
         },
         {
           "q_fr": "Faut-il refaire mon site avant de faire du SEO ?",
@@ -494,7 +519,7 @@
         {
           "q_fr": "En quoi Waimia diffère-t-elle d'une agence SEO classique ?",
           "q_en": "How does Waimia differ from a classic SEO agency?",
-          "a_fr": "Vous parlez à celui qui fait le travail, et les prix sont publiés, avec trois mois d'engagement, puis plus aucun. Les contenus et les accès vous restent. Nous construisons aussi des automatisations : en option, une demande venue de Google entre seule dans votre CRM. Les campagnes payantes forment un autre volet, la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
+          "a_fr": "Vous parlez à celui qui fait le travail, et les prix sont publiés. Les contenus et les accès vous restent. En option, une demande venue de Google entre seule dans votre CRM. Les campagnes payantes forment un autre volet, la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
           "a_en": "Waimia is an automation and AI studio, built on Claude: here SEO is wired to the CRM and to automation, and the content and access stay yours. Prices are fixed and published, the commitment is 3 months then cancellable, and we promise no specific ranking. Paid campaigns are another strand, online advertising."
         },
         {
@@ -530,6 +555,11 @@
   ],
   "sources": [
     {
+      "name": "Google Search Central, règles sur le spam : achat de liens, lues le 25 décembre 2026",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=fr",
+      "type": "enterprise"
+    },
+    {
       "name": "Google Search Central, Discover : images d'au moins 1 200 px de large, visites moins prévisibles que celles de la recherche, lu le 25 décembre 2026",
       "url": "https://developers.google.com/search/docs/appearance/google-discover?hl=fr",
       "type": "enterprise"
@@ -540,13 +570,18 @@
       "type": "enterprise"
     },
     {
-      "name": "Google Search Central, règles sur le spam : achat de liens, lues le 25 décembre 2026",
-      "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=fr",
+      "name": "Google Search Central, règles sur le spam : utilisation abusive de contenu à grande échelle (page du 7 décembre 2026), lues le 26 décembre 2026",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=fr#scaled-content",
       "type": "enterprise"
     },
     {
       "name": "Eskimoz, agence SEO : budget annoncé pour une PME, lu le 25 décembre 2026",
       "url": "https://www.eskimoz.fr/agence-seo/",
+      "type": "enterprise"
+    },
+    {
+      "name": "treg, ce que l'outil lit pour le référencement : mots-clés, concurrents, liens, réponses des IA, Search Console, lu le 26 décembre 2026",
+      "url": "https://treg.to/ai-seo",
       "type": "enterprise"
     }
   ]

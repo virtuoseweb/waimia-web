@@ -64,8 +64,28 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, confidentialité : lieu de stockage des données",
+      "name": "Anthropic, confidentialité : où sont les serveurs, où sont stockées les données, lu le 25 décembre 2026",
       "url": "https://privacy.claude.com/en/articles/7996890",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, documentation : l'application de bureau branchée sur un fournisseur de cloud, et où vont les données, lue le 25 décembre 2026",
+      "url": "https://claude.com/docs/third-party/claude-desktop/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Amazon Bedrock, fiche de Claude Sonnet 5.5 : profil européen et régions, lue le 25 décembre 2026",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Cloud, lieu de traitement des modèles Claude, dont la zone Union européenne, lu le 25 décembre 2026",
+      "url": "https://docs.cloud.google.com/gemini/platform/resources/data-residency",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft Learn, modèles Claude dans Microsoft Copilot : traitement dans l'Union européenne depuis le 9 décembre 2026, lu le 25 décembre 2026",
+      "url": "https://learn.microsoft.com/fr-fr/copilot/implement/connect-to-ai-subprocessor",
       "type": "enterprise"
     },
     {
@@ -172,7 +192,7 @@
     },
     {
       "q": "Claude est-il français, et où vont mes données ?",
-      "a": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. L'application range vos données aux États-Unis, sans option européenne : un hébergement en Europe passe par l'API, chez Amazon Bedrock ou Google, donc par un projet technique."
+      "a": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. Avec un compte Claude, vos données sont stockées aux États-Unis. Pour les garder en Europe, passez par Amazon Bedrock (modèles Opus, Sonnet et Haiku 5.5) ou par Google Cloud (5.6 compris), avec l'application de bureau si vous voulez. Dans Microsoft Copilot, votre administrateur peut limiter Claude Opus 5.5 et Sonnet 5.5 à l'Europe depuis le 9 décembre 2026."
     }
   ],
   "faq_en": [
@@ -276,7 +296,7 @@
       "question_en": "What is Claude AI?",
       "term_fr": "Claude IA",
       "term_en": "Claude AI",
-      "answer_fr": "Claude est l'assistant d'intelligence artificielle d'Anthropic. Il lit vos documents, écrit, calcule, code et prépare des fichiers, dans le navigateur, sur ordinateur ou sur téléphone. Il est gratuit pour essayer ; l'abonnement individuel Pro coûte 21,60 € par mois en France, TVA comprise. Au travail, prenez un compte Team : sauf réglage contraire, vos échanges n'y servent pas à entraîner les modèles.",
+      "answer_fr": "Claude est l'assistant d'intelligence artificielle d'Anthropic. Il lit vos documents, écrit, calcule, code et prépare des fichiers, dans le navigateur, sur ordinateur ou sur téléphone. Il est gratuit pour essayer ; l'abonnement individuel Pro coûte 21,60 € par mois en France, TVA comprise. Au travail, prenez un compte Team : sauf réglage contraire, vos échanges n'y servent pas à entraîner les modèles. Vous êtes dix au plus ? J'<a href=\"/services/licences-claude-team-enterprise\">installe Claude Team</a> à prix fixe, {{prix.claude.team}} € HT : les sièges, la sécurité, les règles d'usage, trois skills et deux heures de prise en main.",
       "answer_en": "Claude AI means Claude, the artificial intelligence assistant made by Anthropic. You write to it, or talk to it aloud: it reads your documents, drafts, analyses, produces files and, depending on the tool, acts on your computer or in your code. It opens in the browser, on your phone and on your computer, with a free plan to try it."
     },
     {
@@ -558,7 +578,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"avis-claude\">Mon avis sur Claude IA, après l'avoir installé chez des clients</h2>\n<p>Je déploie Claude par défaut chez mes clients. C'est un choix d'outillage : je n'ai mesuré nulle part qu'il écrit mieux que les autres. Je vends aussi son installation, lisez donc mon avis en le sachant.</p>\n<p><strong>Ce qui me le fait choisir.</strong> Une consigne écrite une fois devient un skill que toute l'équipe réutilise, et l'administrateur décide quels logiciels sont branchés. Chez Createca, un centre d'art-thérapie de Bordeaux, l'équipe demande une modification de son site en français. L'agent la prépare, la vérifie, la résume, et attend l'accord avant de publier.</p>\n<p><strong>Ce qui m'agace.</strong> Les données de l'application sont stockées aux États-Unis, sans option européenne. La limite d'usage peut tomber au milieu d'un dossier. Il ne crée ni photo ni illustration. Et, comme les autres assistants, il peut se tromper avec aplomb.</p>\n<p>Vous hésitez entre plusieurs outils ? Donnez les cinq mêmes tâches à deux d'entre eux pendant une semaine, et gardez celui que vous corrigez le moins.</p>",
+      "html_fr": "<h2 id=\"avis-claude\">Mon avis sur Claude IA, après l'avoir installé chez des clients</h2>\n<p>C'est l'assistant que j'ouvre tous les jours, et celui que je trouve le meilleur. Voilà pourquoi je le conseille. C'est l'avis d'un utilisateur : je n'ai mesuré nulle part qu'il fait mieux que les autres. Je vends aussi son installation, lisez-moi en le sachant.</p>\n<p><strong>Ce qui me le fait choisir.</strong> De ceux que j'utilise, c'est le plus stable et le plus performant. Et il vise d'abord les professionnels, depuis le début : une consigne écrite une fois devient un skill que toute l'équipe réutilise, et l'administrateur décide quels logiciels sont branchés. Chez Createca, un centre d'art-thérapie de Bordeaux, l'équipe demande une modification de son site en français. L'agent la prépare, la vérifie, la résume, et attend l'accord avant de publier.</p>\n<p><strong>Où vont vos données.</strong> Avec un compte Claude, <a href=\"https://privacy.claude.com/fr/articles/7996890\" target=\"_blank\" rel=\"noopener noreferrer\">elles sont stockées aux États-Unis</a>. Si elles doivent rester en Europe, il y a un autre chemin : appelé par <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" target=\"_blank\" rel=\"noopener noreferrer\">Amazon Bedrock</a> ou par <a href=\"https://docs.cloud.google.com/gemini/platform/resources/data-residency\" target=\"_blank\" rel=\"noopener noreferrer\">Google Cloud</a>, Claude peut être réglé pour tout traiter dans l'Union européenne. <a href=\"https://claude.com/docs/third-party/claude-desktop/overview\" target=\"_blank\" rel=\"noopener noreferrer\">L'application de bureau s'y branche aussi</a> et garde alors l'historique sur votre ordinateur. Dans <a href=\"/blog/claude-microsoft-copilot-pme\">Microsoft Copilot</a>, c'est possible depuis le 9 décembre 2026, sur un réglage de votre administrateur.</p>\n<p><strong>Ce qui m'agace.</strong> La limite d'usage peut tomber au milieu d'un dossier. Il ne crée ni photo ni illustration. Et, comme les autres assistants, il peut se tromper avec aplomb.</p>\n<p>Vous hésitez entre plusieurs outils ? Donnez les cinq mêmes tâches à deux d'entre eux pendant une semaine, et gardez celui que vous corrigez le moins.</p>",
       "html_en": "<h2 id=\"avis-claude\">Mon avis sur Claude IA, après l'avoir installé chez des clients</h2>\n<p>Je déploie Claude par défaut chez mes clients. C'est un choix d'outillage : je n'ai mesuré nulle part qu'il écrit mieux que les autres. Je vends aussi son installation, lisez donc mon avis en le sachant.</p>\n<p><strong>Ce qui me le fait choisir.</strong> Une consigne écrite une fois devient un skill que toute l'équipe réutilise, et l'administrateur décide quels logiciels sont branchés. Chez Createca, un centre d'art-thérapie de Bordeaux, l'équipe demande une modification de son site en français. L'agent la prépare, la vérifie, la résume, et attend l'accord avant de publier.</p>\n<p><strong>Ce qui m'agace.</strong> Les données de l'application sont stockées aux États-Unis, sans option européenne. La limite d'usage peut tomber au milieu d'un dossier. Il ne crée ni photo ni illustration. Et, comme les autres assistants, il peut se tromper avec aplomb.</p>\n<p>Vous hésitez entre plusieurs outils ? Donnez les cinq mêmes tâches à deux d'entre eux pendant une semaine, et gardez celui que vous corrigez le moins.</p>"
     },
     {
@@ -634,7 +654,7 @@
         {
           "q_fr": "Claude est-il français, et où vont mes données ?",
           "q_en": "Claude est-il français, et où vont mes données ?",
-          "a_fr": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. L'application range vos données aux États-Unis, sans option européenne : un hébergement en Europe passe par l'API, chez Amazon Bedrock ou Google, donc par un projet technique.",
+          "a_fr": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. Avec un compte Claude, vos données sont stockées aux États-Unis. Pour les garder en Europe, passez par Amazon Bedrock (modèles Opus, Sonnet et Haiku 5.5) ou par Google Cloud (5.6 compris), avec l'application de bureau si vous voulez. Dans Microsoft Copilot, votre administrateur peut limiter Claude Opus 5.5 et Sonnet 5.5 à l'Europe depuis le 9 décembre 2026.",
           "a_en": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco. Il parle français et répond dans la langue de votre message. L'application range vos données aux États-Unis, sans option européenne : un hébergement en Europe passe par l'API, chez Amazon Bedrock ou Google, donc par un projet technique."
         }
       ]

@@ -55,7 +55,8 @@ const J = TEINTES.sites.jour;
 export const cssOuverture = `
 #heros.rt-h{--tv-mu:${J.fond};--tv-av:${J.fond};--o1:10px;--o2:13px}
 .tv .tv-act .btn-2{background:none;color:var(--encre)!important}
-.page{--hc:606px;--so:300px;--vis:clamp(60px,100vh - 688px,300px)}
+/* la caisse est coupée à sa hauteur : douze options font trois rangées de quatre, six de deux au téléphone, et « Tout effacer » a la sienne. Une option de plus demande une rangée de plus ici */
+.page{--hc:678px;--so:300px;--vis:clamp(60px,100vh - 688px,300px)}
 .rt-h h1{font-size:calc(min(84px,6.6vh,(var(--tv-l) - 2*var(--tv-p))/14.4)*var(--ech))!important}.rt-h .lede{max-width:none;margin:0 0 14px!important;font-size:var(--petit);line-height:1.45;color:var(--encre-2);text-align:center;text-wrap:balance}
 .rt-h .tv-q li{min-height:46px}.tv .tv-q a.tv-qn{color:var(--encre);text-decoration-thickness:2px;text-decoration-color:var(--trait)}.tv .tv-q a.tv-qn:hover{text-decoration-color:currentColor}
 .rt-h .tv-gens{pointer-events:none}.rt-aff{font-family:var(--titre);font-weight:800;font-size:clamp(24px,2.4vw,36px);line-height:1;letter-spacing:-.015em;white-space:nowrap;color:var(--lum);font-variant-numeric:tabular-nums}
@@ -72,19 +73,19 @@ export const cssOuverture = `
 .rt-k button:hover{translate:0 3px;box-shadow:0 6px 0 var(--b76)}.rt-k button:active{translate:0 8px;box-shadow:0 1px 0 var(--trait)}.rt-k button:focus-visible,.rt-e button:focus-visible{outline:4px solid var(--btn);outline-offset:2px}
 .rt-k button[aria-disabled=true]{background-color:var(--b76);box-shadow:0 9px 0 var(--b58);cursor:default;translate:0 0}.rt-pris button,.rt-pris button[aria-disabled=true]{background-color:var(--lum)}.rt-k .tv-kn{font-size:clamp(16.500px,1.25vw,18px)}.rt-k .tv-kx{font-size:17px}[aria-disabled=true] .tv-kx{color:var(--encre)}
 .rt-q{position:absolute;z-index:1;right:12px;top:9px;min-width:30px;height:26px;padding:0 7px;border-radius:13px;display:grid;place-items:center;background:var(--nuit);color:var(--lum);font-size:16px;line-height:1;font-variant-numeric:tabular-nums}.rt-q:empty{display:none}
-.rt-c0 button{background-color:var(--b90);align-items:center}
+.rt-c0{grid-column:1/-1;--hk:60px}.rt-c0 button{background-color:var(--b90);align-items:center}
 .rt-e button{font:inherit;font-size:17px;line-height:1.2;min-height:48px;padding:6px 18px;border:0;border-radius:12px;background:none;color:var(--sur-champ);box-shadow:inset 0 0 0 2px var(--b76);cursor:pointer;text-align:left}.rt-e button b{color:var(--lum)}.rt-e button:hover{background:var(--c3)}
 /* une fenêtre étroite : le mot de Simon passe sous les boutons */
 @media (min-width:901px) and (max-width:1180px){.rt-h .tv-qd{white-space:nowrap}.rt-h .tv-qm{font-size:19px}.rt-h .tv-act{flex-wrap:wrap}.rt-h .tv-r0 .qui,.rt-h .tv-pt2{flex:1 1 100%;max-width:none}.rt-h .tv-r0 .qui .qt{max-width:none}.rt-s .tv-k label{flex-direction:column;align-items:flex-start;justify-content:center}.rt-k .tv-kn{font-size:16px}.rt-k button{padding-inline:10px}.rt-k .tv-kx{letter-spacing:-.02em}.rt-q{right:8px;top:auto;bottom:18px}}
 /* hors du téléphone, la caisse a ses personnages en grand, sur son plateau */
 @media (min-width:901px){.rt-h .tv-ecran>.tv-gm{display:none}}
 /* au téléphone : les sites en pile, les options sur deux colonnes ; la bande du haut, l'écran et les deux personnages, reste sous le menu tant qu'on appuie */
-@media (max-width:900px){.page{--hc:1046px;--so:330px;--vis:clamp(36px,100svh - 690px,230px)}.rt-h h1{font-size:calc(min(46px,7.2vw)*var(--ech))!important;line-height:calc(min(46px,7.8vw)*1.02*var(--ech))!important}/* « du SEO et de la publicité » tient sur une ligne ; l'interligne garde la hauteur du titre, donc l'endroit où la caisse coupe le ticket */.rt-h .lede{font-size:16px;line-height:1.4;margin-bottom:8px!important;text-wrap:pretty}
+@media (max-width:900px){.page{--hc:1114px;--so:330px;--vis:clamp(36px,100svh - 690px,230px)}.rt-h h1{font-size:calc(min(46px,7.2vw)*var(--ech))!important;line-height:calc(min(46px,7.8vw)*1.02*var(--ech))!important}/* « du SEO et de la publicité » tient sur une ligne ; l'interligne garde la hauteur du titre, donc l'endroit où la caisse coupe le ticket */.rt-h .lede{font-size:16px;line-height:1.4;margin-bottom:8px!important;text-wrap:pretty}
 .rt-h .tv-q li{min-height:0;padding-bottom:5px}.rt-h .tv-qm{text-align:right;grid-area:1/2/3/3}.rt-h .tv-q li{grid-template-rows:auto 1fr;padding-bottom:7px}.rt-u{display:block;font-family:var(--texte);font-weight:400;font-size:16px;letter-spacing:0;color:var(--encre-2);margin-top:1px}.rt-h .tv-qn{font-size:19px;min-height:24px}.rt-h .fil ol{white-space:nowrap}.rt-h .fil li:last-child{min-width:0}.rt-h .fil [aria-current]{overflow:hidden;text-overflow:ellipsis}
 .rt-t0{font-size:19px}.rt-l li{font-size:18px;min-height:36px;padding-block:4px}.rt-to{height:82px;font-size:21px}.rt-to::before{inset:0 6px}.rt-to .tv-ch{font-size:min(42px,10.8vw)}.rt-pa{text-align:left;margin:10px 0 14px!important}.rt-tk{padding-block:16px 18px}
 .rt-h .tv-ecran{position:sticky;top:56px;z-index:4;width:auto;height:112px;margin:0;padding:0;border-radius:0;box-shadow:none;background:linear-gradient(90deg,var(--nuit) 5px,var(--champ) 0 calc(100% - 5px),var(--b45) 0)}.rt-h .tv-ecran::before{content:"";position:absolute;left:50%;top:11px;width:min(54vw,270px);height:92px;translate:-50% 0;background:var(--avant);border-radius:10px}.rt-h .tv-ecran>*{position:relative}.rt-h .tv-ecran h2{max-width:min(52vw,262px)}.rt-h .tv-ecran>.tv-gm{position:absolute;inset:0;display:block;width:100%;height:112px;overflow:visible}.rt-aff{font-size:min(24px,6.2vw)}
 .rt-s{grid-template-columns:minmax(0,1fr);--hk:60px;gap:8px}.rt-o{grid-template-columns:repeat(2,minmax(0,1fr));--hk:84px;gap:8px;margin-top:10px}.rt-e{grid-template-columns:minmax(0,1fr);gap:8px;margin-top:10px}.rt-e button{height:56px;font-size:16px;padding:4px 14px}.rt-s .tv-k label{padding:0 16px}.rt-s .tv-kn{font-size:19px}.rt-k button{padding:0 11px}.rt-k .tv-kn{font-size:16.500px;text-wrap:pretty}.rt-q{right:8px;top:auto;bottom:18px}}
 @media (max-width:640px) and (max-height:760px){.rt-h .tv-ecran{height:72px}.rt-h .tv-ecran::before{left:9px;right:9px;width:auto;translate:none;top:5px;height:60px}.rt-h .tv-ecran h2{max-width:none}}
-@media (max-width:374px){.page{--hc:1130px}.rt-o{--hk:98px}.rt-k .tv-kx{white-space:normal}}
+@media (max-width:374px){.page{--hc:1198px}.rt-o{--hk:98px}.rt-k .tv-kx{white-space:normal}}
 @media (max-width:350px){.rt-h .tv-qn{font-size:16px}.rt-h .tv-qm{font-size:16px}.rt-h .tv-qm .tv-ch{font-size:19px}}
 `;

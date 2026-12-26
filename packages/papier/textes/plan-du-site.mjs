@@ -9,11 +9,13 @@ const net = (s) => s.replace(/[\u00a0\u202f\s]+/g, ' ').replace(/ ([.,])/g, '$1'
 const servies = cat.filter((c) => !c.noindex);
 const titre = (c) => net(c.titre).replace(/ [·|] Waimia$/, '');
 const genre = (...g) => servies.filter((c) => g.includes(c.genre));
+// ce que le siège vend sur place (bordeaux/agence-web) n'est pas une ville de plus
+const surPlace = (c) => c.slug.includes('/');
 const combien = (n, [un, des] = ['une page', 'pages']) => (n === 1 ? un : `${n} ${des}`);
 const MOTS = { services: ['un service', 'services'], formations: ['une formation', 'formations'], taches: ['une tâche', 'tâches'], metiers: ['un métier', 'métiers'], clients: ['un projet', 'projets'], internes: ['un projet', 'projets'], villes: ['une ville', 'villes'], guides: ['un guide', 'guides'], comparatifs: ['un comparatif', 'comparatifs'], outils: ['un outil', 'outils'], article: ['un article', 'articles'], actualite: ['une actualité', 'actualités'] };
 const parNom = (a, b) => a.nom.localeCompare(b.nom, 'fr', { numeric: true }), parDate = (a, b) => b.date.localeCompare(a.date);
 const CLAIRS = { 'integration-openclaw': 'OpenClaw, assistant open source dans votre messagerie', 'integration-hermes-agent': 'Hermes Agent, agent IA open source', lovable: 'Lovable : votre prototype repris et mis en ligne', 'mvp-saas': "MVP SaaS : la première version d'un logiciel à vendre",
-  'izakaya-marrakech': 'Izakaya Marrakech : site de restaurant en trois langues (en cours)', 'brow-x-professionnel': 'Brow.X : agent IA pour le SAV (en test)', 'mistral-ai': 'Mistral AI (Vibe, ex-Le Chat) : le guide complet (2026)' };
+  'brow-x-professionnel': 'Brow.X : agent IA pour le SAV (en test)', 'mistral-ai': 'Mistral AI (Vibe, ex-Le Chat) : le guide complet (2026)' };
 const lignes = (l, nom = (c) => net(c.h1), tri = parNom) => l.map((c) => ({ nom: CLAIRS[c.slug] || nom(c), date: c.publie || '', url: c.url })).sort(tri).map((x) => [typo(x.nom), x.url]);
 
 const NOMS = Object.fromEntries(hub.sections.flatMap((s) => s.problemes || []).flatMap((p) => [p.premier, ...p.services].filter(Boolean).map((x) => [x.slug, x.nom])));
@@ -63,7 +65,7 @@ const RUBRIQUES = [
         { nom: "Tarifs : le prix d'une automatisation, d'un agent, d'une application", slug: '/tarifs' },
         { nom: "Tarifs : le prix d'un site, du référencement, de la publicité", slug: '/tarifs/marketing-digital' },
       ] },
-      { h3: 'Contact et studio', pages: [
+      { h3: 'Contact et agence', pages: [
         { nom: "Contact : réserver l'audit ou nous écrire", slug: '/contact' },
         { nom: "L'agence", slug: '/agence' },
         { nom: 'Simon Beros, ingénieur en systèmes IA', slug: '/equipe/simon-beros' },
@@ -74,7 +76,8 @@ const RUBRIQUES = [
         { nom: 'Accueil', slug: '/' },
       ] },
       { h3: 'Villes', mots: MOTS.villes, aide: "La vôtre n'y est pas ? Nous travaillons à distance partout en France.", lien: ['Où nous intervenons', '/implantations'],
-        auto: lignes(genre('implantations'), (c) => (net(c.h1).match(/ à ([A-ZÀ-Ý][\wÀ-ÿ-]+)/) || [])[1] || net(c.h1)) },
+        auto: lignes(genre('implantations').filter((c) => !surPlace(c)), (c) => (net(c.h1).match(/ à ([A-ZÀ-Ý][\wÀ-ÿ-]+)/) || [])[1] || net(c.h1)) },
+      { h3: 'À Bordeaux, sur place', auto: lignes(genre('implantations').filter(surPlace), (c) => net(c.h1).split(' : ')[0]) },
     ] },
 
   { id: 'ressources', ancres: ['guides', 'comparatifs', 'outils'], fond: 'papier', 
@@ -110,7 +113,7 @@ const TOTAL = new Set(RUBRIQUES.flatMap((r) => adresses([r.aide, r.groupes]))).s
 
 export default {
   page: { modele: 'plan-du-site', route: '/plan-du-site', requete: '', title: 'Plan du site · Waimia', noindex: true,
-    description: 'Toutes les pages de Waimia en un coup d’œil\u00a0: solutions, cas d’usage, réalisations, formations, ressources et le studio.' },
+    description: 'Toutes les pages de Waimia en un coup d’œil\u00a0: solutions, cas d’usage, réalisations, formations, ressources et l’agence.' },
 
   sections: [
     { id: 'reperage', fond: 'rue', 

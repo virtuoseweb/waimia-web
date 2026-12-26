@@ -19,6 +19,7 @@ const lignes = {
   'openclaw': { borne: 'comprendre', casse: "La protection qui isole l'agent est éteinte au départ." },
   'mode-agent-chatgpt-agents-claude': { borne: 'comprendre', casse: 'Certains sites bloquent les navigateurs pilotés par une machine.' },
   'llm-rag-dirigeant': { borne: 'comprendre', casse: "Branchée sur vos documents (RAG), l'IA invente moins, mais elle invente encore." },
+  'site-statique-ou-dynamique': { borne: 'comprendre', casse: "Une page construite dans le navigateur (CSR) arrive presque vide chez ChatGPT et Claude." },
   'ia-image-entreprise': { borne: 'comprendre', casse: "Une capture d'écran peut effacer la marque qui signale une image générée." },
   'ia-video-entreprise': { borne: 'comprendre', casse: 'Un plan réussi, mais inutilisable, se paie quand même.' },
   'taches-a-automatiser-pme': { borne: 'comprendre', casse: "Un agent choisi parce qu'il fait envie, sur des données en désordre." },

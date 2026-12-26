@@ -3,8 +3,8 @@
   "title_en": "Izakaya Marrakech: a restaurant site in three languages",
   "seoTitle_fr": "Izakaya Marrakech : le site d'un restaurant en 3 langues",
   "seoTitle_en": "Izakaya Marrakech: restaurant site in three languages",
-  "description_fr": "Izakaya, restaurant à Marrakech (Guéliz) : site Astro en français, anglais et arabe, carte lisible par les moteurs. Version de présentation, mission en cours.",
-  "description_en": "Izakaya, a Marrakech restaurant (Guéliz): an Astro site in French, English and Arabic, with a menu search engines can read. Presentation version, in progress.",
+  "description_fr": "Izakaya, restaurant à Marrakech (Guéliz) : un site livré en français, en anglais et en arabe, et une carte de 27 plats que les moteurs savent lire.",
+  "description_en": "Izakaya, a Marrakech restaurant (Guéliz): a site delivered in French, English and Arabic, and a 27-dish menu search engines can read.",
   "slug": "izakaya-marrakech",
   "kind": "client",
   "publishedAt": "2026-12-10",
@@ -38,7 +38,7 @@
   "client": "Izakaya Marrakech",
   "sector_fr": "Restauration",
   "sector_en": "Restaurants",
-  "duration": "En cours",
+  "duration": "Livré",
   "stack": [
     "Astro",
     "Tailwind CSS",
@@ -47,8 +47,8 @@
     "Données structurées schema.org (Restaurant, Menu, FAQPage)",
     "Carte Google chargée à la demande"
   ],
-  "impact_fr": "Mission en cours : le site est en ligne en version de présentation, sur une adresse vercel.app. Lighthouse, sur la page française en mobile, le 10 décembre 2026 : performance 99 sur 100, accessibilité 97 sur 100, bonnes pratiques 100, SEO 100. Les textes clairs sur fond rouge n'atteignent pas le contraste demandé. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés.",
-  "impact_en": "Engagement in progress: the site is live as a presentation version, on a vercel.app address. Lighthouse, on the French page in mobile mode, on 10 December 2026: performance 99 out of 100, accessibility 97 out of 100, best practices 100, SEO 100. Light text on a red background does not reach the contrast required. Traffic, bookings and revenue are not measured.",
+  "impact_fr": "Un site livré en trois langues, avec sa carte et sa demande de table. Lighthouse, sur la page française en mobile, le 10 décembre 2026 : performance 99 sur 100, accessibilité 97 sur 100, bonnes pratiques 100, SEO 100. Les textes clairs sur fond rouge n'atteignent pas le contraste demandé. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés.",
+  "impact_en": "A site delivered in three languages, with its menu and its table request. Lighthouse, on the French page in mobile mode, on 10 December 2026: performance 99 out of 100, accessibility 97 out of 100, best practices 100, SEO 100. Light text on a red background does not reach the contrast required. Traffic, bookings and revenue are not measured.",
   "metrics": [
     {
       "value": "99/100",
@@ -68,12 +68,12 @@
     "side": "right"
   },
   "showcase": {
-    "kicker_fr": "Le site, en ligne",
-    "kicker_en": "The site, live",
-    "h2_fr": "Le site en <i>version de présentation</i>",
-    "h2_en": "The site as a <i>presentation version</i>",
-    "lede_fr": "Captures réelles du site en ligne sur une adresse vercel.app, pas une maquette. Le numéro de téléphone affiché est fictif.",
-    "lede_en": "Real screenshots of the site online at a vercel.app address, not a mockup. The phone number shown is fictitious.",
+    "kicker_fr": "Le résultat, en ligne",
+    "kicker_en": "The result, live",
+    "h2_fr": "Le site <i>livré</i>",
+    "h2_en": "The <i>delivered</i> site",
+    "lede_fr": "Captures réelles du site en ligne, pas une maquette.",
+    "lede_en": "Real screenshots of the site online, not a mockup.",
     "url": "https://izakaya-marrakech.vercel.app/fr/",
     "url_label_fr": "Visiter le site",
     "url_label_en": "Visit the site",
@@ -106,8 +106,8 @@
   },
   "author": "simon-beros",
   "featured": false,
-  "contextStatement_fr": "Izakaya est le restaurant du chef Olivier Nacimiento, à Marrakech, dans le quartier de Guéliz. Waimia construit son site en français, en anglais et en arabe, avec une carte que Google sait lire et une demande de table. Mission en cours : le site se visite en version de présentation, et aucune réservation n'est encore comptée.",
-  "contextStatement_en": "State: engagement in progress, the site is live as a presentation version at a vercel.app address. The final phone number and domain name are not yet connected. Context: Olivier Nacimiento, a chef, has an izakaya in Marrakech, in the Guéliz district. His site comes in three languages, with the menu, a table request and directions. Traffic, bookings and revenue are not measured.",
+  "contextStatement_fr": "Izakaya est le restaurant du chef Olivier Nacimiento, à Marrakech, dans le quartier de Guéliz. Waimia a livré son site en français, en anglais et en arabe, avec une carte que Google sait lire et une demande de table. Ses visites et ses réservations ne sont pas mesurées.",
+  "contextStatement_en": "Izakaya is chef Olivier Nacimiento's restaurant in Marrakech, in the Guéliz district. Waimia delivered his site in French, English and Arabic, with a menu Google can read and a table request. Visits and bookings are not measured.",
   "contextStats": [
     {
       "value": "3",
@@ -161,8 +161,8 @@
       "body_en": "The map appears only when the visitor asks for it, and the site says so: nothing is sent to Google before the click. When the page opens, no third-party map is loaded."
     }
   ],
-  "approachHeading_fr": "Ce qui est en ligne, ce qui reste à brancher.",
-  "approachHeading_en": "What is live, what is still to be connected.",
+  "approachHeading_fr": "Quatre éléments, tous en ligne.",
+  "approachHeading_en": "Four elements, all live.",
   "phases": [
     {
       "num": "01",
@@ -195,19 +195,10 @@
       "num": "04",
       "label_fr": "Une demande de table par formulaire",
       "label_en": "A table request by form",
-      "body_fr": "Le formulaire demande le nom, le téléphone, l'e-mail, la date, l'heure et le nombre de convives, et annonce une confirmation par téléphone. Le numéro affiché est fictif : cette confirmation n'est pas encore en service.",
-      "body_en": "The form asks for the name, phone, e-mail, date, time and number of guests, and announces a confirmation by phone. The number shown is fictitious: that confirmation is not yet in service.",
-      "meta_fr": "Présentation",
-      "meta_en": "Presentation"
-    },
-    {
-      "num": "05",
-      "label_fr": "Numéro et nom de domaine définitifs",
-      "label_en": "Final number and domain name",
-      "body_fr": "Le site vit sur une adresse vercel.app. Le domaine izakaya-marrakech.ma, utilisé pour l'adresse e-mail affichée, ne répondait pas le 10 décembre 2026.",
-      "body_en": "The site lives at a vercel.app address. The domain izakaya-marrakech.ma, used for the e-mail address shown, did not resolve on 10 December 2026.",
-      "meta_fr": "À brancher",
-      "meta_en": "To connect"
+      "body_fr": "Le formulaire demande le nom, le téléphone, l'e-mail, la date, l'heure et le nombre de convives, et annonce une confirmation par téléphone, dans la journée.",
+      "body_en": "The form asks for the name, phone, e-mail, date, time and number of guests, and announces a confirmation by phone, within the day.",
+      "meta_fr": "En ligne",
+      "meta_en": "Live"
     }
   ],
   "deliverablesKicker_fr": "§ Ce qui est en place",
@@ -256,12 +247,12 @@
       "format_en": "SEO STRAND"
     }
   ],
-  "impactKicker_fr": "§ Où en est la mission",
-  "impactKicker_en": "§ Where the engagement stands",
+  "impactKicker_fr": "§ Ce qui est livré",
+  "impactKicker_en": "§ What is delivered",
   "resultsHeading_fr": "Ce que Lighthouse a mesuré le 10 décembre 2026.",
   "resultsHeading_en": "What Lighthouse measured on 10 December 2026.",
-  "stackLead_fr": "Astro et Tailwind CSS servis par Vercel, trois versions de langue, des données structurées schema.org et une carte Google chargée à la demande. Le branchement définitif du numéro, de l'adresse e-mail et du nom de domaine reste à faire.",
-  "stackLead_en": "Astro and Tailwind CSS served by Vercel, three language versions, schema.org structured data and a Google map loaded on request. Connecting the final number, e-mail address and domain name is still to do.",
+  "stackLead_fr": "Un <a href=\"/services/sur-mesure-headless\">site codé avec Astro</a> et Tailwind CSS, servi par Vercel : trois versions de langue, des données structurées schema.org et une carte Google chargée à la demande.",
+  "stackLead_en": "Astro and Tailwind CSS served by Vercel, three language versions, schema.org structured data and a Google map loaded on request.",
   "ctaHeading_fr": "Votre site parle-t-il <i>la langue de vos clients</i> ?",
   "ctaHeading_en": "Does your site speak <i>your customers' language</i>?",
   "ctaSubtitle_fr": "L'audit gratuit de 45 minutes sert à regarder votre site actuel, les langues qu'il parle, les informations pratiques qu'il donne et ce qui peut être simplifié.",
@@ -274,13 +265,13 @@
     "title_en": "Izakaya Marrakech",
     "headline_fr": "Un site de restaurant en français, anglais et arabe, avec une carte que les moteurs peuvent lire.",
     "headline_en": "A restaurant site in French, English and Arabic, with a menu search engines can read.",
-    "duration_fr": "En cours",
-    "duration_en": "In progress"
+    "duration_fr": "Livré",
+    "duration_en": "Delivered"
   },
   "faq_fr": [
     {
-      "q": "Le site d'Izakaya est-il en ligne définitivement ?",
-      "a": "Pas encore. Il est en ligne en version de présentation, sur une adresse vercel.app. Le numéro de téléphone affiché est fictif et le nom de domaine izakaya-marrakech.ma ne répondait pas le 10 décembre 2026. Le numéro et le domaine définitifs ne sont pas branchés."
+      "q": "Le site d'Izakaya est-il en ligne ?",
+      "a": "Oui. Il est livré, en français, en anglais et en arabe, à une adresse vercel.app ; le nom de domaine définitif reste à brancher."
     },
     {
       "q": "En quelles langues le site est-il disponible ?",
@@ -293,8 +284,8 @@
   ],
   "faq_en": [
     {
-      "q": "Is Izakaya's site live for good?",
-      "a": "Not yet. It is online as a presentation version, at a vercel.app address. The phone number shown is fictitious and the domain name izakaya-marrakech.ma did not resolve on 10 December 2026. The final number and domain are not connected."
+      "q": "Is Izakaya's site online?",
+      "a": "Yes. It is delivered, in French, English and Arabic, at a vercel.app address; the final domain name is still to be connected."
     },
     {
       "q": "In which languages is the site available?",
@@ -310,8 +301,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Un site de restaurant, en trois langues</h2>\n<p>Olivier Nacimiento, chef cuisinier, a une izakaya à Marrakech, dans le quartier de Guéliz. Son site (<a href=\"https://izakaya-marrakech.vercel.app/fr/\" rel=\"noopener\">izakaya-marrakech.vercel.app</a>) présente la carte, la maison, la salle et l'accès, et propose une demande de table. Il existe en français, en anglais et en arabe. Pour un site de PME bâti de la même façon, voyez notre page <a href=\"/services/site-web-ia\">création de site</a>.</p>\n<h2>Une version de présentation, pas encore le site définitif</h2>\n<p>Le site est en ligne sur une adresse vercel.app. Le numéro affiché (+212 5 24 00 00 00) est fictif, et le domaine izakaya-marrakech.ma, qui sert à l'adresse e-mail affichée, ne répondait pas le 10 décembre 2026. Tant que ces deux éléments ne sont pas branchés, la confirmation par téléphone que le formulaire annonce n'existe pas encore. Je préfère l'écrire ici plutôt que de laisser croire à un site en production.</p>\n<h2>L'arabe se lit de droite à gauche</h2>\n<p>La version arabe n'est pas une traduction posée dans la mise en page française. Elle est servie de droite à gauche : le menu, les boutons et l'image passent de l'autre côté. Les trois versions se déclarent entre elles (fr-MA, en, ar-MA, plus une version par défaut), pour que chacune soit proposée au bon lecteur.</p>\n<p>Reste ce qu'un site ne fait pas : répondre à un client étranger dans sa langue, traiter un avis. C'est le programme de la <a href=\"/formations/ia-hotellerie-restauration\">formation IA pour l'hôtellerie et la restauration</a>.</p>\n<h2>Une carte lisible par les moteurs</h2>\n<p>Les plats ne sont pas seulement affichés : les 27 plats, répartis en 6 rubriques avec leur prix, sont aussi décrits en données structurées, avec l'adresse, les horaires et six questions fréquentes. C'est ce qui permet à un moteur de recherche de lire la carte sans la deviner. Le référencement d'un restaurant se joue d'abord là, avant le contenu : voyez notre page <a href=\"/services/seo-geo-contenu\">SEO et GEO</a>.</p>\n<h2>Ce qui n'est pas mesuré</h2>\n<p>Lighthouse a été lancé une fois, en local, sur la page française en mobile, le 10 décembre 2026 : performance 99 sur 100, accessibilité 97 sur 100, bonnes pratiques 100, SEO 100. Les points manquants en accessibilité viennent du contraste de textes clairs sur fond rouge, dont le bouton « Réserver ». Les versions anglaise et arabe n'ont pas été mesurées. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés non plus, et aucune citation du client n'est publiée.</p>",
-      "html_en": "<h2>A restaurant site, in three languages</h2>\n<p>Olivier Nacimiento, a chef, has an izakaya in Marrakech, in the Guéliz district. His site (<a href=\"https://izakaya-marrakech.vercel.app/fr/\" rel=\"noopener\">izakaya-marrakech.vercel.app</a>) presents the menu, the house, the dining room and directions, and offers a table request. It exists in French, English and Arabic. For an SME site built the same way, see our <a href=\"/services/site-web-ia\">website creation</a> page.</p>\n<h2>A presentation version, not yet the final site</h2>\n<p>The site is online at a vercel.app address. The number shown (+212 5 24 00 00 00) is fictitious, and the domain izakaya-marrakech.ma, used for the e-mail address shown, did not resolve on 10 December 2026. Until both are connected, the phone confirmation the form announces does not exist yet. I would rather say so here than let anyone think the site is in production.</p>\n<h2>Arabic reads right to left</h2>\n<p>The Arabic version is not a translation dropped into the French layout. It is served right to left: the menu, the buttons and the image move to the other side. The three versions declare each other (fr-MA, en, ar-MA, plus a default), so that each is offered to the right reader.</p>\n<h2>A menu search engines can read</h2>\n<p>The dishes are not only displayed: the 27 dishes, split into 6 sections with their price, are also described in structured data, together with the address, the opening hours and six frequently asked questions. That is what lets a search engine read the menu without guessing it. A restaurant's search visibility starts there, before the content: see our <a href=\"/services/seo-geo-contenu\">SEO and GEO</a> page.</p>\n<h2>What is not measured</h2>\n<p>Lighthouse was run once, locally, on the French page in mobile mode, on 10 December 2026: performance 99 out of 100, accessibility 97 out of 100, best practices 100, SEO 100. The missing accessibility points come from the contrast of light text on a red background, including the “Réserver” button. The English and Arabic versions were not measured. Traffic, bookings and revenue are not measured either, and no client quote is published.</p>"
+      "html_fr": "<h2>Un site de restaurant, en trois langues</h2>\n<p>Olivier Nacimiento, chef cuisinier, a une izakaya à Marrakech, dans le quartier de Guéliz. Son site (<a href=\"https://izakaya-marrakech.vercel.app/fr/\" rel=\"noopener\">izakaya-marrakech.vercel.app</a>) présente la carte, la maison, la salle et l'accès, et propose une demande de table. Il existe en français, en anglais et en arabe. Pour le vôtre, voyez notre page <a href=\"/services/site-internet-restaurant\">site internet de restaurant</a> ; pour une autre entreprise, la <a href=\"/services/site-web-ia\">création de site</a>.</p>\n<h2>L'arabe se lit de droite à gauche</h2>\n<p>La version arabe n'est pas une traduction posée dans la mise en page française. Elle est servie de droite à gauche : le menu, les boutons et l'image passent de l'autre côté. Les trois versions se déclarent entre elles (fr-MA, en, ar-MA, plus une version par défaut), pour que chacune soit proposée au bon lecteur.</p>\n<p>Reste ce qu'un site ne fait pas : répondre à un client étranger dans sa langue, traiter un avis. C'est le programme de la <a href=\"/formations/ia-hotellerie-restauration\">formation IA pour l'hôtellerie et la restauration</a>.</p>\n<h2>Une carte lisible par les moteurs</h2>\n<p>Les plats ne sont pas seulement affichés : les 27 plats, répartis en 6 rubriques avec leur prix, sont aussi décrits en données structurées, avec l'adresse, les horaires et six questions fréquentes. C'est ce qui permet à un moteur de recherche de lire la carte sans la deviner. Le référencement d'un restaurant se joue d'abord là, avant le contenu : voyez notre page <a href=\"/services/seo-geo-contenu\">SEO et GEO</a>.</p>\n<h2>Ce qui n'est pas mesuré</h2>\n<p>Lighthouse a été lancé une fois, en local, sur la page française en mobile, le 10 décembre 2026 : performance 99 sur 100, accessibilité 97 sur 100, bonnes pratiques 100, SEO 100. Les points manquants en accessibilité viennent du contraste de textes clairs sur fond rouge, dont le bouton « Réserver ». Les versions anglaise et arabe n'ont pas été mesurées. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés non plus, et aucune citation du client n'est publiée.</p>",
+      "html_en": "<h2>A restaurant site, in three languages</h2>\n<p>Olivier Nacimiento, a chef, has an izakaya in Marrakech, in the Guéliz district. His site (<a href=\"https://izakaya-marrakech.vercel.app/fr/\" rel=\"noopener\">izakaya-marrakech.vercel.app</a>) presents the menu, the house, the dining room and directions, and offers a table request. It exists in French, English and Arabic. For an SME site built the same way, see our <a href=\"/services/site-web-ia\">website creation</a> page.</p>\n<h2>Arabic reads right to left</h2>\n<p>The Arabic version is not a translation dropped into the French layout. It is served right to left: the menu, the buttons and the image move to the other side. The three versions declare each other (fr-MA, en, ar-MA, plus a default), so that each is offered to the right reader.</p>\n<h2>A menu search engines can read</h2>\n<p>The dishes are not only displayed: the 27 dishes, split into 6 sections with their price, are also described in structured data, together with the address, the opening hours and six frequently asked questions. That is what lets a search engine read the menu without guessing it. A restaurant's search visibility starts there, before the content: see our <a href=\"/services/seo-geo-contenu\">SEO and GEO</a> page.</p>\n<h2>What is not measured</h2>\n<p>Lighthouse was run once, locally, on the French page in mobile mode, on 10 December 2026: performance 99 out of 100, accessibility 97 out of 100, best practices 100, SEO 100. The missing accessibility points come from the contrast of light text on a red background, including the “Réserver” button. The English and Arabic versions were not measured. Traffic, bookings and revenue are not measured either, and no client quote is published.</p>"
     }
   ]
 }

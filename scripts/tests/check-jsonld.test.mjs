@@ -12,14 +12,14 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 import './_src-hooks.mjs';
 
-const { serviceDe } = await import('../../src/lib/papier-montre.ts');
+const { serviceDe, serviceLocal } = await import('../../src/lib/papier-montre.ts');
 const { finalizePageSchema } = await import('../../src/lib/seo/page-schema.ts');
 const { LLMS_SUMMARY } = await import('../../src/lib/seo/llms-summary.ts');
 const { buildArticle, buildBreadcrumbList, buildCityService, buildLocalBusiness, buildPricingCatalog, buildWebPage, webPageId } = await import('../../src/lib/seo/schema-builder.ts');
 const { ENGAGEMENT_OFFERS } = await import('../../src/data/pricing.ts');
 const { SITE } = await import('../../src/site.config.ts');
 
-const HUB = '/services/systemes-operationnels-ia', METIER = '/secteurs/juridique', SIEGE = '/implantations/bordeaux', VILLE = '/implantations/lyon', USAGE = '/cas-usages/rh', CAMPAGNE = '/lp/logiciel-metier', TARIFS = '/tarifs';
+const HUB = '/services/systemes-operationnels-ia', METIER = '/secteurs/juridique', SIEGE = '/implantations/bordeaux', VILLE = '/implantations/lyon', LOCALE = '/implantations/bordeaux/agence-web', USAGE = '/cas-usages/rh', CAMPAGNE = '/lp/logiciel-metier', TARIFS = '/tarifs';
 const JOUR = '2026-12-01', MAJ = '<p>Page mise à jour le <time datetime="2026-12-01">1er décembre 2026</time></p>';
 const DES = '<p>Dès 2 000 € HT, sur devis</p>';
 const fiche = (titre) => ({ title_fr: `${titre} · Waimia`, description_fr: `${titre}, par Waimia.` });
@@ -43,6 +43,7 @@ const sain = () => ({
   [METIER]: page(METIER, 'Avocat IA', `${DES}${MAJ}`, vend(METIER, 'Avocat IA')),
   [SIEGE]: page(SIEGE, 'Agence IA à Bordeaux', MAJ, () => buildLocalBusiness()),
   [VILLE]: page(VILLE, 'Agence IA à Lyon', MAJ, (url) => buildCityService({ city: 'Lyon', url, description: 'Missions à distance pour Lyon.' })),
+  [LOCALE]: page(LOCALE, 'Agence web à Bordeaux', `<p>Vitrine 2 000 € HT, boutique 5 000 € HT, site complet 8 900 € HT</p>${MAJ}`, (_url, montee) => serviceLocal(LOCALE, fiche('Agence web à Bordeaux'), montee)),
   [USAGE]: page(USAGE, 'Automatisation RH', MAJ, () => article(USAGE, 'Automatisation RH')),
   [TARIFS]: page(TARIFS, 'Tarifs', ENGAGEMENT_OFFERS.map((o) => `<p>${o.name} : ${o.pricing.price} €</p>`).join(''), (url) => buildPricingCatalog('Tarifs', url)),
   [CAMPAGNE]: page(CAMPAGNE, 'Logiciel métier', DES, vend(CAMPAGNE, 'Logiciel métier'), { noindex: true }),
@@ -82,6 +83,8 @@ const COMMUNES = [
   ['une ville déclarée en article', VILLE, (p) => p.blocs.push(article(VILLE, 'Agence IA à Lyon')), 'article', /Article sur une page de ville/],
   ['le siège déclaré en article', SIEGE, (p) => p.blocs.push(article(SIEGE, 'Agence IA à Bordeaux')), 'article', /Article sur une page de ville/],
   ['un métier déclaré en article', METIER, (p) => p.blocs.push(article(METIER, 'Avocat IA')), 'article', /Article sur une page qui vend/],
+  ['une prestation de Bordeaux déclarée en article', LOCALE, (p) => p.blocs.push(article(LOCALE, 'Agence web à Bordeaux')), 'article', /Article sur une page qui vend/],
+  ['une prestation de Bordeaux dont le genre recopie le nom', LOCALE, (p) => { bloc(p, 'Service').serviceType = bloc(p, 'Service').name; }, 'nom', /serviceType recopie le nom/],
   ['un nom de service réduit au mot-clé', METIER, (p) => { bloc(p, 'Service').name = 'Avocat IA'; }, 'nom', /« Avocat IA » : un mot-clé/],
   ['un nom long qui ne dit pas à qui', HUB, (p) => { bloc(p, 'Service').name = 'Intégrer l’IA dans son SaaS'; }, 'nom', /un mot-clé/],
   ['un genre réduit au mot-clé', METIER, (p) => { bloc(p, 'Service').serviceType = 'Avocat IA'; }, 'nom', /serviceType « Avocat IA » ne dit pas à qui/],
@@ -138,6 +141,9 @@ const PROPRES = [
   ['une ville servie comme toute la France', VILLE, (p) => { bloc(p, 'Service').areaServed.push({ '@type': 'Country', name: 'France' }); }, 'villes', /zone servie « Lyon, France »/],
   ['la zone d’une autre ville', VILLE, (p) => { bloc(p, 'Service').areaServed = [{ '@type': 'City', name: 'Paris' }]; }, 'villes', /zone servie « Paris »/],
   ['une ville sans bureau qui ne le dit pas', VILLE, (p) => Object.assign(bloc(p, 'Service'), { name: 'Automatisation et agents IA pour PME à Lyon', serviceType: 'Automatisation et agents IA pour PME' }), 'villes', /dire « à distance »/],
+  ['une prestation de Bordeaux qui recopie la fiche du siège', LOCALE, (p) => p.blocs.push(buildLocalBusiness()), 'villes', /seconde fiche de l'établissement/],
+  ['une prestation de Bordeaux rendue par toute l’organisation', LOCALE, (p) => { bloc(p, 'Service').provider = { '@id': `${SITE.url}/#organization` }; }, 'identité', /provider doit référencer .*#localbusiness/],
+  ['une prestation de Bordeaux servie comme toute la France', LOCALE, (p) => { bloc(p, 'Service').areaServed = [{ '@type': 'City', name: 'Bordeaux' }, { '@type': 'Country', name: 'France' }]; }, 'villes', /zone servie « Bordeaux, France », et non Bordeaux Métropole/],
 ];
 for (const [faute, route, pose, regle, message] of PROPRES) {
   test(`refusé par check-jsonld : ${faute}`, () => {
@@ -149,6 +155,15 @@ for (const [faute, route, pose, regle, message] of PROPRES) {
     assert.match(fautes[0], message);
   });
 }
+
+test('une ville sans bureau n’a pas de prestation sur place : ni construite, ni acceptée', () => {
+  assert.throws(() => serviceLocal('/implantations/lyon/agence-web', fiche('Agence web à Lyon'), { corps: '<main></main>' }), /le seul est à Bordeaux/);
+  const ailleurs = '/implantations/lyon/agence-web', site = sain();
+  site[ailleurs] = page(ailleurs, 'Agence web à Lyon', site[LOCALE].corps, () => ({ ...bloc(site[LOCALE], 'Service'), '@id': `${SITE.url}${ailleurs}#service`, url: `${SITE.url}${ailleurs}` }));
+  const { code, fautes } = controle(site).jsonld;
+  assert.deepEqual([code, fautes.length], [1, 1], fautes.join('\n'));
+  assert.match(fautes[0], /prestation sur place dans une ville sans bureau/);
+});
 
 test('l’identité donnée aux moteurs dit « agence IA », la même phrase partout', () => {
   const { blocs } = sain()[SIEGE];

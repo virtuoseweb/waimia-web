@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Licences Claude Team et Enterprise : configuration et gouvernance · Waimia",
+  "title_fr": "Licences Claude Team et Enterprise : installation et réglages · Waimia",
   "title_en": "Claude Team and Enterprise licences: configuration and governance · Waimia",
-  "seoTitle_fr": "Claude Enterprise ou Team : choix, prix, configuration",
+  "seoTitle_fr": "Claude Enterprise ou Team : Team installé à {{prix.claude.team}} € HT",
   "seoTitle_en": "Claude Team and Enterprise licences: SMB configuration",
-  "description_fr": "Claude Enterprise ou Team : vous achetez les licences chez Anthropic, nous réglons l'organisation, les rôles et les plafonds de dépense. Audit gratuit.",
+  "description_fr": "Claude Team installé chez vous pour {{prix.claude.team}} € HT, prix fixe jusqu'à dix personnes : sièges, sécurité, règles, trois skills. Claude Enterprise sur devis.",
   "description_en": "Claude Team and Enterprise licences: you buy from Anthropic, we configure the organisation, roles and limits. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "licences-claude-team-enterprise",
   "publishedAt": "2026-12-07T00:00:00.000Z",
@@ -25,21 +25,21 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre d'aide : What is the Team plan?, lu le 7 décembre 2026",
+      "name": "Anthropic, centre d'aide : What is the Team plan?, lu le 25 décembre 2026",
       "url": "https://support.claude.com/en/articles/9266767",
       "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Configuration des licences Claude Team et Enterprise",
-    "priceRange": "dès {{prix.sprint}} €",
+    "serviceType": "Installation de Claude Team et réglage de Claude Enterprise",
+    "priceRange": "{{prix.claude.team}} €",
     "priceMin": 999
   },
   "faq_fr": [
     {
       "q": "Revendez-vous les licences Claude Team ou Enterprise ?",
-      "a": "Non. Vous achetez vos licences directement chez Anthropic, avec une organisation à votre nom, et vous les payez à Anthropic. Nous ne les facturons pas. Notre travail, c'est la configuration : domaine, authentification, rôles, plafonds de dépense, connecteurs, règles d'usage, formation de l'administrateur."
+      "a": "Non. Vous achetez vos licences directement chez Anthropic, avec une organisation à votre nom, et vous les payez à Anthropic. Nous ne les facturons pas. Notre travail, c'est l'installation : les sièges, la sécurité, les règles d'usage, trois skills et la prise en main."
     },
     {
       "q": "Combien coûtent les licences Claude Team ?",
@@ -50,12 +50,12 @@
       "a": "Anthropic affiche 20 $ par siège et par mois, plus l'usage facturé au tarif de l'API, hors taxe. Enterprise est facturé à l'année, avec 20 sièges au minimum. Le coût dépend donc des modèles et des tâches de votre équipe : nous le calculons sur vos volumes avant toute signature. Anthropic ne publie pas ses remises sur volume."
     },
     {
-      "q": "Que configurez-vous concrètement dans l'organisation ?",
-      "a": "Le domaine et l'authentification unique, les rôles d'administration, le mélange de sièges Standard et Premium, les plafonds de dépense et les crédits d'usage, les connecteurs autorisés, la fermeture des comptes personnels utilisés pour le travail, puis une page de règles d'usage. L'administrateur que nous formons garde la main ensuite."
+      "q": "Que réglez-vous dans l'organisation Claude Team ?",
+      "a": "La connexion de chacun, les rôles, le mélange de sièges Standard et Premium, le plafond de dépense au-delà du forfait et la liste des outils que l'équipe a le droit de brancher. La page de règles d'usage s'écrit en même temps. La personne que nous formons garde la main ensuite."
     },
     {
-      "q": "Combien coûte votre intervention ?",
-      "a": "La configuration et la formation sont au prix du devis, que vous validez avant de commencer. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit : inventaire des usages, choix de l'offre et du nombre de sièges, plan de configuration. Il est déduit du projet s'il est signé sous 30 jours. Les licences restent facturées par Anthropic, hors de notre devis."
+      "q": "Combien coûte l'installation de Claude Team ?",
+      "a": "{{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes : dix heures de travail, dont deux de prise en main. Au-delà de dix, ou pour Enterprise, nous établissons un devis que vous validez avant de commencer. L'abonnement n'est jamais compris : Anthropic vous le facture directement."
     }
   ],
   "faq_en": [
@@ -92,26 +92,26 @@
       },
       "kicker_fr": "§ Claude en entreprise",
       "kicker_en": "§ Claude in business",
-      "h1_fr": "Licences <i class=\"acc\">Claude Team et Enterprise</i> : configuration et gouvernance",
+      "h1_fr": "Licences <i class=\"acc\">Claude Team et Enterprise</i>, installées pour votre équipe",
       "h1_en": "<i class=\"acc\">Claude Team and Enterprise</i> licences: configuration and governance",
-      "lede_fr": "Vous achetez vos licences Claude directement chez Anthropic, à votre nom. Nous ne les revendons pas : nous configurons l'organisation, les accès et les règles pour que le déploiement tienne. Notre part se chiffre sur devis, après un audit gratuit.",
+      "lede_fr": "Nous installons Claude Team pour {{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes : des comptes réglés, une page de règles, trois premières tâches prêtes à servir. L'abonnement est à votre nom, et vous le payez à Anthropic.",
       "lede_en": "You buy your Claude licences directly from Anthropic, in your name. We do not resell them: we configure the organisation, access and rules so that the rollout holds. Optional scoping at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
       "badges": [
         {
-          "label_fr": "Licences achetées chez Anthropic",
-          "label_en": "Licences bought from Anthropic"
+          "label_fr": "{{prix.claude.team}} € HT, prix fixe",
+          "label_en": "{{prix.claude.team}} € HT, prix fixe"
         },
         {
-          "label_fr": "Organisation à votre nom",
-          "label_en": "Organisation in your name"
+          "label_fr": "Jusqu'à dix personnes",
+          "label_en": "Jusqu'à dix personnes"
         },
         {
-          "label_fr": "Pas de revente",
-          "label_en": "No resale"
+          "label_fr": "Abonnement payé à Anthropic",
+          "label_en": "Abonnement payé à Anthropic"
         },
         {
-          "label_fr": "Sur devis",
-          "label_en": "On quote"
+          "label_fr": "Enterprise sur devis",
+          "label_en": "Enterprise sur devis"
         }
       ],
       "cta_primary": {
@@ -134,40 +134,108 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Direct",
-          "label_fr": "vous payez Anthropic, nous ne facturons aucune licence",
-          "label_en": "you pay Anthropic, we invoice no licence",
-          "emphasis": true
+          "value": "{{prix.claude.team}} € HT",
+          "emphasis": true,
+          "label_fr": "l'installation de Claude Team, à prix fixe, jusqu'à dix personnes",
+          "label_en": "l'installation de Claude Team, à prix fixe, jusqu'à dix personnes"
         },
         {
-          "value": "21,60 à 25,25 €",
-          "label_fr": "par siège Team Standard et par mois, selon la facturation (tarif Anthropic en France, TVA comprise)",
-          "label_en": "per Team Standard seat per month, depending on billing (Anthropic price excl. tax)",
-          "emphasis": false
+          "value": "10 heures",
+          "emphasis": false,
+          "label_fr": "de travail, dont deux de prise en main avec l'équipe",
+          "label_en": "de travail, dont deux de prise en main avec l'équipe"
+        },
+        {
+          "value": "21,60 à 25,25 €",
+          "emphasis": false,
+          "label_fr": "par siège Team Standard et par mois, payés à Anthropic (tarif en France, TVA comprise)",
+          "label_en": "par siège Team Standard et par mois, payés à Anthropic (tarif en France, TVA comprise)"
         },
         {
           "value": "2 à 150",
+          "emphasis": false,
           "label_fr": "sièges dans une organisation Team ; au-delà, Enterprise",
-          "label_en": "seats in a Team organisation; beyond that, Enterprise",
-          "emphasis": false
-        },
-        {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
-          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
-          "emphasis": false
+          "label_en": "sièges dans une organisation Team ; au-delà, Enterprise"
         }
       ]
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Team ou Enterprise, et qui configure les licences Claude ?",
+      "question_fr": "Team ou Enterprise, et qui installe Claude chez vous ?",
       "question_en": "Team or Enterprise, and who configures Claude licences?",
-      "term_fr": "Licences Claude Team et Enterprise",
-      "term_en": "Claude Team and Enterprise licences",
-      "answer_fr": "Claude Team convient de 2 à 150 sièges. Enterprise, à partir de 20 sièges, ajoute les journaux d'audit, la rétention personnalisée, la création et la fermeture automatiques des comptes (SCIM). Vous payez Anthropic directement : Waimia ne revend aucune licence. Nous réglons l'organisation, la connexion, les rôles et les plafonds de dépense, puis nous formons l'administrateur.",
+      "answer_fr": "Claude Team convient de 2 à 150 personnes. Enterprise, dès 20 sièges, ajoute les journaux d'audit, la rétention personnalisée et la gestion automatique des comptes (SCIM). Waimia installe Claude Team pour {{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes ; au-delà, ou pour Enterprise, sur devis. L'abonnement se paie à Anthropic : nous ne revendons aucune licence.",
       "answer_en": "Claude Team suits 2 to 150 seats; Enterprise adds SCIM, audit logs and custom retention, with a 20-seat minimum. You pay Anthropic directly: Waimia resells no licence. We open the organisation, set up authentication, roles and spending limits, then train the administrator."
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "anchor": "installation",
+      "kicker_fr": "§ L'installation de Claude Team",
+      "kicker_en": "§ L'installation de Claude Team",
+      "heading_fr": "Installation de Claude Team : ce que contiennent les dix heures",
+      "heading_en": "Installation de Claude Team : ce que contiennent les dix heures",
+      "caption_fr": "Dix heures de travail pour {{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes.",
+      "caption_en": "Dix heures de travail pour {{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes.",
+      "columns_fr": [
+        "Compris dans le prix",
+        "Ce que cela veut dire chez vous"
+      ],
+      "columns_en": [
+        "Compris dans le prix",
+        "Ce que cela veut dire chez vous"
+      ],
+      "rows_fr": [
+        [
+          "Les sièges ouverts",
+          "Vous créez l'organisation au nom de l'entreprise, nous ouvrons un accès à chacun"
+        ],
+        [
+          "Les réglages de sécurité",
+          "Qui se connecte et comment, qui administre, combien l'équipe peut dépenser en plus du forfait, quels outils ont le droit de se brancher"
+        ],
+        [
+          "Les règles d'usage écrites",
+          "Une page : ce que l'on confie à Claude, ce qui reste dehors, qui relit avant l'envoi"
+        ],
+        [
+          "Trois skills, faits avec l'équipe",
+          "Un skill est un mode d'emploi que Claude suit à chaque fois. Nous en écrivons trois sur des tâches à vous : un compte rendu, un devis, une réponse à un client, par exemple"
+        ],
+        [
+          "Deux heures de prise en main",
+          "L'équipe s'en sert sur son propre travail, et nous corrigeons avec elle"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Les sièges ouverts",
+          "Vous créez l'organisation au nom de l'entreprise, nous ouvrons un accès à chacun"
+        ],
+        [
+          "Les réglages de sécurité",
+          "Qui se connecte et comment, qui administre, combien l'équipe peut dépenser en plus du forfait, quels outils ont le droit de se brancher"
+        ],
+        [
+          "Les règles d'usage écrites",
+          "Une page : ce que l'on confie à Claude, ce qui reste dehors, qui relit avant l'envoi"
+        ],
+        [
+          "Trois skills, faits avec l'équipe",
+          "Un skill est un mode d'emploi que Claude suit à chaque fois. Nous en écrivons trois sur des tâches à vous : un compte rendu, un devis, une réponse à un client, par exemple"
+        ],
+        [
+          "Deux heures de prise en main",
+          "L'équipe s'en sert sur son propre travail, et nous corrigeons avec elle"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Ce qui n'y est pas : l'abonnement, vos logiciels, la onzième personne</h2>\n<ul>\n<li><strong>L'abonnement.</strong> Vous le prenez chez Anthropic avec l'adresse de votre entreprise, et vous le payez à Anthropic. Pas d'intermédiaire sur la facture, pas de compte que seul le prestataire sait ouvrir. Quand nous partons, vous gardez les droits d'administrateur.</li>\n<li><strong>Vos logiciels.</strong> Relier Claude à un CRM, le fichier de vos clients, ou à votre logiciel de gestion est un projet à part, sur devis : c'est <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a>. Le <a href=\"/ressources/guides/mcp-claude\">guide sur MCP et Claude</a> explique comment un outil se branche.</li>\n<li><strong>La onzième personne.</strong> Au-delà de dix, le prix se fait sur devis : il y a plus de monde à former, des comptes personnels à fermer, des arrivées et des départs à prévoir.</li>\n</ul>",
+      "html_en": "<h2>Ce qui n'y est pas : l'abonnement, vos logiciels, la onzième personne</h2>\n<ul>\n<li><strong>L'abonnement.</strong> Vous le prenez chez Anthropic avec l'adresse de votre entreprise, et vous le payez à Anthropic. Pas d'intermédiaire sur la facture, pas de compte que seul le prestataire sait ouvrir. Quand nous partons, vous gardez les droits d'administrateur.</li>\n<li><strong>Vos logiciels.</strong> Relier Claude à un CRM, le fichier de vos clients, ou à votre logiciel de gestion est un projet à part, sur devis : c'est <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a>. Le <a href=\"/ressources/guides/mcp-claude\">guide sur MCP et Claude</a> explique comment un outil se branche.</li>\n<li><strong>La onzième personne.</strong> Au-delà de dix, le prix se fait sur devis : il y a plus de monde à former, des comptes personnels à fermer, des arrivées et des départs à prévoir.</li>\n</ul>"
     },
     {
       "type": "editorial-table-block",
@@ -175,7 +243,7 @@
       "anchor": "team-enterprise",
       "kicker_fr": "§ Team ou Enterprise",
       "kicker_en": "§ Team or Enterprise",
-      "heading_fr": "Ce qui change côté administration",
+      "heading_fr": "Claude Team et Claude Enterprise, ligne par ligne",
       "heading_en": "What changes on the administration side",
       "caption_fr": "Prix et fonctions tels qu'Anthropic les affiche sur sa page de prix et dans son centre d'aide : Team en euros, TVA comprise, Enterprise en dollars, hors taxe.",
       "caption_en": "Prices and features as Anthropic lists them on its pricing page and help centre, in dollars excluding tax. Euro amounts are in our Claude pricing guide.",
@@ -258,50 +326,58 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Licences Claude : vous achetez, nous configurons</h2>\n<p>Vous créez l'organisation Claude avec l'adresse de votre entreprise, vous payez Anthropic et vous restez propriétaire. Pas d'intermédiaire sur la facture, pas de compte que seul le prestataire sait ouvrir. Quand nous partons, vous gardez les droits d'administrateur.</p>\n<p>Notre travail commence juste avant l'achat, quand il faut décider du nombre de sièges et de leur type, et se poursuit jusqu'à l'équipe formée. Pour l'intégration de Claude à vos outils, aux consignes partagées et à la charte, c'est <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a> qui prend le relais. Ici, il s'agit de la licence et de l'organisation qui la porte.</p>\n<h2>Ce que nous réglons dans l'organisation</h2>\n<ul>\n<li>Le domaine et l'authentification : vérification du domaine, authentification unique, création de comptes à la volée. SCIM en plus sur Enterprise.</li>\n<li>Les types de sièges. Standard pour la plupart des personnes, Premium pour les deux ou trois qui butent sur les limites, dans la même organisation.</li>\n<li>Les plafonds de dépense et les crédits d'usage : ce qui se passe quand un siège atteint sa limite, et qui décide d'en payer plus.</li>\n<li>Les connecteurs : lesquels sont autorisés, avec quels droits, qui peut en ajouter. Le détail du branchement est dans le <a href=\"/ressources/guides/mcp-claude\">guide sur MCP et Claude</a>.</li>\n<li>Les comptes personnels : le travail y reste tant que personne ne les ferme. Nous listons qui les utilise et nous les fermons une fois l'organisation ouverte.</li>\n<li>L'arrivée et le départ d'un salarié : qui ouvre le siège, qui le ferme, où vont ses projets.</li>\n</ul>\n<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez. Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>",
-      "html_en": "<h2>Claude licences: you buy, we configure</h2>\n<p>You create the Claude organisation with your company address, you pay Anthropic and you stay the owner. No intermediary on the invoice, no account only the contractor knows how to open. When we leave, you keep the administrator rights.</p>\n<p>Our work starts just before the purchase, when seat count and type must be decided, and runs until the team is trained. For connecting Claude to your tools, shared instructions and the usage policy, <a href=\"/services/integration-claude\">our Claude integration service</a> takes over. Here, the subject is the licence and the organisation that carries it.</p>\n<h2>What we set up in the organisation</h2>\n<ul>\n<li>Domain and sign-in: domain verification, single sign-on, just-in-time account creation. SCIM on top on Enterprise.</li>\n<li>Seat types. Standard for most people, Premium for the two or three who hit the limits, in the same organisation.</li>\n<li>Spending limits and usage credits: what happens when a seat reaches its limit, and who decides to pay for more.</li>\n<li>Connectors: which are allowed, with what rights, who can add one. Connection details are in the <a href=\"/ressources/guides/mcp-claude\">guide to MCP and Claude</a>.</li>\n<li>Personal accounts: work stays there as long as nobody closes them. We list who uses them and close them once the organisation is open.</li>\n<li>A joiner and a leaver: who opens the seat, who closes it, where their projects go.</li>\n</ul>\n<h2>Team or Enterprise: the rule I apply</h2>\n<p>I start from Team. Enterprise is justified by a precise requirement: SCIM, audit logs, custom retention, IP filtering, or more than 150 seats. Its price adds a seat and usage at API rates: I calculate it on your volumes before you sign. Euro amounts and the comparison with Pro and Max are in the <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude pricing guide</a>; <a href=\"/blog/claude-pro-vs-team\">Claude Pro or Team</a> helps decide for a small team, and the <a href=\"/ressources/guides/claude-pme\">guide to deploying Claude in an SMB</a> gives the first 90 days.</p>"
+      "html_fr": "<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez.</p>\n<p>Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>",
+      "html_en": "<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez.</p>\n<p>Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>"
     },
     {
       "type": "process-steps",
       "background": "paper-3",
       "kicker_fr": "§ Comment on s'y prend",
       "kicker_en": "§ How we go about it",
-      "h2_fr": "Du choix des sièges à l'administrateur formé",
+      "h2_fr": "Du bon de commande à une équipe qui s'en sert",
       "h2_en": "From seat choice to a trained administrator",
-      "intro_fr": "Les durées dépendent du nombre de personnes, des outils à connecter et de la vitesse à laquelle la direction tranche sur les données autorisées. Elles s'écrivent dans votre devis.",
+      "intro_fr": "Le délai est écrit dans votre bon de commande. Il dépend surtout de vous : quelles tâches choisir, quelles données autoriser.",
       "intro_en": "Durations depend on headcount, the tools to connect and how fast management decides on permitted data. They are written in your quote.",
       "steps": [
         {
           "title_fr": "Audit gratuit",
-          "title_en": "Free audit",
+          "title_en": "Audit gratuit",
           "meta_fr": "45 minutes",
           "meta_en": "45 minutes",
-          "body_fr": "Qui utilise Claude aujourd'hui, avec quel compte, sur quelles données. Si Team se configure sans nous, nous vous le disons.",
-          "body_en": "Who uses Claude today, with which account, on what data. If Team can be configured without us, we tell you."
+          "body_fr": "Qui utilise Claude aujourd'hui, avec quel compte, sur quelles données. Si Team s'ouvre sans nous, nous vous le disons.",
+          "body_en": "Qui utilise Claude aujourd'hui, avec quel compte, sur quelles données. Si Team s'ouvre sans nous, nous vous le disons."
         },
         {
-          "title_fr": "Sprint de cadrage",
-          "title_en": "Scoping sprint",
-          "meta_fr": "Facultatif · 10 heures · {{prix.sprint}} € HT",
-          "meta_en": "Optional · 10 hours · €{{prix.sprint.en}} excl. VAT",
-          "body_fr": "Inventaire des usages, offre et nombre de sièges retenus, budget des licences écrit, plan de configuration. Le montant est déduit du projet s'il est signé sous 30 jours.",
-          "body_en": "Inventory of uses, plan and seat count chosen, licence budget written down, configuration plan. The amount is deducted from the project if signed within 30 days."
+          "title_fr": "Bon de commande",
+          "title_en": "Bon de commande",
+          "meta_fr": "{{prix.claude.team}} € HT, prix fixe",
+          "meta_en": "{{prix.claude.team}} € HT, prix fixe",
+          "body_fr": "Le prix affiché, le nombre de personnes, le délai. Vous prenez l'abonnement chez Anthropic, au nom de l'entreprise.",
+          "body_en": "Le prix affiché, le nombre de personnes, le délai. Vous prenez l'abonnement chez Anthropic, au nom de l'entreprise."
         },
         {
-          "title_fr": "Configuration",
-          "title_en": "Configuration",
-          "meta_fr": "Sur devis",
-          "meta_en": "On quote",
-          "body_fr": "L'organisation s'ouvre, l'authentification et les rôles se règlent, les plafonds de dépense se posent, les comptes personnels se ferment. Le prix est établi avec vous, et vous validez le devis avant de commencer.",
-          "body_en": "The organisation opens, authentication and roles are set, spending limits are put in place, personal accounts are closed. The price is worked out with you, and you approve the quote before we start."
+          "title_fr": "Réglages",
+          "title_en": "Réglages",
+          "meta_fr": "Sièges, sécurité, règles",
+          "meta_en": "Sièges, sécurité, règles",
+          "body_fr": "Nous ouvrons les sièges et décidons avec vous de chaque réglage. La page de règles s'écrit au même moment, quand les questions se posent.",
+          "body_en": "Nous ouvrons les sièges et décidons avec vous de chaque réglage. La page de règles s'écrit au même moment, quand les questions se posent."
         },
         {
-          "title_fr": "Formation et passation",
-          "title_en": "Training and handover",
-          "meta_fr": "Sur devis",
-          "meta_en": "On quote",
-          "body_fr": "L'administrateur apprend à ajouter un siège, un connecteur, une règle. Il repart avec la documentation de ce qui a été réglé et pourquoi.",
-          "body_en": "The administrator learns to add a seat, a connector, a rule. They leave with documentation of what was set and why."
+          "title_fr": "Trois skills",
+          "title_en": "Trois skills",
+          "meta_fr": "Avec l'équipe",
+          "meta_en": "Avec l'équipe",
+          "body_fr": "Chacun s'écrit avec la personne qui fait la tâche, sur un vrai exemple. On le corrige jusqu'à ce qu'elle accepte de signer le résultat.",
+          "body_en": "Chacun s'écrit avec la personne qui fait la tâche, sur un vrai exemple. On le corrige jusqu'à ce qu'elle accepte de signer le résultat."
+        },
+        {
+          "title_fr": "Prise en main",
+          "title_en": "Prise en main",
+          "meta_fr": "Deux heures",
+          "meta_en": "Deux heures",
+          "body_fr": "L'équipe travaille avec Claude sur ses dossiers. L'un de vous apprend à ouvrir un siège, à en fermer un, à corriger un skill.",
+          "body_en": "L'équipe travaille avec Claude sur ses dossiers. L'un de vous apprend à ouvrir un siège, à en fermer un, à corriger un skill."
         }
       ]
     },
@@ -312,40 +388,40 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "La configuration doit survivre à notre départ : tout est écrit et transmis à l'administrateur.",
+      "lead_fr": "L'installation doit survivre à notre départ : tout est écrit et remis à la personne qui tiendra Claude chez vous.",
       "lead_en": "The configuration must outlive our departure: everything is written down and handed to the administrator.",
       "items": [
         {
-          "title_fr": "L'organisation configurée",
-          "title_en": "The configured organisation",
+          "title_fr": "L'organisation réglée",
+          "title_en": "L'organisation réglée",
           "body_fr": "Ouverte à votre nom, avec les droits d'administrateur chez vous.",
-          "body_en": "Opened in your name, with administrator rights on your side.",
+          "body_en": "Ouverte à votre nom, avec les droits d'administrateur chez vous.",
           "format_fr": "ACCÈS",
-          "format_en": "ACCESS"
+          "format_en": "ACCÈS"
         },
         {
-          "title_fr": "La note de gouvernance",
-          "title_en": "The governance note",
-          "body_fr": "Rôles, plafonds de dépense, connecteurs autorisés, données permises et interdites.",
-          "body_en": "Roles, spending limits, allowed connectors, permitted and forbidden data.",
+          "title_fr": "La page de règles",
+          "title_en": "La page de règles",
+          "body_fr": "Les données permises, celles qui restent dehors, qui relit, qui décide de brancher un outil.",
+          "body_en": "Les données permises, celles qui restent dehors, qui relit, qui décide de brancher un outil.",
           "format_fr": "NOTE",
           "format_en": "NOTE"
         },
         {
-          "title_fr": "Le budget des licences",
-          "title_en": "The licence budget",
-          "body_fr": "Sièges par type, usage estimé, coût mensuel, écrits avant l'achat.",
-          "body_en": "Seats by type, estimated usage, monthly cost, written before purchase.",
-          "format_fr": "BUDGET",
-          "format_en": "BUDGET"
+          "title_fr": "Les trois skills",
+          "title_en": "Les trois skills",
+          "body_fr": "Partagés avec toute l'équipe, à corriger vous-mêmes quand la tâche change.",
+          "body_en": "Partagés avec toute l'équipe, à corriger vous-mêmes quand la tâche change.",
+          "format_fr": "SKILLS",
+          "format_en": "SKILLS"
         },
         {
-          "title_fr": "L'administrateur formé",
-          "title_en": "The trained administrator",
-          "body_fr": "Une personne qui sait ouvrir un siège, en fermer un, ajouter un connecteur.",
-          "body_en": "Someone who can open a seat, close one, add a connector.",
+          "title_fr": "Une personne qui sait faire",
+          "title_en": "Une personne qui sait faire",
+          "body_fr": "Elle ouvre un siège, en ferme un, et répond aux questions des autres.",
+          "body_en": "Elle ouvre un siège, en ferme un, et répond aux questions des autres.",
           "format_fr": "FORMATION",
-          "format_en": "TRAINING"
+          "format_en": "FORMATION"
         }
       ]
     },
@@ -358,7 +434,7 @@
       "heading_en": "You do not need us if",
       "items": [
         {
-          "label_fr": "Vous êtes moins de cinq personnes et aucun outil n'est à connecter : le centre d'aide d'Anthropic suffit.",
+          "label_fr": "Vous êtes moins de cinq, et l'un de vous a le temps de suivre le centre d'aide d'Anthropic : il suffit.",
           "label_en": "You are fewer than five people and no tool needs connecting: Anthropic's help centre is enough."
         },
         {
@@ -370,7 +446,7 @@
           "label_en": "You are looking for someone who sells and invoices licences: we do not."
         },
         {
-          "label_fr": "Vous voulez seulement former vos équipes : la formation Claude suffit, sans mission de configuration.",
+          "label_fr": "Vous voulez seulement former vos équipes : la <a href=\"/formations/claude\">formation Claude</a> suffit, sans installation.",
           "label_en": "You only want to train your teams: Claude training is enough, with no configuration engagement."
         }
       ]
@@ -380,30 +456,30 @@
       "background": "paper",
       "layout": "grid-asym",
       "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
+      "kicker_fr": "§ Prix",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Combien coûte la configuration de vos licences Claude",
+      "h2_fr": "Installer Claude Team : {{prix.claude.team}} € HT, jusqu'à dix personnes",
       "h2_en": "How much configuring your Claude licences costs",
-      "lede_fr": "Les licences sont facturées par Anthropic. Notre part, la configuration et la formation, se chiffre sur devis. Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit ; il est déduit du projet signé sous 30 jours.",
+      "lede_fr": "Un prix fixe, signé sur un bon de commande. L'abonnement à Claude s'y ajoute : c'est Anthropic qui vous le facture.",
       "lede_en": "Licences are billed by Anthropic. Our part, configuration and training, is quoted. If the scope is still unclear, a fixed-price scoping sprint writes it down; it is deducted from the project if signed within 30 days.",
       "tiers": [
         {
-          "name_fr": "Configuration et formation",
-          "name_en": "Configuration and training",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
+          "name_fr": "Installation de Claude Team",
+          "name_en": "Installation de Claude Team",
+          "price": "{{prix.claude.team}} €",
+          "period_fr": "HT · prix fixe, jusqu'à dix personnes",
+          "period_en": "HT · prix fixe, jusqu'à dix personnes",
           "features_fr": [
-            "Prix établi avec vous",
-            "Devis validé par vous avant de commencer",
-            "Licences facturées par Anthropic, hors de notre devis",
-            "Vous gardez l'organisation, les accès et la documentation"
+            "Dix heures : sièges, sécurité, règles d'usage, trois skills",
+            "Deux heures de prise en main comprises",
+            "La moitié à la commande, l'autre moitié à la livraison",
+            "En plus, payé à Anthropic : 21,60 € par siège et par mois à l'année, TVA comprise"
           ],
           "features_en": [
-            "Price worked out with you",
-            "Quote approved by you before we start",
-            "Licences billed by Anthropic, outside our quote",
-            "You keep the organisation, the access and the documentation"
+            "Dix heures : sièges, sécurité, règles d'usage, trois skills",
+            "Deux heures de prise en main comprises",
+            "La moitié à la commande, l'autre moitié à la livraison",
+            "En plus, payé à Anthropic : 21,60 € par siège et par mois à l'année, TVA comprise"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -414,32 +490,33 @@
           "featured": true
         },
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
-          "price": "{{prix.sprint}} €",
-          "period_fr": "Facultatif · 10 h · HT",
-          "period_en": "Optional · 10 h · ex VAT",
+          "name_fr": "Plus de dix personnes, ou Enterprise",
+          "name_en": "Plus de dix personnes, ou Enterprise",
+          "price": "Sur devis",
+          "period_fr": "estimé avec vous · HT",
+          "period_en": "estimé avec vous · HT",
           "features_fr": [
-            "Inventaire des usages et des comptes existants",
-            "Offre et nombre de sièges retenus",
-            "Budget des licences écrit avant l'achat",
-            "Plan de configuration de l'organisation"
+            "Le même travail, à la taille de votre équipe",
+            "Comptes personnels fermés, arrivées et départs prévus",
+            "Enterprise : le coût de l'usage calculé avant de signer",
+            "Devis validé par vous avant de commencer"
           ],
           "features_en": [
-            "Inventory of existing uses and accounts",
-            "Plan and seat count chosen",
-            "Licence budget written before purchase",
-            "Organisation configuration plan"
+            "Le même travail, à la taille de votre équipe",
+            "Comptes personnels fermés, arrivées et départs prévus",
+            "Enterprise : le coût de l'usage calculé avant de signer",
+            "Devis validé par vous avant de commencer"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
-          }
+          },
+          "featured": false
         }
       ],
-      "footnote_fr": "Pas d'abonnement chez nous, pas de captivité : l'organisation Claude est la vôtre.",
+      "footnote_fr": "L'installation n'est pas le cadrage facultatif de dix heures, vendu au même prix : lui écrit le périmètre d'un projet avant de le commencer, elle met Claude Team en service.",
       "footnote_en": "No subscription with us, no lock-in: the Claude organisation is yours."
     },
     {
@@ -457,7 +534,7 @@
       "items": [
         {
           "q_fr": "Revendez-vous les licences Claude Team ou Enterprise ?",
-          "a_fr": "Non. Vous achetez vos licences directement chez Anthropic, avec une organisation à votre nom, et vous les payez à Anthropic. Nous ne les facturons pas. Notre travail, c'est la configuration : domaine, authentification, rôles, plafonds de dépense, connecteurs, règles d'usage, formation de l'administrateur.",
+          "a_fr": "Non. Vous achetez vos licences directement chez Anthropic, avec une organisation à votre nom, et vous les payez à Anthropic. Nous ne les facturons pas. Notre travail, c'est l'installation : les sièges, la sécurité, les règles d'usage, trois skills et la prise en main.",
           "q_en": "Do you resell Claude Team or Enterprise licences?",
           "a_en": "No. You buy your licences directly from Anthropic, with an organisation in your name, and you pay Anthropic. We do not invoice them. Our work is configuration: domain, authentication, roles, spending limits, connectors, usage rules, administrator training."
         },
@@ -474,14 +551,14 @@
           "a_en": "Anthropic lists $20 per seat per month, plus usage billed at API rates, excluding tax. Enterprise is billed annually, with a 20-seat minimum. The cost therefore depends on your team's models and tasks: we calculate it on your volumes before any signature. Anthropic does not publish its volume discounts."
         },
         {
-          "q_fr": "Que configurez-vous concrètement dans l'organisation ?",
-          "a_fr": "Le domaine et l'authentification unique, les rôles d'administration, le mélange de sièges Standard et Premium, les plafonds de dépense et les crédits d'usage, les connecteurs autorisés, la fermeture des comptes personnels utilisés pour le travail, puis une page de règles d'usage. L'administrateur que nous formons garde la main ensuite.",
+          "q_fr": "Que réglez-vous dans l'organisation Claude Team ?",
+          "a_fr": "La connexion de chacun, les rôles, le mélange de sièges Standard et Premium, le plafond de dépense au-delà du forfait et la liste des outils que l'équipe a le droit de brancher. La page de règles d'usage s'écrit en même temps. La personne que nous formons garde la main ensuite.",
           "q_en": "What exactly do you configure in the organisation?",
           "a_en": "The domain and single sign-on, administration roles, the mix of Standard and Premium seats, spending limits and usage credits, allowed connectors, closing personal accounts used for work, then a page of usage rules. The administrator we train keeps control afterwards."
         },
         {
-          "q_fr": "Combien coûte votre intervention ?",
-          "a_fr": "La configuration et la formation sont au prix du devis, que vous validez avant de commencer. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit : inventaire des usages, choix de l'offre et du nombre de sièges, plan de configuration. Il est déduit du projet s'il est signé sous 30 jours. Les licences restent facturées par Anthropic, hors de notre devis.",
+          "q_fr": "Combien coûte l'installation de Claude Team ?",
+          "a_fr": "{{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes : dix heures de travail, dont deux de prise en main. Au-delà de dix, ou pour Enterprise, nous établissons un devis que vous validez avant de commencer. L'abonnement n'est jamais compris : Anthropic vous le facture directement.",
           "q_en": "How much does your intervention cost?",
           "a_en": "Configuration and training are at the price on the quote, which you approve before we start. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down: inventory of uses, plan and seat count, configuration plan. It is deducted from the project if signed within 30 days. Licences remain billed by Anthropic, outside our quote."
         }
@@ -524,7 +601,7 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Qui utilise Claude chez vous, et sur quel compte ?",
       "h2_en": "Who uses Claude in your company, and on which account?",
-      "subtitle_fr": "Quarante-cinq minutes : les comptes existants, les données concernées, le nombre de sièges à prévoir. Vous repartez en sachant si Team suffit.",
+      "subtitle_fr": "Quarante-cinq minutes : les comptes existants, les données concernées, le nombre de sièges à prévoir. Vous saurez, par écrit, si Team suffit et si vous avez besoin de nous.",
       "subtitle_en": "Forty-five minutes: existing accounts, the data involved, the number of seats to plan. You leave knowing whether Team is enough.",
       "buttons": [
         {

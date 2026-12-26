@@ -1,6 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { assessFreshness } from '../freshness.mjs';
 
 const OK = { status: 'ok' };
@@ -54,6 +59,42 @@ test('fraîcheur : fichier absent, date illisible ou date future ne sont jamais 
   assert.equal(assessFreshness({ week: '2026-W41', steps: { feeds: OK } }, { now: MONDAY_CATCHUP }).fresh, false);
   assert.equal(assessFreshness(summary('2026-10-13T00:00:00.000Z'), { now: MONDAY_CATCHUP }).fresh, false);
   assert.equal(assessFreshness(summary('2026-10-11T19:21:00.000Z', {}), { now: MONDAY_CATCHUP }).fresh, false);
+});
+
+// Réponses IA de Google (gsc-generative-ai) : mesure d'appoint. Son état se dit toujours, son échec ne relance
+// pas toute la collecte et ne suspend pas les verdicts de la semaine (docs/seo/ROUTINE.md, section 10).
+test('fraîcheur : les réponses IA en erreur se disent sans rendre la collecte incomplète', () => {
+  const refused = { status: 'erreur', error: 'API Google 403 : refus' };
+  const res = assessFreshness(summary('2026-10-11T19:21:00.000Z', { 'gsc-performance': OK, 'gsc-generative-ai': refused }), { now: MONDAY_CATCHUP, maxHours: 36 });
+  assert.equal(res.fresh, true);
+  assert.equal(res.complete, true);
+  assert.deepEqual(res.incompleteSteps, []);
+  assert.deepEqual(res.notes, ['Réponses IA de Google (gsc-generative-ai) : erreur, API Google 403 : refus ; le reste de la collecte n\'en dépend pas.']);
+  // Une vraie étape en erreur à côté : la collecte reste incomplète, pour cette étape seulement.
+  const both = assessFreshness(summary('2026-10-11T19:21:00.000Z', { 'gsc-performance': { status: 'erreur' }, 'gsc-generative-ai': refused }), { now: MONDAY_CATCHUP, maxHours: 36 });
+  assert.equal(both.fresh, false);
+  assert.deepEqual(both.incompleteSteps, ['gsc-performance (erreur)']);
+});
+
+test('fraîcheur : les réponses IA se disent aussi quand elles sont là, absentes ou non configurées', () => {
+  const notes = (steps) => assessFreshness(summary('2026-10-11T19:21:00.000Z', steps), { now: MONDAY_CATCHUP }).notes;
+  assert.deepEqual(notes({ feeds: OK, 'gsc-generative-ai': OK }), ['Réponses IA de Google (gsc-generative-ai) : ok.']);
+  assert.deepEqual(notes({ feeds: OK }), ['Réponses IA de Google (gsc-generative-ai) : absentes de cette collecte.']);
+  assert.match(notes({ feeds: OK, 'gsc-generative-ai': { status: 'non configuré', error: 'secret absent' } })[0], /: non configuré, secret absent/);
+  assert.deepEqual(assessFreshness(null, { now: MONDAY_CATCHUP }).notes, []);
+});
+
+test('fraîcheur : la commande que lancent la session et le workflow reste FRAÎCHE et le dit', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'seo-fraicheur-'));
+  try {
+    const steps = { 'gsc-performance': OK, 'gsc-generative-ai': { status: 'erreur', error: 'API Google 400 : paramètre inconnu' } };
+    writeFileSync(join(dir, 'latest.json'), JSON.stringify(summary(new Date(Date.now() - 3600000).toISOString(), steps)));
+    const out = execFileSync(process.execPath, [fileURLToPath(new URL('../freshness.mjs', import.meta.url)), '--max-hours=36', '--strict'], { encoding: 'utf8', env: { PATH: process.env.PATH, SEO_DATA_DIR: dir, GITHUB_OUTPUT: join(dir, 'sortie') } });
+    assert.match(out, /^FRAÎCHE · semaine 2026-W41 .*Réponses IA de Google \(gsc-generative-ai\) : erreur, API Google 400 : paramètre inconnu/);
+    assert.equal(readFileSync(join(dir, 'sortie'), 'utf8'), 'fresh=true\n');
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
 });
 
 test('workflow : deux créneaux, et la garde de rattrapage vise bien le second', async () => {

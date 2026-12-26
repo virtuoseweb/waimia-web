@@ -90,7 +90,7 @@ export default {
       h2: "Chez Balzeo, l'équipe formée tient sa boutique seule",
       cas: "Avant [la migration de Balzeo](/cas-clients/balzeo), cette marque de gourdes ne pouvait pas modifier son site sans un technicien. Deux semaines du projet ont servi au parcours d'achat, aux fiches produits et à la formation. Depuis, l'équipe s'en charge.",
       precision: "Cette formation-là portait sur un site. Avec l'IA, chez [Createca](/cas-clients/createca), l'équipe écrit sa demande : un agent modifie le site et attend son accord.",
-      formateur: { h3: 'Simon Beros, ingénieur en systèmes IA, anime toutes les sessions', p: "Former n'est pas son premier métier. Il met en service des automatisations, des agents et des logiciels pour des PME. Vos équipes apprennent ce qui tient, et ce qui casse." },
+      formateur: { h3: 'Simon Beros, ingénieur en systèmes IA, anime toutes les sessions', p: "Former n'est pas son premier métier, mais il l'a déjà fait : deux sessions de groupe, vingt personnes chacune, et la prise en main à la livraison d'un projet, en tête-à-tête ou à deux. Vos sessions, elles, s'arrêtent à huit. Il met en service des automatisations, des agents et des logiciels pour des PME : vos équipes apprennent ce qui tient, et ce qui casse." },
       comparer: "Comparez aussi [organisme, formateur indépendant ou agence](/ressources/comparatifs/formateur-ia-organisme-freelance-agence) : six questions à poser aux trois, nous compris." },
 
     { id: 'deroule', fond: 'clair', 

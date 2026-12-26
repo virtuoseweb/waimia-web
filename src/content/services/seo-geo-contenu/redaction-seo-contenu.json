@@ -3,11 +3,11 @@
   "title_fr": "Rédaction SEO et calendrier éditorial pour PME · Waimia",
   "seoTitle_fr": "Agence de rédaction SEO pour PME : articles relus, signés",
   "title_en": "SEO writing and editorial calendar for SMEs · Waimia",
-  "description_fr": "Agence de rédaction SEO pour PME : intention de recherche, brief, rédaction assistée par IA, relecture humaine signée et mise à jour, sur un calendrier.",
+  "description_fr": "Agence de rédaction SEO pour PME : des articles relus, sourcés et signés, écrits avec l'aide de l'IA. {{prix.web.seo.articles}} par mois à {{prix.web.seo.leger}} € HT, 30 dans le pack à {{prix.web.pack.visibilite}} €.",
   "description_en": "SEO writing for SMEs: search intent, brief, AI-assisted drafting, signed human review and updates, with an editorial calendar.",
   "slug": "redaction-seo-contenu",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": "acquisition",
   "tags": [
     "redaction-seo-contenu",
@@ -19,8 +19,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Rédaction SEO et calendrier éditorial : intention de recherche, brief, rédaction assistée par IA, relecture signée, mise à jour",
-    "priceRange": "de 649 à 3 290 € HT par mois",
-    "priceMin": 649,
+    "priceRange": "de 300 à 3 290 € HT par mois",
+    "priceMin": 300,
     "priceMax": 3290
   },
   "faq_fr": [
@@ -30,7 +30,7 @@
     },
     {
       "q": "Le content marketing, c'est quoi, et est-ce pour une PME ?",
-      "a": "Le content marketing, ou marketing de contenu, consiste à publier ce que vos clients cherchent à savoir, plutôt que de la publicité : une réponse, un guide, un cas réel. C'est pour vous si vous répondez déjà à ces questions au téléphone, et si quelqu'un peut relire deux textes par mois. Sinon, une page de service claire et une fiche Google à jour passent avant."
+      "a": "Le content marketing, ou marketing de contenu, consiste à publier ce que vos clients cherchent à savoir, plutôt que de la publicité : une réponse, un guide, un cas réel. C'est pour vous si vous répondez déjà à ces questions au téléphone, et si quelqu'un chez vous a le temps de relire. Sinon, une page de service claire et une fiche Google à jour passent avant."
     },
     {
       "q": "Comment bâtir une stratégie de contenu ?",
@@ -42,7 +42,7 @@
     },
     {
       "q": "Combien d'articles faut-il publier, et à quel rythme ?",
-      "a": "Il n'y a pas de nombre magique : le rythme se cale sur ce que quelqu'un peut relire et tenir à jour. Deux articles par mois relus valent mieux que dix articles non relus. C'est le rythme des packs : 2 articles et 3 pages optimisées par mois."
+      "a": "Autant qu'il reste de questions sans réponse, et que quelqu'un peut en relire. SEO et GEO Léger en écrit {{prix.web.seo.articles}} par mois, le pack Visibilité 30 : à ce rythme, il vous faut un relecteur chaque semaine. Un article que personne n'a relu ne vaut rien, seul ou au milieu de trente. Google ne fixe aucun seuil ; il regarde si la page sert au lecteur."
     },
     {
       "q": "Comment sait-on qu'un article fonctionne ?",
@@ -132,8 +132,8 @@
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.pack.visibilite}} €",
-          "label_fr": "HT par mois : 3 pages optimisées et 2 articles par mois, relus",
+          "value": "Dès {{prix.web.seo.leger}} €",
+          "label_fr": "HT par mois : {{prix.web.seo.articles}} articles ; 30 articles et 3 pages retravaillées à {{prix.web.pack.visibilite}} €",
           "label_en": "excl. VAT a month: 3 optimised pages and 2 reviewed articles a month",
           "emphasis": true
         },
@@ -162,7 +162,7 @@
       "background": "paper",
       "kicker_fr": "§ Qu'est-ce que la rédaction SEO ?",
       "kicker_en": "§ What is SEO writing?",
-      "statement_fr": "La rédaction SEO consiste à écrire des pages qui répondent à une question que vos clients tapent dans Google. Waimia part de vos échanges avec eux, prépare le plan, écrit avec l'aide de l'IA et fait tout relire par une personne qui signe. Deux articles et trois pages optimisées par mois sont compris dans le pack à {{prix.web.pack.visibilite}} € HT.",
+      "statement_fr": "La rédaction SEO consiste à écrire des pages qui répondent à une question que vos clients tapent dans Google. Waimia part de vos échanges avec eux, prépare le plan, écrit avec l'aide de l'IA et fait tout relire par une personne qui signe. Comptez {{prix.web.seo.leger}} € HT par mois pour {{prix.web.seo.articles}} articles ; le pack à {{prix.web.pack.visibilite}} € en comprend 30, et trois pages retravaillées.",
       "statement_en": "<i class=\"acc\">SEO writing</i> means writing content to answer a precise query, in the order the reader asks it: the answer first, the detail after, with verifiable facts and sources. It requires an identified search intent, a brief and a review. The editorial calendar organises what gets published and what gets updated.",
       "pills": [
         {
@@ -221,7 +221,7 @@
           "side": "left"
         }
       ],
-      "html_fr": "<h2>Peu d'articles, tous relus</h2>\n<p>Publier beaucoup n'a jamais été le but. Un article utile, publié à la bonne date et relu par quelqu'un qui connaît votre métier, fait plus qu'un lot de textes interchangeables. Nous partons des questions que vos clients posent vraiment, au support, au téléphone, dans le CRM, et nous en tirons les sujets. Chaque article est ensuite relié aux demandes qu'il produit, comme le reste de notre <a href=\"/services/ia-marketing\">marketing avec l'IA</a>.</p>\n<h2>De la question du client au plan de l'article</h2>\n<p>Exemple : si votre support reçoit chaque semaine la même question, « comment émettre un avoir sur une facture », c'est une requête. L'intention est claire : le lecteur veut la marche à suivre, pas une définition. Le brief impose donc la réponse en tête, puis les étapes dans l'ordre où elles se présentent à l'écran, puis les erreurs que votre support voit le plus souvent. Les faits viennent de votre équipe ; l'IA n'en apporte aucun.</p>\n<h2>Où l'IA intervient, où elle s'arrête</h2>\n<p>L'IA prépare : regroupement des questions, plan, premier jet. Elle ne choisit pas le sujet, ne fournit pas les faits et ne signe pas. Un humain nommé apporte l'expérience, vérifie chaque chiffre et valide. Google n'interdit pas un <a href=\"/blog/contenu-ia-seo-google-penalise\">texte écrit avec l'IA</a> ; il écarte les pages sans utilité. La chaîne qui relie ces étapes est une <a href=\"/services/systemes-operationnels-ia\">automatisation IA</a> appliquée à l'éditorial. Ce qu'un moteur d'IA reprend d'un texte fait l'objet de notre <a href=\"/services/referencement-ia\">référencement IA</a>.</p>\n<h2>Avant d'écrire, vérifier l'index</h2>\n<p>Je déconseille d'écrire pour un site que Google n'indexe pas : l'<a href=\"/services/audit-seo-technique\">audit SEO technique</a> passe d'abord. Pour les pages par ville, c'est le <a href=\"/services/seo-local\">SEO local</a>. La rédaction s'ajoute à ces deux services dans l'<a href=\"/services/seo-geo-contenu\">offre SEO</a>. Pour juger du ton avant de vous engager, lisez notre blog.</p>",
+      "html_fr": "<h2 id=\"combien-d-articles\">{{prix.web.seo.articles}} ou 30 articles par mois : le nombre suit les questions</h2>\n<table><caption>Prix hors taxes, avec trois mois d'engagement.</caption><thead><tr><th>Ce que vous comparez</th><th>SEO et GEO Léger</th><th>Pack Visibilité</th></tr></thead><tbody>\n<tr><td>Le prix</td><td>{{prix.web.seo.leger}} € par mois</td><td>{{prix.web.pack.visibilite}} € par mois</td></tr>\n<tr><td>Les articles</td><td>{{prix.web.seo.articles}} par mois</td><td>30 par mois</td></tr>\n<tr><td>Le travail sur le site</td><td>Ni audit technique, ni entretien, ni annuaires</td><td>L'audit technique, 3 pages retravaillées par mois, l'entretien, les annuaires</td></tr>\n<tr><td>Le relevé du mois</td><td>Positions, liens reçus, citations par les IA</td><td>Le même, avec 30 mots-clés suivis et un point avec vous</td></tr>\n<tr><td>Elle vous va si</td><td>Votre site est déjà en état, et quelqu'un peut relire</td><td>Des pages sont à reprendre, et beaucoup de questions restent sans réponse</td></tr>\n</tbody></table>\n<p>La règle est la même dans les deux cas. Un article répond à une question que l'on cherche et que votre site ne traite pas. Quand une page existante mérite mieux qu'un article neuf, nous la complétons, et elle compte pour un article. Une personne relit chaque texte et en vérifie les faits. Il garde ses sources, et rien ne paraît sans votre accord.</p>\n<p>Pourquoi cette règle ? Google <a href=\"https://developers.google.com/search/docs/essentials/spam-policies?hl=fr#scaled-content\" rel=\"noopener noreferrer\" target=\"_blank\">sanctionne les pages produites en nombre</a> pour le classement et sans intérêt pour le lecteur, écrites par une IA ou non. Il ne donne aucun seuil : c'est l'utilité qui compte. À 30 articles par mois, il faut donc 30 vraies questions. S'il n'en reste plus, nous complétons vos pages au lieu d'inventer des sujets.</p>\n<h2>D'où viennent les sujets</h2>\n<p>Des questions que vos clients posent, au support, au téléphone, dans le CRM, et de celles qu'ils tapent dans Google. Les chiffres viennent de <a href=\"https://treg.to/ai-seo\" rel=\"noopener noreferrer\" target=\"_blank\">treg</a>, l'outil que Simon utilise : il interroge DataForSEO, SE Ranking, Moz et d'autres bases. Il lit aussi votre Search Console, si vous nous en ouvrez l'accès.</p>\n<p>Chaque article est ensuite relié aux demandes qu'il produit, comme le reste de notre <a href=\"/services/ia-marketing\">marketing avec l'IA</a>.</p>\n<h2>De la question du client au plan de l'article</h2>\n<p>Exemple : si votre support reçoit chaque semaine la même question, « comment émettre un avoir sur une facture », c'est une requête. L'intention est claire : le lecteur veut la marche à suivre, pas une définition. Le brief impose donc la réponse en tête, puis les étapes dans l'ordre où elles se présentent à l'écran, puis les erreurs que votre support voit le plus souvent. Les faits viennent de votre équipe ou d'une source citée ; l'IA n'en apporte aucun.</p>\n<h2>Où l'IA intervient, où elle s'arrête</h2>\n<p>L'IA prépare : regroupement des questions, plan, premier jet. Elle ne choisit pas le sujet, ne fournit pas les faits et ne signe pas. Un humain nommé apporte l'expérience, vérifie chaque chiffre et valide. Google n'interdit pas un <a href=\"/blog/contenu-ia-seo-google-penalise\">texte écrit avec l'IA</a> ; il écarte les pages sans utilité. La chaîne qui relie ces étapes est une <a href=\"/services/systemes-operationnels-ia\">automatisation IA</a> appliquée à l'éditorial. Ce qu'un moteur d'IA reprend d'un texte fait l'objet de notre <a href=\"/services/referencement-ia\">référencement IA</a>.</p>\n<h2>Avant d'écrire, vérifier l'index</h2>\n<p>Je déconseille d'écrire pour un site que Google n'indexe pas : l'<a href=\"/services/audit-seo-technique\">audit SEO technique</a> passe d'abord. Pour les pages par ville, c'est le <a href=\"/services/seo-local\">SEO local</a>. La rédaction s'ajoute à ces deux services dans l'<a href=\"/services/seo-geo-contenu\">offre SEO</a>. Pour juger du ton avant de vous engager, lisez notre blog.</p>",
       "html_en": "<h2>A method, not a volume</h2>\n<p>Publishing a lot was never the goal. A useful article, published on the right date, reviewed by someone who knows your trade, beats ten interchangeable texts. We start from the questions your customers actually ask, in support, on the phone, in the CRM, and derive the topics from them.</p>\n<h2>Where AI steps in, where it stops</h2>\n<p>AI prepares: grouping questions, outline, first draft. It does not choose the topic, supply the facts or sign. A named human brings experience, checks every figure and approves. The chain linking these steps is a <a href=\"/services/systemes-operationnels-ia\">process automation</a> applied to editorial work. For what an AI engine picks up from a text, see <a href=\"/blog/seo-geo-etre-cite-par-les-ia-generatives\">getting cited by AIs</a> and <a href=\"/services/referencement-ia\">AI SEO</a>.</p>\n<h2>What this is not</h2>\n<p>It is not a cheap article factory. It is not writing with nobody to answer the author's questions. And nothing is published without review. If the site itself does not surface its pages, the <a href=\"/services/audit-seo-technique\">technical SEO audit</a> comes first. For per-town pages, see <a href=\"/services/seo-local\">local SEO</a>.</p>\n<h2>Where it fits</h2>\n<p>Waimia's articles are in the <a href=\"/blog\">blog</a>, so you can judge the tone before committing. This service is the content strand of the <a href=\"/services/seo-geo-contenu\">SEO and organic search agency offer</a>, within the <a href=\"/services/ia-marketing\">acquisition system</a>.</p>"
     },
     {
@@ -393,7 +393,7 @@
       "heading_en": "This is not the right investment if",
       "items": [
         {
-          "label_fr": "Vous cherchez des centaines de textes à bas prix : ce n'est pas notre format.",
+          "label_fr": "Vous voulez remplir un site de textes, sans question derrière : ce n'est pas notre travail.",
           "label_en": "You are looking for hundreds of cheap texts: that is not our format."
         },
         {
@@ -442,13 +442,40 @@
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ Trois packs, prix fixes",
+      "kicker_fr": "§ Prix fixes, sans devis",
       "kicker_en": "§ Three packs, fixed prices",
-      "h2_fr": "Prix de la rédaction SEO",
+      "h2_fr": "Prix de la rédaction SEO : dès {{prix.web.seo.leger}} € HT par mois",
       "h2_en": "Price of SEO writing",
-      "lede_fr": "La rédaction se vend en pack mensuel, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio suffit pour choisir. Engagement de 3 mois, puis résiliable. Les outils Semrush et Ahrefs sont inclus.",
+      "lede_fr": "SEO et GEO Léger écrit des articles. Le pack Visibilité en écrit six fois plus, et travaille aussi le site : pages retravaillées, entretien, annuaires. Prix fixes, sans devis, avec trois mois d'engagement ; l'audit gratuit de 45 minutes en visio suffit pour choisir.",
       "lede_en": "Writing is sold as a monthly pack, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose. 3-month commitment, then cancellable. Semrush and Ahrefs are included.",
       "tiers": [
+        {
+          "name_fr": "SEO et GEO Léger",
+          "name_en": "SEO et GEO Léger",
+          "price": "{{prix.web.seo.leger}} €",
+          "period_fr": "par mois · HT",
+          "period_en": "per month · ex VAT",
+          "features_fr": [
+            "{{prix.web.seo.articles}} articles par mois, relus et signés, avec leurs sources",
+            "Une question cherchée par article ; une page complétée compte pour un",
+            "Recherche de mots-clés : volume, difficulté, et ceux de vos concurrents",
+            "Relevé chaque mois : positions, liens reçus, citations par les IA",
+            "Ni entretien du site, ni pages retravaillées"
+          ],
+          "features_en": [
+            "{{prix.web.seo.articles}} articles par mois, relus et signés, avec leurs sources",
+            "Une question cherchée par article ; une page complétée compte pour un",
+            "Recherche de mots-clés : volume, difficulté, et ceux de vos concurrents",
+            "Relevé chaque mois : positions, liens reçus, citations par les IA",
+            "Ni entretien du site, ni pages retravaillées"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=redaction-seo-contenu&intent=seo-leger",
+            "variant": "ghost"
+          }
+        },
         {
           "name_fr": "Visibilité",
           "name_en": "Visibility",
@@ -456,10 +483,10 @@
           "period_fr": "par mois · HT",
           "period_en": "per month · ex VAT",
           "features_fr": [
-            "3 pages optimisées par mois",
-            "2 articles par mois, relus et signés",
+            "30 articles par mois, relus et signés",
+            "3 pages de votre site retravaillées chaque mois",
             "Calendrier éditorial et briefs à vous",
-            "30 mots-clés suivis, Search Console",
+            "30 mots-clés suivis, Search Console ; Semrush et Ahrefs inclus",
             "Maintenance Essentielle et point mensuel"
           ],
           "features_en": [
@@ -515,7 +542,7 @@
             "Maintenance Boutique",
             "Publicité sur les 4 canaux, 4 tests A/B par mois",
             "Jusqu'à 40 fiches produits par mois",
-            "Gestion des opérations jusqu'à 150 demandes par mois"
+            "Gestion des opérations : 150 demandes par mois. Au-delà, pas de supplément ; deux mois de suite, un nouveau prix est proposé"
           ],
           "features_en": [
             "Everything in the Acquisition pack",
@@ -532,7 +559,7 @@
           }
         }
       ],
-      "footnote_fr": "Chaque pack coûte 14 à 18 % de moins que ses éléments pris séparément. Les textes, les briefs et le calendrier restent à vous, même après l'arrêt du pack. Nous ne promettons aucune position précise.",
+      "footnote_fr": "Les textes, les briefs et le calendrier restent à vous, même après l'arrêt. SEO et GEO Léger est une formule neuve : nous n'avons pas encore de cas client à montrer. Nous ne promettons aucune position précise.",
       "footnote_en": "Each pack costs 14 to 18% less than its parts bought separately. The texts, briefs and calendar stay yours, even after the pack ends. We promise no specific ranking."
     },
     {
@@ -557,8 +584,8 @@
         {
           "q_fr": "Le content marketing, c'est quoi, et est-ce pour une PME ?",
           "q_en": "Le content marketing, c'est quoi, et est-ce pour une PME ?",
-          "a_fr": "Le content marketing, ou marketing de contenu, consiste à publier ce que vos clients cherchent à savoir, plutôt que de la publicité : une réponse, un guide, un cas réel. C'est pour vous si vous répondez déjà à ces questions au téléphone, et si quelqu'un peut relire deux textes par mois. Sinon, une page de service claire et une fiche Google à jour passent avant.",
-          "a_en": "Le content marketing, ou marketing de contenu, consiste à publier ce que vos clients cherchent à savoir, plutôt que de la publicité : une réponse, un guide, un cas réel. C'est pour vous si vous répondez déjà à ces questions au téléphone, et si quelqu'un peut relire deux textes par mois. Sinon, une page de service claire et une fiche Google à jour passent avant."
+          "a_fr": "Le content marketing, ou marketing de contenu, consiste à publier ce que vos clients cherchent à savoir, plutôt que de la publicité : une réponse, un guide, un cas réel. C'est pour vous si vous répondez déjà à ces questions au téléphone, et si quelqu'un chez vous a le temps de relire. Sinon, une page de service claire et une fiche Google à jour passent avant.",
+          "a_en": "Le content marketing, ou marketing de contenu, consiste à publier ce que vos clients cherchent à savoir, plutôt que de la publicité : une réponse, un guide, un cas réel. C'est pour vous si vous répondez déjà à ces questions au téléphone, et si quelqu'un chez vous a le temps de relire. Sinon, une page de service claire et une fiche Google à jour passent avant."
         },
         {
           "q_fr": "Comment bâtir une stratégie de contenu ?",
@@ -575,7 +602,7 @@
         {
           "q_fr": "Combien d'articles faut-il publier, et à quel rythme ?",
           "q_en": "How many articles should be published, and at what pace?",
-          "a_fr": "Il n'y a pas de nombre magique : le rythme se cale sur ce que quelqu'un peut relire et tenir à jour. Deux articles par mois relus valent mieux que dix articles non relus. C'est le rythme des packs : 2 articles et 3 pages optimisées par mois.",
+          "a_fr": "Autant qu'il reste de questions sans réponse, et que quelqu'un peut en relire. SEO et GEO Léger en écrit {{prix.web.seo.articles}} par mois, le pack Visibilité 30 : à ce rythme, il vous faut un relecteur chaque semaine. Un article que personne n'a relu ne vaut rien, seul ou au milieu de trente. Google ne fixe aucun seuil ; il regarde si la page sert au lecteur.",
           "a_en": "There is no magic number. The pace is set by what someone can review and keep up to date. Two reviewed articles a month beat ten unreviewed ones. That is the pace of the packs: 2 articles and 3 optimised pages a month."
         },
         {
@@ -613,6 +640,18 @@
           "variant": "primary"
         }
       ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Search Central, règles sur le spam : utilisation abusive de contenu à grande échelle (page du 7 décembre 2026), lues le 26 décembre 2026",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=fr#scaled-content",
+      "type": "enterprise"
+    },
+    {
+      "name": "treg, ce que l'outil lit pour le référencement : mots-clés, concurrents, liens, réponses des IA, Search Console, lu le 26 décembre 2026",
+      "url": "https://treg.to/ai-seo",
+      "type": "enterprise"
     }
   ]
 }

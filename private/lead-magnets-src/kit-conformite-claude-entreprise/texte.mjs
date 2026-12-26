@@ -51,7 +51,7 @@ export default {
     cas: [
       {
         si: "Si un client exige l'Europe",
-        alors: "L'application ne convient pas. Passez par AWS Bedrock ou Google Vertex, avec un développement.",
+        alors: "Un compte Claude ne suffit pas. Prenez Amazon Bedrock ou Google Cloud, réglés pour l'Europe.",
         lien: ['Où vont vos données avec Claude', '/ressources/guides/claude-rgpd-pme'],
       },
       {
@@ -117,7 +117,7 @@ export default {
       tableau: {
         colonnes: ['Sujet', 'Ce que dit Anthropic', 'Ce que vous faites'],
         lignes: [
-          ['Stockage', "Aux États-Unis. Le traitement peut passer par l'Europe, l'Asie ou l'Australie.", "Écrivez-le dans votre registre des traitements."],
+          ['Stockage', "Aux États-Unis. Le traitement peut passer par l'Europe, l'Asie ou l'Australie.", "Écrivez-le dans votre registre RGPD. Pour l'Europe : Amazon Bedrock ou Google Cloud."],
           ['Entraînement', "Non par défaut en Team et Enterprise.", "Interdisez les comptes personnels, où chacun règle ce point seul."],
           ['Conservation', "Jusqu'à la suppression de la conversation, puis 30 jours au plus. Un avis avec le pouce, ou une conversation signalée pour abus, reste plus longtemps.", "Demandez à l'équipe de supprimer ce qui ne sert plus."],
           ['Contrat', "Le DPA est inclus dans les conditions commerciales, sans signature à part.", "Gardez une copie datée."],
@@ -204,10 +204,11 @@ export default {
     { qui: 'Anthropic', quoi: 'Discussion et Cowork réunis, organisations Team', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization' },
     { qui: 'Anthropic', quoi: 'Contrôles de Claude in Chrome', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/13065128-claude-in-chrome-admin-controls' },
     { qui: 'Anthropic', quoi: "Crédits d'usage et plafonds", date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/12005970-manage-usage-credits-for-team-and-seat-based-enterprise-plans' },
-    { qui: 'Anthropic', quoi: 'Consignes partagées et publication', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization' },
+    { qui: 'Anthropic', quoi: 'Consignes partagées et publication', date: 'lue le 24 décembre 2026', url: 'https://support.claude.com/en/articles/13119606' },
     { qui: 'Anthropic', quoi: 'Comparaison de Team et Enterprise', date: 'lue le 24 décembre 2026', url: 'https://claude.com/pricing' },
     { qui: 'Anthropic', quoi: 'Lieu de stockage des données', date: 'mise à jour le 15 juin 2026', url: 'https://privacy.claude.com/en/articles/7996890' },
-    { qui: 'Anthropic', quoi: "Durée de conservation des données d'une organisation", date: 'mise à jour le 1er juillet 2026', url: 'https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data' },
+    { qui: 'Anthropic', quoi: 'Claude en Europe, par cloud', date: 'lue le 26 décembre 2026', url: 'https://claude.com/regional-compliance' },
+    { qui: 'Anthropic', quoi: "Durée de conservation des données d'une organisation", date: 'mise à jour le 1er juillet 2026', url: 'https://privacy.claude.com/en/articles/7996866' },
     { qui: 'Anthropic', quoi: 'Contrat de sous-traitance des données (DPA)', date: 'en vigueur depuis le 24 février 2025', url: 'https://www.anthropic.com/legal/data-processing-addendum' },
     { qui: 'CNIL', quoi: "Analyse d'impact relative à la protection des données", date: 'lue le 6 octobre 2026', url: 'https://www.cnil.fr/fr/RGPD-analyse-impact-protection-des-donnees-aipd' },
     { qui: 'Union européenne', quoi: "Règlement (UE) 2024/1689 sur l'IA, version consolidée au 27 juillet 2026", date: 'lu le 16 octobre 2026', url: 'https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02024R1689-20260727' },

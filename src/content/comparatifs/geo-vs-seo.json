@@ -7,7 +7,7 @@
   "description_en": "GEO vs SEO, and where AEO fits: criteria, verdict by case, and what Google writes about a GEO or AEO service sold separately.",
   "slug": "geo-vs-seo",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
   "category": "acquisition",
   "lead_magnet": "grille-audit-visibilite-ia-geo",
   "tags": [
@@ -61,7 +61,7 @@
     },
     {
       "q": "Waimia fait-il du GEO et du SEO ensemble ?",
-      "a": "Oui, avec deux offres : une agence SEO (audit technique, rédaction, SEO local) et une agence GEO (audit de citabilité, passages citables, relevé des citations). Les deux se travaillent dans les packs mensuels de référencement, à prix fixe dès {{prix.web.pack.visibilite}} € HT par mois, et aucune ne promet de citation ni de position précise."
+      "a": "Oui, avec deux offres : une agence SEO (audit technique, rédaction, SEO local) et une agence GEO (audit de citabilité, passages citables, relevé des citations). Les deux se prennent au mois, à prix fixe : {{prix.web.seo.leger}} € HT pour {{prix.web.seo.articles}} articles et le relevé des citations, {{prix.web.pack.visibilite}} € avec l'audit et le travail sur vos pages. Aucune ne promet de citation ni de position précise."
     }
   ],
   "faq_en": [
@@ -556,7 +556,7 @@
         {
           "q_fr": "Faut-il un budget GEO séparé du SEO ?",
           "q_en": "Do I need a GEO budget separate from SEO?",
-          "a_fr": "Pas pour Google : son guide écrit qu'optimiser pour la recherche générative, c'est du SEO, sans fichier ni balisage spécial. Je ne finance une ligne GEO distincte que pour les autres assistants (ChatGPT, Claude, Perplexity), et après un premier relevé de ce qu'ils répondent sur votre marché. Sur un site mal indexé, le SEO passe avant.",
+          "a_fr": "Pas pour Google : son guide écrit qu'optimiser pour la recherche générative, c'est du SEO, sans fichier ni balisage spécial. Je ne finance une ligne GEO distincte que pour les autres assistants (ChatGPT, Claude, Perplexity), et après un premier relevé de ce qu'ils répondent sur votre marché. Sur un <a href=\"/services/audit-seo-technique\">site mal indexé</a>, le SEO passe avant.",
           "a_en": "Not for Google: its guide writes that optimising for generative search is SEO, with no special file or markup. A separate GEO line is only justified for the other assistants (ChatGPT, Claude, Perplexity), and after a first record of what they answer on your market. On a poorly indexed site, SEO comes first."
         },
         {
@@ -610,7 +610,7 @@
         {
           "q_fr": "Waimia fait-il du GEO et du SEO ensemble ?",
           "q_en": "Does Waimia do GEO and SEO together?",
-          "a_fr": "Oui, avec deux offres : une agence SEO (audit technique, rédaction, SEO local) et une agence GEO (audit de citabilité, passages citables, relevé des citations). Les deux se travaillent dans les packs mensuels de référencement, à prix fixe dès {{prix.web.pack.visibilite}} € HT par mois, et aucune ne promet de citation ni de position précise.",
+          "a_fr": "Oui, avec deux offres : une agence SEO (audit technique, rédaction, SEO local) et une agence GEO (audit de citabilité, passages citables, relevé des citations). Les deux se prennent au mois, à prix fixe : {{prix.web.seo.leger}} € HT pour {{prix.web.seo.articles}} articles et le relevé des citations, {{prix.web.pack.visibilite}} € avec l'audit et le travail sur vos pages. Aucune ne promet de citation ni de position précise.",
           "a_en": "Yes, with two offers: an SEO agency (technical audit, writing, local SEO) and a GEO agency (citability audit, citable passages, citation tracking). Both are done within the monthly SEO packs, at a fixed price from €{{prix.web.pack.visibilite.en}} excl. VAT a month, and neither promises a citation or a specific ranking."
         }
       ]

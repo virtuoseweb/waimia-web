@@ -1,9 +1,9 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Développement web sur mesure : Astro, CMS headless · Waimia",
+  "title_fr": "Développement web sur mesure : site Astro et assistant IA · Waimia",
   "title_en": "Bespoke web development: Astro, headless CMS · Waimia",
-  "seoTitle_fr": "Développement web sur mesure : site codé, rapide, à vous",
-  "description_fr": "Développement web sur mesure pour PME : un site codé, rapide, relié à vos outils, dont le code vous est remis. Quand il se justifie, et quand WordPress suffit.",
+  "seoTitle_fr": "Développement web sur mesure : site Astro et assistant IA",
+  "description_fr": "Développement de site web sur mesure pour PME : Astro, contenus dans Git, et un assistant IA qui publie quand vous dites oui. Prix fixe, dès {{prix.web.site.vitrine}} € HT.",
   "description_en": "Bespoke web development for SMBs: a coded site with Astro and a headless CMS, fast pages, integrations with your tools, documented code handed over. Free audit.",
   "slug": "sur-mesure-headless",
   "publishedAt": "2026-06-29T00:00:00.000Z",
@@ -11,47 +11,49 @@
   "category": "web",
   "tags": [
     "site-sur-mesure",
-    "creation-site-sur-mesure",
-    "cms-headless",
+    "developpement-web",
     "astro",
-    "architecture-composable",
-    "site-web-intelligent"
+    "git",
+    "site-statique",
+    "cms-headless",
+    "assistant-ia",
+    "site-web-ia"
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Développement web sur mesure : Astro et CMS headless pour PME",
+    "serviceType": "Développement web sur mesure pour PME : site Astro, contenus dans Git et assistant IA pour les modifier",
     "priceRange": "2000-12900€",
     "priceMin": 2000,
     "priceMax": 12900
   },
   "faq_fr": [
     {
-      "q": "Quand un développement web sur mesure est-il justifié ?",
-      "a": "Quand la plateforme vous bride : intégrations métier lourdes, espace client, logique de contenu spécifique, exigence de performance, besoin de posséder le code. Sinon, Webflow ou WordPress font le travail plus vite et à moindre coût. Nous ne vendons pas de sur mesure par défaut."
+      "q": "Quelle différence avec WordPress ?",
+      "a": "WordPress assemble la page avec une base de données et des extensions, à tenir à jour. Ici, la page est déjà faite, et vos textes sont des fichiers. Vous y gagnez en vitesse et en entretien. Vous y perdez les extensions toutes faites : une réservation se relie à un service, ou se développe. Votre WordPress vous convient ? Gardez-le : nous y branchons un agent."
     },
     {
-      "q": "Un CMS, c'est quoi, et lequel choisir ?",
-      "a": "Un CMS est l'outil où votre équipe écrit et modifie les pages sans toucher au code : WordPress en est un. Un CMS headless ne garde que cette partie ; l'affichage est codé à côté, d'où des pages plus légères. Pour une PME, nous partons d'un CMS qui range le contenu dans git (TinaCMS, Keystatic, Decap) : pas de base de données à héberger, et chaque modification est datée. Pour de gros volumes ou des rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity)."
+      "q": "Et avec Lovable ?",
+      "a": "Lovable écrit des applications entières, avec leur base de données, et compte vos demandes en crédits. Un site à lire n'a besoin ni de l'une ni des autres. Votre application est déjà née sur Lovable ? Elle se garde, ou elle se reprend : le code est exportable. Les deux voies sont à la page <a href=\"/services/mvp-saas#lovable\">MVP et logiciel en ligne</a>."
+    },
+    {
+      "q": "Astro JS, c'est quoi ?",
+      "a": "Un outil libre pour fabriquer des sites de contenu ; on dit Astro ou Astro JS. Il transforme vos textes et vos gabarits en pages HTML. Il n'envoie du code au navigateur que pour les pièces qui en ont besoin, <a href=\"https://docs.astro.build/en/concepts/islands/\" rel=\"noopener noreferrer\" target=\"_blank\">comme l'explique sa documentation</a>. Vous n'avez pas à l'apprendre : c'est l'affaire de l'assistant, et la nôtre."
+    },
+    {
+      "q": "Un CMS, c'est quoi, et en faut-il un ?",
+      "a": "C'est l'écran où l'on écrit et modifie les pages : WordPress en est un. Un CMS headless ne garde que cet écran, l'affichage est codé à part. Ici, l'assistant en tient lieu. Votre équipe veut un écran ? Nous ajoutons TinaCMS, Keystatic ou Decap, qui rangent le texte dans Git. Pour de gros volumes : Contentful, Strapi ou Sanity."
     },
     {
       "q": "Mon équipe peut-elle modifier le site sans développeur ?",
-      "a": "Oui pour le contenu : textes, images, articles, pages composées à partir de sections prévues. Non pour la structure : un nouveau type de page ou une nouvelle fonction passe par un développeur, c'est le prix du sur mesure."
-    },
-    {
-      "q": "Quelle différence avec WordPress ?",
-      "a": "WordPress génère chaque page à la demande à partir d'une base de données et d'extensions ; un site statique sur mesure est généré à l'avance et servi tel quel. Vous gagnez en vitesse et en pièces à mettre à jour, vous perdez les extensions toutes faites : une réservation ou une adhésion se développe ou se branche. Voir la page WordPress."
+      "a": "Oui pour les textes, les images, les tarifs, les articles, et pour une page composée de sections prévues. Non pour la structure : un nouveau type de page ou une fonction nouvelle est un travail de développeur, à {{prix.horaire}} € HT de l'heure."
     },
     {
       "q": "Qui garde le code et les accès ?",
-      "a": "Vous. Le code vous est remis, documenté et fondé sur des standards ouverts (Astro, git) : vous pouvez le modifier ou le confier à un autre prestataire. Le nom de domaine est à votre nom. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
+      "a": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Le nom de domaine est à votre nom. Le site tourne par défaut sur nos comptes, en Europe si vous le demandez, ou sur les vôtres au même prix : nous les gérons dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     },
     {
-      "q": "Quelle performance peut-on attendre ?",
-      "a": "Un site statique bien construit charge vite, ses pages existent déjà. Le rapport PageSpeed Insights du site d'Amploi est publié dans sa fiche cas. C'est une mesure à une date : images, scripts tiers et outils de mesure peuvent la dégrader. Nous mesurons à la livraison et vous remettons le résultat."
-    },
-    {
-      "q": "Combien de temps et combien ça coûte ?",
-      "a": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio. Des intégrations métier ou un espace restreint l'allongent : planning et jalons sont écrits avant signature. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis ; un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT."
+      "q": "Combien de temps faut-il ?",
+      "a": "Le délai est écrit dans votre bon de commande. Un repère : six semaines pour le site d'Amploi, formulaires et fichier clients reliés. Un espace réservé ou un logiciel à brancher l'allonge. Vos textes et vos images aussi, quand ils arrivent tard."
     }
   ],
   "faq_en": [
@@ -88,422 +90,237 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Site sur mesure · Astro et CMS headless",
-      "kicker_en": "§ Bespoke site · Astro and headless CMS",
-      "h1_fr": "Développement web <i class=\"acc\">sur mesure</i> : code documenté, remis et transférable.",
-      "h1_en": "Bespoke <i class=\"acc\">web development</i>: documented code, handed over and transferable.",
-      "lede_fr": "Le développement web sur mesure écrit un site pour vos besoins : pages rapides, CMS que votre équipe édite, intégrations branchées sur vos outils. C'est la plateforme la plus libre et la plus exigeante à entretenir. Je ne la recommande que si Webflow, WordPress et Shopify ne suffisent pas.",
-      "lede_en": "A bespoke site is written for your needs: fast pages, editable CMS, business integrations, code handed over. It is the freest platform and the most demanding to maintain; we recommend it when the others are not enough.",
+      "kicker_fr": "Site codé sur mesure",
+      "kicker_en": "Site codé sur mesure",
+      "h1_fr": "Développement web <i class=\"acc\">sur mesure</i> : un site Astro, modifié en parlant à une IA",
+      "h1_en": "Développement web <i class=\"acc\">sur mesure</i> : un site Astro, modifié en parlant à une IA",
+      "lede_fr": "Un devis pour chaque virgule, et des mises à jour qui attendent : nous avons changé de base. Nos sites sont écrits avec Astro, rangés dans Git, et votre équipe les modifie en écrivant à un assistant d'intelligence artificielle. Pour nous, c'est ce qui remplace WordPress, Lovable et les autres.",
+      "lede_en": "Un devis pour chaque virgule, et des mises à jour qui attendent : nous avons changé de base. Nos sites sont écrits avec Astro, rangés dans Git, et votre équipe les modifie en écrivant à un assistant d'intelligence artificielle. Pour nous, c'est ce qui remplace WordPress, Lovable et les autres.",
       "badges": [
         {
-          "label_fr": "Astro, pages statiques",
-          "label_en": "Astro, static pages"
+          "label_fr": "Pages prêtes à l'avance",
+          "label_en": "Pages prêtes à l'avance"
         },
         {
-          "label_fr": "CMS headless au choix",
-          "label_en": "Headless CMS of choice"
+          "label_fr": "Aucune extension",
+          "label_en": "Aucune extension"
         },
         {
-          "label_fr": "Intégrations métier",
-          "label_en": "Business integrations"
+          "label_fr": "Chaque version gardée",
+          "label_en": "Chaque version gardée"
         },
         {
-          "label_fr": "Code remis",
-          "label_en": "Code handed over"
+          "label_fr": "Prix fixe, affiché",
+          "label_en": "Prix fixe, affiché"
         }
       ],
-      "cta_sub_fr": "Un audit gratuit de 45 minutes, en visio, passe vos besoins en revue. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés, sur mesure ou non.",
-      "cta_sub_en": "Free 45-minute audit by video call: we review your needs and you leave with one or two ranked projects, bespoke or not.",
+      "cta_sub_fr": "Montrez-nous votre site actuel : nous vous disons si cette base lui va.",
+      "cta_sub_en": "Montrez-nous votre site actuel : nous vous disons si cette base lui va.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
-        "label_en": "Book the free audit →",
+        "label_en": "Réserver l'audit gratuit →",
         "href": "/contact?offer=audit-ia-pme&intent=audit",
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Comment se passe l'audit",
-        "label_en": "How the audit works",
-        "href": "/audit-ia-pme#site-web-logiciel",
+        "label_fr": "Voir les prix",
+        "label_en": "Voir les prix",
+        "href": "#prix",
         "variant": "ghost"
       },
       "media_src": "/images/line-art/livrable-passation-formation.svg",
       "media_alt_fr": "Pictogramme : une flèche va d'une personne à une autre, au-dessus d'un écran",
-      "media_alt_en": "Icon: an arrow goes from one person to another, above a screen"
+      "media_alt_en": "Pictogramme : une flèche va d'une personne à une autre, au-dessus d'un écran"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "anchor": "reponse",
+      "question_fr": "Un développement de site web sur mesure, c'est quoi chez nous ?",
+      "question_en": "Un développement de site web sur mesure, c'est quoi chez nous ?",
+      "answer_fr": "Un site écrit en code avec Astro, l'outil qui fabrique vos pages à l'avance. Vos textes sont des fichiers, rangés dans un dépôt Git qui garde chaque version. Votre équipe les modifie en écrivant à Claude, Codex, Mistral ou Gemini. Le prix est fixe : {{prix.web.site.vitrine}} € HT les cinq pages, {{prix.web.site.complet}} € HT le site complet.",
+      "answer_en": "Un site écrit en code avec Astro, l'outil qui fabrique vos pages à l'avance. Vos textes sont des fichiers, rangés dans un dépôt Git qui garde chaque version. Votre équipe les modifie en écrivant à Claude, Codex, Mistral ou Gemini. Le prix est fixe : {{prix.web.site.vitrine}} € HT les cinq pages, {{prix.web.site.complet}} € HT le site complet."
     },
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
-      "kicker_en": "§ In short",
+      "kicker_fr": "En bref",
+      "kicker_en": "En bref",
       "metrics": [
         {
-          "value": "Dès {{prix.web.site.vitrine}} € HT",
-          "label_fr": "site vitrine de 5 pages, les autres prix suivent plus bas",
-          "label_en": "5-page showcase website; the other prices are below",
+          "value": "276 pages",
+          "label_fr": "sur waimia.com, toutes en HTML, le 25 décembre 2026 : ce site est fait ainsi",
+          "label_en": "sur waimia.com, toutes en HTML, le 25 décembre 2026 : ce site est fait ainsi",
           "emphasis": true
         },
         {
-          "value": "Audit d'abord",
-          "label_fr": "périmètre, planning et jalons écrits avant signature, après l'audit gratuit de 45 minutes en visio",
-          "label_en": "scope, schedule and milestones written before signing, after the free 45-minute audit by video call",
+          "value": "100 sur 100",
+          "label_fr": "au test mobile de Google, sur deux de ces pages (PageSpeed, 25 décembre 2026)",
+          "label_en": "au test mobile de Google, sur deux de ces pages (PageSpeed, 25 décembre 2026)",
           "emphasis": false
         },
         {
-          "value": "Mesuré à la livraison",
-          "label_fr": "PageSpeed Insights, remis avec le site : nous mesurons, nous ne promettons pas",
-          "label_en": "PageSpeed Insights: the result is handed over with the site, never promised in advance",
+          "value": "6 semaines",
+          "label_fr": "pour livrer le site d'Amploi, formulaires et fichier clients reliés",
+          "label_en": "pour livrer le site d'Amploi, formulaires et fichier clients reliés",
           "emphasis": false
         },
         {
-          "value": "Transférable",
-          "label_fr": "code et contenu remis, qu'un autre prestataire peut reprendre",
-          "label_en": "code and content handed over, which another provider can take over",
+          "value": "0 écran",
+          "label_fr": "d'administration chez Createca, depuis octobre 2026",
+          "label_en": "d'administration chez Createca, depuis octobre 2026",
           "emphasis": false
         }
       ]
     },
     {
-      "type": "definition-extract",
-      "background": "paper",
-      "kicker_fr": "§ Qu'est-ce qu'un site sur mesure, et quand le choisir ?",
-      "kicker_en": "§ What is a bespoke site?",
-      "statement_fr": "Un site développé sur mesure est écrit en code plutôt que monté dans un outil. Il se justifie quand la vitesse, une fonction particulière ou le lien avec vos logiciels compte plus que l'édition libre des pages. Le code vous est remis. Pour un site de présentation, WordPress ou Webflow suffisent souvent, au même prix : {{prix.web.site.vitrine}} € HT les cinq pages.",
-      "statement_en": "A <i class=\"acc\">bespoke site</i> is a site whose code is written for your needs, usually with a headless CMS: content lives in an editing tool, the public site is generated from it. You get fast pages and integrations wired to your tools.",
-      "pills": [
+      "type": "system-flow",
+      "background": "ink",
+      "anchor": "chaine",
+      "fig_num": "Fig. 1",
+      "fig_title_fr": "De la demande à la page",
+      "fig_title_en": "De la demande à la page",
+      "h2_fr": "De votre demande à la page en ligne : six maillons, tous réversibles",
+      "h2_en": "De votre demande à la page en ligne : six maillons, tous réversibles",
+      "lede_fr": "Un exemple : vos portes ouvertes changent de date.",
+      "lede_en": "Un exemple : vos portes ouvertes changent de date.",
+      "steps": [
         {
-          "label_fr": "Front découplé",
-          "label_en": "Decoupled front"
+          "title_fr": "Vous demandez",
+          "title_en": "Vous demandez",
+          "desc_fr": "« Les portes ouvertes passent au 6 février. » Votre équipe l'écrit en français, comme à un collègue.",
+          "desc_en": "« Les portes ouvertes passent au 6 février. » Votre équipe l'écrit en français, comme à un collègue."
         },
         {
-          "label_fr": "CMS headless",
-          "label_en": "Headless CMS"
+          "title_fr": "L'assistant prépare",
+          "title_en": "L'assistant prépare",
+          "desc_fr": "Claude, Codex, Mistral ou Gemini ouvre les bons fichiers et change la date partout où elle est écrite.",
+          "desc_en": "Claude, Codex, Mistral ou Gemini ouvre les bons fichiers et change la date partout où elle est écrite."
         },
         {
-          "label_fr": "Sections réutilisables",
-          "label_en": "Reusable sections"
+          "title_fr": "Les contrôles passent",
+          "title_en": "Les contrôles passent",
+          "desc_fr": "Un lien cassé, une image sans description, une date oubliée : la page est refusée avant d'être en ligne.",
+          "desc_en": "Un lien cassé, une image sans description, une date oubliée : la page est refusée avant d'être en ligne."
         },
         {
-          "label_fr": "Code remis",
-          "label_en": "Code handed over"
+          "title_fr": "Vous dites oui",
+          "title_en": "Vous dites oui",
+          "desc_fr": "L'assistant montre ce qui change. Sans votre accord, le site ne bouge pas.",
+          "desc_en": "L'assistant montre ce qui change. Sans votre accord, le site ne bouge pas."
+        },
+        {
+          "title_fr": "Git garde la version",
+          "title_en": "Git garde la version",
+          "desc_fr": "Datée, avec son auteur. La version d'avant se remet quand vous voulez.",
+          "desc_en": "Datée, avec son auteur. La version d'avant se remet quand vous voulez."
+        },
+        {
+          "title_fr": "La page part",
+          "title_en": "La page part",
+          "desc_fr": "Astro la fabrique en HTML, et des serveurs proches de vos visiteurs la servent telle quelle.",
+          "desc_en": "Astro la fabrique en HTML, et des serveurs proches de vos visiteurs la servent telle quelle."
         }
       ],
-      "specs": [
-        {
-          "label_fr": "Astro",
-          "label_en": "Astro"
-        },
-        {
-          "label_fr": "TinaCMS, Keystatic, Decap",
-          "label_en": "TinaCMS, Keystatic, Decap"
-        },
-        {
-          "label_fr": "Contentful, Strapi, Sanity",
-          "label_en": "Contentful, Strapi, Sanity"
-        },
-        {
-          "label_fr": "git",
-          "label_en": "git"
-        },
-        {
-          "label_fr": "schema.org",
-          "label_en": "schema.org"
-        }
-      ]
+      "loop_label_fr": "et la demande suivante suit le même chemin",
+      "loop_label_en": "et la demande suivante suit le même chemin"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"fichiers\">Vos textes dans des fichiers, votre dessin dans des gabarits</h2>\n<p>Pas de base de données à pirater, pas d'extension à mettre à jour : tout le site tient dans un dossier. Vous pouvez l'ouvrir, le copier, le confier à un autre.</p>\n<table><thead><tr><th>Dans le dépôt</th><th>Ce que c'est</th><th>Qui y touche</th></tr></thead><tbody>\n<tr><td>Fichiers Markdown (.md)</td><td>Un texte presque nu : un titre, des paragraphes, une liste</td><td>L'assistant, à votre demande</td></tr>\n<tr><td>Fichiers MDX (.mdx)</td><td>Le même texte, avec des pièces du site posées dedans : un tableau de prix, un formulaire</td><td>L'assistant, à votre demande</td></tr>\n<tr><td>Fichiers de données</td><td>Vos tarifs, vos horaires, votre équipe : écrits une fois, repris partout</td><td>L'assistant, à votre demande</td></tr>\n<tr><td>Gabarits (.astro)</td><td>Le dessin de chaque type de page</td><td>Nous</td></tr>\n</tbody></table>\n<p>Chaque contenu a sa <a href=\"https://docs.astro.build/en/guides/content-collections/\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de contrôle</a>. Une actualité sans date ne passe pas : le site refuse de se construire, et l'ancienne version reste en ligne.</p>\n<p>Il reste des mises à jour, celles du code. L'<a href=\"/services/maintenance-growth\">entretien du site</a> les couvre, dès {{prix.web.maintenance.essentielle}} € HT par mois.</p>\n<h3 id=\"cms-headless\">CMS headless : si votre équipe tient à un écran pour écrire</h3>\n<p>Un CMS headless est un écran de rédaction, sans le site. Il se pose sur la même base. Chez <a href=\"/cas-clients/amploi\">Amploi</a>, l'équipe compose ses pages à la souris dans TinaCMS, et un agent Claude relié au dépôt écrit aussi des contenus.</p>",
+      "html_en": "<h2 id=\"fichiers\">Vos textes dans des fichiers, votre dessin dans des gabarits</h2>\n<p>Pas de base de données à pirater, pas d'extension à mettre à jour : tout le site tient dans un dossier. Vous pouvez l'ouvrir, le copier, le confier à un autre.</p>\n<table><thead><tr><th>Dans le dépôt</th><th>Ce que c'est</th><th>Qui y touche</th></tr></thead><tbody>\n<tr><td>Fichiers Markdown (.md)</td><td>Un texte presque nu : un titre, des paragraphes, une liste</td><td>L'assistant, à votre demande</td></tr>\n<tr><td>Fichiers MDX (.mdx)</td><td>Le même texte, avec des pièces du site posées dedans : un tableau de prix, un formulaire</td><td>L'assistant, à votre demande</td></tr>\n<tr><td>Fichiers de données</td><td>Vos tarifs, vos horaires, votre équipe : écrits une fois, repris partout</td><td>L'assistant, à votre demande</td></tr>\n<tr><td>Gabarits (.astro)</td><td>Le dessin de chaque type de page</td><td>Nous</td></tr>\n</tbody></table>\n<p>Chaque contenu a sa <a href=\"https://docs.astro.build/en/guides/content-collections/\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de contrôle</a>. Une actualité sans date ne passe pas : le site refuse de se construire, et l'ancienne version reste en ligne.</p>\n<p>Il reste des mises à jour, celles du code. L'<a href=\"/services/maintenance-growth\">entretien du site</a> les couvre, dès {{prix.web.maintenance.essentielle}} € HT par mois.</p>\n<h3 id=\"cms-headless\">CMS headless : si votre équipe tient à un écran pour écrire</h3>\n<p>Un CMS headless est un écran de rédaction, sans le site. Il se pose sur la même base. Chez <a href=\"/cas-clients/amploi\">Amploi</a>, l'équipe compose ses pages à la souris dans TinaCMS, et un agent Claude relié au dépôt écrit aussi des contenus.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/sur-mesure-headless-tailleur-mannequin-paper.webp",
-          "alt_fr": "Illustration : un tailleur épingle l'ourlet d'un immense buste de couturière entouré d'un mètre ruban",
-          "alt_en": "Illustration: a tailor pins the hem of a giant dress form wrapped in a measuring tape",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Ce que change le sur mesure</h2>\n<p>Les pages sont générées à l'avance et servies telles quelles : pas de base de données interrogée à chaque visite, moins de pièces à mettre à jour. Le contenu vit dans un CMS ou dans des fichiers versionnés que votre équipe édite. En version IA-first, il est écrit en Markdown dans un dépôt GitHub, et votre équipe le modifie avec Claude ou ChatGPT : chaque modification reste datée et annulable. Vos intégrations (CRM, paiement, outils internes) sont écrites pour votre besoin au lieu d'être contournées par des extensions. Le site d'<a href=\"/cas-clients/amploi\">Amploi</a> en est l'exemple publié : Astro, TinaCMS, HubSpot. Celui de <a href=\"/cas-clients/createca\">Createca</a>, centre d'art-thérapie, montre la version IA-first : contenus validés par schéma et cinq skills pour les mettre à jour avec Claude ou Codex. Celui d'<a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a>, restaurant de Guéliz, encore en version de présentation, sert sa carte en français, en anglais et en arabe, décrite en données structurées pour les moteurs.</p>\n<h2>Ce que le sur mesure coûte</h2>\n<p>Chaque évolution de structure passe par un développeur. Sans maintenance, le code vieillit comme n'importe quel logiciel. Un mauvais choix de CMS enferme l'équipe. Balzeo l'a montré à l'envers : cette boutique a quitté un CMS headless complexe pour WordPress et WooCommerce, parce que chaque mise à jour dépendait de la technique. Je déconseille le headless quand personne ne peut le maintenir.</p>\n<h2>Comment nous choisissons</h2>\n<p>Nous cadrons d'abord les besoins qui justifient le sur mesure, puis nous vérifions que <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/wordpress\">WordPress</a> ou <a href=\"/services/shopify\">Shopify</a> ne les couvrent pas. Si le vrai sujet est un espace client ou un outil interne, regardez plutôt le <a href=\"/services/applications-internes\">logiciel métier sur mesure</a>. S'il vous faut une icône dans l'App Store et le Play Store, c'est une application mobile : un autre projet, dès {{prix.web.app.mobile}} € HT. Vous êtes une agence ? Nous développons aussi des sites codés <a href=\"/secteurs/agence\">en marque blanche</a>, livrés sous votre nom.</p>",
-      "html_en": "<h2>What bespoke web development changes</h2>\n<p>Pages are generated in advance and served as is: no database queried on each visit, fewer parts to update. Content lives in a CMS or in versioned files that your team edits. In the AI-first version, it is written in Markdown in a GitHub repository, and your team edits it with Claude or ChatGPT: every change stays dated and reversible. Integrations (CRM, payment, internal tools) are written for your needs rather than worked around with extensions. The <a href=\"/cas-clients/amploi\">Amploi</a> site is a published example: Astro, TinaCMS, HubSpot. The <a href=\"/cas-clients/createca\">Createca</a> site, for an art-therapy centre, shows the AI-first version: schema-validated content and five skills to update it with Claude or Codex. The <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> site, for a restaurant in Guéliz, still a presentation version, serves its menu in French, English and Arabic, described in structured data for search engines.</p>\n<h2>What bespoke costs</h2>\n<p>Every structural change goes through a developer. Without maintenance, the code ages like any software. A wrong CMS choice locks the team in. And one published case goes the other way: Balzeo left a complex headless CMS for WordPress and WooCommerce, because every update depended on technical work. Headless is not an end in itself.</p>\n<h2>How we go about it</h2>\n<p>We first scope the needs that justify going bespoke, and check that <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/wordpress\">WordPress</a> or <a href=\"/services/shopify\">Shopify</a> do not cover them. If a customer area or an internal tool is the real subject, the <a href=\"/services/applications-internes\">internal applications</a> page is closer. If you need an icon in the App Store and Google Play, see <a href=\"/services/application-mobile\">mobile app development</a>. The site remains the entry to the <a href=\"/services/ia-marketing\">acquisition system</a> and is part of our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>"
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"rendu\">SSG, ISR, SSR, CSR ou PPR : le mode se choisit page par page</h2>\n<p>Ces sigles répondent à une seule question : quand la page est-elle fabriquée ? Par défaut, à l'avance. Nous changeons de mode quand la page l'exige, et vous n'avez rien à régler.</p>\n<table><thead><tr><th>Le terme</th><th>Quand la page est faite</th><th>Quand nous le prenons</th></tr></thead><tbody>\n<tr><td>SSG, la page statique</td><td>Une fois, à la construction du site (le « build »), puis servie telle quelle</td><td>Par défaut : vos services, vos articles, vos actualités</td></tr>\n<tr><td>ISR, la page refaite</td><td>Une fois, puis de nouveau en arrière-plan, après un délai ou sur un signal</td><td>Des prix ou un stock qui changent dans la journée</td></tr>\n<tr><td>SSR, la page à la demande</td><td>À chaque visite, par un serveur</td><td>Un contenu propre à chacun : « Mes commandes », dans un espace client</td></tr>\n<tr><td>CSR, la page faite sur place</td><td>Dans le navigateur du visiteur</td><td>Un outil, comme un calculateur. Jamais un texte à trouver sur Google</td></tr>\n<tr><td>PPR, la page en deux temps</td><td>Le fixe tout de suite, le reste juste après</td><td>Un panier ou un prénom, en haut d'une page commune</td></tr>\n<tr><td>Hybride</td><td>Plusieurs modes sur un même site</td><td>Souvent. Ici, les pages sont statiques, et un serveur reçoit les formulaires</td></tr>\n</tbody></table>\n<p>PPR est <a href=\"https://nextjs.org/docs/app/glossary\" rel=\"noopener noreferrer\" target=\"_blank\">un mot de Next.js</a>, un autre outil. Astro arrive à un résultat voisin avec ses <a href=\"https://docs.astro.build/en/guides/server-islands/\" rel=\"noopener noreferrer\" target=\"_blank\">« server islands »</a> : la page s'affiche, puis la pièce personnelle se charge à part. L'ISR, lui, dépend de l'hébergeur : avec Astro, <a href=\"https://docs.astro.build/en/guides/integrations-guide/vercel/\" rel=\"noopener noreferrer\" target=\"_blank\">c'est Vercel qui s'en charge</a>.</p>\n<p>Deux mots encore. Les « îlots » : sur une page statique, seule la pièce qui bouge charge du code, et le reste demeure léger. Le CDN : un réseau de serveurs répartis dans le monde. Votre page part du plus proche de votre visiteur.</p>\n<p>Les autres mots d'un devis technique (hydratation, edge, revalidation, TTFB) sont expliqués dans notre <a href=\"/ressources/guides/site-statique-ou-dynamique#lexique\">guide des modes de rendu</a>.</p>",
+      "html_en": "<h2 id=\"rendu\">SSG, ISR, SSR, CSR ou PPR : le mode se choisit page par page</h2>\n<p>Ces sigles répondent à une seule question : quand la page est-elle fabriquée ? Par défaut, à l'avance. Nous changeons de mode quand la page l'exige, et vous n'avez rien à régler.</p>\n<table><thead><tr><th>Le terme</th><th>Quand la page est faite</th><th>Quand nous le prenons</th></tr></thead><tbody>\n<tr><td>SSG, la page statique</td><td>Une fois, à la construction du site (le « build »), puis servie telle quelle</td><td>Par défaut : vos services, vos articles, vos actualités</td></tr>\n<tr><td>ISR, la page refaite</td><td>Une fois, puis de nouveau en arrière-plan, après un délai ou sur un signal</td><td>Des prix ou un stock qui changent dans la journée</td></tr>\n<tr><td>SSR, la page à la demande</td><td>À chaque visite, par un serveur</td><td>Un contenu propre à chacun : « Mes commandes », dans un espace client</td></tr>\n<tr><td>CSR, la page faite sur place</td><td>Dans le navigateur du visiteur</td><td>Un outil, comme un calculateur. Jamais un texte à trouver sur Google</td></tr>\n<tr><td>PPR, la page en deux temps</td><td>Le fixe tout de suite, le reste juste après</td><td>Un panier ou un prénom, en haut d'une page commune</td></tr>\n<tr><td>Hybride</td><td>Plusieurs modes sur un même site</td><td>Souvent. Ici, les pages sont statiques, et un serveur reçoit les formulaires</td></tr>\n</tbody></table>\n<p>PPR est <a href=\"https://nextjs.org/docs/app/glossary\" rel=\"noopener noreferrer\" target=\"_blank\">un mot de Next.js</a>, un autre outil. Astro arrive à un résultat voisin avec ses <a href=\"https://docs.astro.build/en/guides/server-islands/\" rel=\"noopener noreferrer\" target=\"_blank\">« server islands »</a> : la page s'affiche, puis la pièce personnelle se charge à part. L'ISR, lui, dépend de l'hébergeur : avec Astro, <a href=\"https://docs.astro.build/en/guides/integrations-guide/vercel/\" rel=\"noopener noreferrer\" target=\"_blank\">c'est Vercel qui s'en charge</a>.</p>\n<p>Deux mots encore. Les « îlots » : sur une page statique, seule la pièce qui bouge charge du code, et le reste demeure léger. Le CDN : un réseau de serveurs répartis dans le monde. Votre page part du plus proche de votre visiteur.</p>\n<p>Les autres mots d'un devis technique (hydratation, edge, revalidation, TTFB) sont expliqués dans notre <a href=\"/ressources/guides/site-statique-ou-dynamique#lexique\">guide des modes de rendu</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"preuves\">Quatre sites faits avec Astro, celui-ci compris</h2>\n<table><thead><tr><th>Le site</th><th>Comment il vit</th><th>Ce qui est mesuré</th></tr></thead><tbody>\n<tr><td>waimia.com</td><td>Un assistant publie les contenus, après une suite de contrôles</td><td>100 sur 100 au test mobile de Google sur deux pages, contenu affiché en moins de 1,5 seconde (PageSpeed, 25 décembre 2026)</td></tr>\n<tr><td><a href=\"/cas-clients/amploi\">Amploi</a>, ressources humaines</td><td>L'équipe écrit à la souris, ou passe par un agent Claude</td><td>100 sur 100 aux quatre notes de PageSpeed, sur l'accueil (5 octobre 2026)</td></tr>\n<tr><td><a href=\"/cas-clients/createca\">Createca</a>, centre d'art-thérapie</td><td>L'équipe écrit à Claude ou à Codex, sans autre écran</td><td>99 sur 100 en vitesse sur mobile, 100 en accessibilité (Lighthouse, 21 octobre 2026)</td></tr>\n<tr><td><a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a>, restaurant</td><td>Trois langues, dont l'arabe, écrit de droite à gauche</td><td>99 sur 100 en vitesse sur mobile, page française (Lighthouse, 10 décembre 2026)</td></tr>\n</tbody></table>\n<p>Aucune de ces mesures ne parle de ventes : nous ne les avons pas. Et aucun de ces sites n'emploie encore Mistral ni Gemini. La méthode est la même ; <a href=\"/services/wordpress#quel-assistant\">le tableau des assistants</a> dit d'où chacun travaille, et à quel prix.</p>",
+      "html_en": "<h2 id=\"preuves\">Quatre sites faits avec Astro, celui-ci compris</h2>\n<table><thead><tr><th>Le site</th><th>Comment il vit</th><th>Ce qui est mesuré</th></tr></thead><tbody>\n<tr><td>waimia.com</td><td>Un assistant publie les contenus, après une suite de contrôles</td><td>100 sur 100 au test mobile de Google sur deux pages, contenu affiché en moins de 1,5 seconde (PageSpeed, 25 décembre 2026)</td></tr>\n<tr><td><a href=\"/cas-clients/amploi\">Amploi</a>, ressources humaines</td><td>L'équipe écrit à la souris, ou passe par un agent Claude</td><td>100 sur 100 aux quatre notes de PageSpeed, sur l'accueil (5 octobre 2026)</td></tr>\n<tr><td><a href=\"/cas-clients/createca\">Createca</a>, centre d'art-thérapie</td><td>L'équipe écrit à Claude ou à Codex, sans autre écran</td><td>99 sur 100 en vitesse sur mobile, 100 en accessibilité (Lighthouse, 21 octobre 2026)</td></tr>\n<tr><td><a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a>, restaurant</td><td>Trois langues, dont l'arabe, écrit de droite à gauche</td><td>99 sur 100 en vitesse sur mobile, page française (Lighthouse, 10 décembre 2026)</td></tr>\n</tbody></table>\n<p>Aucune de ces mesures ne parle de ventes : nous ne les avons pas. Et aucun de ces sites n'emploie encore Mistral ni Gemini. La méthode est la même ; <a href=\"/services/wordpress#quel-assistant\">le tableau des assistants</a> dit d'où chacun travaille, et à quel prix.</p>"
     },
     {
       "type": "tech-when-dual",
       "background": "paper",
-      "kicker_fr": "§ Décision",
-      "kicker_en": "§ Decision",
-      "title_fr": "Sur mesure, ou une autre plateforme",
-      "title_en": "Bespoke, or another platform",
-      "aside_fr": "Le sur mesure se justifie par un besoin précis, pas par l'envie d'avoir du code.",
-      "aside_en": "Bespoke is justified by a precise need, not by the wish to have code.",
-      "use_title_fr": "Choisissez le sur mesure quand",
-      "use_title_en": "Choose bespoke when",
+      "anchor": "pour-qui",
+      "kicker_fr": "La limite",
+      "kicker_en": "La limite",
+      "title_fr": "Tout n'a pas à être en Astro",
+      "title_en": "Tout n'a pas à être en Astro",
+      "aside_fr": "Ce que votre équipe doit savoir faire : demander clairement (une page, un fait, une date), et relire avant de dire oui.",
+      "aside_en": "Ce que votre équipe doit savoir faire : demander clairement (une page, un fait, une date), et relire avant de dire oui.",
+      "use_title_fr": "Cette base vous va si",
+      "use_title_en": "Cette base vous va si",
       "use_items_fr": [
-        "Vos intégrations métier sont lourdes : outils internes, API, règles que les extensions ne couvrent pas.",
-        "Vous voulez posséder le code, le contenu et l'hébergement, et pouvoir changer de prestataire sans repartir de zéro.",
-        "Une exigence de performance ou d'accessibilité, mesurée, ne tient pas sur votre plateforme actuelle.",
-        "Votre contenu suit une logique particulière : plusieurs langues, plusieurs marques, pages générées à partir de données.",
-        "Le site doit grandir par sections réutilisables, avec un design système qui reste cohérent."
+        "Votre site se lit : des services, des articles, des actualités, en une ou plusieurs langues.",
+        "Votre équipe préfère écrire une demande plutôt qu'apprendre un logiciel.",
+        "Vous voulez pouvoir partir avec vos fichiers, et changer de prestataire.",
+        "Des données arrivent d'ailleurs : un catalogue, un planning, des annonces."
       ],
       "use_items_en": [
-        "Your business integrations are heavy: internal tools, APIs, rules that extensions do not cover.",
-        "You want to own the code, the content and the hosting, and be able to change provider.",
-        "A measured performance or accessibility requirement does not hold on your current platform.",
-        "You need particular content logic: several languages, several brands, pages generated from data.",
-        "The site must evolve through reusable sections, with a design system that stays consistent."
+        "Votre site se lit : des services, des articles, des actualités, en une ou plusieurs langues.",
+        "Votre équipe préfère écrire une demande plutôt qu'apprendre un logiciel.",
+        "Vous voulez pouvoir partir avec vos fichiers, et changer de prestataire.",
+        "Des données arrivent d'ailleurs : un catalogue, un planning, des annonces."
       ],
-      "avoid_title_fr": "Évitez le sur mesure quand",
-      "avoid_title_en": "Avoid bespoke when",
+      "avoid_title_fr": "Prenez autre chose si",
+      "avoid_title_en": "Prenez autre chose si",
       "avoid_items_fr": [
-        "Le site tient en une dizaine de pages et vos connexions sont simples : Webflow ou WordPress suffisent.",
-        "Vous vendez des produits en ligne : Shopify fournit déjà catalogue, paiement et commandes.",
-        "Votre équipe veut modifier seule la structure du site, au quotidien : un outil visuel lui convient mieux.",
-        "Personne ne maintiendra le code après la livraison : il vieillirait sans suite.",
-        "Votre échéance se compte en jours : le sur mesure demande un cadrage et des jalons."
+        "Vous vendez en ligne : <a href=\"/services/shopify\">Shopify</a> a déjà le catalogue, le paiement et les commandes.",
+        "Vos clients ont un compte et des dossiers : c'est une <a href=\"/services/applications-internes\">application métier</a>.",
+        "Vous tenez à votre outil actuel : nous branchons un agent sur <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/webflow\">Webflow, Framer ou Wix</a>, sans rien déménager.",
+        "Vous voulez dessiner vos pages à la souris : un éditeur visuel vous ira mieux.",
+        "Personne n'a le temps de relire : une erreur acceptée part en ligne."
       ],
       "avoid_items_en": [
-        "The site is about ten pages and your connection needs are simple: Webflow or WordPress suffice.",
-        "You sell products online: Shopify already provides catalogue, payment and orders.",
-        "Your team wants to change the site structure alone, daily: a visual tool is better suited.",
-        "You have no developer or provider to entrust maintenance to: the code would age with no follow-up.",
-        "Your timeline is a few days: bespoke needs scoping and milestones."
+        "Vous vendez en ligne : <a href=\"/services/shopify\">Shopify</a> a déjà le catalogue, le paiement et les commandes.",
+        "Vos clients ont un compte et des dossiers : c'est une <a href=\"/services/applications-internes\">application métier</a>.",
+        "Vous tenez à votre outil actuel : nous branchons un agent sur <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/webflow\">Webflow, Framer ou Wix</a>, sans rien déménager.",
+        "Vous voulez dessiner vos pages à la souris : un éditeur visuel vous ira mieux.",
+        "Personne n'a le temps de relire : une erreur acceptée part en ligne."
       ]
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple : le site d'une société de conseil industriel",
-      "h2_en": "Typical example: an industrial consulting firm's site",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Un site dans un outil fermé, qui contourne ses limites",
-      "without_title_en": "A site in a closed tool, working around its limits",
-      "without_items": [
-        {
-          "text_fr": "Chaque besoin (espace membre, tarifs par client, import d'un catalogue) devient un contournement fragile.",
-          "text_en": "Each need (member area, per-customer pricing, catalogue import) becomes a fragile workaround."
-        },
-        {
-          "text_fr": "Le contenu vit dans la base de l'outil : en sortir devient un projet.",
-          "text_en": "Content lives in the tool's database: getting out is a project."
-        },
-        {
-          "text_fr": "Le design dérive page par page, avec des écarts de l'une à l'autre.",
-          "text_en": "The design evolves page by page, with gaps from one page to the next."
-        },
-        {
-          "text_fr": "Le coût et les limites suivent les formules du fournisseur.",
-          "text_en": "Cost and limits depend on the supplier's plans."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Un site sur mesure, branché et transférable",
-      "with_title_en": "A bespoke, connected, transferable site",
-      "with_items": [
-        {
-          "text_fr": "Chaque besoin est une brique de code : ajoutée, testée, versionnée.",
-          "text_en": "Needs are code blocks: added, tested, versioned."
-        },
-        {
-          "text_fr": "Le contenu vit dans des fichiers ou un CMS dont vous détenez les accès, et il s'exporte.",
-          "text_en": "Content is in files or a CMS you have access to, and it can be exported."
-        },
-        {
-          "text_fr": "Des sections réutilisables gardent le design cohérent à mesure que le site grandit.",
-          "text_en": "A set of reusable sections keeps the design consistent as the site grows."
-        },
-        {
-          "text_fr": "L'hébergement se choisit, il ne s'impose pas.",
-          "text_en": "Hosting is a choice, not a constraint."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
-      "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce que vous emportez",
-      "title_en": "What you keep at the end",
-      "lead_fr": "Le code, le contenu et la documentation vous sont remis à la livraison.",
-      "lead_en": "The code, the content and the documentation are handed over at delivery.",
-      "items": [
-        {
-          "title_fr": "Le dépôt de code",
-          "title_en": "The code repository",
-          "body_fr": "Le site complet, remis avec l'historique de ses modifications.",
-          "body_en": "The complete site, handed over with its change history.",
-          "format_fr": "CODE",
-          "format_en": "CODE"
-        },
-        {
-          "title_fr": "Le CMS configuré",
-          "title_en": "The configured CMS",
-          "body_fr": "Le CMS choisi à l'audit, branché, avec les champs et les droits adaptés à votre équipe.",
-          "body_en": "The CMS chosen at the audit, connected, with fields and permissions suited to your team.",
-          "format_fr": "CMS",
-          "format_en": "CMS"
-        },
-        {
-          "title_fr": "Les sections réutilisables",
-          "title_en": "Reusable sections",
-          "body_fr": "Un catalogue de sections documenté : on compose une page sans rien réécrire.",
-          "body_en": "A documented section catalogue: a page is composed without rewriting.",
-          "format_fr": "DESIGN",
-          "format_en": "DESIGN"
-        },
-        {
-          "title_fr": "Les intégrations",
-          "title_en": "The integrations",
-          "body_fr": "Connexions au CRM, au paiement et à vos outils, décrites une par une avec leurs identifiants à votre nom.",
-          "body_en": "Connections to the CRM, payment and your tools, described one by one with credentials in your name.",
-          "format_fr": "LIENS",
-          "format_en": "LINKS"
-        },
-        {
-          "title_fr": "La mesure de performance",
-          "title_en": "The performance measurement",
-          "body_fr": "PageSpeed Insights sur mobile et ordinateur, avec la date et la méthode, remis à la livraison.",
-          "body_en": "PageSpeed Insights on mobile and desktop, with date and method, handed over at delivery.",
-          "format_fr": "MESURE",
-          "format_en": "MEASURE"
-        },
-        {
-          "title_fr": "La passation",
-          "title_en": "The handover",
-          "body_fr": "Documentation, session de formation, et un document pour qu'un autre prestataire puisse reprendre.",
-          "body_en": "Documentation, a training session, and a document so another provider can take over.",
-          "format_fr": "PASSATION",
-          "format_en": "HANDOVER"
-        }
-      ]
-    },
-    {
-      "type": "hover-reveal-list",
-      "anchor": "autres-plateformes",
-      "background": "paper-3",
-      "reveal_mode": "cursor",
-      "kicker_fr": "§ Autres plateformes",
-      "kicker_en": "§ Other platforms",
-      "h2_fr": "Sur mesure, ou une autre <i>base</i>",
-      "h2_en": "Bespoke, or another <i>base</i>",
-      "lede_fr": "Quand le sur mesure est surdimensionné, voici où je vous enverrais plutôt, une plateforme par ligne.",
-      "lede_en": "Bespoke is not always the right call. One platform per line: open its page for details.",
-      "items": [
-        {
-          "label_fr": "Webflow",
-          "label_en": "Webflow",
-          "meta_fr": "Une mise en page précise, éditée visuellement, avec peu de pièces à entretenir",
-          "meta_en": "Precise design, edited visually, few extensions",
-          "media_src": "/images/illustrations/ds/webflow-colleur-affiches-paper.webp",
-          "media_alt_fr": "Illustration : un colleur d'affiches pose de grandes feuilles sur un panneau",
-          "media_alt_en": "Illustration: a bill poster pastes large sheets onto a billboard",
-          "link_href": "/services/webflow"
-        },
-        {
-          "label_fr": "WordPress",
-          "label_en": "WordPress",
-          "meta_fr": "Des extensions éprouvées pour réserver, adhérer, publier ; une équipe qui connaît déjà l'outil",
-          "meta_en": "Extension ecosystem, teams that know it, maintenance to plan for",
-          "media_src": "/images/illustrations/ds/wordpress-coeur-et-extensions-paper.webp",
-          "media_alt_fr": "Illustration : une rotonde centrale reliée à ses annexes, comme un WordPress et ses extensions",
-          "media_alt_en": "Illustration: a central rotunda linked to its annexes, like WordPress and its extensions",
-          "link_href": "/services/wordpress"
-        },
-        {
-          "label_fr": "Shopify",
-          "label_en": "Shopify",
-          "meta_fr": "Catalogue, paiement et commandes déjà construits pour vendre en ligne",
-          "meta_en": "Online shop: catalogue, payment, stock, orders",
-          "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-paper.webp",
-          "media_alt_fr": "Illustration : une boutique en coupe, salle de vente et réserve",
-          "media_alt_en": "Illustration: a shop in cross-section, sales floor and stockroom",
-          "link_href": "/services/shopify"
-        },
-        {
-          "label_fr": "Landing page",
-          "label_en": "Landing page",
-          "meta_fr": "Une seule page à fort enjeu, livrée vite",
-          "meta_en": "One page, one offer, a qualification funnel",
-          "media_src": "/images/illustrations/ds/landing-pages-tunnels-v3-entonnoir-paper.webp",
-          "media_alt_fr": "Illustration : des billes tombent dans un entonnoir, une personne les oriente vers deux paniers",
-          "media_alt_en": "Illustration: marbles fall into a funnel, a person directs them to two baskets",
-          "link_href": "/services/landing-pages-tunnels"
-        },
-        {
-          "label_fr": "Création de site internet",
-          "label_en": "The web agency offer",
-          "meta_fr": "Le panorama des plateformes, les prix et la méthode",
-          "meta_en": "All platforms, the price grid and the method",
-          "media_src": "/images/illustrations/ds/man-and-woman-hi-paper.webp",
-          "media_alt_fr": "Illustration : deux personnes qui se saluent, l'offre agence site web dans son ensemble",
-          "media_alt_en": "Illustration: two people greeting each other, the web agency offer as a whole",
-          "link_href": "/services/site-web-ia"
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Réalisations",
-      "fig_title_en": "Work",
-      "spec_fr": "Réalisations",
-      "spec_en": "Work · data taken from the published pages",
-      "h2_fr": "Un site Astro livré, et un retour du headless vers WordPress",
-      "h2_en": "A delivered Astro site, and a return from headless to WordPress",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
-      "impact_label_fr": "Résultat",
-      "impact_label_en": "What the page says",
-      "cases": [
-        {
-          "ref": "cases/amploi"
-        },
-        {
-          "ref": "cases/balzeo"
-        }
-      ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients"
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "kicker_fr": "§ La grille",
-      "kicker_en": "§ The grid",
-      "h2_fr": "Combien coûte un site sur mesure",
-      "h2_en": "How much a bespoke site costs",
-      "lede_fr": "Un site sur mesure a le prix de nos autres sites : fixe, sans devis. L'audit gratuit de 45 minutes en visio sert à choisir ; un logiciel que vous vendez à vos propres clients relève du MVP.",
-      "lede_en": "A bespoke site has the same price as our other sites: fixed, with no quote. The free 45-minute audit by video call is enough to choose; software you sell to your own customers is an MVP.",
+      "anchor": "prix",
+      "kicker_fr": "Les prix",
+      "kicker_en": "Les prix",
+      "h2_fr": "Combien coûte un site sur mesure ? Le prix de nos autres sites",
+      "h2_en": "Combien coûte un site sur mesure ? Le prix de nos autres sites",
+      "lede_fr": "Un prix fixe, sans devis, site neuf ou refonte. La moitié se paie à la commande, l'autre moitié à la livraison. Vous êtes une agence ? Nous travaillons aussi <a href=\"/secteurs/agence\">en marque blanche</a>, sous votre nom.",
+      "lede_en": "Un prix fixe, sans devis, site neuf ou refonte. La moitié se paie à la commande, l'autre moitié à la livraison. Vous êtes une agence ? Nous travaillons aussi <a href=\"/secteurs/agence\">en marque blanche</a>, sous votre nom.",
       "tiers": [
         {
           "name_fr": "Site vitrine",
-          "name_en": "Showcase website",
-          "price": "{{prix.web.site.vitrine}} €",
-          "period_fr": "HT · une fois",
-          "period_en": "excl. VAT · one-off",
+          "name_en": "Site vitrine",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
           "features_fr": [
-            "Cinq pages en Astro, générées à l'avance",
-            "Contenu en Markdown dans GitHub, édité dans un CMS git ou avec Claude ou ChatGPT",
-            "Une maquette à valider, formulaire de contact, RGPD et mesure d'audience",
-            "Deux tours de retouches, formation à la prise en main",
-            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
+            "Cinq pages, contenus repris si un site existe déjà",
+            "Le dépôt Git, l'assistant branché et ses consignes écrites",
+            "Une maquette à valider avant la construction",
+            "Un formulaire et la mesure d'audience",
+            "Deux tours de retouches, puis la prise en main"
           ],
           "features_en": [
-            "Five pages in Astro, generated in advance",
-            "Markdown content in GitHub, edited in a git-based CMS or with Claude or ChatGPT",
-            "One mock-up to approve, contact form, GDPR and analytics",
-            "Two rounds of changes, onboarding training",
-            "New site or redesign: content carried over, old addresses redirected"
+            "Cinq pages, contenus repris si un site existe déjà",
+            "Le dépôt Git, l'assistant branché et ses consignes écrites",
+            "Une maquette à valider avant la construction",
+            "Un formulaire et la mesure d'audience",
+            "Deux tours de retouches, puis la prise en main"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
+            "label_en": "Réserver l'audit gratuit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "primary"
           },
@@ -511,114 +328,107 @@
         },
         {
           "name_fr": "Site complet",
-          "name_en": "Complete website",
-          "price": "{{prix.web.site.complet}} €",
-          "period_fr": "HT · une fois",
-          "period_en": "excl. VAT · one-off",
+          "name_en": "Site complet",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
           "features_fr": [
-            "Environ 20 pages en sections réutilisables, site neuf ou refonte, en deux langues",
-            "Stratégie, cinq illustrations et un écran animé",
-            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
-            "CMS headless au choix (TinaCMS, Keystatic, Decap), ou par API (Contentful, Strapi, Sanity) si le volume le demande",
-            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées, essais avec vos équipes",
-            "SEO et GEO : l'étude et dix pages"
+            "Une vingtaine de pages, en deux langues",
+            "Votre stratégie, cinq illustrations et un écran animé",
+            "Relié à votre CRM ou à votre ERP, vos logiciels de gestion",
+            "Un CMS headless, si vous voulez un écran pour écrire",
+            "Le référencement : l'étude et dix pages"
           ],
           "features_en": [
-            "About 20 pages in reusable sections, new site or redesign, in two languages",
-            "Strategy, five illustrations and one animated screen",
-            "Design kit for your social media, future illustrations, flyers and other print",
-            "Headless CMS of your choice (TinaCMS, Keystatic, Decap), or API-based (Contentful, Strapi, Sanity) if volume calls for it",
-            "Connected to your CRM or ERP, content migrated, old addresses redirected, testing with your teams",
-            "SEO and GEO: the study and ten pages"
+            "Une vingtaine de pages, en deux langues",
+            "Votre stratégie, cinq illustrations et un écran animé",
+            "Relié à votre CRM ou à votre ERP, vos logiciels de gestion",
+            "Un CMS headless, si vous voulez un écran pour écrire",
+            "Le référencement : l'étude et dix pages"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
+            "label_en": "Réserver l'audit gratuit →",
             "href": "/contact?offer=sur-mesure-headless&intent=site-complet",
             "variant": "ghost"
           }
         },
         {
           "name_fr": "MVP ou SaaS",
-          "name_en": "MVP or SaaS",
-          "price": "{{prix.web.app.mvp}} €",
-          "period_fr": "logiciel vendu à vos clients · HT",
-          "period_en": "software sold to your customers · excl. VAT",
+          "name_en": "MVP ou SaaS",
+          "price": "{{prix.web.app.mvp}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
           "features_fr": [
-            "Inscription, comptes séparés et paiement Stripe",
-            "SaaS en abonnement : Build {{prix.web.saas.build}} € HT par mois (6 mois minimum), Manage {{prix.web.saas.manage}} € HT par mois",
-            "Code remis, que vous pouvez confier à quelqu'un d'autre"
+            "La première version d'un logiciel que vous vendez en ligne",
+            "Inscription, comptes séparés et paiement",
+            "Un code que vous pouvez confier à quelqu'un d'autre"
           ],
           "features_en": [
-            "Sign-up, separate accounts and Stripe payment",
-            "SaaS by subscription: Build €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), Manage €{{prix.web.saas.manage.en}} a month",
-            "Code handed over, which you can give to someone else"
+            "La première version d'un logiciel que vous vendez en ligne",
+            "Inscription, comptes séparés et paiement",
+            "Un code que vous pouvez confier à quelqu'un d'autre"
           ],
           "cta": {
             "label_fr": "Voir l'offre MVP →",
-            "label_en": "See the MVP offer →",
+            "label_en": "Voir l'offre MVP →",
             "href": "/services/mvp-saas",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Options à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. Autres applications, sur devis : application mobile dès {{prix.web.app.mobile}} € HT, espace client ou intranet de {{prix.pilote}} à {{prix.systeme}} € HT. Nom de domaine, CMS éventuel, textes et photos restent à votre charge. Après la livraison, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement, {{prix.hebergement}} € de frais d'hébergement compris.",
-      "footnote_en": "Fixed-price options: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. Other applications, on quote: mobile app from €{{prix.web.app.mobile.en}} excl. VAT, customer area or intranet from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT. Domain, any CMS, copy and photos remain at your expense. After delivery, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment, €{{prix.hebergement}} of hosting costs included."
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "web"
+      "footnote_fr": "Une page de plus coûte {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} €, un outil relié {{prix.web.extra.outil}} €. Un espace client ou un intranet va de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis. À votre charge : le nom de domaine, l'abonnement à l'assistant, les textes neufs et les images ; ou nous les créons, pour {{prix.web.extra.contenu}} € HT de plus par page. Après la livraison, l'entretien est facultatif, dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € d'hébergement compris.",
+      "footnote_en": "Une page de plus coûte {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} €, un outil relié {{prix.web.extra.outil}} €. Un espace client ou un intranet va de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis. À votre charge : le nom de domaine, les textes neufs, les images et l'abonnement à l'assistant. Après la livraison, l'entretien est facultatif, dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € d'hébergement compris."
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
-      "kicker_fr": "§ Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
       "h2_fr": "Site sur mesure : vos questions",
-      "h2_en": "Bespoke site: your questions",
+      "h2_en": "Site sur mesure : vos questions",
       "items": [
         {
-          "q_fr": "Quand un développement web sur mesure est-il justifié ?",
-          "a_fr": "Quand la plateforme vous bride : intégrations métier lourdes, espace client, logique de contenu spécifique, exigence de performance, besoin de posséder le code. Sinon, Webflow ou WordPress font le travail plus vite et à moindre coût. Nous ne vendons pas de sur mesure par défaut.",
-          "q_en": "When is bespoke web development justified?",
-          "a_en": "When the platform holds you back: heavy business integrations, a customer area, specific content logic, a performance requirement, or a need to own the code. Otherwise Webflow or WordPress do the job faster and cheaper. We do not sell bespoke by default."
+          "q_fr": "Quelle différence avec WordPress ?",
+          "q_en": "Quelle différence avec WordPress ?",
+          "a_fr": "WordPress assemble la page avec une base de données et des extensions, à tenir à jour. Ici, la page est déjà faite, et vos textes sont des fichiers. Vous y gagnez en vitesse et en entretien. Vous y perdez les extensions toutes faites : une réservation se relie à un service, ou se développe. Votre WordPress vous convient ? Gardez-le : nous y branchons un agent.",
+          "a_en": "WordPress assemble la page avec une base de données et des extensions, à tenir à jour. Ici, la page est déjà faite, et vos textes sont des fichiers. Vous y gagnez en vitesse et en entretien. Vous y perdez les extensions toutes faites : une réservation se relie à un service, ou se développe. Votre WordPress vous convient ? Gardez-le : nous y branchons un agent."
         },
         {
-          "q_fr": "Un CMS, c'est quoi, et lequel choisir ?",
-          "q_en": "Un CMS, c'est quoi, et lequel choisir ?",
-          "a_fr": "Un CMS est l'outil où votre équipe écrit et modifie les pages sans toucher au code : WordPress en est un. Un CMS headless ne garde que cette partie ; l'affichage est codé à côté, d'où des pages plus légères. Pour une PME, nous partons d'un CMS qui range le contenu dans git (TinaCMS, Keystatic, Decap) : pas de base de données à héberger, et chaque modification est datée. Pour de gros volumes ou des rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity).",
-          "a_en": "Un CMS est l'outil où votre équipe écrit et modifie les pages sans toucher au code : WordPress en est un. Un CMS headless ne garde que cette partie ; l'affichage est codé à côté, d'où des pages plus légères. Pour une PME, nous partons d'un CMS qui range le contenu dans git (TinaCMS, Keystatic, Decap) : pas de base de données à héberger, et chaque modification est datée. Pour de gros volumes ou des rédacteurs aux droits distincts, un CMS par API (Contentful, Strapi, Sanity)."
+          "q_fr": "Et avec Lovable ?",
+          "q_en": "Et avec Lovable ?",
+          "a_fr": "Lovable écrit des applications entières, avec leur base de données, et compte vos demandes en crédits. Un site à lire n'a besoin ni de l'une ni des autres. Votre application est déjà née sur Lovable ? Elle se garde, ou elle se reprend : le code est exportable. Les deux voies sont à la page <a href=\"/services/mvp-saas#lovable\">MVP et logiciel en ligne</a>.",
+          "a_en": "Lovable écrit des applications entières, avec leur base de données, et compte vos demandes en crédits. Un site à lire n'a besoin ni de l'une ni des autres. Votre application est déjà née sur Lovable ? Elle se garde, ou elle se reprend : le code est exportable. Les deux voies sont à la page <a href=\"/services/mvp-saas#lovable\">MVP et logiciel en ligne</a>."
+        },
+        {
+          "q_fr": "Astro JS, c'est quoi ?",
+          "q_en": "Astro JS, c'est quoi ?",
+          "a_fr": "Un outil libre pour fabriquer des sites de contenu ; on dit Astro ou Astro JS. Il transforme vos textes et vos gabarits en pages HTML. Il n'envoie du code au navigateur que pour les pièces qui en ont besoin, <a href=\"https://docs.astro.build/en/concepts/islands/\" rel=\"noopener noreferrer\" target=\"_blank\">comme l'explique sa documentation</a>. Vous n'avez pas à l'apprendre : c'est l'affaire de l'assistant, et la nôtre.",
+          "a_en": "Un outil libre pour fabriquer des sites de contenu ; on dit Astro ou Astro JS. Il transforme vos textes et vos gabarits en pages HTML. Il n'envoie du code au navigateur que pour les pièces qui en ont besoin, <a href=\"https://docs.astro.build/en/concepts/islands/\" rel=\"noopener noreferrer\" target=\"_blank\">comme l'explique sa documentation</a>. Vous n'avez pas à l'apprendre : c'est l'affaire de l'assistant, et la nôtre."
+        },
+        {
+          "q_fr": "Un CMS, c'est quoi, et en faut-il un ?",
+          "q_en": "Un CMS, c'est quoi, et en faut-il un ?",
+          "a_fr": "C'est l'écran où l'on écrit et modifie les pages : WordPress en est un. Un CMS headless ne garde que cet écran, l'affichage est codé à part. Ici, l'assistant en tient lieu. Votre équipe veut un écran ? Nous ajoutons TinaCMS, Keystatic ou Decap, qui rangent le texte dans Git. Pour de gros volumes : Contentful, Strapi ou Sanity.",
+          "a_en": "C'est l'écran où l'on écrit et modifie les pages : WordPress en est un. Un CMS headless ne garde que cet écran, l'affichage est codé à part. Ici, l'assistant en tient lieu. Votre équipe veut un écran ? Nous ajoutons TinaCMS, Keystatic ou Decap, qui rangent le texte dans Git. Pour de gros volumes : Contentful, Strapi ou Sanity."
         },
         {
           "q_fr": "Mon équipe peut-elle modifier le site sans développeur ?",
-          "a_fr": "Oui pour le contenu : textes, images, articles, pages composées à partir de sections prévues. Non pour la structure : un nouveau type de page ou une nouvelle fonction passe par un développeur, c'est le prix du sur mesure.",
-          "q_en": "Can my team edit the site without a developer?",
-          "a_en": "Yes for content: text, images, articles, pages composed from planned sections. Not for structure: adding a new page type or a feature goes through a developer, that is the price of bespoke. The Amploi site is editable by drag and drop in TinaCMS."
-        },
-        {
-          "q_fr": "Quelle différence avec WordPress ?",
-          "a_fr": "WordPress génère chaque page à la demande à partir d'une base de données et d'extensions ; un site statique sur mesure est généré à l'avance et servi tel quel. Vous gagnez en vitesse et en pièces à mettre à jour, vous perdez les extensions toutes faites : une réservation ou une adhésion se développe ou se branche. Voir la page WordPress.",
-          "q_en": "What is the difference with WordPress?",
-          "a_en": "WordPress renders pages on demand from a database and extensions; a bespoke static site is generated in advance and served as is. Result: fewer parts to update and fast pages, but fewer ready-made extensions: booking or membership is developed or plugged in. See the WordPress page."
+          "q_en": "Mon équipe peut-elle modifier le site sans développeur ?",
+          "a_fr": "Oui pour les textes, les images, les tarifs, les articles, et pour une page composée de sections prévues. Non pour la structure : un nouveau type de page ou une fonction nouvelle est un travail de développeur, à {{prix.horaire}} € HT de l'heure.",
+          "a_en": "Oui pour les textes, les images, les tarifs, les articles, et pour une page composée de sections prévues. Non pour la structure : un nouveau type de page ou une fonction nouvelle est un travail de développeur, à {{prix.horaire}} € HT de l'heure."
         },
         {
           "q_fr": "Qui garde le code et les accès ?",
-          "a_fr": "Vous. Le code vous est remis, documenté et fondé sur des standards ouverts (Astro, git) : vous pouvez le modifier ou le confier à un autre prestataire. Le nom de domaine est à votre nom. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
-          "q_en": "Who keeps the code and the access?",
-          "a_en": "You do. The code is handed over to you, documented and built on open standards (Astro, git): you can change it or give it to another provider. The domain name is in your name. By default, the site runs on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
+          "q_en": "Qui garde le code et les accès ?",
+          "a_fr": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Le nom de domaine est à votre nom. Le site tourne par défaut sur nos comptes, en Europe si vous le demandez, ou sur les vôtres au même prix : nous les gérons dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre. Le nom de domaine est à votre nom. Le site tourne par défaut sur nos comptes, en Europe si vous le demandez, ou sur les vôtres au même prix : nous les gérons dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
         },
         {
-          "q_fr": "Quelle performance peut-on attendre ?",
-          "a_fr": "Un site statique bien construit charge vite, ses pages existent déjà. Le rapport PageSpeed Insights du site d'Amploi est publié dans sa fiche cas. C'est une mesure à une date : images, scripts tiers et outils de mesure peuvent la dégrader. Nous mesurons à la livraison et vous remettons le résultat.",
-          "q_en": "What performance can be expected?",
-          "a_en": "A well-built static site loads fast, because its pages already exist. The PageSpeed Insights report for the Amploi site is published in its case study. It is a measurement at a date, not a promise: images, third-party scripts and tracking tools can degrade it. We measure at delivery and hand over the result."
-        },
-        {
-          "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio. Des intégrations métier ou un espace restreint l'allongent : planning et jalons sont écrits avant signature. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis ; un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT.",
-          "q_en": "How long and how much?",
-          "a_en": "The timeline depends on scope, set during the free 45-minute audit by video call. With business integrations or a restricted area it gets longer: the schedule and milestones are written before signing. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, €{{prix.web.extra.page.en}} for one more page. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, on quote; software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT."
+          "q_fr": "Combien de temps faut-il ?",
+          "q_en": "Combien de temps faut-il ?",
+          "a_fr": "Le délai est écrit dans votre bon de commande. Un repère : six semaines pour le site d'Amploi, formulaires et fichier clients reliés. Un espace réservé ou un logiciel à brancher l'allonge. Vos textes et vos images aussi, quand ils arrivent tard.",
+          "a_en": "Le délai est écrit dans votre bon de commande. Un repère : six semaines pour le site d'Amploi, formulaires et fichier clients reliés. Un espace réservé ou un logiciel à brancher l'allonge. Vos textes et vos images aussi, quand ils arrivent tard."
         }
       ]
     },
@@ -629,26 +439,67 @@
       "contentAlign": "center",
       "actionsAlign": "center",
       "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
-      "kicker_en": "§ Free AI audit",
-      "h2_fr": "Votre besoin justifie-t-il vraiment du sur mesure ?",
-      "h2_en": "Does your need really justify going bespoke?",
-      "subtitle_fr": "En 45 minutes, nous passons vos besoins en revue et nous vous disons si Webflow, WordPress ou Shopify suffisent, ou si le sur mesure se justifie.",
-      "subtitle_en": "In 45 minutes, we review your needs and tell you whether Webflow, WordPress or Shopify are enough, or whether bespoke is justified.",
+      "kicker_fr": "Audit gratuit",
+      "kicker_en": "Audit gratuit",
+      "h2_fr": "Votre site tiendrait-il dans un dossier ?",
+      "h2_en": "Votre site tiendrait-il dans un dossier ?",
+      "subtitle_fr": "En 45 minutes de visio, nous ouvrons votre site avec vous. Vous savez ensuite, par écrit et sous trois jours ouvrés, s'il faut le garder, lui brancher un agent ou le refaire sur cette base.",
+      "subtitle_en": "En 45 minutes de visio, nous ouvrons votre site avec vous. Vous savez ensuite, par écrit et sous trois jours ouvrés, s'il faut le garder, lui brancher un agent ou le refaire sur cette base.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",
-          "label_en": "Book the free audit →",
+          "label_en": "Réserver l'audit gratuit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
-        },
-        {
-          "label_fr": "Parler de mon site sur mesure →",
-          "label_en": "Talk about my bespoke site →",
-          "href": "/contact?offer=sur-mesure-headless&intent=cadrage",
-          "variant": "ghost"
         }
       ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Astro, documentation : rendu statique par défaut et rendu à la demande (SSR), lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/guides/on-demand-rendering/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation : les îlots, lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/concepts/islands/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation : les « server islands », lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/guides/server-islands/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation : les collections de contenus et leur contrôle, lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/guides/content-collections/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation : MDX, lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/guides/integrations-guide/mdx/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation : l'ISR avec Vercel, lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/guides/integrations-guide/vercel/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Vercel, documentation : ISR, lue le 25 décembre 2026",
+      "url": "https://vercel.com/docs/incremental-static-regeneration",
+      "type": "enterprise"
+    },
+    {
+      "name": "Next.js, glossaire : PPR, ISR et rendu à l'avance, lu le 25 décembre 2026",
+      "url": "https://nextjs.org/docs/app/glossary",
+      "type": "enterprise"
+    },
+    {
+      "name": "Lovable, documentation : export du code et hébergement ailleurs, lue le 25 décembre 2026",
+      "url": "https://docs.lovable.dev/tips-tricks/self-hosting",
+      "type": "enterprise"
     }
   ]
 }

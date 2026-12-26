@@ -1,7 +1,9 @@
 // Ce que chaque page qui vend dit à Google (JSON-LD `Service`) : son nom, son genre et ses prix, une ligne par page dans src/data/page-services.ts.
 //   · Un prix est un prix de src/data/pricing.ts, affiché sur la page avec le même sens : « dès », fixe ou par mois.
 //   · 999 € HT paie le cadrage, pas la prestation : à ce prix, l'offre porte ce nom et un prix fixe, et aucune
-//     description ni aucun badge ne vend une prestation « dès 999 € ».
+//     description ni aucun badge ne vend une prestation « dès 999 € ». Seule exception, sur sa seule page :
+//     l'installation de Claude Team, vendue au même prix depuis le 25 décembre 2026, sous son nom.
+//   · Un total sur deux ou trois ans n'a pas de jeton : il est écrit en chiffres dans deux pages, et comparé ici au calcul.
 //   · Une marque ou un sigle du nom ou du genre se lit sur la page : elle parle de ce qui y est promis.
 //   · Un service de catalogue est un service que la page montre, sous le nom qu'elle lui donne.
 // Les vraies pages sont montées sans construire le site, puis passées à la fonction que leurs routes appellent (src/lib/papier-montre.ts → serviceDe).
@@ -16,7 +18,7 @@ const PRICING = await import('../../src/data/pricing.ts');
 const { SCOPING_SPRINT_EUR, WEB_PRICING_EUR, applyPricingTokens } = PRICING;
 const { PAGE_SERVICES } = await import('../../src/data/page-services.ts');
 const { papier, contenus, CODE } = await import('../../packages/papier/hors-build.mjs');
-const { serviceDe, servicesMontres } = await import('../../src/lib/papier-montre.ts');
+const { serviceDe, serviceLocal, servicesMontres } = await import('../../src/lib/papier-montre.ts');
 const { AREA_SERVED, HQ_CITY_SLUG, buildCityService, citySlug } = await import('../../src/lib/seo/schema-builder.ts');
 
 /** Ce qu'un visiteur lit dans la page, espaces ordinaires. */
@@ -34,16 +36,18 @@ async function monte(entrees, enService = ({ data }, route, page) => serviceDe(r
   }
   return pages;
 }
-/** Ce qui a un prix d'entrée : les services servis, comme leur route les choisit, les métiers et les campagnes. */
-const PAGES = await monte([
+/** Une ville ou, sous son adresse, ce que le siège y vend (bordeaux/agence-web). */
+const surPlace = ({ id }) => id.includes('/');
+/** Ce qui a un prix d'entrée : les services servis, comme leur route les choisit, les métiers, les campagnes et ce que le siège vend à Bordeaux. */
+const PAGES = [...await monte([
   ...contenus('services').filter(({ id }) => id !== 'template-service-ref' && !CODE.DEPUBLISHED_SERVICE_IDS.has(id)),
   ...contenus('secteurs'),
   ...contenus('lp').filter(({ id }) => id !== 'hub'),
-]);
+]), ...await monte(contenus('implantations').filter(surPlace), ({ data }, route, page) => serviceLocal(route, data, page))];
 /** Les formations (leurs prix sont dans le bloc `Course`) et les villes sans bureau, dont la phrase est la même pour toutes. */
 const SANS_PRIX = [
   ...await monte(contenus('formations').filter(({ id }) => id !== 'index')),
-  ...await monte(contenus('implantations').filter(({ id }) => id !== HQ_CITY_SLUG), ({ id, data }, route) =>
+  ...await monte(contenus('implantations').filter((e) => e.id !== HQ_CITY_SLUG && !surPlace(e)), ({ id, data }, route) =>
     buildCityService({ city: AREA_SERVED.find((zone) => citySlug(zone.name) === id).name, url: `https://waimia.com${route}`, description: data.description_fr })),
 ];
 
@@ -51,7 +55,7 @@ const montants = (v) => (typeof v === 'number' ? [v] : v && typeof v === 'object
 /** Les prix que le site pratique : src/data/pricing.ts, et rien d'autre. */
 const PRIX = new Set(montants([
   PRICING.PRICING_GRID.map((palier) => palier.price), SCOPING_SPRINT_EUR, PRICING.HOURLY_RATE_EUR, PRICING.MAINTENANCE_TIERS_EUR,
-  PRICING.TRAINING_FORMATS.map((format) => format.price), PRICING.SALES_SYSTEM_FLOOR_EUR, WEB_PRICING_EUR,
+  PRICING.TRAINING_FORMATS.map((format) => format.price), PRICING.SALES_SYSTEM_FLOOR_EUR, PRICING.CLAUDE_TEAM_SETUP.price, WEB_PRICING_EUR,
 ]));
 
 /** Ce qu'une offre dit à Google : son sens et son montant. Un sens mal formé n'en est pas un. */
@@ -96,12 +100,36 @@ test('un prix fixe, un cadrage, deux offres : les trois pages reprises à l’au
   ]);
 });
 
-test('au prix du sprint, l’offre est le cadrage, à prix fixe ; ailleurs, elle porte son nom ou celui de la prestation', () => {
-  const auSprint = PAGES.flatMap(({ route, offres }) => offres.filter((o) => dit(o)[1] === SCOPING_SPRINT_EUR).map((o) => [route, dit(o)[0], /cadrage/i.test(o.name)]));
+test('l’installation de Claude Team se vend à prix fixe, sous son nom, et la page dit jusqu’à combien de personnes', () => {
+  const page = PAGES.find(({ route }) => route === '/services/licences-claude-team-enterprise');
+  assert.deepEqual(page.offres.map((o) => [o.name, ...dit(o)]), [["Installation de Claude Team, jusqu'à dix personnes", 'fixe', PRICING.CLAUDE_TEAM_SETUP.price]]);
+  assert.equal(PRICING.CLAUDE_TEAM_SETUP.people, 10);
+  assert.match(page.texte, /jusqu[’']à dix personnes/);
+});
+
+test('au prix du sprint, l’offre est le cadrage ou l’installation de Claude Team, à prix fixe ; ailleurs, elle porte son nom ou celui de la prestation', () => {
+  const nommee = (route, nom) => /cadrage/i.test(nom) || (route === '/services/licences-claude-team-enterprise' && /^Installation de Claude Team\b/.test(nom));
+  const auSprint = PAGES.flatMap(({ route, offres }) => offres.filter((o) => dit(o)[1] === SCOPING_SPRINT_EUR).map((o) => [route, dit(o)[0], nommee(route, o.name)]));
   assert.ok(auSprint.length > 0);
   assert.deepEqual(auSprint.filter(([, sens, nomme]) => sens !== 'fixe' || !nomme), []);
   for (const { route, service, offres } of PAGES) if (offres.length > 1) assert.equal(new Set(offres.map((o) => o.name)).size, offres.length, `${route} : deux offres du même nom`);
     else assert.ok(offres[0].name, `${route} : ${service.name}, une offre sans nom`);
+});
+
+test('les totaux d’un site sur deux et trois ans, écrits en chiffres, sont ceux que donne src/data/pricing.ts', () => {
+  const { site: { vitrine: achat }, maintenance: { essentielle: entretien }, waas: { vitrine: loyer, rachat } } = WEB_PRICING_EUR;
+  /** Au bout de `mois`, entretien compris : le site acheté, l'abonnement, l'abonnement racheté après 24 mois. */
+  const total = (mois) => [achat + mois * entretien, mois * loyer, 24 * loyer + rachat + (mois - 24) * entretien];
+  const [deux, trois] = [total(24), total(36)];
+  const PASSAGES = {
+    '/services/site-internet-restaurant': [/Sur deux ans, entretien compris(.*?)si vous rachetez/, deux],
+    '/services/site-web-ia': [/Après 24 mois Après 36 mois(.*?)Après le rachat/, [achat, entretien, deux[0], trois[0], loyer, deux[1], trois[1], rachat, deux[2], trois[2]]],
+  };
+  for (const [route, [passage, attendus]] of Object.entries(PASSAGES)) {
+    const lus = PAGES.find((p) => p.route === route).texte.match(passage)?.[1];
+    assert.ok(lus, `${route} : le passage des totaux a changé, ce test doit le suivre`);
+    assert.deepEqual([...lus.matchAll(/(\d{1,3}(?: \d{3})*) €/g)].map(([, n]) => Number(n.replace(/ /g, ''))), attendus, `${route} : totaux à refaire`);
+  }
 });
 
 test('les marques et les sigles d’un nom de service se lisent sur sa page', () => {

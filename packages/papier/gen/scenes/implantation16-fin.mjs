@@ -15,23 +15,24 @@ const U = { passe: riche, paras: (t) => [t].flat().filter(Boolean).map((x) => `<
 const ancre = (S, id) => id('choisir') || Object.keys(S).find((k) => /class="(?:[^"]* )?mo-p[ "]/.test(S[k]));
 const FIN = '(?=(?:<\\/div>|<\\/section>|\\s)*$)', VUE = new RegExp(`<div class="mo-(?:bande|im)"[^>]*><div class="mo-dessin"[^>]*><!--ip:vue-(?:bande|coin)--></div></div>${FIN}`), VIDE = new RegExp(`<div class="mo-apres"></div>${FIN}`);
 const sansVue = (S, k) => { if (S[k]) S[k] = S[k].replace(VUE, '').replace(VIDE, ''); };
+// une prestation de Bordeaux (COMMUN.prestations) a ses propres prix, projets et métiers ; une ville garde ceux de toutes les villes
 function complete(S, mod, v, id) {
-  const slug = mod.page.slug, dit = JSON.stringify(mod.sections), Q = id('questions'), D = id('choisir'), apres = ancre(S, id); if (!apres || !Q) return;
+  const slug = mod.page.slug, X = COMMUN.prestations[slug], dit = JSON.stringify(mod.sections), Q = id('questions'), D = id('choisir'), apres = ancre(S, id); if (!apres || !Q) return;
   let h = '';
   if (!id('tarif')) {
-    const C = COMMUN.prix, servi = mod.sections.find((s) => s.bloc === 'partie' && /combien coûte|tarif/i.test(s.h2)), [va, audit, ...reste] = C.lignes;
+    const C = X?.prix || COMMUN.prix, servi = !X && mod.sections.find((s) => s.bloc === 'partie' && /combien coûte|tarif/i.test(s.h2)), [va, audit, ...reste] = C.lignes;
     if (servi) { const k = Object.keys(S).find((x) => S[x].includes(`id="${servi.id}"`)), bloc = new RegExp(`<section class="mo-p[^>]*id="${servi.id}"[\\s\\S]*?</section>`); if (!k || !bloc.test(S[k])) throw new Error(`prix : partie ${servi.id} introuvable`); S[k] = S[k].replace(bloc, ''); }
-    const lignes = [v.siege ? COMMUN.chezNous : va, audit, ...(/999\s*€/.test(dit) ? [COMMUN.cadrage] : []), ...reste];
-    h += voie(v, 0, { ciel: D ? 'var(--papier)' : 'var(--fond)' }) + tarif({ id: servi?.id || 'prix', h2: servi?.h2 || (v.siege ? C.h2Siege : C.h2.replace('{v}', `à ${v.nom}`)), texte: servi?.corps.map((x) => x.p), lignes, note: C.note }, U);
+    const lignes = X ? C.lignes : [v.siege ? COMMUN.chezNous : va, audit, ...(/999\s*€/.test(dit) ? [COMMUN.cadrage] : []), ...reste];
+    h += voie(v, 0, { ciel: D ? 'var(--papier)' : 'var(--fond)' }) + tarif({ id: servi?.id || 'prix', h2: servi?.h2 || (v.siege && C.h2Siege) || C.h2.replace('{v}', `à ${v.nom}`), texte: servi?.corps?.map((x) => x.p) || C.texte, lignes, vedette: C.vedette, note: C.note }, U);
   }
-  if (!id('vitres')) { const P = COMMUN.projets, { h2, ordre, ici } = P[slug] || P.partout; h += voie(v, 1) + projets({ id: 'projets', h2, texte: ici ? P.texte : `Aucun n'est à ${v.nom}. ${P.texte}`, raison: P.raison, cartes: ordre.map((k) => P.cartes[k]), commun: 1 }, U, { v }); }
-  S[apres] += h; if (!id('quai')) S[Q] = quaiCommun(v, COMMUN.metiers(slug), 'metiers') + S[Q];
-  const tout = Object.values(S).join(''), forme = mod.sections.find((s) => s.bloc === 'partie' && /^formation ia/i.test(s.h2)), mots = [[D, 'À distance ou sur place'], [/<section class="ip-e" id="([^"]+)"/.exec(tout)?.[1], 'Prix'], ['projets', 'Projets'], [forme?.id, 'Formation IA'], ['metiers', 'Votre métier'], [Q, 'Questions']].filter(([a]) => a && tout.includes(`id="${a}"`));
+  if (!id('vitres')) { const P = COMMUN.projets, { h2, ordre, ici, texte, raison, cartes } = X?.projets || P[slug] || P.partout; h += voie(v, 1) + projets({ id: 'projets', h2, texte: texte || (ici ? P.texte : `Aucun n'est à ${v.nom}. ${P.texte}`), raison: raison || P.raison, cartes: cartes || ordre.map((k) => P.cartes[k]), commun: 1 }, U, { v }); }
+  S[apres] += h; if (!id('quai')) S[Q] = quaiCommun(v, X?.metiers || COMMUN.metiers(slug), 'metiers') + S[Q];
+  const tout = Object.values(S).join(''), forme = mod.sections.find((s) => s.bloc === 'partie' && /^formation ia/i.test(s.h2)), mots = [[D, 'À distance ou sur place'], [/<section class="ip-e" id="([^"]+)"/.exec(tout)?.[1], 'Prix'], ['projets', 'Projets'], ...(X?.signets || []), [forme?.id, 'Formation IA'], ['metiers', 'Votre métier'], [Q, 'Questions']].filter(([a]) => a && tout.includes(`id="${a}"`));
   for (const k of Object.keys(S)) S[k] = S[k].replace(/(<nav class="mo-ic"[^>]*><ul>)[\s\S]*?(<\/ul><\/nav>)/, (t, a, b) => a + mots.map(([x, m], i) => `<li${i > 1 ? ' class="ic-bas"' : ''} style="--i:${i}"><a href="#${x}">${m}</a></li>`).join('') + b);
 }
 const ANCIENNE = /(<figure class="mo-fig"[^>]*>)<div class="theatre"[\s\S]*?<\/div>((?:<figcaption[\s\S]*?<\/figcaption>)?<\/figure>)/g;
 export function finir(S, { mod }) {
-  const v = villeDe(mod.page.slug), id = (...b) => mod.sections.find((s) => b.includes(s.bloc))?.id;
+  const v = villeDe(mod.page.slug.split('/')[0]), id = (...b) => mod.sections.find((s) => b.includes(s.bloc))?.id;
   const suite = (k) => Object.keys(S).filter((x) => new RegExp(`^${k}-\\d$`).test(x)).map((x) => { const h = S[x]; delete S[x]; return h; }).join(''), prose = (h) => (/<div class="prose">[\s\S]*?<\/div>/.exec(h) || [''])[0];
   const met = (k, marque, html) => { if (!S[k]?.includes(marque)) throw new Error(`${k} : marque ${marque} absente`); S[k] = S[k].replace(marque, () => html); };
   const D = id('trajet', 'choisir'), Q = id('quai'), P = id('vitres');

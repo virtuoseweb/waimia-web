@@ -121,7 +121,7 @@ const SERVICE_LINKS: Record<string, EeatLink> = {
   // visées par les pages (« développement web sur mesure », « logiciel sur mesure »).
   'site-web-ia': { label: 'Agence site web', href: '/services/site-web-ia', kicker: 'Service', media: ds('computer-health') },
   'sur-mesure-headless': { label: 'Développement web sur mesure', href: '/services/sur-mesure-headless', kicker: 'Service', media: ds('sur-mesure-headless-tailleur-mannequin') },
-  'wordpress': { label: 'Agence WordPress', href: '/services/wordpress', kicker: 'Service', media: ds('wordpress-coeur-et-extensions') },
+  'wordpress': { label: 'Freelance WordPress', href: '/services/wordpress', kicker: 'Service', media: ds('wordpress-coeur-et-extensions') },
   'applications-internes': { label: 'Logiciel sur mesure', href: '/services/applications-internes', kicker: 'Service', media: ds('applications-internes-v3-porte') },
   'erp-crm-sur-mesure': { label: 'ERP et CRM sur mesure', href: '/services/erp-crm-sur-mesure', kicker: 'Service', media: ds('back-office-sur-mesure-chaine-validation') },
   'automatisation-n8n': { label: 'Agence n8n', href: '/services/automatisation-n8n', kicker: 'Service', media: ds('gentleman-craftsman-go-work') },
@@ -222,7 +222,7 @@ export const EEAT_PACK: EeatPack = {
     location: 'Bordeaux, France',
     profileHref: '/equipe/simon-beros',
     initials: 'SB',
-    bio: "Studio solo. Simon conçoit, câble et suit lui-même chaque mission : vous parlez à celui qui construit. S'il faut un autre savoir-faire, il fait appel à un partenaire.",
+    bio: "Simon travaille seul : il conçoit, câble et suit lui-même chaque mission : vous parlez à celui qui construit. S'il faut un autre savoir-faire, il fait appel à un partenaire.",
     signature: 'Conçu, câblé et tenu en production par Simon Beros · Waimia, Bordeaux.',
   },
   expertise: [

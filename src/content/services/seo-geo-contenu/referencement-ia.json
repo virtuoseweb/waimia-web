@@ -3,11 +3,11 @@
   "title_fr": "Agence GEO : référencement IA pour être cité · Waimia",
   "seoTitle_fr": "Agence GEO et référencement IA : être cité par ChatGPT",
   "title_en": "AI SEO (GEO): get cited by AI assistants · Waimia",
-  "description_fr": "Agence GEO et référencement IA : pages citables par ChatGPT, Perplexity, Gemini, AI Overviews. Citations relevées avant et après, sans promesse. Audit gratuit.",
+  "description_fr": "Agence GEO et référencement IA : textes citables par ChatGPT, Perplexity, Gemini, AI Overviews. Citations relevées, sans promesse. Dès {{prix.web.seo.leger}} € HT par mois.",
   "description_en": "GEO and AI SEO agency: pages citable by ChatGPT, Perplexity, Gemini, AI Overviews. Citations measured before and after, no promises. Free audit.",
   "slug": "referencement-ia",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": "acquisition",
   "tags": [
     "referencement-ia",
@@ -28,21 +28,26 @@
       "type": "enterprise"
     },
     {
-      "name": "Google Search Central, politiques anti-spam, lues le 14 octobre 2026",
-      "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "name": "Google Search Central, règles sur le spam : utilisation abusive de contenu à grande échelle (page du 7 décembre 2026), lues le 26 décembre 2026",
+      "url": "https://developers.google.com/search/docs/essentials/spam-policies?hl=fr#scaled-content",
       "type": "enterprise"
     },
     {
       "name": "Aggarwal et al., GEO: Generative Engine Optimization, KDD 2024, lu le 14 octobre 2026",
       "url": "https://arxiv.org/abs/2311.09735",
       "type": "research"
+    },
+    {
+      "name": "treg, ce que l'outil lit pour le référencement : mots-clés, concurrents, liens, réponses des IA, Search Console, lu le 26 décembre 2026",
+      "url": "https://treg.to/ai-seo",
+      "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
     "serviceType": "Référencement IA (GEO, Generative Engine Optimization) : audit de citabilité, passages extractibles, mesure des citations",
-    "priceRange": "de 649 à 3 290 € HT par mois",
-    "priceMin": 649,
+    "priceRange": "de 300 à 3 290 € HT par mois",
+    "priceMin": 300,
     "priceMax": 3290
   },
   "faq_fr": [
@@ -113,7 +118,7 @@
       "kicker_en": "§ GEO · being cited by AI assistants",
       "h1_fr": "Agence GEO et référencement IA : des pages <i class=\"acc\">citables</i> par ChatGPT, Perplexity et Gemini.",
       "h1_en": "GEO agency and AI SEO: pages <i class=\"acc\">citable</i> by ChatGPT, Perplexity and Gemini.",
-      "lede_fr": "Le SEO vise une place dans une liste de liens ; le GEO vise une citation dans la réponse. Nous relevons les réponses de ChatGPT, Gemini, Perplexity et AI Overviews, adaptons vos pages et mesurons à nouveau, sans promettre de citation.",
+      "lede_fr": "Le SEO vise une place dans une liste de liens ; le GEO vise une citation dans la réponse. Nous relevons les réponses de ChatGPT, Gemini, Perplexity et AI Overviews, écrivons des textes faits pour y être cités et mesurons à nouveau, sans promettre de citation.",
       "lede_en": "SEO aims for a place in a list of links; GEO aims for a citation in the answer. We record the answers of ChatGPT, Gemini, Perplexity and AI Overviews, adapt your pages and measure again, without promising a citation.",
       "badges": [
         {
@@ -158,8 +163,8 @@
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.pack.visibilite}} €",
-          "label_fr": "HT par mois, pack Visibilité : 3 pages mises au format citable chaque mois",
+          "value": "Dès {{prix.web.seo.leger}} €",
+          "label_fr": "HT par mois : {{prix.web.seo.articles}} articles et le relevé de vos citations ; {{prix.web.pack.visibilite}} € pour remettre aussi 3 pages au format citable",
           "label_en": "excl. VAT a month, Visibility pack: 3 pages put in citable format each month",
           "emphasis": true
         },
@@ -188,7 +193,7 @@
       "background": "paper",
       "kicker_fr": "§ Que fait une agence de référencement IA (GEO) ?",
       "kicker_en": "§ What does AI SEO involve?",
-      "statement_fr": "Une agence GEO rend vos pages faciles à comprendre et à citer par ChatGPT, Perplexity, Gemini ou les réponses de Google. Google précise que ce travail reste du référencement : des pages utiles, à jour, bien indexées. Waimia relève les citations avant et après, sans promettre de place, dans ses packs dès {{prix.web.pack.visibilite}} € HT par mois.",
+      "statement_fr": "Une agence GEO rend vos pages faciles à citer par ChatGPT, Perplexity, Gemini ou les réponses de Google. Google précise que ce travail reste du référencement : des pages utiles, à jour, bien indexées. Chez Waimia : {{prix.web.seo.leger}} € HT par mois pour le relevé de vos citations et {{prix.web.seo.articles}} articles, {{prix.web.pack.visibilite}} € pour reprendre aussi vos pages. Aucune citation n'est promise.",
       "statement_en": "<i class=\"acc\">AI SEO</i>, or GEO (Generative Engine Optimization), means writing and structuring content so a generative engine can extract a passage and cite it as a source. The term comes from a study presented at the KDD 2024 conference. It complements classic SEO: a page must first be crawled and indexed.",
       "pills": [
         {
@@ -344,7 +349,7 @@
       "background": "paper",
       "maxWidth": "prose",
       "figures": [],
-      "html_fr": "<h2>Audit GEO : savoir ce que les IA disent de vous avant de changer une page</h2>\n<p>Un audit GEO, ou audit de visibilité IA, répond à une question : que disent ChatGPT, Gemini, Perplexity et les autres de vous aujourd'hui, et pourquoi ? Il passe avant toute réécriture, parce qu'il fixe le point de départ que le relevé final comparera.</p>\n<p>Il commence par l'accès : les robots des assistants peuvent-ils lire vos pages, et ces pages sont-elles indexées ? Il regarde ensuite le contenu : vos pages clés répondent-elles à une question en toutes lettres, avec des faits datés et sourcés et votre marque nommée ? Il termine par les réponses générées. Nous posons un panel de questions à plusieurs assistants et nous notons ce qu'ils citent, ce qu'ils disent de vous et quels concurrents apparaissent à votre place.</p>\n<p>Vous en tirez l'audit de citabilité décrit plus bas : l'état des lieux sujet par sujet et la liste des pages qui bloquent la citation. Les réponses des assistants varient d'une interrogation à l'autre ; l'audit donne donc un état et une tendance, jamais une promesse de citation. Le relevé de départ fait partie du pack Visibilité : il n'y a pas de prix d'audit à part.</p>\n<p>Pour commencer, l'<a href=\"/contact?offer=audit-ia-pme&amp;intent=audit\">audit gratuit de 45 minutes</a> repère déjà ce qui empêche vos pages d'être citées. Et si vous voulez faire les contrôles vous-même d'abord, le guide <a href=\"/ressources/guides/audit-geo-pme\">audit GEO : les contrôles à faire avant d'en commander un</a> les détaille.</p>",
+      "html_fr": "<h2>Audit GEO : savoir ce que les IA disent de vous avant de changer une page</h2>\n<p>Un audit GEO, ou audit de visibilité IA, répond à une question : que disent ChatGPT, Gemini, Perplexity et les autres de vous aujourd'hui, et pourquoi ? Il passe avant toute réécriture, parce qu'il fixe le point de départ que le relevé final comparera.</p>\n<p>Il commence par l'accès : les robots des assistants peuvent-ils lire vos pages, et ces pages sont-elles indexées ? Il regarde ensuite le contenu : vos pages clés répondent-elles à une question en toutes lettres, avec des faits datés et sourcés et votre marque nommée ? Il termine par les réponses générées. Nous posons un panel de questions à plusieurs assistants et nous notons ce qu'ils citent, ce qu'ils disent de vous et quels concurrents apparaissent à votre place.</p>\n<p>Vous en tirez l'audit de citabilité décrit plus bas : l'état des lieux sujet par sujet et la liste des pages qui bloquent la citation. Les réponses des assistants varient d'une interrogation à l'autre ; l'audit donne donc un état et une tendance, jamais une promesse de citation. Le relevé de départ est compris dans SEO et GEO Léger comme dans le pack Visibilité ; l'examen de vos pages vient avec Visibilité. Il n'y a pas de prix d'audit à part.</p>\n<p>Pour commencer, l'<a href=\"/contact?offer=audit-ia-pme&amp;intent=audit\">audit gratuit de 45 minutes</a> repère déjà ce qui empêche vos pages d'être citées. Et si vous voulez faire les contrôles vous-même d'abord, le guide <a href=\"/ressources/guides/audit-geo-pme\">audit GEO : les contrôles à faire avant d'en commander un</a> les détaille.</p>",
       "html_en": "<h2>GEO audit: find out what AI says about you before changing a page</h2>\n<p>A GEO audit, or AI visibility audit, answers one question: what do ChatGPT, Gemini, Perplexity and the others say about you today, and why? It comes before any rewrite, because it sets the starting point that the final reading will be compared with.</p>\n<p>It starts with access: can the assistants' robots read your pages, and are those pages indexed? It then looks at content: do your key pages answer a question in plain words, with dated and sourced facts and your brand named? It ends with the generated answers. We put a panel of questions to several assistants and note what they cite, what they say about you and which competitors show up in your place.</p>\n<p>You come away with the citability audit described below: a state of play topic by topic and the list of pages that block citation. Assistants' answers vary from one query to the next, so the audit gives a state and a trend, never a promise of citation. The starting reading is part of the Visibility pack: there is no separate audit price.</p>\n<p>To start, the <a href=\"/contact?offer=audit-ia-pme&amp;intent=audit\">free 45-minute audit</a> already spots what keeps your pages from being cited. And if you would rather run the checks yourself first, the guide <a href=\"/ressources/guides/audit-geo-pme\">GEO audit: the checks to run before ordering one</a> goes through them.</p>"
     },
     {
@@ -354,7 +359,7 @@
       "kicker_en": "§ Method",
       "h2_fr": "Un chantier GEO en six étapes",
       "h2_en": "A GEO project in six steps",
-      "lede_fr": "Chaque étape produit un constat ou un livrable que vous pouvez vérifier. La dernière relève votre visibilité dans les réponses des assistants.",
+      "lede_fr": "Chaque étape produit un constat ou un livrable que vous pouvez vérifier. La dernière relève votre visibilité dans les réponses des assistants. SEO et GEO Léger comprend la première et la dernière ; le pack Visibilité, les six.",
       "lede_en": "Each step produces a verifiable finding or deliverable. None promises a citation: the last one measures your visibility in the assistants' answers.",
       "steps": [
         {
@@ -402,7 +407,7 @@
       "kicker_en": "§ Deliverables",
       "title_fr": "Ce que vous récupérez concrètement",
       "title_en": "What you get concretely",
-      "lead_fr": "Les pages mises au format et le protocole de mesure restent chez vous quand nous partons.",
+      "lead_fr": "Tout reste chez vous quand nous partons. SEO et GEO Léger comprend le relevé des citations et le protocole de mesure ; le reste vient avec le pack Visibilité.",
       "lead_en": "You keep the reformatted pages and the measurement protocol when we leave. No lock-in.",
       "items": [
         {
@@ -517,11 +522,38 @@
       "colRatio": "2-3",
       "kicker_fr": "§ Prix fixes, sans devis",
       "kicker_en": "§ Fixed prices, no quote",
-      "h2_fr": "Deux packs pour rendre vos pages citables",
+      "h2_fr": "Être cité par les IA : trois formules, dès {{prix.web.seo.leger}} € HT par mois",
       "h2_en": "Two packs to make your pages citable",
-      "lede_fr": "Le référencement IA n'a pas de prix à part : il se travaille sur les pages optimisées chaque mois dans les packs, à prix fixe et sans devis. L'audit gratuit de 45 minutes en visio suffit pour choisir. Engagement de 3 mois, puis résiliable.",
+      "lede_fr": "SEO et GEO Léger écrit des articles faits pour être cités, et relève ce que répondent les assistants. Avec les packs, nous remettons aussi vos pages au format citable. Prix fixes, sans devis, trois mois d'engagement ; l'audit gratuit de 45 minutes en visio suffit pour choisir.",
       "lede_en": "AI SEO has no separate price: it is done on the pages optimised each month in the packs, at a fixed price with no quote. The free 45-minute audit by video call is enough to choose. 3-month commitment, then cancellable.",
       "tiers": [
+        {
+          "name_fr": "SEO et GEO Léger",
+          "name_en": "SEO et GEO Léger",
+          "price": "{{prix.web.seo.leger}} €",
+          "period_fr": "par mois · HT",
+          "period_en": "per month · ex VAT",
+          "features_fr": [
+            "Relevé de départ, puis chaque mois : ce que répondent ChatGPT, Gemini, Perplexity et Google, et qui ils citent",
+            "{{prix.web.seo.articles}} articles par mois, chacun avec la réponse en tête et ses sources",
+            "Une page complétée compte pour un article",
+            "Recherche de mots-clés, positions et liens reçus",
+            "Ni entretien du site, ni pages retravaillées"
+          ],
+          "features_en": [
+            "Relevé de départ, puis chaque mois : ce que répondent ChatGPT, Gemini, Perplexity et Google, et qui ils citent",
+            "{{prix.web.seo.articles}} articles par mois, chacun avec la réponse en tête et ses sources",
+            "Une page complétée compte pour un article",
+            "Recherche de mots-clés, positions et liens reçus",
+            "Ni entretien du site, ni pages retravaillées"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=referencement-ia&intent=seo-leger",
+            "variant": "ghost"
+          }
+        },
         {
           "name_fr": "Visibilité",
           "name_en": "Visibility",
@@ -530,8 +562,8 @@
           "period_en": "per month · ex VAT",
           "features_fr": [
             "Relevé de départ sur vos sujets clés",
-            "3 pages optimisées par mois, au format citable",
-            "2 articles par mois, relus et signés",
+            "3 de vos pages remises au format citable chaque mois",
+            "30 articles par mois, relus et signés",
             "30 mots-clés suivis, Search Console",
             "Indexation IndexNow (Bing, Yandex ; Google n'utilise pas IndexNow)",
             "Point mensuel"
@@ -580,7 +612,7 @@
           }
         }
       ],
-      "footnote_fr": "Le pack Tout-en-un, à {{prix.web.pack.toutenun}} € HT par mois, ajoute la maintenance Boutique, la publicité sur 4 canaux et la gestion des opérations. Les pages et le protocole de mesure restent à vous. Nous ne promettons aucune citation ni position précise.",
+      "footnote_fr": "Vous hésitez entre {{prix.web.seo.articles}} et 30 articles ? <a href=\"/services/redaction-seo-contenu#combien-d-articles\">Le tableau</a> compare les deux formules. Le pack Tout-en-un, à {{prix.web.pack.toutenun}} € HT par mois, ajoute la maintenance Boutique, la publicité sur 4 canaux et la gestion des opérations. Les pages et le protocole de mesure restent à vous. Nous ne promettons aucune citation ni position précise.",
       "footnote_en": "The All-in-one pack, at €{{prix.web.pack.toutenun.en}} excl. VAT a month, adds Shop maintenance, advertising on 4 channels and operations management. The pages and the measurement protocol stay yours. We promise no specific citation or ranking."
     },
     {

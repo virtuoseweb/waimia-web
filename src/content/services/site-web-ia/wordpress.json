@@ -1,9 +1,9 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Freelance WordPress : création, refonte et maintenance · Waimia",
-  "seoTitle_fr": "Freelance WordPress : création, refonte, maintenance",
+  "title_fr": "Freelance WordPress : garder, réparer ou quitter votre site · Waimia",
+  "seoTitle_fr": "Freelance WordPress : garder, réparer ou quitter votre site",
   "title_en": "WordPress agency for SMEs: build and redesign · Waimia",
-  "description_fr": "Freelance WordPress à Bordeaux : création, refonte et WooCommerce à prix fixe, dès {{prix.web.site.vitrine}} € HT, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, facultative.",
+  "description_fr": "Expert WordPress à Bordeaux : garder votre site et lui parler depuis Claude ou ChatGPT, le réparer, ou le quitter à prix fixe. Dès {{prix.web.site.vitrine}} € HT.",
   "description_en": "WordPress agency for SMBs: build, redesign, WooCommerce with Stripe. From €{{prix.web.site.vitrine.en}} excl. VAT, maintenance optional; CRM connection, €{{prix.web.extra.outil.en}} more.",
   "slug": "wordpress",
   "publishedAt": "2026-06-29T00:00:00.000Z",
@@ -11,48 +11,49 @@
   "category": "web",
   "tags": [
     "wordpress",
-    "agence-wordpress",
-    "creation-site-wordpress",
+    "freelance-wordpress",
+    "agent-ia-wordpress",
+    "migration-site",
     "refonte-site-wordpress",
     "maintenance-wordpress",
-    "wordpress-headless",
-    "woocommerce"
+    "woocommerce",
+    "site-web-ia"
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Freelance WordPress : création, refonte et maintenance de sites (vitrine, boutique WooCommerce, headless)",
+    "serviceType": "Freelance WordPress : agent IA branché sur le site, réparation, entretien et migration de sites WordPress pour TPE et PME",
     "priceRange": "2000-8900€",
     "priceMin": 2000,
     "priceMax": 8900
   },
   "faq_fr": [
     {
-      "q": "WordPress est-il gratuit ?",
-      "a": "Le logiciel, oui : il est libre, chacun peut l'installer. Restent le nom de domaine, l'hébergement, parfois des extensions payantes, et le temps de celui qui monte le site puis le tient à jour. C'est ce temps qui fait le prix."
+      "q": "Un agent IA peut-il casser mon WordPress ?",
+      "a": "Il peut publier une erreur, si on le laisse faire seul. D'où trois règles : un compte aux droits réduits, votre accord avant chaque écriture, une sauvegarde avant de commencer. Avec le connecteur de WordPress.com, une page supprimée attend trente jours dans la corbeille ; <a href=\"https://wordpress.com/support/mcp/\" rel=\"noopener noreferrer\" target=\"_blank\">une image, elle, est perdue</a>."
     },
     {
-      "q": "Puis-je faire mon site WordPress sans développeur ?",
-      "a": "Oui, si un modèle tout prêt vous va. Choisissez un thème récent, gardez peu d'extensions, écrivez vos textes avant de toucher aux couleurs. Un développeur WordPress devient utile pour un dessin à vous, une fonction qui n'existe pas, ou un ancien site à reprendre sans perdre ses visites."
+      "q": "Pourquoi ne créez-vous plus de site WordPress neuf ?",
+      "a": "Parce que nous misons sur une autre base : <a href=\"/services/sur-mesure-headless\">un site Astro que l'on modifie en parlant</a>. Il n'a ni extension à tenir, ni écran à apprendre. Pour une boutique, nous prenons Shopify. Votre WordPress actuel, lui, je continue à le réparer et à l'entretenir."
     },
     {
-      "q": "Mon équipe pourra-t-elle modifier les pages seule ?",
-      "a": "Oui. Dans l'éditeur de WordPress, un titre, une photo ou un paragraphe se déplacent à la souris. Je prépare des modèles de page pour que la mise en forme tienne, et je montre à votre équipe comment s'en servir. J'évite d'ajouter un second outil de mise en page : il alourdit le site."
+      "q": "Vais-je perdre mes places sur Google en quittant WordPress ?",
+      "a": "Pas si chaque ancienne adresse mène à la nouvelle. <a href=\"https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google conseille</a> de garder ces redirections un an au moins. Vos places bougent quelques semaines, le temps qu'il relise le site. Je ne promets aucune position."
     },
     {
-      "q": "Combien de temps faut-il pour créer un site WordPress ?",
-      "a": "Le délai est écrit dans votre bon de commande. Deux repères : six semaines pour Les Carnets de Montpellier, un média local au thème dessiné pour lui ; huit semaines pour déménager la boutique Balzeo. Souvent, ce sont vos textes et vos photos qui décident du reste."
+      "q": "Combien de temps prend une migration ?",
+      "a": "Le délai est écrit dans votre bon de commande. Deux repères : six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour déménager la boutique Balzeo."
+    },
+    {
+      "q": "Mon développeur WordPress ne répond plus : par quoi commencer ?",
+      "a": "Par le nom de domaine : il doit être à votre nom, c'est la seule pièce que personne ne peut refaire. Ensuite, un compte administrateur, l'accès à l'hébergeur et une sauvegarde. WordPress est un logiciel libre : un autre professionnel peut reprendre le site. S'il manque un accès, nous le cherchons ensemble."
     },
     {
       "q": "Mon site WordPress a été piraté : que faire ?",
-      "a": "N'effacez rien. Mettez le site hors ligne, gardez-en une copie, puis changez les mots de passe de WordPress, de l'hébergement et de la boîte mail. Avant de restaurer une sauvegarde saine, il faut trouver par où c'est entré. Si des données de clients ont fui et que cela présente un risque pour eux, prévenez la CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre\" rel=\"noopener noreferrer\" target=\"_blank\">sous 72 heures</a>."
+      "a": "N'effacez rien. Mettez le site hors ligne, gardez-en une copie, puis changez les mots de passe de WordPress, de l'hébergement et de la boîte mail. Avant de restaurer une sauvegarde saine, il faut trouver par où c'est entré. Si des données de clients ont fui et que cela présente un risque pour eux, prévenez la CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre\" rel=\"noopener noreferrer\" target=\"_blank\">sous 72 heures</a>."
     },
     {
-      "q": "Qui héberge le site, et à quel nom ?",
-      "a": "Le nom de domaine est au vôtre. Le site tourne par défaut sur mes comptes. Vous préférez des comptes à votre nom ? Je les gère au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et j'en reste responsable. Vous pouvez aussi reprendre le site et le confier à quelqu'un d'autre."
-    },
-    {
-      "q": "Travaillez-vous ailleurs qu'à Bordeaux ?",
-      "a": "Oui, à distance, partout en France. Sur place, la journée est comprise à Bordeaux ; ailleurs, elle se facture en plus, et son prix est écrit avant que vous signiez."
+      "q": "Quelle extension SEO garder sur WordPress ?",
+      "a": "Une seule : deux extensions qui font le même travail se contredisent, <a href=\"https://wordpress.org/plugins/seo-by-rank-math/\" rel=\"noopener noreferrer\" target=\"_blank\">prévient Rank Math</a>. <a href=\"https://wordpress.org/plugins/wordpress-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Yoast SEO</a> guide ceux qui écrivent, avec ses feux de couleur. Rank Math gère aussi les redirections. <a href=\"https://wordpress.org/plugins/wp-seopress/\" rel=\"noopener noreferrer\" target=\"_blank\">SEOPress</a> n'affiche pas de publicité dans l'écran de gestion. Aucune ne fera monter le site à elle seule."
     }
   ],
   "faq_en": [
@@ -90,34 +91,34 @@
       "type": "hero-masthead-card",
       "background": "paper",
       "kicker_fr": "Freelance WordPress",
-      "kicker_en": "§ WordPress agency · a tool in the system",
-      "h1_fr": "Freelance <i class=\"acc\">WordPress</i> : un site tenu à jour, que vous maîtrisez",
-      "h1_en": "WordPress agency: a site kept <i class=\"acc\">up to date</i>, that you control.",
-      "lede_fr": "Vingt-trois mises à jour en attente, et personne n'ose cliquer : la dernière fois, la page d'accueil est partie avec. Celui qui avait fait le site ne répond plus. Je reprends ces WordPress-là, et j'en construis de neufs.",
-      "lede_en": "WordPress is known to many teams, and without upkeep it ages badly. Waimia builds, redesigns and maintains WordPress sites for SMBs, classic, WooCommerce or headless. Connecting them to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more on the showcase website; the shop (light CRM) and the complete website include it. For a pure shop, we point you elsewhere.",
+      "kicker_en": "Freelance WordPress",
+      "h1_fr": "Freelance <i class=\"acc\">WordPress</i> : garder votre site, le réparer ou partir",
+      "h1_en": "Freelance <i class=\"acc\">WordPress</i> : garder votre site, le réparer ou partir",
+      "lede_fr": "Vingt-trois mises à jour en attente, et personne n'ose cliquer : la dernière fois, la page d'accueil est partie avec. Changer un horaire demande un devis. Je regarde ce WordPress-là avec vous. Souvent, il se garde : on y branche une IA, et votre équipe lui écrit au lieu de cliquer.",
+      "lede_en": "Vingt-trois mises à jour en attente, et personne n'ose cliquer : la dernière fois, la page d'accueil est partie avec. Changer un horaire demande un devis. Je regarde ce WordPress-là avec vous. Souvent, il se garde : on y branche une IA, et votre équipe lui écrit au lieu de cliquer.",
       "badges": [
         {
-          "label_fr": "Un seul interlocuteur",
-          "label_en": "Build and redesign"
+          "label_fr": "Un avis avant tout devis",
+          "label_en": "Un avis avant tout devis"
         },
         {
-          "label_fr": "Prix fixes, affichés",
-          "label_en": "WooCommerce and headless"
+          "label_fr": "Votre site gardé, si c'est mieux",
+          "label_en": "Votre site gardé, si c'est mieux"
         },
         {
-          "label_fr": "Maintenance facultative",
-          "label_en": "Optional maintenance"
+          "label_fr": "Migration à prix fixe",
+          "label_en": "Migration à prix fixe"
         },
         {
           "label_fr": "À Bordeaux et à distance",
-          "label_en": "CRM connection available"
+          "label_en": "À Bordeaux et à distance"
         }
       ],
       "cta_sub_fr": "Ouvrez votre tableau de bord pendant l'appel : je vous dis ce que j'y vois.",
-      "cta_sub_en": "Free 45-minute audit by video call: we look at your real site, its mobile speed and its forms, and you leave with one or two ranked projects.",
+      "cta_sub_en": "Ouvrez votre tableau de bord pendant l'appel : je vous dis ce que j'y vois.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
-        "label_en": "Book the free audit →",
+        "label_en": "Réserver l'audit gratuit →",
         "href": "/contact?offer=audit-ia-pme&intent=audit",
         "variant": "primary"
       },
@@ -129,7 +130,7 @@
       },
       "media_src": "/images/line-art/swi-livrable-site.svg",
       "media_alt_fr": "Pictogramme : une fenêtre de navigateur avec des lignes de texte et un bloc plein",
-      "media_alt_en": "Icon: a browser window with lines of text and a solid block"
+      "media_alt_en": "Pictogramme : une fenêtre de navigateur avec des lignes de texte et un bloc plein"
     },
     {
       "type": "direct-answer",
@@ -137,14 +138,14 @@
       "anchor": "reponse",
       "question_fr": "Que fait un freelance WordPress, et à quel prix ?",
       "question_en": "Que fait un freelance WordPress, et à quel prix ?",
-      "answer_fr": "Un freelance WordPress crée, répare, refait ou entretient votre site, sans intermédiaire. Chez Waimia, Simon Beros, ingénieur en systèmes IA à Bordeaux, s'en charge lui-même : {{prix.web.site.vitrine}} € HT pour un site de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique WooCommerce, à prix fixe. La maintenance est facultative, dès {{prix.web.maintenance.essentielle}} € HT par mois.",
-      "answer_en": "Un freelance WordPress crée, répare, refait ou entretient votre site, sans intermédiaire. Chez Waimia, Simon Beros, ingénieur en systèmes IA à Bordeaux, s'en charge lui-même : {{prix.web.site.vitrine}} € HT pour un site de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique WooCommerce, à prix fixe. La maintenance est facultative, dès {{prix.web.maintenance.essentielle}} € HT par mois."
+      "answer_fr": "Un freelance WordPress regarde votre site, puis vous dit s'il faut le garder, le réparer ou partir. Chez Waimia, l'entretien commence à {{prix.web.maintenance.essentielle}} € HT par mois. Brancher un agent, pour demander vos changements à Claude ou à ChatGPT, coûte dès {{prix.pilote}} € HT, sur devis. Partir : {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € pour une boutique, {{prix.web.site.complet}} € pour un site complet.",
+      "answer_en": "Un freelance WordPress regarde votre site, puis vous dit s'il faut le garder, le réparer ou partir. Chez Waimia, l'entretien commence à {{prix.web.maintenance.essentielle}} € HT par mois. Brancher un agent, pour demander vos changements à Claude ou à ChatGPT, coûte dès {{prix.pilote}} € HT, sur devis. Partir : {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € pour une boutique, {{prix.web.site.complet}} € pour un site complet."
     },
     {
       "type": "proof-bar",
       "background": "paper",
       "kicker_fr": "En bref",
-      "kicker_en": "§ In short",
+      "kicker_en": "En bref",
       "metrics": [
         {
           "value": "4 sites",
@@ -153,21 +154,21 @@
           "emphasis": true
         },
         {
-          "value": "6 semaines",
-          "label_fr": "pour le thème dessiné sur mesure des Carnets de Montpellier",
-          "label_en": "pour le thème dessiné sur mesure des Carnets de Montpellier",
+          "value": "5,2 → 2,4 s",
+          "label_fr": "pour ouvrir la boutique WordPress de Balzeo sur un téléphone, avant et après (Google PageSpeed, 10 avril 2026)",
+          "label_en": "pour ouvrir la boutique WordPress de Balzeo sur un téléphone, avant et après (Google PageSpeed, 10 avril 2026)",
           "emphasis": false
         },
         {
-          "value": "5,2 → 2,4 s",
-          "label_fr": "pour ouvrir la boutique Balzeo sur un téléphone, avant et après (relevé du 10 avril 2026)",
-          "label_en": "pour ouvrir la boutique Balzeo sur un téléphone, avant et après (relevé du 10 avril 2026)",
+          "value": "Octobre 2026",
+          "label_fr": "Createca : un site sans écran d'administration, que l'équipe modifie en écrivant à une IA",
+          "label_en": "Createca : un site sans écran d'administration, que l'équipe modifie en écrivant à une IA",
           "emphasis": false
         },
         {
           "value": "1 personne",
-          "label_fr": "qui construit, qui répare et qui décroche",
-          "label_en": "qui construit, qui répare et qui décroche",
+          "label_fr": "qui regarde, qui répare, qui construit et qui décroche",
+          "label_en": "qui regarde, qui répare, qui construit et qui décroche",
           "emphasis": false
         }
       ]
@@ -176,147 +177,24 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"freelance-ou-agence\">Freelance ou agence WordPress : comptez les métiers qu'il vous faut</h2>\n<p>Expert, consultant ou développeur WordPress : les titres varient, la question reste la même. Qui touche à votre site, et qui répond quand il tombe ?</p>\n<table><thead><tr><th>Votre besoin</th><th>Avec un freelance</th><th>Avec une agence</th></tr></thead><tbody>\n<tr><td>Un site à créer, à réparer ou à refaire</td><td>Une personne suffit, et c'est elle que vous avez au téléphone</td><td>Demandez qui fera le travail, et si vous lui parlerez</td></tr>\n<tr><td>Un tournage, une campagne et un site le même mois</td><td>Trop pour une seule personne</td><td>C'est là qu'elle sert : plusieurs métiers, un seul contrat</td></tr>\n<tr><td>Quelqu'un au bout du fil en plein mois d'août</td><td>À demander avant de signer ; chez moi, un partenaire prend le relais</td><td>Un collègue, en général</td></tr>\n</tbody></table>\n<p>Dans les deux cas, faites écrire ce que vous emporterez si vous partez. <a href=\"#emporter\">La liste tient en cinq lignes</a>.</p>",
-      "html_en": "<h2 id=\"freelance-ou-agence\">Freelance ou agence WordPress : comptez les métiers qu'il vous faut</h2>\n<p>Expert, consultant ou développeur WordPress : les titres varient, la question reste la même. Qui touche à votre site, et qui répond quand il tombe ?</p>\n<table><thead><tr><th>Votre besoin</th><th>Avec un freelance</th><th>Avec une agence</th></tr></thead><tbody>\n<tr><td>Un site à créer, à réparer ou à refaire</td><td>Une personne suffit, et c'est elle que vous avez au téléphone</td><td>Demandez qui fera le travail, et si vous lui parlerez</td></tr>\n<tr><td>Un tournage, une campagne et un site le même mois</td><td>Trop pour une seule personne</td><td>C'est là qu'elle sert : plusieurs métiers, un seul contrat</td></tr>\n<tr><td>Quelqu'un au bout du fil en plein mois d'août</td><td>À demander avant de signer ; chez moi, un partenaire prend le relais</td><td>Un collègue, en général</td></tr>\n</tbody></table>\n<p>Dans les deux cas, faites écrire ce que vous emporterez si vous partez. <a href=\"#emporter\">La liste tient en cinq lignes</a>.</p>"
+      "html_fr": "<h2 id=\"garder-ou-partir\">Garder ou partir : le choix en trente secondes</h2>\n<table><thead><tr><th>Le choix</th><th>Garder WordPress, et lui parler</th><th>Passer à notre système</th></tr></thead><tbody>\n<tr><td>Pour qui</td><td>Le site marche et l'équipe y tient. C'est la voie la plus rapide</td><td>Les mises à jour, les extensions ou la lenteur coûtent plus qu'elles ne rendent</td></tr>\n<tr><td>Ce qui change</td><td>Rien sur le site : vous demandez, au lieu de cliquer</td><td>Le site est refait ; textes, images et adresses suivent</td></tr>\n<tr><td>Ce qui reste à tenir</td><td>Les mises à jour, les extensions, l'hébergeur</td><td>Presque rien : ni extension, ni base de données</td></tr>\n<tr><td>La limite</td><td>L'agent agit sur le site en ligne : il lui faut votre accord avant chaque geste</td><td>Plus d'écran où cliquer</td></tr>\n<tr><td>Le prix</td><td>Dès {{prix.pilote}} € HT, sur devis</td><td>{{prix.web.site.vitrine}}, {{prix.web.site.boutique}} ou {{prix.web.site.complet}} € HT, prix fixe</td></tr>\n</tbody></table>\n<p>Sur cinq pages, les deux voies coûtent le même prix : c'est alors l'état du site qui tranche.</p>\n<h2 id=\"reparer\">Avant de choisir : ce qui se répare, et ce qui reviendra</h2>\n<p>Expert, consultant ou développeur WordPress : les titres varient, la première question reste la même. Que vaut ce site, tel qu'il est ?</p>\n<table><thead><tr><th>Ce que vous voyez</th><th>La cause, le plus souvent</th><th>Ce que je conseille</th></tr></thead><tbody>\n<tr><td>Des dizaines de mises à jour en attente</td><td>La dernière a cassé une page, plus personne n'ose</td><td>Réparer : je les passe d'abord sur une copie du site</td></tr>\n<tr><td>Un formulaire qui n'envoie plus rien</td><td>Une adresse qui n'existe plus, un message classé en indésirable</td><td>Réparer, et suivre un message jusqu'à votre boîte</td></tr>\n<tr><td>Un devis pour changer une virgule</td><td>Personne chez vous n'ose ouvrir l'administration</td><td>Garder, et brancher un agent</td></tr>\n<tr><td>La mise en page saute à chaque mise à jour</td><td>Un thème que son auteur n'entretient plus</td><td>Partir : le mal reviendrait</td></tr>\n<tr><td>Vingt extensions pour cinq pages</td><td>Chacune a réglé un petit besoin, aucune n'a été retirée</td><td>Partir : le nouveau site se passe de presque toutes</td></tr>\n</tbody></table>\n<p>Je commence par une sauvegarde, et je la restaure ailleurs pour voir si elle tient. Une réparation se paie sur devis, écrit avant que je touche au site.</p>\n<h3 id=\"maintenance\">Si vous gardez : la maintenance du site WordPress</h3>\n<p>Chaque mois, les mises à jour, les sauvegardes, la surveillance et deux petites modifications, dès {{prix.web.maintenance.essentielle}} € HT par mois. Vous gardez votre hébergeur, et vous arrêtez quand vous voulez. Les trois formules sont à la page <a href=\"/services/maintenance-growth\">maintenance de site web</a>.</p>",
+      "html_en": "<h2 id=\"garder-ou-partir\">Garder ou partir : le choix en trente secondes</h2>\n<table><thead><tr><th>Le choix</th><th>Garder WordPress, et lui parler</th><th>Passer à notre système</th></tr></thead><tbody>\n<tr><td>Pour qui</td><td>Le site marche et l'équipe y tient. C'est la voie la plus rapide</td><td>Les mises à jour, les extensions ou la lenteur coûtent plus qu'elles ne rendent</td></tr>\n<tr><td>Ce qui change</td><td>Rien sur le site : vous demandez, au lieu de cliquer</td><td>Le site est refait ; textes, images et adresses suivent</td></tr>\n<tr><td>Ce qui reste à tenir</td><td>Les mises à jour, les extensions, l'hébergeur</td><td>Presque rien : ni extension, ni base de données</td></tr>\n<tr><td>La limite</td><td>L'agent agit sur le site en ligne : il lui faut votre accord avant chaque geste</td><td>Plus d'écran où cliquer</td></tr>\n<tr><td>Le prix</td><td>Dès {{prix.pilote}} € HT, sur devis</td><td>{{prix.web.site.vitrine}}, {{prix.web.site.boutique}} ou {{prix.web.site.complet}} € HT, prix fixe</td></tr>\n</tbody></table>\n<p>Sur cinq pages, les deux voies coûtent le même prix : c'est alors l'état du site qui tranche.</p>\n<h2 id=\"reparer\">Avant de choisir : ce qui se répare, et ce qui reviendra</h2>\n<p>Expert, consultant ou développeur WordPress : les titres varient, la première question reste la même. Que vaut ce site, tel qu'il est ?</p>\n<table><thead><tr><th>Ce que vous voyez</th><th>La cause, le plus souvent</th><th>Ce que je conseille</th></tr></thead><tbody>\n<tr><td>Des dizaines de mises à jour en attente</td><td>La dernière a cassé une page, plus personne n'ose</td><td>Réparer : je les passe d'abord sur une copie du site</td></tr>\n<tr><td>Un formulaire qui n'envoie plus rien</td><td>Une adresse qui n'existe plus, un message classé en indésirable</td><td>Réparer, et suivre un message jusqu'à votre boîte</td></tr>\n<tr><td>Un devis pour changer une virgule</td><td>Personne chez vous n'ose ouvrir l'administration</td><td>Garder, et brancher un agent</td></tr>\n<tr><td>La mise en page saute à chaque mise à jour</td><td>Un thème que son auteur n'entretient plus</td><td>Partir : le mal reviendrait</td></tr>\n<tr><td>Vingt extensions pour cinq pages</td><td>Chacune a réglé un petit besoin, aucune n'a été retirée</td><td>Partir : le nouveau site se passe de presque toutes</td></tr>\n</tbody></table>\n<p>Je commence par une sauvegarde, et je la restaure ailleurs pour voir si elle tient. Une réparation se paie sur devis, écrit avant que je touche au site.</p>\n<h3 id=\"maintenance\">Si vous gardez : la maintenance du site WordPress</h3>\n<p>Chaque mois, les mises à jour, les sauvegardes, la surveillance et deux petites modifications, dès {{prix.web.maintenance.essentielle}} € HT par mois. Vous gardez votre hébergeur, et vous arrêtez quand vous voulez. Les trois formules sont à la page <a href=\"/services/maintenance-growth\">maintenance de site web</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"reparer-ou-refaire\">Réparer votre WordPress ou le refaire : cinq pannes, cinq réponses</h2>\n<table><thead><tr><th>Ce que vous voyez</th><th>La cause, le plus souvent</th><th>Ce que je conseille</th></tr></thead><tbody>\n<tr><td>Des dizaines de mises à jour en attente</td><td>La dernière a cassé une page, plus personne n'ose</td><td>Réparer : je les passe d'abord sur une copie du site</td></tr>\n<tr><td>Une page qui met cinq secondes à s'ouvrir</td><td>Des photos trop lourdes, des extensions en trop</td><td>Réparer, puis mesurer de nouveau sur un téléphone</td></tr>\n<tr><td>Un formulaire qui n'envoie plus rien</td><td>Une adresse qui n'existe plus, un message classé en indésirable</td><td>Réparer, et suivre un message jusqu'à votre boîte</td></tr>\n<tr><td>La mise en page qui saute à chaque mise à jour</td><td>Un thème que son auteur n'entretient plus</td><td>Refaire : le mal reviendrait</td></tr>\n<tr><td>Une équipe qui ne peut rien changer seule</td><td>Deux outils de mise en page empilés</td><td>Refaire les modèles de page, garder les textes</td></tr>\n</tbody></table>\n<p>Je commence par une sauvegarde, et je la restaure ailleurs pour voir si elle tient. Une sauvegarde que personne n'a jamais restaurée n'est qu'un espoir.</p>\n<p>Le prix d'une réparation dépend de ce que je trouve : vous le recevez sur un devis, avant que je touche au site. Celui d'une refonte est affiché juste en dessous.</p>",
-      "html_en": "<h2 id=\"reparer-ou-refaire\">Réparer votre WordPress ou le refaire : cinq pannes, cinq réponses</h2>\n<table><thead><tr><th>Ce que vous voyez</th><th>La cause, le plus souvent</th><th>Ce que je conseille</th></tr></thead><tbody>\n<tr><td>Des dizaines de mises à jour en attente</td><td>La dernière a cassé une page, plus personne n'ose</td><td>Réparer : je les passe d'abord sur une copie du site</td></tr>\n<tr><td>Une page qui met cinq secondes à s'ouvrir</td><td>Des photos trop lourdes, des extensions en trop</td><td>Réparer, puis mesurer de nouveau sur un téléphone</td></tr>\n<tr><td>Un formulaire qui n'envoie plus rien</td><td>Une adresse qui n'existe plus, un message classé en indésirable</td><td>Réparer, et suivre un message jusqu'à votre boîte</td></tr>\n<tr><td>La mise en page qui saute à chaque mise à jour</td><td>Un thème que son auteur n'entretient plus</td><td>Refaire : le mal reviendrait</td></tr>\n<tr><td>Une équipe qui ne peut rien changer seule</td><td>Deux outils de mise en page empilés</td><td>Refaire les modèles de page, garder les textes</td></tr>\n</tbody></table>\n<p>Je commence par une sauvegarde, et je la restaure ailleurs pour voir si elle tient. Une sauvegarde que personne n'a jamais restaurée n'est qu'un espoir.</p>\n<p>Le prix d'une réparation dépend de ce que je trouve : vous le recevez sur un devis, avant que je touche au site. Celui d'une refonte est affiché juste en dessous.</p>"
-    },
-    {
-      "type": "pricing-cards",
-      "background": "paper",
-      "kicker_fr": "Les prix",
-      "kicker_en": "§ The grid",
-      "h2_fr": "Combien coûte un site WordPress ? Trois prix fixes, l'entretien en plus",
-      "h2_en": "How much a WordPress site costs",
-      "lede_fr": "Un site neuf et une refonte coûtent le même prix. Le <a href=\"/services/site-internet-artisan\">site d'un artisan</a>, par exemple, tient dans la première formule : cinq pages, faciles à tenir à jour. La moitié se paie à la commande, l'autre moitié à la livraison.",
-      "lede_en": "Setup at a fixed price, then maintenance by subscription. The mode (classic WordPress or WooCommerce with Stripe) is chosen during the free 45-minute audit by video call, with no quote.",
-      "tiers": [
-        {
-          "name_fr": "Site vitrine",
-          "name_en": "Showcase website",
-          "price": "{{prix.web.site.vitrine}} €",
-          "period_fr": "HT, une fois",
-          "period_en": "excl. VAT · one-off",
-          "features_fr": [
-            "Cinq pages, contenus repris si un site existe déjà",
-            "Une maquette à valider avant la construction",
-            "Formulaire, règles sur les données personnelles, mesure d'audience",
-            "Deux tours de retouches, puis la prise en main"
-          ],
-          "features_en": [
-            "Cinq pages, contenus repris si un site existe déjà",
-            "Une maquette à valider avant la construction",
-            "Formulaire, règles sur les données personnelles, mesure d'audience",
-            "Deux tours de retouches, puis la prise en main"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "primary"
-          },
-          "featured": true
-        },
-        {
-          "name_fr": "Boutique WooCommerce",
-          "name_en": "WooCommerce shop",
-          "price": "{{prix.web.site.boutique}} €",
-          "period_fr": "HT, une fois",
-          "period_en": "excl. VAT · one-off",
-          "features_fr": [
-            "Jusqu'à 200 produits, catalogue importé",
-            "Paiement par carte et livraison réglés",
-            "Reliée à un de vos outils : agenda, facturation ou fichier clients",
-            "Trois tours de retouches, puis la prise en main"
-          ],
-          "features_en": [
-            "Jusqu'à 200 produits, catalogue importé",
-            "Paiement par carte et livraison réglés",
-            "Reliée à un de vos outils : agenda, facturation ou fichier clients",
-            "Trois tours de retouches, puis la prise en main"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=wordpress&intent=site-boutique",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Site complet",
-          "name_en": "Complete website",
-          "price": "{{prix.web.site.complet}} €",
-          "period_fr": "HT, une fois",
-          "period_en": "excl. VAT · one-off",
-          "features_fr": [
-            "Une vingtaine de pages, en deux langues",
-            "Votre stratégie, cinq illustrations et un écran animé",
-            "Relié à votre CRM, le fichier de vos clients",
-            "Le référencement : l'étude et dix pages"
-          ],
-          "features_en": [
-            "Une vingtaine de pages, en deux langues",
-            "Votre stratégie, cinq illustrations et un écran animé",
-            "Relié à votre CRM, le fichier de vos clients",
-            "Le référencement : l'étude et dix pages"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=wordpress&intent=site-complet",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Maintenance",
-          "name_en": "Maintenance",
-          "price": "Dès {{prix.web.maintenance.essentielle}} €",
-          "period_fr": "HT par mois, facultative",
-          "period_en": "per month, from · ex VAT",
-          "features_fr": [
-            "Mises à jour, sauvegardes et surveillance",
-            "Deux petites modifications par mois",
-            "{{prix.hebergement}} € de frais d'hébergement compris",
-            "Vous arrêtez quand vous voulez"
-          ],
-          "features_en": [
-            "Mises à jour, sauvegardes et surveillance",
-            "Deux petites modifications par mois",
-            "{{prix.hebergement}} € de frais d'hébergement compris",
-            "Vous arrêtez quand vous voulez"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Choose a maintenance plan →",
-            "href": "/contact?offer=wordpress&intent=maintenance",
-            "variant": "ghost"
-          }
-        }
-      ],
-      "footnote_fr": "À votre charge : le nom de domaine, les extensions payantes, les textes et les photos. Pages, langues ou produits en plus : les options sont à la page <a href=\"/services/site-web-ia\">création de site internet</a>.",
-      "footnote_en": "Fixed-price options: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. With no upfront cost, the website subscription starts at €{{prix.web.waas.vitrine.en}} excl. VAT a month, WooCommerce shop with Stripe at €{{prix.web.waas.boutique.en}} a month, 24-month commitment. Domain, paid extensions, copy and photos remain on your side; maintenance includes €{{prix.hebergement}} of hosting costs a month.",
-      "anchor": "prix"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"woocommerce\">WooCommerce : la boutique s'ajoute au site où vous publiez déjà</h2>\n<p>WooCommerce est l'extension qui fait d'un site WordPress une boutique : fiches produit, panier, paiement, commandes. Elle convient à qui publie autant qu'il vend : un vigneron qui raconte ses millésimes, une revue qui vend ses numéros.</p>\n<p>Si vendre est toute votre activité, regardez aussi <a href=\"/services/shopify\">Shopify</a>. Il demande moins d'entretien ; en échange, vous payez un abonnement et des frais sur les paiements. Je n'ai pas de préférence de principe : tout dépend de qui remplira les fiches, et à quel rythme.</p>",
-      "html_en": "<h2 id=\"woocommerce\">WooCommerce : la boutique s'ajoute au site où vous publiez déjà</h2>\n<p>WooCommerce est l'extension qui fait d'un site WordPress une boutique : fiches produit, panier, paiement, commandes. Elle convient à qui publie autant qu'il vend : un vigneron qui raconte ses millésimes, une revue qui vend ses numéros.</p>\n<p>Si vendre est toute votre activité, regardez aussi <a href=\"/services/shopify\">Shopify</a>. Il demande moins d'entretien ; en échange, vous payez un abonnement et des frais sur les paiements. Je n'ai pas de préférence de principe : tout dépend de qui remplira les fiches, et à quel rythme.</p>"
+      "html_fr": "<h2 id=\"agent-wordpress\">Un agent IA pour WordPress : garder votre site et lui parler</h2>\n<p>WordPress et l'intelligence artificielle se parlent déjà, par des branchements officiels. Votre équipe écrit à Claude, à ChatGPT, à Codex ou à Vibe, de Mistral ; l'assistant lit et modifie le site. Lequel prendre dépend de votre installation.</p>\n<table><caption>Les branchements officiels de WordPress, au 25 décembre 2026.</caption><thead><tr><th>Votre site</th><th>Le branchement</th><th>Ce que l'assistant sait faire</th><th>La limite</th></tr></thead><tbody>\n<tr><td>Chez WordPress.com, ou relié à l'extension Jetpack</td><td><a href=\"https://wordpress.com/support/mcp/\" rel=\"noopener noreferrer\" target=\"_blank\">Le connecteur officiel</a>, sans offre payante</td><td>Lire, écrire et corriger articles, pages, images et menus. Chaque geste est noté</td><td>Selon vos réglages, il modifie sans redemander</td></tr>\n<tr><td>Chez un autre hébergeur, sans Jetpack</td><td><a href=\"https://wordpress.org/plugins/mcp-adapter/\" rel=\"noopener noreferrer\" target=\"_blank\">MCP Adapter</a>, l'extension de WordPress.org</td><td>Les gestes que j'ouvre, un par un</td><td>Rien n'est ouvert d'office : il faut un développeur</td></tr>\n<tr><td>Avec un besoin à part : réservations, adhérents</td><td><a href=\"https://developer.wordpress.org/rest-api/\" rel=\"noopener noreferrer\" target=\"_blank\">L'API du site</a></td><td>Ce que nous avons prévu ensemble</td><td>Tout est à écrire</td></tr>\n</tbody></table>\n<p>Vous pouvez le brancher vous-même, en quelques clics : l'article <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress</a> donne les trois méthodes. J'interviens quand plusieurs personnes s'en servent, ou quand une erreur en ligne coûterait cher : un compte aux droits réduits, des consignes écrites, un essai sur une copie du site, puis la prise en main. Dès {{prix.pilote}} € HT, sur devis, comme toute mise en service d'un agent.</p>\n<h3 id=\"rester\">Quand rester sur WordPress est le bon choix</h3>\n<ul><li>Votre équipe l'ouvre chaque semaine et s'y sent bien.</li><li>Une extension fait un vrai travail : des réservations, des cours, un espace de membres. La réécrire coûterait plus cher que l'entretenir.</li><li>Plusieurs personnes publient, chacune avec ses droits.</li><li>Le site est rapide, à jour, et les demandes arrivent : n'y touchez pas.</li></ul>",
+      "html_en": "<h2 id=\"agent-wordpress\">Un agent IA pour WordPress : garder votre site et lui parler</h2>\n<p>WordPress et l'intelligence artificielle se parlent déjà, par des branchements officiels. Votre équipe écrit à Claude, à ChatGPT, à Codex ou à Vibe, de Mistral ; l'assistant lit et modifie le site. Lequel prendre dépend de votre installation.</p>\n<table><caption>Les branchements officiels de WordPress, au 25 décembre 2026.</caption><thead><tr><th>Votre site</th><th>Le branchement</th><th>Ce que l'assistant sait faire</th><th>La limite</th></tr></thead><tbody>\n<tr><td>Chez WordPress.com, ou relié à l'extension Jetpack</td><td><a href=\"https://wordpress.com/support/mcp/\" rel=\"noopener noreferrer\" target=\"_blank\">Le connecteur officiel</a>, sans offre payante</td><td>Lire, écrire et corriger articles, pages, images et menus. Chaque geste est noté</td><td>Selon vos réglages, il modifie sans redemander</td></tr>\n<tr><td>Chez un autre hébergeur, sans Jetpack</td><td><a href=\"https://wordpress.org/plugins/mcp-adapter/\" rel=\"noopener noreferrer\" target=\"_blank\">MCP Adapter</a>, l'extension de WordPress.org</td><td>Les gestes que j'ouvre, un par un</td><td>Rien n'est ouvert d'office : il faut un développeur</td></tr>\n<tr><td>Avec un besoin à part : réservations, adhérents</td><td><a href=\"https://developer.wordpress.org/rest-api/\" rel=\"noopener noreferrer\" target=\"_blank\">L'API du site</a></td><td>Ce que nous avons prévu ensemble</td><td>Tout est à écrire</td></tr>\n</tbody></table>\n<p>Vous pouvez le brancher vous-même, en quelques clics : l'article <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress</a> donne les trois méthodes. J'interviens quand plusieurs personnes s'en servent, ou quand une erreur en ligne coûterait cher : un compte aux droits réduits, des consignes écrites, un essai sur une copie du site, puis la prise en main. Dès {{prix.pilote}} € HT, sur devis, comme toute mise en service d'un agent.</p>\n<h3 id=\"rester\">Quand rester sur WordPress est le bon choix</h3>\n<ul><li>Votre équipe l'ouvre chaque semaine et s'y sent bien.</li><li>Une extension fait un vrai travail : des réservations, des cours, un espace de membres. La réécrire coûterait plus cher que l'entretenir.</li><li>Plusieurs personnes publient, chacune avec ses droits.</li><li>Le site est rapide, à jour, et les demandes arrivent : n'y touchez pas.</li></ul>"
     },
     {
       "type": "case-split",
       "kicker_fr": "Cas client",
       "kicker_en": "Cas client",
-      "title_fr": "« La migration vers WordPress a tout changé. »",
-      "title_en": "« La migration vers WordPress a tout changé. »",
-      "body_fr": "Balzeo, une marque française de gourdes, attendait un technicien à chaque mise à jour de sa boutique. « Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même. »",
-      "body_en": "Balzeo, une marque française de gourdes, attendait un technicien à chaque mise à jour de sa boutique. « Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même. »",
+      "title_fr": "Balzeo est passé à WordPress, et cela lui a réussi",
+      "title_en": "Balzeo est passé à WordPress, et cela lui a réussi",
+      "body_fr": "Cette marque française de gourdes attendait un technicien à chaque mise à jour de sa boutique, montée sur un système trop technique pour l'équipe. WordPress lui a rendu la main : « Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même. »",
+      "body_en": "Cette marque française de gourdes attendait un technicien à chaque mise à jour de sa boutique, montée sur un système trop technique pour l'équipe. WordPress lui a rendu la main : « Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même. »",
       "cta_label_fr": "Lire le cas Balzeo →",
       "cta_label_en": "Lire le cas Balzeo →",
       "cta_href": "/cas-clients/balzeo",
@@ -327,12 +205,12 @@
           "label_en": "de l'inventaire à la formation de l'équipe, sans perdre une page ni une adresse"
         },
         {
-          "value": "−54 %",
-          "label_fr": "de temps d'attente sur un téléphone, de 5,2 à 2,4 secondes (Google PageSpeed)",
-          "label_en": "de temps d'attente sur un téléphone, de 5,2 à 2,4 secondes (Google PageSpeed)"
+          "value": "−54 %",
+          "label_fr": "de temps d'attente sur un téléphone, de 5,2 à 2,4 secondes (Google PageSpeed)",
+          "label_en": "de temps d'attente sur un téléphone, de 5,2 à 2,4 secondes (Google PageSpeed)"
         },
         {
-          "value": "500 → 80 €",
+          "value": "500 → 80 €",
           "label_fr": "d'entretien par mois, d'après le client",
           "label_en": "d'entretien par mois, d'après le client"
         }
@@ -340,175 +218,264 @@
     },
     {
       "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"migration\">Migration WordPress : ce que devient chaque morceau du site</h2>\n<p>L'autre voie, c'est notre système : un site écrit avec Astro, dont les textes sont des fichiers, rangés dans un dépôt Git qui garde chaque version. Un assistant y est branché, et les pages partent toutes prêtes, sans base de données ni extension. <a href=\"/services/sur-mesure-headless#chaine\">La chaîne complète a sa page</a>.</p>\n<table><thead><tr><th>Sur votre WordPress</th><th>Sur le nouveau site</th><th>À savoir</th></tr></thead><tbody>\n<tr><td>Les pages</td><td>Textes repris, dessin refait, maquette validée par vous</td><td>C'est le moment de supprimer celles que personne ne lit</td></tr>\n<tr><td>Le blog</td><td>Articles repris, avec leurs dates et leurs catégories</td><td>L'<a href=\"https://wordpress.org/documentation/article/tools-export-screen/\" rel=\"noopener noreferrer\" target=\"_blank\">export de WordPress</a> les donne dans un seul fichier, commentaires compris</td></tr>\n<tr><td>Les adresses et le référencement</td><td>Chaque ancienne adresse mène à la nouvelle ; titres et descriptions sont repris</td><td>La liste de contrôle est dans <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">refonte et SEO</a></td></tr>\n<tr><td>Les images</td><td>Copiées, puis allégées</td><td>Je les prends sur votre hébergement, à leur taille d'origine</td></tr>\n<tr><td>Les formulaires</td><td>Refaits, puis essayés jusqu'à votre boîte</td><td>Sauvegardez les anciens messages avant la bascule</td></tr>\n<tr><td>Les extensions</td><td>Cache, sécurité, mise en page : plus besoin</td><td>Une réservation ou une lettre passe par un service relié au site</td></tr>\n<tr><td>La boutique WooCommerce</td><td>Déménagée vers Shopify</td><td><a href=\"#woocommerce\">Le détail est plus bas</a></td></tr>\n<tr><td>Les boîtes mail</td><td>Elles ne bougent pas</td><td>Vérifiez qu'elles ne sont pas chez l'hébergeur avant de le résilier</td></tr>\n</tbody></table>\n<p>Votre WordPress reste en ligne pendant ce temps. La bascule attend votre accord, et les étapes sont celles de toute <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a>.</p>\n<p>Aucun de nos cas publiés ne part encore d'un WordPress, par l'une ou l'autre voie. Je relève donc chaque adresse et chaque formulaire avant de commencer, et vous relisez la liste.</p>",
+      "html_en": "<h2 id=\"migration\">Migration WordPress : ce que devient chaque morceau du site</h2>\n<p>L'autre voie, c'est notre système : un site écrit avec Astro, dont les textes sont des fichiers, rangés dans un dépôt Git qui garde chaque version. Un assistant y est branché, et les pages partent toutes prêtes, sans base de données ni extension. <a href=\"/services/sur-mesure-headless#chaine\">La chaîne complète a sa page</a>.</p>\n<table><thead><tr><th>Sur votre WordPress</th><th>Sur le nouveau site</th><th>À savoir</th></tr></thead><tbody>\n<tr><td>Les pages</td><td>Textes repris, dessin refait, maquette validée par vous</td><td>C'est le moment de supprimer celles que personne ne lit</td></tr>\n<tr><td>Le blog</td><td>Articles repris, avec leurs dates et leurs catégories</td><td>L'<a href=\"https://wordpress.org/documentation/article/tools-export-screen/\" rel=\"noopener noreferrer\" target=\"_blank\">export de WordPress</a> les donne dans un seul fichier, commentaires compris</td></tr>\n<tr><td>Les adresses et le référencement</td><td>Chaque ancienne adresse mène à la nouvelle ; titres et descriptions sont repris</td><td>La liste de contrôle est dans <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">refonte et SEO</a></td></tr>\n<tr><td>Les images</td><td>Copiées, puis allégées</td><td>Je les prends sur votre hébergement, à leur taille d'origine</td></tr>\n<tr><td>Les formulaires</td><td>Refaits, puis essayés jusqu'à votre boîte</td><td>Sauvegardez les anciens messages avant la bascule</td></tr>\n<tr><td>Les extensions</td><td>Cache, sécurité, mise en page : plus besoin</td><td>Une réservation ou une lettre passe par un service relié au site</td></tr>\n<tr><td>La boutique WooCommerce</td><td>Déménagée vers Shopify</td><td><a href=\"#woocommerce\">Le détail est plus bas</a></td></tr>\n<tr><td>Les boîtes mail</td><td>Elles ne bougent pas</td><td>Vérifiez qu'elles ne sont pas chez l'hébergeur avant de le résilier</td></tr>\n</tbody></table>\n<p>Votre WordPress reste en ligne pendant ce temps. La bascule attend votre accord, et les étapes sont celles de toute <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a>.</p>\n<p>Aucun de nos cas publiés ne part encore d'un WordPress, par l'une ou l'autre voie. Je relève donc chaque adresse et chaque formulaire avant de commencer, et vous relisez la liste.</p>"
+    },
+    {
+      "type": "process-steps",
       "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"maintenance\">Maintenance d'un site WordPress : ce que vous recevez chaque mois</h2>\n<ul>\n<li>Le cœur, le thème et les extensions mis à jour. Certaines de ces mises à jour bouchent des failles de sécurité.</li>\n<li>Des sauvegardes automatiques.</li>\n<li>La surveillance du site : une panne se voit sans attendre l'appel d'un client.</li>\n<li>Deux petites modifications : un horaire, une photo, un paragraphe.</li>\n</ul>\n<p>C'est la formule à {{prix.web.maintenance.essentielle}} € HT par mois. À {{prix.web.maintenance.boutique}} €, j'ajoute le suivi mensuel de vos places sur Google ; à {{prix.web.maintenance.serenite}} €, deux heures d'intervention. Le détail est à la page <a href=\"/services/maintenance-growth\">maintenance de site web</a>.</p>\n<p>Vous préférez vous en charger ? La prise en main montre comment lancer une mise à jour, et quoi vérifier ensuite.</p>",
-      "html_en": "<h2 id=\"maintenance\">Maintenance d'un site WordPress : ce que vous recevez chaque mois</h2>\n<ul>\n<li>Le cœur, le thème et les extensions mis à jour. Certaines de ces mises à jour bouchent des failles de sécurité.</li>\n<li>Des sauvegardes automatiques.</li>\n<li>La surveillance du site : une panne se voit sans attendre l'appel d'un client.</li>\n<li>Deux petites modifications : un horaire, une photo, un paragraphe.</li>\n</ul>\n<p>C'est la formule à {{prix.web.maintenance.essentielle}} € HT par mois. À {{prix.web.maintenance.boutique}} €, j'ajoute le suivi mensuel de vos places sur Google ; à {{prix.web.maintenance.serenite}} €, deux heures d'intervention. Le détail est à la page <a href=\"/services/maintenance-growth\">maintenance de site web</a>.</p>\n<p>Vous préférez vous en charger ? La prise en main montre comment lancer une mise à jour, et quoi vérifier ensuite.</p>"
+      "anchor": "modifier-en-ecrivant",
+      "kicker_fr": "Au quotidien",
+      "kicker_en": "Au quotidien",
+      "h2_fr": "Comment ça marche : vous écrivez, l'assistant prépare, vous décidez",
+      "h2_en": "Comment ça marche : vous écrivez, l'assistant prépare, vous décidez",
+      "intro_fr": "Le geste est le même des deux côtés. Un exemple : votre magasin change d'horaire.",
+      "intro_en": "Le geste est le même des deux côtés. Un exemple : votre magasin change d'horaire.",
+      "steps": [
+        {
+          "title_fr": "Vous demandez",
+          "title_en": "Vous demandez",
+          "meta_fr": "En français",
+          "meta_en": "En français",
+          "body_fr": "« Change l'horaire du samedi : 10 h à 18 h, à partir du 2 janvier. » S'il manque une information, l'assistant pose la question.",
+          "body_en": "« Change l'horaire du samedi : 10 h à 18 h, à partir du 2 janvier. » S'il manque une information, l'assistant pose la question."
+        },
+        {
+          "title_fr": "Il prépare",
+          "title_en": "Il prépare",
+          "meta_fr": "Sans toucher à la page en ligne",
+          "meta_en": "Sans toucher à la page en ligne",
+          "body_fr": "Il cherche toutes les pages où l'horaire est écrit : l'accueil, le contact, le pied de page. Sur WordPress, il prépare le changement et attend. Sur notre système, il le fait sur une copie du site.",
+          "body_en": "Il cherche toutes les pages où l'horaire est écrit : l'accueil, le contact, le pied de page. Sur WordPress, il prépare le changement et attend. Sur notre système, il le fait sur une copie du site."
+        },
+        {
+          "title_fr": "Il vérifie, puis montre",
+          "title_en": "Il vérifie, puis montre",
+          "meta_fr": "Avant la mise en ligne",
+          "meta_en": "Avant la mise en ligne",
+          "body_fr": "Vous lisez ce qui change, et où. Sur notre système, un contrôle refuse en plus un lien cassé ou une image sans description.",
+          "body_en": "Vous lisez ce qui change, et où. Sur notre système, un contrôle refuse en plus un lien cassé ou une image sans description."
+        },
+        {
+          "title_fr": "Vous décidez",
+          "title_en": "Vous décidez",
+          "meta_fr": "Rien ne part sans votre accord",
+          "meta_en": "Rien ne part sans votre accord",
+          "body_fr": "Vous dites oui, la page change. Un regret le lendemain ? WordPress garde les versions de chaque page, notre système celles de tout le site. L'assistant remet la bonne.",
+          "body_en": "Vous dites oui, la page change. Un regret le lendemain ? WordPress garde les versions de chaque page, notre système celles de tout le site. L'assistant remet la bonne."
+        }
+      ]
+    },
+    {
+      "type": "case-split",
+      "kicker_fr": "Cas client",
+      "kicker_en": "Cas client",
+      "title_fr": "Createca tient son site ainsi depuis octobre 2026",
+      "title_en": "Createca tient son site ainsi depuis octobre 2026",
+      "body_fr": "Ce centre d'art-thérapie et organisme de formation de Bordeaux n'a pas de logiciel d'administration. L'équipe, qui n'est pas technique, écrit en français à Claude ou à Codex. L'agent modifie les fichiers, vérifie, résume le changement, attend la confirmation, puis publie. La fréquentation du site n'est pas mesurée.",
+      "body_en": "Ce centre d'art-thérapie et organisme de formation de Bordeaux n'a pas de logiciel d'administration. L'équipe, qui n'est pas technique, écrit en français à Claude ou à Codex. L'agent modifie les fichiers, vérifie, résume le changement, attend la confirmation, puis publie. La fréquentation du site n'est pas mesurée.",
+      "cta_label_fr": "Lire le cas Createca →",
+      "cta_label_en": "Lire le cas Createca →",
+      "cta_href": "/cas-clients/createca",
+      "results": [
+        {
+          "value": "5 consignes",
+          "label_fr": "écrites pour l'agent : publier, modifier, supprimer, ajouter des photos, mettre en ligne",
+          "label_en": "écrites pour l'agent : publier, modifier, supprimer, ajouter des photos, mettre en ligne"
+        },
+        {
+          "value": "100 sur 100",
+          "label_fr": "en accessibilité, sur les pages mesurées (Lighthouse, 21 octobre 2026)",
+          "label_en": "en accessibilité, sur les pages mesurées (Lighthouse, 21 octobre 2026)"
+        },
+        {
+          "value": "99 sur 100",
+          "label_fr": "en vitesse sur mobile, page d'accueil (même relevé)",
+          "label_en": "en vitesse sur mobile, page d'accueil (même relevé)"
+        }
+      ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"extension-seo\">Quelle extension SEO pour WordPress ? Une seule à la fois</h2>\n<p>Une extension SEO vous laisse écrire, page par page, le titre et la description que Google peut afficher. N'en gardez qu'une : deux extensions qui font le même travail se contredisent, <a href=\"https://wordpress.org/plugins/seo-by-rank-math/\" rel=\"noopener noreferrer\" target=\"_blank\">prévient Rank Math</a>.</p>\n<table><caption>Sites actifs selon WordPress.org, au 25 décembre 2026.</caption><thead><tr><th>Extension</th><th>Sites actifs</th><th>À choisir si</th></tr></thead><tbody>\n<tr><td><a href=\"https://wordpress.org/plugins/wordpress-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Yoast SEO</a></td><td>Plus de 10 millions</td><td>Plusieurs personnes écrivent : ses feux rouge, orange et vert les guident</td></tr>\n<tr><td>Rank Math</td><td>Plus de 4 millions</td><td>Des pages ont changé d'adresse : les redirections sont dans l'outil</td></tr>\n<tr><td><a href=\"https://wordpress.org/plugins/wp-seopress/\" rel=\"noopener noreferrer\" target=\"_blank\">SEOPress</a></td><td>Plus de 300 000</td><td>Vous ne voulez ni publicité dans l'écran de gestion, ni collecte de données</td></tr>\n</tbody></table>\n<p>Aucune ne fera monter le site à elle seule. WordPress publie déjà <a href=\"https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/\" rel=\"noopener noreferrer\" target=\"_blank\">son plan de site</a> sans extension. Le reste est du travail : des pages utiles, rapides, reliées entre elles. Les réponses que Google écrit avec l'intelligence artificielle <a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">s'appuient sur les mêmes pages</a> : l'effort sert deux fois.</p>\n<p>Avant toute extension, ouvrez Réglages, puis Lecture. Une case y <a href=\"https://wordpress.org/documentation/article/settings-reading-screen/\" rel=\"noopener noreferrer\" target=\"_blank\">demande aux moteurs de ne pas indexer le site</a>. Cochée pendant la construction et oubliée ensuite, elle suffit à vous rendre invisible.</p>",
-      "html_en": "<h2 id=\"extension-seo\">Quelle extension SEO pour WordPress ? Une seule à la fois</h2>\n<p>Une extension SEO vous laisse écrire, page par page, le titre et la description que Google peut afficher. N'en gardez qu'une : deux extensions qui font le même travail se contredisent, <a href=\"https://wordpress.org/plugins/seo-by-rank-math/\" rel=\"noopener noreferrer\" target=\"_blank\">prévient Rank Math</a>.</p>\n<table><caption>Sites actifs selon WordPress.org, au 25 décembre 2026.</caption><thead><tr><th>Extension</th><th>Sites actifs</th><th>À choisir si</th></tr></thead><tbody>\n<tr><td><a href=\"https://wordpress.org/plugins/wordpress-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Yoast SEO</a></td><td>Plus de 10 millions</td><td>Plusieurs personnes écrivent : ses feux rouge, orange et vert les guident</td></tr>\n<tr><td>Rank Math</td><td>Plus de 4 millions</td><td>Des pages ont changé d'adresse : les redirections sont dans l'outil</td></tr>\n<tr><td><a href=\"https://wordpress.org/plugins/wp-seopress/\" rel=\"noopener noreferrer\" target=\"_blank\">SEOPress</a></td><td>Plus de 300 000</td><td>Vous ne voulez ni publicité dans l'écran de gestion, ni collecte de données</td></tr>\n</tbody></table>\n<p>Aucune ne fera monter le site à elle seule. WordPress publie déjà <a href=\"https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/\" rel=\"noopener noreferrer\" target=\"_blank\">son plan de site</a> sans extension. Le reste est du travail : des pages utiles, rapides, reliées entre elles. Les réponses que Google écrit avec l'intelligence artificielle <a href=\"https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">s'appuient sur les mêmes pages</a> : l'effort sert deux fois.</p>\n<p>Avant toute extension, ouvrez Réglages, puis Lecture. Une case y <a href=\"https://wordpress.org/documentation/article/settings-reading-screen/\" rel=\"noopener noreferrer\" target=\"_blank\">demande aux moteurs de ne pas indexer le site</a>. Cochée pendant la construction et oubliée ensuite, elle suffit à vous rendre invisible.</p>"
+      "html_fr": "<h2 id=\"quel-assistant\">Claude, ChatGPT, Mistral ou Gemini : un seul abonnement suffit</h2>\n<table><caption>Abonnements d'équipe, par personne et par mois, au 25 décembre 2026. Claude affiche la TVA comprise, Mistral des prix hors taxes ; OpenAI et Google ne le précisent pas.</caption><thead><tr><th>L'assistant</th><th>L'abonnement</th><th>Relié à votre WordPress</th><th>Sur notre système</th></tr></thead><tbody>\n<tr><td>Claude, d'Anthropic</td><td><a href=\"https://claude.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Team</a> : 25,25 €, ou 21,60 € payés à l'année</td><td>Oui, par <a href=\"https://wordpress.com/support/mcp/connect-claude/\" rel=\"noopener noreferrer\" target=\"_blank\">son connecteur</a></td><td>Oui, <a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\" rel=\"noopener noreferrer\" target=\"_blank\">sur ordinateur, navigateur ou téléphone</a></td></tr>\n<tr><td>ChatGPT et Codex, d'OpenAI</td><td><a href=\"https://openai.com/fr-FR/business/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Business</a> : 26 €, ou 21 € payés à l'année</td><td>Oui, par <a href=\"https://wordpress.com/support/mcp/connect-chatgpt/\" rel=\"noopener noreferrer\" target=\"_blank\">son extension</a></td><td>Oui, <a href=\"https://learn.chatgpt.com/docs/cloud\" rel=\"noopener noreferrer\" target=\"_blank\">sur ordinateur, navigateur ou téléphone</a></td></tr>\n<tr><td>Vibe, de Mistral, l'ancien Le Chat</td><td><a href=\"https://mistral.ai/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Vibe Team</a> : 24,99 €</td><td>Oui : <a href=\"https://docs.mistral.ai/vibe/work/web/connectors/mcp-connectors\" rel=\"noopener noreferrer\" target=\"_blank\">l'administrateur du compte</a> l'ajoute à la main</td><td>Oui, <a href=\"https://docs.mistral.ai/vibe/code\" rel=\"noopener noreferrer\" target=\"_blank\">sur ordinateur ou navigateur</a></td></tr>\n<tr><td>Gemini, de Google, avec Antigravity</td><td><a href=\"https://antigravity.google/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini Team</a> : 20 $ payés à l'année</td><td>Dans Antigravity, sur ordinateur. L'application Gemini <a href=\"https://support.google.com/gemini/answer/17209137?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">ne le permet qu'aux États-Unis</a></td><td>Oui, sur ordinateur. Dans le navigateur, <a href=\"https://antigravity.google/docs/remote-agents\" rel=\"noopener noreferrer\" target=\"_blank\">GitHub est réservé aux comptes personnels</a></td></tr>\n</tbody></table>\n<p>Claude Team commence à deux personnes, soit 50,50 € TTC par mois ; ChatGPT Business accepte une personne seule. L'entretien, facultatif, s'ajoute dès {{prix.web.maintenance.essentielle}} € HT. Il comprend deux petites modifications par mois : si personne chez vous ne veut d'abonnement, vous m'écrivez, et je les fais.</p>\n<p>Createca travaille avec Claude ou Codex. Aucun de nos cas publiés n'emploie encore Mistral ni Gemini. Pour les départager, lisez le <a href=\"/ressources/comparatifs/claude-code-vs-codex-vs-vibe\">comparatif des agents de code</a>.</p>\n<h3 id=\"limite\">La limite : une demande claire, et quelqu'un qui relit</h3>\n<p>« Mets le site à jour » ne donne rien de bon. Une page, un fait, une date : voilà une bonne demande. Et relisez avant de dire oui, car un prix faux que vous acceptez part en ligne.</p>\n<p>Un nouveau type de page ou une fonction reste un travail de développeur, à {{prix.horaire}} € HT de l'heure.</p>",
+      "html_en": "<h2 id=\"quel-assistant\">Claude, ChatGPT, Mistral ou Gemini : un seul abonnement suffit</h2>\n<table><caption>Abonnements d'équipe, par personne et par mois, au 25 décembre 2026. Claude affiche la TVA comprise, Mistral des prix hors taxes ; OpenAI et Google ne le précisent pas.</caption><thead><tr><th>L'assistant</th><th>L'abonnement</th><th>Relié à votre WordPress</th><th>Sur notre système</th></tr></thead><tbody>\n<tr><td>Claude, d'Anthropic</td><td><a href=\"https://claude.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Team</a> : 25,25 €, ou 21,60 € payés à l'année</td><td>Oui, par <a href=\"https://wordpress.com/support/mcp/connect-claude/\" rel=\"noopener noreferrer\" target=\"_blank\">son connecteur</a></td><td>Oui, <a href=\"https://code.claude.com/docs/en/claude-code-on-the-web\" rel=\"noopener noreferrer\" target=\"_blank\">sur ordinateur, navigateur ou téléphone</a></td></tr>\n<tr><td>ChatGPT et Codex, d'OpenAI</td><td><a href=\"https://openai.com/fr-FR/business/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Business</a> : 26 €, ou 21 € payés à l'année</td><td>Oui, par <a href=\"https://wordpress.com/support/mcp/connect-chatgpt/\" rel=\"noopener noreferrer\" target=\"_blank\">son extension</a></td><td>Oui, <a href=\"https://learn.chatgpt.com/docs/cloud\" rel=\"noopener noreferrer\" target=\"_blank\">sur ordinateur, navigateur ou téléphone</a></td></tr>\n<tr><td>Vibe, de Mistral, l'ancien Le Chat</td><td><a href=\"https://mistral.ai/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">Vibe Team</a> : 24,99 €</td><td>Oui : <a href=\"https://docs.mistral.ai/vibe/work/web/connectors/mcp-connectors\" rel=\"noopener noreferrer\" target=\"_blank\">l'administrateur du compte</a> l'ajoute à la main</td><td>Oui, <a href=\"https://docs.mistral.ai/vibe/code\" rel=\"noopener noreferrer\" target=\"_blank\">sur ordinateur ou navigateur</a></td></tr>\n<tr><td>Gemini, de Google, avec Antigravity</td><td><a href=\"https://antigravity.google/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini Team</a> : 20 $ payés à l'année</td><td>Dans Antigravity, sur ordinateur. L'application Gemini <a href=\"https://support.google.com/gemini/answer/17209137?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">ne le permet qu'aux États-Unis</a></td><td>Oui, sur ordinateur. Dans le navigateur, <a href=\"https://antigravity.google/docs/remote-agents\" rel=\"noopener noreferrer\" target=\"_blank\">GitHub est réservé aux comptes personnels</a></td></tr>\n</tbody></table>\n<p>Claude Team commence à deux personnes, soit 50,50 € TTC par mois ; ChatGPT Business accepte une personne seule. L'entretien, facultatif, s'ajoute dès {{prix.web.maintenance.essentielle}} € HT. Il comprend deux petites modifications par mois : si personne chez vous ne veut d'abonnement, vous m'écrivez, et je les fais.</p>\n<p>Createca travaille avec Claude ou Codex. Aucun de nos cas publiés n'emploie encore Mistral ni Gemini. Pour les départager, lisez le <a href=\"/ressources/comparatifs/claude-code-vs-codex-vs-vibe\">comparatif des agents de code</a>.</p>\n<h3 id=\"limite\">La limite : une demande claire, et quelqu'un qui relit</h3>\n<p>« Mets le site à jour » ne donne rien de bon. Une page, un fait, une date : voilà une bonne demande. Et relisez avant de dire oui, car un prix faux que vous acceptez part en ligne.</p>\n<p>Un nouveau type de page ou une fonction reste un travail de développeur, à {{prix.horaire}} € HT de l'heure.</p>"
     },
     {
-      "type": "deliverables-grid",
+      "type": "pricing-cards",
       "background": "paper-2",
-      "anchor": "emporter",
-      "kicker_fr": "Ce que vous gardez",
-      "kicker_en": "Ce que vous gardez",
-      "title_fr": "Si votre développeur disparaît, ces cinq pièces suffisent à continuer",
-      "title_en": "Si votre développeur disparaît, ces cinq pièces suffisent à continuer",
-      "lead_fr": "WordPress est un logiciel libre : un autre professionnel peut reprendre votre site. Encore faut-il lui donner de quoi. Je vous remets ces cinq pièces à la livraison.",
-      "lead_en": "WordPress est un logiciel libre : un autre professionnel peut reprendre votre site. Encore faut-il lui donner de quoi. Je vous remets ces cinq pièces à la livraison.",
-      "items": [
+      "kicker_fr": "Les prix",
+      "kicker_en": "Les prix",
+      "anchor": "prix",
+      "h2_fr": "Agent branché ou refonte de site WordPress : les prix",
+      "h2_en": "Agent branché ou refonte de site WordPress : les prix",
+      "lede_fr": "Une migration se paie comme un site neuf, contenus repris et anciennes adresses redirigées. Le <a href=\"/services/site-internet-artisan\">site d'un artisan</a>, par exemple, tient dans la formule à cinq pages. La moitié se paie à la commande, l'autre moitié à la livraison.",
+      "lede_en": "Une migration se paie comme un site neuf, contenus repris et anciennes adresses redirigées. Le <a href=\"/services/site-internet-artisan\">site d'un artisan</a>, par exemple, tient dans la formule à cinq pages. La moitié se paie à la commande, l'autre moitié à la livraison.",
+      "tiers": [
         {
-          "title_fr": "Le nom de domaine",
-          "title_en": "Le nom de domaine",
-          "body_fr": "Enregistré à votre nom, avec un mot de passe que vous connaissez. C'est la seule pièce que personne ne peut refaire.",
-          "body_en": "Enregistré à votre nom, avec un mot de passe que vous connaissez. C'est la seule pièce que personne ne peut refaire.",
-          "format_fr": "À votre nom",
-          "format_en": "À votre nom"
+          "name_fr": "Garder et lui parler",
+          "name_en": "Garder et lui parler",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
+          "features_fr": [
+            "Un agent branché sur votre WordPress actuel",
+            "Un compte aux droits réduits, des consignes écrites",
+            "Un essai sur une copie du site",
+            "La prise en main de votre équipe"
+          ],
+          "features_en": [
+            "Un agent branché sur votre WordPress actuel",
+            "Un compte aux droits réduits, des consignes écrites",
+            "Un essai sur une copie du site",
+            "La prise en main de votre équipe"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
         },
         {
-          "title_fr": "Un compte administrateur",
-          "title_en": "Un compte administrateur",
-          "body_fr": "Créé avec votre adresse. Vérifiez qu'il ouvre tous les réglages.",
-          "body_en": "Créé avec votre adresse. Vérifiez qu'il ouvre tous les réglages.",
-          "format_fr": "Accès",
-          "format_en": "Accès"
+          "name_fr": "Partir, cinq pages",
+          "name_en": "Partir, cinq pages",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
+          "features_fr": [
+            "Contenus repris, anciennes adresses redirigées",
+            "Une maquette à valider avant la construction",
+            "Un formulaire et la mesure d'audience",
+            "Deux tours de retouches, puis la prise en main"
+          ],
+          "features_en": [
+            "Contenus repris, anciennes adresses redirigées",
+            "Une maquette à valider avant la construction",
+            "Un formulaire et la mesure d'audience",
+            "Deux tours de retouches, puis la prise en main"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=wordpress&intent=site-vitrine",
+            "variant": "ghost"
+          }
         },
         {
-          "title_fr": "La liste des extensions",
-          "title_en": "La liste des extensions",
-          "body_fr": "Le rôle de chacune, sa licence, et ce qui casse si on la retire.",
-          "body_en": "Le rôle de chacune, sa licence, et ce qui casse si on la retire.",
-          "format_fr": "Inventaire",
-          "format_en": "Inventaire"
+          "name_fr": "Partir, boutique",
+          "name_en": "Partir, boutique",
+          "price": "{{prix.web.site.boutique}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
+          "features_fr": [
+            "WooCommerce déménagé vers Shopify, jusqu'à 200 produits",
+            "Paiement et livraison réglés",
+            "Un de vos outils relié",
+            "Trois tours de retouches, puis la prise en main"
+          ],
+          "features_en": [
+            "WooCommerce déménagé vers Shopify, jusqu'à 200 produits",
+            "Paiement et livraison réglés",
+            "Un de vos outils relié",
+            "Trois tours de retouches, puis la prise en main"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=wordpress&intent=site-boutique",
+            "variant": "ghost"
+          }
         },
         {
-          "title_fr": "Une sauvegarde complète",
-          "title_en": "Une sauvegarde complète",
-          "body_fr": "Les fichiers et la base de données, avec la marche à suivre. Je la restaure une fois pour l'éprouver.",
-          "body_en": "Les fichiers et la base de données, avec la marche à suivre. Je la restaure une fois pour l'éprouver.",
-          "format_fr": "Copie",
-          "format_en": "Copie"
-        },
-        {
-          "title_fr": "Le plan des formulaires",
-          "title_en": "Le plan des formulaires",
-          "body_fr": "Où part chaque message, et dans quel outil il arrive.",
-          "body_en": "Où part chaque message, et dans quel outil il arrive.",
-          "format_fr": "Schéma",
-          "format_en": "Schéma"
-        }
-      ]
-    },
-    {
-      "type": "case-card-grid",
-      "background": "ink",
-      "fig_num": "Fig. 05",
-      "fig_title_fr": "Cas clients",
-      "fig_title_en": "Work",
-      "spec_fr": "Chaque fiche dit ce qui est mesuré, et ce qui ne l'est pas",
-      "spec_en": "Work · data taken from the published pages",
-      "h2_fr": "Un média local, un groupe industriel : trois autres sites WordPress",
-      "h2_en": "Two published WordPress projects",
-      "case_label_fr": "CAS",
-      "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
-      "impact_label_fr": "Résultat",
-      "impact_label_en": "What the page says",
-      "cases": [
-        {
-          "ref": "cases/les-carnets-de-montpellier"
-        },
-        {
-          "ref": "cases/sprinkable-airess"
+          "name_fr": "Partir, site complet",
+          "name_en": "Partir, site complet",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
+          "features_fr": [
+            "Une vingtaine de pages, en deux langues",
+            "Votre stratégie, cinq illustrations et un écran animé",
+            "Relié à votre CRM, le fichier de vos clients",
+            "Le référencement : l'étude et dix pages"
+          ],
+          "features_en": [
+            "Une vingtaine de pages, en deux langues",
+            "Votre stratégie, cinq illustrations et un écran animé",
+            "Relié à votre CRM, le fichier de vos clients",
+            "Le référencement : l'étude et dix pages"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=wordpress&intent=site-complet",
+            "variant": "ghost"
+          }
         }
       ],
-      "all_label_fr": "Voir toutes les réalisations →",
-      "all_label_en": "See all work →",
-      "all_href": "/cas-clients",
-      "kicker_fr": "Cas clients"
+      "footnote_fr": "L'entretien est facultatif des deux côtés, dès {{prix.web.maintenance.essentielle}} € HT par mois ; après une migration, il comprend {{prix.hebergement}} € d'hébergement. À votre charge : le nom de domaine, l'abonnement à l'assistant, les textes neufs et les images ; ou nous les créons, pour {{prix.web.extra.contenu}} € HT de plus par page. Un site de douze pages, c'est la formule à cinq pages et sept pages de plus, à {{prix.web.extra.page}} € HT chacune. Un blog fourni ? Comptez vos articles avant l'appel : le prix de leur reprise est écrit sur le bon de commande.",
+      "footnote_en": "L'entretien est facultatif des deux côtés, dès {{prix.web.maintenance.essentielle}} € HT par mois ; après une migration, il comprend {{prix.hebergement}} € d'hébergement. À votre charge : le nom de domaine, les textes neufs, les images et l'abonnement à l'assistant. Un site de douze pages, c'est la formule à cinq pages et sept pages de plus, à {{prix.web.extra.page}} € HT chacune. Un blog fourni ? Comptez vos articles avant l'appel : le prix de leur reprise est écrit sur le bon de commande."
     },
     {
-      "type": "decision-list",
+      "type": "editorial-prose",
       "background": "paper",
-      "kicker_fr": "Avant de choisir",
-      "kicker_en": "Avant de choisir",
-      "heading_fr": "Quatre cas où je déconseille WordPress",
-      "heading_en": "Quatre cas où je déconseille WordPress",
-      "items": [
-        {
-          "label_fr": "Quatre pages qui changent deux fois par an : un site plus léger demande moins d'entretien.",
-          "label_en": "Quatre pages qui changent deux fois par an : un site plus léger demande moins d'entretien."
-        },
-        {
-          "label_fr": "Personne pour les mises à jour, et pas de maintenance : un WordPress laissé seul garde ses failles ouvertes.",
-          "label_en": "Personne pour les mises à jour, et pas de maintenance : un WordPress laissé seul garde ses failles ouvertes."
-        },
-        {
-          "label_fr": "Une activité qui tient tout entière dans la vente en ligne : Shopify vous demandera moins d'entretien.",
-          "label_en": "Une activité qui tient tout entière dans la vente en ligne : Shopify vous demandera moins d'entretien."
-        },
-        {
-          "label_fr": "Un espace client, des règles propres à votre métier : quand une extension ne suffit plus, je passe au <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>.",
-          "label_en": "Un espace client, des règles propres à votre métier : quand une extension ne suffit plus, je passe au <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>."
-        }
-      ]
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"woocommerce\">Boutique WooCommerce : la garder, ou passer à Shopify</h2>\n<p>Gardez WooCommerce, la boutique de WordPress, si vous publiez autant que vous vendez : un vigneron qui raconte ses millésimes, une revue qui vend ses numéros. Si vendre est toute votre activité, une <a href=\"/services/shopify\">boutique Shopify</a> demande moins d'entretien. En échange, vous payez un abonnement et des frais sur les paiements.</p>\n<table><caption>De WooCommerce à Shopify, d'après <a href=\"https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide de Shopify</a> (décembre 2026).</caption><thead><tr><th>Vos données</th><th>Leur passage</th></tr></thead><tbody>\n<tr><td>Produits, variantes, prix, stocks</td><td>Par un fichier, puis une relecture fiche par fiche</td></tr>\n<tr><td>Fiches clients</td><td>Par un fichier</td></tr>\n<tr><td>Anciennes commandes, avis, articles du blog</td><td>Avec un outil de plus</td></tr>\n<tr><td>Bons de réduction</td><td>À recréer</td></tr>\n<tr><td>Mots de passe des clients</td><td>Jamais : le client se connecte avec un code reçu par e-mail</td></tr>\n</tbody></table>\n<p>Laissez l'ancienne boutique ouverte jusqu'à la fin de l'import : Shopify vient y chercher les photos. Et si vous tenez à vos anciennes commandes, dites-le à l'audit : leur reprise se chiffre avant la signature.</p>",
+      "html_en": "<h2 id=\"woocommerce\">Boutique WooCommerce : la garder, ou passer à Shopify</h2>\n<p>Gardez WooCommerce, la boutique de WordPress, si vous publiez autant que vous vendez : un vigneron qui raconte ses millésimes, une revue qui vend ses numéros. Si vendre est toute votre activité, une <a href=\"/services/shopify\">boutique Shopify</a> demande moins d'entretien. En échange, vous payez un abonnement et des frais sur les paiements.</p>\n<table><caption>De WooCommerce à Shopify, d'après <a href=\"https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide de Shopify</a> (décembre 2026).</caption><thead><tr><th>Vos données</th><th>Leur passage</th></tr></thead><tbody>\n<tr><td>Produits, variantes, prix, stocks</td><td>Par un fichier, puis une relecture fiche par fiche</td></tr>\n<tr><td>Fiches clients</td><td>Par un fichier</td></tr>\n<tr><td>Anciennes commandes, avis, articles du blog</td><td>Avec un outil de plus</td></tr>\n<tr><td>Bons de réduction</td><td>À recréer</td></tr>\n<tr><td>Mots de passe des clients</td><td>Jamais : le client se connecte avec un code reçu par e-mail</td></tr>\n</tbody></table>\n<p>Laissez l'ancienne boutique ouverte jusqu'à la fin de l'import : Shopify vient y chercher les photos. Et si vous tenez à vos anciennes commandes, dites-le à l'audit : leur reprise se chiffre avant la signature.</p>"
     },
     {
       "type": "faq-accordion",
       "background": "paper-2",
       "kicker_fr": "Questions fréquentes",
-      "kicker_en": "§ Frequently asked questions",
-      "h2_fr": "Vos questions avant de confier un WordPress",
-      "h2_en": "WordPress: your questions",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Vos questions avant de toucher à votre WordPress",
+      "h2_en": "Vos questions avant de toucher à votre WordPress",
       "items": [
         {
-          "q_fr": "WordPress est-il gratuit ?",
-          "q_en": "WordPress est-il gratuit ?",
-          "a_fr": "Le logiciel, oui : il est libre, chacun peut l'installer. Restent le nom de domaine, l'hébergement, parfois des extensions payantes, et le temps de celui qui monte le site puis le tient à jour. C'est ce temps qui fait le prix.",
-          "a_en": "Le logiciel, oui : il est libre, chacun peut l'installer. Restent le nom de domaine, l'hébergement, parfois des extensions payantes, et le temps de celui qui monte le site puis le tient à jour. C'est ce temps qui fait le prix."
+          "q_fr": "Un agent IA peut-il casser mon WordPress ?",
+          "q_en": "Un agent IA peut-il casser mon WordPress ?",
+          "a_fr": "Il peut publier une erreur, si on le laisse faire seul. D'où trois règles : un compte aux droits réduits, votre accord avant chaque écriture, une sauvegarde avant de commencer. Avec le connecteur de WordPress.com, une page supprimée attend trente jours dans la corbeille ; <a href=\"https://wordpress.com/support/mcp/\" rel=\"noopener noreferrer\" target=\"_blank\">une image, elle, est perdue</a>.",
+          "a_en": "Il peut publier une erreur, si on le laisse faire seul. D'où trois règles : un compte aux droits réduits, votre accord avant chaque écriture, une sauvegarde avant de commencer. Avec le connecteur de WordPress.com, une page supprimée attend trente jours dans la corbeille ; <a href=\"https://wordpress.com/support/mcp/\" rel=\"noopener noreferrer\" target=\"_blank\">une image, elle, est perdue</a>."
         },
         {
-          "q_fr": "Puis-je faire mon site WordPress sans développeur ?",
-          "q_en": "Puis-je faire mon site WordPress sans développeur ?",
-          "a_fr": "Oui, si un modèle tout prêt vous va. Choisissez un thème récent, gardez peu d'extensions, écrivez vos textes avant de toucher aux couleurs. Un développeur WordPress devient utile pour un dessin à vous, une fonction qui n'existe pas, ou un ancien site à reprendre sans perdre ses visites.",
-          "a_en": "Oui, si un modèle tout prêt vous va. Choisissez un thème récent, gardez peu d'extensions, écrivez vos textes avant de toucher aux couleurs. Un développeur WordPress devient utile pour un dessin à vous, une fonction qui n'existe pas, ou un ancien site à reprendre sans perdre ses visites."
+          "q_fr": "Pourquoi ne créez-vous plus de site WordPress neuf ?",
+          "q_en": "Pourquoi ne créez-vous plus de site WordPress neuf ?",
+          "a_fr": "Parce que nous misons sur une autre base : <a href=\"/services/sur-mesure-headless\">un site Astro que l'on modifie en parlant</a>. Il n'a ni extension à tenir, ni écran à apprendre. Pour une boutique, nous prenons Shopify. Votre WordPress actuel, lui, je continue à le réparer et à l'entretenir.",
+          "a_en": "Parce que nous misons sur une autre base : <a href=\"/services/sur-mesure-headless\">un site Astro que l'on modifie en parlant</a>. Il n'a ni extension à tenir, ni écran à apprendre. Pour une boutique, nous prenons Shopify. Votre WordPress actuel, lui, je continue à le réparer et à l'entretenir."
         },
         {
-          "q_fr": "Mon équipe pourra-t-elle modifier les pages seule ?",
-          "q_en": "Mon équipe pourra-t-elle modifier les pages seule ?",
-          "a_fr": "Oui. Dans l'éditeur de WordPress, un titre, une photo ou un paragraphe se déplacent à la souris. Je prépare des modèles de page pour que la mise en forme tienne, et je montre à votre équipe comment s'en servir. J'évite d'ajouter un second outil de mise en page : il alourdit le site.",
-          "a_en": "Oui. Dans l'éditeur de WordPress, un titre, une photo ou un paragraphe se déplacent à la souris. Je prépare des modèles de page pour que la mise en forme tienne, et je montre à votre équipe comment s'en servir. J'évite d'ajouter un second outil de mise en page : il alourdit le site."
+          "q_fr": "Vais-je perdre mes places sur Google en quittant WordPress ?",
+          "q_en": "Vais-je perdre mes places sur Google en quittant WordPress ?",
+          "a_fr": "Pas si chaque ancienne adresse mène à la nouvelle. <a href=\"https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google conseille</a> de garder ces redirections un an au moins. Vos places bougent quelques semaines, le temps qu'il relise le site. Je ne promets aucune position.",
+          "a_en": "Pas si chaque ancienne adresse mène à la nouvelle. <a href=\"https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google conseille</a> de garder ces redirections un an au moins. Vos places bougent quelques semaines, le temps qu'il relise le site. Je ne promets aucune position."
         },
         {
-          "q_fr": "Combien de temps faut-il pour créer un site WordPress ?",
-          "q_en": "Combien de temps faut-il pour créer un site WordPress ?",
-          "a_fr": "Le délai est écrit dans votre bon de commande. Deux repères : six semaines pour Les Carnets de Montpellier, un média local au thème dessiné pour lui ; huit semaines pour déménager la boutique Balzeo. Souvent, ce sont vos textes et vos photos qui décident du reste.",
-          "a_en": "Le délai est écrit dans votre bon de commande. Deux repères : six semaines pour Les Carnets de Montpellier, un média local au thème dessiné pour lui ; huit semaines pour déménager la boutique Balzeo. Souvent, ce sont vos textes et vos photos qui décident du reste."
+          "q_fr": "Combien de temps prend une migration ?",
+          "q_en": "Combien de temps prend une migration ?",
+          "a_fr": "Le délai est écrit dans votre bon de commande. Deux repères : six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour déménager la boutique Balzeo.",
+          "a_en": "Le délai est écrit dans votre bon de commande. Deux repères : six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour déménager la boutique Balzeo."
+        },
+        {
+          "q_fr": "Mon développeur WordPress ne répond plus : par quoi commencer ?",
+          "q_en": "Mon développeur WordPress ne répond plus : par quoi commencer ?",
+          "a_fr": "Par le nom de domaine : il doit être à votre nom, c'est la seule pièce que personne ne peut refaire. Ensuite, un compte administrateur, l'accès à l'hébergeur et une sauvegarde. WordPress est un logiciel libre : un autre professionnel peut reprendre le site. S'il manque un accès, nous le cherchons ensemble.",
+          "a_en": "Par le nom de domaine : il doit être à votre nom, c'est la seule pièce que personne ne peut refaire. Ensuite, un compte administrateur, l'accès à l'hébergeur et une sauvegarde. WordPress est un logiciel libre : un autre professionnel peut reprendre le site. S'il manque un accès, nous le cherchons ensemble."
         },
         {
           "q_fr": "Mon site WordPress a été piraté : que faire ?",
           "q_en": "Mon site WordPress a été piraté : que faire ?",
-          "a_fr": "N'effacez rien. Mettez le site hors ligne, gardez-en une copie, puis changez les mots de passe de WordPress, de l'hébergement et de la boîte mail. Avant de restaurer une sauvegarde saine, il faut trouver par où c'est entré. Si des données de clients ont fui et que cela présente un risque pour eux, prévenez la CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre\" rel=\"noopener noreferrer\" target=\"_blank\">sous 72 heures</a>.",
-          "a_en": "N'effacez rien. Mettez le site hors ligne, gardez-en une copie, puis changez les mots de passe de WordPress, de l'hébergement et de la boîte mail. Avant de restaurer une sauvegarde saine, il faut trouver par où c'est entré. Si des données de clients ont fui et que cela présente un risque pour eux, prévenez la CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre\" rel=\"noopener noreferrer\" target=\"_blank\">sous 72 heures</a>."
+          "a_fr": "N'effacez rien. Mettez le site hors ligne, gardez-en une copie, puis changez les mots de passe de WordPress, de l'hébergement et de la boîte mail. Avant de restaurer une sauvegarde saine, il faut trouver par où c'est entré. Si des données de clients ont fui et que cela présente un risque pour eux, prévenez la CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre\" rel=\"noopener noreferrer\" target=\"_blank\">sous 72 heures</a>.",
+          "a_en": "N'effacez rien. Mettez le site hors ligne, gardez-en une copie, puis changez les mots de passe de WordPress, de l'hébergement et de la boîte mail. Avant de restaurer une sauvegarde saine, il faut trouver par où c'est entré. Si des données de clients ont fui et que cela présente un risque pour eux, prévenez la CNIL, l'autorité des données personnelles, <a href=\"https://www.cnil.fr/fr/violations-de-donnees-personnelles-les-regles-suivre\" rel=\"noopener noreferrer\" target=\"_blank\">sous 72 heures</a>."
         },
         {
-          "q_fr": "Qui héberge le site, et à quel nom ?",
-          "q_en": "Qui héberge le site, et à quel nom ?",
-          "a_fr": "Le nom de domaine est au vôtre. Le site tourne par défaut sur mes comptes. Vous préférez des comptes à votre nom ? Je les gère au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et j'en reste responsable. Vous pouvez aussi reprendre le site et le confier à quelqu'un d'autre.",
-          "a_en": "Le nom de domaine est au vôtre. Le site tourne par défaut sur mes comptes. Vous préférez des comptes à votre nom ? Je les gère au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et j'en reste responsable. Vous pouvez aussi reprendre le site et le confier à quelqu'un d'autre."
-        },
-        {
-          "q_fr": "Travaillez-vous ailleurs qu'à Bordeaux ?",
-          "q_en": "Travaillez-vous ailleurs qu'à Bordeaux ?",
-          "a_fr": "Oui, à distance, partout en France. Sur place, la journée est comprise à Bordeaux ; ailleurs, elle se facture en plus, et son prix est écrit avant que vous signiez.",
-          "a_en": "Oui, à distance, partout en France. Sur place, la journée est comprise à Bordeaux ; ailleurs, elle se facture en plus, et son prix est écrit avant que vous signiez."
+          "q_fr": "Quelle extension SEO garder sur WordPress ?",
+          "q_en": "Quelle extension SEO garder sur WordPress ?",
+          "a_fr": "Une seule : deux extensions qui font le même travail se contredisent, <a href=\"https://wordpress.org/plugins/seo-by-rank-math/\" rel=\"noopener noreferrer\" target=\"_blank\">prévient Rank Math</a>. <a href=\"https://wordpress.org/plugins/wordpress-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Yoast SEO</a> guide ceux qui écrivent, avec ses feux de couleur. Rank Math gère aussi les redirections. <a href=\"https://wordpress.org/plugins/wp-seopress/\" rel=\"noopener noreferrer\" target=\"_blank\">SEOPress</a> n'affiche pas de publicité dans l'écran de gestion. Aucune ne fera monter le site à elle seule.",
+          "a_en": "Une seule : deux extensions qui font le même travail se contredisent, <a href=\"https://wordpress.org/plugins/seo-by-rank-math/\" rel=\"noopener noreferrer\" target=\"_blank\">prévient Rank Math</a>. <a href=\"https://wordpress.org/plugins/wordpress-seo/\" rel=\"noopener noreferrer\" target=\"_blank\">Yoast SEO</a> guide ceux qui écrivent, avec ses feux de couleur. Rank Math gère aussi les redirections. <a href=\"https://wordpress.org/plugins/wp-seopress/\" rel=\"noopener noreferrer\" target=\"_blank\">SEOPress</a> n'affiche pas de publicité dans l'écran de gestion. Aucune ne fera monter le site à elle seule."
         }
       ]
     },
@@ -520,15 +487,15 @@
       "actionsAlign": "center",
       "rounded": true,
       "kicker_fr": "Audit gratuit",
-      "kicker_en": "§ Free AI audit",
-      "h2_fr": "Votre WordPress est-il à réparer, à entretenir ou à refaire ?",
-      "h2_en": "Is your WordPress to maintain, connect or rebuild?",
-      "subtitle_fr": "En 45 minutes de visio, j'ouvre votre site avec vous : ses mises à jour, sa vitesse sur un téléphone, ses formulaires. Vous recevez mon avis par écrit sous trois jours ouvrés, même s'il tient en une ligne : n'y touchez pas.",
-      "subtitle_en": "In 45 minutes, we look at your real site, its mobile speed and its forms, and tell you what to keep, what to clean up and whether a rebuild is justified.",
+      "kicker_en": "Audit gratuit",
+      "h2_fr": "Votre WordPress est-il à garder, à réparer ou à quitter ?",
+      "h2_en": "Votre WordPress est-il à garder, à réparer ou à quitter ?",
+      "subtitle_fr": "En 45 minutes de visio, j'ouvre votre site avec vous : ses mises à jour, sa vitesse sur un téléphone, ses formulaires. Vous recevez mon avis par écrit sous trois jours ouvrés, même s'il tient en une ligne : n'y touchez pas.",
+      "subtitle_en": "En 45 minutes de visio, j'ouvre votre site avec vous : ses mises à jour, sa vitesse sur un téléphone, ses formulaires. Vous recevez mon avis par écrit sous trois jours ouvrés, même s'il tient en une ligne : n'y touchez pas.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",
-          "label_en": "Book the free audit →",
+          "label_en": "Réserver l'audit gratuit →",
           "href": "/contact?offer=audit-ia-pme&intent=audit",
           "variant": "primary"
         }
@@ -537,34 +504,86 @@
   ],
   "sources": [
     {
-      "name": "WordPress, plan de site intégré depuis la version 5.5 (22 juillet 2020)",
-      "url": "https://make.wordpress.org/core/2020/07/22/new-xml-sitemaps-functionality-in-wordpress-5-5/",
+      "name": "WordPress.com, aide : relier un agent IA à son site (revu le 23 décembre 2026), lue le 25 décembre 2026",
+      "url": "https://wordpress.com/support/mcp/",
       "type": "enterprise",
-      "publishedAt": "2020-07-22"
+      "publishedAt": "2026-12-23"
     },
     {
-      "name": "WordPress, documentation de l'écran Réglages, Lecture",
-      "url": "https://wordpress.org/documentation/article/settings-reading-screen/",
+      "name": "WordPress.org, fiche de l'extension MCP Adapter (version 0.7.4 du 16 décembre 2026), lue le 25 décembre 2026",
+      "url": "https://wordpress.org/plugins/mcp-adapter/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "name": "WordPress.org, aide : l'écran Outils, Exporter, lue le 25 décembre 2026",
+      "url": "https://wordpress.org/documentation/article/tools-export-screen/",
       "type": "enterprise"
     },
     {
-      "name": "WordPress.org, fiche de Yoast SEO : nombre de sites actifs",
+      "name": "Google Search Central, migrations de sites avec changement d'adresses (mis à jour le 8 décembre 2026), lu le 25 décembre 2026",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr",
+      "type": "enterprise",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "name": "Shopify, aide : quitter WooCommerce pour Shopify, lue le 25 décembre 2026",
+      "url": "https://help.shopify.com/en/manual/migrating-to-shopify/migrating-from-woocommerce",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, tarifs de Claude Team, lus le 25 décembre 2026",
+      "url": "https://claude.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code dans le navigateur et sur téléphone, lu le 25 décembre 2026",
+      "url": "https://code.claude.com/docs/en/claude-code-on-the-web",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, tarifs de ChatGPT Business, lus le 25 décembre 2026",
+      "url": "https://openai.com/fr-FR/business/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, Codex dans le cloud, lu le 25 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/cloud",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, tarifs de Vibe, lus le 25 décembre 2026",
+      "url": "https://mistral.ai/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, connecteurs MCP de Vibe et Vibe Code, lus le 25 décembre 2026",
+      "url": "https://docs.mistral.ai/vibe/work/web/connectors/mcp-connectors",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, tarifs d'Antigravity et de Gemini Team, lus le 25 décembre 2026",
+      "url": "https://antigravity.google/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, applications personnalisées de Gemini : pays et comptes acceptés, lu le 25 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/17209137?hl=en",
+      "type": "enterprise"
+    },
+    {
+      "name": "WordPress.org, fiche de Yoast SEO, lue le 25 décembre 2026",
       "url": "https://wordpress.org/plugins/wordpress-seo/",
       "type": "enterprise"
     },
     {
-      "name": "WordPress.org, fiche de Rank Math : nombre de sites actifs, conseil de ne garder qu'une extension SEO",
+      "name": "WordPress.org, fiche de Rank Math : ne garder qu'une extension SEO, lue le 25 décembre 2026",
       "url": "https://wordpress.org/plugins/seo-by-rank-math/",
       "type": "enterprise"
     },
     {
-      "name": "WordPress.org, fiche de SEOPress : nombre de sites actifs",
+      "name": "WordPress.org, fiche de SEOPress, lue le 25 décembre 2026",
       "url": "https://wordpress.org/plugins/wp-seopress/",
-      "type": "enterprise"
-    },
-    {
-      "name": "Google Search Central, guide pour les réponses de l'IA dans la recherche",
-      "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=fr",
       "type": "enterprise"
     },
     {

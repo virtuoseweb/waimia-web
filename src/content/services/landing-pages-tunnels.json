@@ -3,7 +3,7 @@
   "title_fr": "Création de landing page pour votre site · Waimia",
   "title_en": "Website landing pages and conversion funnels · Waimia",
   "seoTitle_fr": "Création de landing page pour PME : {{prix.web.extra.page}} € HT la page",
-  "description_fr": "Landing page pour PME : une offre, un formulaire court. {{prix.web.extra.page}} € HT sur un site fait ou suivi par nous ; {{prix.web.extra.outil}} € de plus pour trier les demandes dans votre CRM.",
+  "description_fr": "Landing page pour PME : une offre, un formulaire court. {{prix.web.extra.page}} € HT avec vos textes, {{prix.web.extra.contenu}} € de plus si nous l'écrivons et l'illustrons, sur un site suivi par nous.",
   "description_en": "Landing pages for SMBs: one page per offer and a form that sorts requests. €{{prix.web.extra.page.en}} excl. VAT per page, fixed price; €{{prix.web.extra.outil.en}} more to connect it to your CRM.",
   "slug": "landing-pages-tunnels",
   "publishedAt": "2026-06-22T00:00:00.000Z",
@@ -50,8 +50,12 @@
       "a": "Une par promesse, plutôt. Dix annonces qui promettent la même chose à la même personne peuvent partager une page. Dès que l'offre, la ville ou le public change, une autre page est justifiée."
     },
     {
+      "q": "Qui écrit la page, vous ou nous ?",
+      "a": "Au choix. Avec vos textes et vos images, elle coûte {{prix.web.extra.page}} € HT. Pour {{prix.web.extra.contenu}} € de plus, nous l'écrivons, l'illustrons et l'animons, et vous relisez avant la mise en ligne. Un dessin ({{prix.web.extra.illustration}} €) ou un écran animé ({{prix.web.extra.motion}} €) créé de zéro pour vous reste une option à part."
+    },
+    {
       "q": "Faut-il une agence CRO pour améliorer ma page ?",
-      "a": "Le CRO, l'amélioration du taux de conversion, consiste à faire agir une plus grande part des visiteurs que vous avez déjà. Il demande du passage : avec peu de visites, comparer deux versions ne prouve rien. Nous corrigeons alors les défauts connus, un par un. Les essais de versions sont compris quand nous gérons vos annonces."
+      "a": "Le CRO, l'amélioration du taux de conversion, consiste à faire agir une plus grande part des visiteurs que vous avez déjà. Il demande du passage : avec peu de visites, comparer deux versions ne prouve rien. Nous corrigeons alors les défauts connus, un par un. Les essais de versions sont compris dans nos formules de publicité, à partir d'Essentiel."
     },
     {
       "q": "Combien de temps avant de savoir si la page marche ?",
@@ -149,7 +153,7 @@
       "anchor": "definition",
       "question_fr": "Une landing page, c'est quoi ?",
       "question_en": "Une landing page, c'est quoi ?",
-      "answer_fr": "Une landing page, ou page de destination, est faite pour une seule offre : le visiteur y arrive depuis une publicité ou un e-mail, et n'a qu'une chose à faire. Sur un site fait ou suivi par Waimia, elle coûte {{prix.web.extra.page}} € HT, à prix fixe, et {{prix.web.extra.outil}} € de plus pour la relier à votre CRM, le fichier de vos clients, et trier les demandes.",
+      "answer_fr": "Une landing page, ou page de destination, est faite pour une seule offre : le visiteur y arrive depuis une publicité ou un e-mail, et n'a qu'une chose à faire. Sur un site fait ou suivi par Waimia, elle coûte {{prix.web.extra.page}} € HT avec vos textes et vos images, {{prix.web.extra.contenu}} € de plus si nous l'écrivons, l'illustrons et l'animons.",
       "answer_en": "Une landing page, ou page de destination, est faite pour une seule offre : le visiteur y arrive depuis une publicité ou un e-mail, et n'a qu'une chose à faire. Waimia l'ajoute à votre site pour {{prix.web.extra.page}} € HT, à prix fixe. La relier à votre CRM, le fichier de vos clients, coûte {{prix.web.extra.outil}} € HT de plus."
     },
     {
@@ -160,9 +164,15 @@
       "metrics": [
         {
           "value": "{{prix.web.extra.page}} € HT",
-          "label_fr": "Une landing page, sur un site fait ou suivi par nous",
+          "label_fr": "Une landing page avec vos textes et vos images, sur un site fait ou suivi par nous",
           "label_en": "HT la page, ajoutée au site que vous avez déjà",
           "emphasis": true
+        },
+        {
+          "value": "{{prix.web.extra.contenu}} € HT de plus",
+          "label_fr": "La même, écrite, illustrée et animée par nous",
+          "label_en": "La même, écrite, illustrée et animée par nous",
+          "emphasis": false
         },
         {
           "value": "{{prix.web.extra.outil}} € HT de plus",
@@ -174,12 +184,6 @@
           "value": "{{prix.web.ads.essentiel}} € HT par mois",
           "label_fr": "Vos annonces gérées par nous, pages comprises",
           "label_en": "HT par mois si nous gérons aussi vos annonces, pages comprises",
-          "emphasis": false
-        },
-        {
-          "value": "3 à 5",
-          "label_fr": "Questions dans le formulaire, celles qui changent votre réponse",
-          "label_en": "questions dans le formulaire, celles qui changent votre réponse",
           "emphasis": false
         }
       ]
@@ -193,7 +197,7 @@
       "kicker_en": "§ Two ways to do it",
       "h2_fr": "Combien coûte une landing page ? Tout dépend de qui gère vos annonces",
       "h2_en": "Price of a landing page and funnel",
-      "lede_fr": "Vous gérez vos campagnes, ou un prestataire s'en charge : vous n'achetez que la page. Vous nous les confiez : les pages sont comprises. Dans les deux cas, elles restent à vous.",
+      "lede_fr": "Vous gérez vos campagnes, ou un prestataire s'en charge : vous n'achetez que la page. Vous nous les confiez : les pages sont comprises à partir de la formule Essentiel. Dans les deux cas, elles restent à vous.",
       "lede_en": "There is no \"landing page only\" price. Without a campaign, one more page on your existing site is a fixed-price option. With your campaigns, landing pages and A/B tests are included in online business management. No quote: the free 45-minute audit by video call is enough to choose. The pages and the data stay yours.",
       "tiers": [
         {
@@ -203,7 +207,8 @@
           "period_fr": "HT, sur un site fait ou suivi par nous",
           "period_en": "per page · excl. VAT",
           "features_fr": [
-            "Ajoutée à votre site, à vos couleurs, avec vos textes et vos photos",
+            "Ajoutée à votre site, à vos couleurs, avec vos textes et vos images",
+            "Écrite, illustrée et animée par nous : {{prix.web.extra.contenu}} € de plus",
             "Le formulaire et la mesure des demandes compris",
             "Votre CRM relié, et vos demandes triées : {{prix.web.extra.outil}} € de plus",
             "Ni gestion d'annonces, ni essais de versions"
@@ -229,13 +234,13 @@
           "period_fr": "HT par mois",
           "period_en": "/ month · excl. VAT",
           "features_fr": [
-            "Deux canaux parmi Google, Meta, TikTok et Pinterest",
+            "Deux canaux au choix : Google, Meta, TikTok, Pinterest ou ChatGPT",
             "Les landing pages et leurs essais compris",
             "Visuels, relances par e-mail et SMS",
             "Un point chaque semaine"
           ],
           "features_en": [
-            "Deux canaux parmi Google, Meta, TikTok et Pinterest",
+            "Deux canaux au choix : Google, Meta, TikTok, Pinterest ou ChatGPT",
             "Les landing pages et leurs essais compris",
             "Visuels, relances par e-mail et SMS",
             "Un point chaque semaine"
@@ -273,7 +278,7 @@
           "featured": false
         }
       ],
-      "footnote_fr": "45 minutes en visio, gratuites : vous saurez, par écrit, laquelle des trois prendre. Prix hors taxes. Au-delà de deux canaux, la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a> passe à {{prix.web.ads.croissance}} € par mois ; le budget des annonces se paie en plus, à Google ou à Meta. Votre site est tenu par quelqu'un d'autre ? Nous le regardons, puis nous chiffrons la page. Une page seule, sans site autour, se commande au prix d'un <a href=\"/services/site-web-ia\">site vitrine</a>.",
+      "footnote_fr": "45 minutes en visio, gratuites : vous saurez, par écrit, laquelle des trois prendre. Prix hors taxes. La <a href=\"/services/publicite-en-ligne\">publicité en ligne</a> commence à {{prix.web.ads.leger}} € par mois pour un petit budget, page à part, et passe à {{prix.web.ads.croissance}} € pour quatre canaux ; les annonces se paient en plus. Si votre site est tenu par quelqu'un d'autre, nous le regardons avant de chiffrer la page. Une page seule, sans site autour, se commande au prix d'un <a href=\"/services/site-web-ia\">site vitrine</a>.",
       "footnote_en": "Fixed prices, excl. VAT. The Growth plan (€{{prix.web.ads.croissance.en}} excl. VAT per month) opens all four channels; ad spend is paid to the platforms, on top. To add organic search, the Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month, 2 A/B tests a month) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month, 4 A/B tests) also include landing pages, with a 3-month commitment, then cancellable. A one-page site falls under the showcase website, at €{{prix.web.site.vitrine.en}} excl. VAT. Automatic scoring and routing of requests belong to the automated CRM.",
       "anchor": "prix"
     },
@@ -486,10 +491,16 @@
           "a_en": "Une par promesse, plutôt. Dix annonces qui promettent la même chose à la même personne peuvent partager une page. Dès que l'offre, la ville ou le public change, une autre page est justifiée."
         },
         {
+          "q_fr": "Qui écrit la page, vous ou nous ?",
+          "q_en": "Qui écrit la page, vous ou nous ?",
+          "a_fr": "Au choix. Avec vos textes et vos images, elle coûte {{prix.web.extra.page}} € HT. Pour {{prix.web.extra.contenu}} € de plus, nous l'écrivons, l'illustrons et l'animons, et vous relisez avant la mise en ligne. Un dessin ({{prix.web.extra.illustration}} €) ou un écran animé ({{prix.web.extra.motion}} €) créé de zéro pour vous reste une option à part.",
+          "a_en": "Au choix. Avec vos textes et vos images, elle coûte {{prix.web.extra.page}} € HT. Pour {{prix.web.extra.contenu}} € de plus, nous l'écrivons, l'illustrons et l'animons, et vous relisez avant la mise en ligne. Un dessin ({{prix.web.extra.illustration}} €) ou un écran animé ({{prix.web.extra.motion}} €) créé de zéro pour vous reste une option à part."
+        },
+        {
           "q_fr": "Faut-il une agence CRO pour améliorer ma page ?",
           "q_en": "Faut-il une agence CRO pour améliorer ma page ?",
-          "a_fr": "Le CRO, l'amélioration du taux de conversion, consiste à faire agir une plus grande part des visiteurs que vous avez déjà. Il demande du passage : avec peu de visites, comparer deux versions ne prouve rien. Nous corrigeons alors les défauts connus, un par un. Les essais de versions sont compris quand nous gérons vos annonces.",
-          "a_en": "Le CRO, l'amélioration du taux de conversion, consiste à faire agir une plus grande part des visiteurs que vous avez déjà. Il demande du passage : avec peu de visites, comparer deux versions ne prouve rien. Nous corrigeons alors les défauts connus, un par un. Les essais de versions sont compris quand nous gérons vos annonces."
+          "a_fr": "Le CRO, l'amélioration du taux de conversion, consiste à faire agir une plus grande part des visiteurs que vous avez déjà. Il demande du passage : avec peu de visites, comparer deux versions ne prouve rien. Nous corrigeons alors les défauts connus, un par un. Les essais de versions sont compris dans nos formules de publicité, à partir d'Essentiel.",
+          "a_en": "Le CRO, l'amélioration du taux de conversion, consiste à faire agir une plus grande part des visiteurs que vous avez déjà. Il demande du passage : avec peu de visites, comparer deux versions ne prouve rien. Nous corrigeons alors les défauts connus, un par un. Les essais de versions sont compris dans nos formules de publicité, à partir d'Essentiel."
         },
         {
           "q_fr": "Combien de temps avant de savoir si la page marche ?",
