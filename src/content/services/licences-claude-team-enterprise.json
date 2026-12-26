@@ -8,7 +8,7 @@
   "description_en": "Claude Team and Enterprise licences: you buy from Anthropic, we configure the organisation, roles and limits. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "licences-claude-team-enterprise",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "category": "claude",
   "tags": [
     "licences-claude",
@@ -20,13 +20,23 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, page tarifs de Claude en France, lue le 25 décembre 2026",
+      "name": "Anthropic, page tarifs de Claude en France et tableau comparatif Team et Enterprise, lus le 26 décembre 2026",
       "url": "https://claude.com/fr/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre d'aide : What is the Team plan?, lu le 25 décembre 2026",
+      "name": "Anthropic, centre d'aide : What is the Team plan?, lu le 26 décembre 2026",
       "url": "https://support.claude.com/en/articles/9266767",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide : Qu'est-ce que le plan Enterprise ?, lu le 26 décembre 2026",
+      "url": "https://support.claude.com/fr/articles/9797531-qu-est-ce-que-le-plan-enterprise",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide : Provision and manage skills for your organization, lu le 26 décembre 2026",
+      "url": "https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization",
       "type": "enterprise"
     }
   ],
@@ -50,6 +60,10 @@
       "a": "Anthropic affiche 20 $ par siège et par mois, plus l'usage facturé au tarif de l'API, hors taxe. Enterprise est facturé à l'année, avec 20 sièges au minimum. Le coût dépend donc des modèles et des tâches de votre équipe : nous le calculons sur vos volumes avant toute signature. Anthropic ne publie pas ses remises sur volume."
     },
     {
+      "q": "Peut-on payer Claude Enterprise en euros ?",
+      "a": "Non. Selon l'aide d'Anthropic, Enterprise est facturé en dollars américains, en libre-service comme avec l'équipe commerciale. En libre-service, dès 20 sièges, on paie par carte ou prélèvement ACH, avec des crédits d'usage achetés d'avance ; la facture à paiement différé passe par l'équipe commerciale, dès 50 sièges. Une organisation Team facturée en euros qui passe à Enterprise bascule donc en dollars, par l'équipe commerciale."
+    },
+    {
       "q": "Que réglez-vous dans l'organisation Claude Team ?",
       "a": "La connexion de chacun, les rôles, le mélange de sièges Standard et Premium, le plafond de dépense au-delà du forfait et la liste des outils que l'équipe a le droit de brancher. La page de règles d'usage s'écrit en même temps. La personne que nous formons garde la main ensuite."
     },
@@ -70,6 +84,10 @@
     {
       "q": "How much does Claude Enterprise cost, and with what minimum?",
       "a": "Anthropic lists $20 per seat per month, plus usage billed at API rates, excluding tax. Enterprise is billed annually, with a 20-seat minimum. The cost therefore depends on your team's models and tasks: we calculate it on your volumes before any signature. Anthropic does not publish its volume discounts."
+    },
+    {
+      "q": "Can Claude Enterprise be paid in euros?",
+      "a": "No. According to Anthropic's help centre, Enterprise is billed in US dollars, both self-serve and through sales. Self-serve, from 20 seats, you pay by card or ACH, with usage credits bought in advance; invoicing with deferred payment goes through sales, from 50 seats. A Team organisation billed in euros that moves to Enterprise therefore switches to dollars, through sales."
     },
     {
       "q": "What exactly do you configure in the organisation?",
@@ -270,13 +288,18 @@
         ],
         [
           "Connexion",
-          "Authentification unique, capture de domaine, création de comptes à la volée",
-          "Tout ce qu'inclut Team, plus SCIM"
+          "Authentification unique, vérification de domaine, création de comptes à la volée",
+          "Tout ce qu'inclut Team, plus la capture de domaine et SCIM"
         ],
         [
           "Rôles et dépenses",
-          "Rôles d'administration, plafonds de dépense de l'organisation",
-          "Limites de dépense par utilisateur et par organisation, rôles à droits fins"
+          "Plafonds de dépense de l'organisation",
+          "Limites de dépense par utilisateur et par organisation, accès par rôles à droits fins"
+        ],
+        [
+          "Skills pour toute l'équipe",
+          "Déposés une fois par le propriétaire, reçus par tous les membres",
+          "Idem, et distribués par groupe à l'aide d'un plugin"
         ],
         [
           "Traçabilité",
@@ -287,6 +310,16 @@
           "Données",
           "Pas d'entraînement sur vos contenus par défaut",
           "Rétention personnalisée, contrôle d'accès réseau, liste d'adresses IP autorisées"
+        ],
+        [
+          "Crédits API",
+          "Jusqu'à 500 $ par mois, mutualisés",
+          "Aucun"
+        ],
+        [
+          "Paiement",
+          "Par carte, au mois ou à l'année",
+          "À l'année, en dollars uniquement : carte ou ACH en libre-service (20 sièges au moins), facture à paiement différé avec l'équipe commerciale (50 sièges au moins)"
         ]
       ],
       "rows_en": [
@@ -302,13 +335,18 @@
         ],
         [
           "Sign-in",
-          "Single sign-on, domain capture, just-in-time account creation",
-          "Everything in Team, plus SCIM"
+          "Single sign-on, domain verification, just-in-time account creation",
+          "Everything in Team, plus domain capture and SCIM"
         ],
         [
           "Roles and spend",
-          "Administration roles, organisation spending caps",
-          "Spend limits per user and per organisation, fine-grained role permissions"
+          "Organisation spending caps",
+          "Spend limits per user and per organisation, fine-grained role-based access"
+        ],
+        [
+          "Skills for the whole team",
+          "Uploaded once by the owner, received by every member",
+          "Same, plus distribution by group through a plugin"
         ],
         [
           "Traceability",
@@ -319,6 +357,16 @@
           "Data",
           "No training on your content by default",
           "Custom retention, network-level access control, IP allowlisting"
+        ],
+        [
+          "API credits",
+          "Up to $500 per month, pooled",
+          "None"
+        ],
+        [
+          "Payment",
+          "By card, monthly or annually",
+          "Annually, in US dollars only: card or ACH self-serve (20 seats minimum), invoicing with deferred payment through sales (50 seats minimum)"
         ]
       ]
     },
@@ -328,6 +376,13 @@
       "maxWidth": "prose",
       "html_fr": "<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez.</p>\n<p>Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>",
       "html_en": "<h2>Team ou Enterprise : la règle que j'applique</h2>\n<p>Je pars de Team. Enterprise se justifie par une exigence précise : SCIM, journaux d'audit, rétention personnalisée, filtrage par adresse IP, ou plus de 150 sièges. Son prix additionne un siège et l'usage au tarif de l'API : je le calcule sur vos volumes avant que vous signiez.</p>\n<p>Les montants en euros et la comparaison avec Pro et Max sont dans le <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des prix de Claude</a> ; <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> aide à trancher pour une petite équipe, et le <a href=\"/ressources/guides/claude-pme\">guide de déploiement de Claude en PME</a> donne la trame des 90 premiers jours.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Trois skills pour toute l'équipe : à quoi ça ressemble</h2>\n<p>Un skill est un fichier d'instructions que Claude suit chaque fois qu'une tâche revient. Chez <a href=\"/cas-clients/createca\">Createca</a>, centre d'art-thérapie et organisme de formation à Bordeaux, l'équipe met son site à jour avec cinq skills : publier une actualité, modifier une page, supprimer un contenu, ajouter des photos, mettre en ligne. Leurs consignes interdisent à Claude d'inventer un fait, un chiffre, un nom, un horaire ou une citation. S'il manque une information, il pose la question ; avant de supprimer et avant de publier, il demande une confirmation.</p>\n<p>Ces skills tournent dans Claude Code et Codex, branchés sur les fichiers du site. Dans Claude Team, les trois skills de l'installation suivent le même patron, appliqué à vos tâches à vous (un compte rendu, un devis, une réponse à un client) : la tâche qui revient, ce que Claude doit demander avant d'agir, ce qu'il ne fait jamais seul. Un skill qui ne dit pas ce dernier point finit par envoyer un devis faux avec aplomb.</p>\n<h3>Les donner à toute l'équipe en une fois</h3>\n<p>Sur Team comme sur Enterprise, le propriétaire de l'organisation dépose un skill une seule fois, dans les réglages de l'organisation (Organization settings, puis Plugins &amp; skills). Il apparaît alors dans la liste de chaque membre, activé par défaut : chacun peut le couper pour lui-même, aucun membre ne peut le supprimer (le propriétaire le retire de la bibliothèque), selon <a href=\"https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization\">l'aide d'Anthropic sur les skills d'organisation</a>. Deux réglages se décident au même moment :</p>\n<ul>\n<li><strong>L'exécution de code</strong> reste active : sans elle, aucun skill ne fonctionne.</li>\n<li><strong>La publication par les membres</strong> est ouverte par défaut sur Team : n'importe qui peut verser un skill dans la bibliothèque de l'organisation. Je la passe en « revue requise », pour qu'un responsable relise chaque skill avant qu'il arrive chez tout le monde.</li>\n</ul>\n<p>Enterprise ajoute la distribution par groupe : les skills du service commercial rangés dans un plugin, que le reste de l'entreprise ne voit pas. Sur Team, un skill déposé va à tous : donnez-lui un nom qui dit à quoi il sert, c'est ce que Claude et vos collègues lisent en premier.</p>",
+      "html_en": "<h2>Three skills for the whole team: what they look like</h2>\n<p>A skill is an instruction file Claude follows every time a task comes back. At <a href=\"/cas-clients/createca\">Createca</a>, an art therapy centre and training organisation in Bordeaux, the team updates its website with five skills: publish a news item, edit a page, delete content, add photos, go live. Their instructions forbid Claude from inventing a fact, a figure, a name, a time or a quote. If information is missing, it asks; before deleting and before publishing, it asks for confirmation.</p>\n<p>Those skills run in Claude Code and Codex, connected to the site's files. In Claude Team, the three skills in the installation follow the same pattern, applied to your own tasks (a meeting summary, a quote, a reply to a customer): the recurring task, what Claude must ask before acting, what it never does alone. A skill that leaves out that last point ends up sending a wrong quote with confidence.</p>\n<h3>Giving them to the whole team at once</h3>\n<p>On Team as on Enterprise, the organisation owner uploads a skill once, in Organization settings, then Plugins &amp; skills. It then appears in every member's list, enabled by default: anyone can turn it off for themselves, no member can delete it (the owner removes it from the library), according to <a href=\"https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization\">Anthropic's help article on organisation skills</a>. Two settings are decided at the same time:</p>\n<ul>\n<li><strong>Code execution</strong> stays on: without it, no skill works.</li>\n<li><strong>Publishing by members</strong> is open by default on Team: anyone can add a skill to the organisation library. I switch it to \"requires review\", so that someone reads each skill before it reaches everyone.</li>\n</ul>\n<p>Enterprise adds distribution by group: the sales team's skills bundled in a plugin the rest of the company does not see. On Team, an uploaded skill goes to everyone: give it a name that says what it is for, since that is what Claude and your colleagues read first.</p>"
     },
     {
       "type": "process-steps",
@@ -471,15 +526,15 @@
           "period_en": "HT · prix fixe, jusqu'à dix personnes",
           "features_fr": [
             "Dix heures : sièges, sécurité, règles d'usage, trois skills",
-            "Deux heures de prise en main comprises",
+            "Dont deux heures de prise en main avec l'équipe",
             "La moitié à la commande, l'autre moitié à la livraison",
             "En plus, payé à Anthropic : 21,60 € par siège et par mois à l'année, TVA comprise"
           ],
           "features_en": [
-            "Dix heures : sièges, sécurité, règles d'usage, trois skills",
-            "Deux heures de prise en main comprises",
-            "La moitié à la commande, l'autre moitié à la livraison",
-            "En plus, payé à Anthropic : 21,60 € par siège et par mois à l'année, TVA comprise"
+            "Ten hours: seats, security, usage rules, three skills",
+            "Including two hours of hands-on onboarding with the team",
+            "Half on order, half on delivery",
+            "On top, paid to Anthropic: $20 per Standard seat per month on annual billing, excluding tax"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -549,6 +604,12 @@
           "a_fr": "Anthropic affiche 20 $ par siège et par mois, plus l'usage facturé au tarif de l'API, hors taxe. Enterprise est facturé à l'année, avec 20 sièges au minimum. Le coût dépend donc des modèles et des tâches de votre équipe : nous le calculons sur vos volumes avant toute signature. Anthropic ne publie pas ses remises sur volume.",
           "q_en": "How much does Claude Enterprise cost, and with what minimum?",
           "a_en": "Anthropic lists $20 per seat per month, plus usage billed at API rates, excluding tax. Enterprise is billed annually, with a 20-seat minimum. The cost therefore depends on your team's models and tasks: we calculate it on your volumes before any signature. Anthropic does not publish its volume discounts."
+        },
+        {
+          "q_fr": "Peut-on payer Claude Enterprise en euros ?",
+          "a_fr": "Non. Selon l'aide d'Anthropic, Enterprise est facturé en dollars américains, en libre-service comme avec l'équipe commerciale. En libre-service, dès 20 sièges, on paie par carte ou prélèvement ACH, avec des crédits d'usage achetés d'avance ; la facture à paiement différé passe par l'équipe commerciale, dès 50 sièges. Une organisation Team facturée en euros qui passe à Enterprise bascule donc en dollars, par l'équipe commerciale.",
+          "q_en": "Can Claude Enterprise be paid in euros?",
+          "a_en": "No. According to Anthropic's help centre, Enterprise is billed in US dollars, both self-serve and through sales. Self-serve, from 20 seats, you pay by card or ACH, with usage credits bought in advance; invoicing with deferred payment goes through sales, from 50 seats. A Team organisation billed in euros that moves to Enterprise therefore switches to dollars, through sales."
         },
         {
           "q_fr": "Que réglez-vous dans l'organisation Claude Team ?",

@@ -5975,6 +5975,31 @@
       "mesureAttendue": "Page indexée et premières impressions sur sa requête, deux collectes après la mise en production ; /services/sur-mesure-headless garde les siennes.",
       "resultat": null,
       "origine": "Demande de Simon du 25 décembre 2026, publié le 26. Requête suggérée par Google, absente des exports du 10 novembre au 2 décembre 2026 : son volume est inconnu. Aucune page du site ne répondait à la question."
+    },
+    {
+      "id": "w52-revision-licences-claude-team-cas-client",
+      "type": "révision",
+      "titreProvisoire": "Licences Claude Team et Enterprise : cas client, skills d'organisation, paiement d'Enterprise",
+      "requeteCible": "claude enterprise",
+      "intention": "Choisir entre Claude Team et Enterprise et faire installer Claude Team dans une PME.",
+      "urlCible": "/services/licences-claude-team-enterprise",
+      "angle": "Première des vingt pages de 32-strategie.md 6.5 (« lien vers un cas client »). Ajouts absents des premiers résultats lus le 26 décembre 2026 : un skill réel d'une PME (Createca) et ses consignes, la procédure de dépôt des skills pour toute l'organisation, la facturation d'Enterprise en dollars (libre-service 20 sièges, commercial 50), les crédits API mutualisés de Team. Correction : la capture de domaine est réservée à Enterprise (tableau comparatif d'Anthropic).",
+      "sourcesALire": [
+        "https://claude.com/fr/pricing",
+        "https://support.claude.com/en/articles/9266767",
+        "https://support.claude.com/fr/articles/9797531-qu-est-ce-que-le-plan-enterprise",
+        "https://support.claude.com/en/articles/13119606-provision-and-manage-skills-for-your-organization",
+        "https://www.romainbailleul.fr/claude-entreprise",
+        "https://www.kokoro-ai.fr/agence-claude",
+        "https://claude-facile.fr/blog/claude-enterprise-guide/",
+        "https://tldv.io/fr/blog/claude-enterprise-pricing/"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/services/licences-claude-team-enterprise, requête « claude enterprise » : aucune impression de la page sur 28 jours dans la collecte du 23 décembre 2026. Attendu : page indexée et premières impressions sur la requête. À juger à partir de 2027-W02.",
+      "resultat": null,
+      "origine": "docs/state/32-strategie.md, 6.5, première ligne (« lien vers un cas client ») et 4.2 (six services sans cas client) ; aucune entrée du calendrier ne visait la page depuis le 26 décembre 2026. Ajouté le 26 décembre 2026."
     }
   ]
 }
