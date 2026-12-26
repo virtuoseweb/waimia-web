@@ -1,9 +1,10 @@
 // Calcul de l'estimation « Estimer mon projet » du sur mesure.
 // Source des heures et des prix : src/data/pricing.ts (CUSTOM_ESTIMATE_QUESTIONS, HOURLY_RATE_EUR,
-// SCOPING_SPRINT_EUR). Aucun montant ici : prix = heures × taux horaire, avec trois planchers lus dans pricing.ts (pilote, MVP, système complet). Fonction pure, utilisée
+// SCOPING_SPRINT_EUR). Aucun montant ici : prix = heures × taux horaire, avec quatre planchers lus dans pricing.ts (pilote, CRM, MVP, système complet). Fonction pure, utilisée
 // par le rendu serveur (fourchette par défaut) et par l'île du navigateur (même code des deux côtés).
 
 import {
+  CRM_FLOOR_EUR,
   CUSTOM_ESTIMATE_QUESTIONS,
   HOURLY_RATE_EUR,
   PILOT_FLOOR_EUR,
@@ -40,8 +41,9 @@ export function customEstimate(answers: EstimateAnswers): CustomEstimate {
   for (const q of CUSTOM_ESTIMATE_QUESTIONS) {
     const option = q.options.find((o) => o.id === answers[q.id]);
     if (!option) throw new Error(`réponse inconnue pour « ${q.id} » : ${String(answers[q.id])}`);
-    // Chaque type part du prix annoncé ailleurs : le MVP de la grille unique, un CRM, un ERP ou un système complet du dernier palier.
+    // Chaque type part du prix annoncé ailleurs : le MVP de la grille unique, un CRM de son prix de départ, un ERP ou un système complet du dernier palier.
     if (q.id === 'type' && option.id === 'mvp-saas') floor = Math.max(floor, WEB_PRICING_EUR.app.mvp);
+    if (q.id === 'type' && option.id === 'crm') floor = Math.max(floor, CRM_FLOOR_EUR);
     if (q.id === 'type' && option.id === 'back-office') floor = Math.max(floor, tierById('systeme').price as number);
     min += option.hours.min;
     max += option.hours.max;

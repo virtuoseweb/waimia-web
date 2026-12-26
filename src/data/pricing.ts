@@ -338,6 +338,8 @@ export const CLAUDE_TEAM_SETUP = { price: 999, people: 10, hours: 10 } as const;
 
 /** Pilote : prix d'entrée (= plancher de la grille). (Déclaré avant PRICING_TOKENS qui le lit.) */
 export const PILOT_FLOOR_EUR = PRICE_FLOOR_EUR;
+/** Prix de départ d'un CRM complet (Simon, 26/12/2026) ; un ERP ou un système complet part du palier `systeme`. */
+export const CRM_FLOOR_EUR = 4000;
 
 /** Montant en toutes lettres typographiques, sans devise : « 2 000 » (fr) ou « 2,000 » (en). */
 const amount = (value: number, lang: 'fr' | 'en') =>
@@ -385,6 +387,8 @@ export const PRICING_TOKENS: Readonly<Record<string, string>> = {
   // Pilote : prix d'entrée (plancher de la grille), montant seul, sans devise.
   'prix.pilote': amount(PILOT_FLOOR_EUR, 'fr'),
   'prix.pilote.en': amount(PILOT_FLOOR_EUR, 'en'),
+  'prix.crm': amount(CRM_FLOOR_EUR, 'fr'),
+  'prix.crm.en': amount(CRM_FLOOR_EUR, 'en'),
   // Déploiement et système complet : prix d'entrée (paliers « avancé » et « système » de la grille).
   'prix.deploiement': amount(tierById('avance').price as number, 'fr'),
   'prix.deploiement.en': amount(tierById('avance').price as number, 'en'),
@@ -583,8 +587,13 @@ export const CUSTOM_ESTIMATE_QUESTIONS: readonly EstimateQuestion[] = [
         hours: { min: 20, max: 80 },
       },
       {
+        id: 'crm',
+        label: { fr: 'CRM (vos clients, vos ventes)', en: 'CRM (your customers, your sales)' },
+        hours: { min: 40, max: 100 },
+      },
+      {
         id: 'back-office',
-        label: { fr: 'CRM, ERP ou système complet', en: 'CRM, ERP or full system' },
+        label: { fr: 'ERP ou système complet', en: 'ERP or full system' },
         hours: { min: 101, max: 160 },
       },
       {
