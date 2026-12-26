@@ -286,8 +286,9 @@ test('estimateur : trois réponses changent un prix, sans une heure affichée ; 
     assert.equal(z.querySelectorAll('dd').length, 1, id);
     assert.match(dit(), /^Fourchette par défaut.*2 800 € à 5 900 € HT$/, id);
     const choix = [...z.querySelectorAll('label')]; assert.ok(!choix.some((l) => /MVP/.test(l.textContent)), id);
-    for (const debut of ['CRM, ERP', '3 ou plus', 'Plus de 50']) { const i = choix.find((l) => l.textContent.startsWith(debut)).querySelector('input'); i.checked = true; i.dispatchEvent(new window.Event('change', { bubbles: true })); }
-    assert.match(dit(), /^Votre estimation.*13 200 € à 23 800 € HT$/, id);
+    const repond = (debuts) => { for (const debut of debuts) { const i = choix.find((l) => l.textContent.trim().startsWith(debut)).querySelector('input'); i.checked = true; i.dispatchEvent(new window.Event('change', { bubbles: true })); } };
+    repond(['ERP ou', '3 ou plus', 'Plus de 50']); assert.match(dit(), /^Votre estimation.*13 200 € à 23 800 € HT$/, id);
+    repond(['CRM (', 'Aucun', 'Jusqu']); assert.match(dit(), /^Votre estimation.*4 000 € à 9 900 € HT$/, id);
     assert.doesNotMatch(z.textContent + z.dataset.estime, /\d\s*h\b|Temps de projet/, id);
     assert.deepEqual(erreurs, [], id);
   }
