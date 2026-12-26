@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T06:55:48.400Z",
+  "generatedAt": "2026-12-26T06:53:10.664Z",
   "competitorsInError": [],
-  "totalNew": 12,
+  "totalNew": 11,
   "competitors": [
     {
       "domain": "kayro.ai",
@@ -58,23 +58,8 @@
       "ok": true,
       "urlCount": 201,
       "baseline": false,
-      "newCount": 2,
-      "newUrls": [
-        {
-          "url": "https://www.claudin.tech/blog/claude-sage-mcp",
-          "lastmod": "2026-12-22T19:01:19+01:00",
-          "title": "Claude Sage dépend d'abord de votre hébergement - ClaudIn",
-          "h1": "Claude Sage dépend d'abord de l'hébergement de votre comptabilité",
-          "description": "Claude Sage : aucun connecteur officiel en décembre 2026. Exports FEC dans Cowork, serveur MCP tiers ou sur mesure, l'hébergement de Sage 100 décide."
-        },
-        {
-          "url": "https://www.claudin.tech/blog/claude-cowork-securite-admin",
-          "lastmod": "2026-12-22T19:01:19+01:00",
-          "title": "Claude Cowork sécurité : les réglages à fermer - ClaudIn",
-          "h1": "Claude Cowork sécurité : ce qu'un RSSI ferme avant l'ouverture",
-          "description": "Claude Cowork sécurité : ce qui est ouvert par défaut sur Team et Enterprise, sept erreurs de réglage à éviter et l'ordre de revue du RSSI avant l'ouverture."
-        }
-      ],
+      "newCount": 0,
+      "newUrls": [],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -83,23 +68,23 @@
       "role": "seo",
       "sitemap": "https://tensoria.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 823,
+      "urlCount": 825,
       "baseline": false,
       "newCount": 2,
       "newUrls": [
         {
-          "url": "https://tensoria.fr/blog/mixture-of-experts-heberger-modele-moe",
-          "lastmod": "2026-12-22",
-          "title": "Mixture of experts : ce qui change pour héberger un modèle",
-          "h1": "Mixture of experts : ce qui change pour héberger un modèle",
-          "description": "Mixture of experts : paramètres totaux et actifs, mémoire des poids en 16 et 4 bits, batching, parallélisme d'experts dans vLLM. Calcul sur Qwen3 et Qwen4."
+          "url": "https://tensoria.fr/cas-usage/commandes-email-grossistes-distributeurs",
+          "lastmod": null,
+          "title": "Commandes par email vers l'ERP pour les distributeurs",
+          "h1": "Saisie automatique des commandes email pour grossistes et distributeurs",
+          "description": "Grossistes et distributeurs : l'IA lit les commandes reçues par email, retrouve vos références, contrôle unités et prix, puis les crée dans votre ERP."
         },
         {
-          "url": "https://tensoria.fr/blog/tokenisation-llm-tokens-cout-francais",
-          "lastmod": "2026-12-21",
-          "title": "Tokenisation : comment un LLM découpe le texte, et le coût",
-          "h1": "Tokenisation : comment un LLM découpe le texte, et le coût",
-          "description": "Tokenisation d'un LLM : BPE pas à pas, puis nombre de tokens en français et en anglais sur cinq tokenizers, et comment estimer et réduire la facture."
+          "url": "https://tensoria.fr/blog/claude-opus-5-6-sonnet-5-6-entreprise",
+          "lastmod": "2026-12-23",
+          "title": "Claude Opus 5.6 et Sonnet 5.6 : lequel choisir en entreprise",
+          "h1": "Claude Opus 5.6 et Sonnet 5.6 : lequel choisir en entreprise",
+          "description": "Claude Opus 5.6 et Sonnet 5.6 gardent leurs prix. Lequel choisir selon la tâche, et quoi vérifier sur vos données avant de les activer."
         }
       ],
       "removedCount": 0,
@@ -110,37 +95,51 @@
       "role": "seo",
       "sitemap": "https://www.wearetandem.ai/sitemap.xml",
       "ok": true,
-      "urlCount": 436,
+      "urlCount": 442,
       "baseline": false,
-      "newCount": 4,
+      "newCount": 6,
       "newUrls": [
         {
-          "url": "https://www.wearetandem.ai/fr/blog/outils/installer-n8n-guide",
-          "lastmod": "2026-12-22T10:08:26.000Z",
-          "title": "Installer n8n : Docker, VPS, Synology et local (2026)",
-          "h1": "Installer n8n en 2026 : Docker, VPS, Synology ou en local",
-          "description": "Installer n8n en 2026 : commande Docker en une ligne, VPS avec PostgreSQL pour quelques euros par mois, NAS Synology, fin de npm avec n8n 3.0 et sécurité."
+          "url": "https://www.wearetandem.ai/fr/blog/outils/claude-excel-guide",
+          "lastmod": "2026-12-23T10:10:38.000Z",
+          "title": "Claude dans Excel : installation, prix et cas d'usage",
+          "h1": "Claude dans Excel : installer le complément et l'utiliser vraiment",
+          "description": "Claude dans Excel en 2026 : installer le complément sur Windows, Mac ou web, prix dès 20 € par mois, cinq usages concrets, Copilot, macros et sécurité."
         },
         {
-          "url": "https://www.wearetandem.ai/en/blog/tools/install-n8n-guide",
-          "lastmod": "2026-12-22T10:08:26.000Z",
-          "title": "Install n8n: Docker, VPS, Synology and local (2026)",
-          "h1": "How to install n8n in 2026: Docker, VPS, Synology or local",
-          "description": "How to install n8n in 2026: one-line Docker setup, VPS with PostgreSQL for a few euros a month, Synology NAS, the end of npm with n8n 3.0, and security."
+          "url": "https://www.wearetandem.ai/en/blog/tools/claude-for-excel-guide",
+          "lastmod": "2026-12-23T10:10:38.000Z",
+          "title": "Claude for Excel: Install, Pricing and Use Cases",
+          "h1": "Claude for Excel: how to install the add-in and actually use it",
+          "description": "Claude for Excel in 2026: install the add-in on Windows, Mac or web, prices from €20 a month, five concrete uses, Copilot, macros and security limits."
         },
         {
-          "url": "https://www.wearetandem.ai/fr/blog/outils/n8n-mcp-guide",
-          "lastmod": "2026-12-21T10:11:07.000Z",
-          "title": "n8n MCP : connecter Claude et ChatGPT à vos workflows",
-          "h1": "n8n MCP : le guide pour relier n8n, Claude et ChatGPT",
-          "description": "n8n MCP expliqué : MCP Client Tool, MCP Server Trigger et serveur MCP de l'instance. Mise en place, Claude Code qui construit vos workflows, sécurité."
+          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/facture-electronique-automatisation-ia",
+          "lastmod": "2026-12-24T10:08:53.000Z",
+          "title": "Facture électronique : ce qui reste à automatiser",
+          "h1": "Facture électronique obligatoire : ce qu'elle change pour automatiser vos factures",
+          "description": "Facture électronique obligatoire depuis septembre 2026 : calendrier, bilan fin 2026, Factur-X, UBL, CII, et ce que l'IA doit encore automatiser."
         },
         {
-          "url": "https://www.wearetandem.ai/en/blog/tools/n8n-mcp-guide",
-          "lastmod": "2026-12-21T10:11:07.000Z",
-          "title": "n8n MCP: connect Claude and ChatGPT to your workflows",
-          "h1": "n8n MCP: the guide to connecting n8n, Claude and ChatGPT",
-          "description": "n8n MCP explained: MCP Client Tool, MCP Server Trigger and instance-level MCP. Setup, Claude Code building your workflows, and the security rules to follow."
+          "url": "https://www.wearetandem.ai/en/blog/real-world-case/e-invoicing-france-automation",
+          "lastmod": "2026-12-24T10:08:53.000Z",
+          "title": "E-invoicing in France: What Is Left to Automate",
+          "h1": "Mandatory e-invoicing in France: what it changes for invoice automation",
+          "description": "Mandatory e-invoicing in France since September 2026: timeline, status at end of 2026, Factur-X, UBL, CII, and what AI still has to automate."
+        },
+        {
+          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/ia-reporting-esg-fonds",
+          "lastmod": "2026-12-25T10:08:33.000Z",
+          "title": "Reporting ESG d'un fonds : ce que l'IA automatise",
+          "h1": "IA et reporting ESG d'un fonds : collecter les données des participations sans y passer le trimestre",
+          "description": "Reporting ESG d'un fonds : questionnaires, relances, consolidation, contrôle. Ce que l'IA automatise en 2026, ce qui reste humain, contexte Omnibus et VSME."
+        },
+        {
+          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-esg-reporting-private-equity",
+          "lastmod": "2026-12-25T10:08:33.000Z",
+          "title": "ESG reporting in private equity: what AI automates",
+          "h1": "AI for ESG reporting in private equity: collecting portfolio data without losing a quarter",
+          "description": "ESG reporting in private equity: questionnaires, reminders, consolidation, review. What AI automates in 2026, what stays human, Omnibus and VSME context."
         }
       ],
       "removedCount": 0,
@@ -151,10 +150,18 @@
       "role": "seo",
       "sitemap": "https://claudeagency.fr/sitemap-index.xml",
       "ok": true,
-      "urlCount": 113,
+      "urlCount": 114,
       "baseline": false,
-      "newCount": 0,
-      "newUrls": [],
+      "newCount": 1,
+      "newUrls": [
+        {
+          "url": "https://claudeagency.fr/blog/claude-opus-5-6/",
+          "lastmod": "2026-12-25T00:00:00.000Z",
+          "title": "Claude Opus 5.6 et Sonnet 5.6 : prix, nouveautés et accès",
+          "h1": "Claude Opus 5.6 et Sonnet 5.6 : prix, nouveautés et accès",
+          "description": "Opus 5.6 et Sonnet 5.6, sortis le 21 décembre : même prix que les 5.5, ce qui change, accès par abonnement et API, et limites doublées jusqu"
+        }
+      ],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -163,37 +170,23 @@
       "role": "marche",
       "sitemap": "https://www.ziema.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 112,
+      "urlCount": 114,
       "baseline": false,
-      "newCount": 4,
+      "newCount": 2,
       "newUrls": [
         {
-          "url": "https://www.ziema.fr/blog/categorie/saas",
-          "lastmod": "2026-12-23T06:55:38.726Z",
-          "title": "Créer un SaaS : étapes, budget et choix techniques | ZIEMA",
-          "h1": "SaaS",
-          "description": "Créer, lancer et faire grandir un SaaS : les étapes de l'idée aux premiers clients, ce qu'il faut prévoir en budget et les choix techniques qui comptent."
+          "url": "https://www.ziema.fr/blog/sauvegarde-donnees-entreprise-methode-ne-rien-perdre",
+          "lastmod": "2026-12-26T00:23:21.678Z",
+          "title": "Sauvegarde des données d'entreprise : méthode 2026 | ZIEMA",
+          "h1": "Sauvegarde des données d'entreprise : la méthode pour ne rien perdre",
+          "description": "Définissez vos systèmes critiques, une copie hors ligne et des tests de restauration réguliers pour limiter la perte de données."
         },
         {
-          "url": "https://www.ziema.fr/blog/creer-saas-etapes-idee-premiers-clients",
-          "lastmod": "2026-12-23T00:29:23.723Z",
-          "title": "Créer un SaaS : 7 étapes pour vos premiers clients | ZIEMA",
-          "h1": "Créer un SaaS : les étapes de l'idée aux premiers clients",
-          "description": "Validez un problème, testez un prix, lancez une bêta payante et mesurez l’activation pour obtenir vos premiers clients."
-        },
-        {
-          "url": "https://www.ziema.fr/blog/vibe-coding-failles-corriger-mise-en-ligne-application",
-          "lastmod": "2026-12-22T00:32:34.466Z",
-          "title": "Application métier : 5 contrôles sécurité 2026 | ZIEMA",
-          "h1": "Vibe coding : les failles à corriger avant de mettre une application en ligne",
-          "description": "Vérifiez 5 points bloquants avant la mise en ligne : accès, secrets, formulaires, dépendances et RGPD, avec preuves et responsables."
-        },
-        {
-          "url": "https://www.ziema.fr/blog/developpement-logiciel-sur-mesure-etapes-projet-reussi",
-          "lastmod": "2026-12-21T14:43:34.217Z",
-          "title": "Logiciel sur mesure : 5 étapes d’un projet réussi 2026 | ZIEMA",
-          "h1": "Développement de logiciel sur mesure : les étapes d'un projet réussi",
-          "description": "Découvrez les 5 étapes pour cadrer, chiffrer, tester et lancer un logiciel sur mesure, avec budget, recette et maintenance."
+          "url": "https://www.ziema.fr/blog/agence-developpement-application-ou-freelance-comment-choisir",
+          "lastmod": "2026-12-25T00:28:27.944Z",
+          "title": "Application métier : 4 étapes pour choisir 2026 | ZIEMA",
+          "h1": "Agence de développement d'application ou freelance : comment choisir",
+          "description": "Quatre étapes pour choisir entre freelance et agence, comparer les devis, cadrer la maintenance et sécuriser la passation."
         }
       ],
       "removedCount": 0,
