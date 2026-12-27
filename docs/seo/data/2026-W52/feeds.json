@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-26T06:53:00.820Z",
+  "generatedAt": "2026-12-27T23:00:53.879Z",
   "windowDays": 8,
   "feedCount": 26,
   "feedsInError": [],
-  "entryCount": 119,
+  "entryCount": 110,
   "byTheme": {
     "automatisation-agents": 53,
-    "editeurs": 37,
-    "seo-geo": 24,
-    "reglementation": 5
+    "seo-geo": 23,
+    "editeurs": 33,
+    "reglementation": 1
   },
   "sources": [
     {
@@ -22,7 +22,7 @@
       "total": 1492,
       "undated": 0,
       "newest": "2026-12-23T00:00:00.000Z",
-      "inWindow": 13,
+      "inWindow": 10,
       "kept": 10
     },
     {
@@ -36,8 +36,8 @@
       "total": 15,
       "undated": 0,
       "newest": "2026-12-23T19:05:04.000Z",
-      "inWindow": 9,
-      "kept": 9
+      "inWindow": 7,
+      "kept": 7
     },
     {
       "id": "n8n-annonces",
@@ -50,7 +50,7 @@
       "total": 25,
       "undated": 0,
       "newest": "2026-12-25T17:48:03.000Z",
-      "inWindow": 17,
+      "inWindow": 11,
       "kept": 8
     },
     {
@@ -64,8 +64,8 @@
       "total": 25,
       "undated": 0,
       "newest": "2026-12-18T11:29:58.000Z",
-      "inWindow": 1,
-      "kept": 1
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "mistral-news",
@@ -92,8 +92,8 @@
       "total": 20,
       "undated": 0,
       "newest": "2026-12-21T16:00:00.000Z",
-      "inWindow": 2,
-      "kept": 2
+      "inWindow": 1,
+      "kept": 1
     },
     {
       "id": "zapier-blog",
@@ -106,7 +106,7 @@
       "total": 25,
       "undated": 0,
       "newest": "2026-12-23T05:00:00.000Z",
-      "inWindow": 13,
+      "inWindow": 12,
       "kept": 6
     },
     {
@@ -119,9 +119,9 @@
       "format": "rss",
       "total": 20,
       "undated": 0,
-      "newest": "2026-12-26T04:40:48.000Z",
-      "inWindow": 3,
-      "kept": 3
+      "newest": "2026-12-27T21:31:43.000Z",
+      "inWindow": 4,
+      "kept": 4
     },
     {
       "id": "cnil",
@@ -134,8 +134,8 @@
       "total": 10,
       "undated": 0,
       "newest": "2026-12-21T12:00:00.000Z",
-      "inWindow": 3,
-      "kept": 3
+      "inWindow": 1,
+      "kept": 1
     },
     {
       "id": "commission-europeenne-numerique",
@@ -162,8 +162,8 @@
       "total": 10,
       "undated": 0,
       "newest": "2026-12-18T12:00:00.000Z",
-      "inWindow": 1,
-      "kept": 1
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "francenum-principal",
@@ -176,8 +176,8 @@
       "total": 20,
       "undated": 0,
       "newest": "2026-12-18T09:46:00.000Z",
-      "inWindow": 1,
-      "kept": 1
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "francenum-aides",
@@ -245,7 +245,7 @@
       "format": "rss",
       "total": 15,
       "undated": 0,
-      "newest": "2026-12-25T15:00:00.000Z",
+      "newest": "2026-12-27T18:24:00.000Z",
       "inWindow": 15,
       "kept": 10
     },
@@ -260,7 +260,7 @@
       "total": 20,
       "undated": 0,
       "newest": "2026-12-25T02:25:03.000Z",
-      "inWindow": 19,
+      "inWindow": 17,
       "kept": 10
     },
     {
@@ -274,8 +274,8 @@
       "total": 20,
       "undated": 0,
       "newest": "2026-12-22T16:39:23.000Z",
-      "inWindow": 4,
-      "kept": 4
+      "inWindow": 3,
+      "kept": 3
     },
     {
       "id": "langchain-blog",
@@ -301,8 +301,8 @@
       "format": "atom",
       "total": 30,
       "undated": 0,
-      "newest": "2026-12-26T05:10:47.000Z",
-      "inWindow": 24,
+      "newest": "2026-12-27T12:25:25.000Z",
+      "inWindow": 20,
       "kept": 10
     },
     {
@@ -329,7 +329,7 @@
       "format": "rss",
       "total": 15,
       "undated": 0,
-      "newest": "2026-12-18T08:26:00.000Z",
+      "newest": "2026-12-27T15:54:17.000Z",
       "inWindow": 1,
       "kept": 1
     },
@@ -344,7 +344,7 @@
       "total": 50,
       "undated": 0,
       "newest": "2026-12-24T12:30:00.000Z",
-      "inWindow": 23,
+      "inWindow": 18,
       "kept": 10
     },
     {
@@ -358,7 +358,7 @@
       "total": 60,
       "undated": 0,
       "newest": "2026-12-23T07:52:29.000Z",
-      "inWindow": 14,
+      "inWindow": 13,
       "kept": 10
     },
     {
@@ -372,11 +372,101 @@
       "total": 30,
       "undated": 0,
       "newest": "2026-12-24T06:00:51.000Z",
-      "inWindow": 9,
-      "kept": 8
+      "inWindow": 7,
+      "kept": 7
     }
   ],
   "entries": [
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "link": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "date": "2026-12-27T21:24:28.000Z",
+      "summary": "Article URL: https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028 Comments URL: https://news.ycombinator.com/item?id=51078365 Points: 17 # Comments: 13",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "AI debt insurance cost surges to record level",
+      "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "date": "2026-12-27T19:28:49.000Z",
+      "summary": "Article URL: https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de Comments URL: https://news.ycombinator.com/item?id=51077249 Points: 121 # Comments: 63",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
+      "link": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+      "date": "2026-12-27T18:24:00.000Z",
+      "summary": "I am hearing reports of a large spike in the number of businesses receiving suspension notices for their Google Business Profiles. This seems to have started around December 23rd and continued through the Christmas holiday.",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "link": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+      "date": "2026-12-27T15:54:17.000Z",
+      "summary": "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recommande de remplacer…",
+      "source": "ActuIA",
+      "sourceId": "actuia",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "date": "2026-12-27T13:29:24.000Z",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 323 # Comments: 237",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "date": "2026-12-27T12:25:25.000Z",
+      "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "date": "2026-12-27T11:54:04.000Z",
+      "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "date": "2026-12-27T10:05:56.000Z",
+      "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival - Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "date": "2026-12-27T09:16:39.000Z",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 478 # Comments: 243",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
     {
       "title": "Quoting Sholto Douglas, Anthropic",
       "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -418,26 +508,6 @@
       "lang": "en"
     },
     {
-      "title": "Evil Attractor States in LLMs",
-      "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "date": "2026-12-25T23:17:07.000Z",
-      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 163 # Comments: 102",
-      "source": "Hacker News (une)",
-      "sourceId": "hacker-news",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "date": "2026-12-25T19:58:31.000Z",
-      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 312 # Comments: 192",
-      "source": "Hacker News (une)",
-      "sourceId": "hacker-news",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
       "title": "Add configurable padding for group boundaries to prevent connection lines from overlapping group edges",
       "link": "https://community.n8n.io/t/add-configurable-padding-for-group-boundaries-to-prevent-connection-lines-from-overlapping-group-edges/340377",
       "date": "2026-12-25T17:48:03.000Z",
@@ -445,16 +515,6 @@
       "source": "n8n Community · Announcements",
       "sourceId": "n8n-annonces",
       "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-      "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-      "date": "2026-12-25T17:35:19.000Z",
-      "summary": "Article URL: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/ Comments URL: https://news.ycombinator.com/item?id=51051727 Points: 63 # Comments: 3",
-      "source": "Hacker News (une)",
-      "sourceId": "hacker-news",
-      "theme": "automatisation-agents",
       "lang": "en"
     },
     {
@@ -558,6 +618,16 @@
       "lang": "en"
     },
     {
+      "title": "datasette-sparklines 0.1",
+      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "date": "2026-12-25T08:57:27.000Z",
+      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
       "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
       "link": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
       "date": "2026-12-25T02:25:03.000Z",
@@ -642,16 +712,6 @@
       "link": "https://www.seroundtable.com/recap-12-24-2026-42846.html",
       "date": "2026-12-24T15:00:00.000Z",
       "summary": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. OpenAI documents how ChatGPT Search ranks web results...",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
-      "link": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
-      "date": "2026-12-24T12:51:00.000Z",
-      "summary": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
       "source": "Search Engine Roundtable",
       "sourceId": "seroundtable",
       "theme": "seo-geo",
@@ -1025,46 +1085,6 @@
       "source": "Zapier Blog",
       "sourceId": "zapier-blog",
       "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "date": "2026-12-22T23:58:27.000Z",
-      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then…",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "datasette-export-database 0.3a3",
-      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "date": "2026-12-22T23:57:20.000Z",
-      "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "llm-anthropic 0.32",
-      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "date": "2026-12-22T23:53:09.000Z",
-      "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "asgi-gzip 0.4",
-      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "date": "2026-12-22T23:49:26.000Z",
-      "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large…",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
       "lang": "en"
     },
     {
@@ -1456,116 +1476,6 @@
       "sourceId": "openai-news",
       "theme": "editeurs",
       "lang": "en"
-    },
-    {
-      "title": "New in n8n Agents: Guardrails",
-      "link": "https://blog.n8n.io/new-in-n8n-agents-guardrails/",
-      "date": "2026-12-18T16:04:34.000Z",
-      "summary": "Every agent prompt has had a line like this somewhere: “Never share customer email addresses.” “Don’t make refunds over $100.” “Stay on topic.” Most of the time, the model listens. But “most of the time” isn’t good",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "date": "2026-12-18T16:00:00.000Z",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "source": "Google · The Keyword (AI)",
-      "sourceId": "google-ai",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Revoir le webinaire - La procédure de sanction simplifiée",
-      "link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
-      "date": "2026-12-18T12:00:00.000Z",
-      "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
-      "source": "CNIL · Actualités",
-      "sourceId": "cnil",
-      "theme": "reglementation",
-      "lang": "fr"
-    },
-    {
-      "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
-      "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
-      "date": "2026-12-18T12:00:00.000Z",
-      "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&nbsp;sous-traitant&nbsp;» élaborés…",
-      "source": "CNIL · Actualités",
-      "sourceId": "cnil",
-      "theme": "reglementation",
-      "lang": "fr"
-    },
-    {
-      "title": "End of year message from EDPB Chair Anu Talus",
-      "link": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
-      "date": "2026-12-18T12:00:00.000Z",
-      "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need…",
-      "source": "Comité européen de la protection des données (EDPB) · News",
-      "sourceId": "cepd",
-      "theme": "reglementation",
-      "lang": "en"
-    },
-    {
-      "title": "Goodbye and thank you :purple_heart:",
-      "link": "https://community.make.com/t/goodbye-and-thank-you/122401",
-      "date": "2026-12-18T11:29:58.000Z",
-      "summary": "My dear beloved Make Community , Today, I’m coming here not with a bunch of New Releases at Make or a fresh, exciting program for you to join, but to say goodbye and look back at the beautiful past years we experienced together. Today marks my last day as Community Manager at…",
-      "source": "Make Community · News",
-      "sourceId": "make-news",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "How to Maintain an Open Source GitHub Project with n8n",
-      "link": "https://blog.n8n.io/how-to-maintain-an-open-source-github-project-with-n8n/",
-      "date": "2026-12-18T10:00:00.000Z",
-      "summary": "Two n8n workflows I use to maintain CodeCompanion.nvim: an agent that politely closes pull requests the project doesn't accept, and a weekly record of the traffic GitHub deletes after 14 days.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Cybersécurité : adopter les bons réflexes en cas de cyberattaque",
-      "link": "https://www.francenum.gouv.fr/guides-et-conseils/protection-contre-les-risques/cybersecurite/cybersecurite-adopter-les-bons",
-      "date": "2026-12-18T09:46:00.000Z",
-      "summary": "Comment réagir face à une cyberattaque ? Qui mobiliser et quelles décisions prendre pour limiter les conséquences sur votre activité ? Le guide « Réflexes cyber » de l'Anssi propose des fiches pratiques dédiées à chaque fonction de l'entreprise pour les aider à s'organiser et à…",
-      "source": "France Num · Guides et actualités",
-      "sourceId": "francenum-principal",
-      "theme": "reglementation",
-      "lang": "fr"
-    },
-    {
-      "title": "Trafic Discover en baisse : Google demande aux éditeurs de s’adapter aux formats IA",
-      "link": "https://www.abondance.com/20261218-3174916-discover-baisse-adaptation-formats-ia.html",
-      "date": "2026-12-18T09:22:39.000Z",
-      "summary": "Vikram Dhillon renvoie les éditeurs à l'engagement des utilisateurs Le 17 décembre 2026, Nicola Agius, qui travaille dans le SEO pour les sites d'actualité (News SEO), a publié sur LinkedIn un échange avec Vikram Dhillon, Manager Trust and Safety pour Search Discover chez…",
-      "source": "Abondance",
-      "sourceId": "abondance",
-      "theme": "seo-geo",
-      "lang": "fr"
-    },
-    {
-      "title": "Mistral lance Mistral 5 Nano et Flash, deux modèles open weight pensés pour les agents",
-      "link": "https://www.blogdumoderateur.com/mistral-5-nano-flash-deux-modeles-open-weight/",
-      "date": "2026-12-18T09:10:12.000Z",
-      "summary": "Le Français Mistral AI publie en préversion deux modèles à poids ouverts, entraînés avec NVIDIA. Le plus petit tourne sur un seul GPU.",
-      "source": "Blog du Modérateur",
-      "sourceId": "blog-du-moderateur",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
-      "link": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
-      "date": "2026-12-18T08:26:00.000Z",
-      "summary": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA imprévus, et 17 % des entreprises seulement savent ralentir ou arrêter automatiquement un agent qui atteint sa limite.…",
-      "source": "ActuIA",
-      "sourceId": "actuia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
     }
   ]
 }
