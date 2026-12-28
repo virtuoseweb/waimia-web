@@ -24,6 +24,7 @@ node bin/importe.mjs services site-web-ia    # écrit le texte converti d'un con
 | `aussi.mjs` | « Sur le même sujet » : les liens calculés par `src/lib/internal-mesh.ts`, et la date de mise à jour |
 | `suites.mjs` | où mener ensuite : la fin d'un article selon son intention, les autres cas d'un cas client, la ressource gratuite d'un service |
 | `allege.mjs` | la feuille de style de la page, réduite aux pièces qu'elle montre |
+| `hauteur.mjs` | la hauteur d'écran lue une fois : au téléphone, `svh` et `vh` bougent avec la barre d'adresse dans tous les navigateurs sauf Safari. Écrire `svh` et `vh` dans les scènes comme avant |
 | `formulaires.mjs` | où part chaque formulaire d'une page montée, et ses champs de garde |
 | `hors-build.mjs` | le même générateur ouvert sans construire le site, pour `essai.mjs` et les tests |
 | `images.json` | l'image du site derrière chaque adresse de maquette ; les captures ajoutées pour ce design sont dans `public/images/papier/` |

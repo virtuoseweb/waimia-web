@@ -1,8 +1,10 @@
-// allege.mjs : la feuille d'une page, réduite à ce que cette page emploie. Les modèles écrivent la feuille de toutes leurs pièces ;
+// allege.mjs : la feuille d'une page, réduite à ce que cette page emploie, ses hauteurs d'écran fixées (hauteur.mjs). Les modèles écrivent la feuille de toutes leurs pièces ;
 // une page n'en montre qu'une partie, et la moitié des règles n'y trouvent rien.
 //   allege(postcss, { css, corps, script, plus })     plus : les scripts du site qui touchent à la page
 // Une règle s'en va quand chacun de ses sélecteurs nomme une classe ou un identifiant absent de la page et des scripts. Le reste garde son
 // ordre et ses mots : regrouper « animation » et « animation-timeline », comme le font les outils courants, arrête les dessins.
+import { fige } from './hauteur.mjs';
+
 const NOM = /[.#](-?[_a-zA-Z\u00a0-\uffff](?:[\w\u00a0-\uffff-]|\\.)*)/g;
 
 // coupe une liste aux virgules qui ne sont pas entre parenthèses, crochets ou guillemets
@@ -43,7 +45,7 @@ const ecris = (noeuds) => {
   let s = '';
   for (const n of noeuds) {
     if (n.type === 'comment') continue;
-    if (n.type === 'decl') { s += `${n.prop}:${n.prop.startsWith('--') ? (n.raws.value?.raw ?? n.value).trim() || ' ' : serre(n.value)}${n.important ? '!important' : ''};`; continue; }
+    if (n.type === 'decl') { s += `${n.prop}:${fige(n.prop.startsWith('--') ? (n.raws.value?.raw ?? n.value).trim() || ' ' : serre(n.value))}${n.important ? '!important' : ''};`; continue; }
     const dedans = n.nodes ? ecris(n.nodes) : null;
     if (n.type === 'rule') { if (dedans) s += `${n.garde.map((x) => x.replace(/\s+/g, ' ')).join(',')}{${dedans.replace(/;$/, '')}}`; } else if (dedans === null) s += `@${n.name}${n.params ? ` ${serre(n.params)}` : ''};`;
     else if (dedans) s += `@${n.name}${n.params ? ` ${serre(n.params)}` : ''}{${dedans.replace(/;$/, '')}}`;

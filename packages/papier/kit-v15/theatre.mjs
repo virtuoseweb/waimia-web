@@ -33,5 +33,6 @@ export function theatre({ slug, pfx = slug, ratio = 1.6, nom = 'bleu', heure = '
 export const cssTheatre = `
 .theatre{position:relative;overflow:hidden;overflow:clip;aspect-ratio:var(--ratio);background:var(--fd,var(--a-field));container-type:size}
 .ap{position:absolute;bottom:var(--bas,0);left:0;width:calc(1456/var(--fen)*100cqw);height:auto;aspect-ratio:1456/624;overflow:visible;transform-origin:var(--ox) var(--oy);transform:translateX(var(--r))}
-@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference){.ap{animation:ap-ouvre linear both;animation-timeline:var(--th-frise,scroll(root block));animation-range:var(--th-de,0) var(--th-a,90vh)}@keyframes ap-ouvre{from{transform:translateX(var(--a)) scale(1)}to{transform:translateX(var(--z)) scale(var(--k))}}}}
+@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference){.ap{animation:ap-ouvre linear both;animation-timeline:var(--th-frise,scroll(root block));animation-range:var(--th-de,0) var(--th-a,90vh)}@keyframes ap-ouvre{from{transform:translateX(var(--a)) scale(1)}to{transform:translateX(var(--z)) scale(var(--k))}}}
+/* au téléphone, un dessin qui grossit pendant que le pouce défile se lit comme un zoom de la page : il glisse, sans changer de taille */@media (max-width:900px){.ap{--k:1!important}}}
 `;
