@@ -1,5 +1,5 @@
 export default {
-  page: { modele: 'billet', route: '/blog/application-metier-exemples-pme', maj: '2026-12-24', requete: '', title: 'Application ou logiciel métier : définition et exemples PME', ressource: 'calculateur-roi-ia' },
+  page: { modele: 'billet', route: '/blog/application-metier-exemples-pme', maj: '2026-12-28', requete: '', title: 'Application ou logiciel métier : définition et exemples PME', ressource: 'calculateur-roi-ia' },
 
 
   sections: [
@@ -42,6 +42,19 @@ export default {
         { p: '« Bon choix quand » et « Ce qui casse » donnent mon avis.' },
         { p: "Power Apps, de Microsoft, se paie par utilisateur, ou par utilisateur et par application : comptez-les avant de choisir." },
         { note: ['Source, décembre 2026', 'Microsoft Learn : [les licences de Power Apps](https://learn.microsoft.com/fr-fr/power-platform/admin/powerapps-flow-licensing-faq).'] }] },
+
+    { id: 'differences', court: 'Les mots voisins', h2: 'Application métier, logiciel métier, progiciel, ERP, SaaS : quelles différences ?',
+      corps: [
+        { p: "Aucun texte de terminologie publié au Journal officiel ne définit « application métier » ni « logiciel métier ». Le terme officiel le plus proche est québécois : l'Office québécois de la langue française définit l'[application d'entreprise](https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26573369/application-dentreprise) comme un « logiciel d'application conçu pour simplifier ou automatiser l'exécution de tâches ou de processus en entreprise »." },
+        { p: "Un même outil coche souvent plusieurs cases : une application sur mesure servie en ligne et payée à l'usage est aussi un SaaS." },
+        { table: { legende: 'Cinq mots, cinq questions', tetes: ['Mot', 'Il répond à', 'Exemple'], lignes: [
+          ['**Application ou logiciel métier**', 'Que fait l\'outil ?', 'Un planning d\'interventions'],
+          ['**Progiciel**', 'Est-il vendu à tout le monde ?', 'Un logiciel de paie'],
+          ['**ERP (progiciel de gestion intégré)**', 'Combien de services couvre-t-il ?', 'Odoo : ventes, achats, stocks'],
+          ['**SaaS (logiciel à la demande)**', 'Comment y accède-t-on, comment le paie-t-on ?', 'Un abonnement selon le nombre d\'utilisateurs'],
+          ['**Sur mesure**', 'Pour qui a-t-il été écrit ?', 'L\'extranet clients d\'une PME']] } },
+        { p: "Pour [FranceTerme](https://www.culture.fr/franceterme/terme/INFO190), un progiciel est un « ensemble complet et documenté de programmes conçu pour être fourni à plusieurs utilisateurs » (Journal officiel du 22 septembre 2000). Le SaaS, dit « logiciel à la demande », est une « prestation de service proposant à un client l'utilisation à distance d'un logiciel et dont le coût correspond à son usage effectif » ([liste du Journal officiel du 1er janvier 2013](https://www.education.gouv.fr/bo/13/Hebdo6/CTNX1242099K.htm))." },
+        { p: "Les familles du marché portent des sigles : ERP pour la gestion intégrée, CRM pour la relation client, SIRH pour les ressources humaines, GMAO pour la maintenance des équipements. S'y ajoutent les logiciels d'une profession : gestion d'officine, chantier, caisse. Le logiciel qu'il vous faut existe souvent déjà pour votre profession : essayez-en trois, une semaine chacun, sur une copie de vos vrais dossiers, avant tout développement." }] },
 
     { id: 'exemples', court: 'Cinq exemples', h2: "Cinq exemples d'application métier, un par service",
       corps: [
@@ -112,6 +125,8 @@ export default {
         { q: 'Application ou logiciel métier : quelle différence ?', r: ["Dans l'usage, aucune. [Lonestone](https://lonestone.io/blog/application-metier) (15 septembre 2025) réserve « logiciel métier » au produit vendu à une profession et « application métier » à l'outil d'une seule entreprise."] },
         { q: "Qu'est-ce qu'un applicatif métier ?", r: ["C'est le mot des services informatiques pour une application métier. Les applicatifs métiers, au pluriel, sont tous ces outils, messagerie et bureautique mises à part."] },
         { q: 'Application métier ou ERP : quelle différence ?', r: ["Un ERP, comme Odoo, est une application métier généraliste, où plusieurs services partagent les mêmes données. Un suivi de chantier, lui, ne sert qu'un process."] },
+        { q: "Existe-t-il une définition officielle d'application métier ?", r: ["Non. Aucun texte de terminologie publié au Journal officiel ne la définit ; l'académie de Nancy-Metz en donne une définition pédagogique. Le terme officiel le plus proche est l'« application d'entreprise » de l'Office québécois de la langue française : un logiciel conçu pour simplifier ou automatiser des tâches ou des processus en entreprise. FranceTerme définit en revanche le progiciel et le logiciel à la demande (SaaS)."] },
+        { q: 'Une application métier peut-elle être un SaaS ?', r: ["Oui. « Application métier » dit ce que fait le logiciel, « SaaS » comment on y accède et le paie : à distance, selon l'usage. Un logiciel de profession utilisé en ligne et payé selon l'usage, par exemple par utilisateur et par mois, est une application métier en SaaS ; une application sur mesure peut être servie de la même façon."] },
         { q: 'Quand un tableur ne suffit-il plus ?', r: ["Quand chacun écrase le travail de l'autre, ou qu'une formule cassée fausse les totaux sans que personne le voie. La méthode : [remplacer Excel par une application](/blog/remplacer-excel-par-une-application)."] },
         { q: "L'IA rend-elle le sur-mesure moins cher ?", r: ["Oui, pour écrire le code et les tests. Elle ne connaît ni votre métier, ni qui a le droit de voir quoi : le cadrage et la vérification restent à faire."] },
         { q: 'Quand refondre une application métier ?', r: ["Quand la contourner prend plus de temps que s'en servir. Trois voies, module par module : garder, réécrire par morceaux ou remplacer. La méthode : [refonte de logiciel métier](/ressources/guides/refonte-logiciel-metier)."] }] },

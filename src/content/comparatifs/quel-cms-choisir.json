@@ -1,0 +1,472 @@
+{
+  "$schema": "../../schemas/generated/comparatifs.page.schema.json",
+  "title_fr": "Quel CMS choisir pour une PME, et quand s'en passer",
+  "title_en": "Which CMS to choose for an SME, and when to do without one",
+  "seoTitle_fr": "Quel CMS choisir pour une PME (et quand s'en passer)",
+  "seoTitle_en": "Which CMS for an SME, and when to skip one",
+  "description_fr": "Quel CMS choisir : WordPress, Wix, Squarespace, Webflow, Framer ou un site sans CMS. Prix relevés, coût sur trois ans et la question qui tranche.",
+  "description_en": "Which CMS to choose: WordPress, Wix, Squarespace, Webflow, Framer or a site without a CMS. Prices, three-year cost and the question that decides.",
+  "slug": "quel-cms-choisir",
+  "publishedAt": "2026-12-28T00:00:00.000Z",
+  "updatedAt": "2026-12-28T00:00:00.000Z",
+  "category": "web",
+  "lead_magnet": "grille-audit-site-internet",
+  "tags": [
+    "cms",
+    "quel-cms",
+    "choisir-un-cms",
+    "wordpress",
+    "webflow",
+    "site-internet-pme",
+    "comparatif"
+  ],
+  "sources": [
+    {
+      "name": "W3Techs, Usage statistics of content management systems, lu le 28 décembre 2026",
+      "url": "https://w3techs.com/technologies/overview/content_management",
+      "type": "enterprise"
+    },
+    {
+      "name": "WordPress.com, formules et tarifs (prix en euros hors taxe de l'interface publique de tarifs), lus le 28 décembre 2026",
+      "url": "https://wordpress.com/fr/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Webflow, Site plans, lus le 28 décembre 2026",
+      "url": "https://webflow.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Framer, Pricing, lus le 28 décembre 2026",
+      "url": "https://www.framer.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Squarespace, tarifs pour la France (fichier de prix mis à jour le 5 octobre 2026), lus le 28 décembre 2026",
+      "url": "https://fr.squarespace.com/tarification",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify, tarifs, lus le 28 décembre 2026",
+      "url": "https://www.shopify.com/fr/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Wix, forfaits site, lus le 28 décembre 2026",
+      "url": "https://fr.wix.com/upgrade/website",
+      "type": "enterprise"
+    },
+    {
+      "name": "Patchstack, State of WordPress Security in 2026 (mis à jour le 25 février 2026), lu le 28 décembre 2026",
+      "url": "https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/",
+      "type": "enterprise"
+    },
+    {
+      "name": "La Fabrique du Net, Les 10 meilleurs CMS en 2026 (mis à jour le 17 décembre 2026), lu le 28 décembre 2026",
+      "url": "https://www.lafabriquedunet.fr/creation-site-vitrine/definition-guide-choisir-cms/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Tandem, On a refait notre site web avec l'IA (mis à jour le 17 novembre 2026), lu le 28 décembre 2026",
+      "url": "https://www.wearetandem.ai/fr/blog/tandem/creer-site-web-ia-claude-design-code",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Qu'est-ce qu'un CMS ?",
+      "a": "Un CMS (système de gestion de contenu) est le logiciel qui permet de modifier les pages d'un site sans toucher au code : on écrit dans un formulaire, il publie. WordPress, Wix, Squarespace, Webflow et Framer en sont. Un site peut aussi s'en passer : ses pages sont alors des fichiers, modifiés par un développeur ou par un assistant IA."
+    },
+    {
+      "q": "Quel est le CMS le plus utilisé ?",
+      "a": "WordPress, de loin. Selon W3Techs au 28 décembre 2026, il fait tourner 37,6 % de tous les sites, soit 57,3 % des sites qui utilisent un CMS connu. Suivent Shopify (5,6 % des sites), Wix (4,1 %) et Squarespace (2,4 %). Le plus utilisé n'est pas pour autant le moins cher à entretenir."
+    },
+    {
+      "q": "WordPress.org ou WordPress.com : quelle différence ?",
+      "a": "WordPress.org est le logiciel libre, gratuit, que l'on installe chez l'hébergeur de son choix : mises à jour et sauvegardes sont à votre charge. WordPress.com est le service hébergé de la société Automattic : vous payez un abonnement, il s'occupe du serveur. Toutes ses formules payantes, la moins chère comprise, acceptent les extensions."
+    },
+    {
+      "q": "CMS ou créateur de site comme Wix : que choisir ?",
+      "a": "Un créateur de site (Wix, Squarespace) réunit le logiciel, l'hébergement et le support dans un abonnement : rien à installer, mais vous restez chez lui. Un CMS installable comme WordPress se déplace d'un hébergeur à l'autre, au prix de l'entretien. Pour un site de dix pages que personne ne veut administrer, le créateur suffit."
+    },
+    {
+      "q": "Qu'est-ce qu'un CMS headless ?",
+      "a": "Un CMS headless (« sans tête ») garde les contenus et les sert à un site construit à part, par exemple avec Astro. Il convient quand plusieurs supports lisent les mêmes contenus, ou quand une équipe éditoriale veut un formulaire sans toucher au site. Pour une PME qui publie une page par mois, il ajoute une brique à payer et à relier."
+    },
+    {
+      "q": "Quel CMS est le meilleur pour le SEO ?",
+      "a": "Aucun ne classe un site à lui seul. Ce qui compte : un site rapide, des titres et des adresses que l'on peut régler, des redirections 301, et du contenu qui répond aux questions de vos clients. WordPress, Wix, Squarespace, Webflow et Framer le permettent ; vérifiez seulement les redirections, absentes de l'offre Basic de Framer."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Qu'est-ce qu'un CMS ?",
+      "a": "Un CMS (système de gestion de contenu) est le logiciel qui permet de modifier les pages d'un site sans toucher au code : on écrit dans un formulaire, il publie. WordPress, Wix, Squarespace, Webflow et Framer en sont. Un site peut aussi s'en passer : ses pages sont alors des fichiers, modifiés par un développeur ou par un assistant IA."
+    },
+    {
+      "q": "Quel est le CMS le plus utilisé ?",
+      "a": "WordPress, de loin. Selon W3Techs au 28 décembre 2026, il fait tourner 37,6 % de tous les sites, soit 57,3 % des sites qui utilisent un CMS connu. Suivent Shopify (5,6 % des sites), Wix (4,1 %) et Squarespace (2,4 %). Le plus utilisé n'est pas pour autant le moins cher à entretenir."
+    },
+    {
+      "q": "WordPress.org ou WordPress.com : quelle différence ?",
+      "a": "WordPress.org est le logiciel libre, gratuit, que l'on installe chez l'hébergeur de son choix : mises à jour et sauvegardes sont à votre charge. WordPress.com est le service hébergé de la société Automattic : vous payez un abonnement, il s'occupe du serveur. Toutes ses formules payantes, la moins chère comprise, acceptent les extensions."
+    },
+    {
+      "q": "CMS ou créateur de site comme Wix : que choisir ?",
+      "a": "Un créateur de site (Wix, Squarespace) réunit le logiciel, l'hébergement et le support dans un abonnement : rien à installer, mais vous restez chez lui. Un CMS installable comme WordPress se déplace d'un hébergeur à l'autre, au prix de l'entretien. Pour un site de dix pages que personne ne veut administrer, le créateur suffit."
+    },
+    {
+      "q": "Qu'est-ce qu'un CMS headless ?",
+      "a": "Un CMS headless (« sans tête ») garde les contenus et les sert à un site construit à part, par exemple avec Astro. Il convient quand plusieurs supports lisent les mêmes contenus, ou quand une équipe éditoriale veut un formulaire sans toucher au site. Pour une PME qui publie une page par mois, il ajoute une brique à payer et à relier."
+    },
+    {
+      "q": "Quel CMS est le meilleur pour le SEO ?",
+      "a": "Aucun ne classe un site à lui seul. Ce qui compte : un site rapide, des titres et des adresses que l'on peut régler, des redirections 301, et du contenu qui répond aux questions de vos clients. WordPress, Wix, Squarespace, Webflow et Framer le permettent ; vérifiez seulement les redirections, absentes de l'offre Basic de Framer."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Comparatif CMS",
+      "kicker_en": "§ CMS comparison",
+      "h1_fr": "Quel CMS choisir pour <i class=\"acc\">une PME</i> ?",
+      "h1_en": "Which CMS for <i class=\"acc\">an SME</i>?",
+      "lede_fr": "Un CMS est le logiciel qui permet de modifier son site sans code. Le bon choix tient moins au classement des outils qu'à une question : qui, chez vous, changera les pages, et combien de fois par mois. Pour une PME, l'abonnement compte moins que le temps passé à entretenir l'outil ou à attendre quelqu'un pour changer une phrase.",
+      "lede_en": "A CMS is the software that lets you edit your website without code. The right choice depends less on rankings than on one question: who in your company will change the pages, and how often. I compare WordPress, Wix, Squarespace, Webflow, Framer and the CMS-free site on their public prices and what they cost afterwards.",
+      "badges": [
+        {
+          "label_fr": "WordPress : 37,6 % des sites du monde",
+          "label_en": "WordPress: 37.6% of all websites"
+        },
+        {
+          "label_fr": "91 % des failles WordPress dans les extensions",
+          "label_en": "91% of WordPress flaws are in plugins"
+        },
+        {
+          "label_fr": "Webflow et Framer : un abonnement par éditeur",
+          "label_en": "Webflow and Framer: one seat per editor"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/quel-cms-trois-maisons-paper.webp",
+        "alt_fr": "À une fourche, un employé hésite entre une tour en travaux, un cube fermé et une pile de feuilles légères",
+        "alt_en": "At a fork, an employee hesitates between a tower under repair, a closed cube and a light stack of sheets",
+        "side": "right"
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Quel CMS choisir ?",
+      "question_en": "Which CMS should you choose?",
+      "term_fr": "La réponse courte",
+      "term_en": "The short answer",
+      "answer_fr": "Vous avez déjà un site qui marche : gardez son CMS et faites-le piloter par un assistant IA. Personne ne veut administrer quoi que ce soit : Squarespace ou Wix. Vous vendez en ligne : Shopify. Un graphiste veut garder la main sur le dessin : Webflow ou Framer. Vous partez de zéro et vous parlez déjà à ChatGPT ou à Claude tous les jours : un site sans CMS, en fichiers, modifié par l'assistant.",
+      "answer_en": "You already have a site that works: keep its CMS and have an AI assistant operate it. Nobody wants to administer anything: Squarespace or Wix. You sell online: Shopify. A designer wants control of the layout: Webflow or Framer. You start from scratch and already talk to ChatGPT or Claude daily: a CMS-free site, made of files, edited by the assistant."
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Mon avis",
+      "kicker_en": "§ Mon avis",
+      "heading_fr": "Quel CMS selon votre situation ?",
+      "heading_en": "Quel CMS selon votre situation ?",
+      "items": [
+        {
+          "label_fr": "Votre site WordPress ou Wix amène déjà des demandes : n'en changez pas. Une migration demande de reprendre chaque page et de rediriger chaque ancienne adresse, avec un risque sur vos positions le temps que Google relise le site. Faites plutôt piloter l'outil par un assistant IA.",
+          "label_en": "Votre site WordPress ou Wix amène déjà des demandes : n'en changez pas. Une migration demande de reprendre chaque page et de rediriger chaque ancienne adresse, avec un risque sur vos positions le temps que Google relise le site. Faites plutôt piloter l'outil par un assistant IA."
+        },
+        {
+          "label_fr": "Dix pages, une personne qui les modifie deux fois par an, aucune envie d'administrer : Squarespace ou Wix. L'abonnement comprend l'hébergement, les mises à jour et le support.",
+          "label_en": "Dix pages, une personne qui les modifie deux fois par an, aucune envie d'administrer : Squarespace ou Wix. L'abonnement comprend l'hébergement, les mises à jour et le support."
+        },
+        {
+          "label_fr": "Vous voulez des centaines de pages, un blog et des extensions pour tout : WordPress. Prévoyez quelqu'un pour les mises à jour, chaque mois.",
+          "label_en": "Vous voulez des centaines de pages, un blog et des extensions pour tout : WordPress. Prévoyez quelqu'un pour les mises à jour, chaque mois."
+        },
+        {
+          "label_fr": "Un graphiste dessine le site et veut le régler au pixel : Webflow ou Framer. Comptez un siège payant par personne qui modifie.",
+          "label_en": "Un graphiste dessine le site et veut le régler au pixel : Webflow ou Framer. Comptez un siège payant par personne qui modifie."
+        },
+        {
+          "label_fr": "Vous vendez des produits en ligne : Shopify, qui porte paiement, stock et livraison. Un CMS de site vitrine n'est pas fait pour ça.",
+          "label_en": "Vous vendez des produits en ligne : Shopify, qui porte paiement, stock et livraison. Un CMS de site vitrine n'est pas fait pour ça."
+        },
+        {
+          "label_fr": "Vous partez de zéro, vous voulez un site rapide et vous travaillez déjà avec un assistant IA : un site sans CMS, en fichiers. Vous demandez la modification en français, l'assistant l'écrit et la publie.",
+          "label_en": "Vous partez de zéro, vous voulez un site rapide et vous travaillez déjà avec un assistant IA : un site sans CMS, en fichiers. Vous demandez la modification en français, l'assistant l'écrit et la publie."
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Prix",
+      "heading_fr": "Combien coûte un CMS, abonnement par abonnement ?",
+      "heading_en": "Combien coûte un CMS, abonnement par abonnement ?",
+      "caption_fr": "Prix publics relevés le 28 décembre 2026, paiement à l'année sauf mention contraire. Les devises et les taxes sont celles des pages des éditeurs : comparez à unité égale.",
+      "caption_en": "Prix publics relevés le 28 décembre 2026, paiement à l'année sauf mention contraire. Les devises et les taxes sont celles des pages des éditeurs : comparez à unité égale.",
+      "columns_fr": [
+        "Outil",
+        "Offre d'entrée utile",
+        "Offre qu'une PME finit par prendre",
+        "Ce qui s'ajoute"
+      ],
+      "columns_en": [
+        "Outil",
+        "Offre d'entrée utile",
+        "Offre qu'une PME finit par prendre",
+        "Ce qui s'ajoute"
+      ],
+      "rows_fr": [
+        [
+          "WordPress.com (hébergé)",
+          "Personnel, 48 € HT par an",
+          "Business, 300 € HT par an : sauvegardes en temps réel, site de test, support prioritaire",
+          "Le temps de mise à jour des extensions, sur WordPress installé chez un hébergeur"
+        ],
+        [
+          "Squarespace",
+          "Basic, 12 € par mois, TVA comprise",
+          "Core, 18 € par mois TVA comprise : contributeurs illimités",
+          "Des frais sur les ventes de la boutique selon l'offre"
+        ],
+        [
+          "Wix",
+          "Light : deux collaborateurs, pas de paiement en ligne",
+          "Business : dix collaborateurs, boutique standard",
+          "Prix affichés selon le pays ; promotion en cours jusqu'au 31 décembre 2026, comparez le prix plein"
+        ],
+        [
+          "Webflow",
+          "Basic, 15 $ HT par mois et par site, sans CMS",
+          "Premium, 25 $ HT par mois et par site, avec le CMS",
+          "Un siège par personne qui modifie : 39 $ par mois pour un siège complet"
+        ],
+        [
+          "Framer",
+          "Basic, 10 € par mois, 30 pages",
+          "Pro, 30 € par mois, 150 pages et redirections",
+          "20 € par mois par éditeur en plus ; taxes en sus"
+        ],
+        [
+          "Shopify (boutique)",
+          "Basic, 29 $ par mois",
+          "Grow, 79 $ par mois",
+          "Des frais par paiement par carte, selon l'offre"
+        ],
+        [
+          "Site sans CMS (Astro, Hugo)",
+          "Aucun abonnement de CMS",
+          "L'hébergement et l'abonnement à votre assistant IA",
+          "Quelqu'un pour vérifier ce que l'assistant publie"
+        ]
+      ],
+      "rows_en": [
+        [
+          "WordPress.com (hosted)",
+          "Personal, €48 excl. VAT per year",
+          "Business, €300 excl. VAT per year: real-time backups, staging site, priority support",
+          "Time spent updating plugins, on self-hosted WordPress"
+        ],
+        [
+          "Squarespace",
+          "Basic, €12 per month incl. VAT",
+          "Core, €18 per month: unlimited contributors",
+          "Store transaction fees depending on the plan"
+        ],
+        [
+          "Wix",
+          "Light: two collaborators, no online payments",
+          "Business: ten collaborators, standard store",
+          "Prices shown by country; promotion until 31 December 2026, compare the full price"
+        ],
+        [
+          "Webflow",
+          "Basic, $15 excl. tax per month per site, no CMS",
+          "Premium, $25 excl. tax per month per site, with CMS",
+          "One seat per editor: $39 per month for a full seat"
+        ],
+        [
+          "Framer",
+          "Basic, €10 per month, 30 pages",
+          "Pro, €30 per month, 150 pages and redirects",
+          "€20 per month per extra editor; tax extra"
+        ],
+        [
+          "Shopify (store)",
+          "Basic, $29 per month",
+          "Grow, $79 per month",
+          "Card payment fees depending on the plan"
+        ],
+        [
+          "CMS-free site (Astro, Hugo)",
+          "No CMS subscription",
+          "Hosting and your AI assistant subscription",
+          "Someone to check what the assistant publishes"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"trois-questions\">Trois questions à poser avant de comparer</h2>\n<p><strong>Qui modifie le site, et combien de fois ?</strong> Une personne qui change deux pages par an n'a pas besoin du même outil qu'une équipe qui publie chaque semaine. Chez Webflow et Framer, chaque éditeur ajoute un abonnement ; chez Squarespace Core, les contributeurs sont illimités. Si cinq personnes publient chaque semaine, regardez d'abord Squarespace Core ou WordPress, qui ne facturent pas chaque éditeur.</p>\n<p><strong>Combien de pages, dans trois ans ?</strong> Framer Basic s'arrête à 30 pages, Webflow Basic n'a pas de CMS du tout : il convient aux sites qui ne bougent pas. Un blog qui grossit d'un article par semaine pousse vers une offre au-dessus.</p>\n<p><strong>Que paierez-vous dans trois ans ?</strong> Le prix d'entrée trompe, parce qu'il se multiplie. Exemple illustratif, pour un site de dix pages et une seule personne qui le modifie, sur 36 mois, aux prix du tableau :</p>\n<table><thead><tr><th>Option</th><th>Le calcul</th><th>Trois ans</th></tr></thead><tbody>\n<tr><td>Squarespace Core</td><td>18 € × 36</td><td>648 € TVA comprise</td></tr>\n<tr><td>WordPress.com Business</td><td>300 € × 3</td><td>900 € HT</td></tr>\n<tr><td>Webflow Premium</td><td>25 $ × 36, puis avec un siège complet : (25 + 39) $ × 36</td><td>900 $ HT, ou 2 304 $ HT avec le siège</td></tr>\n<tr><td>Framer Pro</td><td>30 € × 36</td><td>1 080 € hors taxes</td></tr>\n</tbody></table>\n<p>Les devises et les taxes diffèrent, mais l'ordre de grandeur se lit : hors siège Webflow, les quatre abonnements restent autour de mille sur trois ans. Ce qui fait la différence, c'est le temps : celui de mettre à jour un WordPress installé chez un hébergeur, ou celui que vous passez à attendre quelqu'un pour changer une phrase.</p>\n<h2 id=\"wordpress-entretien\">WordPress : l'outil le plus répandu, et celui qu'on entretient</h2>\n<p>Selon <a href=\"https://w3techs.com/technologies/overview/content_management\" rel=\"noopener noreferrer\" target=\"_blank\">W3Techs</a>, WordPress fait tourner 37,6 % des sites du monde au 28 décembre 2026, soit 57,3 % des sites dont le CMS est connu. Cette avance a un revers, les extensions. D'après le <a href=\"https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">rapport 2026 de Patchstack</a>, 11 334 nouvelles failles ont été trouvées dans l'écosystème WordPress en 2025, dont 91 % dans les extensions et 6 seulement dans le cœur du logiciel ; 46 % n'avaient pas de correctif au moment d'être rendues publiques.</p>\n<p>Pour une PME, un WordPress installé chez un hébergeur demande quelqu'un qui applique les mises à jour chaque mois et garde peu d'extensions. Sans cette personne, prenez la version hébergée, WordPress.com, ou un outil où l'éditeur s'en charge.</p>",
+      "html_en": "<h2 id=\"trois-questions\">Trois questions à poser avant de comparer</h2>\n<p><strong>Qui modifie le site, et combien de fois ?</strong> Une personne qui change deux pages par an n'a pas besoin du même outil qu'une équipe qui publie chaque semaine. Chez Webflow et Framer, chaque éditeur ajoute un abonnement ; chez Squarespace Core, les contributeurs sont illimités. Si cinq personnes publient chaque semaine, regardez d'abord Squarespace Core ou WordPress, qui ne facturent pas chaque éditeur.</p>\n<p><strong>Combien de pages, dans trois ans ?</strong> Framer Basic s'arrête à 30 pages, Webflow Basic n'a pas de CMS du tout : il convient aux sites qui ne bougent pas. Un blog qui grossit d'un article par semaine pousse vers une offre au-dessus.</p>\n<p><strong>Que paierez-vous dans trois ans ?</strong> Le prix d'entrée trompe, parce qu'il se multiplie. Exemple illustratif, pour un site de dix pages et une seule personne qui le modifie, sur 36 mois, aux prix du tableau :</p>\n<table><thead><tr><th>Option</th><th>Le calcul</th><th>Trois ans</th></tr></thead><tbody>\n<tr><td>Squarespace Core</td><td>18 € × 36</td><td>648 € TVA comprise</td></tr>\n<tr><td>WordPress.com Business</td><td>300 € × 3</td><td>900 € HT</td></tr>\n<tr><td>Webflow Premium</td><td>25 $ × 36, puis avec un siège complet : (25 + 39) $ × 36</td><td>900 $ HT, ou 2 304 $ HT avec le siège</td></tr>\n<tr><td>Framer Pro</td><td>30 € × 36</td><td>1 080 € hors taxes</td></tr>\n</tbody></table>\n<p>Les devises et les taxes diffèrent, mais l'ordre de grandeur se lit : hors siège Webflow, les quatre abonnements restent autour de mille sur trois ans. Ce qui fait la différence, c'est le temps : celui de mettre à jour un WordPress installé chez un hébergeur, ou celui que vous passez à attendre quelqu'un pour changer une phrase.</p>\n<h2 id=\"wordpress-entretien\">WordPress : l'outil le plus répandu, et celui qu'on entretient</h2>\n<p>Selon <a href=\"https://w3techs.com/technologies/overview/content_management\" rel=\"noopener noreferrer\" target=\"_blank\">W3Techs</a>, WordPress fait tourner 37,6 % des sites du monde au 28 décembre 2026, soit 57,3 % des sites dont le CMS est connu. Cette avance a un revers, les extensions. D'après le <a href=\"https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/\" rel=\"noopener noreferrer\" target=\"_blank\">rapport 2026 de Patchstack</a>, 11 334 nouvelles failles ont été trouvées dans l'écosystème WordPress en 2025, dont 91 % dans les extensions et 6 seulement dans le cœur du logiciel ; 46 % n'avaient pas de correctif au moment d'être rendues publiques.</p>\n<p>Pour une PME, un WordPress installé chez un hébergeur demande quelqu'un qui applique les mises à jour chaque mois et garde peu d'extensions. Sans cette personne, prenez la version hébergée, WordPress.com, ou un outil où l'éditeur s'en charge.</p>"
+    },
+    {
+      "type": "editorial-callout",
+      "background": "paper",
+      "variant": "warn",
+      "size": "md",
+      "body_fr": "Je dis d'où je parle. Chez Waimia, un site neuf se fait sans CMS, en fichiers, avec Astro : c'est ce que nous construisons, et mon avis s'en ressent. Les autres outils sont comparés sur ce que leurs éditeurs publient.",
+      "body_en": "Full disclosure: at Waimia, a new site is built without a CMS, as files, with Astro. That is what we build, and my opinion reflects it. The other tools are compared on what their vendors publish."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"site-existant\">Vous avez déjà un site : le garder ou en changer ?</h2>\n<p>Changer d'outil veut dire reprendre chaque page, poser une redirection 301 par ancienne adresse et surveiller ses positions pendant des semaines. La méthode est dans <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">refondre son site sans perdre son trafic</a>. Faites-le si l'outil vous bloque vraiment : un abonnement trop cher pour ce qu'il sert, des pages que personne ne sait plus modifier, un site lent que l'éditeur ne corrigera pas.</p>\n<p>Sinon, gardez-le et changez la façon de vous en servir. Les éditeurs ouvrent leurs outils aux assistants IA : <a href=\"https://webflow.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a> et <a href=\"https://www.framer.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Framer</a> annoncent sur leur page de prix un serveur MCP, le connecteur qui laisse un assistant comme Claude ou ChatGPT lire et modifier le site. Vous écrivez « ajoute la date de l'atelier de mars sur la page agenda », l'assistant prépare la modification, vous la relisez, puis il la publie. Je détaille ces deux portes pour <a href=\"/services/wordpress\">WordPress</a> et pour <a href=\"/services/webflow\">Webflow, Framer ou Wix</a>.</p>\n<h2 id=\"sans-cms\">Le site sans CMS : pour qui, et ses limites</h2>\n<p>Un site sans CMS est un ensemble de fichiers : du texte, des images, une mise en page, rangés dans un dossier versionné. Un outil comme Astro les assemble en pages très rapides, servies sans base de données. Longtemps, il fallait un développeur pour changer une virgule. Avec un assistant IA qui écrit dans ces fichiers, l'équipe demande la modification en français, la relit, puis l'assistant la publie. Le site tient dans un dossier qui vous appartient : un autre prestataire peut le reprendre.</p>\n<p>C'est ainsi que l'équipe de <a href=\"/cas-clients/createca\">Createca</a>, un organisme de formation bordelais, met à jour son site Astro : en écrivant à un agent IA. Chez nous, un site vitrine de ce type coûte {{prix.web.site.vitrine}} € HT, à prix fixe, et celui d'<a href=\"/cas-clients/amploi\">Amploi</a>, une entreprise adaptée, a été livré en six semaines. L'entretien, facultatif, commence à {{prix.web.maintenance.essentielle}} € HT par mois. La limite, l'agence <a href=\"https://www.wearetandem.ai/fr/blog/tandem/creer-site-web-ia-claude-design-code\" rel=\"noopener noreferrer\" target=\"_blank\">Tandem</a> la dit bien après avoir refait son propre site de cette façon : « Changer deux mots de copywriting peut demander de prompter, attendre la boucle, vérifier, pousser. Là où un CMS classique, c'est 10 secondes. » Pour une équipe qui corrige des fautes toute la journée, un CMS reste plus direct. Pour une PME qui change quelques pages par mois et veut un site rapide sans abonnement de CMS, c'est l'option que je conseille. L'explication complète est sur la page <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>, et la différence entre site statique et dynamique dans <a href=\"/ressources/guides/site-statique-ou-dynamique\">ce guide</a>.</p>\n<h2 id=\"ne-pas-faire\">Ce que je déconseille</h2>\n<ul><li>Choisir sur un classement « top 10 » : celui de <a href=\"https://www.lafabriquedunet.fr/creation-site-vitrine/definition-guide-choisir-cms/\" rel=\"noopener noreferrer\" target=\"_blank\">La Fabrique du Net</a>, mis à jour le 17 décembre 2026, place en tête Strapi, Drupal et Contentful, des outils pour développeurs.</li>\n<li>Comparer un prix en dollars hors taxes à un prix en euros TVA comprise : ramenez tout à la même unité.</li>\n<li>Signer pour le prix promotionnel de la première année sans lire celui du renouvellement.</li>\n<li>Installer vingt extensions WordPress pour éviter d'écrire un cahier des charges : chacune est une mise à jour de plus. Écrivez d'abord le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">cahier des charges du site</a>.</li></ul>",
+      "html_en": "<h2 id=\"site-existant\">Vous avez déjà un site : le garder ou en changer ?</h2>\n<p>Changer d'outil veut dire reprendre chaque page, poser une redirection 301 par ancienne adresse et surveiller ses positions pendant des semaines. La méthode est dans <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">refondre son site sans perdre son trafic</a>. Faites-le si l'outil vous bloque vraiment : un abonnement trop cher pour ce qu'il sert, des pages que personne ne sait plus modifier, un site lent que l'éditeur ne corrigera pas.</p>\n<p>Sinon, gardez-le et changez la façon de vous en servir. Les éditeurs ouvrent leurs outils aux assistants IA : <a href=\"https://webflow.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a> et <a href=\"https://www.framer.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Framer</a> annoncent sur leur page de prix un serveur MCP, le connecteur qui laisse un assistant comme Claude ou ChatGPT lire et modifier le site. Vous écrivez « ajoute la date de l'atelier de mars sur la page agenda », l'assistant prépare la modification, vous la relisez, puis il la publie. Je détaille ces deux portes pour <a href=\"/services/wordpress\">WordPress</a> et pour <a href=\"/services/webflow\">Webflow, Framer ou Wix</a>.</p>\n<h2 id=\"sans-cms\">Le site sans CMS : pour qui, et ses limites</h2>\n<p>Un site sans CMS est un ensemble de fichiers : du texte, des images, une mise en page, rangés dans un dossier versionné. Un outil comme Astro les assemble en pages très rapides, servies sans base de données. Longtemps, il fallait un développeur pour changer une virgule. Avec un assistant IA qui écrit dans ces fichiers, l'équipe demande la modification en français, la relit, puis l'assistant la publie. Le site tient dans un dossier qui vous appartient : un autre prestataire peut le reprendre.</p>\n<p>C'est ainsi que l'équipe de <a href=\"/cas-clients/createca\">Createca</a>, un organisme de formation bordelais, met à jour son site Astro : en écrivant à un agent IA. Chez nous, un site vitrine de ce type coûte {{prix.web.site.vitrine}} € HT, à prix fixe, et celui d'<a href=\"/cas-clients/amploi\">Amploi</a>, une entreprise adaptée, a été livré en six semaines. L'entretien, facultatif, commence à {{prix.web.maintenance.essentielle}} € HT par mois. La limite, l'agence <a href=\"https://www.wearetandem.ai/fr/blog/tandem/creer-site-web-ia-claude-design-code\" rel=\"noopener noreferrer\" target=\"_blank\">Tandem</a> la dit bien après avoir refait son propre site de cette façon : « Changer deux mots de copywriting peut demander de prompter, attendre la boucle, vérifier, pousser. Là où un CMS classique, c'est 10 secondes. » Pour une équipe qui corrige des fautes toute la journée, un CMS reste plus direct. Pour une PME qui change quelques pages par mois et veut un site rapide sans abonnement de CMS, c'est l'option que je conseille. L'explication complète est sur la page <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>, et la différence entre site statique et dynamique dans <a href=\"/ressources/guides/site-statique-ou-dynamique\">ce guide</a>.</p>\n<h2 id=\"ne-pas-faire\">Ce que je déconseille</h2>\n<ul><li>Choisir sur un classement « top 10 » : celui de <a href=\"https://www.lafabriquedunet.fr/creation-site-vitrine/definition-guide-choisir-cms/\" rel=\"noopener noreferrer\" target=\"_blank\">La Fabrique du Net</a>, mis à jour le 17 décembre 2026, place en tête Strapi, Drupal et Contentful, des outils pour développeurs.</li>\n<li>Comparer un prix en dollars hors taxes à un prix en euros TVA comprise : ramenez tout à la même unité.</li>\n<li>Signer pour le prix promotionnel de la première année sans lire celui du renouvellement.</li>\n<li>Installer vingt extensions WordPress pour éviter d'écrire un cahier des charges : chacune est une mise à jour de plus. Écrivez d'abord le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">cahier des charges du site</a>.</li></ul>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-audit-site-internet",
+      "background": "paper-2",
+      "h2_fr": "Avant de changer d'outil : la grille d'audit de votre site",
+      "h2_en": "Avant de changer d'outil : la grille d'audit de votre site"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour continuer",
+      "kicker_en": "§ Pour continuer",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Création de site internet",
+          "title_en": "Création de site internet",
+          "lead_fr": "Un site neuf, en fichiers, que votre équipe modifie en parlant à un assistant.",
+          "lead_en": "Un site neuf, en fichiers, que votre équipe modifie en parlant à un assistant.",
+          "href": "/services/site-web-ia"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Développement web sur mesure",
+          "title_en": "Développement web sur mesure",
+          "lead_fr": "Pourquoi un site sans CMS, avec Astro, et ce qu'il demande.",
+          "lead_en": "Pourquoi un site sans CMS, avec Astro, et ce qu'il demande.",
+          "href": "/services/sur-mesure-headless"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Site statique ou dynamique",
+          "title_en": "Site statique ou dynamique",
+          "lead_fr": "Pourquoi une page fabriquée d'avance s'ouvre plus vite.",
+          "lead_en": "Pourquoi une page fabriquée d'avance s'ouvre plus vite.",
+          "href": "/ressources/guides/site-statique-ou-dynamique"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Questions fréquentes",
+      "h2_fr": "CMS, WordPress, headless : vos autres questions",
+      "h2_en": "CMS, WordPress, headless : vos autres questions",
+      "items": [
+        {
+          "q_fr": "Qu'est-ce qu'un CMS ?",
+          "a_fr": "Un CMS (système de gestion de contenu) est le logiciel qui permet de modifier les pages d'un site sans toucher au code : on écrit dans un formulaire, il publie. WordPress, Wix, Squarespace, Webflow et Framer en sont. Un site peut aussi s'en passer : ses pages sont alors des fichiers, modifiés par un développeur ou par un assistant IA.",
+          "q_en": "Qu'est-ce qu'un CMS ?",
+          "a_en": "Un CMS (système de gestion de contenu) est le logiciel qui permet de modifier les pages d'un site sans toucher au code : on écrit dans un formulaire, il publie. WordPress, Wix, Squarespace, Webflow et Framer en sont. Un site peut aussi s'en passer : ses pages sont alors des fichiers, modifiés par un développeur ou par un assistant IA."
+        },
+        {
+          "q_fr": "Quel est le CMS le plus utilisé ?",
+          "a_fr": "WordPress, de loin. Selon W3Techs au 28 décembre 2026, il fait tourner 37,6 % de tous les sites, soit 57,3 % des sites qui utilisent un CMS connu. Suivent Shopify (5,6 % des sites), Wix (4,1 %) et Squarespace (2,4 %). Le plus utilisé n'est pas pour autant le moins cher à entretenir.",
+          "q_en": "Quel est le CMS le plus utilisé ?",
+          "a_en": "WordPress, de loin. Selon W3Techs au 28 décembre 2026, il fait tourner 37,6 % de tous les sites, soit 57,3 % des sites qui utilisent un CMS connu. Suivent Shopify (5,6 % des sites), Wix (4,1 %) et Squarespace (2,4 %). Le plus utilisé n'est pas pour autant le moins cher à entretenir."
+        },
+        {
+          "q_fr": "WordPress.org ou WordPress.com : quelle différence ?",
+          "a_fr": "WordPress.org est le logiciel libre, gratuit, que l'on installe chez l'hébergeur de son choix : mises à jour et sauvegardes sont à votre charge. WordPress.com est le service hébergé de la société Automattic : vous payez un abonnement, il s'occupe du serveur. Toutes ses formules payantes, la moins chère comprise, acceptent les extensions.",
+          "q_en": "WordPress.org ou WordPress.com : quelle différence ?",
+          "a_en": "WordPress.org est le logiciel libre, gratuit, que l'on installe chez l'hébergeur de son choix : mises à jour et sauvegardes sont à votre charge. WordPress.com est le service hébergé de la société Automattic : vous payez un abonnement, il s'occupe du serveur. Toutes ses formules payantes, la moins chère comprise, acceptent les extensions."
+        },
+        {
+          "q_fr": "CMS ou créateur de site comme Wix : que choisir ?",
+          "a_fr": "Un créateur de site (Wix, Squarespace) réunit le logiciel, l'hébergement et le support dans un abonnement : rien à installer, mais vous restez chez lui. Un CMS installable comme WordPress se déplace d'un hébergeur à l'autre, au prix de l'entretien. Pour un site de dix pages que personne ne veut administrer, le créateur suffit.",
+          "q_en": "CMS ou créateur de site comme Wix : que choisir ?",
+          "a_en": "Un créateur de site (Wix, Squarespace) réunit le logiciel, l'hébergement et le support dans un abonnement : rien à installer, mais vous restez chez lui. Un CMS installable comme WordPress se déplace d'un hébergeur à l'autre, au prix de l'entretien. Pour un site de dix pages que personne ne veut administrer, le créateur suffit."
+        },
+        {
+          "q_fr": "Qu'est-ce qu'un CMS headless ?",
+          "a_fr": "Un CMS headless (« sans tête ») garde les contenus et les sert à un site construit à part, par exemple avec Astro. Il convient quand plusieurs supports lisent les mêmes contenus, ou quand une équipe éditoriale veut un formulaire sans toucher au site. Pour une PME qui publie une page par mois, il ajoute une brique à payer et à relier.",
+          "q_en": "Qu'est-ce qu'un CMS headless ?",
+          "a_en": "Un CMS headless (« sans tête ») garde les contenus et les sert à un site construit à part, par exemple avec Astro. Il convient quand plusieurs supports lisent les mêmes contenus, ou quand une équipe éditoriale veut un formulaire sans toucher au site. Pour une PME qui publie une page par mois, il ajoute une brique à payer et à relier."
+        },
+        {
+          "q_fr": "Quel CMS est le meilleur pour le SEO ?",
+          "a_fr": "Aucun ne classe un site à lui seul. Ce qui compte : un site rapide, des titres et des adresses que l'on peut régler, des redirections 301, et du contenu qui répond aux questions de vos clients. WordPress, Wix, Squarespace, Webflow et Framer le permettent ; vérifiez seulement les redirections, absentes de l'offre Basic de Framer.",
+          "q_en": "Quel CMS est le meilleur pour le SEO ?",
+          "a_en": "Aucun ne classe un site à lui seul. Ce qui compte : un site rapide, des titres et des adresses que l'on peut régler, des redirections 301, et du contenu qui répond aux questions de vos clients. WordPress, Wix, Squarespace, Webflow et Framer le permettent ; vérifiez seulement les redirections, absentes de l'offre Basic de Framer."
+        }
+      ]
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Ingénieur en systèmes IA, Waimia",
+      "role_en": "Founder of Waimia · AI systems engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "28 décembre 2026",
+      "updatedDate": "28 décembre 2026"
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Choisir son CMS",
+      "kicker_en": "§ Choosing your CMS",
+      "h2_fr": "Garder votre site ou en changer ? Montrez-le-moi.",
+      "h2_en": "Keep your site or change it? Show it to me.",
+      "subtitle_fr": "L'audit est gratuit : en 45 minutes, nous regardons votre site, qui le modifie et ce qu'il vous coûte, et vous recevez un avis écrit.",
+      "subtitle_en": "The audit is free: in 45 minutes we look at your site, who edits it and what it costs you, and you get a written opinion.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "How the audit works",
+          "href": "/audit-ia-pme",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

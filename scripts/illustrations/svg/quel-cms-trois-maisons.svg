@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un employé, de dos, s'arrête à une fourche de trois chemins ;
+       à gauche une haute tour couverte d'échafaudages où un ouvrier s'affaire, au centre un
+       cube fermé dont on ne voit qu'une petite porte, à droite une pile de grandes feuilles
+       posées les unes sur les autres, légère, qu'on peut reprendre à la main ».
+       Quel CMS choisir : l'outil qu'on entretient, celui qu'on loue, ou de simples fichiers. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-12 -44 L0 -44 L-10 -2 L-20 -2 Z" fill="{{subject}}"/>
+      <path d="M-1 -44 L12 -44 L18 -2 L8 -2 Z" fill="{{subject}}"/>
+      <rect x="-21" y="-3" width="14" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="8" y="-3" width="14" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <rect y="430" width="1456" height="194" fill="{{ground}}"/>
+  <rect y="430" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+
+  <!-- Trois chemins qui partent de la fourche -->
+  <path d="M700 624 L760 624 L300 434 L262 434 Z" fill="{{soft}}"/>
+  <path d="M712 624 L748 624 L716 434 L690 434 Z" fill="{{soft}}"/>
+  <path d="M700 624 L760 624 L1130 434 L1092 434 Z" fill="{{soft}}"/>
+
+  <!-- À gauche : la tour à échafaudages -->
+  <rect x="190" y="130" width="130" height="300" fill="{{soft}}"/>
+  <path d="M190 130 L255 92 L320 130 Z" fill="{{deep}}"/>
+  <g stroke="{{deep}}" stroke-width="5" fill="none">
+    <path d="M170 430 L170 160 M340 430 L340 160"/>
+    <path d="M170 200 L340 200 M170 260 L340 260 M170 320 L340 320 M170 380 L340 380"/>
+    <path d="M170 200 L340 260 M340 260 L170 320 M170 320 L340 380"/>
+  </g>
+  <rect x="212" y="160" width="22" height="30" fill="{{deep}}"/>
+  <rect x="276" y="220" width="22" height="30" fill="{{deep}}"/>
+  <use href="#man" transform="translate(300 260) scale(0.62)"/>
+
+  <!-- Au centre : le cube fermé -->
+  <rect x="610" y="252" width="200" height="178" fill="{{deep}}"/>
+  <path d="M610 252 L660 222 L860 222 L810 252 Z" fill="{{mid}}"/>
+  <path d="M810 252 L860 222 L860 400 L810 430 Z" fill="{{shadow}}"/>
+  <rect x="694" y="380" width="30" height="50" fill="{{soft}}"/>
+
+  <!-- À droite : la pile de feuilles, légère -->
+  <rect x="996" y="400" width="262" height="30" fill="{{shadow}}" opacity="0.5"/>
+  <rect x="990" y="366" width="270" height="34" fill="{{shape}}"/>
+  <rect x="1004" y="332" width="270" height="34" fill="{{light}}"/>
+  <rect x="984" y="298" width="270" height="34" fill="{{shape}}"/>
+  <rect x="998" y="264" width="270" height="34" fill="{{light}}"/>
+  <rect x="988" y="230" width="270" height="34" fill="{{shape}}"/>
+  <path d="M1180 190 L1300 170 L1310 200 L1190 220 Z" fill="{{light}}"/>
+  <use href="#man" transform="translate(1310 430) scale(1.05)"/>
+
+  <!-- L'employé, de dos, à la fourche -->
+  <use href="#man" transform="translate(735 610) scale(1.55)"/>
+</svg>

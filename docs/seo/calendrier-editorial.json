@@ -424,10 +424,10 @@
         "src/content/outils/charte-ia-entreprise.json et la page /conformite-ia (cohérence des dates)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 101,
       "mesureAttendue": "Page publiée début octobre 2026, absente de la collecte du 4 octobre 2026. Attendu : page indexée, dates toutes sourcées. À juger deux collectes après la mise en production.",
-      "resultat": "Révisé le 16 octobre 2026 (vague 12). Effet à lire dans gsc-performance.json quatre semaines après.",
+      "resultat": "perdu : /blog/ai-act-pme-utilisatrice-ia 262 puis 195 impressions, position 18,4 puis 20,8 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Texte réécrit le 25/12/2026 : aucune correction avant le bilan du 22/02/2027 (32-strategie.md, 6.1).",
       "origine": "docs/seo/feeds.json : le flux de la Commission européenne est suivi pour le calendrier de l'AI Act (reports, lignes directrices), ce qui date la page."
     },
     {
@@ -505,10 +505,10 @@
         "src/lib/internal-mesh.ts"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 101,
       "mesureAttendue": "« Détectée, actuellement non indexée » à la collecte du 4 octobre 2026. Attendu : page explorée puis indexée. À juger deux collectes après la mise en production. Si la page est indexée avant W49, replanifier en révision de contenu ou abandonner.",
-      "resultat": "Révisé le 16 octobre 2026 (vague 12). Effet à lire dans gsc-performance.json quatre semaines après.",
+      "resultat": "perdu : /services/systemes-operationnels-ia 61 puis 64 impressions, position 17,3 puis 42,3 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Texte réécrit les 24 et 25/12/2026 : aucune correction avant le bilan.",
       "origine": "docs/seo/data/latest.json (collecte du 4 octobre 2026), indexation.notIndexed ; trois requêtes suivies visent cette page (keywords.json)."
     },
     {
@@ -1745,10 +1745,10 @@
         "Méthode de Simon du 16 octobre 2026 (mémoire web-site-process-and-packs)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 109,
       "mesureAttendue": "Page indexée et premières impressions sur « audit site internet » (1 300 recherches mensuelles), sans cannibaliser /services/audit-seo-technique. À juger deux collectes après la mise en production.",
-      "resultat": null,
+      "resultat": "gagné : /ressources/outils/grille-audit-site-internet 57 puis 169 impressions, position 14,9 puis 12,6 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Texte repris le 25/12/2026 : le bilan du 22/02/2027 jugera la nouvelle version.",
       "origine": "docs/seo/keywords.json : requête à 1 300 recherches ciblée par une page service ; demande de Simon du 16 octobre 2026 de publier plus d'articles que de guides."
     },
     {
@@ -1796,10 +1796,10 @@
         "https://blog.n8n.io/introducing-n8n-v3 (source primaire, lue le 2 novembre 2026)"
       ],
       "semainePrevue": "2026-W45",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 157,
       "mesureAttendue": "/blog/automatisation-processus-metiers-pme, requête « automatisation des processus métiers » : aucune page du site classée sur la requête à la collecte du 1er novembre 2026 (page hors sitemap). Attendu : page indexée et premières impressions sur la requête, sans classement de /services/systemes-operationnels-ia sur la même requête (sinon règle 4.1-5). À juger à partir de 2026-W48.",
-      "resultat": null,
+      "resultat": "perdu : /services/systemes-operationnels-ia 61 puis 64 impressions, position 17,3 puis 42,3 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Texte réécrit les 24 et 25/12/2026 : aucune correction avant le bilan.",
       "origine": "docs/seo/keywords.json : « automatisation des processus métiers », volume 590, KD 36 (Semrush France, octobre 2026), cible actuelle /services/automatisations (page commerciale). Planifié le 16 octobre 2026 pour garder 6 semaines d'avance après la publication anticipée de trois articles ; orientation de Simon : plus d'articles que de guides."
     },
     {
@@ -2045,10 +2045,10 @@
         "https://www.claudin.tech/blog/ia-ressources-humaines-grille (lu le 26 octobre 2026)"
       ],
       "semainePrevue": "2026-W44",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 139,
       "mesureAttendue": "Guide exact au jour de la relecture (article 113 relu le 26 octobre 2026). /ressources/guides/ai-act-pme-calendrier : indexation et impressions sur 28 jours à la collecte du 25 octobre 2026 à relever en W46 ; attendu : page indexée.",
-      "resultat": null,
+      "resultat": "perdu : /blog/ai-act-pme-utilisatrice-ia 262 puis 195 impressions, position 18,4 puis 20,8 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Texte réécrit le 25/12/2026 : aucune correction avant le bilan.",
       "origine": "docs/seo/data/latest.json du 25 octobre 2026, feeds.entries : ActuIA du 22 octobre 2026 (« AI Act : la première norme harmonisée ne couvre que le système qualité ») ; entrées Journal du Net et ActuIA du 15 octobre 2026 (collecte du 18 octobre) sur le calendrier."
     },
     {
@@ -3110,10 +3110,10 @@
         "https://claude.com/connectors/intercom (lu le 28 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/32238414d140885cd9ebbe33e8ebdae736e7346b",
       "mesureAttendue": "Page indexée à la collecte suivante ; impressions sur la requête cible.",
-      "resultat": null,
+      "resultat": "perdu (premier relevé) : /services/agent-support-client 318 puis 323 impressions, position 46,6 puis 55,1 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Page non réécrite le 25/12 ; second « perdu » au prochain lundi = correction.",
       "origine": "Relecture sceptique du 30 octobre 2026 de /blog/ia-sav-pme : la vraie alternative d'une PME équipée (le module IA de son outil de tickets) n'est comparée par aucune page lue ce jour (HubSpot, Aircall, Supportbench, Kayro). Volume non mesuré."
     },
     {
@@ -3288,10 +3288,10 @@
         "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data"
       ],
       "semainePrevue": "2026-W44",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 156,
       "mesureAttendue": "Page indexée deux collectes après la mise en production ; les douze billets de la série indexés (indexation de latest.json) à partir de 2026-W47.",
-      "resultat": null,
+      "resultat": "stable : /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme 138 puis 136 impressions, position 7,4 puis 7,6 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées).",
       "origine": "Question de Simon du 1er novembre 2026 sur les titres et la structure identiques de la série ; mesure du même jour : 10 titres sur 12 finissent par la même formule, 6 intertitres communs aux 12 billets, 13 % de suites de 5 mots partagées en moyenne (29 % au plus)."
     },
     {
@@ -3307,10 +3307,10 @@
         "https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-and-team-plans"
       ],
       "semainePrevue": "2026-W46",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 165,
       "mesureAttendue": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme, requête « claude team vs chatgpt business » : aucune impression sur 28 jours à la collecte du 8 novembre 2026 ; page « Google ne reconnaît pas cette URL » à la collecte du 1er novembre 2026. Attendu : page indexée et premières impressions. À juger à partir de 2026-W48.",
-      "resultat": null,
+      "resultat": "stable : /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme 138 puis 136 impressions, position 7,4 puis 7,6 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées).",
       "origine": "Flux du 29 octobre 2026 (Simon Willison, « API credits benefit for eligible ChatGPT subscriptions ») et du 30 octobre 2026 (ActuIA, prix de ChatGPT Pro), sources primaires d'OpenAI lues le 2 novembre 2026."
     },
     {
@@ -3663,9 +3663,9 @@
     {
       "type": "article",
       "semainePrevue": "2026-W50",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/4750de343df89a66dcd0524dd17bb6f0dbaf5648",
-      "resultat": null,
+      "resultat": "gagné : /blog/questionnaire-securite-ia 85 puis 112 impressions, position 13,1 puis 12,8 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées).",
       "id": "idee-portail-achat-questionnaire-securite",
       "titreProvisoire": "Questionnaire de sécurité dans un portail d'achat : préparer ses réponses hors du portail",
       "requeteCible": "questionnaire sécurité portail fournisseur",
@@ -3691,9 +3691,9 @@
     {
       "type": "article",
       "semainePrevue": "2026-W47",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/8eae0fda9a0132bad3ce309dc44806ebc1cc8bc1",
-      "resultat": null,
+      "resultat": "gagné : /blog/questionnaire-securite-ia 85 puis 112 impressions, position 13,1 puis 12,8 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées).",
       "id": "idee-ai-caiq-questionnaire-ia",
       "titreProvisoire": "AI-CAIQ : les questions de sécurité sur l'IA que vos clients vont poser",
       "requeteCible": "ai-caiq",
@@ -5028,10 +5028,10 @@
         "Premiers résultats de « ai act pme »"
       ],
       "semainePrevue": "2026-W51",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/d93079f687d1da573903c313bc97b8adaed4be18",
       "mesureAttendue": "/blog/ai-act-pme-utilisatrice-ia, requête « ai act pme » : position 11,7 et 40 impressions sur 28 jours à la collecte du 20 décembre 2026 (16,3 et 48 au 7 décembre). Attendu : position sous 10. À juger deux collectes après la mise en production.",
-      "resultat": null,
+      "resultat": "perdu : /blog/ai-act-pme-utilisatrice-ia 262 puis 195 impressions, position 18,4 puis 20,8 (docs/seo/data/2026-W52/gsc-performance.json, 28 jours au 24/12/2026 contre les 28 précédents, ancres additionnées). Texte réécrit le 25/12/2026 : aucune correction avant le bilan.",
       "origine": "performance.strikingDistance de la collecte du 7 décembre 2026 : « ai act pme », position 16,3, 48 impressions (première ligne)."
     },
     {
@@ -5831,13 +5831,20 @@
       "requeteCible": "application métier",
       "intention": "Comprendre ce qu'est une application métier, voir des exemples, savoir quand la faire construire.",
       "urlCible": "/blog/application-metier-exemples-pme",
-      "angle": "Première page de la semaine : elle amène des acheteurs et recule à chaque relevé depuis W48. Lire les premiers résultats de « application métier », « logiciel métier » et « application métier définition » ; dire ce que les pages passées devant répondent et que le billet ne dit pas ; le compléter en tête, sans toucher à l'offre, qui reste au service. Le texte a déjà été complété le 25 décembre 2026 : partir de cette version, ne rien défaire avant le bilan (docs/state/32-strategie.md, 6.1).",
+      "angle": "Première page de la semaine : elle amène des acheteurs et recule à chaque relevé depuis W48. Lire les premiers résultats de « application métier », « logiciel métier » et « application métier définition » ; dire ce que les pages passées devant répondent et que le billet ne dit pas ; le compléter en tête, sans toucher à l'offre, qui reste au service. Le texte a déjà été complété le 25 décembre 2026 : partir de cette version, ne rien défaire avant le bilan (docs/state/32-strategie.md, 6.1). Fait le 28/12/2026 : lecture des premiers résultats (lonestone.io, justai.fr, tellao.com, ondev.fr, ziema.fr, appvizer.fr, ymhb-web.com, knowmore365.com) ; ajout d’une partie « Application métier, logiciel métier, progiciel, ERP, SaaS : quelles différences ? » (tableau des cinq mots et de la question à laquelle chacun répond, définitions de l’OQLF, de FranceTerme et du Journal officiel du 1er janvier 2013, familles ERP, CRM, SIRH, GMAO) et de deux questions de FAQ ; rien de défait.",
       "sourcesALire": [
-        "Premiers résultats de « application métier », « logiciel métier » et « application métier définition », lus le jour de la révision",
-        "docs/seo/data/2026-W48 à 2026-W52, gsc-performance.json, lignes à ancre additionnées"
+        "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/26573369/application-dentreprise",
+        "https://www.culture.fr/franceterme/terme/INFO190",
+        "https://www.education.gouv.fr/bo/13/Hebdo6/CTNX1242099K.htm",
+        "https://lonestone.io/blog/application-metier",
+        "https://justai.fr/fr/blog/application-metier-definition-exemples",
+        "https://www.tellao.com/blog/application-metier",
+        "https://www.ondev.fr/guide/application-metier/",
+        "https://www.ziema.fr/blog/application-metier-definition-exemples-concrets-secteur",
+        "https://www.ziema.fr/blog/logiciel-metier-definition-exemples-difference-progiciel"
       ],
       "semainePrevue": "2026-W53",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
       "mesureAttendue": "Requêtes suivies, 28 jours du 26 octobre au 22 novembre puis du 23 novembre au 20 décembre 2026 : « application métier » 680 puis 543 impressions, position 26,9 puis 28,5 ; « logiciel métier » 221 puis 15 ; « application métier définition » 295 puis 334, position 23,0 puis 41,6. Attendu au bilan : « application métier » sous 25, et la page au-dessus de 2 029 impressions.",
       "resultat": null,
@@ -5850,16 +5857,29 @@
       "requeteCible": "quel cms",
       "intention": "Choisir l'outil d'un site neuf, ou décider de garder celui qu'on a.",
       "urlCible": "/ressources/comparatifs/quel-cms-choisir",
-      "angle": "Hypothèse à vérifier dans les résultats : ils rangent des outils par notes. Apport : trois questions (qui modifie le site, combien de pages, ce qu'on paie dans trois ans), puis la position de Waimia, dite comme telle : garder son CMS et le piloter par l'IA, ou un site en fichiers que l'équipe modifie en parlant à un assistant. Lie /services/sur-mesure-headless, /services/wordpress et /ressources/guides/site-statique-ou-dynamique, sans répéter leur texte ; « webflow ou wordpress » appartient à /services/webflow, que l'article lie aussi.",
+      "angle": "Lu le 28/12/2026 : les premiers résultats (HubSpot 2023, La Fabrique du Net, OVHcloud, Hostinger, Clubic, Codeur, Digitiz, Kinsta, Journal du Geek) rangent des outils par notes, citent des parts de marché périmées ou mélangées (30, 43 %, « deux tiers »), ne comparent pas les prix à unité égale et oublient le site existant, la sécurité chiffrée des extensions et l’IA comme interface d’édition. Apport : prix relevés à la source, coût sur trois ans, nombre d’éditeurs, W3Techs (37,6 % des sites, 57,3 % des CMS), Patchstack 2026, garder son site et le piloter par l’IA, site sans CMS avec sa limite (Tandem), position de Waimia dite comme telle.",
       "sourcesALire": [
-        "Premiers résultats de « quel cms » et « meilleur cms »",
-        "Pages de prix de WordPress.com, Webflow, Wix, Shopify, lues le jour de la rédaction",
-        "src/content/cases/createca.json, src/content/cases/amploi.json"
+        "https://w3techs.com/technologies/overview/content_management",
+        "https://wordpress.com/fr/pricing/",
+        "https://webflow.com/pricing",
+        "https://www.framer.com/pricing",
+        "https://fr.squarespace.com/tarification",
+        "https://www.shopify.com/fr/tarifs",
+        "https://fr.wix.com/upgrade/website",
+        "https://patchstack.com/whitepaper/state-of-wordpress-security-in-2026/",
+        "https://www.wearetandem.ai/fr/blog/tandem/creer-site-web-ia-claude-design-code",
+        "https://blog.hubspot.fr/website/quel-cms-choisir",
+        "https://www.lafabriquedunet.fr/creation-site-vitrine/definition-guide-choisir-cms/",
+        "https://www.ovhcloud.com/fr/learn/comparatif-cms-open-source/",
+        "https://www.hostinger.com/fr/tutoriels/meilleurs-cms/",
+        "https://www.clubic.com/hebergement/guide-376515-meilleurs-cms.html",
+        "https://www.codeur.com/blog/cms-site-vitrine/",
+        "https://digitiz.fr/blog/meilleurs-cms/"
       ],
       "semainePrevue": "2026-W53",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production ; aucune page voisine ne perd la sienne.",
+      "mesureAttendue": "/ressources/comparatifs/quel-cms-choisir, requêtes « quel cms » et « meilleur cms » : 0 impression au 28/12/2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production ; aucune page du silo web ne perd la sienne. À juger à partir de 2027-W02.",
       "resultat": null,
       "origine": "Demande mesurée dans les exports du 23 novembre au 2 décembre 2026 (docs/state/25-keywords-en-attente.json, sans_page) ; aucun titre du site ne porte la question. Article neuf de la semaine (docs/state/32-strategie.md, 8.2). Ajouté le 25 décembre 2026."
     },
@@ -6026,6 +6046,25 @@
       "mesureAttendue": "/services/site-internet-artisan, requêtes « création site internet artisan » et « création site internet paysagiste » : aucune impression sur 28 jours (collecte du 26 décembre 2026). Attendu : page indexée et premières impressions sur l’une des deux. À juger à partir de 2027-W02.",
       "resultat": null,
       "origine": "docs/state/32-strategie.md, 6.5, deuxième ligne, et 2.2 (« création site internet paysagiste », 110) ; aucune entrée du calendrier ne visait la page depuis le 26 décembre 2026. Ajouté le 27 décembre 2026."
+    },
+    {
+      "id": "idee-claude-sheets-ou-excel",
+      "type": "révision",
+      "titreProvisoire": "Claude pour Excel ou Claude dans Google Sheets : lequel pour la comptabilité d’une PME",
+      "requeteCible": "claude excel",
+      "intention": "Choisir entre les deux intégrations de Claude dans un tableur.",
+      "urlCible": "/ressources/guides/claude-finance-pme",
+      "angle": "Hypothèse : une partie qui compare les deux intégrations sur les seules fonctions documentées par Anthropic, dans la page qui porte déjà Claude et la finance. À confirmer par la lecture des premiers résultats et de l’aide d’Anthropic le jour de la révision.",
+      "sourcesALire": [
+        "https://tensoria.fr/blog/claude-sheets-ou-claude-pour-excel",
+        "Aide d’Anthropic sur Claude pour Excel et pour Google Sheets, lue le jour de la révision"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page révisée indexée ; premières impressions sur « claude excel » deux collectes après.",
+      "resultat": null,
+      "origine": "Nouvelle page de tensoria.fr (concurrent suivi), lastmod 26/12/2026, competitors.rows de la collecte du 27/12/2026 ; rg dans src/content : aucune page ne compare les deux outils. Ajouté le 28 décembre 2026."
     }
   ]
 }
