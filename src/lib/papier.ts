@@ -12,6 +12,7 @@ import path from 'node:path';
 import { getCollection, type CollectionKey } from 'astro:content';
 import type { Contenu, PagePapier } from '@waimia/papier';
 import { allege } from '@waimia/papier/allege';
+import { HAUTEURS, figeStyles } from '@waimia/papier/hauteur';
 import { COLLECTIONS, ouvre, type Entree, type Papier } from '@waimia/papier/site';
 import * as gabarits from '@waimia/ds-kernel/templates';
 import * as charte from '../data/charte-ia-pme';
@@ -130,7 +131,8 @@ function donneesDuCorps({ page: { route }, sections }: Contenu, { corps }: PageP
 
 // Une page ne porte que les règles de style qu'elle emploie : la moitié du poids en moins.
 const FORMULAIRES = readFileSync(path.join(RACINE, 'src/scripts/papier-formulaires.ts'), 'utf8');
-const legere = (page: PagePapier): PagePapier => ({ ...page, css: allege(depuisVite('postcss'), { ...page, plus: FORMULAIRES }) });
+// Ses hauteurs d'écran sont lues une fois : au téléphone, le haut de page ne grossit plus quand la barre d'adresse se replie (hauteur.mjs).
+const legere = (page: PagePapier): PagePapier => ({ ...page, corps: figeStyles(page.corps), css: HAUTEURS + allege(depuisVite('postcss'), { ...page, plus: FORMULAIRES }) });
 
 interface PageMontee { contenu: Contenu; page: PagePapier; jsonLd: Array<Record<string, unknown>> }
 

@@ -29,6 +29,7 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 - Corriger la pièce, jamais une page : scènes dans `gen/scenes/`, pièces communes dans `kit-v15/` ; une pièce
   commune changée se vérifie sur toutes les familles. Mots écrits par les modèles : `donnees/mots-du-site.json`.
 - Mouvement : `transform` et `opacity`, au défilement, arrêté hors de l'écran, complet sans animation ni script.
+  Au téléphone, ni un titre ni un dessin ne change de taille pendant le défilement : `svh` et `vh` sont lus une fois (`hauteur.mjs`), et pas de `scale` lié au défilement sous 900 px.
   La feuille de style de chaque page est réduite à ce qu'elle emploie (`allege.mjs`) : ne pas la passer dans un
   outil qui fusionne `animation` et `animation-timeline`, les dessins s'arrêteraient.
 - Un nouveau modèle se conçoit d'abord dans un artefact Claude Design (décision de Simon du 12/12/2026,

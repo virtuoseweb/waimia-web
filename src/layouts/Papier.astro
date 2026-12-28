@@ -4,6 +4,7 @@
 // N'importe pas global.css : ses règles changeraient la page. Pas de ClientRouter non plus, la navigation est
 // celle du navigateur, avec un fondu quand il sait le faire.
 import type { PagePapier } from '@waimia/papier';
+import { LIS_HAUTEUR } from '@waimia/papier/hauteur';
 import Analytics from '@vercel/analytics/astro';
 import Tete from '../components/seo/Tete.astro';
 import CookiesBanner from '../components/ui/organisms/CookiesBanner.astro';
@@ -34,6 +35,7 @@ const fondu = '@media (prefers-reduced-motion:no-preference){@view-transition{na
       <slot name="head" />
     </Tete>
     <style is:inline set:html={`${police}${fondu}${page.css}\n${bandeau}${formulaires}`}></style>
+    <script is:inline set:html={LIS_HAUTEUR}></script>
   </head>
   <body>
     <Fragment set:html={page.corps} />
