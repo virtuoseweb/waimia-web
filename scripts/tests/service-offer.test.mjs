@@ -1,8 +1,8 @@
 // Ce que chaque page qui vend dit à Google (JSON-LD `Service`) : son nom, son genre et ses prix, une ligne par page dans src/data/page-services.ts.
 //   · Un prix est un prix de src/data/pricing.ts, affiché sur la page avec le même sens : « dès », fixe ou par mois.
 //   · 999 € HT paie le cadrage, pas la prestation : à ce prix, l'offre porte ce nom et un prix fixe, et aucune
-//     description ni aucun badge ne vend une prestation « dès 999 € ». Seule exception, sur sa seule page :
-//     l'installation de Claude Team, vendue au même prix depuis le 25 décembre 2026, sous son nom.
+//     description ni aucun badge ne vend une prestation « dès 999 € ». Deux exceptions, chacune sous son nom et sur ses pages :
+//     l'installation de Claude Team (25 décembre 2026) et l'agent branché sur un site que le client garde (27 décembre 2026).
 //   · Un total sur deux ou trois ans n'a pas de jeton : il est écrit en chiffres dans deux pages, et comparé ici au calcul.
 //   · Une marque ou un sigle du nom ou du genre se lit sur la page : elle parle de ce qui y est promis.
 //   · Un service de catalogue est un service que la page montre, sous le nom qu'elle lui donne.
@@ -107,8 +107,14 @@ test('l’installation de Claude Team se vend à prix fixe, sous son nom, et la 
   assert.match(page.texte, /jusqu[’']à dix personnes/);
 });
 
-test('au prix du sprint, l’offre est le cadrage ou l’installation de Claude Team, à prix fixe ; ailleurs, elle porte son nom ou celui de la prestation', () => {
-  const nommee = (route, nom) => /cadrage/i.test(nom) || (route === '/services/licences-claude-team-enterprise' && /^Installation de Claude Team\b/.test(nom));
+test('un agent se branche sur un site existant à prix fixe, le même partout où la page le vend', () => {
+  const agents = PAGES.flatMap(({ route, offres }) => offres.filter((o) => /^Agent branché sur/.test(o.name)).map((o) => [route, ...dit(o).slice(-2)]));
+  assert.deepEqual(agents.map(([route]) => route).sort(), ['/services/shopify', '/services/webflow', '/services/wordpress']);
+  for (const [route, sens, prix] of agents) assert.deepEqual([sens, prix], ['fixe', PRICING.SITE_ASSISTANT_SETUP_EUR], route);
+});
+
+test('au prix du sprint, l’offre est le cadrage, l’installation de Claude Team ou l’agent branché sur un site, à prix fixe ; ailleurs, elle porte son nom ou celui de la prestation', () => {
+  const nommee = (route, nom) => /cadrage/i.test(nom) || (route === '/services/licences-claude-team-enterprise' && /^Installation de Claude Team\b/.test(nom)) || (/^\/services\/(wordpress|webflow|shopify)$/.test(route) && /^Agent branché sur/.test(nom));
   const auSprint = PAGES.flatMap(({ route, offres }) => offres.filter((o) => dit(o)[1] === SCOPING_SPRINT_EUR).map((o) => [route, dit(o)[0], nommee(route, o.name)]));
   assert.ok(auSprint.length > 0);
   assert.deepEqual(auSprint.filter(([, sens, nomme]) => sens !== 'fixe' || !nomme), []);

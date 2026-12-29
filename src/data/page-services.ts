@@ -232,7 +232,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   '/services/shopify': {
     name: 'Création et refonte de boutique Shopify pour PME',
     serviceType: 'Boutiques Shopify pour PME : création, refonte et migration depuis WooCommerce ou PrestaShop',
-    offers: [BOUTIQUE, parMois(waas.boutique, 'Boutique par abonnement'), des(PILOT_FLOOR_EUR, 'Agent branché sur une boutique Shopify')],
+    offers: [BOUTIQUE, parMois(waas.boutique, 'Boutique par abonnement'), fixe(SITE_ASSISTANT_SETUP_EUR, 'Agent branché sur une boutique Shopify')],
   },
   '/services/sur-mesure-headless': {
     name: 'Développement de site web sur mesure pour PME',
