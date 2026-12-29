@@ -42,7 +42,7 @@ export function poseAussi(page, maillage, maj) {
   return { ...page, corps: avant + bloc + page.corps.slice(place), css: page.css + CSS };
 }
 
-const CSS_DATE = '.page .aussi-maj{grid-column:1/-1;margin:clamp(40px,7vh,72px) 0 0;max-width:none;font-size:16px;line-height:1.5;color:var(--t2)}.aussi-maj a{color:inherit;text-decoration:underline;text-underline-offset:4px}';
+const CSS_DATE = '.page .aussi-maj{grid-column:1/-1;margin:clamp(40px,7vh,72px) 0 0;max-width:none;font-size:16px;line-height:1.5;color:var(--t2)}.aussi-maj a{color:inherit;text-decoration:underline;text-underline-offset:4px}.page .gl-s>.aussi-maj,.page .gl-s>.aussi-maj a{color:var(--pale)}@media (max-width:900px){.page .gl-s>.aussi-maj{margin-inline:20px}}';
 const CSS = `
 .page .aussi{padding-block:clamp(48px,8vh,84px)}.aussi h2{font-size:clamp(27px,2.7vw,40px)}${CSS_DATE}.page .aussi .aussi-maj{margin-top:16px;max-width:24em}
 .aussi-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,264px),1fr));gap:34px clamp(28px,3.2vw,56px)}
