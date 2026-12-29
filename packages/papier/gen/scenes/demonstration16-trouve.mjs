@@ -1,6 +1,6 @@
 import { section } from '../../kit-v15/blocs.mjs'; import { nu, typo } from '../../kit-v15/textes.mjs';
 import { opticienne, patientVerre, bras, EPAULE } from './demonstration16-gens.mjs'; import { anneauG, largeEm, TOURS, n } from './demonstration16-outils.mjs';
-export const RESULTATS = { '/cas-clients/desangles-peinture': { img: '/images/cases/desangles-peinture/local-pack.webp', w: 1600, h: 1072, bandeau: 88, a: [373, 924], alt: 'Recherche «\u00a0peintre Eauze\u00a0» dans Google\u00a0: la carte, puis la fiche de Desangles Peinture' } };
+export const RESULTATS = { '/cas-clients/desangles-peinture': { img: '/images/cases/desangles-peinture/local-pack.webp', w: 1600, h: 1072, bandeau: 88, a: [373, 924], alt: 'Recherche «\u00a0peintre Eauze\u00a0» dans Google\u00a0: la carte, puis la fiche de Desangles Peinture ; les autres entreprises sont masquées' } };
 
 const ORDI = { L: 1060, H: 486, y: [84, 188, 272, 341, 397, 443], d: [0, 62, 46, 34, 25, 18], k: [0, 7, 9, 11, 13, 15], c: [87, 60, 45, 34, 26, 18], cx: 552 };
 const TELE = { L: 350, H: 404, y: [92, 196, 252, 298, 336, 368], d: [0, 36, 28, 21, 16, 12], k: [0, 4, 5, 5, 6, 6], c: [62, 23, 21, 17, 14, 12], cx: 128 };
