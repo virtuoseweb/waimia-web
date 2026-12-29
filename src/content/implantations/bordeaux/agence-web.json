@@ -44,7 +44,7 @@
     },
     {
       "q": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
-      "a": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page WordPress : garder, réparer ou partir aide à choisir."
+      "a": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil, pour {{prix.site.assistant}} € HT, prix fixe. Notre page WordPress : garder, réparer ou partir aide à choisir."
     },
     {
       "q": "Faites-vous aussi la publicité Google à Bordeaux ?",
@@ -56,7 +56,7 @@
     },
     {
       "q": "Peut-on payer son site chaque mois ?",
-      "a": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
+      "a": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia, et un arrêt anticipé laisse dus les mois restants. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
     },
     {
       "q": "Agence web, agence digitale, agence de communication : laquelle appeler ?",
@@ -70,7 +70,7 @@
     },
     {
       "q": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
-      "a": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page WordPress : garder, réparer ou partir aide à choisir."
+      "a": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil, pour {{prix.site.assistant}} € HT, prix fixe. Notre page WordPress : garder, réparer ou partir aide à choisir."
     },
     {
       "q": "Faites-vous aussi la publicité Google à Bordeaux ?",
@@ -82,7 +82,7 @@
     },
     {
       "q": "Peut-on payer son site chaque mois ?",
-      "a": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
+      "a": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia, et un arrêt anticipé laisse dus les mois restants. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
     },
     {
       "q": "Agence web, agence digitale, agence de communication : laquelle appeler ?",
@@ -305,8 +305,8 @@
         {
           "q_fr": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
           "q_en": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
-          "a_fr": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page <a href=\"/services/wordpress\">WordPress : garder, réparer ou partir</a> aide à choisir.",
-          "a_en": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page <a href=\"/services/wordpress\">WordPress : garder, réparer ou partir</a> aide à choisir."
+          "a_fr": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil, pour {{prix.site.assistant}} € HT, prix fixe. Notre page <a href=\"/services/wordpress\">WordPress : garder, réparer ou partir</a> aide à choisir.",
+          "a_en": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil, pour {{prix.site.assistant}} € HT, prix fixe. Notre page <a href=\"/services/wordpress\">WordPress : garder, réparer ou partir</a> aide à choisir."
         },
         {
           "q_fr": "Faites-vous aussi la publicité Google à Bordeaux ?",
@@ -323,8 +323,8 @@
         {
           "q_fr": "Peut-on payer son site chaque mois ?",
           "q_en": "Peut-on payer son site chaque mois ?",
-          "a_fr": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer.",
-          "a_en": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
+          "a_fr": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia, et un arrêt anticipé laisse dus les mois restants. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer.",
+          "a_en": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia, et un arrêt anticipé laisse dus les mois restants. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
         },
         {
           "q_fr": "Agence web, agence digitale, agence de communication : laquelle appeler ?",

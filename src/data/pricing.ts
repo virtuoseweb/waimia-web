@@ -318,7 +318,7 @@ export const WEB_EXAMPLES_EUR = {
  * « Prix en vigueur au… » : jetons `{{prix.maj}}` (fr) et `{{prix.maj.en}}` (en). À mettre à
  * jour à chaque changement de prix ou relecture de la grille.
  */
-export const PRICING_UPDATED_AT = '2026-12-25' as const;
+export const PRICING_UPDATED_AT = '2026-12-29' as const;
 
 /** Date longue d'un jour ISO : « 14 octobre 2026 » (fr) ou « 14 October 2026 » (en). */
 const longDate = (iso: string, lang: 'fr' | 'en') =>
@@ -336,6 +336,9 @@ export const SCOPING_SPRINT_HOURS = 10 as const;
 /** (Déclaré avant PRICING_TOKENS qui le lit.) Installation de Claude Team : prix fixe, en euros HT, jusqu'à `people` personnes (25 décembre 2026). */
 export const CLAUDE_TEAM_SETUP = { price: 999, people: 10, hours: 10 } as const;
 
+/** Assistant IA branché sur le site que le client garde (WordPress, Wix, Webflow, Shopify, Lovable) : prix fixe, en euros HT (Simon, 27/12/2026). */
+export const SITE_ASSISTANT_SETUP_EUR = 999;
+
 /** Pilote : prix d'entrée (= plancher de la grille). (Déclaré avant PRICING_TOKENS qui le lit.) */
 export const PILOT_FLOOR_EUR = PRICE_FLOOR_EUR;
 /** Prix de départ d'un CRM complet (Simon, 26/12/2026) ; un ERP ou un système complet part du palier `systeme`. */
@@ -351,6 +354,7 @@ const amount = (value: number, lang: 'fr' | 'en') =>
  */
 export const PRICING_TOKENS: Readonly<Record<string, string>> = {
   'prix.horaire': String(HOURLY_RATE_EUR),
+  'prix.site.assistant': String(SITE_ASSISTANT_SETUP_EUR),
   'prix.claude.team': String(CLAUDE_TEAM_SETUP.price),
   'prix.claude.team.personnes': String(CLAUDE_TEAM_SETUP.people),
   'prix.maj': longDate(PRICING_UPDATED_AT, 'fr'),

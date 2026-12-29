@@ -17,6 +17,7 @@
  */
 import {
   CLAUDE_TEAM_SETUP,
+  SITE_ASSISTANT_SETUP_EUR,
   PILOT_FLOOR_EUR,
   SALES_SYSTEM_FLOOR_EUR,
   SCOPING_SPRINT_EUR,
@@ -211,7 +212,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
     name: 'Agent IA, réparation ou migration de site WordPress pour PME',
     serviceType: 'Freelance WordPress pour PME : agent IA branché sur le site, réparation, entretien et migration',
     offers: [
-      des(PILOT_FLOOR_EUR, 'Agent branché sur un site WordPress'),
+      fixe(SITE_ASSISTANT_SETUP_EUR, 'Agent branché sur un site WordPress'),
       fixe(site.vitrine, "Migration d'un site WordPress, cinq pages"),
       fixe(site.boutique, "Migration d'une boutique WooCommerce vers Shopify"),
       fixe(site.complet, "Migration d'un site WordPress, site complet"),
@@ -222,7 +223,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
     name: 'Agent IA ou migration pour un site Webflow, Framer ou Wix',
     serviceType: 'Pour PME : agent IA branché sur un site Webflow, Framer ou Wix, et migration de ces sites',
     offers: [
-      des(PILOT_FLOOR_EUR, 'Agent branché sur un site Webflow, Framer ou Wix'),
+      fixe(SITE_ASSISTANT_SETUP_EUR, 'Agent branché sur un site Webflow, Framer ou Wix'),
       fixe(site.vitrine, 'Migration, cinq pages'),
       fixe(site.boutique, "Migration d'une boutique vers Shopify"),
       fixe(site.complet, 'Migration, site complet'),
@@ -231,7 +232,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   '/services/shopify': {
     name: 'Création et refonte de boutique Shopify pour PME',
     serviceType: 'Boutiques Shopify pour PME : création, refonte et migration depuis WooCommerce ou PrestaShop',
-    offers: [BOUTIQUE, parMois(waas.boutique, 'Boutique par abonnement'), des(PILOT_FLOOR_EUR, 'Agent branché sur une boutique Shopify')],
+    offers: [BOUTIQUE, parMois(waas.boutique, 'Boutique par abonnement'), fixe(SITE_ASSISTANT_SETUP_EUR, 'Agent branché sur une boutique Shopify')],
   },
   '/services/sur-mesure-headless': {
     name: 'Développement de site web sur mesure pour PME',
