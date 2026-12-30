@@ -273,7 +273,7 @@ export const WEB_PRICING_EUR = {
   pack: { visibilite: 649, acquisition: 2290, toutenun: 3290 },
   /**
    * Gestion de la publicité, par mois, hors budget des annonces. `leger` : budget d'annonces de moins de `budgetLeger`
-   * euros par mois, `reglage` payé une fois au départ, trois mois d'engagement (25 décembre 2026).
+   * euros par mois, `reglage` payé une fois au départ, trois mois d'engagement (25 décembre 2026 ; ils partent à la première annonce diffusée, 29 décembre 2026).
    */
   ads: { leger: 400, essentiel: 990, croissance: 1490, reglage: 200, budgetLeger: 400 },
   /** Options à ajouter à un pack : prospection (par mois), netlinking (lot de 3 liens sponsorisés). */
