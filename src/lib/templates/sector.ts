@@ -103,8 +103,8 @@ const SECTOR_COPY: Record<string, {
   conseil: {
     zigzagLede_fr: "Un cabinet vend son expertise et sa mémoire : nous outillons ce qui les rend visibles et réutilisables, sans exposer les dossiers de vos clients.",
     zigzagLede_en: "A consulting firm sells its expertise and its memory: we tool what makes them visible and reusable, without exposing your clients' files.",
-    ctaSubtitle_fr: "Nous regardons vos demandes entrantes et vos livrables en 45 minutes, et nous vous disons ce qui peut être préparé avant que le consultant s'en saisisse.",
-    ctaSubtitle_en: 'We look at your inbound requests and deliverables in 45 minutes, and tell you what can be prepared before a consultant picks it up.',
+    ctaSubtitle_fr: "Montrez à l'écran une demande et un livrable, noms masqués, sans rien nous envoyer. Après 45 minutes, vous recevez par écrit ce qui peut être préparé avant que le consultant s'en saisisse.",
+    ctaSubtitle_en: 'Show us one request and one deliverable on your screen, names hidden, with nothing sent to us. After 45 minutes, you receive in writing what can be prepared before a consultant picks it up.',
     workflowBodies_fr: [
       "Votre démarche expliquée pas à pas et des cas anonymisés que vous validez un par un. Le site parle comme vos consultants, sans révéler qui sont vos clients.",
       "Chaque demande passe par quelques questions (taille, enjeu, délai, budget) avant d'arriver chez vous. Vous ne prenez l'appel qu'une fois le besoin compris.",
@@ -121,8 +121,8 @@ const SECTOR_COPY: Record<string, {
   esn: {
     zigzagLede_fr: "Une ESN recrute et vend des compétences : nous outillons ce qui les prouve en ligne, puis l'usage de l'IA chez vos consultants, avec un cadre.",
     zigzagLede_en: 'An IT services firm hires and sells skills: we tool what proves them online, then AI use among your consultants, with a framework.',
-    ctaSubtitle_fr: "Nous suivons une réponse à appel d'offres en 45 minutes, du dépôt au dossier envoyé, et nous vous disons ce qu'un agent peut préparer et ce qui doit rester à une personne.",
-    ctaSubtitle_en: 'We follow a tender response in 45 minutes, from the notice to the file sent, and tell you what an agent can prepare and what must stay with a person.',
+    ctaSubtitle_fr: "Racontez-nous une réponse à appel d'offres, du dépôt au dossier envoyé, sans nommer le client ni ouvrir le cahier des charges. Après 45 minutes, vous recevez par écrit ce qu'un agent peut préparer et ce qui doit rester à une personne.",
+    ctaSubtitle_en: 'Tell us about one tender response, from the notice to the file sent, without naming the client or opening the specifications. After 45 minutes, you receive in writing what an agent can prepare and what must stay with a person.',
     workflowBodies_fr: [
       "Les projets, la stack et la façon de travailler racontés par vos équipes. Un candidat sait à quoi ressemblera sa mission avant le premier entretien.",
       "Des cas détaillés et des articles techniques écrits avec vos consultants, publiés sans passer par un développeur. Vos commerciaux ont une page à envoyer pour chaque compétence.",
@@ -189,8 +189,8 @@ const SECTOR_COPY: Record<string, {
   'liberal-independant': {
     zigzagLede_fr: 'Nous construisons l\'autorité, pas la brochure : être trouvé sur vos requêtes métier, rassurer, ouvrir un contact simple. Un actif qui vous appartient, hors plateformes.',
     zigzagLede_en: 'We build authority, not a brochure: get found on your trade queries, reassure, open a simple contact. An asset you own, off-platform.',
-    ctaSubtitle_fr: 'Nous suivons un de vos dossiers de l\'ouverture à la facture en 45 minutes, et nous vous disons vite quelles tâches peuvent sortir de vos soirées.',
-    ctaSubtitle_en: 'We follow one of your files from opening to invoice in 45 minutes, and tell you quickly which tasks can leave your evenings.',
+    ctaSubtitle_fr: 'Racontez-nous un dossier, de l\'ouverture à la facture, sans nommer le client ni montrer de pièce. Après 45 minutes, vous recevez par écrit les tâches qui peuvent sortir de vos soirées.',
+    ctaSubtitle_en: 'Tell us about one file, from opening to invoice, without naming the client or showing any document. After 45 minutes, you receive in writing which tasks can leave your evenings.',
     workflowBodies_fr: [
       'Un site qui prouve votre expertise plutôt qu\'une fiche d\'annuaire interchangeable : votre angle, vos publications, vos références. Il travaille pendant vos rendez-vous.',
       'Être trouvé sur vos requêtes métier sur Google, et cité dans les réponses des moteurs IA où une part croissante de vos clients cherche désormais un nom.',
@@ -221,8 +221,8 @@ const SECTOR_COPY: Record<string, {
   'startup-logiciel': {
     zigzagLede_fr: 'Nous outillons le trajet du revenu : la demande, le support, la prospection. Branché sur votre CRM et votre documentation, transféré à votre équipe.',
     zigzagLede_en: 'We tool the revenue path: the request, support, prospecting. Wired to your CRM and documentation, handed over to your team.',
-    ctaSubtitle_fr: 'Nous suivons le trajet d\'une demande de démo chez vous en 45 minutes, et nous vous disons vite où elle se perd.',
-    ctaSubtitle_en: 'We follow a demo request through your company in 45 minutes, and tell you quickly where it gets lost.',
+    ctaSubtitle_fr: 'Racontez-nous le trajet d\'une demande de démo, sans nommer le prospect. Après 45 minutes, vous recevez par écrit l\'endroit où elle se perd.',
+    ctaSubtitle_en: 'Tell us the path of one demo request, without naming the prospect. After 45 minutes, you receive in writing where it gets lost.',
     workflowBodies_fr: [
       'Chaque demande de démonstration crée une fiche dans le CRM, enrichie, notée et affectée au bon interlocuteur le jour même. Le prospect reçoit un créneau, pas un simple accusé de réception.',
       'Un agent répond aux questions de prise en main depuis votre documentation et ouvre un ticket propre pour le reste. L\'équipe produit ne voit plus que ce qui demande vraiment un humain.',
@@ -258,8 +258,8 @@ const defaultDiagnosticStages = [
   {
     title_fr: 'Adoption',
     title_en: 'Adoption',
-    body_fr: "Un à trois workflows actifs, avec des résultats mesurés. Premières formations, données en partie structurées. L'IA produit de la valeur sur un périmètre cadré.",
-    body_en: 'One to three active workflows, with measured results. First training, partly structured data. AI produces value on a framed scope.',
+    body_fr: "Une à trois automatisations en service, avec des résultats mesurés. Premières formations, données en partie structurées. L'IA produit de la valeur sur un périmètre cadré.",
+    body_en: 'One to three automations in service, with measured results. First training, partly structured data. AI produces value on a framed scope.',
     phase_fr: 'Niveau 3',
     phase_en: 'Level 3',
   },
@@ -355,8 +355,8 @@ const DEFAULT_TITLES = {
 const defaultStackPills = [
   { label_fr: 'Claude Opus', label_en: 'Claude Opus', kind: 'primary' as const },
   { label_fr: 'Claude Sonnet', label_en: 'Claude Sonnet', kind: 'primary' as const },
-  { label_fr: 'Connecteurs MCP', label_en: 'MCP connectors', kind: 'open' as const },
-  { label_fr: 'CRM et e-mail', label_en: 'CRM and email', kind: 'neutral' as const },
+  { label_fr: 'Branchements vers vos logiciels (MCP)', label_en: 'Connections to your software (MCP)', kind: 'open' as const },
+  { label_fr: 'Fichier clients (CRM) et e-mail', label_en: 'Customer records (CRM) and email', kind: 'neutral' as const },
   { label_fr: 'PostgreSQL', label_en: 'PostgreSQL', kind: 'open' as const },
   { label_fr: 'Vercel', label_en: 'Vercel', kind: 'neutral' as const },
   { label_fr: 'Journal d\'audit', label_en: 'Audit trail', kind: 'open' as const },
@@ -630,8 +630,8 @@ export const sectorTemplate = defineTemplate<SectorContext>({
           kicker_en: 'First conversation',
           h2_fr: `${data.icp_fr} : nous regardons votre <i>quotidien</i>.`,
           h2_en: `${data.icp_en}: we look at your <i>daily work</i>.`,
-          subtitle_fr: sectorCopy?.ctaSubtitle_fr ?? "Nous regardons votre contexte en 45 minutes et nous vous disons ce qui peut s'automatiser.",
-          subtitle_en: sectorCopy?.ctaSubtitle_en ?? 'We look at your context in 45 minutes and tell you what can be automated.',
+          subtitle_fr: sectorCopy?.ctaSubtitle_fr ?? "Nous regardons votre contexte en 45 minutes, sur des exemples sans nom. Vous recevez par écrit ce qui peut s'automatiser.",
+          subtitle_en: sectorCopy?.ctaSubtitle_en ?? 'We look at your context in 45 minutes, using examples without names. You receive in writing what can be automated.',
           buttons: [
             {
               label_fr: data.ctaPrimary_fr,

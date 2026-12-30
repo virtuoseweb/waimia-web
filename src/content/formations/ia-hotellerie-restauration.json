@@ -7,7 +7,7 @@
   "description_en": "AI training for restaurants and hotels, in-company: guest replies, reviews, job sheets, allergens. On your documents, via Akigora (Qualiopi).",
   "slug": "ia-hotellerie-restauration",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "tags": [
     "formation-ia-restaurant",
     "formation-ia-hotellerie",
@@ -118,6 +118,14 @@
         "label_en": "See what the training covers",
         "href": "#objectifs",
         "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Je vous réponds sous 24 heures ouvrées. Le programme et le devis suivent un appel de 45 minutes, sans frais.",
+        "line_en": "I reply within 24 business hours. The programme and the quote follow a 45-minute call, free of charge."
       }
     },
     {
@@ -269,7 +277,7 @@
         ],
         [
           "Tarif",
-          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}."
+          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}. Huit personnes au plus. Aucun suivi n'est compris ensuite : s'il vous en faut un, demandez-le avant le devis."
         ],
         [
           "Formateur",
@@ -299,7 +307,7 @@
         ],
         [
           "Price",
-          "{{prix.formation.f1.heures}}-hour session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}}-hour session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}."
+          "{{prix.formation.f1.heures}}-hour session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}}-hour session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}} of eight people at most. No follow-up is included afterwards: if you need it, ask before the quote."
         ],
         [
           "Trainer",
@@ -436,8 +444,8 @@
       "kicker_en": "§ Training",
       "h2_fr": "Vos documents de service sont le programme.",
       "h2_en": "Your service documents are the programme.",
-      "subtitle_fr": "Un audit gratuit de 45 minutes cadre les postes concernés, l'assistant utilisé et la période de la session ; nous vous disons ensuite si former est la bonne réponse. Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi.",
-      "subtitle_en": "A free 45-minute audit frames the roles concerned, the assistant used and the session period; we then tell you whether training is the right answer. Fundable depending on your OPCO: the training goes through Akigora, Qualiopi-certified.",
+      "subtitle_fr": "Le programme et le devis suivent un appel de 45 minutes, sans frais : postes concernés, assistant utilisé, période de la session. Vous hésitez encore ? L'audit, gratuit aussi, vous donne notre avis par écrit. Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi.",
+      "subtitle_en": "The programme and the quote follow a 45-minute call, free of charge: roles concerned, assistant used, session period. Still unsure? The audit, also free, gives you our opinion in writing. Fundable depending on your OPCO: the training goes through Akigora, Qualiopi-certified.",
       "buttons": [
         {
           "label_fr": "Demander le programme et un devis",

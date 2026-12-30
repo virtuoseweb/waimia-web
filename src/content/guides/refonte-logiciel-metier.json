@@ -8,7 +8,7 @@
   "description_en": "Business software overhaul: keep, rewrite in pieces or replace. Three tests, steps, risks and what AI changes. Checked on 16 October 2026.",
   "slug": "refonte-logiciel-metier",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "category": "applications",
   "lead_magnet": "modele-cahier-des-charges-application-metier",
   "tags": [
@@ -77,7 +77,7 @@
     },
     {
       "q": "Combien coûte la refonte d'un logiciel métier ?",
-      "a": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, la mise en production relève du pilote, dès {{prix.pilote}} € HT, et le périmètre de la première version est fixé par écrit avant de construire. S'il reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé."
+      "a": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, la construction commence à {{prix.pilote}} € HT, sur devis, et le périmètre de la première version est fixé par écrit avant de construire. S'il reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé."
     },
     {
       "q": "L'IA permet-elle de refondre un logiciel plus vite ?",
@@ -107,7 +107,7 @@
     },
     {
       "q": "How much does it cost to overhaul business software?",
-      "a": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, and the scope of the first version is set in writing before building. If it is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype."
+      "a": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, the build starts at {{prix.pilote.en}} € ex VAT, on quote, and the scope of the first version is set in writing before building. If it is still unclear, an optional 10-hour scoping at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype."
     },
     {
       "q": "Does AI let you overhaul software faster?",
@@ -176,7 +176,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -369,16 +369,16 @@
         {
           "title_fr": "Livrer un premier morceau",
           "title_en": "Deliver a first piece",
-          "body_fr": "Un périmètre étroit, fixé par écrit. S'il reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé.",
-          "body_en": "A narrow scope, set in writing. If it is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype.",
+          "body_fr": "Un périmètre étroit, fixé par écrit. S'il reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé.",
+          "body_en": "A narrow scope, set in writing. If it is still unclear, a 10-hour scoping at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype.",
           "meta_fr": "Périmètre étroit",
           "meta_en": "Narrow scope"
         },
         {
           "title_fr": "Faire tourner l'ancien et le nouveau en parallèle",
           "title_en": "Run the old and the new in parallel",
-          "body_fr": "On bascule par groupe d'utilisateurs et on valide la parité avec les utilisateurs clés. La mise en production relève du pilote, dès {{prix.pilote}} € HT.",
-          "body_en": "Switch over by user group, validate parity with key users. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT.",
+          "body_fr": "On bascule par groupe d'utilisateurs et on valide la parité avec les utilisateurs clés. Chez Waimia, une refonte commence à {{prix.pilote}} € HT, sur devis.",
+          "body_en": "Switch over by user group, validate parity with key users. At Waimia, a rebuild starts at {{prix.pilote.en}} € ex VAT, on quote.",
           "meta_fr": "En parallèle",
           "meta_en": "In parallel"
         },
@@ -495,9 +495,9 @@
         },
         {
           "q_fr": "Combien coûte la refonte d'un logiciel métier ?",
-          "a_fr": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, la mise en production relève du pilote, dès {{prix.pilote}} € HT, et le périmètre de la première version est fixé par écrit avant de construire. S'il reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé.",
+          "a_fr": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, la construction commence à {{prix.pilote}} € HT, sur devis, et le périmètre de la première version est fixé par écrit avant de construire. S'il reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé.",
           "q_en": "How much does it cost to overhaul business software?",
-          "a_en": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, and the scope of the first version is set in writing before building. If it is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype."
+          "a_en": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, the build starts at {{prix.pilote.en}} € ex VAT, on quote, and the scope of the first version is set in writing before building. If it is still unclear, an optional 10-hour scoping at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype."
         },
         {
           "q_fr": "L'IA permet-elle de refondre un logiciel plus vite ?",

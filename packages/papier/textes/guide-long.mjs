@@ -1,5 +1,5 @@
 // textes/guide-long.mjs : /ressources/guides/claude-pme. Importé tel quel par gen/scenes/guide-importe.mjs depuis la page servie, mise à jour le 2026-12-23. Mot pour mot : aucune phrase n'a été écrite.
-// Faits, ressource et dates repris à la main le 25/12/2026, d'après la page servie : un nouvel import les effacerait.
+// Faits, ressource et dates repris à la main le 25/12/2026, ce que laisse le cadrage le 30/12/2026 : un nouvel import les effacerait.
 // Ce que le modèle remplit seul : affiche et sa place, teinte, corps du titre, durée, date, onglets, ressource du milieu, affiches et raisons de la suite, pages voisines.
 // Prix de l'installation de Claude Team : src/data/pricing.ts, comme sur les pages montées par le contenu.
 // À DÉCIDER · questions : 18 (5 à 7)
@@ -9,7 +9,7 @@ import { duSite, euros } from '../donnees/code.mjs';
 const { CLAUDE_TEAM_SETUP } = await duSite(), INSTALLATION = `${euros(CLAUDE_TEAM_SETUP.price)} HT`;
 
 export default {
-  page: { modele: 'guide', route: '/ressources/guides/claude-pme', title: 'Déployer Claude en PME : guide, coût et plan sur 90 jours', ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-06-29', maj: '2026-12-24', affiche: 'claude-pme-hub-carrefour' },
+  page: { modele: 'guide', route: '/ressources/guides/claude-pme', title: 'Déployer Claude en PME : guide, coût et plan sur 90 jours', ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-06-29', maj: '2026-12-30', affiche: 'claude-pme-hub-carrefour' },
   faits: [
     ["Premier système dès 2 000 € HT sur devis, mise en service et formation du référent comprises ; cadrage de 10 heures à 999 € HT facultatif ; 99 € HT de l'heure = évolutions après la livraison", "décision du 23/12/2026"],
     [`Installation de Claude Team : ${INSTALLATION}, prix fixe, dix personnes au plus, dix heures dont deux de prise en main`, "décision du 25/12/2026"],],
@@ -184,7 +184,7 @@ export default {
         { h3: '3. Le temps interne' },
         { p: "C'est le poste que personne ne budgète. Choisir le cas, écrire la règle d'usage, préparer le contexte, former, mesurer : comptez le temps d'un référent pendant trois mois, et celui des personnes qui écrivent les procédures avec lui. Mon estimation, qui n'est pas une mesure : quelques heures par semaine pour le référent pendant le pilote, davantage s'il faut nettoyer des données." },
         { h3: "4. L'accompagnement, si vous en prenez un" },
-        { p: `Il n'est pas obligatoire, et la section suivante dit quand il ne sert à rien. Chez Waimia, l'audit est gratuit. L'installation de Claude Team coûte ${INSTALLATION} jusqu'à dix personnes. Un premier système, relié à vos logiciels, se chiffre sur devis, dès 2 000 € HT. Si son périmètre est flou, un cadrage facultatif de 10 heures, à 999 € HT lui aussi, l'écrit d'abord. Après la livraison, une évolution se paie 99 € HT de l'heure. Tous les prix sont publics sur la page [tarifs](/tarifs).` },
+        { p: `Il n'est pas obligatoire, et la section suivante dit quand il ne sert à rien. Chez Waimia, l'audit est gratuit. L'installation de Claude Team coûte ${INSTALLATION} jusqu'à dix personnes. Un premier système, relié à vos logiciels, se chiffre sur devis, dès 2 000 € HT. Si son périmètre est flou, un cadrage facultatif de 10 heures, à 999 € HT lui aussi, vous laisse un premier résultat essayé sur vos données et la suite chiffrée. Après la livraison, une évolution se paie 99 € HT de l'heure. Tous les prix sont publics sur la page [tarifs](/tarifs).` },
         { p: 'Les [licences Claude](/services/licences-claude-team-enterprise), elles, se paient directement à Anthropic.' },
         { p: "Pour poser ces quatre postes sur votre cas, le [guide d'achat Claude pour PME](/ressources/outils/guide-achat-claude-pme) calcule trois budgets types, pour 5, 15 et 40 personnes, et compare Team à Enterprise pour 40 personnes." }] },
     { id: 'claude-tpe', h2: 'Claude pour une TPE : quel compte, quels premiers usages',
@@ -286,7 +286,7 @@ export default {
             { t: 'Audit gratuit de 45 minutes', p: [
                 '**Gratuit.** Vos usages actuels, vos données, vos outils. On vous dit si Claude est le bon outil, quelle offre prendre et si vous avez besoin de nous. Parfois, la réponse est non.'] },
             { t: "Sprint de cadrage, si le périmètre est flou", p: [
-                "**999 € HT, 10 h.** Cartographie des cas d'usage, choix du cas pilote, chiffrage de la suite. L'installation de Claude Team est au même prix, mais c'est un autre travail : elle met les comptes en service."] },
+                "**999 € HT, 10 h.** Cartographie des cas d'usage, choix du cas pilote, un premier résultat essayé sur vos données, la suite chiffrée. L'installation de Claude Team est au même prix, mais c'est un autre travail : elle met les comptes en service."] },
             { t: 'Pilote en conditions réelles', p: [
                 "**Dès 2 000 € HT, sur devis.** Configuration de l'organisation, consignes et skills du cas pilote, connecteurs en lecture seule si besoin, mesure avant et après."] },
             { t: 'Formation et référent', p: [
@@ -343,7 +343,7 @@ export default {
             "Cela dépend de ce qui vous manque. Si vous savez quoi faire mais pas comment le brancher, c'est de l'intégration. Si vous ne savez pas encore par où commencer ni dans quel ordre, c'est du conseil. Si l'outil est en place mais peu utilisé, c'est de la formation.",
             'Et si vous êtes moins de cinq, sans connecteur métier ni donnée sensible, nos guides gratuits et la checklist des 90 jours suffisent souvent.'] },
         { q: 'Qui fait quoi si Waimia déploie Claude chez nous ?', r: [
-            `Nous commençons par un audit gratuit de 45 minutes. Dix personnes au plus et aucun logiciel à relier ? Nous installons Claude Team pour ${INSTALLATION}, à prix fixe. Pour un système relié à vos outils, c'est un devis, dès 2 000 € HT ; si son périmètre est flou, un cadrage facultatif de 10 heures, au même prix que l'installation, l'écrit d'abord. Après la livraison, une évolution se paie 99 € HT de l'heure.`,
+            `Nous commençons par un audit gratuit de 45 minutes. Dix personnes au plus et aucun logiciel à relier ? Nous installons Claude Team pour ${INSTALLATION}, à prix fixe. Pour un système relié à vos outils, c'est un devis, dès 2 000 € HT ; si son périmètre est flou, un cadrage facultatif de 10 heures, au même prix que l'installation, vous laisse un premier résultat essayé et la suite chiffrée. Après la livraison, une évolution se paie 99 € HT de l'heure.`,
             'Vous gardez les comptes, la configuration, les consignes et la documentation : vous pouvez changer de prestataire.'] },
         { q: 'Comment mesurer le retour sur investissement ?', r: [
             "En notant, avant de déployer, le temps passé et le taux d'erreur sur le cas pilote, puis en comparant après quatre à six semaines d'usage réel. Le gain se lit en heures rendues, en délais raccourcis et en tâches qui ne reviennent plus. Mettez-le en face du coût complet : sièges, usage, temps de mise en place.",

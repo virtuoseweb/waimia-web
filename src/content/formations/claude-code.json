@@ -7,7 +7,7 @@
   "description_en": "Claude Code training: develop with AI, with or without a developer background. Claude Code, Codex, Agent SDK, Managed Agents. Priced per session.",
   "slug": "claude-code",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-30",
   "tags": [
     "formation-claude-code",
     "formation-developpeur-ia",
@@ -78,8 +78,8 @@
       "kicker_en": "§ Training · developing with Claude Code",
       "h1_fr": "Formation Claude Code : développer son projet avec l'IA",
       "h1_en": "Develop your project with Claude Code",
-      "lede_fr": "Une formation pour développer avec l'IA sans lui laisser le volant. Vous écrivez la spécification, Claude Code l'exécute par petites étapes, vous relisez et vous testez, sur votre propre projet, avec ou sans bagage de développeur.",
-      "lede_en": "A training to learn to develop with AI, not to let it do whatever it likes. Two tracks: without a developer background, to carry a real project; or developer, to move from autocomplete to agent orchestration. It covers using models and generative tools, from Claude Code to Codex and the SDKs.",
+      "lede_fr": "Une formation pour développer avec l'IA sans lui laisser le volant. Vous écrivez la spécification ; Claude Code, l'agent de développement d'Anthropic, l'exécute par petites étapes. Vous relisez et vous testez, sur votre propre projet, avec ou sans bagage de développeur.",
+      "lede_en": "A training to learn to develop with AI, not to let it do whatever it likes. Two tracks: without a developer background, to carry a real project; or developer, to move from autocomplete to agent orchestration. It covers using models and generative tools, from Claude Code, Anthropic's coding agent, to Codex and the SDKs.",
       "badges": [
         {
           "label_fr": "Intra-entreprise",
@@ -112,7 +112,15 @@
       },
       "media_src": "/images/line-art/orbit-network.svg",
       "media_alt_fr": "Schéma : un réseau de points reliés, pour des agents qui coopèrent autour d'un projet",
-      "media_alt_en": "Diagram: a network of connected points, for agents cooperating around a project"
+      "media_alt_en": "Diagram: a network of connected points, for agents cooperating around a project",
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Je vous réponds sous 24 heures ouvrées. Le programme et le devis suivent un appel de 45 minutes, sans frais.",
+        "line_en": "I reply within 24 business hours. The programme and the quote follow a 45-minute call, free of charge."
+      }
     },
     {
       "type": "direct-answer",
@@ -461,7 +469,7 @@
         ],
         [
           "Tarif",
-          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}."
+          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}. Huit personnes au plus. Aucun suivi n'est compris ensuite : s'il vous en faut un, demandez-le avant le devis."
         ],
         [
           "Formateur",
@@ -473,7 +481,7 @@
         ],
         [
           "Financement",
-          "Prise en charge possible selon votre situation. On la vérifie avec vous au cadrage"
+          "Prise en charge possible selon votre situation : <a href=\"/ressources/guides/financement-formation-ia-opco\">le guide du financement</a>. Nous la vérifions avec vous avant le devis"
         ]
       ],
       "rows_en": [
@@ -491,7 +499,7 @@
         ],
         [
           "Price",
-          "{{prix.formation.f1.heures}} hours session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}} hours session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}."
+          "{{prix.formation.f1.heures}} hours session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}} hours session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}} of eight people at most. No follow-up is included afterwards: if you need it, ask before the quote."
         ],
         [
           "Trainer",
@@ -503,7 +511,7 @@
         ],
         [
           "Funding",
-          "Funding may be possible depending on your situation. We check it with you at scoping"
+          "Funding may be possible depending on your situation: <a href=\"/ressources/guides/financement-formation-ia-opco\">the funding guide</a>. We check it with you before the quote"
         ]
       ],
       "variant": "editorial"
@@ -616,8 +624,8 @@
       "kicker_en": "§ Training",
       "h2_fr": "Le programme se monte sur votre projet.",
       "h2_en": "The programme is built on your project.",
-      "subtitle_fr": "45 minutes, gratuites : on regarde votre projet, votre niveau de départ, les outils qui ont du sens, et on vous dit si une formation est utile.",
-      "subtitle_en": "45 minutes, free: we look at your project, your starting level and the tools that make sense, and tell you whether training is useful.",
+      "subtitle_fr": "Le programme et le devis suivent un appel de 45 minutes, sans frais. Pas sûr qu'une formation soit utile ? L'audit, gratuit aussi, regarde votre projet et votre niveau de départ. Vous recevez notre avis par écrit.",
+      "subtitle_en": "The programme and the quote follow a 45-minute call, free of charge. Not sure training is useful? The audit, also free, looks at your project and your starting level. You receive our opinion in writing.",
       "buttons": [
         {
           "label_fr": "Recevoir un programme sur mon projet et un devis",

@@ -6,7 +6,7 @@
   "description_en": "Claude Desktop, the Claude desktop app: system requirements, installing on Mac, Windows and Linux, and what it changes compared with the browser.",
   "slug": "claude-desktop",
   "publishedAt": "2026-12-06T00:00:00.000Z",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-30",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "tags": [
@@ -56,6 +56,11 @@
     {
       "name": "Centre d'aide Claude, Claude Cowork and chat are one Claude, lu le 6 décembre 2026",
       "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Use Claude Cowork safely, lu le 30 décembre 2026",
+      "url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
       "type": "enterprise"
     }
   ],
@@ -163,7 +168,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 décembre 2026",
-      "updatedDate": "6 décembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -178,8 +183,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Ce que l'application ajoute au navigateur</h2><p>Claude Desktop n'est pas un autre produit. Votre compte, vos conversations, vos projets, votre mémoire et vos préférences se synchronisent entre le bureau, le web et le mobile ; les bases sont dans notre guide <a href=\"/ressources/guides/claude-ia\">Claude IA</a>. Seules les sessions locales de Claude Cowork restent sur l'appareil.</p><p>Tout ce qui touche à vos fichiers ou à vos applications demande que l'application reste ouverte : c'est la ligne du tableau que je retiens. Une tâche longue continue dans le cloud si vous fermez l'ordinateur ; celle qui range votre dossier Ventes, non.</p>",
-      "html_en": "<h2>What the app adds to the browser</h2><p>Claude Desktop is not a different product. Your account, conversations, projects, memory and preferences sync across desktop, web and mobile; the basics are in our guide <a href=\"/ressources/guides/claude-ia\">Claude AI</a>. Only the local sessions of Claude Cowork stay on the device.</p><p>Anything that touches your files or applications needs the app to stay open: that is the line of the table I keep in mind. A long task keeps running in the cloud if you close your computer; the one tidying your Sales folder does not.</p>"
+      "html_fr": "<h2>Ce que l'application ajoute au navigateur</h2><p>Claude Desktop n'est pas un autre produit. Votre compte, vos conversations, vos projets, votre mémoire et vos préférences se synchronisent entre le bureau, le web et le mobile ; les bases sont dans notre guide <a href=\"/ressources/guides/claude-ia\">Claude IA</a>. Seules les sessions locales de Claude Cowork restent sur l'appareil.</p><p>Tout ce qui touche à vos fichiers ou à vos applications demande que l'application reste ouverte : c'est la ligne du tableau que je retiens. Une tâche longue continue dans le cloud si vous fermez l'ordinateur ; celle qui range votre dossier Ventes, non.</p><p>Hors session locale, un fichier que Cowork ouvre sur votre poste est traité sur les serveurs d'Anthropic, <a href=\"https://support.claude.com/fr/articles/13364135-utiliser-claude-cowork-en-toute-securite\" rel=\"noopener noreferrer\" target=\"_blank\">d'après son aide</a>. Prenez un compte Team avant d'y ouvrir un dossier de clients.</p>",
+      "html_en": "<h2>What the app adds to the browser</h2><p>Claude Desktop is not a different product. Your account, conversations, projects, memory and preferences sync across desktop, web and mobile; the basics are in our guide <a href=\"/ressources/guides/claude-ia\">Claude AI</a>. Only the local sessions of Claude Cowork stay on the device.</p><p>Anything that touches your files or applications needs the app to stay open: that is the line of the table I keep in mind. A long task keeps running in the cloud if you close your computer; the one tidying your Sales folder does not.</p><p>Outside local sessions, a file Cowork opens on your computer is processed on Anthropic's servers, according to <a href=\"https://support.claude.com/en/articles/13364135-use-claude-cowork-safely\" rel=\"noopener noreferrer\" target=\"_blank\">its help centre</a>. Take a Team account before opening a customer file there.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -445,8 +450,8 @@
       "kicker_en": "§ Claude for SMBs",
       "h2_fr": "Savoir quoi installer, sur quels postes, avec quelles règles.",
       "h2_en": "Know what to install, on which computers, under which rules.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. On repère ce que Claude doit faire chez vous et les réglages à poser avant d'installer quoi que ce soit.",
-      "subtitle_en": "The 45-minute audit is free. We identify what Claude should do in your company and the settings to put in place before installing anything.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit. Nous repérons ce que Claude doit faire chez vous et les réglages à poser avant d'installer quoi que ce soit. Vous recevez notre avis par écrit.",
+      "subtitle_en": "The 45-minute audit is free. We identify what Claude should do in your company and the settings to put in place before installing anything. You receive our opinion in writing.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

@@ -7,7 +7,7 @@ export default {
       h1: 'Agent IA de qualification de leads',
       lede: "Vos demandes arrivent mélangées : un devis urgent, un CV, un démarchage, une facture égarée. Un agent IA les lit, retient les prospects et **écrit en une phrase pourquoi les rappeler**. Votre commercial garde le dernier mot.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ["Comment se passe l'audit", '/audit-ia-pme']],
-      qui: '**Vous parlez à Simon, sans commercial.** 45 minutes en visio sur vos dernières demandes, puis son avis écrit : agent, ou simples règles.',
+      qui: '**Vous parlez à Simon, sans commercial.** 45 minutes en visio sur vos dernières demandes, noms masqués, puis son avis écrit : agent, ou simples règles.',
       reperes: [['Pour qui', 'Dès 40 demandes par semaine, notre estimation', '#seuil'], ['Prix', 'Dès 2 000 € HT, sur devis', '#prix'], ['Qui lit vos messages', 'Claude, OpenAI, ou un modèle chez vous', '#questions'], ['En cas de doute', 'Votre équipe lit', '#erreur']],
       sommaire: [['Vos critères', '#criteres'], ["S'il se trompe", '#erreur'], ['Agent ou règles', '#choisir'], ['Dès quel volume', '#seuil'], ['Prix', '#prix'], ['Questions', '#questions']] },
 
@@ -104,11 +104,11 @@ export default {
       h2: 'Combien de demandes lisez-vous avant de trouver la bonne ?',
       texte: ["Ouvrez votre boîte de réception et comptez. L'audit part de ce chiffre."],
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
-      mention: '45 minutes en visio. Sous trois jours ouvrés, vos tâches par écrit, et notre avis sur chacune.',
+      mention: '45 minutes en visio. Sous trois jours ouvrés, une cartographie écrite, avec un ou deux chantiers classés.',
       portes: [
         { metier: 'auto', type: 'Service', titre: 'Intégrateur CRM pour PME', raison: 'Pour des demandes déjà en cases.', href: '/services/crm-scoring-routing' },
         { metier: 'auto', type: 'Article', titre: 'Automatiser la relance de devis avec n8n', raison: 'Le devis est parti, le prospect se tait.', href: '/blog/automatiser-relance-devis-n8n' },
         { metier: 'agents', type: 'Service', titre: 'Chatbot de service client', raison: 'Pour les questions de vos clients.', href: '/services/agent-support-client' }],
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
+      maj: 'Page mise à jour le 30 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
   ],
 };

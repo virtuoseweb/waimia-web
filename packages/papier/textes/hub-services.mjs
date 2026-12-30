@@ -32,7 +32,7 @@ const PROBLEMES = [
     { slug: 'base-de-connaissance-ia', dit: 'La procédure existe, mais où ?', nom: 'Base de connaissance IA', gain: 'Une réponse, avec le document qui la prouve.', prix: DEVIS },
     { slug: 'agents-ia-open-source', dit: 'Nos données ne sortent pas de chez nous.', nom: 'Agents IA open source', gain: 'Un agent et son modèle, sur votre machine.', prix: DEVIS },
     { slug: 'integration-hermes-agent', dit: 'Hermes Agent nous tente, ses droits nous inquiètent.', nom: 'Hermes Agent', sert: 'un agent IA à installer', gain: 'Sa machine à lui, des droits réduits.', prix: DEVIS },
-    { slug: 'integration-openclaw', dit: 'Je voudrais un agent dans notre messagerie.', nom: 'OpenClaw', sert: 'un assistant dans vos messageries', gain: 'Installé à part et tenu à jour.', prix: DEVIS }] },
+    { slug: 'integration-openclaw', dit: 'Je voudrais un agent dans notre messagerie.', nom: 'OpenClaw', sert: 'un assistant dans vos messageries', gain: 'Installé à part, isolé, avec un journal.', prix: DEVIS }] },
   { id: 'prospects', t: 'On laisse filer des prospects',
     premier: { nom: 'Agence de prospection B2B', slug: 'prospection-automatisee', gain: "Jusqu'à 400 contacts trouvés par mois, quatre séquences d'e-mails.", prix: PROSPECTION }, services: [
     { slug: 'sequences-de-suivi', dit: 'Les devis partent, personne ne relance.', nom: 'Relance automatique des devis', gain: 'Un message à date fixe, arrêté dès la réponse.', prix: DEVIS },
@@ -54,7 +54,7 @@ const PROBLEMES = [
     repere: "Repère : le site d'Amploi, formulaires et CRM compris, livré en six semaines." },
   { id: 'visibilite', t: 'On ne nous trouve pas',
     premier: { nom: 'Agence SEO pour PME', slug: 'seo-geo-contenu', sert: 'vos pages trouvées sur Google', gain: `${WEB.seo.articles} articles par mois, ou ${WEB.seo.articlesVisibilite} et le site retravaillé.`, prix: REFERENCEMENT }, services: [
-    { slug: 'seo-local', dit: 'Dans notre ville, les autres sortent avant nous.', nom: 'SEO local', gain: 'Fiche Google, pages par ville. Livré chez Desangles Peinture.', prix: VISIBILITE },
+    { slug: 'seo-local', dit: 'Dans notre ville, les autres sortent avant nous.', nom: 'SEO local', gain: 'Vos pages de villes, suivies. Livré chez Desangles Peinture.', prix: VISIBILITE },
     { slug: 'referencement-ia', dit: 'ChatGPT cite nos concurrents.', nom: 'Référencement IA', gain: 'Vos citations relevées, des articles faits pour être cités.', prix: REFERENCEMENT },
     { slug: 'redaction-seo-contenu', dit: 'Notre blog est arrêté depuis deux ans.', nom: 'Rédaction SEO', gain: 'Des articles relus, signés et datés.', prix: REFERENCEMENT },
     { slug: 'audit-seo-technique', dit: 'Nos pages existent, Google les ignore.', nom: 'Audit SEO technique', gain: 'Un rapport lisible, des correctifs classés.', prix: VISIBILITE },

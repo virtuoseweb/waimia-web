@@ -7,7 +7,7 @@
   "description_en": "Claude and GDPR as of 6 October 2026: training, the DPA and standard clauses, US storage, the register, DPIAs and the data you should not send.",
   "slug": "claude-rgpd-pme",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "category": "claude",
   "lead_magnet": "kit-conformite-claude-entreprise",
   "cluster": "claude-pme",
@@ -137,8 +137,8 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Claude et <i class=\"acc\">RGPD</i> : utiliser Claude en conformité dans une PME",
       "h1_en": "Claude and <i class=\"acc\">GDPR</i>: using Claude in compliance in an SMB",
-      "lede_fr": "Tout dépend du compte : Team, Enterprise et l'API relèvent de conditions commerciales, Free, Pro et Max de conditions grand public. Le texte met ce qu'écrit Anthropic en face de ce que le RGPD vous demande, puis liste les données qui ne passent pas par Claude. Ce n'est pas un avis juridique.",
-      "lede_en": "GDPR compliance is decided by the account you open: Team, Enterprise and API fall under commercial terms and a DPA, Free, Pro and Max under consumer terms. The text sets what Anthropic states in its pages and its DPA against what the GDPR asks of you, then lists the data that does not go through Claude. This is technical framing, not legal advice.",
+      "lede_fr": "Tout dépend du compte : Team, Enterprise et l'API (la prise par laquelle un logiciel appelle Claude) relèvent de conditions commerciales, Free, Pro et Max de conditions grand public. Le texte met ce qu'écrit Anthropic en face de ce que le RGPD vous demande, puis liste les données qui ne passent pas par Claude. Ce n'est pas un avis juridique.",
+      "lede_en": "GDPR compliance is decided by the account you open: Team, Enterprise and the API (the interface software uses to call Claude) fall under commercial terms and a DPA, Free, Pro and Max under consumer terms. The text sets what Anthropic states in its pages and its DPA against what the GDPR asks of you, then lists the data that does not go through Claude. This is technical framing, not legal advice.",
       "badges": [
         {
           "label_fr": "Sources Anthropic, CNIL et AWS",
@@ -181,7 +181,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -690,8 +690,8 @@
       "kicker_en": "§ Frame before deploying",
       "h2_fr": "Sachez quelles données passent par Claude avant qu'il soit trop tard.",
       "h2_en": "Know which data goes through Claude, before it is too late.",
-      "subtitle_fr": "Réservez 45 minutes, sans frais : nous dressons la liste de vos usages de Claude et marquons ceux qui posent question avant tout déploiement.",
-      "subtitle_en": "The 45-minute audit is free. We list your Claude uses, spot the ones that raise questions, and you leave with one or two ranked projects. Not legal advice.",
+      "subtitle_fr": "Réservez 45 minutes, sans frais : nous dressons la liste de vos usages de Claude et marquons ceux qui posent question avant tout déploiement. Vous recevez notre avis par écrit.",
+      "subtitle_en": "The 45-minute audit is free. We list your Claude uses and spot the ones that raise questions. You receive our opinion in writing. Not legal advice.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

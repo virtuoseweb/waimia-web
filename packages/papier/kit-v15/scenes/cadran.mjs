@@ -6,7 +6,7 @@ export const cssCadran = `
 .disque{position:absolute;inset:auto 0 0;aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--lum) calc(var(--p)*270deg),var(--b90) 0);box-shadow:-18px 20px 0 var(--pale)}.disque svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--nuit)}.trotteuse{fill:var(--nuit);transform:rotate(calc(var(--p)*270deg))}
 .buste{position:absolute;inset:0;overflow:hidden;border-radius:0 0 50% 50%/0 0 41.7% 41.7%}.buste img{position:absolute;left:-11%;bottom:-9%;width:126%;height:auto;transform:translateY(calc((1 - var(--p))*7%))}
 .cadran figcaption{position:absolute;right:calc(100% + 12px);bottom:calc(41.7% - 34px);width:118px;text-align:right;line-height:1.3;font-size:var(--petit)}.cadran figcaption b{display:block;font-family:var(--titre);font-weight:var(--gr);font-size:34px;line-height:1.05}
-@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference){.cadran{animation:avance linear both;animation-timeline:view(block);animation-range:cover 14% cover 56%}}}
+@supports (animation-timeline:view()){@media (max-height:1600px) and (prefers-reduced-motion:no-preference){.cadran{animation:avance linear both;animation-timeline:view(block);animation-range:cover 8% cover 42%}}}
 `;
 export const qui = ({ titre, texte, fig, garanties, labels }) => `<section class="qui-s" aria-labelledby="h-qui"><div class="qui-fig">${fig.carte ? carteVisite(fig) : cadran(fig)}</div><div class="qui-texte"><h2 class="titre" id="h-qui">${titre}</h2>${texte}<dl class="garanties">${garanties.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>${labels ? `<ul class="labels" aria-label="Labels et partenariats">${labels}</ul>` : ''}</div></section>`;
 export const cssQui = `

@@ -8,7 +8,7 @@
   "description_en": "Open source AI agents: Waimia picks Hermes Agent or OpenClaw, deploys it isolated, wires it to your tools and runs it. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "agents-ia-open-source",
   "publishedAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "agents",
   "tags": [
     "agents-ia-open-source",
@@ -74,7 +74,7 @@
     },
     {
       "q": "Combien coûte un agent IA open source déployé par Waimia ?",
-      "a": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. Ensuite, les évolutions et l'exploitation sont facturées {{prix.horaire}} € HT de l'heure. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge."
+      "a": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un premier agent essayé sur vos cas et la suite chiffrée. Ensuite, une évolution ou une intervention est facturée {{prix.horaire}} € HT de l'heure ; l'entretien, facultatif, commence à {{prix.maintenance.p1}} € HT par mois. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge."
     },
     {
       "q": "Un agent IA auto-hébergé protège-t-il mieux nos données ?",
@@ -112,7 +112,7 @@
     },
     {
       "q": "How much does an open source AI agent deployed by Waimia cost?",
-      "a": "The software is free. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. After that, changes and operations are billed at €{{prix.horaire}} excl. VAT an hour. Add the model (pay-as-you-go through an API, or hardware for a local model), the machine or hosting and connected services, which we estimate before launch. Model usage is passed on at actual cost, with no margin."
+      "a": "The software is free. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, an optional 10-hour scoping at €{{prix.sprint.en}} excl. VAT leaves you a first agent tested on your cases and the next steps costed. After that, a change is billed at €{{prix.horaire}} excl. VAT an hour; upkeep, which is optional, starts at €{{prix.maintenance.p1}} excl. VAT a month. Add the model (pay-as-you-go through an API, or hardware for a local model), the machine or hosting and connected services, which we estimate before launch. Model usage is passed on at actual cost, with no margin."
     },
     {
       "q": "Does a self-hosted AI agent protect our data better?",
@@ -195,7 +195,7 @@
         {
           "value": "Dès {{prix.pilote}} € HT",
           "label_fr": "le premier agent en service, sur devis ; cadrage facultatif à {{prix.sprint}} € HT",
-          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
+          "label_en": "optional 10-hour scoping, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
@@ -223,7 +223,7 @@
       "background": "paper",
       "kicker_fr": "§ Qu'est-ce qu'un agent IA open source ?",
       "kicker_en": "§ What is an open source AI agent?",
-      "statement_fr": "Un agent IA open source tourne sur un moteur au code public, comme Hermes Agent ou OpenClaw, installé sur votre propre machine. Vous choisissez le modèle et ce qui sort de chez vous ; en échange, la sécurité et les mises à jour sont à votre charge. Waimia s'en occupe : installation isolée, droits limités, entretien, dès {{prix.pilote}} € HT, sur devis.",
+      "statement_fr": "Un agent IA open source tourne sur un moteur au code public, comme Hermes Agent ou OpenClaw, installé sur votre machine. Vous choisissez le modèle et ce qui sort de chez vous ; en échange, sécurité et mises à jour sont à votre charge. Chez Waimia, installation isolée dès {{prix.pilote}} € HT, sur devis, entretien facultatif dès {{prix.maintenance.p1}} € HT par mois.",
       "statement_en": "An <i class=\"acc\">open source AI agent</i> is an agent built on an engine whose code is public, such as Hermes Agent or OpenClaw. Waimia installs it on infrastructure you control, isolates it in a sandbox, connects it to your tools with rights limited to its mission and runs it over time, log and human approval included.",
       "pills": [
         {
@@ -388,14 +388,14 @@
       "kicker_en": "§ Waimia method",
       "h2_fr": "Déployer un agent IA open source en cinq étapes",
       "h2_en": "Deploying an open source AI agent in five steps",
-      "intro_fr": "Cinq étapes, dans cet ordre. Le sprint de cadrage, à prix fixe, est facultatif ; le projet se chiffre avec vous.",
-      "intro_en": "Our method, drawn from the documentation and release notes of both engines read on 24 October 2026. These are recommendations, not measured results. The fixed-price scoping sprint is optional; the project is quoted with you.",
+      "intro_fr": "Cinq étapes, dans cet ordre. Le cadrage, à prix fixe, est facultatif ; le projet se chiffre avec vous.",
+      "intro_en": "Our method, drawn from the documentation and release notes of both engines read on 24 October 2026. These are recommendations, not measured results. The fixed-price scoping is optional; the project is quoted with you.",
       "steps": [
         {
           "title_fr": "Cadrer la mission et choisir le moteur",
           "title_en": "Scope the mission and choose the engine",
-          "meta_fr": "Sprint de cadrage si besoin",
-          "meta_en": "Scoping sprint if needed",
+          "meta_fr": "Cadrage facultatif",
+          "meta_en": "Optional scoping",
           "body_fr": "Une mission écrite : ce que l'agent fait seul, ce qu'il vous soumet, ce qu'il ne touche jamais. Puis le moteur, d'après vos canaux, le nombre d'utilisateurs et la sensibilité des données : Hermes Agent, OpenClaw, ou aucun des deux si une autre voie est plus simple.",
           "body_en": "A written mission: what the agent does alone, what it submits to you, what it never touches. Then the engine, based on your channels, the number of users and data sensitivity: Hermes Agent, OpenClaw, or neither if another route is simpler."
         },
@@ -412,8 +412,8 @@
           "title_en": "Connect your tools",
           "meta_fr": "Connexions",
           "meta_en": "Connections",
-          "body_fr": "Un connecteur à la fois, en lecture seule d'abord, par MCP, API ou un workflow n8n placé entre l'agent et vos logiciels, selon ce que la version installée accepte. Un compte de service par outil. Les identifiants restent dans un coffre, jamais dans le texte de l'agent.",
-          "body_en": "One connector at a time, read-only first, through MCP, an API or an n8n workflow placed between the agent and your software, depending on what the installed version accepts. One service account per tool. Credentials stay in a vault, never in the agent's text."
+          "body_fr": "Un outil branché à la fois, en lecture seule d'abord. Il passe par sa prise (MCP ou API), ou par n8n, l'outil qui relie vos logiciels, selon ce que la version installée accepte. Un compte de service par outil. Les identifiants restent dans un coffre, jamais dans le texte de l'agent.",
+          "body_en": "One tool connected at a time, read-only first: through its own interface (MCP or API), or through n8n, the tool that links your software, depending on what the installed version accepts. One service account per tool. Credentials stay in a vault, never in the agent's text."
         },
         {
           "title_fr": "Encadrer les actions",
@@ -544,8 +544,8 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Combien coûte un agent IA open source",
       "h2_en": "How much an open source AI agent costs",
-      "lede_fr": "Le premier pas est un pilote : la mise en production d'un premier agent, au prix du devis. Si le périmètre reste flou, un cadrage facultatif l'écrit d'abord : la mission, le moteur choisi et un agent prototypé dans un bac à sable, testé sur vos cas.",
-      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: the mission, the chosen engine and a first agent prototyped in a sandbox, tested on your cases. The project is quoted: we work out the price with you, you approve it, then we work in sprints. Your agents, your access and the documentation stay yours.",
+      "lede_fr": "Le premier pas est un pilote : la mise en production d'un premier agent, au prix du devis. Si le périmètre reste flou, un cadrage facultatif vous laisse la mission écrite, le moteur choisi, un premier agent testé sur vos cas et la suite chiffrée.",
+      "lede_en": "If the scope is still unclear, an optional, fixed-price scoping leaves you the written mission, the chosen engine, a first agent tested on your cases and the next steps costed. The project is quoted: we work out the price with you, you approve it, then we work in sprints. Your agents, your access and the documentation stay yours.",
       "tiers": [
         {
           "name_fr": "Pilote, puis la suite",
@@ -574,33 +574,35 @@
           "featured": true
         },
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
+          "name_fr": "Le cadrage, facultatif",
+          "name_en": "Optional scoping",
           "price": "{{prix.sprint}} €",
           "period_fr": "Facultatif · 10 h · HT",
           "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
+            "Après l'audit gratuit, si le moteur ou la mission reste à choisir",
             "Mission écrite : ce que l'agent fait seul, soumet ou ne touche jamais",
             "Choix argumenté du moteur : Hermes Agent, OpenClaw ou une autre voie",
-            "Un premier agent prototypé dans un bac à sable, testé sur vos cas",
+            "Un premier agent essayé dans un bac à sable, sur vos cas",
             "Coût du modèle et de l'hébergement estimé avant le lancement"
           ],
           "features_en": [
+            "After the free audit, if the engine or the mission is still to be chosen",
             "Written mission: what the agent does alone, submits or never touches",
             "Reasoned choice of engine: Hermes Agent, OpenClaw or another route",
-            "A first agent prototyped in a sandbox, tested on your cases",
+            "A first agent tried in a sandbox, on your cases",
             "Model and hosting cost estimated before launch"
           ],
           "cta": {
-            "label_fr": "Démarrer par l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Ask for a scoping quote",
+            "href": "/contact?offer=agents-ia-open-source&intent=message",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Le modèle (API ou matériel), l'hébergement et les services connectés s'ajoutent, et nous les estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge. Pas d'abonnement, pas de captivité : vos agents, vos accès et la documentation restent à vous.",
-      "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. The model (API or hardware), hosting and connected services come on top, and we estimate them before launch. Model usage is passed on at actual cost, with no margin. No subscription, no lock-in: your agents, your access and the documentation stay yours."
+      "footnote_fr": "Le modèle (API ou matériel), l'hébergement et les services connectés s'ajoutent, et nous les estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge. L'entretien est facultatif, dès {{prix.maintenance.p1}} € HT par mois : un contrôle et un compte rendu ; une intervention se paie {{prix.horaire}} € HT de l'heure. Vos agents, vos accès et la documentation restent à vous.",
+      "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. The model (API or hardware), hosting and connected services come on top, and we estimate them before launch. Model usage is passed on at actual cost, with no margin. Upkeep is optional, from €{{prix.maintenance.p1}} excl. VAT a month. Your agents, your access and the documentation stay yours."
     },
     {
       "type": "eeat-panel",
@@ -643,9 +645,9 @@
         },
         {
           "q_fr": "Combien coûte un agent IA open source déployé par Waimia ?",
-          "a_fr": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. Ensuite, les évolutions et l'exploitation sont facturées {{prix.horaire}} € HT de l'heure. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge.",
+          "a_fr": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un premier agent essayé sur vos cas et la suite chiffrée. Ensuite, une évolution ou une intervention est facturée {{prix.horaire}} € HT de l'heure ; l'entretien, facultatif, commence à {{prix.maintenance.p1}} € HT par mois. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge.",
           "q_en": "How much does an open source AI agent deployed by Waimia cost?",
-          "a_en": "The software is free. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. After that, changes and operations are billed at €{{prix.horaire}} excl. VAT an hour. Add the model (pay-as-you-go through an API, or hardware for a local model), the machine or hosting and connected services, which we estimate before launch. Model usage is passed on at actual cost, with no margin."
+          "a_en": "The software is free. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, an optional 10-hour scoping at €{{prix.sprint.en}} excl. VAT leaves you a first agent tested on your cases and the next steps costed. After that, a change is billed at €{{prix.horaire}} excl. VAT an hour; upkeep, which is optional, starts at €{{prix.maintenance.p1}} excl. VAT a month. Add the model (pay-as-you-go through an API, or hardware for a local model), the machine or hosting and connected services, which we estimate before launch. Model usage is passed on at actual cost, with no margin."
         },
         {
           "q_fr": "Un agent IA auto-hébergé protège-t-il mieux nos données ?",

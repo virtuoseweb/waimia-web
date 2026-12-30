@@ -38,7 +38,7 @@ export default {
       // slug : ce que l'adresse demande (/contact?intent=formation, /contact?intent=devis) ; « defaut » sinon
       accueil: [
         { slug: 'defaut', p: "Aucun créneau ne vous va ? Donnez vos disponibilités, Simon vous propose une heure." },
-        { slug: 'formation', titre: 'Formation : programme et devis', p: "Donnez l'outil, le nombre de personnes et une tâche qu'elles font chaque semaine, si vous les avez en tête. Viennent ensuite l'audit gratuit, puis le programme." },
+        { slug: 'formation', titre: 'Formation : programme et devis', p: "Donnez l'outil, le nombre de personnes et une tâche qu'elles font chaque semaine, si vous les avez en tête. Viennent ensuite un appel de 45 minutes, sans frais, puis le programme et le devis." },
         { slug: 'devis', titre: 'Un devis', p: "Un site a déjà son prix, publié. Le reste se chiffre après l'audit, ou à partir de votre cahier des charges s'il est écrit." },
       ],
       champs: [

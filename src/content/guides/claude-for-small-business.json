@@ -6,7 +6,7 @@
   "description_en": "Claude for Small Business in France: 43 workflows, QuickBooks, Pennylane or Sage connectors, Pro or Team plans, real cost, GDPR and limits.",
   "slug": "claude-for-small-business",
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "claude",
   "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
@@ -163,7 +163,7 @@
     },
     {
       "q": "Quand faut-il faire appel à un prestataire ?",
-      "a": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un sprint de cadrage de 10 heures chez Waimia, à {{prix.sprint}} € HT, permet de décider quels connecteurs et quels skills valent d'être construits, avant tout engagement."
+      "a": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un cadrage de 10 heures chez Waimia, à {{prix.sprint}} € HT, permet de décider quels connecteurs et quels skills valent d'être construits. Les construire coûte dès {{prix.pilote}} € HT, sur devis."
     }
   ],
   "faq_en": [
@@ -197,7 +197,7 @@
     },
     {
       "q": "When should I bring in a provider?",
-      "a": "When the value sits in a tool the plugin does not read, or when mistakes are expensive: month-end close, payroll, customer reminders. Alone with QuickBooks, Stripe and Gmail, you probably need nobody. With a French stack, a €{{prix.sprint.en}} excl. VAT scoping sprint at Waimia is for deciding which connectors and skills are worth building, before committing to anything."
+      "a": "When the value sits in a tool the plugin does not read, or when mistakes are expensive: month-end close, payroll, customer reminders. Alone with QuickBooks, Stripe and Gmail, you probably need nobody. With a French stack, a €{{prix.sprint.en}} excl. VAT scoping at Waimia is for deciding which connectors and skills are worth building. Building them costs from €{{prix.pilote.en}} excl. VAT, on quote."
     }
   ],
   "sections": [
@@ -208,8 +208,8 @@
       "kicker_en": "§ Guide · Claude for SMBs",
       "h1_fr": "Claude for Small Business : ce que le plugin fait pour une PME française",
       "h1_en": "Claude for Small Business: what the plugin does for a French SMB",
-      "lede_fr": "Claude for Small Business est un plugin d'Anthropic sorti en mai 2026, sans prix séparé : 43 workflows de gestion et 37 connecteurs, de la clôture du mois à la relance des devis. Il est écrit pour une PME américaine qui tourne sur QuickBooks et Gusto.",
-      "lede_en": "In May 2026 Anthropic released a plugin for small businesses: 43 workflows, 37 connectors, from month-end close to chasing quotes. It is well designed. It is also written for a US business running on QuickBooks and Gusto. Here is what works for you, what does not, and what it costs.",
+      "lede_fr": "Claude for Small Business est un plugin d'Anthropic sorti en mai 2026, sans prix séparé. Il compte 43 enchaînements de tâches (des « workflows ») et 37 branchements vers d'autres logiciels, de la clôture du mois à la relance des devis. Il est écrit pour une PME américaine qui tourne sur QuickBooks et Gusto.",
+      "lede_en": "In May 2026 Anthropic released a plugin for small businesses: 43 chains of tasks (\"workflows\") and 37 connections to other software, from month-end close to chasing quotes. It is well designed. It is also written for a US business running on QuickBooks and Gusto. Here is what works for you, what does not, and what it costs.",
       "badges": [
         {
           "label_fr": "Sources Anthropic et éditeurs",
@@ -248,7 +248,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -533,7 +533,7 @@
         [
           "Pennylane",
           "Oui, API documentée pour entreprises et cabinets",
-          "Oui : serveur MCP officiel, lecture seule ; entreprises dès l'offre Essentiel, cabinets sans surcoût",
+          "Oui : un serveur MCP officiel, la prise que Claude sait lire, en lecture seule ; entreprises dès l'offre Essentiel, cabinets sans surcoût",
           "Interroger compta et transactions depuis Claude ; pas d'écriture"
         ],
         [
@@ -577,7 +577,7 @@
         [
           "Pennylane",
           "Yes, documented API for businesses and accounting firms",
-          "Yes: official MCP server, read-only; businesses from the Essentiel plan, firms at no extra cost",
+          "Yes: an official MCP server, the interface Claude can read, read-only; businesses from the Essentiel plan, firms at no extra cost",
           "Query books and transactions from Claude; no writing"
         ],
         [
@@ -710,8 +710,8 @@
           "meta_en": "Free"
         },
         {
-          "title_fr": "Sprint de cadrage",
-          "title_en": "Scoping sprint",
+          "title_fr": "Cadrage",
+          "title_en": "Scoping",
           "body_fr": "Installation du plugin, branchement des connecteurs officiels existants (Pennylane, Qonto, Pipedrive selon votre pile), réécriture des deux ou trois skills qui comptent, et spécification des connecteurs à construire.",
           "body_en": "Plugin installation, connection of existing official connectors (Pennylane, Qonto, Pipedrive depending on your stack), rewrite of the two or three skills that matter, and spec of the connectors to build.",
           "meta_fr": "Facultatif · {{prix.sprint}} € HT · 10 h",
@@ -832,9 +832,9 @@
         },
         {
           "q_fr": "Quand faut-il faire appel à un prestataire ?",
-          "a_fr": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un sprint de cadrage de 10 heures chez Waimia, à {{prix.sprint}} € HT, permet de décider quels connecteurs et quels skills valent d'être construits, avant tout engagement.",
+          "a_fr": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un cadrage de 10 heures chez Waimia, à {{prix.sprint}} € HT, permet de décider quels connecteurs et quels skills valent d'être construits. Les construire coûte dès {{prix.pilote}} € HT, sur devis.",
           "q_en": "When should I bring in a provider?",
-          "a_en": "When the value sits in a tool the plugin does not read, or when mistakes are expensive: month-end close, payroll, customer reminders. Alone with QuickBooks, Stripe and Gmail, you probably need nobody. With a French stack, a €{{prix.sprint.en}} excl. VAT scoping sprint at Waimia is for deciding which connectors and skills are worth building, before committing to anything."
+          "a_en": "When the value sits in a tool the plugin does not read, or when mistakes are expensive: month-end close, payroll, customer reminders. Alone with QuickBooks, Stripe and Gmail, you probably need nobody. With a French stack, a €{{prix.sprint.en}} excl. VAT scoping at Waimia is for deciding which connectors and skills are worth building. Building them costs from €{{prix.pilote.en}} excl. VAT, on quote."
         }
       ]
     },
@@ -846,8 +846,8 @@
       "kicker_en": "§ Claude for Small Business",
       "h2_fr": "Le plugin est américain. Votre compta ne l'est pas.",
       "h2_en": "The plugin is American. Your books are not.",
-      "subtitle_fr": "Audit gratuit de 45 minutes : nous regardons ce que le plugin fait déjà pour vous, ce qui manque et ce que coûterait de le combler. Pour un accompagnement plus large, voyez aussi notre offre de consultant IA Claude.",
-      "subtitle_en": "The 45-minute audit is free. We look at what the plugin already does for you, what is missing and what filling the gap would cost, and you leave with one or two ranked projects. For broader support, see our Claude AI consultant offer too.",
+      "subtitle_fr": "Audit gratuit de 45 minutes : nous regardons ce que le plugin fait déjà pour vous, ce qui manque et ce que coûterait de le combler. Vous recevez notre avis par écrit. Pour un accompagnement plus large, voyez aussi notre offre de consultant IA Claude.",
+      "subtitle_en": "The 45-minute audit is free. We look at what the plugin already does for you, what is missing and what filling the gap would cost, and you receive our opinion in writing. For broader support, see our Claude AI consultant offer too.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

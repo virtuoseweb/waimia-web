@@ -19,7 +19,7 @@ export default {
     { id: 'definition', fond: 'papier', 
       h2: "Qu'est-ce qu'un agent IA ?",
       reponse: "Un agent IA (intelligence artificielle) est un programme où un modèle de langage **choisit la prochaine action dans vos outils**, dans un périmètre fixé d'avance. Waimia en conçoit un par mission. Il ne paie ni ne signe à votre place. Prix : dès 2 000 € HT, sur devis. Délai : [ce que nous savons d'avance](#methode).",
-      donnees: { q: 'Où partent vos messages ?', r: "Chez l'éditeur du modèle, par une offre professionnelle : [par défaut, vos textes n'entraînent pas Claude](https://claude.com/regional-compliance). L'agent tourne sur nos comptes, ou sur des comptes à votre nom, au même prix." },
+      donnees: { q: 'Où partent vos messages ?', r: "Chez l'éditeur du modèle, par une offre professionnelle : [par défaut, vos textes n'entraînent pas Claude](https://claude.com/regional-compliance), l'assistant IA d'Anthropic. L'agent tourne sur nos comptes, ou sur des comptes à votre nom, au même prix." },
       suite: '[Agent IA : définition, coût et limites](/ressources/guides/agent-ia-definition)',
       mention: '**Décrivez votre tâche, 45 minutes en visio.** Réponse écrite : un agent, une règle, ou rien.',
       voies: [{ h3: 'Une automatisation suit une règle', p: "Le devis est signé, la facture part. Toujours le même trajet." }, { h3: 'Un agent lit, puis choisit', p: "Il classe le message, prépare la suite, et s'arrête quand c'est à vous." }],
@@ -134,6 +134,6 @@ export default {
         { metier: 'agents', type: 'Exemples', titre: 'Agent IA en entreprise : des exemples', raison: 'Service client, finance, RH.', href: '/blog/agent-ia-entreprise-exemples' },
         { metier: 'auto', type: 'Choix', titre: 'Agent IA ou automatisation ?', raison: 'Une facture, étape par étape.', href: '/blog/agent-ia-vs-automatisation-classique-2026' },
         { metier: 'conseil', type: 'Budget', titre: 'Combien coûte un projet IA en PME ?', raison: 'Huit postes, des prix publics datés.', href: '/ressources/guides/cout-projet-ia-pme' }],
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
+      maj: 'Page mise à jour le 30 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
   ],
 };

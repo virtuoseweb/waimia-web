@@ -7,7 +7,7 @@
   "description_en": "Data and steering for SMBs: your sources gathered, indicators defined once, reliable figures to decide on. Scoping sprint at €{{prix.sprint.en}} excl. VAT.",
   "slug": "donnees-reporting",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "category": "donnees",
   "tags": [
     "centralisation-donnees",
@@ -263,8 +263,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"exports-erp-ia\">Exports d'ERP et IA : accordez d'abord les codes, puis posez la question</h2>\n<p>Pas encore de base ? ChatGPT et Claude lisent déjà les exports de votre ERP. Partez d'une question posée chaque semaine : elle désigne les deux ou trois fichiers utiles.</p>\n<table><caption>Quels exports prendre, selon la question</caption><thead><tr><th>Votre question</th><th>Les exports à programmer</th><th>Le code qui les relie</th></tr></thead><tbody>\n<tr><td>Quelles commandes sont en retard ?</td><td>Commandes ouvertes, ordres de fabrication</td><td>Numéro de commande</td></tr>\n<tr><td>Que va-t-il manquer ?</td><td>Stocks, commandes ouvertes, articles</td><td>Code article</td></tr>\n<tr><td>Payons-nous plus cher qu'avant ?</td><td>Achats et réceptions, articles</td><td>Code article</td></tr>\n<tr><td>Combien coûte cette pièce à fabriquer ?</td><td>Gammes (les opérations et leurs temps), production</td><td>Code article et sa version</td></tr>\n</tbody></table>\n<ul><li>Le même code partout : « A-0471 » d'un côté et « A471 » de l'autre ne se retrouvent pas.</li><li>Pas de passage par Excel : à l'ouverture, il <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">change 00123 en 123</a>, et plus rien ne correspond.</li><li>Une ligne par commande : les titres de colonnes en haut, aucune ligne vide, comme le demande <a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>.</li><li>La même période : un fichier arrêté à minuit et un autre à 6 h fabriquent de faux retards.</li></ul>\n<p>Donnez ensuite cette consigne, avant toute analyse : « Dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance. Ne corrige rien sans me demander. » L'erreur se répare dans l'export, jamais dans la réponse.</p>\n<p>Déposez ces fichiers dans un dossier à part : une IA reliée à votre SharePoint voit tout ce que voit la personne connectée. Retirez avant cela la paie, les absences et les coordonnées. Un stock à la minute demande autre chose, un branchement direct à l'ERP, en lecture. Pour l'atelier, lisez notre page <a href=\"/secteurs/industrie-logistique\">IA pour l'industrie et la logistique</a>.</p>",
-      "html_en": "<h2 id=\"exports-erp-ia\">Exports d'ERP et IA : accordez d'abord les codes, puis posez la question</h2>\n<p>Pas encore de base ? ChatGPT et Claude lisent déjà les exports de votre ERP. Partez d'une question posée chaque semaine : elle désigne les deux ou trois fichiers utiles.</p>\n<table><caption>Quels exports prendre, selon la question</caption><thead><tr><th>Votre question</th><th>Les exports à programmer</th><th>Le code qui les relie</th></tr></thead><tbody>\n<tr><td>Quelles commandes sont en retard ?</td><td>Commandes ouvertes, ordres de fabrication</td><td>Numéro de commande</td></tr>\n<tr><td>Que va-t-il manquer ?</td><td>Stocks, commandes ouvertes, articles</td><td>Code article</td></tr>\n<tr><td>Payons-nous plus cher qu'avant ?</td><td>Achats et réceptions, articles</td><td>Code article</td></tr>\n<tr><td>Combien coûte cette pièce à fabriquer ?</td><td>Gammes (les opérations et leurs temps), production</td><td>Code article et sa version</td></tr>\n</tbody></table>\n<ul><li>Le même code partout : « A-0471 » d'un côté et « A471 » de l'autre ne se retrouvent pas.</li><li>Pas de passage par Excel : à l'ouverture, il <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">change 00123 en 123</a>, et plus rien ne correspond.</li><li>Une ligne par commande : les titres de colonnes en haut, aucune ligne vide, comme le demande <a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>.</li><li>La même période : un fichier arrêté à minuit et un autre à 6 h fabriquent de faux retards.</li></ul>\n<p>Donnez ensuite cette consigne, avant toute analyse : « Dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance. Ne corrige rien sans me demander. » L'erreur se répare dans l'export, jamais dans la réponse.</p>\n<p>Déposez ces fichiers dans un dossier à part : une IA reliée à votre SharePoint voit tout ce que voit la personne connectée. Retirez avant cela la paie, les absences et les coordonnées. Un stock à la minute demande autre chose, un branchement direct à l'ERP, en lecture. Pour l'atelier, lisez notre page <a href=\"/secteurs/industrie-logistique\">IA pour l'industrie et la logistique</a>.</p>"
+      "html_fr": "<h2 id=\"exports-erp-ia\">Exports d'ERP et IA : accordez d'abord les codes, puis posez la question</h2>\n<p>Pas encore de base ? ChatGPT et Claude, l'assistant IA d'Anthropic, lisent déjà les exports de votre ERP. Partez d'une question posée chaque semaine : elle désigne les deux ou trois fichiers utiles.</p>\n<table><caption>Quels exports prendre, selon la question</caption><thead><tr><th>Votre question</th><th>Les exports à programmer</th><th>Le code qui les relie</th></tr></thead><tbody>\n<tr><td>Quelles commandes sont en retard ?</td><td>Commandes ouvertes, ordres de fabrication</td><td>Numéro de commande</td></tr>\n<tr><td>Que va-t-il manquer ?</td><td>Stocks, commandes ouvertes, articles</td><td>Code article</td></tr>\n<tr><td>Payons-nous plus cher qu'avant ?</td><td>Achats et réceptions, articles</td><td>Code article</td></tr>\n<tr><td>Combien coûte cette pièce à fabriquer ?</td><td>Gammes (les opérations et leurs temps), production</td><td>Code article et sa version</td></tr>\n</tbody></table>\n<ul><li>Le même code partout : « A-0471 » d'un côté et « A471 » de l'autre ne se retrouvent pas.</li><li>Pas de passage par Excel : à l'ouverture, il <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">change 00123 en 123</a>, et plus rien ne correspond.</li><li>Une ligne par commande : les titres de colonnes en haut, aucune ligne vide, comme le demande <a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>.</li><li>La même période : un fichier arrêté à minuit et un autre à 6 h fabriquent de faux retards.</li></ul>\n<p>Donnez ensuite cette consigne, avant toute analyse : « Dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance. Ne corrige rien sans me demander. » L'erreur se répare dans l'export, jamais dans la réponse.</p>\n<p>Déposez ces fichiers dans un dossier à part : une IA reliée à votre SharePoint voit tout ce que voit la personne connectée. Retirez avant cela la paie, les absences et les coordonnées. Un stock à la minute demande autre chose, un branchement direct à l'ERP, en lecture. Pour l'atelier, lisez notre page <a href=\"/secteurs/industrie-logistique\">IA pour l'industrie et la logistique</a>.</p>",
+      "html_en": "<h2 id=\"exports-erp-ia\">Exports d'ERP et IA : accordez d'abord les codes, puis posez la question</h2>\n<p>Pas encore de base ? ChatGPT et Claude, l'assistant IA d'Anthropic, lisent déjà les exports de votre ERP. Partez d'une question posée chaque semaine : elle désigne les deux ou trois fichiers utiles.</p>\n<table><caption>Quels exports prendre, selon la question</caption><thead><tr><th>Votre question</th><th>Les exports à programmer</th><th>Le code qui les relie</th></tr></thead><tbody>\n<tr><td>Quelles commandes sont en retard ?</td><td>Commandes ouvertes, ordres de fabrication</td><td>Numéro de commande</td></tr>\n<tr><td>Que va-t-il manquer ?</td><td>Stocks, commandes ouvertes, articles</td><td>Code article</td></tr>\n<tr><td>Payons-nous plus cher qu'avant ?</td><td>Achats et réceptions, articles</td><td>Code article</td></tr>\n<tr><td>Combien coûte cette pièce à fabriquer ?</td><td>Gammes (les opérations et leurs temps), production</td><td>Code article et sa version</td></tr>\n</tbody></table>\n<ul><li>Le même code partout : « A-0471 » d'un côté et « A471 » de l'autre ne se retrouvent pas.</li><li>Pas de passage par Excel : à l'ouverture, il <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">change 00123 en 123</a>, et plus rien ne correspond.</li><li>Une ligne par commande : les titres de colonnes en haut, aucune ligne vide, comme le demande <a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'OpenAI</a>.</li><li>La même période : un fichier arrêté à minuit et un autre à 6 h fabriquent de faux retards.</li></ul>\n<p>Donnez ensuite cette consigne, avant toute analyse : « Dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance. Ne corrige rien sans me demander. » L'erreur se répare dans l'export, jamais dans la réponse.</p>\n<p>Déposez ces fichiers dans un dossier à part : une IA reliée à votre SharePoint voit tout ce que voit la personne connectée. Retirez avant cela la paie, les absences et les coordonnées. Un stock à la minute demande autre chose, un branchement direct à l'ERP, en lecture. Pour l'atelier, lisez notre page <a href=\"/secteurs/industrie-logistique\">IA pour l'industrie et la logistique</a>.</p>"
     },
     {
       "type": "pricing-cards",
@@ -305,26 +305,26 @@
         },
         {
           "name_fr": "Le cadrage, facultatif",
-          "name_en": "Project on quote",
+          "name_en": "Optional scoping",
           "price": "{{prix.sprint}} €",
           "period_fr": "10 heures · HT, prix fixe",
-          "period_en": "estimated with you · ex VAT",
+          "period_en": "10 hours · ex VAT, fixed price",
           "features_fr": [
-            "Quand personne n'est d'accord sur les chiffres à suivre",
+            "Après l'audit gratuit, quand personne n'est d'accord sur les chiffres à suivre",
             "Un premier tableau essayé sur vos données",
             "Un document qui chiffre la suite",
-            "Déduit du projet signé sous 30 jours"
+            "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
-            "Price worked out with you, then approved before we start",
-            "Run in sprints, at the price on the quote",
-            "New indicators and sources added",
-            "You keep the data, access and base"
+            "After the free audit, when nobody agrees on the figures to follow",
+            "A first dashboard tried on your data",
+            "A document that costs the next steps",
+            "Deducted from the project if signed within 30 days"
           ],
           "cta": {
-            "label_fr": "Comment se passe l'audit",
-            "label_en": "Book the free audit →",
-            "href": "/audit-ia-pme",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Ask for a scoping quote",
+            "href": "/contact?offer=donnees-reporting&intent=message",
             "variant": "ghost"
           },
           "featured": false
@@ -459,8 +459,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Apportez le rapport que vous refaites chaque mois",
       "h2_en": "How many days a month do you spend compiling figures?",
-      "subtitle_fr": "Nous remontons à la source de chaque ligne, pendant 45 minutes de visio. Sous trois jours ouvrés, un compte rendu écrit vous dit lesquelles peuvent se remplir seules, et dans quel ordre.",
-      "subtitle_en": "In 45 minutes, we list your sources and indicators, and tell you what can be automated and in what order.",
+      "subtitle_fr": "Vous l'ouvrez sur votre écran, noms et montants masqués, sans rien nous envoyer. Nous remontons à la source de chaque ligne, pendant 45 minutes. Sous trois jours ouvrés, un compte rendu écrit vous dit lesquelles peuvent se remplir seules, et dans quel ordre.",
+      "subtitle_en": "You open it on your screen, names and amounts hidden, with nothing sent to us. We trace each line back to its source, for 45 minutes. Within three business days, a written report tells you which lines can fill themselves in, and in what order.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

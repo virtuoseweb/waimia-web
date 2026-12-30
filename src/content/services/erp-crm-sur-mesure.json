@@ -8,7 +8,7 @@
   "description_en": "Custom ERP and CRM for SMEs: when configuring a tool is enough, when to build. From €{{prix.pilote.en}} excl. VAT, quoted after a free audit.",
   "slug": "erp-crm-sur-mesure",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "erp-sur-mesure",
@@ -82,7 +82,7 @@
     },
     {
       "q": "En combien de temps le premier module est-il prêt ?",
-      "a": "Nous le disons après avoir vu vos données, et le délai est écrit au devis, à titre indicatif. Un périmètre étroit et des fiches propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
+      "a": "Le délai est écrit dans votre devis, une fois vos données vues. Un repère : six semaines chez Amploi, pour un nouveau site, ses formulaires et leur liaison avec un HubSpot déjà ouvert. Un périmètre étroit et des fiches propres raccourcissent le délai ; dix ans de fiches jamais triées le rallongent."
     },
     {
       "q": "Que se passe-t-il si Waimia s'arrête ?",
@@ -422,19 +422,21 @@
           "period_fr": "HT · 10 heures",
           "period_en": "HT · 10 heures",
           "features_fr": [
-            "La décision par écrit : régler, compléter ou développer",
+            "Après l'audit gratuit, si vous hésitez entre régler, compléter et développer",
+            "La décision par écrit, et la suite chiffrée",
             "Un premier écran, essayé sur vos données",
             "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
-            "La décision par écrit : régler, compléter ou développer",
+            "Après l'audit gratuit, si vous hésitez entre régler, compléter et développer",
+            "La décision par écrit, et la suite chiffrée",
             "Un premier écran, essayé sur vos données",
             "Déduit du projet signé sous 30 jours"
           ],
           "cta": {
-            "label_fr": "Comment se passe l'audit",
-            "label_en": "Comment se passe l'audit",
-            "href": "/audit-ia-pme#site-web-logiciel",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Demander un cadrage",
+            "href": "/contact?offer=erp-crm-sur-mesure&intent=message",
             "variant": "ghost"
           },
           "featured": false
@@ -477,9 +479,9 @@
         },
         {
           "q_fr": "En combien de temps le premier module est-il prêt ?",
-          "a_fr": "Nous le disons après avoir vu vos données, et le délai est écrit au devis, à titre indicatif. Un périmètre étroit et des fiches propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire.",
+          "a_fr": "Le délai est écrit dans votre devis, une fois vos données vues. Un repère : six semaines chez Amploi, pour un nouveau site, ses formulaires et leur liaison avec un HubSpot déjà ouvert. Un périmètre étroit et des fiches propres raccourcissent le délai ; dix ans de fiches jamais triées le rallongent.",
           "q_en": "En combien de temps le premier module est-il prêt ?",
-          "a_en": "Le délai est écrit dans votre devis. Un périmètre étroit et des données propres le raccourcissent. Dix ans de fiches jamais triées le rallongent, avec n'importe quel prestataire."
+          "a_en": "Le délai est écrit dans votre devis, une fois vos données vues. Un repère : six semaines chez Amploi, pour un nouveau site, ses formulaires et leur liaison avec un HubSpot déjà ouvert. Un périmètre étroit et des fiches propres raccourcissent le délai ; dix ans de fiches jamais triées le rallongent."
         },
         {
           "q_fr": "Que se passe-t-il si Waimia s'arrête ?",
@@ -534,8 +536,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Votre CRM vous suit-il, ou le contournez-vous ?",
       "h2_en": "Does your CRM keep up with you, or do you work around it?",
-      "subtitle_fr": "Ouvrez le tableur que l'équipe tient à côté du logiciel : c'est lui qui dit ce qui manque. Nous le lisons avec vous pendant 45 minutes, et vous recevez notre avis par écrit : régler, compléter ou développer.",
-      "subtitle_en": "In 45 minutes, we look at your cycle and decide: configure an existing tool, or build.",
+      "subtitle_fr": "Ouvrez sur votre écran, noms masqués, le tableur que l'équipe tient à côté du logiciel : c'est lui qui dit ce qui manque. Nous le lisons avec vous pendant 45 minutes, et vous recevez notre avis par écrit : régler, compléter ou développer.",
+      "subtitle_en": "Open on your screen, names hidden, the spreadsheet the team keeps next to the software: it tells what is missing. We read it with you for 45 minutes, and you receive our opinion in writing: configure, complete or build.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",
