@@ -7,7 +7,7 @@
   "description_en": "n8n agency for SMBs: scoping sprint €{{prix.sprint.en}} excl. VAT with a tested workflow, production from €{{prix.pilote.en}} excl. VAT. Lead times and example flows.",
   "slug": "automatisation-n8n",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "automatisation-n8n",
@@ -24,7 +24,7 @@
   },
   "sources": [
     {
-      "name": "n8n, page des tarifs : paliers, passages, hébergement à Francfort (lue le 25 décembre 2026)",
+      "name": "n8n, page des tarifs : paliers, exécutions, hébergement à Francfort (lue le 25 décembre 2026)",
       "url": "https://n8n.io/pricing/",
       "type": "enterprise"
     },
@@ -34,7 +34,7 @@
       "type": "enterprise"
     },
     {
-      "name": "n8n, documentation : reprendre un passage en échec (lue le 25 décembre 2026)",
+      "name": "n8n, documentation : reprendre une exécution en échec (lue le 25 décembre 2026)",
       "url": "https://docs.n8n.io/build/understand-workflows/understand-executions/view-all-executions",
       "type": "enterprise"
     },
@@ -44,7 +44,7 @@
       "type": "enterprise"
     },
     {
-      "name": "n8n, documentation : durée de conservation des passages (lue le 25 décembre 2026)",
+      "name": "n8n, documentation : durée de conservation des exécutions (lue le 25 décembre 2026)",
       "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/scaling/manage-execution-data",
       "type": "enterprise"
     },
@@ -67,7 +67,7 @@
   "faq_fr": [
     {
       "q": "Que se passe-t-il quand un workflow n8n échoue ?",
-      "a": "Il s'arrête à l'étape en cause et garde ce qui précède. Un message part vers la personne que vous avez choisie. La cause corrigée, le passage est relancé et repart de cette étape. Un piège, tout de même : si elle envoyait dix e-mails et a lâché au septième, n8n renvoie aussi les six premiers. Nous prévoyons ce cas à la construction."
+      "a": "Il s'arrête à l'étape en cause et garde ce qui précède. Un message part vers la personne que vous avez choisie. La cause corrigée, l'exécution est relancée et repart de cette étape. Un piège, tout de même : si elle envoyait dix e-mails et a lâché au septième, n8n renvoie aussi les six premiers. Nous prévoyons ce cas à la construction."
     },
     {
       "q": "n8n ou Make : quand choisir l'autre ?",
@@ -75,11 +75,11 @@
     },
     {
       "q": "Combien d'exécutions un workflow n8n consomme-t-il ?",
-      "a": "Une par départ : n8n compte le passage entier, pas ses étapes. Une relance lancée chaque matin en prend une trentaine par mois. Un contrôle toutes les cinq minutes, près de 9 000 : l'offre à 20 €, qui s'arrête à 2 500, n'y suffit plus. Le prix de n8n dépend donc d'abord de la fréquence."
+      "a": "Une par départ : n8n compte le workflow entier, pas ses étapes. Une relance lancée chaque matin en prend une trentaine par mois. Un contrôle toutes les cinq minutes, près de 9 000 : l'offre à 20 €, qui s'arrête à 2 500, n'y suffit plus. Le prix de n8n dépend donc d'abord de la fréquence."
     },
     {
       "q": "Combien de temps faut-il pour mettre un workflow n8n en service ?",
-      "a": "Le délai est écrit dans votre devis. Il s'allonge pour trois raisons : un accès qui tarde, une règle que personne n'a encore écrite, un serveur à installer. Si votre compte n8n existe et que la règle tient sur une page, il reste surtout les essais."
+      "a": "Le délai est écrit dans votre devis. Un repère, plus large qu'un workflow : six semaines chez Amploi, pour un site neuf relié à son CRM, sans n8n. Trois choses rallongent : un accès qui tarde, une règle jamais écrite, un serveur à installer. À la livraison, vous avez quinze jours ouvrés pour signaler un défaut."
     },
     {
       "q": "Et si notre logiciel métier n'est pas dans la liste de n8n ?",
@@ -87,7 +87,7 @@
     },
     {
       "q": "n8n avec une IA : où vont nos données ?",
-      "a": "Une étape peut appeler une intelligence artificielle, Claude, ChatGPT ou Mistral, pour lire un message ou rédiger un brouillon. Neuf de nos dix modèles le font. Ce qu'elle lit part alors chez l'éditeur du modèle, comme le reste part vers les logiciels que le workflow relie. n8n, lui, garde sa trace sur votre serveur, ou à Francfort avec son offre en ligne. La fiche du workflow dit quelles données partent, et où ; le RGPD, la règle européenne sur les données personnelles, vous demande de le savoir."
+      "a": "Une étape peut appeler une intelligence artificielle, Claude, ChatGPT ou Mistral, pour lire un message ou rédiger un brouillon. Neuf de nos dix modèles le font. Ce qu'elle lit part alors chez son éditeur, comme le reste part vers les logiciels que le workflow relie. n8n, lui, garde sa trace sur votre serveur, ou à Francfort avec son offre en ligne. La fiche du workflow dit quelles données partent, et où ; le RGPD, la règle européenne sur les données personnelles, vous demande de le savoir."
     },
     {
       "q": "Freelance, expert ou agence n8n : qui choisir ?",
@@ -101,7 +101,7 @@
     },
     {
       "q": "How long does it take to set up an n8n workflow?",
-      "a": "A first tested workflow takes the 10 hours of the scoping sprint, which is optional. The rest depends on your access, on the availability of the person who knows the process and on hosting: a server adds an installation. Production is the pilot: its timeline is written in your quote."
+      "a": "The timeline is written in your quote. A benchmark, larger than a workflow: six weeks at Amploi, for a new website connected to its CRM, without n8n. Three things make it longer: an access that is slow to come, a rule nobody has written down yet, a server to install. On delivery, you have fifteen business days to test and report a defect."
     },
     {
       "q": "n8n vs Make: which one to choose?",
@@ -132,8 +132,8 @@
       "kicker_en": "§ n8n agency",
       "h1_fr": "Agence d'automatisation <i class=\"acc\">n8n</i> pour PME",
       "h1_en": "<i class=\"acc\">n8n</i> agency for SMEs",
-      "lede_fr": "Une automatisation n8n relance vos devis depuis un an. Un matin, elle s'arrête, et celui qui l'a montée est parti. Nous construisons, réparons et surveillons ces workflows.",
-      "lede_en": "Our n8n automation agency designs, installs and supervises your workflows, on a server or on n8n Cloud. The optional scoping sprint delivers a first tested workflow.",
+      "lede_fr": "n8n relie vos logiciels : une demande arrive, la fiche se crée, le rappel part seul. Cette suite d'étapes s'appelle un workflow. Nous montons les vôtres et réparons ceux qui lâchent.",
+      "lede_en": "n8n connects your software: a request comes in, the record is created, the reminder leaves on its own. That chain of steps is called a workflow. We build yours and repair the ones that fail.",
       "badges": [
         {
           "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
@@ -152,8 +152,8 @@
           "label_en": "Serveur réservé, ou compte à votre nom"
         }
       ],
-      "cta_sub_fr": "45 minutes en visio, gratuites. Vous avez déjà n8n ? Gardez-le ouvert pendant l'appel.",
-      "cta_sub_en": "Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.",
+      "cta_sub_fr": "45 minutes en visio, gratuites. Un chantier, c'est un workflow à monter ou à réparer. Vous avez déjà n8n ? Montrez-le à l'écran, sans accès à donner. Sinon, nous vous dirons s'il vous le faut.",
+      "cta_sub_en": "Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects: a workflow to build or to repair. You already have n8n? Show it on screen, with no access to give. If not, we will tell you whether you need it.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
@@ -197,10 +197,10 @@
           "label_en": "Un compte n8n à votre nom"
         },
         {
-          "value": "Au coût réel, sans marge",
+          "value": "6 semaines chez Amploi",
           "emphasis": false,
-          "label_fr": "Un serveur n8n qui ne sert que vous",
-          "label_en": "Un serveur n8n qui ne sert que vous"
+          "label_fr": "Un repère : site neuf relié à son CRM",
+          "label_en": "Un repère : site neuf relié à son CRM"
         },
         {
           "value": "Dès {{prix.maintenance.p1}} € HT par mois",
@@ -237,12 +237,12 @@
           "body_en": "Rien après trois jours, puis sept ? Un message attend votre accord. Le plus long à régler, c'est ce qu'il faut vérifier avant une <a href=\"/services/sequences-de-suivi\">relance automatique de devis</a>."
         },
         {
-          "title_fr": "Faire entrer les demandes sans doublon",
-          "title_en": "Faire entrer les demandes sans doublon",
+          "title_fr": "Lire et ranger les demandes, sans doublon",
+          "title_en": "Lire et ranger les demandes, sans doublon",
           "format_fr": "À chaque demande",
           "format_en": "À chaque demande",
-          "body_fr": "n8n cherche l'adresse dans votre CRM, le fichier de vos clients. Elle y est ? La fiche se complète. Sinon elle se crée, et un commercial reçoit une tâche.",
-          "body_en": "n8n cherche l'adresse dans votre CRM, le fichier de vos clients. Elle y est ? La fiche se complète. Sinon elle se crée, et un commercial reçoit une tâche."
+          "body_fr": "L'IA lit le message et le classe. n8n cherche l'adresse dans votre CRM, le fichier de vos clients, complète ou crée la fiche, puis prévient la bonne personne.",
+          "body_en": "L'IA lit le message et le classe. n8n cherche l'adresse dans votre CRM, le fichier de vos clients, complète ou crée la fiche, puis prévient la bonne personne."
         },
         {
           "title_fr": "Rappeler les factures en retard",
@@ -269,8 +269,8 @@
       "kicker_en": "Public study · Insee",
       "title_fr": "Dix modèles n8n à importer, tous essayés sur un vrai compte",
       "title_en": "What Insee observes about AI in <i>French companies</i>",
-      "body_fr": "Gratuits, sans e-mail à laisser. Chaque fiche dit quels comptes brancher, quel essai faire, et quel point regarder si le modèle s'arrête.",
-      "body_en": "Source: Insee, Insee Première no. 2120 (July 2026). The study sets the scene; it measures neither n8n nor any workflow.",
+      "body_fr": "Aucun de nos cas clients publiés ne montre encore n8n. Jugez donc sur pièces : gratuits, sans e-mail à laisser, ces modèles disent quels comptes brancher et quel essai faire.",
+      "body_en": "None of our published client cases shows n8n yet. So judge for yourself: free, with no email to leave, these templates say which accounts to connect and which test to run.",
       "results": [
         {
           "value": "10",
@@ -311,8 +311,8 @@
         {
           "title_fr": "Les erreurs",
           "title_en": "Les erreurs",
-          "body_fr": "Nous lisons les passages en échec avant qu'ils disparaissent : un serveur n8n laissé à ses réglages d'origine les efface au bout de quatorze jours.",
-          "body_en": "Nous lisons les passages en échec avant qu'ils disparaissent : un serveur n8n laissé à ses réglages d'origine les efface au bout de quatorze jours."
+          "body_fr": "Chaque départ d'un workflow est une exécution. Nous lisons celles qui ont échoué avant qu'elles disparaissent : un serveur n8n laissé à ses réglages d'origine les efface après quatorze jours.",
+          "body_en": "Chaque départ d'un workflow est une exécution. Nous lisons celles qui ont échoué avant qu'elles disparaissent : un serveur n8n laissé à ses réglages d'origine les efface après quatorze jours."
         },
         {
           "title_fr": "L'heure",
@@ -371,14 +371,14 @@
           "À Francfort avec n8n en ligne ; sinon, là où vous l'installez"
         ],
         [
-          "Qui ouvre l'éditeur",
+          "Qui ouvre l'écran de n8n",
           "Nous seuls : la licence de n8n le demande",
           "Vous et nous"
         ],
         [
-          "Qui change une étape",
-          "Nous, à votre demande",
-          "Nous, ou votre référent après une <a href=\"/formations/n8n\">formation n8n</a>"
+          "Qui répare, ou change une étape",
+          "Nous : le suivi mensuel va avec ce serveur",
+          "Votre référent après une <a href=\"/formations/n8n\">formation n8n</a>, ou nous : sans suivi, {{prix.horaire}} € HT de l'heure"
         ],
         [
           "Si nous nous quittons",
@@ -408,14 +408,14 @@
           "À Francfort avec n8n en ligne ; sinon, là où vous l'installez"
         ],
         [
-          "Qui ouvre l'éditeur",
+          "Qui ouvre l'écran de n8n",
           "Nous seuls : la licence de n8n le demande",
           "Vous et nous"
         ],
         [
-          "Qui change une étape",
-          "Nous, à votre demande",
-          "Nous, ou votre référent après une <a href=\"/formations/n8n\">formation n8n</a>"
+          "Qui répare, ou change une étape",
+          "Nous : le suivi mensuel va avec ce serveur",
+          "Votre référent après une <a href=\"/formations/n8n\">formation n8n</a>, ou nous : sans suivi, {{prix.horaire}} € HT de l'heure"
         ],
         [
           "Si nous nous quittons",
@@ -440,8 +440,8 @@
       "lede_en": "The optional scoping sprint is fixed-price. For n8n: a dedicated server that we manage, billed at actual cost, or an account in your name from €20 per month.",
       "tiers": [
         {
-          "name_fr": "Un premier workflow",
-          "name_en": "Un premier workflow",
+          "name_fr": "Un premier workflow, en service",
+          "name_en": "Un premier workflow, en service",
           "price": "Dès {{prix.pilote}} €",
           "period_fr": "HT, sur devis",
           "period_en": "HT, sur devis",
@@ -513,8 +513,8 @@
           }
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le besoin reste flou ? Un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, livre un premier workflow testé. Il se déduit du projet signé sous 30 jours.",
-      "footnote_en": "The tool is at your expense, at actual cost, with no margin (price according to n8n's pricing page); if you already have an account, we work on it. The project is at the price on the quote; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. No subscription, no lock-in: at the end, your n8n workflows, your access and the documentation are yours.",
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Le besoin reste flou ? Un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un workflow essayé sur vos données et la suite chiffrée ; les {{prix.pilote}} € le mettent en service, avec alerte, fiche et personne formée. Le cadrage se déduit du projet signé sous 30 jours. Restent à votre charge le compte n8n ou le serveur, et l'usage de l'IA, au coût réel, sans marge : <a href=\"/services/agents-ia\">moins de 10 dollars par mois pour 300 messages</a>.",
+      "footnote_en": "Half on order, the other half on delivery. The need is still unclear? An optional 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, leaves you with a workflow tested on your data and the rest costed in writing; the €{{prix.pilote.en}} put it into service, with the alert, the one-page sheet and a trained person. The sprint is deducted from the project signed within 30 days. You also pay for the n8n account or the server, and for AI usage, at actual cost, with no margin: <a href=\"/services/agents-ia\">less than 10 dollars a month for 300 messages</a>.",
       "anchor": "prix"
     },
     {
@@ -556,8 +556,8 @@
         {
           "q_fr": "Que se passe-t-il quand un workflow n8n échoue ?",
           "q_en": "Que se passe-t-il quand un workflow n8n échoue ?",
-          "a_fr": "Il s'arrête à l'étape en cause et garde ce qui précède. Un message part vers la personne que vous avez choisie. La cause corrigée, le passage est relancé et repart de cette étape. Un piège, tout de même : si elle envoyait dix e-mails et a lâché au septième, n8n renvoie aussi les six premiers. Nous prévoyons ce cas à la construction.",
-          "a_en": "Il s'arrête à l'étape en cause et garde ce qui précède. Un message part vers la personne que vous avez choisie. La cause corrigée, le passage est relancé et repart de cette étape. Un piège, tout de même : si elle envoyait dix e-mails et a lâché au septième, n8n renvoie aussi les six premiers. Nous prévoyons ce cas à la construction."
+          "a_fr": "Il s'arrête à l'étape en cause et garde ce qui précède. Un message part vers la personne que vous avez choisie. La cause corrigée, l'exécution est relancée et repart de cette étape. Un piège, tout de même : si elle envoyait dix e-mails et a lâché au septième, n8n renvoie aussi les six premiers. Nous prévoyons ce cas à la construction.",
+          "a_en": "Il s'arrête à l'étape en cause et garde ce qui précède. Un message part vers la personne que vous avez choisie. La cause corrigée, l'exécution est relancée et repart de cette étape. Un piège, tout de même : si elle envoyait dix e-mails et a lâché au septième, n8n renvoie aussi les six premiers. Nous prévoyons ce cas à la construction."
         },
         {
           "q_fr": "n8n ou Make : quand choisir l'autre ?",
@@ -568,14 +568,14 @@
         {
           "q_fr": "Combien d'exécutions un workflow n8n consomme-t-il ?",
           "q_en": "Combien d'exécutions un workflow n8n consomme-t-il ?",
-          "a_fr": "Une par départ : n8n compte le passage entier, pas ses étapes. Une relance lancée chaque matin en prend une trentaine par mois. Un contrôle toutes les cinq minutes, près de 9 000 : l'offre à 20 €, qui s'arrête à 2 500, n'y suffit plus. Le <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> dépend donc d'abord de la fréquence.",
-          "a_en": "Une par départ : n8n compte le passage entier, pas ses étapes. Une relance lancée chaque matin en prend une trentaine par mois. Un contrôle toutes les cinq minutes, près de 9 000 : l'offre à 20 €, qui s'arrête à 2 500, n'y suffit plus. Le <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> dépend donc d'abord de la fréquence."
+          "a_fr": "Une par départ : n8n compte le workflow entier, pas ses étapes. Une relance lancée chaque matin en prend une trentaine par mois. Un contrôle toutes les cinq minutes, près de 9 000 : l'offre à 20 €, qui s'arrête à 2 500, n'y suffit plus. Le <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> dépend donc d'abord de la fréquence.",
+          "a_en": "Une par départ : n8n compte le workflow entier, pas ses étapes. Une relance lancée chaque matin en prend une trentaine par mois. Un contrôle toutes les cinq minutes, près de 9 000 : l'offre à 20 €, qui s'arrête à 2 500, n'y suffit plus. Le <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> dépend donc d'abord de la fréquence."
         },
         {
           "q_fr": "Combien de temps faut-il pour mettre un workflow n8n en service ?",
           "q_en": "Combien de temps faut-il pour mettre un workflow n8n en service ?",
-          "a_fr": "Le délai est écrit dans votre devis. Il s'allonge pour trois raisons : un accès qui tarde, une règle que personne n'a encore écrite, un serveur à installer. Si votre compte n8n existe et que la règle tient sur une page, il reste surtout les essais.",
-          "a_en": "Le délai est écrit dans votre devis. Il s'allonge pour trois raisons : un accès qui tarde, une règle que personne n'a encore écrite, un serveur à installer. Si votre compte n8n existe et que la règle tient sur une page, il reste surtout les essais."
+          "a_fr": "Le délai est écrit dans votre devis. Un repère, plus large qu'un workflow : <a href=\"/cas-clients/amploi\">six semaines chez Amploi</a>, pour un site neuf relié à son CRM, sans n8n. Trois choses rallongent : un accès qui tarde, une règle jamais écrite, un serveur à installer. À la livraison, vous avez quinze jours ouvrés pour signaler un défaut.",
+          "a_en": "Le délai est écrit dans votre devis. Un repère, plus large qu'un workflow : <a href=\"/cas-clients/amploi\">six semaines chez Amploi</a>, pour un site neuf relié à son CRM, sans n8n. Trois choses rallongent : un accès qui tarde, une règle jamais écrite, un serveur à installer. À la livraison, vous avez quinze jours ouvrés pour signaler un défaut."
         },
         {
           "q_fr": "Et si notre logiciel métier n'est pas dans la liste de n8n ?",
@@ -586,8 +586,8 @@
         {
           "q_fr": "n8n avec une IA : où vont nos données ?",
           "q_en": "n8n avec une IA : où vont nos données ?",
-          "a_fr": "Une étape peut appeler une intelligence artificielle, Claude, ChatGPT ou Mistral, pour lire un message ou rédiger un brouillon. Neuf de nos dix modèles le font. Ce qu'elle lit part alors chez l'éditeur du modèle, comme le reste part vers les logiciels que le workflow relie. n8n, lui, garde sa trace sur votre serveur, ou à Francfort avec son offre en ligne. La fiche du workflow dit quelles données partent, et où ; le RGPD, la règle européenne sur les données personnelles, vous demande de le savoir.",
-          "a_en": "Une étape peut appeler une intelligence artificielle, Claude, ChatGPT ou Mistral, pour lire un message ou rédiger un brouillon. Neuf de nos dix modèles le font. Ce qu'elle lit part alors chez l'éditeur du modèle, comme le reste part vers les logiciels que le workflow relie. n8n, lui, garde sa trace sur votre serveur, ou à Francfort avec son offre en ligne. La fiche du workflow dit quelles données partent, et où ; le RGPD, la règle européenne sur les données personnelles, vous demande de le savoir."
+          "a_fr": "Une étape peut appeler une intelligence artificielle, Claude, ChatGPT ou Mistral, pour lire un message ou rédiger un brouillon. Neuf de nos dix modèles le font. Ce qu'elle lit part alors chez son éditeur, comme le reste part vers les logiciels que le workflow relie. n8n, lui, garde sa trace sur votre serveur, ou à Francfort avec son offre en ligne. La fiche du workflow dit quelles données partent, et où ; le RGPD, la règle européenne sur les données personnelles, vous demande de le savoir.",
+          "a_en": "Une étape peut appeler une intelligence artificielle, Claude, ChatGPT ou Mistral, pour lire un message ou rédiger un brouillon. Neuf de nos dix modèles le font. Ce qu'elle lit part alors chez son éditeur, comme le reste part vers les logiciels que le workflow relie. n8n, lui, garde sa trace sur votre serveur, ou à Francfort avec son offre en ligne. La fiche du workflow dit quelles données partent, et où ; le RGPD, la règle européenne sur les données personnelles, vous demande de le savoir."
         },
         {
           "q_fr": "Freelance, expert ou agence n8n : qui choisir ?",
@@ -604,8 +604,8 @@
       "h2_en": "A first n8n workflow, tested on your data.",
       "body_fr": "Montrez-le-nous. Vous saurez si n8n convient, quelle formule prendre, et ce qu'il vaut mieux garder à la main.",
       "body_en": "We look at your processes, check that your software has an API and tell you whether n8n is the right tool, or not.",
-      "reassurance_fr": "45 minutes en visio, gratuites, avec celui qui construira. Vous recevez sous trois jours ouvrés une cartographie écrite.",
-      "reassurance_en": "45 minutes by video call, no commitment, a written task map within three business days.",
+      "reassurance_fr": "45 minutes en visio, gratuites, avec celui qui construira. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
+      "reassurance_en": "45 minutes by video call, free, with the person who will build. Within three business days, you receive a written task map with one or two ranked projects.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
