@@ -65,7 +65,7 @@
     },
     {
       "q": "Combien coûte un agent IA pour une PME ?",
-      "a": "Deux postes. La construction, d'abord : chez Waimia, dès {{prix.pilote}} € HT, sur devis, après un audit gratuit de 45 minutes. L'usage du modèle, ensuite, compté au volume de texte lu et écrit : dans l'exemple chiffré plus haut, 500 demandes par mois traitées en six étapes par Claude Sonnet 5.5 coûtent 30 dollars par mois. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite."
+      "a": "Trois postes. La construction, d'abord : chez Waimia, dès {{prix.pilote}} € HT, sur devis, après un audit gratuit de 45 minutes. L'usage du modèle, ensuite, compté au volume de texte lu et écrit : dans l'exemple chiffré plus haut, 500 demandes par mois traitées en six étapes par Claude Sonnet 5.5 coûtent 30 dollars par mois. La relecture, enfin, la plus lourde au début : à deux minutes par demande, ces 500 demandes prennent près de 17 heures par mois à la personne qui valide. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite."
     }
   ],
   "faq_en": [
@@ -102,7 +102,7 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Agent IA : c'est quoi ? Définition, coût d'usage et limites",
       "h1_en": "What is an AI agent? Definition, running cost and limits",
-      "lede_fr": "Une seule question sépare un chatbot, une automatisation et un agent IA : qui décide des étapes, une personne à l'avance, ou le modèle, l'IA qui lit et qui écrit, à chaque fois ? La réponse change ce qu'il peut faire seul, ce qu'il coûte à l'usage, et là où il doit s'arrêter.",
+      "lede_fr": "Un chatbot répond. Une automatisation suit les étapes qu'une personne a écrites. Un agent IA reçoit un but et choisit ses étapes lui-même : c'est ce qui change son prix, ses risques et l'endroit où il doit s'arrêter.",
       "lede_en": "One question separates a chatbot, an automation and an AI agent: who decides the steps, a person in advance, or the model, the AI that reads and writes, each time? The answer changes what it can do alone, what it costs to run, and where it must stop.",
       "badges": [
         {
@@ -379,7 +379,7 @@
       "kicker_en": "§ Illustrative example · not a client case",
       "heading_fr": "Ce que coûte l'usage : classer par automatisation, ou traiter avec un agent",
       "heading_en": "What running it costs: sorting with an automation, or handling with an agent",
-      "caption_fr": "La construction s'ajoute, une fois : chez Waimia, dès {{prix.pilote}} € HT, sur devis. Hypothèses du calcul : 500 demandes par mois, 3 000 jetons lus et 400 jetons écrits par appel au modèle. Prix de la page tarifs de l'API d'Anthropic, l'accès à ses modèles payé à l'usage, en octobre 2026 : Claude Haiku 5.5 à 0,10 dollar par million de jetons en entrée et 0,50 en sortie (pour une consigne de moins de 100 000 jetons), Claude Sonnet 5.5 à 2 et 10 dollars. La même page précise que les modèles depuis Claude 4.7 comptent environ 30 % de jetons de plus pour un même texte : à texte égal, la ligne agent approche 39 dollars et la ligne automatisation 0,33 dollar. Montants hors taxes.",
+      "caption_fr": "La construction s'ajoute, une fois : chez Waimia, dès {{prix.pilote}} € HT, sur devis. Hypothèses du calcul : 500 demandes par mois, 3 000 jetons lus et 400 jetons écrits par appel au modèle. Prix de la page tarifs de l'API d'Anthropic, l'accès à ses modèles payé à l'usage, en octobre 2026 : Claude Haiku 5.5 à 0,10 dollar par million de jetons en entrée et 0,50 en sortie (pour une consigne de moins de 100 000 jetons), Claude Sonnet 5.5 à 2 et 10 dollars. La même page précise que les modèles depuis Claude 4.7 comptent environ 30 % de jetons de plus pour un même texte : à texte égal, la ligne agent approche 39 dollars et la ligne automatisation 0,33 dollar. Montants hors taxes. L'écart a deux causes : six appels au lieu d'un, et un modèle plus cher. Classées par Sonnet 5.5, les mêmes demandes coûteraient 5 dollars. La relecture n'est pas comptée ici : à deux minutes par demande, 500 demandes prennent près de 17 heures par mois.",
       "caption_en": "The build is added, once: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote. Assumptions: 500 requests a month, 3,000 tokens read and 400 tokens written per model call. Prices from Anthropic's API pricing page on 12 October 2026: Claude Haiku 5.5 at 0.10 dollars per million input tokens and 0.50 per million output tokens (for prompts under 100,000 tokens), Claude Sonnet 5.5 at 2 and 10 dollars. The same page notes that models from Claude 4.7 onwards count about 30% more tokens for the same text: for identical text, the agent line comes close to 39 dollars and the automation line 0.33 dollars. Amounts excluding tax.",
       "columns_fr": [
         "Montage",
@@ -686,7 +686,7 @@
         },
         {
           "q_fr": "Combien coûte un agent IA pour une PME ?",
-          "a_fr": "Deux postes. La construction, d'abord : chez Waimia, dès {{prix.pilote}} € HT, sur devis, après un audit gratuit de 45 minutes. L'usage du modèle, ensuite, compté au volume de texte lu et écrit : dans l'exemple chiffré plus haut, 500 demandes par mois traitées en six étapes par Claude Sonnet 5.5 coûtent 30 dollars par mois. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite.",
+          "a_fr": "Trois postes. La construction, d'abord : chez Waimia, dès {{prix.pilote}} € HT, sur devis, après un audit gratuit de 45 minutes. L'usage du modèle, ensuite, compté au volume de texte lu et écrit : dans l'exemple chiffré plus haut, 500 demandes par mois traitées en six étapes par Claude Sonnet 5.5 coûtent 30 dollars par mois. La relecture, enfin, la plus lourde au début : à deux minutes par demande, ces 500 demandes prennent près de 17 heures par mois à la personne qui valide. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite.",
           "q_en": "How much does an AI agent cost for an SMB?",
           "a_en": "Two lines. The build first: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote, after a free 45-minute audit. Then model usage, counted on the volume of text read and written: in the example above, 500 requests a month handled in six steps by Claude Sonnet 5.5 cost 30 dollars a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
         }

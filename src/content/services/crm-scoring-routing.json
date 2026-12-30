@@ -359,13 +359,13 @@
           "period_fr": "HT, sur devis",
           "period_en": "à partir de · HT, sur devis",
           "features_fr": [
-            "Champs et étapes mis à plat, un premier lot de fiches nettoyé ou importé",
+            "Champs et étapes mis à plat, un premier lot de fiches nettoyé ou importé, leur nombre écrit au devis",
             "Une source de demandes branchée : le site, contact@ ou l'agenda",
             "Les règles de notation et d'affectation, écrites avec vous",
             "Un référent formé, une page d'explication par automatisation"
           ],
           "features_en": [
-            "Champs et étapes mis à plat, un premier lot de fiches nettoyé ou importé",
+            "Champs et étapes mis à plat, un premier lot de fiches nettoyé ou importé, leur nombre écrit au devis",
             "Une source de demandes branchée : le site, contact@ ou l'agenda",
             "Les règles de notation et d'affectation, écrites avec vous",
             "Un référent formé, une page d'explication par automatisation"
@@ -429,8 +429,8 @@
           "featured": false
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage de l'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le CRM remis en route, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n ni l'usage de l'IA. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
-      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage de l'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le CRM remis en route, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n ni l'usage de l'IA. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage de l'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le CRM remis en route, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n, dès 20 € par mois s'il en faut un, ni l'usage de l'IA, <a href=\"/services/agents-ia\">moins de 10 dollars par mois pour 300 messages</a>. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage de l'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le CRM remis en route, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n, dès 20 € par mois s'il en faut un, ni l'usage de l'IA, <a href=\"/services/agents-ia\">moins de 10 dollars par mois pour 300 messages</a>. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT."
     },
     {
       "type": "decision-list",
