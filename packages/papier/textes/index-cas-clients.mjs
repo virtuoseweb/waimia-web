@@ -144,7 +144,7 @@ export default {
 
     { id: 'liste', ancres: ['liste', 'salle', 'atelier', 'reserve'], fond: 'apps, jour', 
       h2: 'Avons-nous déjà fait cela pour un métier comme le vôtre ?',
-      champ: 'Votre métier, votre besoin ou un mot', aide: 'Écrivez un mot', essayez: 'Par exemple', exemples: ['peintre', 'restaurant', 'facture'],
+      champ: 'Votre métier, votre besoin ou un mot', aide: 'Écrivez un mot', essayez: 'Par exemple', exemples: ['peintre', 'restaurant', 'e-commerce'],
       facettes: FACETTES,
       auto: PROCHE,
       filtre: { compte: ['un projet', 'projets'], toutVoir: 'Tout revoir' },
