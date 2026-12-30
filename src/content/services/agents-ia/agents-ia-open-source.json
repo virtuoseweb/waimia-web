@@ -74,7 +74,7 @@
     },
     {
       "q": "Combien coûte un agent IA open source déployé par Waimia ?",
-      "a": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un premier agent essayé sur vos cas et la suite chiffrée. Ensuite, une évolution est facturée {{prix.horaire}} € HT de l'heure ; l'entretien, facultatif, commence à {{prix.maintenance.p1}} € HT par mois. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge."
+      "a": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un premier agent essayé sur vos cas et la suite chiffrée. Ensuite, une évolution ou une intervention est facturée {{prix.horaire}} € HT de l'heure ; l'entretien, facultatif, commence à {{prix.maintenance.p1}} € HT par mois. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge."
     },
     {
       "q": "Un agent IA auto-hébergé protège-t-il mieux nos données ?",
@@ -601,7 +601,7 @@
           }
         }
       ],
-      "footnote_fr": "Le modèle (API ou matériel), l'hébergement et les services connectés s'ajoutent, et nous les estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge. L'entretien est facultatif, dès {{prix.maintenance.p1}} € HT par mois. Vos agents, vos accès et la documentation restent à vous.",
+      "footnote_fr": "Le modèle (API ou matériel), l'hébergement et les services connectés s'ajoutent, et nous les estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge. L'entretien est facultatif, dès {{prix.maintenance.p1}} € HT par mois : un contrôle et un compte rendu ; une intervention se paie {{prix.horaire}} € HT de l'heure. Vos agents, vos accès et la documentation restent à vous.",
       "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. The model (API or hardware), hosting and connected services come on top, and we estimate them before launch. Model usage is passed on at actual cost, with no margin. Upkeep is optional, from €{{prix.maintenance.p1}} excl. VAT a month. Your agents, your access and the documentation stay yours."
     },
     {
@@ -645,7 +645,7 @@
         },
         {
           "q_fr": "Combien coûte un agent IA open source déployé par Waimia ?",
-          "a_fr": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un premier agent essayé sur vos cas et la suite chiffrée. Ensuite, une évolution est facturée {{prix.horaire}} € HT de l'heure ; l'entretien, facultatif, commence à {{prix.maintenance.p1}} € HT par mois. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge.",
+          "a_fr": "Le logiciel est gratuit. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un premier agent essayé sur vos cas et la suite chiffrée. Ensuite, une évolution ou une intervention est facturée {{prix.horaire}} € HT de l'heure ; l'entretien, facultatif, commence à {{prix.maintenance.p1}} € HT par mois. S'ajoutent le modèle (à l'usage par API, ou le matériel pour un modèle local), la machine ou l'hébergement et les services connectés, que nous estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge.",
           "q_en": "How much does an open source AI agent deployed by Waimia cost?",
           "a_en": "The software is free. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, an optional 10-hour scoping at €{{prix.sprint.en}} excl. VAT leaves you a first agent tested on your cases and the next steps costed. After that, a change is billed at €{{prix.horaire}} excl. VAT an hour; upkeep, which is optional, starts at €{{prix.maintenance.p1}} excl. VAT a month. Add the model (pay-as-you-go through an API, or hardware for a local model), the machine or hosting and connected services, which we estimate before launch. Model usage is passed on at actual cost, with no margin."
         },

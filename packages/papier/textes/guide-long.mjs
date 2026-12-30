@@ -286,7 +286,7 @@ export default {
             { t: 'Audit gratuit de 45 minutes', p: [
                 '**Gratuit.** Vos usages actuels, vos données, vos outils. On vous dit si Claude est le bon outil, quelle offre prendre et si vous avez besoin de nous. Parfois, la réponse est non.'] },
             { t: "Sprint de cadrage, si le périmètre est flou", p: [
-                "**999 € HT, 10 h.** Cartographie des cas d'usage, choix du cas pilote, chiffrage de la suite. L'installation de Claude Team est au même prix, mais c'est un autre travail : elle met les comptes en service."] },
+                "**999 € HT, 10 h.** Cartographie des cas d'usage, choix du cas pilote, un premier résultat essayé sur vos données, la suite chiffrée. L'installation de Claude Team est au même prix, mais c'est un autre travail : elle met les comptes en service."] },
             { t: 'Pilote en conditions réelles', p: [
                 "**Dès 2 000 € HT, sur devis.** Configuration de l'organisation, consignes et skills du cas pilote, connecteurs en lecture seule si besoin, mesure avant et après."] },
             { t: 'Formation et référent', p: [

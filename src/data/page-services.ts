@@ -302,7 +302,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   },
   '/services/seo-local': {
     name: 'SEO local pour PME et artisans',
-    serviceType: 'Référencement local pour PME et artisans : fiche Google, pages par ville et avis clients',
+    serviceType: 'Référencement local pour PME et artisans : pages de villes, annuaires et suivi des positions',
     offers: [VISIBILITE, ACQUISITION],
   },
   '/services/publicite-en-ligne': {
@@ -323,7 +323,7 @@ export const PAGE_SERVICES: Readonly<Record<string, PageService>> = {
   },
   '/implantations/bordeaux/consultant-seo': {
     name: 'Référencement naturel (SEO) pour TPE et PME à Bordeaux',
-    serviceType: 'Référencement local et naturel pour TPE et PME : articles, pages, fiche Google et suivi des positions',
+    serviceType: 'Référencement local et naturel pour TPE et PME : articles, pages, annuaires et suivi des positions',
     offers: [SEO_LEGER, VISIBILITE, fixe(extra.seo, "Étude et jusqu'à dix pages, avec un site fait ou suivi par nous")],
   },
 
