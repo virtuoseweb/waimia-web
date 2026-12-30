@@ -22,7 +22,7 @@ J=s=>{C();s||=Z;clearTimeout(G);let h=innerHeight,g=L.filter(l=>{let r=R(l.e);re
 g.map(l=>l.e.animate({opacity:[1,0,0],translate:['0','-32px']},180));G=setTimeout(v,g[0]&&90)};
 S(D,'change',({target:t})=>t.form==f&&t!=c&&J());S(f,'reset',()=>setTimeout(J));S(f,'submit',e=>{e.preventDefault();A('a',L.find(l=>l.r)?.e||c)[0]?.focus()});c&&S(c,'input',()=>J(1));
 S(D,'click',e=>{let t=e.target,a=t.closest('[data-mot],[data-coche]'),l=t.closest('label'),i=a?self[a.dataset.coche]:l?.control,x=X.find(x=>x.i==i),r=i?.type=='radio',v=()=>J((x?.o&&r?self[i.name+'-t']:i).checked=r||!x.o);
-a?x?(f.reset(),i.checked=1):i?i.open=1:c&&z.contains(a)&&(c.value=a.dataset.mot,J()):i?.form==f&&i!=c&&(t==i?x?.o&&r&&setTimeout(v):(e.preventDefault(),v(),b==f&&!z.contains(l)&&z.scrollIntoView({behavior:Z?'auto':'smooth'})))});
+a?x?(f.reset(),i.checked=1):i?i.open=1:c&&z.contains(a)&&(f.reset(),c.value=a.dataset.mot):i?.form==f&&i!=c&&(t==i?x?.o&&r&&setTimeout(v):(e.preventDefault(),v(),b==f&&!z.contains(l)&&z.scrollIntoView({behavior:Z?'auto':'smooth'})))});
 C();P();
 K.map(k=>{let l=X.filter(x=>x.k==k);l.some(({e,g,h})=>g||h&&h<240&&e.offsetWidth<h+9)&&(l.map(x=>x.e.dataset.coin='b'),l.some(({e,g,t,j})=>!g&&(e==t||t.offsetHeight>j+9))&&l.map(({e})=>e.dataset.coin=I(e).overflow))});
 let [x,y]=V?.children||[],_,O,a,k,

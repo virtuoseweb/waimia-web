@@ -109,3 +109,25 @@ test("menu de téléphone : il s'ouvre, donne les pages principales et se referm
   await page.keyboard.press("Escape");
   await expect(menu).toBeHidden();
 });
+
+// Le 30/12/2026, un mot proposé sous le champ de recherche vidait la liste dès qu'un filtre était déjà choisi, sur sept pages.
+for (const adresse of ["/ressources", "/ressources/guides", "/ressources/comparatifs", "/ressources/outils", "/blog", "/cas-clients", "/formations", "/actualites"])
+  test(`liste ${adresse} : un mot proposé trouve toujours quelque chose, filtre choisi ou non`, async ({ page }) => {
+    await page.setViewportSize(TAILLES.ordinateur);
+    await page.emulateMedia({ reducedMotion: "reduce" }); // la liste se range alors sans attendre la fin du mouvement
+    await page.goto(adresse);
+    await page.waitForFunction(() => document.querySelector("[data-mot]") && !document.querySelector("[data-l15]"));
+    const vides = await page.evaluate(async () => {
+      const pause = (t: number) => new Promise((f) => setTimeout(f, t)), vides: string[] = [];
+      const forme = document.querySelector<HTMLInputElement>(".lq-q")!.form!, mots = [...new Set([...document.querySelectorAll<HTMLElement>("[data-mot]")].map((e) => e.dataset.mot!))];
+      const choix = ([...forme.elements] as HTMLInputElement[]).filter((i) => /radio|checkbox/.test(i.type) && i.value);
+      for (const mot of mots) for (const i of choix) {
+        forme.reset(); await pause(30);
+        i.checked = true; i.dispatchEvent(new Event("change", { bubbles: true })); await pause(30);
+        [...document.querySelectorAll<HTMLElement>("[data-mot]")].find((e) => e.dataset.mot === mot)!.click(); await pause(40);
+        if (document.querySelector("[data-vide]")) vides.push(`${i.name}=${i.value} puis « ${mot} »`);
+      }
+      return vides;
+    });
+    expect(vides).toEqual([]);
+  });

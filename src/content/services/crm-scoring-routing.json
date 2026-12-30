@@ -7,7 +7,7 @@
   "description_en": "CRM automation: records with no retyping, leads scored and assigned to the right rep, follow-ups triggered. HubSpot, Pipedrive, Odoo. Free audit.",
   "slug": "crm-scoring-routing",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "crm-scoring-routing",
@@ -25,7 +25,7 @@
   "faq_fr": [
     {
       "q": "En combien de temps un CRM est-il en place ?",
-      "a": "Comptez une dizaine de jours ouvrés si vous remettez en ordre vous-même un CRM déjà en place, avec les huit étapes données plus haut. Quand nous le faisons, le délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
+      "a": "Chez Amploi, six semaines, du cadrage à la mise en ligne : un nouveau site, ses formulaires et leur liaison avec un HubSpot déjà ouvert. Votre délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Si vous remettez vous-même en ordre un CRM déjà en place, comptez une dizaine de jours ouvrés."
     },
     {
       "q": "Agence CRM, consultant CRM ou intégrateur : quelle différence ?",
@@ -71,7 +71,7 @@
     },
     {
       "q": "How long does it take to automate a CRM?",
-      "a": "The timeline is written in your quote. An old base lengthens it, because cleaning comes before automation."
+      "a": "At Amploi, six weeks from scoping to launch: a new website, its forms and their link to a HubSpot already in place. Your own timeline is written in your quote, as an indication: it depends on the age of the base and on the number of tools to connect."
     },
     {
       "q": "Does the AI decide in place of the salesperson?",
@@ -86,12 +86,12 @@
       "kicker_en": "§ CRM automation",
       "h1_fr": "Intégrateur CRM pour PME : moins de champs, moins de ressaisie",
       "h1_en": "CRM automation and <i class=\"acc\">AI CRM</i> for SMBs",
-      "lede_fr": "Votre CRM, le logiciel qui garde vos clients et vos échanges, est payé depuis deux ans. La vraie liste, elle, vit dans un tableur, sur le poste de quelqu'un. Nous nettoyons un premier lot de fiches, nous branchons une entrée, puis nous formons un référent chez vous.",
-      "lede_en": "CRM automation hands to the CRM what your salespeople do by hand: create the record, score and assign the lead. Waimia, a CRM integrator, configures HubSpot, Pipedrive or Odoo for SMBs whose requests get lost.",
+      "lede_fr": "Votre CRM, le logiciel qui garde vos clients et vos échanges, est payé depuis deux ans. La vraie liste, elle, vit dans un tableur, sur le poste de quelqu'un. Nous nettoyons un premier lot de fiches, nous branchons une première source de demandes, comme le formulaire du site, puis nous formons un référent chez vous.",
+      "lede_en": "You have been paying for your CRM, the software that keeps your customers and your conversations, for two years. The real list lives in a spreadsheet, on someone's computer. We clean a first batch of records, connect a first source of requests, such as the website form, then train a point person on your team.",
       "badges": [
         {
-          "label_fr": "HubSpot, Pipedrive, Odoo",
-          "label_en": "Records with no retyping"
+          "label_fr": "CRM en place, ou à installer",
+          "label_en": "CRM in place, or to be installed"
         },
         {
           "label_fr": "Un premier lot de fiches nettoyé",
@@ -106,8 +106,8 @@
           "label_en": "Your current CRM"
         }
       ],
-      "cta_sub_fr": "Ouvrez votre CRM pendant l'appel : nous lisons les fiches avec vous.",
-      "cta_sub_en": "Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.",
+      "cta_sub_fr": "Un chantier, c'est ce qu'il faut régler ou brancher d'abord. Vous ouvrez votre CRM sur votre écran, sans rien envoyer ni donner d'accès ; masquez les noms si vous préférez.",
+      "cta_sub_en": "Free 45-minute audit by video call. You then receive a written task map and one or two ranked projects: what to fix or connect first. You open your CRM on your own screen, with nothing to send and no access to give; hide the names if you prefer.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
@@ -132,8 +132,8 @@
       "metrics": [
         {
           "value": "Dès {{prix.pilote}} € HT",
-          "label_fr": "Premier branchement, sur devis",
-          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
+          "label_fr": "CRM installé ou remis en route, sur devis",
+          "label_en": "CRM installed or put back to work, on quote",
           "emphasis": true
         },
         {
@@ -149,9 +149,9 @@
           "emphasis": false
         },
         {
-          "value": "Écrit au devis",
-          "label_fr": "Le délai, selon l'état de vos fiches",
-          "label_en": "CRM, rules and data",
+          "value": "6 semaines chez Amploi, site compris",
+          "label_fr": "Un repère de délai ; le vôtre est écrit au devis",
+          "label_en": "A benchmark for the timeline; yours is written in the quote",
           "emphasis": false
         }
       ]
@@ -161,15 +161,15 @@
       "background": "paper-2",
       "question_fr": "Que fait un intégrateur CRM, et combien coûte une mise en place ?",
       "question_en": "Que fait un intégrateur CRM, et combien coûte une mise en place ?",
-      "answer_fr": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Comptez {{prix.pilote}} € HT au minimum pour un premier branchement, sur devis, formation de votre référent comprise.",
-      "answer_en": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, avec ou sans intelligence artificielle pour noter et affecter les demandes. Un premier branchement coûte dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise."
+      "answer_fr": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, en place ou à installer, avec ou sans IA pour noter les demandes. Dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise ; la licence se paie à part.",
+      "answer_en": "Un intégrateur CRM installe votre logiciel de gestion de la relation client, reprend vos données, relie vos formulaires et votre messagerie, puis forme l'équipe. Waimia le fait sur HubSpot, Pipedrive ou Odoo, en place ou à installer, avec ou sans IA pour noter les demandes. Dès {{prix.pilote}} € HT, sur devis, formation de votre référent comprise ; la licence se paie à part."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"equipe\">Avant de changer de CRM, regardez pourquoi l'équipe l'évite</h2>\n<p>Vous avez sans doute déjà un outil. Deux personnes le tiennent à jour, trois autres gardent leurs contacts dans leur téléphone, et la réunion du lundi part d'un tableau Excel. Changer de logiciel n'y fera rien : vous retrouverez les mêmes fiches à moitié vides, avec une migration à payer en plus.</p>\n<p>Je déconseille de migrer tant que les fiches ne sont pas propres. Laquelle de ces quatre phrases se dit chez vous ?</p>\n<table><thead><tr><th>Ce que dit l'équipe</th><th>Ce que nous changeons</th></tr></thead><tbody>\n<tr><td>« Il y a trente champs à remplir. »</td><td>Nous gardons ceux qui servent à décider : d'où vient la demande, où elle en est, qui la suit, la prochaine action et sa date</td></tr>\n<tr><td>« Je rattrape tout le vendredi soir. »</td><td>Le formulaire, l'e-mail et l'agenda créent la fiche. Il reste à écrire ce qui s'est dit</td></tr>\n<tr><td>« La fiche est fausse, j'appelle un collègue. »</td><td>Doublons fusionnés, contacts morts sortis, et un seul outil qui fait foi pour chaque information</td></tr>\n<tr><td>« Ça sert au patron, pas à moi. »</td><td>Chaque matin, chacun ouvre sa liste : qui rappeler, dans quel ordre, avec le dernier échange sous les yeux</td></tr>\n</tbody></table>\n<p>Reste un cas que nous ne réglerons pas à votre place : l'équipe refuse l'outil. C'est une décision de direction, à prendre avant le devis. Ce qui n'est pas dans le CRM n'existe pas : quelqu'un doit le dire, et s'y tenir.</p>",
-      "html_en": "<h2 id=\"equipe\">Avant de changer de CRM, regardez pourquoi l'équipe l'évite</h2>\n<p>Vous avez sans doute déjà un outil. Deux personnes le tiennent à jour, trois autres gardent leurs contacts dans leur téléphone, et la réunion du lundi part d'un tableau Excel. Changer de logiciel n'y fera rien : vous retrouverez les mêmes fiches à moitié vides, avec une migration à payer en plus.</p>\n<p>Je déconseille de migrer tant que les fiches ne sont pas propres. Laquelle de ces quatre phrases se dit chez vous ?</p>\n<table><thead><tr><th>Ce que dit l'équipe</th><th>Ce que nous changeons</th></tr></thead><tbody>\n<tr><td>« Il y a trente champs à remplir. »</td><td>Nous gardons ceux qui servent à décider : d'où vient la demande, où elle en est, qui la suit, la prochaine action et sa date</td></tr>\n<tr><td>« Je rattrape tout le vendredi soir. »</td><td>Le formulaire, l'e-mail et l'agenda créent la fiche. Il reste à écrire ce qui s'est dit</td></tr>\n<tr><td>« La fiche est fausse, j'appelle un collègue. »</td><td>Doublons fusionnés, contacts morts sortis, et un seul outil qui fait foi pour chaque information</td></tr>\n<tr><td>« Ça sert au patron, pas à moi. »</td><td>Chaque matin, chacun ouvre sa liste : qui rappeler, dans quel ordre, avec le dernier échange sous les yeux</td></tr>\n</tbody></table>\n<p>Reste un cas que nous ne réglerons pas à votre place : l'équipe refuse l'outil. C'est une décision de direction, à prendre avant le devis. Ce qui n'est pas dans le CRM n'existe pas : quelqu'un doit le dire, et s'y tenir.</p>"
+      "html_fr": "<h2 id=\"equipe\">Avant de changer de CRM, regardez pourquoi l'équipe l'évite</h2>\n<p>Vous avez sans doute déjà un outil. Deux personnes le tiennent à jour, trois autres gardent leurs contacts dans leur téléphone, et la réunion du lundi part d'un tableau Excel. Changer de logiciel n'y fera rien : vous retrouverez les mêmes fiches à moitié vides, avec une migration à payer en plus.</p>\n<p>Je déconseille de migrer tant que les fiches ne sont pas propres. Laquelle de ces quatre phrases se dit chez vous ?</p>\n<table><thead><tr><th>Ce que dit l'équipe</th><th>Ce que nous changeons</th></tr></thead><tbody>\n<tr><td>« Il y a trente champs à remplir. »</td><td>Nous gardons ceux qui servent à décider : d'où vient la demande, où elle en est, qui la suit, la prochaine action et sa date</td></tr>\n<tr><td>« Je rattrape tout le vendredi soir. »</td><td>Le formulaire, l'e-mail et l'agenda créent la fiche. Il reste à écrire ce qui s'est dit</td></tr>\n<tr><td>« La fiche est fausse, j'appelle un collègue. »</td><td>Doublons fusionnés, contacts morts sortis, et un seul outil qui fait foi pour chaque information</td></tr>\n<tr><td>« Ça sert au patron, pas à moi. »</td><td>Chaque matin, chacun ouvre sa liste : qui rappeler, dans quel ordre, avec le dernier échange sous les yeux</td></tr>\n</tbody></table>\n<p>Nous n'avons pas encore de nettoyage de base à vous montrer chez un client. Vous jugez donc sur quelques dizaines de vos fiches, remises au propre avant le reste.</p><p>Reste un cas que nous ne réglerons pas à votre place : l'équipe refuse l'outil. C'est une décision de direction, à prendre avant le devis. Ce qui n'est pas dans le CRM n'existe pas : quelqu'un doit le dire, et s'y tenir.</p>",
+      "html_en": "<h2 id=\"equipe\">Avant de changer de CRM, regardez pourquoi l'équipe l'évite</h2>\n<p>Vous avez sans doute déjà un outil. Deux personnes le tiennent à jour, trois autres gardent leurs contacts dans leur téléphone, et la réunion du lundi part d'un tableau Excel. Changer de logiciel n'y fera rien : vous retrouverez les mêmes fiches à moitié vides, avec une migration à payer en plus.</p>\n<p>Je déconseille de migrer tant que les fiches ne sont pas propres. Laquelle de ces quatre phrases se dit chez vous ?</p>\n<table><thead><tr><th>Ce que dit l'équipe</th><th>Ce que nous changeons</th></tr></thead><tbody>\n<tr><td>« Il y a trente champs à remplir. »</td><td>Nous gardons ceux qui servent à décider : d'où vient la demande, où elle en est, qui la suit, la prochaine action et sa date</td></tr>\n<tr><td>« Je rattrape tout le vendredi soir. »</td><td>Le formulaire, l'e-mail et l'agenda créent la fiche. Il reste à écrire ce qui s'est dit</td></tr>\n<tr><td>« La fiche est fausse, j'appelle un collègue. »</td><td>Doublons fusionnés, contacts morts sortis, et un seul outil qui fait foi pour chaque information</td></tr>\n<tr><td>« Ça sert au patron, pas à moi. »</td><td>Chaque matin, chacun ouvre sa liste : qui rappeler, dans quel ordre, avec le dernier échange sous les yeux</td></tr>\n</tbody></table>\n<p>Nous n'avons pas encore de nettoyage de base à vous montrer chez un client. Vous jugez donc sur quelques dizaines de vos fiches, remises au propre avant le reste.</p><p>Reste un cas que nous ne réglerons pas à votre place : l'équipe refuse l'outil. C'est une décision de direction, à prendre avant le devis. Ce qui n'est pas dans le CRM n'existe pas : quelqu'un doit le dire, et s'y tenir.</p>"
     },
     {
       "type": "editorial-prose",
@@ -201,8 +201,8 @@
           "sector_en": "du cadrage à la mise en ligne, site, formulaires et CRM compris",
           "duration": "6 semaines",
           "stack": "Formulaire du site, API Forms, HubSpot",
-          "impact_fr": "Amploi, dans les ressources humaines et la santé au travail, avait déjà HubSpot. Nous l'avons gardé. Le formulaire du nouveau site y dépose chaque demande par l'API Forms, l'entrée que HubSpot réserve aux formulaires. L'équipe répond, elle ne recopie plus.",
-          "impact_en": "Amploi, dans les ressources humaines et la santé au travail, avait déjà HubSpot. Nous l'avons gardé. Le formulaire du nouveau site y dépose chaque demande par l'API Forms, l'entrée que HubSpot réserve aux formulaires. L'équipe répond, elle ne recopie plus.",
+          "impact_fr": "Amploi, dans les ressources humaines et la santé au travail, avait déjà HubSpot. Nous l'avons gardé. Le formulaire du nouveau site y dépose chaque demande par l'API Forms, la prise que HubSpot réserve aux formulaires. L'équipe répond, elle ne recopie plus.",
+          "impact_en": "Amploi, dans les ressources humaines et la santé au travail, avait déjà HubSpot. Nous l'avons gardé. Le formulaire du nouveau site y dépose chaque demande par l'API Forms, la prise que HubSpot réserve aux formulaires. L'équipe répond, elle ne recopie plus.",
           "href": "/cas-clients/amploi",
           "media_src": "/images/cases/amploi/home.webp",
           "media_alt_fr": "Premier écran du site d'Amploi, avec le bouton qui mène au formulaire",
@@ -218,10 +218,10 @@
       "background": "paper",
       "kicker_fr": "§ Dans cet ordre",
       "kicker_en": "§ Dans cet ordre",
-      "h2_fr": "Configurer votre CRM : huit étapes, dans cet ordre",
-      "h2_en": "Configurer votre CRM : huit étapes, dans cet ordre",
-      "intro_fr": "L'ordre compte plus que l'outil. Comptez une dizaine de jours ouvrés si vous le faites vous-même, sur un CRM déjà en place. Avec nous, le prix est ferme ; le délai, indicatif, est écrit au devis.",
-      "intro_en": "L'ordre compte plus que l'outil. Si vous le faites vous-même, comptez une dizaine de jours ouvrés sur un CRM déjà en place. Avec nous, le prix et le délai sont écrits dans votre devis.",
+      "h2_fr": "Configurer votre CRM : huit étapes, en dix jours si vous le faites vous-même",
+      "h2_en": "Configurer votre CRM : huit étapes, en dix jours si vous le faites vous-même",
+      "intro_fr": "Ce calendrier vaut pour une équipe qui remet en ordre, seule, un CRM déjà en place. L'ordre compte plus que l'outil. Avec nous, le prix est ferme ; le délai, indicatif, est écrit au devis.",
+      "intro_en": "Ce calendrier vaut pour une équipe qui remet en ordre, seule, un CRM déjà en place. L'ordre compte plus que l'outil. Avec nous, le prix est ferme ; le délai, indicatif, est écrit au devis.",
       "steps": [
         {
           "title_fr": "Compter, sans rien toucher",
@@ -293,8 +293,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"quel-crm\">HubSpot, Pipedrive ou Odoo : ce qui bloque avant de brancher</h2>\n<p>Nous partons de l'outil que vous avez. Chacun a une limite que l'on découvre en le branchant ; autant la connaître avant le devis.</p>\n<table><thead><tr><th>Votre CRM</th><th>Il vous va bien si</th><th>À vérifier avant de brancher</th></tr></thead><tbody>\n<tr><td>HubSpot</td><td>Le site, les formulaires et les e-mails doivent remplir les fiches</td><td>La <a href=\"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool\" rel=\"noopener noreferrer\" target=\"_blank\">notation des demandes</a> commence à l'offre Professional. En dessous, nous calculons la note à part et nous l'écrivons dans la fiche</td></tr>\n<tr><td>Pipedrive</td><td>Vous suivez des affaires une par une, sur un écran simple</td><td>Notation et répartition arrivent avec l'offre Premium, <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a> à l'année</td></tr>\n<tr><td>Odoo</td><td>Vente, facture et stock doivent vivre au même endroit</td><td>Le relier à un autre logiciel demande l'offre Personnalisé : l'API, la prise qui relie deux logiciels, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">est fermée en Standard</a></td></tr>\n<tr><td>Salesforce, ou un autre</td><td>Votre équipe le maîtrise déjà</td><td>Nous vérifions qu'il accepte d'être relié, avant le devis</td></tr>\n</tbody></table>\n<p>Pas encore équipé ? Voyez <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">quel CRM pour une PME</a> selon votre façon de vendre. Et si vos ventes n'entrent dans aucune étape standard, la question devient celle du <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> : c'est rare, et cela se chiffre autrement.</p>\n<h2 id=\"ia\">L'IA dans un CRM résume, complète et prépare ; vous décidez</h2>\n<p>Sur des fiches fausses, elle résume des erreurs. L'IA passe donc en dernier, une fois la base propre.</p>\n<ul><li>Avant un rendez-vous, elle relit le dossier et dit où l'échange s'est arrêté.</li><li>Après un appel, elle met vos notes au propre et propose la mise à jour de la fiche. Vous relisez, puis elle écrit.</li><li>Quand un prospect écrit, elle prépare la réponse. L'envoi reste à vous, sauf pour les demandes simples que vous lui aurez confiées.</li></ul>\n<p>Elle ne fixe ni prix, ni remise. Votre CRM est HubSpot ? Deux connecteurs officiels existent : <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">Claude lit vos fiches</a>, ChatGPT peut aussi <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">en créer et en modifier, jamais en supprimer</a>. Commencez par des propositions que l'équipe valide une à une ; l'écriture directe attendra que vous ayez vu ses erreurs.</p>\n<p>Compléter une fiche ne demande pas toujours d'IA. L'<a href=\"https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/\" rel=\"noopener noreferrer\" target=\"_blank\">API Recherche d'entreprises</a> de l'État, ouverte à tous, donne le SIREN, le SIRET et le code d'activité d'une société.</p>",
-      "html_en": "<h2 id=\"quel-crm\">HubSpot, Pipedrive ou Odoo : ce qui bloque avant de brancher</h2>\n<p>Nous partons de l'outil que vous avez. Chacun a une limite que l'on découvre en le branchant ; autant la connaître avant le devis.</p>\n<table><thead><tr><th>Votre CRM</th><th>Il vous va bien si</th><th>À vérifier avant de brancher</th></tr></thead><tbody>\n<tr><td>HubSpot</td><td>Le site, les formulaires et les e-mails doivent remplir les fiches</td><td>La <a href=\"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool\" rel=\"noopener noreferrer\" target=\"_blank\">notation des demandes</a> commence à l'offre Professional. En dessous, nous calculons la note à part et nous l'écrivons dans la fiche</td></tr>\n<tr><td>Pipedrive</td><td>Vous suivez des affaires une par une, sur un écran simple</td><td>Notation et répartition arrivent avec l'offre Premium, <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a> à l'année</td></tr>\n<tr><td>Odoo</td><td>Vente, facture et stock doivent vivre au même endroit</td><td>Le relier à un autre logiciel demande l'offre Personnalisé : l'API, la prise qui relie deux logiciels, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">est fermée en Standard</a></td></tr>\n<tr><td>Salesforce, ou un autre</td><td>Votre équipe le maîtrise déjà</td><td>Nous vérifions qu'il accepte d'être relié, avant le devis</td></tr>\n</tbody></table>\n<p>Pas encore équipé ? Voyez <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">quel CRM pour une PME</a> selon votre façon de vendre. Et si vos ventes n'entrent dans aucune étape standard, la question devient celle du <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> : c'est rare, et cela se chiffre autrement.</p>\n<h2 id=\"ia\">L'IA dans un CRM résume, complète et prépare ; vous décidez</h2>\n<p>Sur des fiches fausses, elle résume des erreurs. L'IA passe donc en dernier, une fois la base propre.</p>\n<ul><li>Avant un rendez-vous, elle relit le dossier et dit où l'échange s'est arrêté.</li><li>Après un appel, elle met vos notes au propre et propose la mise à jour de la fiche. Vous relisez, puis elle écrit.</li><li>Quand un prospect écrit, elle prépare la réponse. L'envoi reste à vous, sauf pour les demandes simples que vous lui aurez confiées.</li></ul>\n<p>Elle ne fixe ni prix, ni remise. Votre CRM est HubSpot ? Deux connecteurs officiels existent : <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">Claude lit vos fiches</a>, ChatGPT peut aussi <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">en créer et en modifier, jamais en supprimer</a>. Commencez par des propositions que l'équipe valide une à une ; l'écriture directe attendra que vous ayez vu ses erreurs.</p>\n<p>Compléter une fiche ne demande pas toujours d'IA. L'<a href=\"https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/\" rel=\"noopener noreferrer\" target=\"_blank\">API Recherche d'entreprises</a> de l'État, ouverte à tous, donne le SIREN, le SIRET et le code d'activité d'une société.</p>"
+      "html_fr": "<h2 id=\"quel-crm\">HubSpot, Pipedrive ou Odoo : ce qui bloque avant de brancher</h2>\n<p>Nous partons de l'outil que vous avez. Chacun a une limite que l'on découvre en le branchant ; autant la connaître avant le devis.</p>\n<table><thead><tr><th>Votre CRM</th><th>Il vous va bien si</th><th>À vérifier avant de brancher</th></tr></thead><tbody>\n<tr><td>HubSpot</td><td>Le site, les formulaires et les e-mails doivent remplir les fiches</td><td>La <a href=\"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool\" rel=\"noopener noreferrer\" target=\"_blank\">notation des demandes</a> commence à l'offre Professional. En dessous, nous calculons la note à part et nous l'écrivons dans la fiche</td></tr>\n<tr><td>Pipedrive</td><td>Vous suivez des affaires une par une, sur un écran simple</td><td>Notation et répartition arrivent avec l'offre Premium, <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a> à l'année</td></tr>\n<tr><td>Odoo</td><td>Vente, facture et stock doivent vivre au même endroit</td><td>Le relier à un autre logiciel demande l'offre Personnalisé : l'API, la prise qui relie deux logiciels, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">est fermée en Standard</a></td></tr>\n<tr><td>Salesforce, ou un autre</td><td>Votre équipe le maîtrise déjà</td><td>Nous vérifions qu'il accepte d'être relié, avant le devis</td></tr>\n</tbody></table>\n<p><strong>Pas encore équipé ?</strong> Choisissez d'abord <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">quel CRM pour une PME</a> selon votre façon de vendre ; l'audit gratuit peut servir à cela. Nous l'installons ensuite au même prix de départ, {{prix.pilote}} € HT, sur devis : un compte à votre nom, vos étapes réglées, un premier lot de fiches importé de votre tableur, une première source de demandes branchée. La licence se paie à part.</p><p>Si vos ventes n'entrent dans aucune étape standard, la question devient celle du <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a>, dès {{prix.crm}} € HT : c'est rare.</p>\n<h2 id=\"ia\">L'IA dans un CRM résume, complète et prépare ; vous décidez</h2>\n<p>Sur des fiches fausses, elle résume des erreurs. L'IA passe donc en dernier, une fois la base propre.</p>\n<ul><li>Avant un rendez-vous, elle relit le dossier et dit où l'échange s'est arrêté.</li><li>Après un appel, elle met vos notes au propre et propose la mise à jour de la fiche. Vous relisez, puis elle écrit.</li><li>Quand un prospect écrit, elle prépare la réponse. L'envoi reste à vous, sauf pour les demandes simples que vous lui aurez confiées.</li></ul>\n<p>Elle ne fixe ni prix, ni remise. Votre CRM est HubSpot ? Deux connecteurs officiels existent : Claude, l'assistant IA d'Anthropic, <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">lit vos fiches</a> ; ChatGPT, celui d'OpenAI, peut aussi <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">en créer et en modifier, jamais en supprimer</a>. Ce qu'ils lisent part chez leur éditeur : nous choisissons donc avec vous, avant de brancher, les fiches qu'ils peuvent ouvrir. Commencez par des propositions que l'équipe valide une à une ; l'écriture directe attendra que vous ayez vu ses erreurs.</p>\n<p>Compléter une fiche ne demande pas toujours d'IA. L'<a href=\"https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/\" rel=\"noopener noreferrer\" target=\"_blank\">API Recherche d'entreprises</a> de l'État, ouverte à tous, donne le SIREN, le SIRET et le code d'activité d'une société.</p>",
+      "html_en": "<h2 id=\"quel-crm\">HubSpot, Pipedrive ou Odoo : ce qui bloque avant de brancher</h2>\n<p>Nous partons de l'outil que vous avez. Chacun a une limite que l'on découvre en le branchant ; autant la connaître avant le devis.</p>\n<table><thead><tr><th>Votre CRM</th><th>Il vous va bien si</th><th>À vérifier avant de brancher</th></tr></thead><tbody>\n<tr><td>HubSpot</td><td>Le site, les formulaires et les e-mails doivent remplir les fiches</td><td>La <a href=\"https://knowledge.hubspot.com/scoring/understand-the-lead-scoring-tool\" rel=\"noopener noreferrer\" target=\"_blank\">notation des demandes</a> commence à l'offre Professional. En dessous, nous calculons la note à part et nous l'écrivons dans la fiche</td></tr>\n<tr><td>Pipedrive</td><td>Vous suivez des affaires une par une, sur un écran simple</td><td>Notation et répartition arrivent avec l'offre Premium, <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a> à l'année</td></tr>\n<tr><td>Odoo</td><td>Vente, facture et stock doivent vivre au même endroit</td><td>Le relier à un autre logiciel demande l'offre Personnalisé : l'API, la prise qui relie deux logiciels, <a href=\"https://www.odoo.com/documentation/19.0/developer/reference/external_api.html\" rel=\"noopener noreferrer\" target=\"_blank\">est fermée en Standard</a></td></tr>\n<tr><td>Salesforce, ou un autre</td><td>Votre équipe le maîtrise déjà</td><td>Nous vérifions qu'il accepte d'être relié, avant le devis</td></tr>\n</tbody></table>\n<p><strong>Pas encore équipé ?</strong> Choisissez d'abord <a href=\"/ressources/comparatifs/meilleurs-crm-pme\">quel CRM pour une PME</a> selon votre façon de vendre ; l'audit gratuit peut servir à cela. Nous l'installons ensuite au même prix de départ, {{prix.pilote}} € HT, sur devis : un compte à votre nom, vos étapes réglées, un premier lot de fiches importé de votre tableur, une première source de demandes branchée. La licence se paie à part.</p><p>Si vos ventes n'entrent dans aucune étape standard, la question devient celle du <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a>, dès {{prix.crm}} € HT : c'est rare.</p>\n<h2 id=\"ia\">L'IA dans un CRM résume, complète et prépare ; vous décidez</h2>\n<p>Sur des fiches fausses, elle résume des erreurs. L'IA passe donc en dernier, une fois la base propre.</p>\n<ul><li>Avant un rendez-vous, elle relit le dossier et dit où l'échange s'est arrêté.</li><li>Après un appel, elle met vos notes au propre et propose la mise à jour de la fiche. Vous relisez, puis elle écrit.</li><li>Quand un prospect écrit, elle prépare la réponse. L'envoi reste à vous, sauf pour les demandes simples que vous lui aurez confiées.</li></ul>\n<p>Elle ne fixe ni prix, ni remise. Votre CRM est HubSpot ? Deux connecteurs officiels existent : Claude, l'assistant IA d'Anthropic, <a href=\"https://www.hubspot.com/ai-tools/claude-connector\" rel=\"noopener noreferrer\" target=\"_blank\">lit vos fiches</a> ; ChatGPT, celui d'OpenAI, peut aussi <a href=\"https://knowledge.hubspot.com/integrations/connect-your-hubspot-account-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">en créer et en modifier, jamais en supprimer</a>. Ce qu'ils lisent part chez leur éditeur : nous choisissons donc avec vous, avant de brancher, les fiches qu'ils peuvent ouvrir. Commencez par des propositions que l'équipe valide une à une ; l'écriture directe attendra que vous ayez vu ses erreurs.</p>\n<p>Compléter une fiche ne demande pas toujours d'IA. L'<a href=\"https://www.data.gouv.fr/dataservices/api-recherche-dentreprises/\" rel=\"noopener noreferrer\" target=\"_blank\">API Recherche d'entreprises</a> de l'État, ouverte à tous, donne le SIREN, le SIRET et le code d'activité d'une société.</p>"
     },
     {
       "type": "pain-severity-list",
@@ -349,24 +349,24 @@
       "kicker_en": "§ Prix",
       "h2_fr": "Intégration CRM : dès {{prix.pilote}} € HT, sur devis",
       "h2_en": "Intégration CRM : dès {{prix.pilote}} € HT, sur devis",
-      "lede_fr": "Le prix monte avec chaque logiciel à relier et avec la reprise des données : plus la base est ancienne, plus elle demande de tri. Nous n'avons pas encore de nettoyage de base à vous montrer : vous jugez donc sur quelques dizaines de vos fiches, remises au propre avant le reste.",
-      "lede_en": "Le prix monte avec chaque logiciel à relier et avec la reprise des données : plus la base est ancienne, plus elle demande de tri. Nous n'avons pas encore de nettoyage de base à vous montrer : vous jugez donc sur quelques dizaines de vos fiches, remises au propre avant le reste.",
+      "lede_fr": "Le prix de départ est le même pour un CRM à installer ou à remettre en route. Il monte avec chaque logiciel à relier et avec la reprise des données : plus la base est ancienne, plus elle demande de tri.",
+      "lede_en": "Le prix de départ est le même pour un CRM à installer ou à remettre en route. Il monte avec chaque logiciel à relier et avec la reprise des données : plus la base est ancienne, plus elle demande de tri.",
       "tiers": [
         {
-          "name_fr": "Votre CRM remis en route",
-          "name_en": "Votre CRM remis en route",
+          "name_fr": "Votre CRM installé ou remis en route",
+          "name_en": "Votre CRM installé ou remis en route",
           "price": "Dès {{prix.pilote}} €",
           "period_fr": "HT, sur devis",
           "period_en": "à partir de · HT, sur devis",
           "features_fr": [
-            "Champs et étapes remis à plat, un extrait de vos fiches nettoyé",
-            "Une entrée branchée : le site, contact@ ou l'agenda",
+            "Champs et étapes mis à plat, un premier lot de fiches nettoyé ou importé",
+            "Une source de demandes branchée : le site, contact@ ou l'agenda",
             "Les règles de notation et d'affectation, écrites avec vous",
             "Un référent formé, une page d'explication par automatisation"
           ],
           "features_en": [
-            "Champs et étapes remis à plat, un extrait de vos fiches nettoyé",
-            "Une entrée branchée : le site, contact@ ou l'agenda",
+            "Champs et étapes mis à plat, un premier lot de fiches nettoyé ou importé",
+            "Une source de demandes branchée : le site, contact@ ou l'agenda",
             "Les règles de notation et d'affectation, écrites avec vous",
             "Un référent formé, une page d'explication par automatisation"
           ],
@@ -385,19 +385,19 @@
           "period_fr": "HT · 10 heures",
           "period_en": "HT · 10 heures",
           "features_fr": [
-            "Utile quand personne ne sait dans quel état est la base",
+            "Après l'audit gratuit, si personne ne sait dans quel état est la base",
             "Un premier résultat sur vos données, la suite chiffrée par écrit",
             "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
-            "Utile quand personne ne sait dans quel état est la base",
+            "Après l'audit gratuit, si personne ne sait dans quel état est la base",
             "Un premier résultat sur vos données, la suite chiffrée par écrit",
             "Déduit du projet signé sous 30 jours"
           ],
           "cta": {
-            "label_fr": "Comment se passe l'audit",
-            "label_en": "Comment se passe l'audit",
-            "href": "/audit-ia-pme",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Demander un cadrage",
+            "href": "/contact?offer=crm-scoring-routing&intent=message",
             "variant": "ghost"
           },
           "featured": false
@@ -429,8 +429,8 @@
           "featured": false
         }
       ],
-      "footnote_fr": "L'audit gratuit, 45 minutes en visio, vous dit par écrit s'il faut régler votre CRM ou en changer. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage du modèle d'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le premier branchement, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n ni l'usage de l'IA. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
-      "footnote_en": "Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, payée à son éditeur, et l'abonnement à n8n ou à Make, les outils qui relient vos logiciels. L'usage du modèle d'IA est refacturé au coût réel, sans marge. Nous construisons aussi votre site ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT."
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage de l'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le CRM remis en route, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n ni l'usage de l'IA. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge la licence du CRM, l'abonnement à n8n ou à Make, les outils qui relient vos logiciels, et l'usage de l'IA, au coût réel. Exemple d'une première année, à cinq commerciaux : la licence Pipedrive Premium à <a href=\"https://www.pipedrive.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">59 € HT par poste et par mois</a>, soit 3 540 € ; le CRM remis en route, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 6 728 € HT, sans compter n8n ni l'usage de l'IA. Le reste de la base et les relances automatiques se chiffrent à part, sur le même devis. Votre site est fait ou suivi par nous ? Le relier à votre CRM est une option à prix fixe : {{prix.web.extra.outil}} € HT."
     },
     {
       "type": "decision-list",
@@ -468,9 +468,9 @@
       "items": [
         {
           "q_fr": "En combien de temps un CRM est-il en place ?",
-          "a_fr": "Comptez une dizaine de jours ouvrés si vous remettez en ordre vous-même un CRM déjà en place, avec les huit étapes données plus haut. Quand nous le faisons, le délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines.",
+          "a_fr": "Chez Amploi, six semaines, du cadrage à la mise en ligne : un nouveau site, ses formulaires et leur liaison avec un HubSpot déjà ouvert. Votre délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Si vous remettez vous-même en ordre un CRM déjà en place, comptez une dizaine de jours ouvrés.",
           "q_en": "En combien de temps un CRM est-il en place ?",
-          "a_en": "Le délai est écrit dans votre devis : il suit l'âge de la base et le nombre de logiciels à relier. Un repère : le site d'Amploi, formulaires et HubSpot compris, a été livré en six semaines."
+          "a_en": "Chez Amploi, six semaines, du cadrage à la mise en ligne : un nouveau site, ses formulaires et leur liaison avec un HubSpot déjà ouvert. Votre délai est écrit dans votre devis, à titre indicatif : il suit l'âge de la base et le nombre de logiciels à relier. Si vous remettez vous-même en ordre un CRM déjà en place, comptez une dizaine de jours ouvrés."
         },
         {
           "q_fr": "Agence CRM, consultant CRM ou intégrateur : quelle différence ?",
@@ -555,8 +555,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Combien de demandes se perdent avant d'atteindre un commercial ?",
       "h2_en": "How many requests get lost before reaching a salesperson?",
-      "subtitle_fr": "Pendant la visio, nous prenons une demande reçue ce mois-ci et nous remontons son trajet : qui l'a lue, où elle a attendu, ce qu'elle est devenue. Sous trois jours ouvrés, vous recevez par écrit ce qui se nettoie et ce qui se branche.",
-      "subtitle_en": "In 45 minutes, we follow the path of an incoming request in your company and spot where it waits, where it gets lost, and what can be automated.",
+      "subtitle_fr": "Pendant la visio, nous prenons une demande reçue ce mois-ci et nous remontons son trajet : qui l'a lue, où elle a attendu, ce qu'elle est devenue. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés : ce qu'il faut nettoyer ou brancher en premier.",
+      "subtitle_en": "During the call, we take a request received this month and trace its path: who read it, where it waited, what became of it. Within three business days, you receive a written task map with one or two ranked projects: what to clean or connect first.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",
