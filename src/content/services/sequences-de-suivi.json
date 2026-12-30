@@ -7,7 +7,7 @@
   "description_en": "Automated follow-ups for quotes and invoices: the order of checks before each send, what breaks, an illustrative scenario. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "sequences-de-suivi",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "sequences-de-suivi",
@@ -150,9 +150,9 @@
           "emphasis": false
         },
         {
-          "value": "Écrit au devis",
-          "label_fr": "Le délai de mise en service",
-          "label_en": "templates, sequences and trigger rules",
+          "value": "10 heures",
+          "label_fr": "Pour le cadrage, s'il a lieu",
+          "label_en": "for the scoping, if there is one",
           "emphasis": false
         }
       ]
@@ -368,19 +368,21 @@
           "period_fr": "HT · 10 heures",
           "period_en": "HT · 10 heures",
           "features_fr": [
+            "Après l'audit gratuit, si les statuts de vos devis sont à reprendre",
             "Le compte de vos devis en attente, et de leurs statuts",
             "Un premier scénario, essayé sans rien envoyer",
             "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
+            "Après l'audit gratuit, si les statuts de vos devis sont à reprendre",
             "Le compte de vos devis en attente, et de leurs statuts",
             "Un premier scénario, essayé sans rien envoyer",
             "Déduit du projet signé sous 30 jours"
           ],
           "cta": {
-            "label_fr": "Comment se passe l'audit",
-            "label_en": "Comment se passe l'audit",
-            "href": "/audit-ia-pme",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Demander un cadrage",
+            "href": "/contact?offer=sequences-de-suivi&intent=message",
             "variant": "ghost"
           },
           "featured": false
@@ -526,8 +528,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Combien de devis attendent une relance chez vous ?",
       "h2_en": "How many quotes are waiting for a follow-up in your company?",
-      "subtitle_fr": "Comptez-les avant de nous appeler : les devis envoyés depuis plus de sept jours, sans réponse. Pendant 45 minutes, nous regardons ce qui les bloque. Vous recevez par écrit ce qui peut partir seul, et ce qui mérite un appel.",
-      "subtitle_en": "In 45 minutes, we look at how your quotes are produced and followed, and tell you what can be automated without harming the customer relationship.",
+      "subtitle_fr": "Comptez-les avant de nous appeler : les devis envoyés depuis plus de sept jours, sans réponse. Vous les ouvrez sur votre écran, noms masqués. Pendant 45 minutes, nous regardons ce qui les bloque. Vous recevez par écrit ce qui peut partir seul, et ce qui mérite un appel.",
+      "subtitle_en": "Count them before you call us: quotes sent more than seven days ago, with no reply. You open them on your screen, names hidden. For 45 minutes, we look at what is blocking them. You receive in writing what can go out on its own, and what deserves a call.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",

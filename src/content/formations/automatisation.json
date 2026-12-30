@@ -6,7 +6,7 @@
   "description_en": "In-company automation and AI training: spot tasks to automate, choose the tool, build a first reliable flow, on your cases. Via Akigora (Qualiopi).",
   "slug": "automatisation",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-30T00:00:00.000Z",
   "tags": [
     "formation-automatisation",
     "formation-automatisation-ia",
@@ -74,8 +74,8 @@
       "kicker_en": "§ Training",
       "h1_fr": "Formation automatisation et IA",
       "h1_en": "Automation and AI training",
-      "lede_fr": "Ressaisir, relancer, copier-coller : des tâches qu'une machine ferait sans broncher. En formation automatisation et IA, on part de vos tâches réelles, on choisit l'outil qui convient, et chaque participant repart avec une automatisation qui tourne.",
-      "lede_en": "Training for teams that want to stop re-keying, chasing and copy-pasting by hand. We start from your real tasks, pick the tool that fits, and each participant leaves with an automation that runs.",
+      "lede_fr": "Ressaisir, relancer, copier-coller : des tâches qu'une machine ferait sans broncher. En formation automatisation et IA, nous partons de vos tâches réelles, nous choisissons l'outil qui convient, et l'équipe repart avec un premier flux en service.",
+      "lede_en": "Training for teams that want to stop re-keying, chasing and copy-pasting by hand. We start from your real tasks, pick the tool that fits, and the team leaves with a first flow in service.",
       "badges": [
         {
           "label_fr": "Intra-entreprise",
@@ -101,6 +101,14 @@
         "label_en": "See format, duration and price",
         "href": "#tarif",
         "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Je vous réponds sous 24 heures ouvrées. Le programme et le devis suivent un appel de 45 minutes, sans frais.",
+        "line_en": "I reply within 24 business hours. The programme and the quote follow a 45-minute call, free of charge."
       }
     },
     {
@@ -110,7 +118,7 @@
       "question_en": "Who is the automation training for?",
       "term_fr": "Réponse courte",
       "term_en": "Audience",
-      "answer_fr": "Pour apprendre l'automatisation, commencez par une tâche que vous refaites chaque semaine, pas par un outil. La formation de Waimia apprend à la choisir, à la décrire, puis à la construire avec n8n ou Make. Une session coûte {{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, {{prix.formation.f2}} € HT pour {{prix.formation.f2.heures}}. Outil déjà choisi ? Prenez la formation n8n ou Make.",
+      "answer_fr": "Pour apprendre l'automatisation, commencez par une tâche refaite chaque semaine, pas par un outil. La formation de Waimia apprend à la choisir, à la décrire, puis à la construire avec n8n ou Make, qui relient vos logiciels. Une session coûte {{prix.formation.f1}} € HT pour {{prix.formation.f1.heures}} heures, {{prix.formation.f2}} € HT pour {{prix.formation.f2.heures}}. Outil choisi ? Prenez la formation n8n ou Make.",
       "answer_en": "Operational, administrative and sales teams in small and mid-size businesses, and people who will become the in-house automation lead. No development skills required. This is not an introduction to ChatGPT: the subject is making tasks run without manual work."
     },
     {
@@ -331,7 +339,7 @@
         ],
         [
           "Tarif",
-          "{{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT {{prix.formation.base}} ; {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT {{prix.formation.base}}"
+          "{{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT {{prix.formation.base}} ; {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT {{prix.formation.base}} de huit personnes au plus. Aucun suivi n'est compris ensuite : s'il vous en faut un, demandez-le avant le devis."
         ],
         [
           "Formateur",
@@ -343,7 +351,7 @@
         ],
         [
           "Financement",
-          "Prise en charge possible selon votre situation"
+          "Prise en charge possible selon votre situation : <a href=\"/ressources/guides/financement-formation-ia-opco\">le guide du financement</a>"
         ]
       ],
       "rows_en": [
@@ -361,7 +369,7 @@
         ],
         [
           "Price",
-          "{{prix.formation.f1.heures}} hours for {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}; {{prix.formation.f2.heures}} hours for {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}"
+          "{{prix.formation.f1.heures}} hours for {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}; {{prix.formation.f2.heures}} hours for {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}} of eight people at most. No follow-up is included afterwards: if you need it, ask before the quote."
         ],
         [
           "Trainer",
@@ -373,7 +381,7 @@
         ],
         [
           "Funding",
-          "Funding may be possible depending on your situation"
+          "Funding may be possible depending on your situation: <a href=\"/ressources/guides/financement-formation-ia-opco\">the funding guide</a>"
         ]
       ],
       "variant": "editorial"
@@ -480,8 +488,8 @@
       "kicker_en": "§ Training",
       "h2_fr": "On construit le programme sur vos tâches, pas sur un catalogue.",
       "h2_en": "We build the programme on your tasks, not on a catalogue.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit. On repère les tâches sur lesquelles former votre équipe, le niveau de départ, et on vous dit si une formation est la bonne réponse.",
-      "subtitle_en": "The 45-minute audit is free. We identify the tasks to train your team on, the starting level, and tell you whether training is the right answer.",
+      "subtitle_fr": "Le programme et le devis suivent un appel de 45 minutes, sans frais. Vous hésitez encore ? L'audit, gratuit aussi, regarde vos tâches et le niveau de départ. Vous recevez notre avis par écrit : former, automatiser, ou ne rien changer.",
+      "subtitle_en": "The programme and the quote follow a 45-minute call, free of charge. Still unsure? The audit, also free, looks at your tasks and the starting level. You receive our opinion in writing: train, automate, or change nothing.",
       "buttons": [
         {
           "label_fr": "Recevoir un programme sur mes tâches et un devis",

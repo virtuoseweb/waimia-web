@@ -8,7 +8,7 @@
   "description_en": "Hermes Agent integration for business: dedicated server, sandbox, secrets, human approval, tested updates. Scoping at €{{prix.sprint.en}} excl. VAT, free audit.",
   "slug": "integration-hermes-agent",
   "publishedAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "agents",
   "tags": [
     "integration-hermes-agent",
@@ -83,7 +83,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte l'intégration de Hermes Agent ?",
-      "a": "Le logiciel est gratuit (licence MIT) ; la prestation se paie. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, passe avant : mission écrite, moteur confirmé, première installation durcie. S'ajoutent l'usage du modèle (API, ou matériel pour un modèle local), l'hébergement et les services connectés, estimés avant le lancement."
+      "a": "Le logiciel est gratuit (licence MIT) ; la prestation se paie. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, passe avant : mission écrite, moteur confirmé, première installation durcie. S'ajoutent l'usage du modèle (API, ou matériel pour un modèle local), l'hébergement et les services connectés, estimés avant le lancement."
     },
     {
       "q": "Sur quel serveur installer Hermes Agent ?",
@@ -117,7 +117,7 @@
   "faq_en": [
     {
       "q": "How much does a Hermes Agent integration cost?",
-      "a": "The software is free, under the MIT licence; the service is paid. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT comes first: written mission, engine confirmed, first hardened installation. Add model usage (API, or hardware for a local model), hosting and connected services, estimated before launch."
+      "a": "The software is free, under the MIT licence; the service is paid. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. If the scope is still unclear, a 10-hour scoping at €{{prix.sprint.en}} excl. VAT comes first: written mission, engine confirmed, first hardened installation. Add model usage (API, or hardware for a local model), hosting and connected services, estimated before launch."
     },
     {
       "q": "On which server should Hermes Agent be installed?",
@@ -204,7 +204,7 @@
         {
           "value": "Dès {{prix.pilote}} € HT",
           "label_fr": "la mise en service d'un premier agent, sur devis ; cadrage facultatif à {{prix.sprint}} € HT",
-          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
+          "label_en": "optional 10-hour scoping, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
@@ -232,7 +232,7 @@
       "background": "paper",
       "kicker_fr": "§ En quoi consiste l'intégration de Hermes Agent ?",
       "kicker_en": "§ What does Hermes Agent integration involve?",
-      "statement_fr": "Hermes Agent est un moteur d'agent IA gratuit, que l'on installe sur son propre serveur. En entreprise, il lui faut un environnement isolé, des accès limités, une validation humaine et des mises à jour testées. Waimia s'en charge dès {{prix.pilote}} € HT, sur devis, et vous dit quand un agent sur mesure serait plus simple.",
+      "statement_fr": "Hermes Agent est un moteur d'agent IA gratuit, que l'on installe sur son propre serveur. En entreprise, il lui faut un environnement isolé, des accès limités, une validation humaine et des mises à jour testées. Waimia l'installe ainsi dès {{prix.pilote}} € HT, sur devis, et vous dit quand un agent sur mesure serait plus simple.",
       "statement_en": "<i class=\"acc\">Hermes Agent integration</i> is the service that turns this open source agent engine from a trial installation into a business tool: dedicated machine, isolated execution, minimal rights, protected secrets, connection to your tools, human approval, an action log, tested updates and handed-over documentation.",
       "pills": [
         {
@@ -274,8 +274,8 @@
           "label_en": "Model by API or local (llama.cpp)"
         },
         {
-          "label_fr": "MCP, API ou n8n, vérifié au cadrage",
-          "label_en": "MCP, API or n8n, checked at scoping"
+          "label_fr": "Relié par la prise de vos logiciels (MCP, API), ou par n8n, l'outil qui les relie",
+          "label_en": "Connected through your software (MCP, API), or through n8n, the tool that links them"
         }
       ]
     },
@@ -353,8 +353,8 @@
       "kicker_en": "§ Waimia method",
       "h2_fr": "Déployer Hermes Agent en cinq étapes",
       "h2_en": "Deploying Hermes Agent in five steps",
-      "intro_fr": "Cinq étapes, dans cet ordre. Le sprint de cadrage, à prix fixe, est facultatif ; le projet se chiffre avec vous.",
-      "intro_en": "Waimia recommendations, drawn from the repository and release notes read on 24 October 2026, not measured results. The fixed-price scoping sprint is optional; the project is quoted with you.",
+      "intro_fr": "Cinq étapes, dans cet ordre. Le cadrage, à prix fixe, est facultatif ; le projet se chiffre avec vous.",
+      "intro_en": "Waimia recommendations, drawn from the repository and release notes read on 24 October 2026, not measured results. The fixed-price scoping is optional; the project is quoted with you.",
       "steps": [
         {
           "title_fr": "Cadrer la mission et confirmer le moteur",
@@ -462,8 +462,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que coûte un Hermes Agent exploité proprement</h2>\n<p>Le logiciel ne coûte rien. L'agent, si. Cinq postes à poser avant de signer quoi que ce soit.</p>\n<ul>\n<li>Le modèle se paie à l'usage si vous passez par une API (Nous Portal, OpenRouter, OpenAI ou un point d'accès personnalisé), en matériel si vous faites tourner un modèle local. Nous posons un plafond de dépense chez le fournisseur dès le premier jour.</li>\n<li>La machine : un serveur chez vous, une machine louée, ou un service d'exécution distant (Modal, Daytona, Vercel Sandbox) facturé par son éditeur.</li>\n<li>Les services connectés, en général déjà payés. Vérifiez que l'accès par API est inclus dans votre abonnement.</li>\n<li>L'exploitation : lire les notes, tester, mettre à jour, relire le journal. C'est le poste qu'on oublie, et celui que la régie couvre si vous n'avez personne en interne.</li>\n<li>Notre prestation : la mise en production au prix du devis, précédée d'un sprint de cadrage à prix fixe si le périmètre reste flou (détail plus bas).</li>\n</ul>\n<p>Nous Research vend aussi Nous Portal, un abonnement à 20, 100 ou 200 $ par mois qui regroupe l'accès aux modèles et à des outils (recherche web, navigateur cloud), et un hébergement facturé à la journée, Hermes Cloud. Comparez leurs conditions à celles d'une API directe avant d'arbitrer entre hébergement chez vous et offre hébergée.</p>\n<h2>Vos données : ce qui reste chez vous, ce qui sort</h2>\n<p>Hermes Agent vous laisse choisir par où passent vos données : c'est une force, et une décision à prendre. Restent chez vous la mémoire, l'historique et les skills, sur l'installation que vous gérez ; l'exécution, si le backend est local ou Docker sur votre serveur ; le calcul, avec un modèle local. Sortent le texte des demandes, avec une API de modèle ; l'exécution, avec un backend distant ; les messages, qui transitent par Telegram, Slack ou la messagerie choisie.</p>\n<p>Deux réglages du projet aident votre dossier : la télémétrie partagée est désactivée par défaut, et les clés Anthropic et OpenAI ne partent jamais vers des hôtes tiers, d'après les notes des versions v0.21.6 et v0.22. Le reste (base légale, registre, contrats, transferts hors de l'Union) se traite comme pour tout agent. Ce n'est pas un avis juridique.</p>\n<h2>Combien de temps</h2>\n<p>S'il a lieu, le sprint de cadrage pose déjà l'installation isolée, un canal, un connecteur en lecture seule, le journal et le plafond de dépense. Vient ensuite le pilote, la mise en production du premier agent, chiffrée plus bas. Son délai est écrit dans votre devis : il dépend du nombre d'outils et de l'état de vos sources. Le premier périmètre reste étroit : un canal, une mission, un mois de journal relu avant d'ouvrir l'écriture.</p>\n<h2>Hermes Agent, OpenClaw ou un agent sur mesure</h2>\n<p>Hermes Agent n'est pas toujours la bonne réponse. Vous cherchez plutôt l'assistant personnel d'un dirigeant, dans sa propre messagerie ? Regardez notre <a href=\"/services/integration-openclaw\">intégration OpenClaw</a> : ce second moteur ouvert couvre plus de vingt messageries, et son isolation est aussi à activer soi-même. Le <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">comparatif Hermes Agent ou OpenClaw</a> les départage critère par critère. Si la mission est étroite et ne demande pas de mémoire, je préfère un agent sur mesure construit sur l'API de Claude : il s'exploite plus simplement. Et si la règle s'écrit « si ceci, alors cela », une <a href=\"/services/automatisation-n8n\">automatisation n8n</a> coûte moins cher qu'un agent. Le point de départ reste l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>What a properly run Hermes Agent costs</h2>\n<p>The software costs nothing. The agent does. Five items to set out before signing anything.</p>\n<ul>\n<li><strong>The model.</strong> Pay-as-you-go through an API (Nous Portal, OpenRouter, OpenAI or a custom endpoint); hardware if you run a local model. We set a spending cap at the provider from day one.</li>\n<li><strong>The machine.</strong> A server on your premises, a rented machine, or a remote execution service such as Modal, Daytona or Vercel Sandbox, billed by its vendor.</li>\n<li><strong>Connected services.</strong> Usually already paid for; check that API access is included in your plan.</li>\n<li><strong>Operations.</strong> The time to read notes, test, update and review the log. It is the forgotten item, and the one time and materials work covers if you have nobody in-house.</li>\n<li><strong>Our service.</strong> Going into production at the price on the quote, preceded by a fixed-price scoping sprint if the scope is still unclear (details below).</li>\n</ul>\n<p>According to third-party sources, Nous Research also offers paid hosted options, Nous Portal and Hermes Cloud. We have not read their terms at the source: ask the vendor for prices before choosing between self-hosting and a hosted offer. To compare these items with a custom agent, read <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>.</p>\n<h2>Your data: what stays with you, what leaves</h2>\n<p>Hermes Agent lets you choose where data goes, which is both a strength and a decision to make. Staying with you: memory, history and skills, on the installation you manage; execution, if the backend is local or Docker on your server; computation, with a local model. Leaving: the text of requests, with a model API; execution, with a remote backend; messages, which pass through Telegram, Slack or the chosen messaging app.</p>\n<p>Two project settings help your file: shared telemetry is off by default, and Anthropic and OpenAI keys are never sent to third-party hosts according to the v0.21.6 and v0.22 release notes. The rest (legal basis, register, contracts, transfers outside the EU) is handled as for any agent: our <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a> lists the points. This is not legal advice.</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: it depends on how many tools must be connected and the state of your sources. The first scope is deliberately narrow: one channel, one mission, read-only connectors, a month of log reviewed before write access opens.</p>\n<h2>Hermes Agent, OpenClaw or a custom agent</h2>\n<p>Hermes Agent is not always the right answer. If your teams live in Teams or iMessage, or if you want an assistant on all of an executive's devices, look at our <a href=\"/services/integration-openclaw\">OpenClaw integration</a>: this second open engine covers more than twenty messaging apps, at the cost of a sandbox you must switch on yourself. The <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent vs OpenClaw comparison</a> weighs them criterion by criterion. If the mission is narrow and needs no memory, a custom agent built on the Claude API, through our <a href=\"/services/integration-claude\">Claude integration</a>, will often be simpler to run. And if the rule reads \"if this, then that\", an <a href=\"/services/automatisation-n8n\">n8n automation</a> costs less than an agent. The starting point remains the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Ce que coûte un Hermes Agent exploité proprement</h2>\n<p>Le logiciel ne coûte rien. L'agent, si. Cinq postes à poser avant de signer quoi que ce soit.</p>\n<ul>\n<li>Le modèle se paie à l'usage si vous passez par une API (Nous Portal, OpenRouter, OpenAI ou un point d'accès personnalisé), en matériel si vous faites tourner un modèle local. Nous posons un plafond de dépense chez le fournisseur dès le premier jour.</li>\n<li>La machine : un serveur chez vous, une machine louée, ou un service d'exécution distant (Modal, Daytona, Vercel Sandbox) facturé par son éditeur.</li>\n<li>Les services connectés, en général déjà payés. Vérifiez que l'accès par API est inclus dans votre abonnement.</li>\n<li>L'exploitation : lire les notes, tester, mettre à jour, relire le journal. C'est le poste qu'on oublie, et celui que la régie couvre si vous n'avez personne en interne.</li>\n<li>Notre prestation : la mise en production au prix du devis, précédée d'un cadrage à prix fixe si le périmètre reste flou (détail plus bas).</li>\n</ul>\n<p>Nous Research vend aussi Nous Portal, un abonnement à 20, 100 ou 200 $ par mois qui regroupe l'accès aux modèles et à des outils (recherche web, navigateur cloud), et un hébergement facturé à la journée, Hermes Cloud. Comparez leurs conditions à celles d'une API directe avant d'arbitrer entre hébergement chez vous et offre hébergée.</p>\n<h2>Vos données : ce qui reste chez vous, ce qui sort</h2>\n<p>Hermes Agent vous laisse choisir par où passent vos données : c'est une force, et une décision à prendre. Restent chez vous la mémoire, l'historique et les skills, sur l'installation que vous gérez ; l'exécution, si le backend est local ou Docker sur votre serveur ; le calcul, avec un modèle local. Sortent le texte des demandes, avec une API de modèle ; l'exécution, avec un backend distant ; les messages, qui transitent par Telegram, Slack ou la messagerie choisie.</p>\n<p>Deux réglages du projet aident votre dossier : la télémétrie partagée est désactivée par défaut, et les clés Anthropic et OpenAI ne partent jamais vers des hôtes tiers, d'après les notes des versions v0.21.6 et v0.22. Le reste (base légale, registre, contrats, transferts hors de l'Union) se traite comme pour tout agent. Ce n'est pas un avis juridique.</p>\n<h2>Combien de temps</h2>\n<p>Dix heures pour le cadrage, s'il a lieu : l'installation isolée, un canal, un connecteur en lecture seule, le journal et le plafond de dépense. Vient ensuite le pilote, la mise en production du premier agent. Son délai est écrit dans votre devis : il dépend du nombre d'outils et de l'état de vos sources. Puis un mois de journal relu, avant d'ouvrir l'écriture. Le premier périmètre reste étroit : un canal, une mission.</p>\n<h2>Hermes Agent, OpenClaw ou un agent sur mesure</h2>\n<p>Hermes Agent n'est pas toujours la bonne réponse. Vous cherchez plutôt l'assistant personnel d'un dirigeant, dans sa propre messagerie ? Regardez notre <a href=\"/services/integration-openclaw\">intégration OpenClaw</a> : ce second moteur ouvert couvre plus de vingt messageries, et son isolation est aussi à activer soi-même. Le <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">comparatif Hermes Agent ou OpenClaw</a> les départage critère par critère. Si la mission est étroite et ne demande pas de mémoire, je préfère un agent sur mesure construit avec Claude, l'assistant IA d'Anthropic : il s'exploite plus simplement. Et si la règle s'écrit « si ceci, alors cela », une <a href=\"/services/automatisation-n8n\">automatisation n8n</a> coûte moins cher qu'un agent. Le point de départ reste l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2>What a properly run Hermes Agent costs</h2>\n<p>The software costs nothing. The agent does. Five items to set out before signing anything.</p>\n<ul>\n<li><strong>The model.</strong> Pay-as-you-go through an API (Nous Portal, OpenRouter, OpenAI or a custom endpoint); hardware if you run a local model. We set a spending cap at the provider from day one.</li>\n<li><strong>The machine.</strong> A server on your premises, a rented machine, or a remote execution service such as Modal, Daytona or Vercel Sandbox, billed by its vendor.</li>\n<li><strong>Connected services.</strong> Usually already paid for; check that API access is included in your plan.</li>\n<li><strong>Operations.</strong> The time to read notes, test, update and review the log. It is the forgotten item, and the one time and materials work covers if you have nobody in-house.</li>\n<li><strong>Our service.</strong> Going into production at the price on the quote, preceded by a fixed-price scoping if the scope is still unclear (details below).</li>\n</ul>\n<p>According to third-party sources, Nous Research also offers paid hosted options, Nous Portal and Hermes Cloud. We have not read their terms at the source: ask the vendor for prices before choosing between self-hosting and a hosted offer. To compare these items with a custom agent, read <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>.</p>\n<h2>Your data: what stays with you, what leaves</h2>\n<p>Hermes Agent lets you choose where data goes, which is both a strength and a decision to make. Staying with you: memory, history and skills, on the installation you manage; execution, if the backend is local or Docker on your server; computation, with a local model. Leaving: the text of requests, with a model API; execution, with a remote backend; messages, which pass through Telegram, Slack or the chosen messaging app.</p>\n<p>Two project settings help your file: shared telemetry is off by default, and Anthropic and OpenAI keys are never sent to third-party hosts according to the v0.21.6 and v0.22 release notes. The rest (legal basis, register, contracts, transfers outside the EU) is handled as for any agent: our <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a> lists the points. This is not legal advice.</p>\n<h2>How long</h2>\n<p>Ten hours for the scoping, if there is one. Then the pilot, whose timeline is written in your quote: it depends on how many tools must be connected and the state of your sources. The first scope is deliberately narrow: one channel, one mission, read-only connectors, a month of log reviewed before write access opens.</p>\n<h2>Hermes Agent, OpenClaw or a custom agent</h2>\n<p>Hermes Agent is not always the right answer. If your teams live in Teams or iMessage, or if you want an assistant on all of an executive's devices, look at our <a href=\"/services/integration-openclaw\">OpenClaw integration</a>: this second open engine covers more than twenty messaging apps, at the cost of a sandbox you must switch on yourself. The <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent vs OpenClaw comparison</a> weighs them criterion by criterion. If the mission is narrow and needs no memory, a custom agent built on the Claude API, through our <a href=\"/services/integration-claude\">Claude integration</a>, will often be simpler to run. And if the rule reads \"if this, then that\", an <a href=\"/services/automatisation-n8n\">n8n automation</a> costs less than an agent. The starting point remains the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
       "type": "decision-list",
@@ -509,7 +509,7 @@
       "h2_fr": "Prix de l'intégration de Hermes Agent",
       "h2_en": "Price of a Hermes Agent integration",
       "lede_fr": "Le premier pas est un pilote, au prix du devis. Si le périmètre reste flou, un cadrage facultatif l'écrit d'abord : la mission, le choix du moteur confirmé, et Hermes Agent installé, isolé et sous contrôle pour un premier usage.",
-      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: the mission, the engine choice confirmed, and Hermes Agent installed for a first use, isolated and under control. The project is quoted: we work out the price with you, you approve it, then we work in sprints. Your agent, your access and the documentation stay yours.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping writes it down: the mission, the engine choice confirmed, and Hermes Agent installed for a first use, isolated and under control. The project is quoted: we work out the price with you, you approve it, then we work in sprints. Your agent, your access and the documentation stay yours.",
       "tiers": [
         {
           "name_fr": "Pilote, puis la suite",
@@ -538,33 +538,35 @@
           "featured": true
         },
         {
-          "name_fr": "Sprint de cadrage",
-          "name_en": "Scoping sprint",
+          "name_fr": "Le cadrage, facultatif",
+          "name_en": "Optional scoping",
           "price": "{{prix.sprint}} €",
           "period_fr": "Facultatif · 10 h · HT",
           "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
-            "Mission écrite et choix du moteur confirmé, ou écarté",
+            "Après l'audit gratuit, si la mission ou le moteur reste à choisir",
+            "Mission écrite, choix du moteur confirmé ou écarté",
             "Hermes Agent installé sur une machine dédiée, backend isolé",
             "Un canal appairé, un connecteur en lecture seule",
             "Approbation des commandes, journal et plafond de dépense posés"
           ],
           "features_en": [
-            "Written mission and engine choice confirmed, or ruled out",
+            "After the free audit, if the mission or the engine is still to be chosen",
+            "Written mission, engine choice confirmed or ruled out",
             "Hermes Agent installed on a dedicated machine, isolated backend",
             "One paired channel, one read-only connector",
             "Command approval, log and spending cap in place"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Ask for a scoping quote",
+            "href": "/contact?offer=integration-hermes-agent&intent=message",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Le logiciel Hermes Agent est gratuit ; le modèle, l'hébergement et les services connectés s'ajoutent, et nous les estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge. Pas d'abonnement, pas de captivité : votre agent, vos accès et la documentation restent à vous.",
-      "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. The Hermes Agent software is free (MIT licence); model usage, hosting and connected services come on top, and we estimate them before launch. Model usage is passed on at actual cost, with no margin. No subscription, no lock-in: your agent, your access and the documentation stay yours."
+      "footnote_fr": "Le logiciel Hermes Agent est gratuit ; le modèle, l'hébergement et les services connectés s'ajoutent, et nous les estimons avant le lancement. L'usage du modèle est refacturé au coût réel, sans marge. L'entretien est facultatif, dès {{prix.maintenance.p1}} € HT par mois. Votre agent, vos accès et la documentation restent à vous.",
+      "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. The Hermes Agent software is free (MIT licence); model usage, hosting and connected services come on top, and we estimate them before launch. Model usage is passed on at actual cost, with no margin. Upkeep is optional, from €{{prix.maintenance.p1}} excl. VAT a month. Your agent, your access and the documentation stay yours."
     },
     {
       "type": "eeat-panel",
@@ -595,9 +597,9 @@
       "items": [
         {
           "q_fr": "Combien coûte l'intégration de Hermes Agent ?",
-          "a_fr": "Le logiciel est gratuit (licence MIT) ; la prestation se paie. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, passe avant : mission écrite, moteur confirmé, première installation durcie. S'ajoutent l'usage du modèle (API, ou matériel pour un modèle local), l'hébergement et les services connectés, estimés avant le lancement.",
+          "a_fr": "Le logiciel est gratuit (licence MIT) ; la prestation se paie. La mise en production se fait avec le pilote, dès {{prix.pilote}} € HT ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, passe avant : mission écrite, moteur confirmé, première installation durcie. S'ajoutent l'usage du modèle (API, ou matériel pour un modèle local), l'hébergement et les services connectés, estimés avant le lancement.",
           "q_en": "How much does a Hermes Agent integration cost?",
-          "a_en": "The software is free, under the MIT licence; the service is paid. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT comes first: written mission, engine confirmed, first hardened installation. Add model usage (API, or hardware for a local model), hosting and connected services, estimated before launch."
+          "a_en": "The software is free, under the MIT licence; the service is paid. Going into production is done with the pilot, from €{{prix.pilote.en}} excl. VAT; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. If the scope is still unclear, a 10-hour scoping at €{{prix.sprint.en}} excl. VAT comes first: written mission, engine confirmed, first hardened installation. Add model usage (API, or hardware for a local model), hosting and connected services, estimated before launch."
         },
         {
           "q_fr": "Sur quel serveur installer Hermes Agent ?",

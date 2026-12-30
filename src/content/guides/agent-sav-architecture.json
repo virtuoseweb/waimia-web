@@ -7,7 +7,7 @@
   "description_en": "Architecture of an AI customer service agent: channels, knowledge base, tools, human escalation, safeguards and measures, step by step.",
   "slug": "agent-sav-architecture",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "cluster": "agents",
@@ -115,7 +115,7 @@
     },
     {
       "q": "Combien coûte un agent IA de service client ?",
-      "a": "Chez Waimia, un pilote commence à {{prix.pilote}} € HT : la moitié à la commande, l'autre moitié à la livraison. Le suivi coûte ensuite {{prix.maintenance.p1}} € HT par mois au moins, et le modèle se paie à l'usage : Claude Haiku 5.5 est à 0,10 $ par million de jetons lus (un jeton est un morceau de mot) et 0,50 $ par million écrits. Un agent du marché se paie à la résolution : 0,99 $ chez Intercom, 0,50 $ chez HubSpot."
+      "a": "Chez Waimia, la construction commence à {{prix.pilote}} € HT, sur devis : la moitié à la commande, l'autre moitié à la livraison. Le suivi coûte ensuite {{prix.maintenance.p1}} € HT par mois au moins, et le modèle se paie à l'usage : Claude Haiku 5.5 est à 0,10 $ par million de jetons lus (un jeton est un morceau de mot) et 0,50 $ par million écrits. Un agent du marché se paie à la résolution : 0,99 $ chez Intercom, 0,50 $ chez HubSpot."
     },
     {
       "q": "Combien de temps faut-il pour le mettre en place ?",
@@ -204,7 +204,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
-      "updatedDate": "23 décembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -503,13 +503,13 @@
         "L'agent doit interroger plusieurs de vos outils (commandes, stock, contrats) avant de répondre.",
         "Vos règles métier sont spécifiques : exceptions, barèmes, cas qui engagent l'entreprise.",
         "Vous voulez définir vous-même ce qu'est une résolution et relire chaque conversation.",
-        "Des données de clients ne doivent pas partir chez un éditeur sans contrôle."
+        "Des données de clients ne doivent pas partir chez un éditeur sans contrôle. Ce que l'agent lit va chez l'éditeur du modèle, sauf si le modèle tourne sur vos machines."
       ],
       "avoid_items_en": [
         "The agent must query several of your tools (orders, stock, contracts) before answering.",
         "Your business rules are specific: exceptions, scales, cases that commit the company.",
         "You want to define yourself what a resolution is and review every conversation.",
-        "Customer data must not go to a vendor without control: see the GDPR framework."
+        "Customer data must not go to a vendor without control. What the agent reads goes to the model's vendor, unless the model runs on your own machines."
       ]
     },
     {
@@ -667,9 +667,9 @@
         },
         {
           "q_fr": "Combien coûte un agent IA de service client ?",
-          "a_fr": "Chez Waimia, un pilote commence à {{prix.pilote}} € HT : la moitié à la commande, l'autre moitié à la livraison. Le suivi coûte ensuite {{prix.maintenance.p1}} € HT par mois au moins, et le modèle se paie à l'usage : Claude Haiku 5.5 est à 0,10 $ par million de jetons lus (un jeton est un morceau de mot) et 0,50 $ par million écrits. Un agent du marché se paie à la résolution : 0,99 $ chez Intercom, 0,50 $ chez HubSpot.",
+          "a_fr": "Chez Waimia, la construction commence à {{prix.pilote}} € HT, sur devis : la moitié à la commande, l'autre moitié à la livraison. Le suivi coûte ensuite {{prix.maintenance.p1}} € HT par mois au moins, et le modèle se paie à l'usage : Claude Haiku 5.5 est à 0,10 $ par million de jetons lus (un jeton est un morceau de mot) et 0,50 $ par million écrits. Un agent du marché se paie à la résolution : 0,99 $ chez Intercom, 0,50 $ chez HubSpot.",
           "q_en": "How much does an AI customer service agent cost?",
-          "a_en": "It depends on the scope. In public prices on 15 October 2026: the Claude Haiku 5.5 API costs $0.10 input and $0.50 output per million tokens, and Intercom bills its agent $0.99 per \"outcome\". At Waimia, the audit is free and scoping, which is optional, costs €{{prix.sprint.en}} excl. VAT for 10 hours. The cost items are detailed in the guide to the cost of an AI project."
+          "a_en": "It depends on the scope. In public prices on 15 October 2026: the Claude Haiku 5.5 API costs $0.10 input and $0.50 output per million tokens, and Intercom bills its agent $0.99 per \"outcome\". At Waimia, the build starts at €{{prix.pilote.en}} excl. VAT, on quote; the audit is free and scoping, which is optional, costs €{{prix.sprint.en}} excl. VAT for 10 hours. The cost items are detailed in the guide to the cost of an AI project."
         },
         {
           "q_fr": "Combien de temps faut-il pour le mettre en place ?",

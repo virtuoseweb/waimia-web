@@ -8,7 +8,7 @@
   "description_en": "Claude Managed Agents, the agent hosted by Anthropic: what it is, $0.08 per hour plus tokens, beta, no zero data retention. Checked on 15 October 2026.",
   "slug": "claude-managed-agents",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "claude",
   "lead_magnet": "grille-cadrage-agent-ia",
   "cluster": "claude",
@@ -212,8 +212,8 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Claude <i class=\"acc\">Managed Agents</i> : prix, limites et données de l’agent hébergé par Anthropic",
       "h1_en": "Claude <i class=\"acc\">Managed Agents</i>: pricing, limits and data of the agent hosted by Anthropic",
-      "lede_fr": "Claude Managed Agents fait tourner un agent Claude chez Anthropic : vous écrivez la mission, Anthropic fournit la machine. Le prix tient en deux lignes, les jetons du modèle et 0,08 $ par heure de travail. Restent deux questions à régler avant de commencer, qui va le brancher et où vont vos données.",
-      "lede_en": "Claude Managed Agents is an Anthropic service, in beta, that runs a Claude agent in a sandbox hosted by Anthropic. This reference sheet says what it costs (tokens plus $0.08 per hour of active session), what it does not guarantee (no zero data retention, no European storage at Anthropic; since 1 December 2026, a version operated by AWS on Amazon Bedrock, in preview, allows it) and when it is worth a look for an SMB.",
+      "lede_fr": "Claude Managed Agents fait tourner un agent Claude chez Anthropic : vous écrivez la mission, Anthropic fournit la machine. Le prix tient en deux lignes, les jetons du modèle (des morceaux de mots, lus ou écrits) et 0,08 $ par heure de travail. Restent deux questions à régler avant de commencer, qui va le brancher et où vont vos données.",
+      "lede_en": "Claude Managed Agents is an Anthropic service, in beta, that runs a Claude agent in a sandbox hosted by Anthropic. This reference sheet says what it costs (tokens, pieces of words read or written, plus $0.08 per hour of active session), what it does not guarantee (no zero data retention, no European storage at Anthropic; since 1 December 2026, a version operated by AWS on Amazon Bedrock, in preview, allows it) and when it is worth a look for an SMB.",
       "badges": [
         {
           "label_fr": "0,08 $ l'heure de session, plus les jetons",
@@ -254,7 +254,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
-      "updatedDate": "25 décembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -311,7 +311,7 @@
       "kicker_en": "§ Managed Agents or the API",
       "heading_fr": "Managed Agents ou l'API Messages : quelle différence ?",
       "heading_en": "Managed Agents, Messages API or Agent SDK: what is the difference?",
-      "caption_fr": "Source : documentation d'Anthropic, décembre 2026.",
+      "caption_fr": "L'API est la prise par laquelle votre logiciel appelle Claude. Source : documentation d'Anthropic, décembre 2026.",
       "caption_en": "Sources: Anthropic, Managed Agents overview and Agent SDK overview (Claude tools comparison table), read on 15 October 2026. Claude Code and n8n, left out of this table, are compared in the article “Claude AI agent: four ways to build one”.",
       "columns_fr": [
         "Voie",
@@ -495,8 +495,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Combien coûte Managed Agents en pratique ?</h2>\n<p>Prenons l'exemple d'Anthropic : une heure de travail sur Opus 5.6, 50 000 jetons lus et 15 000 écrits. L'entrée coûte 0,20 $, la sortie 0,30 $, la session 0,08 $. Total : 0,58 $. Vingt sessions comme celle-là dans le mois feraient 11,60 $.</p>\n<p>La durée pèse peu, les jetons font la note. Un modèle moins cher change donc plus le total qu'une tâche plus courte : <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a> donne le bon niveau pour chaque travail.</p>\n<p>Et le projet lui-même ? L'intégration, les essais sur vos cas et le suivi coûtent bien plus que les sessions. Le guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA en PME</a> les chiffre.</p>",
-      "html_en": "<h2>What does Managed Agents cost in practice?</h2>\n<p>Anthropic's example: one session hour on Claude Opus 5.6, with 50,000 input tokens and 15,000 output tokens. Input tokens: 50,000 × $4 / 1,000,000 = $0.20. Output tokens: 15,000 × $20 / 1,000,000 = $0.30. Session time: 1 hour × $0.08 = $0.08. Total: <strong>$0.58</strong>. With 40,000 input tokens read from the cache, Anthropic gets $0.428.</p>\n<p>Our illustration, an assumption and not a measurement: a 15-minute task on Sonnet 5.6, with 100,000 input tokens and 20,000 output tokens, thinking included. Input: 100,000 × $2 / 1,000,000 = $0.20. Output: 20,000 × $10 / 1,000,000 = $0.20. Session: 0.25 hour × $0.08 = $0.02. Total: <strong>$0.42</strong>. In both calculations session time weighs little; most of the cost comes from tokens.</p>\n<p>These amounts are not the project cost. Add the integration work, tests on your cases and monitoring, detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>. To pick the agent's model, see <a href=\"/ressources/guides/quel-modele-claude-choisir\">which Claude model to choose</a>.</p>"
+      "html_fr": "<h2>Combien coûte Managed Agents en pratique ?</h2>\n<p>Prenons l'exemple d'Anthropic : une heure de travail sur Opus 5.6, 50 000 jetons lus et 15 000 écrits. L'entrée coûte 0,20 $, la sortie 0,30 $, la session 0,08 $. Total : 0,58 $. Vingt sessions comme celle-là dans le mois feraient 11,60 $.</p>\n<p>La durée pèse peu, les jetons font la note. Un modèle moins cher change donc plus le total qu'une tâche plus courte : <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a> donne le bon niveau pour chaque travail.</p>\n<p>Et le projet lui-même ? L'intégration, les essais sur vos cas et le suivi coûtent bien plus que les sessions : dès {{prix.pilote}} € HT chez Waimia, sur devis. Le guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA en PME</a> les chiffre.</p>",
+      "html_en": "<h2>What does Managed Agents cost in practice?</h2>\n<p>Anthropic's example: one session hour on Claude Opus 5.6, with 50,000 input tokens and 15,000 output tokens. Input tokens: 50,000 × $4 / 1,000,000 = $0.20. Output tokens: 15,000 × $20 / 1,000,000 = $0.30. Session time: 1 hour × $0.08 = $0.08. Total: <strong>$0.58</strong>. With 40,000 input tokens read from the cache, Anthropic gets $0.428.</p>\n<p>Our illustration, an assumption and not a measurement: a 15-minute task on Sonnet 5.6, with 100,000 input tokens and 20,000 output tokens, thinking included. Input: 100,000 × $2 / 1,000,000 = $0.20. Output: 20,000 × $10 / 1,000,000 = $0.20. Session: 0.25 hour × $0.08 = $0.02. Total: <strong>$0.42</strong>. In both calculations session time weighs little; most of the cost comes from tokens.</p>\n<p>These amounts are not the project cost, which starts at €{{prix.pilote.en}} excl. VAT at Waimia, on quote. Add the integration work, tests on your cases and monitoring, detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>. To pick the agent's model, see <a href=\"/ressources/guides/quel-modele-claude-choisir\">which Claude model to choose</a>.</p>"
     },
     {
       "type": "editorial-prose",
@@ -604,8 +604,8 @@
       "kicker_en": "§ Choose before building",
       "h2_fr": "Choisissez la bonne voie pour votre agent avant d'écrire une ligne de code.",
       "h2_en": "The right route for your agent, chosen before writing a line of code.",
-      "subtitle_fr": "Passez 45 minutes avec nous, gratuitement : vos tâches et vos données y sont passées en revue, et vous saurez où un workflow suffit, où un agent se justifie et ce qu'il faut régler côté RGPD.",
-      "subtitle_en": "The 45-minute audit is free. We look at your tasks and data, and tell you where a workflow is enough, where an agent is justified, and what to settle on the GDPR side.",
+      "subtitle_fr": "Passez 45 minutes avec nous, gratuitement : vos tâches et vos données y sont passées en revue. Vous saurez, par écrit, où un workflow suffit, où un agent se justifie et ce qu'il faut régler côté RGPD.",
+      "subtitle_en": "The 45-minute audit is free. We look at your tasks and data, and tell you in writing where a workflow is enough, where an agent is justified, and what to settle on the GDPR side.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

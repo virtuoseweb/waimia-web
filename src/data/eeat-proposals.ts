@@ -66,10 +66,10 @@ export interface EeatPack {
   };
   /**
    * Bloc « avis » honnête : engagements d'offre, PAS de témoignage client. `audit: true` marque
-   * l'engagement dont le détail est la promesse d'audit : le composant le résout par silo via
-   * `eeatCommitments` (variante `web` sur les pages site web et logiciel).
+   * l'engagement dont le détail est la promesse d'audit ; `formation: true` celui qu'un pack mensuel
+   * remplace par sa durée d'engagement (`eeatCommitments`).
    */
-  commitments: { label: string; detail: string; audit?: boolean }[];
+  commitments: { label: string; detail: string; audit?: boolean; formation?: boolean }[];
   /** Note d'honnêteté à afficher près du bloc avis/preuves. */
   honestyNote: string;
   /**
@@ -235,7 +235,7 @@ export const EEAT_PACK: EeatPack = {
   milestones: [
     { year: 'Avant', label: 'VirtuoseWeb · systèmes web et IA pour PME B2B' },
     { year: '2024', label: 'Fondation de Waimia' },
-    { year: '2026', label: 'Claude, Claude Code et MCP en production' },
+    { year: '2026', label: "Claude (l'assistant IA d'Anthropic), Claude Code et MCP (la prise vers vos logiciels) en production" },
   ],
   // Pool historique (ordre préservé) : le composant n'affiche que les 3 premiers en mode
   // default (le hub « Tous les … → » compense la réduction). Les silos sélectionnent leur
@@ -260,11 +260,11 @@ export const EEAT_PACK: EeatPack = {
     tools: { label: 'Tous les outils', href: '/ressources/outils' },
   },
   commitments: [
-    // Détail = promesse canonique (AUDIT_PROMISE), résolue par silo dans eeatCommitments.
-    { label: 'Avant tout engagement', detail: AUDIT_PROMISE.general.short.fr, audit: true },
+    // Forme courte de la promesse canonique : la page a déjà dit la phrase entière près de ses boutons (30 décembre 2026).
+    { label: 'Avant tout engagement', detail: AUDIT_PROMISE.general.tiny.fr, audit: true },
     { label: 'Prix connu avant de signer', detail: 'Les prix sont publiés sur la page tarifs : vous savez ce que vous payez avant tout engagement.' },
-    { label: 'Formation incluse', detail: 'Documentation et passation : votre équipe est autonome à la livraison.' },
-    { label: 'Libre de changer de prestataire', detail: 'Code, workflows et documentation transférés : vous gardez la main.' },
+    { label: 'Formation incluse', detail: 'Documentation et passation : votre équipe est autonome à la livraison.', formation: true },
+    { label: 'Libre de changer de prestataire', detail: "Vous pouvez reprendre le code, les automatisations et leur notice, et les confier à quelqu'un d'autre." },
   ],
   honestyNote: 'Chaque mission est documentée sur sa propre fiche.',
   credentials: [
@@ -336,10 +336,10 @@ export const EEAT_SILOS: Record<EeatSilo, EeatSiloSet> = {
 /** Silos du cluster site web et logiciel : promesse d'audit et légendes propres à ce cluster. */
 export const EEAT_WEB_SILOS: ReadonlySet<EeatSilo> = new Set<EeatSilo>(['web', 'apps']);
 
-/** Engagements du pack, promesse d'audit en variante `web` sur les silos site web et logiciel. */
+/** Engagements du pack. Un pack mensuel (silo acquisition) n'a ni livraison ni formation : sa durée d'engagement prend la place de « Formation incluse ». */
 export function eeatCommitments(silo?: EeatSilo): EeatPack['commitments'] {
-  const promise = silo && EEAT_WEB_SILOS.has(silo) ? AUDIT_PROMISE.web.short.fr : AUDIT_PROMISE.general.short.fr;
-  return EEAT_PACK.commitments.map((c) => (c.audit ? { ...c, detail: promise } : c));
+  if (silo !== 'acquisition') return EEAT_PACK.commitments;
+  return EEAT_PACK.commitments.map((c) => (c.formation ? { label: 'Trois mois, puis vous décidez', detail: 'Engagement de 3 mois, puis vous arrêtez quand vous le voulez.' } : c));
 }
 
 /** Résout le jeu de liens d'un silo (fallback 'generic' pour undefined / valeur inconnue). */

@@ -135,7 +135,7 @@ export default {
       h2: 'Saisie, logiciel, équipe : ce que demandent les cabinets',
       questions: [
         { q: "Peut-on automatiser la saisie comptable avec l'IA ?", r: ["En grande partie : la réception, la lecture, la proposition de compte. Votre logiciel en fait déjà une part. Un collaborateur relit chaque écriture."] },
-        { q: 'Faut-il changer de logiciel ?', r: ["En général, non : nous nous branchons sur ce que le vôtre ouvre, une API ou un export. En changer est un autre projet : ne menez pas les deux ensemble."] },
+        { q: 'Faut-il changer de logiciel ?', r: ["En général, non. Nous nous branchons sur ce que le vôtre ouvre : une API, la prise prévue pour les autres logiciels, ou un export. En changer est un autre projet : ne menez pas les deux ensemble."] },
         { q: "Qu'est-ce qu'un agent IA comptable ?", r: ["Un assistant relié aux données du cabinet. Un client écrit « où en est mon bilan ? ». L'agent lit le dossier et rédige la réponse, un collaborateur l'envoie. Il ne signe rien."] },
         { q: 'Et si un client est relancé pour une pièce déjà envoyée ?', r: ["C'est l'erreur à chercher pendant l'essai : un collaborateur relit chaque liste, et nous corrigeons la règle."] },
         { q: "Peut-on former l'équipe en même temps ?", r: ["Oui, sur vos propres dossiers : quoi demander, quoi ne jamais coller, comment relire. La [formation à Claude](/formations/claude) passe par Akigora, organisme certifié Qualiopi."] }] },
@@ -147,6 +147,6 @@ export default {
       mention: '45 minutes en visio, gratuites. Vous recevez ensuite, par écrit, le trajet de cette pièce et un ou deux chantiers classés.',
       tirer: 'Poussez la pièce dans son trou.',
       qui: 'Appel direct avec Simon, sans commercial.',
-      maj: 'Page mise à jour le 25 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
+      maj: 'Page mise à jour le 30 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
   ],
 };

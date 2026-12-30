@@ -7,7 +7,7 @@
   "description_en": "MCP (Model Context Protocol) explained to business owners: what it changes versus a classic integration, three risks, eight questions before connecting.",
   "slug": "mcp-claude",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "claude",
   "lead_magnet": "kit-conformite-claude-entreprise",
   "tags": [
@@ -245,7 +245,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "25 décembre 2026"
+      "updatedDate": "30 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -270,8 +270,8 @@
       "kicker_en": "§ What it changes",
       "heading_fr": "Intégration classique ou serveur MCP",
       "heading_en": "Classic integration or MCP server",
-      "caption_fr": "Les deux se complètent. Pour une opération répétée à l'identique, une automatisation classique, sur n8n ou Make, reste le bon choix.",
-      "caption_en": "Waimia's reading, based on the protocol documentation. The two approaches complement each other: an n8n or Make workflow remains the right choice for an operation repeated identically.",
+      "caption_fr": "Les deux se complètent. Pour une opération répétée à l'identique, une automatisation classique, sur n8n ou Make, les outils qui relient vos logiciels, reste le bon choix.",
+      "caption_en": "Waimia's reading, based on the protocol documentation. The two approaches complement each other: a workflow in n8n or Make, the tools that link your software, remains the right choice for an operation repeated identically.",
       "columns_fr": [
         "Critère",
         "Intégration classique",
@@ -434,8 +434,8 @@
       "kicker_en": "§ Waimia position",
       "title_fr": "Quand faire développer un serveur MCP, et quand s'en passer",
       "title_en": "When to have an MCP server built, and when to do without",
-      "aside_fr": "Nous en développons, et je vous dis pourtant quand vous en passer.",
-      "aside_en": "Waimia's recommendations.",
+      "aside_fr": "Nous en développons, dès {{prix.pilote}} € HT, sur devis. Je vous dis pourtant quand vous en passer.",
+      "aside_en": "We build them, from €{{prix.pilote.en}} excl. VAT, on quote. I still tell you when to do without.",
       "use_title_fr": "Faites-en développer un si",
       "use_title_en": "Have one built if",
       "use_items_fr": [
@@ -574,8 +574,8 @@
       "kicker_en": "§ MCP",
       "h2_fr": "Brancher vos outils sur un assistant, avec des droits que vous avez décidés.",
       "h2_en": "Connect your tools to an assistant, with rights you have decided.",
-      "subtitle_fr": "Un audit gratuit de 45 minutes : nous listons les outils à relier, ce qui reste en lecture seule et ce qui exige une validation humaine.",
-      "subtitle_en": "The 45-minute audit is free. We list the tools to connect, what stays read-only and what requires human approval.",
+      "subtitle_fr": "Un audit gratuit de 45 minutes : nous listons les outils à relier, ce qui reste en lecture seule et ce qui exige une validation humaine. Vous recevez notre avis par écrit.",
+      "subtitle_en": "The 45-minute audit is free. We list the tools to connect, what stays read-only and what requires human approval. You receive our opinion in writing.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

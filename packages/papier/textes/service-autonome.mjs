@@ -120,7 +120,7 @@ export default {
 
     { id: 'audit', fond: 'agents, nuit', 
       h2: "Vos appels perdus diront s'il faut un agent vocal",
-      texte: ['Pendant la visio, ouvrez vos appels en absence. Combien ont été rappelés ?', 'Nous comptons avec vous, heure par heure.'],
+      texte: ['Pendant la visio, lisez-nous l\'heure de vos appels en absence, sans les noms ni les numéros. Combien ont été rappelés ?', 'Nous comptons avec vous, heure par heure.'],
       liste: { titre: 'Les appels de la nuit', lignes: [['Madame Thiébaut', 'Le technicien est passé'], ['Un prix pour une chaudière', 'À rappeler'], ['Une facture payée deux fois', 'À rappeler']], compte: ['2 à rappeler', '1 à rappeler', 'Tous rappelés'] },
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
       mention: '45 minutes en visio. Vous saurez, par écrit, si vos appels se prêtent à un agent vocal.',
@@ -128,6 +128,6 @@ export default {
         { metier: 'agents', type: 'Service', titre: 'Chatbot de service client', raison: "Les mêmes règles, à l'écrit.", href: '/services/agent-support-client' },
         { metier: 'conseil', type: 'Secteur', titre: 'IA pour artisans du bâtiment et du BTP', raison: 'Sur un toit, quand le message vocal attend.', href: '/secteurs/batiment' },
         { metier: 'conseil', type: 'Secteur', titre: 'Assistant téléphonique IA pour thérapeute', raison: 'En séance, quand le téléphone sonne.', href: '/secteurs/therapeutes' }],
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
+      maj: 'Page mise à jour le 30 décembre 2026 par [Simon Beros](/equipe/simon-beros).' },
   ],
 };

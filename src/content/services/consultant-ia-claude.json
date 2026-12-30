@@ -7,7 +7,7 @@
   "description_en": "AI consultant for SMBs: assessment, costed use cases, roadmap and usage rules. Scoping sprint €{{prix.sprint.en}} excl. VAT, free audit. Then delivery by the same person.",
   "slug": "consultant-ia-claude",
   "publishedAt": "2026-06-22T00:00:00.000Z",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "category": "conseil",
   "tags": [
     "consultant-ia-claude",
@@ -69,7 +69,7 @@
     },
     {
       "q": "Combien de temps dure une mission de conseil IA ?",
-      "a": "Le délai, indicatif, est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
+      "a": "L'audit prend 45 minutes, le cadrage dix heures de travail. Au-delà, le délai est écrit dans votre devis : une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
     },
     {
       "q": "Où partent nos données ?",
@@ -383,26 +383,28 @@
         },
         {
           "name_fr": "Le cadrage, facultatif",
-          "name_en": "Scoping sprint",
+          "name_en": "Optional scoping",
           "price": "{{prix.sprint}} €",
           "period_fr": "HT, pour dix heures",
           "period_en": "10 h · ex VAT",
           "features_fr": [
+            "Après l'audit gratuit, si vous hésitez entre plusieurs chantiers",
             "Une équipe rencontrée, ses tâches chiffrées",
             "Un premier essai sur vos données",
             "Le prix et le délai de la suite, par écrit",
-            "Déduit du projet signé sous 30 jours"
+            "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
+            "Après l'audit gratuit, si vous hésitez entre plusieurs chantiers",
             "Une équipe rencontrée, ses tâches chiffrées",
             "Un premier essai sur vos données",
             "Le prix et le délai de la suite, par écrit",
-            "Déduit du projet signé sous 30 jours"
+            "Déduit du projet signé sous 30 jours"
           ],
           "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=consultant-ia-claude&intent=cadrage",
+            "label_fr": "Demander un cadrage",
+            "label_en": "Ask for a scoping quote",
+            "href": "/contact?offer=consultant-ia-claude&intent=message",
             "variant": "ghost"
           },
           "featured": false
@@ -592,8 +594,8 @@
       "kicker_en": "§ Compliance kit · free PDF",
       "h2_fr": "Vous avez choisi Claude ? Les réglages à vérifier, en 19 pages",
       "h2_en": "Get the Claude compliance and administration kit (PDF, 19 pages)",
-      "body_fr": "À lire avec le compte administrateur ouvert devant vous. Une fiche de dix cases, les réglages un par un avec leur menu, et ce que deviennent vos données. Puis une page de règles à faire signer, et cinq questions à votre prestataire. Chaque réglage renvoie à sa source, datée. Le PDF part par e-mail.",
-      "body_en": "Read the kit with the admin account open in front of you. Inside: a sheet of ten boxes, the settings one by one with their menu, what happens to your data, a page of rules to have signed, a usage register, eight questions before a sensitive use and five questions for your provider. Each setting points to its source, dated. The file arrives by email, as an attachment.",
+      "body_fr": "Claude est l'assistant IA d'Anthropic. Ce kit se lit avec le compte administrateur ouvert devant vous. Une fiche de dix cases, les réglages un par un avec leur menu, et ce que deviennent vos données. Puis une page de règles à faire signer, et cinq questions à votre prestataire. Chaque réglage renvoie à sa source, datée. Le PDF part par e-mail.",
+      "body_en": "Claude is Anthropic's AI assistant. Read the kit with the admin account open in front of you. Inside: a sheet of ten boxes, the settings one by one with their menu, what happens to your data, a page of rules to have signed, a usage register, eight questions before a sensitive use and five questions for your provider. Each setting points to its source, dated. The file arrives by email, as an attachment.",
       "submit_label_fr": "Recevoir le kit conformité →",
       "submit_label_en": "Get the compliance kit →",
       "hint_fr": "Pas un avis juridique. Le PDF par e-mail ; la lettre de Waimia seulement si vous cochez la case.",
@@ -623,8 +625,8 @@
         {
           "q_fr": "Combien de temps dure une mission de conseil IA ?",
           "q_en": "Combien de temps dure une mission de conseil IA ?",
-          "a_fr": "Le délai, indicatif, est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer.",
-          "a_en": "Le délai est écrit dans votre devis. Une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
+          "a_fr": "L'audit prend 45 minutes, le cadrage dix heures de travail. Au-delà, le délai est écrit dans votre devis : une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer.",
+          "a_en": "L'audit prend 45 minutes, le cadrage dix heures de travail. Au-delà, le délai est écrit dans votre devis : une équipe va plus vite que quatre services. Ce qui retarde le plus une mission, ce sont les agendas : réservez les créneaux des personnes à rencontrer avant de commencer."
         },
         {
           "q_fr": "Où partent nos données ?",

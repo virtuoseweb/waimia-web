@@ -1,8 +1,9 @@
 // textes/guide-court.mjs : /ressources/guides/claude-desktop. Importé tel quel par gen/scenes/guide-importe.mjs depuis la page servie, mise à jour le 2026-12-06. Mot pour mot : aucune phrase n'a été écrite.
+// Repris à la main le 30/12/2026 : où sont traités les fichiers ouverts par Cowork, sa source, la fin de page. Un nouvel import les effacerait.
 // Ce que le modèle remplit seul : affiche et sa place, teinte, corps du titre, durée, date, onglets, ressource du milieu, affiches et raisons de la suite, pages voisines.
 // À DÉCIDER · titre de 67 signes : « En entreprise : déployer, figer les versions, cadrer les extensions »
 export default {
-  page: { modele: 'guide', route: '/ressources/guides/claude-desktop', title: "Claude Desktop : télécharger, installer, bien l'utiliser", ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-12-06', maj: '2026-12-06', affiche: 'claude-desktop-maison-ouverte' },
+  page: { modele: 'guide', route: '/ressources/guides/claude-desktop', title: "Claude Desktop : télécharger, installer, bien l'utiliser", ressource: 'guide-achat-claude-pme', theme: 'claude', publie: '2026-12-06', maj: '2026-12-30', affiche: 'claude-desktop-maison-ouverte' },
   faits: [],
   sections: [
     { id: 'heros',
@@ -15,7 +16,8 @@ export default {
     { id: 'ce-que-l-application-ajoute', h2: "Ce que l'application ajoute au navigateur",
       corps: [
         { p: "Claude Desktop n'est pas un autre produit. Votre compte, vos conversations, vos projets, votre mémoire et vos préférences se synchronisent entre le bureau, le web et le mobile ; les bases sont dans notre guide [Claude IA](/ressources/guides/claude-ia). Seules les sessions locales de Claude Cowork restent sur l'appareil." },
-        { p: "Tout ce qui touche à vos fichiers ou à vos applications demande que l'application reste ouverte : c'est la ligne du tableau que je retiens. Une tâche longue continue dans le cloud si vous fermez l'ordinateur ; celle qui range votre dossier Ventes, non." }] },
+        { p: "Tout ce qui touche à vos fichiers ou à vos applications demande que l'application reste ouverte : c'est la ligne du tableau que je retiens. Une tâche longue continue dans le cloud si vous fermez l'ordinateur ; celle qui range votre dossier Ventes, non." },
+        { p: "Hors session locale, un fichier que Cowork ouvre sur votre poste est traité sur les serveurs d'Anthropic, [d'après son aide](https://support.claude.com/fr/articles/13364135-utiliser-claude-cowork-en-toute-securite). Prenez un compte Team avant d'y ouvrir un dossier de clients." }] },
     { id: 'ce-que-claude-desktop-change', h2: 'Ce que Claude Desktop change par rapport au navigateur',
       corps: [
         { table: { tetes: ['Besoin', 'Dans le navigateur', 'Dans Claude Desktop'], lignes: [
@@ -104,9 +106,11 @@ export default {
           'https://support.claude.com/en/articles/12702546-deploying-enterprise-grade-mcp-servers-with-desktop-extensions'],
         [
           "Centre d'aide Claude, Claude Cowork and chat are one Claude, lu le 6 décembre 2026",
-          'https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude']] },
+          'https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude'],
+        ["Centre d'aide Claude, Use Claude Cowork safely, lu le 30 décembre 2026",
+          'https://support.claude.com/en/articles/13364135-use-claude-cowork-safely']] },
     { id: 'cloture', h2: 'Savoir quoi installer, sur quels postes, avec quelles règles.',
-      p: ["L'audit de 45 minutes est gratuit. On repère ce que Claude doit faire chez vous et les réglages à poser avant d'installer quoi que ce soit."],
+      p: ["L'audit de 45 minutes est gratuit. Nous repérons ce que Claude doit faire chez vous et les réglages à poser avant d'installer quoi que ce soit. Vous recevez notre avis par écrit."],
       boutons: [["Réserver l'audit gratuit", '/contact?offer=audit-ia-pme&intent=audit']],
       minutes: 45 },
   ],
