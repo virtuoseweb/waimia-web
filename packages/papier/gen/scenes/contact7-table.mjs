@@ -10,7 +10,7 @@ export const cssTable = `
 .ct-nappe{position:absolute;inset:0;overflow:clip}.ct-disque,.ct-dessus{position:absolute;left:50%;top:0;width:calc(4826*var(--u));height:calc(4826*var(--u));margin-left:calc(-2413*var(--u));border-radius:50%;background:var(--champ)}.ct-dessus{top:calc(9*var(--u));background:var(--papier)}
 .ct-vif{display:none}
 @supports (animation-timeline:view()){@media (min-width:901px) and (max-height:1600px) and (prefers-reduced-motion:no-preference){
-.ct-fige{display:none}.ct-plateau{z-index:2;overflow-y:visible}.ct-nappe{inset:calc(-420*var(--u)) calc(-1700*var(--u)) calc(-2600*var(--u))}.ct-disque{top:calc(420*var(--u))}.ct-dessus{top:calc(429*var(--u))}
+.ct-fige{display:none}.ct-plateau{z-index:2;overflow:visible}.ct-nappe{inset:calc(-420*var(--u)) calc(-1700*var(--u)) calc(-2600*var(--u))}.ct-disque{top:calc(420*var(--u))}.ct-dessus{top:calc(429*var(--u))}
 .ct-vif{display:block;position:absolute;right:var(--rx);top:calc(-81*var(--u));width:calc(1440*var(--u));height:calc(900*var(--u))}
 .ct-bascule{position:relative;animation:ct-monte linear both;animation-timeline:scroll(root block);animation-range:0px var(--fin)}@keyframes ct-monte{from{translate:0 calc(var(--ty) - var(--hh) - 558*var(--u))}to{translate:0 0}}
 .ct-plan{position:relative;transform-origin:50% calc(558*var(--u));animation:ct-penche cubic-bezier(.5,.18,.7,.9) both,ct-grandit cubic-bezier(.6,0,.7,.7) both,ct-glisse cubic-bezier(.6,.04,.7,.9) both;animation-timeline:scroll(root block);animation-range:0px var(--fin)}
