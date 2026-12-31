@@ -66,6 +66,8 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 **Brouillon LinkedIn** : aucun (pas de création).
 
+**CI et production** : `origin/main` inchangé avant le push (aucun rebase). Push direct sur `main` de `38c6f12f` (contenu, https://github.com/virtuoseweb/waimia-web/commit/38c6f12f50aba9d053a8ee2f3e210da033889a0a), puis commit de suivi (calendrier, journal). Résultat de la CI et contrôle de waimia.com : dans le compte rendu de la session.
+
 **Décisions prises seul**
 - Cadence du runbook (une page complétée) suivie plutôt que la création quotidienne du texte de la tâche : l'article neuf de la semaine est publié. Pour défaire : planifier une création supplémentaire.
 - Dixième lien entrant posé depuis `/blog/analyser-avis-clients-ia-rgpd`, sans changer son `updatedAt`. Pour défaire : retirer la dernière phrase du paragraphe sur l'article L132-2.
