@@ -6,7 +6,7 @@
   "description_en": "AI agent: definition, a table to tell it from a chatbot and an automation, a worked running cost, questions to ask a vendor, limits.",
   "slug": "agent-ia-definition",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -18,24 +18,49 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, Building effective agents (19 décembre 2024), lu le 6 décembre 2026",
+      "name": "Anthropic, « Building effective agents » (19 décembre 2024), lu le 31 décembre 2026",
       "url": "https://www.anthropic.com/engineering/building-effective-agents",
       "type": "research",
       "publishedAt": "2024-12-19"
     },
     {
-      "name": "OpenAI, API documentation, Agents, lu le 6 décembre 2026",
+      "name": "OpenAI, documentation de l'API, page « Agents », lue le 31 décembre 2026",
       "url": "https://developers.openai.com/api/docs/guides/agents",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude Platform, pricing",
+      "name": "Anthropic, conditions commerciales (en vigueur le 17 juin 2025), lues le 31 décembre 2026",
+      "url": "https://www.anthropic.com/legal/commercial-terms",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, tarifs de l'API Claude, lus le 31 décembre 2026",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, help center, Claude Cowork and chat are one Claude",
+      "name": "Anthropic, modèles de Claude (nombre de mots pour un million de jetons), lu le 31 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, « Claude Cowork and chat are now one Claude » (16 septembre 2026), lu le 31 décembre 2026",
+      "url": "https://claude.com/resources/articles/cowork-is-now-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide, ce que fait Claude depuis cette fusion, lu le 31 décembre 2026",
       "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, « Bringing dots to more people in ChatGPT » (2 décembre 2026), lu le 31 décembre 2026",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide, Claude Duet (pays ouverts), lu le 31 décembre 2026",
+      "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
       "type": "enterprise"
     }
   ],
@@ -49,23 +74,27 @@
     },
     {
       "q": "Quelle différence entre un agent IA et un chatbot ?",
-      "a": "Un chatbot répond à un message par un texte. Un agent IA agit : il consulte une commande, crée un ticket, prépare un brouillon, met à jour une fiche. Le chatbot n'a besoin que d'un modèle de langage. L'agent a besoin, en plus, d'outils branchés à vos logiciels, de règles écrites et d'une limite à ce qu'il peut faire seul."
+      "a": "Un chatbot répond à un message par un texte. Un agent IA agit : il consulte une commande, crée un ticket, prépare un brouillon, met à jour une fiche. Il lui faut donc, en plus du modèle de langage, des outils branchés à vos logiciels, des règles écrites et une limite à ce qu'il peut faire seul."
     },
     {
       "q": "Quelle différence entre un agent IA et une automatisation ?",
-      "a": "Dans une automatisation, une personne a écrit les étapes à l'avance et elles s'exécutent toujours dans le même ordre. Dans un agent, c'est le modèle qui décide des étapes selon ce qu'il lit. Anthropic fait cette distinction entre « workflows », au chemin prédéfini, et « agents », qui dirigent eux-mêmes leur déroulement. Une automatisation coûte moins cher à l'usage : essayez-la en premier."
+      "a": "Une automatisation déroule toujours les étapes qu'une personne a écrites. Un agent choisit les siennes d'après ce qu'il lit. L'automatisation coûte moins cher à l'usage : essayez-la en premier."
     },
     {
       "q": "ChatGPT ou Claude sont-ils des agents IA ?",
-      "a": "Dans leur usage de base, ChatGPT et Claude sont des assistants : ils répondent dans une conversation. Ils deviennent des agents quand on leur donne des outils et qu'on les laisse enchaîner des actions. C'est le cas de Cowork, l'agent de Claude, qui fusionne avec Claude depuis le 16 septembre 2026 ; le guide Claude Cowork de Waimia en suit l'état."
+      "a": "Pour une question rapide, non : ils répondent, comme des assistants. Quand vous leur confiez une tâche entière, oui. Claude, par exemple, cherche sur le web, lit vos fichiers et rend un document fini en choisissant ses étapes. Depuis le 16 septembre 2026, Anthropic y intègre Cowork, son agent."
     },
     {
       "q": "Un agent IA peut-il agir sans validation humaine ?",
-      "a": "Techniquement oui, et c'est rarement une bonne idée au départ. Anthropic recommande de tester un agent dans un environnement isolé, de lui fixer des conditions d'arrêt et de prévoir des points où il s'arrête pour demander l'avis d'une personne. Chez Waimia, tout ce qui envoie un message, engage de l'argent ou supprime une donnée passe par une validation humaine."
+      "a": "Techniquement oui, et c'est rarement une bonne idée au départ. Anthropic recommande de tester un agent dans un environnement isolé, coupé de vos vrais dossiers, de lui fixer des conditions d'arrêt et de prévoir des moments où il demande l'avis d'une personne. Chez Waimia, tout ce qui envoie un message, engage de l'argent ou supprime une donnée passe par une validation humaine."
     },
     {
       "q": "Combien coûte un agent IA pour une PME ?",
-      "a": "Trois postes. La construction, d'abord : chez Waimia, dès {{prix.pilote}} € HT, sur devis, après un audit gratuit de 45 minutes. L'usage du modèle, ensuite, compté au volume de texte lu et écrit : dans l'exemple chiffré plus haut, 500 demandes par mois traitées en six étapes par Claude Sonnet 5.5 coûtent 30 dollars par mois. La relecture, enfin, la plus lourde au début : à deux minutes par demande, ces 500 demandes prennent près de 17 heures par mois à la personne qui valide. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite."
+      "a": "Quatre postes. La construction : chez Waimia, dès {{prix.pilote}} € HT, sur devis. L'entretien : dès {{prix.maintenance.p1}} € HT par mois. Le modèle d'IA, payé à l'usage : environ 30 dollars par mois pour 500 demandes, dans l'exemple chiffré plus haut. La relecture, la plus lourde au début : à deux minutes par demande, près de 17 heures par mois. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite."
+    },
+    {
+      "q": "Combien de temps pour mettre un agent IA en service ?",
+      "a": "Cela dépend de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier. Comptez une semaine de relevé avant de commencer, puis un mois de brouillons relus avant de décider. Entre les deux, la construction : chez Waimia, son délai est écrit dans votre devis."
     }
   ],
   "faq_en": [
@@ -75,23 +104,27 @@
     },
     {
       "q": "What is the difference between an AI agent and a chatbot?",
-      "a": "A chatbot answers a message with text. An AI agent acts: it looks up an order, creates a ticket, prepares a draft, updates a record. A chatbot only needs a language model. An agent also needs tools connected to your applications, written rules and a limit on what it may do alone."
+      "a": "A chatbot answers a message with text. An AI agent acts: it looks up an order, creates a ticket, prepares a draft, updates a record. So, on top of the language model, it needs tools connected to your applications, written rules and a limit on what it may do alone."
     },
     {
       "q": "What is the difference between an AI agent and an automation?",
-      "a": "In an automation, a person wrote the steps in advance and they always run in the same order. In an agent, the model decides the steps according to what it reads. Anthropic draws this distinction between workflows, with a predefined path, and agents, which direct their own process. An automation costs less to run: it is the one to try first."
+      "a": "An automation always runs the steps a person wrote. An agent chooses its own from what it reads. The automation costs less to run: try it first."
     },
     {
       "q": "Are ChatGPT or Claude AI agents?",
-      "a": "In their basic use, ChatGPT and Claude are assistants: they answer in a conversation. They become agents when given tools and allowed to chain actions. That is the case of Cowork, Claude's agent, which has been merging into Claude since 16 September 2026; Waimia's Claude Cowork guide tracks its current state."
+      "a": "For a quick question, no: they answer, like assistants. When you hand them a whole task, yes. Claude, for example, searches the web, reads your files and returns a finished document, choosing its own steps. Since 16 September 2026, Anthropic has been merging Cowork, its agent, into it."
     },
     {
       "q": "Can an AI agent act without human approval?",
-      "a": "Technically yes, and it is rarely a good idea at the start. Anthropic recommends testing an agent in a sandboxed environment, giving it stopping conditions and planning checkpoints where it pauses for human feedback. At Waimia, anything that sends a message, commits money or deletes data goes through human approval."
+      "a": "Technically yes, and it is rarely a good idea at the start. Anthropic recommends testing an agent in a sandboxed environment, cut off from your real files, giving it stopping conditions and planning moments when it asks a person's opinion. At Waimia, anything that sends a message, commits money or deletes data goes through human approval."
     },
     {
       "q": "How much does an AI agent cost for an SMB?",
-      "a": "Two lines. The build first: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote, after a free 45-minute audit. Then model usage, counted on the volume of text read and written: in the example above, 500 requests a month handled in six steps by Claude Sonnet 5.5 cost 30 dollars a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
+      "a": "Four items. The build: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote. Upkeep: from €{{prix.maintenance.p1}} excl. VAT a month. The AI model, paid by usage: about 30 dollars a month for 500 requests, in the worked example above. The review, the heaviest at the start: at two minutes per request, nearly 17 hours a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
+    },
+    {
+      "q": "How long does it take to put an AI agent into service?",
+      "a": "It depends on two things: what is already written down in your company, and the number of tools to connect. Allow one week of measuring before you start, then a month of reviewed drafts before you decide. In between, the build: at Waimia, its lead time is written in your quote."
     }
   ],
   "sections": [
@@ -102,20 +135,24 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Agent IA : c'est quoi ? Définition, coût d'usage et limites",
       "h1_en": "What is an AI agent? Definition, running cost and limits",
-      "lede_fr": "Un chatbot répond. Une automatisation suit les étapes qu'une personne a écrites. Un agent IA reçoit un but et choisit ses étapes lui-même : c'est ce qui change son prix, ses risques et l'endroit où il doit s'arrêter.",
-      "lede_en": "One question separates a chatbot, an automation and an AI agent: who decides the steps, a person in advance, or the model, the AI that reads and writes, each time? The answer changes what it can do alone, what it costs to run, and where it must stop.",
+      "lede_fr": "On vous propose un agent IA, ou vous pensez en confier un à votre équipe ? C'est un programme qui reçoit un but et choisit lui-même ses étapes. Vous saurez le distinguer d'un chatbot et d'une automatisation, estimer son coût par mois et décider s'il vous en faut un.",
+      "lede_en": "Someone is offering you an AI agent, or you are thinking of giving one to your team? It is a program that receives a goal and chooses its own steps. You will be able to tell it from a chatbot and from an automation, estimate its monthly cost and decide whether you need one.",
       "badges": [
         {
-          "label_fr": "Définition sourcée",
-          "label_en": "Sourced definition"
+          "label_fr": "Un agent choisit ses étapes à chaque cas. Une automatisation suit toujours celles que vous avez écrites.",
+          "label_en": "An agent chooses its steps for each case. An automation always follows the ones you wrote."
         },
         {
-          "label_fr": "Coût d'usage chiffré",
-          "label_en": "Running cost worked out"
+          "label_fr": "Exemple : traiter 500 demandes par mois coûte environ 30 dollars de modèle d'IA, plus 17 heures de relecture.",
+          "label_en": "Example: handling 500 requests a month costs about 30 dollars of AI model, plus 17 hours of review."
         },
         {
-          "label_fr": "Garde-fous recommandés",
-          "label_en": "Checked on 6 October 2026"
+          "label_fr": "Il se trompe parfois. Envoyer, payer, supprimer : gardez ces gestes pour une personne.",
+          "label_en": "It sometimes gets things wrong. Sending, paying, deleting: keep these actions for a person."
+        },
+        {
+          "label_fr": "Essayez d'abord une automatisation : elle suffit souvent, et elle coûte moins cher.",
+          "label_en": "Try an automation first: it is often enough, and it costs less."
         }
       ],
       "cta_primary": {
@@ -146,7 +183,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "30 décembre 2026"
+      "updatedDate": "31 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -155,18 +192,18 @@
       "question_en": "What is an AI agent?",
       "term_fr": "Définition",
       "term_en": "Definition",
-      "answer_fr": "Un agent IA est un programme qui reçoit un but, choisit lui-même les étapes et utilise vos outils pour y arriver : lire un e-mail, chercher une commande, préparer la réponse. Un chatbot répond, un agent agit. En entreprise, il travaille sous contrôle : ce qui engage, comme envoyer ou payer, attend l'accord d'une personne. Un vendeur vous en propose un ? Posez-lui <a href=\"#cinq-questions-pour-savoir-si\">cinq questions</a>. Vous voulez vous lancer ? Suivez <a href=\"#mettre-un-premier-agent-en\">les cinq étapes</a>.",
-      "answer_en": "An AI agent is a program in which a language model decides for itself which steps to follow and which tools to use to reach a goal. It works in a loop: it reads the situation, chooses an action, runs it in a connected application, checks the result, then starts again until it is done or hits a set limit. A vendor offers you one? Ask <a href=\"#cinq-questions-pour-savoir-si\">five questions</a>. You want to start? Follow <a href=\"#mettre-un-premier-agent-en\">the five steps</a>."
+      "answer_fr": "Un agent IA est un programme où un modèle de langage, l'IA qui lit et écrit, choisit lui-même ses étapes pour atteindre un but. Il agit dans vos outils : lire un e-mail, chercher une commande, préparer la réponse. Ce qui engage l'entreprise, comme envoyer ou payer, devrait toujours attendre l'accord d'une personne. En entreprise, il trie des demandes, lit une facture, prépare une relance ou déroule l'arrivée d'un salarié. Un vendeur vous en propose un ? Posez-lui <a href=\"#cinq-questions-pour-savoir-si\">cinq questions</a>. Vous voulez vous lancer ? Suivez <a href=\"#mettre-un-premier-agent-en\">les cinq étapes</a>, essayez d'abord un <a href=\"/blog/agent-ia-gratuit\">agent IA gratuit</a>, ou voyez <a href=\"/services/agents-ia\">nos agents IA pour entreprise</a>.",
+      "answer_en": "An AI agent is a program in which a language model, the AI that reads and writes, chooses its own steps to reach a goal. It acts in your tools: reading an email, looking up an order, preparing the reply. Whatever commits the company, such as sending or paying, should always wait for a person's approval. In a company, it sorts requests, reads an invoice, prepares a follow-up or runs through a new hire's arrival. A vendor offers you one? Ask <a href=\"#cinq-questions-pour-savoir-si\">five questions</a>. You want to start? Follow <a href=\"#mettre-un-premier-agent-en\">the five steps</a>, try a <a href=\"/blog/agent-ia-gratuit\">free AI agent</a> first, or see <a href=\"/services/agents-ia\">our AI agents for business</a>."
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
       "kicker_fr": "§ Trois choses qu'on appelle « agent »",
       "kicker_en": "§ Three things people call an “agent”",
-      "heading_fr": "Assistant, automatisation, agent IA : le tableau pour les distinguer",
-      "heading_en": "Assistant, automation, AI agent: the table to tell them apart",
-      "caption_fr": "La ligne « Qui décide des étapes » suffit à classer un outil. La distinction entre chemin prédéfini et déroulement décidé par le modèle est celle d'Anthropic (« Building effective agents », 19 décembre 2024).",
-      "caption_en": "The line “Who decides the steps” is enough to classify a tool. The distinction between a predefined path and a process decided by the model is Anthropic's (“Building effective agents”, 19 December 2024, read on 5 October 2026).",
+      "heading_fr": "Assistant, automatisation, agent IA : le test en une ligne",
+      "heading_en": "Assistant, automation, AI agent: the one-line test",
+      "caption_fr": "La première ligne suffit à classer un outil. Cette frontière est celle qu'Anthropic, l'éditeur de Claude, a tracée le 19 décembre 2024 (<a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">« Building effective agents »</a>). Pour voir des cas concrets, service par service : <a href=\"/blog/agent-ia-entreprise-exemples\">cinq exemples d'agents IA en entreprise</a>.",
+      "caption_en": "The first line is enough to classify a tool. This boundary is the one that Anthropic, the maker of Claude, drew on 19 December 2024 (<a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">“Building effective agents”</a>). To see concrete cases, function by function: <a href=\"/blog/agent-ia-entreprise-exemples\">five examples of AI agents in business</a>.",
       "columns_fr": [
         "Critère",
         "Assistant conversationnel",
@@ -182,128 +219,108 @@
       "rows_fr": [
         [
           "Qui décide des étapes",
-          "Aucune décision à prendre : il répond à un message",
-          "La personne qui a écrit le scénario, une fois pour toutes",
-          "Le modèle, à chaque étape"
+          "Personne : il répond à un message",
+          "Vous, une fois pour toutes, en écrivant la règle",
+          "Le modèle d'IA, à chaque cas"
         ],
         [
           "Ce qu'il produit",
           "Un texte",
-          "Une suite d'actions toujours identique",
+          "Toujours la même suite d'actions",
           "Une suite d'actions qui dépend du cas"
         ],
         [
           "Ce qu'il lui faut",
           "Un modèle de langage",
-          "Des règles fixes et des connecteurs",
-          "Un modèle, des outils connectés, des consignes, une limite"
+          "Des règles fixes, et des logiciels reliés entre eux",
+          "Un modèle, vos logiciels, des consignes, une limite"
         ],
         [
           "Exemple",
-          "Reformuler un email, résumer un contrat",
+          "Reformuler un e-mail, résumer un contrat",
           "Créer la fiche client quand un formulaire est rempli",
-          "Lire une demande de SAV, consulter la commande, préparer la réponse"
+          "Lire une demande de SAV, trouver la commande, préparer la réponse"
         ],
         [
           "Quand il se trompe",
           "La réponse est fausse, une personne la lit",
-          "Le scénario s'arrête sur un cas imprévu",
-          "Il enchaîne des actions sur une mauvaise lecture"
+          "Il s'arrête sur un cas imprévu",
+          "Il continue, sur une mauvaise lecture"
         ],
         [
-          "Coût d'usage",
+          "Coût à l'usage",
           "Un appel au modèle par message",
-          "Presque nul par exécution, sauf si une étape appelle un modèle",
+          "Presque nul, sauf si une étape appelle un modèle",
           "Un appel au modèle par étape"
         ]
       ],
       "rows_en": [
         [
           "Who decides the steps",
-          "No decision to make: it answers a message",
-          "The person who wrote the scenario, once and for all",
-          "The model, at every step"
+          "Nobody: it answers a message",
+          "You, once and for all, when you write the rule",
+          "The AI model, for each case"
         ],
         [
           "What it produces",
           "A text",
-          "A sequence of actions that is always the same",
+          "Always the same sequence of actions",
           "A sequence of actions that depends on the case"
         ],
         [
           "What it needs",
           "A language model",
-          "Fixed rules and connectors",
-          "A model, connected tools, instructions, a limit"
+          "Fixed rules, and applications linked together",
+          "A model, your applications, instructions, a limit"
         ],
         [
           "Example",
           "Rephrase an email, summarise a contract",
           "Create the client record when a form is filled in",
-          "Read a support request, look up the order, prepare the reply"
+          "Read a support request, find the order, prepare the reply"
         ],
         [
           "When it gets it wrong",
           "The answer is wrong, a person reads it",
-          "The scenario stops on an unforeseen case",
-          "It chains actions on a wrong reading"
+          "It stops on an unforeseen case",
+          "It carries on, on a wrong reading"
         ],
         [
           "Running cost",
           "One model call per message",
-          "Almost nil per run, unless a step calls a model",
+          "Almost nil, unless a step calls a model",
           "One model call per step"
         ]
       ],
       "variant": "editorial"
     },
     {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Ce que disent les éditeurs de modèles</h2>\n<p>Anthropic, l'éditeur de Claude, a publié le 19 décembre 2024 un article destiné aux équipes techniques, <a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">« Building effective agents »</a>. Il y distingue deux familles. Dans les « workflows », le modèle et les outils suivent un chemin écrit dans le code. Dans les « agents », le modèle dirige lui-même son déroulement et l'usage de ses outils. Anthropic regroupe les deux sous un nom commun, <a href=\"#ia-agentique\">expliqué plus bas</a>.</p>\n<p>OpenAI, l'éditeur de ChatGPT, décrit de son côté les agents comme des systèmes qui planifient et accomplissent des tâches avec des outils, peuvent travailler avec d'autres agents et gardent le contexte d'une étape à l'autre (<a href=\"https://developers.openai.com/api/docs/guides/agents\" rel=\"noopener noreferrer\" target=\"_blank\">documentation OpenAI, page « Agents »</a>).</p>\n<p>Les deux descriptions se rejoignent sur un point : c'est le modèle qui décide de l'usage des outils. Tout produit vendu comme « agent » qui ne fait que répondre à des questions est un assistant. Tout produit qui suit toujours le même scénario est une automatisation, même si une de ses étapes appelle un modèle. Vous voulez d'abord voir à quoi cela ressemble ? Un <a href=\"/blog/agent-ia-gratuit\">agent IA gratuit</a> suffit pour comprendre, pas pour travailler. Pour passer à la construction, voyez <a href=\"/blog/creer-agent-ia-claude\">quatre façons de construire un agent avec Claude</a> ; pour confier une mission à un agent branché sur vos outils, <a href=\"/services/agents-ia\">notre offre d'agents IA</a> en livre une à la fois.</p>\n<h2 id=\"ia-agentique\">Que veut dire « IA agentique » ?</h2>\n<p>Le mot « agent » se définit de plusieurs façons, et <a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> le dit : certains de ses clients appellent ainsi des systèmes entièrement autonomes, d'autres des montages qui suivent un flux prédéfini. Anthropic range toutes ces variantes sous le nom de « systèmes agentiques ». Leur brique de base commune est un modèle de langage doté d'outils, de recherche documentaire et de mémoire.</p>\n<p>Dans ce guide, « IA agentique » reprend ce sens : tout système où un modèle de langage et des outils sont orchestrés, que le chemin soit écrit à l'avance ou choisi par le modèle. Anthropic distingue deux formes :</p>\n<ul><li>Le workflow : le modèle et les outils suivent un chemin écrit dans le code. Dans le tableau plus haut, c'est l'automatisation dont une étape au moins appelle un modèle (c'est ma lecture, pas celle d'Anthropic).</li><li>L'agent IA : le modèle dirige lui-même son déroulement et son usage des outils.</li></ul>\n<p>« IA agentique » est donc le nom de la famille, et le workflow comme l'agent IA en sont les deux formes. Tout agent IA relève de l'« IA agentique » ; l'inverse est faux. Un produit vendu comme « agentique » peut n'être qu'un workflow : le mot ne dit pas qui décide des étapes. Reposez la question du tableau : « Qui décide des étapes ? »</p>\n<h2>Les quatre pièces d'un agent IA</h2><p>Un agent travaille en boucle : il lit la situation, choisit une action, l'exécute dans un logiciel connecté, regarde le résultat, puis recommence jusqu'à avoir terminé ou atteint une limite. Il lui faut quatre pièces.</p>\n<ul><li>Un modèle de langage : c'est lui qui lit et qui décide. Claude, d'Anthropic, ou un modèle d'OpenAI, par exemple.</li><li>Des outils, c'est-à-dire les actions que l'agent a le droit de faire dans vos logiciels : lire une boîte mail, consulter une commande, créer un brouillon. Sans outil, l'agent est un assistant. Ce qu'il y lit, vos e-mails et les données de vos clients, part chez l'éditeur du modèle, ou chez l'hébergeur qui le fait tourner, sauf s'il tourne sur vos machines : <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">douze points à vérifier avant de brancher</a>.</li><li>Des consignes et une base de connaissance, soit vos règles métier écrites : quoi répondre, dans quel cas transmettre, quelles données ne jamais utiliser.</li><li>Une limite : un nombre maximal d'étapes, un périmètre d'action, les points où une personne valide. Anthropic recommande explicitement des conditions d'arrêt et des pauses pour demander un avis humain.</li></ul>\n<p>Le conseil d'Anthropic aux équipes qui construisent ces systèmes vaut aussi pour un dirigeant : commencer par la solution la plus simple, et n'ajouter un agent que si elle ne suffit pas, parce qu'un système à base d'agent paie en délai et en coût une meilleure exécution de la tâche. C'est aussi ma règle.</p>",
-      "html_en": "<h2>What the model vendors say</h2>\n<p>Anthropic, the maker of Claude, published an article for technical teams on 19 December 2024, <a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">“Building effective agents”</a>. It separates two families. <a href=\"/services/systemes-operationnels-ia\">Workflows are systems</a> where the model and the tools follow a path written in code. Agents are systems where the model directs its own process and its use of tools. Anthropic groups both under a common name, <a href=\"#ia-agentique\">explained below</a>.</p>\n<p>OpenAI, the maker of ChatGPT, describes agents as systems that plan and complete tasks using tools, can work with other agents and keep context from one step to the next (<a href=\"https://developers.openai.com/api/docs/guides/agents\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI documentation, “Agents” page</a>).</p>\n<p>The two descriptions agree on one point: the model decides how tools are used. To move on to building, see <a href=\"/blog/creer-agent-ia-claude\">four ways to build an agent with Claude</a>. Any product sold as an “agent” that only answers questions is an assistant. Any product that always follows the same scenario is an automation, even if one of its steps calls a model.</p>\n<h2 id=\"ia-agentique\">What does “agentic AI” mean?</h2>\n<p>The word “agent” can be defined in several ways, and <a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a> says so: some of its customers use it for fully autonomous systems, others for set-ups that follow predefined workflows. Anthropic groups all these variations under the name “agentic systems”. Their shared building block is a language model equipped with tools, retrieval and memory.</p>\n<p>In this guide, “agentic AI” takes that meaning: any system where a language model and tools are orchestrated, whether the path is written in advance or chosen by the model. Anthropic separates two forms:</p>\n<ul><li><strong>Workflows.</strong> The model and the tools follow a path written in code. In the table above, that is the automation with at least one step that calls a model (my reading, not Anthropic's).</li><li><strong>AI agents.</strong> The model directs its own process and its use of tools.</li></ul>\n<p>“Agentic AI” is therefore the name of the family, and the workflow and the AI agent are its two forms. Every AI agent is agentic AI; the reverse is not true. A product sold as “agentic” may be nothing more than a workflow: the word does not say who decides the steps. Ask the question from the table again: “Who decides the steps?”</p>\n<h2>The four parts of an AI agent</h2>\n<ul><li><strong>A language model.</strong> It reads and decides. For example Claude, from Anthropic, or an OpenAI model.</li><li><strong>Tools.</strong> The actions the agent is allowed to take in your applications: read a mailbox, look up an order, create a draft. An agent without tools is an assistant. What it reads there, your emails and your customers' data, goes to the model's publisher, or to the host that runs it, unless it runs on your own machines: <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">twelve points to check before connecting</a>.</li><li><strong>Instructions and a knowledge base.</strong> Your business rules, written down: what to answer, when to hand over, which data never to use.</li><li><strong>A limit.</strong> A maximum number of steps, a scope of action, and the points where a person approves. Anthropic explicitly recommends stopping conditions and pauses to ask for human feedback.</li></ul>\n<p>Anthropic's advice to teams building these systems holds for a business owner: start with the simplest solution and add an agent only if it falls short, because an agentic system pays in latency and cost for better task performance.</p>",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/agent-ia-definition-v3-rails-voilier-paper.webp",
-          "alt_fr": "À gauche un train sur des rails tracés d'avance, à droite un voilier qui choisit sa route sur la mer",
-          "alt_en": "On the left a train on fixed rails, on the right a sailboat choosing its own course at sea"
-        }
-      ]
-    },
-    {
-      "type": "lead-capture-band",
-      "lead_magnet": "grille-cadrage-agent-ia",
-      "background": "paper-2",
-      "h2_fr": "Votre premier cas est-il prêt pour un agent ? Remplissez la grille de cadrage",
-      "h2_en": "Is your first use case ready for an agent? Fill in the scoping grid"
-    },
-    {
       "type": "comparison-duo",
       "background": "paper",
       "kicker_fr": "§ Exemple",
       "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "La même demande de SAV, classée par une automatisation, traitée par un agent",
-      "h2_en": "The same support request, sorted by an automation, handled by an agent",
+      "h2_fr": "La même demande de SAV : une règle la range, un agent la traite",
+      "h2_en": "The same support request: a rule files it, an agent handles it",
       "without_label_fr": "Automatisation",
       "without_label_en": "Automation",
       "without_title_fr": "Un scénario écrit à l'avance",
       "without_title_en": "A scenario written in advance",
       "without_items": [
         {
-          "text_fr": "L'email arrive : il est étiqueté « SAV » par un mot-clé.",
-          "text_en": "The email arrives: it is tagged “support” by a keyword."
+          "text_fr": "L'e-mail arrive : un mot-clé lui met l'étiquette « SAV ».",
+          "text_en": "The email arrives: a keyword gives it the “support” label."
         },
         {
           "text_fr": "Un accusé de réception part, toujours le même.",
           "text_en": "An acknowledgement goes out, always the same."
         },
         {
-          "text_fr": "Un ticket est créé et affecté à l'équipe.",
-          "text_en": "A ticket is created and assigned to the team."
+          "text_fr": "Un ticket est créé pour l'équipe, qui répond.",
+          "text_en": "A ticket is created for the team, which replies."
         },
         {
-          "text_fr": "Si le client écrit « où est mon colis » autrement que prévu, le scénario ne le voit pas.",
-          "text_en": "If the customer phrases “where is my parcel” in an unexpected way, the scenario misses it."
+          "text_fr": "Le client écrit « où est mon colis » autrement que prévu ? La règle ne le voit pas.",
+          "text_en": "The customer phrases “where is my parcel” in an unexpected way? The rule misses it."
         }
       ],
       "with_label_fr": "Agent IA",
@@ -312,15 +329,15 @@
       "with_title_en": "Steps decided case by case",
       "with_items": [
         {
-          "text_fr": "L'agent lit l'email et comprend qu'il s'agit d'un retard de livraison.",
-          "text_en": "The agent reads the email and understands it is a late delivery."
+          "text_fr": "L'agent lit l'e-mail et comprend que la livraison est en retard.",
+          "text_en": "The agent reads the email and understands that the delivery is late."
         },
         {
           "text_fr": "Il retrouve la commande, puis interroge le suivi du transporteur.",
           "text_en": "It finds the order, then queries the carrier's tracking."
         },
         {
-          "text_fr": "Il rédige une réponse avec la date de livraison réelle.",
+          "text_fr": "Il rédige une réponse avec la vraie date de livraison.",
           "text_en": "It drafts a reply with the actual delivery date."
         },
         {
@@ -332,8 +349,21 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Deux projets de Waimia, et où ils se situent dans le tableau</h2>\n<p>Le premier est un agent de service après-vente pour un <a href=\"/secteurs/e-commerce\">e-commerce</a>. Waimia a construit pour <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, boutique en ligne sur Shopify, un agent qui prépare les réponses aux demandes de SAV. Il s'appuie sur la boîte mail, la boutique, le suivi des transporteurs, des règles métier et une base de connaissance. Deux garde-fous : l'équipe valide chaque réponse avant envoi, et la première version ne traite que les demandes rattachées à un numéro de commande. L'agent est en test, en conditions réelles.</p>\n<p>Le second, un assistant documentaire pour un média local, est à la limite de la définition. Pour Les Carnets de Montpellier, Waimia a mis en place un agent dans Notion qui s'appuie sur les documents de l'historien, rangés dans son Drive. L'historien reste la source : ce sont ses documents et son écriture qui alimentent l'agent. Au regard du tableau, ce projet est plus proche d'un assistant doté d'une base de connaissance que d'un agent qui enchaîne des actions : « agent » y désigne la fonction de Notion.</p>\n<p>Pour démarrer en PME avec ce cadre, voyez le <a href=\"/blog/ia-pme-guide-complet-2026\">guide IA pour PME</a>.</p>\n<h2>Les agents toujours actifs, nouveauté de l'automne 2026</h2>\n<p>Un agent toujours actif garde un ordinateur à lui dans le cloud et continue de travailler quand vous fermez l'application. OpenAI a annoncé ChatGPT dots le 29 septembre 2026, ouverts en France depuis le 2 décembre. Anthropic a lancé <a href=\"/ressources/guides/claude-duet\">Claude Duet</a> le 21 octobre 2026, et la France n'y a pas encore accès. Côté open source, Hermes Agent et OpenClaw sont des moteurs que l'on héberge soi-même. Tous rentrent dans la définition ci-dessus ; ils diffèrent par ce qu'ils vous laissent contrôler. L'article <a href=\"/blog/agents-ia-toujours-actifs-pme\">agent IA toujours actif : propriétaire ou open source</a> les compare, et <a href=\"/services/agents-ia-open-source\">notre offre d'agents IA</a> les prend en compte.</p><h2>Où s'arrêtent les agents IA</h2>\n<ul><li>Ils ne sont pas fiables à chaque fois. Un agent enchaîne des étapes, et les erreurs se cumulent. Exemple : si chaque étape réussit 95 fois sur 100, une tâche de dix étapes réussit environ 60 fois sur 100 (0,95 à la puissance 10). D'où l'intérêt de tâches courtes et d'une relecture.</li><li>Ils ne devinent pas une règle qui n'est pas écrite : ils en inventent une. Écrire la procédure est une étape du projet à part entière.</li><li>Ils n'agissent pas sans accès. Un logiciel sans API, la prise qui le relie aux autres programmes, ni export reste hors de leur portée.</li><li>Ils ne portent pas une décision. Rembourser, refuser, engager l'entreprise : l'agent peut préparer le dossier, pas assumer le choix.</li><li>Ils ne se passent pas de relecture, même la nuit. Un agent peut tourner à toute heure, la personne qui valide non. Il trie et prépare pendant la nuit, l'équipe valide à son arrivée : rien ne part sans cette validation.</li><li>Ils ne coûtent pas aussi peu qu'une automatisation. Chaque étape appelle le modèle. Une tâche identique des milliers de fois par mois relève d'une <a href=\"/services/systemes-operationnels-ia\">automatisation avec l'IA</a>, pas d'un agent.</li></ul>",
-      "html_en": "<h2>Two Waimia projects, and where they sit in the table</h2>\n<p><strong>A customer-support agent for an online shop.</strong> For <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, a Shopify store, Waimia built an agent that prepares replies to support requests. It relies on the mailbox, the shop, carrier tracking, business rules and a knowledge base. Two safeguards: the team approves every reply before it is sent, and the first version only handles requests tied to an order number. The agent is in testing, under real conditions. No impact figure is published.</p>\n<p><strong>A document assistant for a local media outlet, at the edge of the definition.</strong> For <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, Waimia set up an agent in Notion that relies on the historian's documents, stored in his Drive. The historian remains the source: his documents and his writing feed the agent. By the table above, this project is closer to an assistant with a knowledge base than to an agent chaining actions: the word “agent” there refers to Notion's feature. No impact figure is published for this part.</p>\n<p>To start in an SMB with this framework, see the <a href=\"/blog/ia-pme-guide-complet-2026\">AI guide for SMBs</a>.</p>\n<h2>Always-on agents, the autumn 2026 novelty</h2>\n<p>An always-on agent keeps its own computer in the cloud and carries on working when you close the app. Anthropic launched <a href=\"/ressources/guides/claude-duet\">Claude Duet</a> on 21 October 2026 (research preview), and OpenAI announced <a href=\"/ressources/guides/chatgpt-dots\">ChatGPT dots</a> on 29 September 2026. On the open source side, <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a> and <a href=\"/ressources/guides/openclaw\">OpenClaw</a> are engines you host yourself. All of them fit the definition above; they differ in what they let you control. The article <a href=\"/blog/agents-ia-toujours-actifs-pme\">always-on AI agents: proprietary or open source</a> compares them, and <a href=\"/services/agents-ia-open-source\">our AI agents offer</a> takes them into account.</p><h2>What an AI agent cannot do</h2>\n<ul><li><strong>Be reliable every time.</strong> An agent chains steps, and errors compound. Illustrative calculation: if each step succeeds 95 times out of 100, a ten-step task succeeds about 60 times out of 100 (0.95 to the power of 10). Hence the value of short tasks and a review.</li><li><strong>Guess a rule that is not written.</strong> If nobody wrote the procedure, the agent makes one up. Writing the procedure is a project step in its own right.</li><li><strong>Act without access.</strong> An agent only does what its tools allow. An application with no API, the socket that connects it to other programs, and no export stays out of reach.</li><li><strong>Own a decision.</strong> Refund, refuse, commit the company: the agent can prepare the file, not take responsibility for the choice.</li><li><strong>Skip review, even at night.</strong> An agent can run at any hour, the person who approves cannot. A <a href=\"/services/agents-ia\">24/7 AI agent</a> sorts and prepares overnight, the team approves on arrival: nothing goes out without that approval.</li><li><strong>Cost as little as an automation.</strong> Every step calls the model. A task repeated identically thousands of times a month belongs in a workflow, not an agent.</li></ul>",
+      "html_fr": "<h2>Les quatre pièces d'un agent IA</h2>\n<p>Un agent travaille en boucle : il lit la situation, choisit une action, l'exécute dans un logiciel, regarde le résultat, puis recommence jusqu'à avoir terminé ou atteint une limite. Il lui faut quatre pièces.</p>\n<ul><li>Un modèle de langage, l'IA qui lit et qui décide. Claude, d'Anthropic, ou un modèle d'OpenAI, par exemple.</li>\n<li>Des outils, c'est-à-dire les actions permises dans vos logiciels : lire une boîte mail, consulter une commande, créer un brouillon. Sans outil, ce n'est qu'un assistant.</li>\n<li>Des consignes et une base de connaissance, c'est-à-dire vos règles et vos réponses par écrit : quoi répondre, dans quel cas transmettre, quelles données ne jamais utiliser.</li>\n<li>Une limite : un nombre maximal d'étapes, un périmètre, les moments où une personne valide. Anthropic recommande des conditions d'arrêt et des pauses pour demander un avis humain.</li></ul>\n<h3>Où vont vos données</h3>\n<p>Ce que l'agent lit, vos e-mails et les données de vos clients, part chez l'éditeur du modèle, ou chez l'hébergeur qui le fait tourner, sauf s'il tourne sur vos machines. Prenez donc une offre professionnelle : dans ses <a href=\"https://www.anthropic.com/legal/commercial-terms\" rel=\"noopener noreferrer\" target=\"_blank\">conditions commerciales</a>, Anthropic s'interdit d'entraîner ses modèles sur ces contenus. Pour le reste, il y a <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">douze points à vérifier avant de brancher</a>.</p>\n<h2 id=\"ia-agentique\">Que veut dire « IA agentique » ?</h2>\n<p>C'est le nom de la famille. Anthropic appelle « systèmes agentiques » tous les montages où un modèle d'IA se sert d'outils : les « workflows », dont le chemin est écrit d'avance, et les agents. Un agent IA est donc toujours « agentique ». L'inverse est faux : un produit vendu sous ce mot peut n'être qu'une automatisation. Revenez à la première ligne du tableau.</p>\n<h2>Ce que disent les éditeurs : commencez par le plus simple</h2>\n<p>OpenAI, l'éditeur de ChatGPT, donne une définition voisine de celle d'Anthropic : ses agents planifient une tâche, la mènent avec des outils, travaillent avec d'autres agents et gardent le fil d'une étape à l'autre (<a href=\"https://developers.openai.com/api/docs/guides/agents\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'OpenAI</a>).</p>\n<p>Le premier conseil d'Anthropic est aussi ma règle : la solution la plus simple d'abord. Un agent peut faire mieux, mais il est plus lent et plus cher.</p>",
+      "html_en": "<h2>The four parts of an AI agent</h2>\n<p>An agent works in a loop: it reads the situation, chooses an action, runs it in an application, looks at the result, then starts again until it is done or hits a limit. It needs four parts.</p>\n<ul><li>A language model, the AI that reads and decides. Claude, from Anthropic, or an OpenAI model, for example.</li>\n<li>Tools, meaning the actions allowed in your applications: reading a mailbox, looking up an order, creating a draft. Without tools, it is only an assistant.</li>\n<li>Instructions and a knowledge base, meaning your rules and answers in writing: what to reply, when to hand over, which data never to use.</li>\n<li>A limit: a maximum number of steps, a scope, the moments when a person approves. Anthropic recommends stopping conditions and pauses to ask for human feedback.</li></ul>\n<h3>Where your data goes</h3>\n<p>What the agent reads, your emails and your customers' data, goes to the model's publisher, or to the host that runs it, unless it runs on your own machines. So take a professional plan: in its <a href=\"https://www.anthropic.com/legal/commercial-terms\" rel=\"noopener noreferrer\" target=\"_blank\">commercial terms</a>, Anthropic undertakes not to train its models on this content. For the rest, there are <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">twelve points to check before connecting</a>.</p>\n<h2 id=\"ia-agentique\">What does “agentic AI” mean?</h2>\n<p>It is the name of the family. Anthropic calls “agentic systems” all set-ups where an AI model uses tools: “workflows”, whose path is written in advance, and agents. An AI agent is therefore always “agentic”. The reverse is not true: a product sold under that word may be nothing more than an automation. Go back to the first line of the table.</p>\n<h2>What the vendors say: start with the simplest option</h2>\n<p>OpenAI, the maker of ChatGPT, gives a definition close to Anthropic's: its agents plan a task, carry it out with tools, work with other agents and keep track from one step to the next (<a href=\"https://developers.openai.com/api/docs/guides/agents\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI documentation</a>).</p>\n<p>Anthropic's first piece of advice is also my rule: the simplest solution first. An agent can do better, but it is slower and costs more.</p>",
+      "figures": [
+        {
+          "src": "/images/illustrations/ds/agent-ia-definition-v3-rails-voilier-paper.webp",
+          "alt_fr": "À gauche un train sur des rails tracés d'avance, à droite un voilier qui choisit sa route sur la mer",
+          "alt_en": "On the left a train on fixed rails, on the right a sailboat choosing its own course at sea"
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"deux-projets-de-waimia-et\">Un agent livré : douze heures de publication ramenées à une</h2>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, une entreprise adaptée, un agent Claude publie sur le site. L'équipe lui explique ce qu'elle veut dire ; il écrit la page, l'enregistre et la met en ligne. La version précédente se remet en place au besoin. Douze heures de publication tiennent en une heure de discussion (notre estimation, décembre 2026).</p>\n<p>Chez <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie de Bordeaux, l'agent prépare et l'équipe tranche. Elle demande en français ; il modifie le site, vérifie, résume ce qui change, puis attend un accord avant de publier. Là, le temps gagné n'est pas mesuré.</p>\n<p>Un troisième est en test, en conditions réelles. Pour <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, une <a href=\"/secteurs/e-commerce\">boutique en ligne</a>, il prépare les réponses du SAV à partir de la boîte mail, de la boutique et du suivi des transporteurs. Sans numéro de commande, il ne traite pas la demande. L'équipe valide chaque réponse avant l'envoi.</p>\n<h2>Où s'arrêtent les agents IA</h2>\n<ul><li>Ils ne sont pas fiables à chaque fois, et les erreurs se cumulent. Exemple : si chaque étape réussit 95 fois sur 100, une tâche de dix étapes réussit environ 60 fois sur 100. D'où l'intérêt de tâches courtes et d'une relecture.</li>\n<li>Ils ne devinent pas une règle qui n'est pas écrite : ils en inventent une. Écrire la procédure est une étape du projet à part entière.</li>\n<li>Ils n'agissent pas sans accès. Un logiciel sans export ni API, la prise qui le relie aux autres programmes, reste hors de leur portée.</li>\n<li>Ils ne portent pas une décision. Rembourser, refuser, engager l'entreprise : l'agent prépare le dossier, une personne choisit.</li>\n<li>Ils ne se passent pas de relecture, même la nuit. L'agent trie et prépare, l'équipe valide à son arrivée.</li>\n<li>Ils coûtent plus cher qu'une automatisation, car chaque étape appelle le modèle. Une tâche identique des milliers de fois par mois relève d'une <a href=\"/services/systemes-operationnels-ia\">automatisation avec l'IA</a>.</li></ul>",
+      "html_en": "<h2 id=\"deux-projets-de-waimia-et\">A delivered agent: twelve hours of publishing brought down to one</h2>\n<p>At <a href=\"/cas-clients/amploi\">Amploi</a>, an adapted company, a Claude agent publishes on the website. The team explains what it wants to say; the agent writes the page, saves it and puts it online. The previous version can be restored if needed. Twelve hours of publishing fit into one hour of conversation (our estimate, December 2026).</p>\n<p>At <a href=\"/cas-clients/createca\">Createca</a>, an art-therapy centre in Bordeaux, the agent prepares and the team settles. The team asks in French; the agent edits the site, checks, sums up what changes, then waits for approval before publishing. There, the time saved is not measured.</p>\n<p>A third one is in testing, under real conditions. For <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, an <a href=\"/secteurs/e-commerce\">online shop</a>, it prepares support replies from the mailbox, the shop and carrier tracking. Without an order number, it does not handle the request. The team approves every reply before it is sent.</p>\n<h2>What an AI agent cannot do</h2>\n<ul><li>Be reliable every time, and errors add up. Example: if each step succeeds 95 times out of 100, a ten-step task succeeds about 60 times out of 100. Hence the value of short tasks and a review.</li>\n<li>Guess a rule that is not written: it makes one up. Writing the procedure is a project step in its own right.</li>\n<li>Act without access. An application with no export and no API, the socket that connects it to other programs, stays out of reach.</li>\n<li>Own a decision. Refund, refuse, commit the company: the agent prepares the file, a person chooses.</li>\n<li>Do without review, even at night. The agent sorts and prepares, the team approves on arrival.</li>\n<li>Cost as little as an automation, because every step calls the model. A task repeated identically thousands of times a month belongs in an <a href=\"/services/systemes-operationnels-ia\">automation with AI</a>.</li></ul>",
       "figures": [
         {
           "src": "/images/illustrations/ds/agent-ia-definition-v3-cadran-paper.webp",
@@ -343,185 +373,14 @@
       ]
     },
     {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Face à un vendeur",
-      "kicker_en": "§ Facing a vendor",
-      "heading_fr": "Cinq questions pour savoir si on vous vend un agent, un chatbot ou une automatisation",
-      "heading_en": "Five questions to find out whether you are being sold an agent, a chatbot or an automation",
-      "items": [
-        {
-          "label_fr": "Quelles actions fait-il dans nos logiciels, et avec quels accès ? Pas d'action : c'est un assistant.",
-          "label_en": "Which actions does it take in our applications, and with which access? No action: it is an assistant."
-        },
-        {
-          "label_fr": "Les étapes sont-elles toujours les mêmes ? Si oui, c'est une automatisation, et elle devrait coûter moins cher.",
-          "label_en": "Are the steps always the same? If so, it is an automation, and it should cost less."
-        },
-        {
-          "label_fr": "Qu'est-ce qui l'arrête : un nombre d'étapes, un montant, un type de demande ? Pas de limite : refusez.",
-          "label_en": "What stops it: a number of steps, an amount, a type of request? No limit: decline."
-        },
-        {
-          "label_fr": "Qui valide quoi avant envoi, et où se lit le journal de ce qu'il a fait ?",
-          "label_en": "Who approves what before sending, and where can the log of what it did be read?"
-        },
-        {
-          "label_fr": "Quel modèle tourne derrière, à quel prix par million de jetons (des morceaux de mots), et sur quel compte : le vôtre ou le nôtre ?",
-          "label_en": "Which model runs behind it, at what price per million tokens (pieces of words), and under whose account: yours or ours?"
-        }
-      ]
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper-3",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Illustrative example · not a client case",
-      "heading_fr": "Ce que coûte l'usage : classer par automatisation, ou traiter avec un agent",
-      "heading_en": "What running it costs: sorting with an automation, or handling with an agent",
-      "caption_fr": "La construction s'ajoute, une fois : chez Waimia, dès {{prix.pilote}} € HT, sur devis. Hypothèses du calcul : 500 demandes par mois, 3 000 jetons lus et 400 jetons écrits par appel au modèle. Prix de la page tarifs de l'API d'Anthropic, l'accès à ses modèles payé à l'usage, en octobre 2026 : Claude Haiku 5.5 à 0,10 dollar par million de jetons en entrée et 0,50 en sortie (pour une consigne de moins de 100 000 jetons), Claude Sonnet 5.5 à 2 et 10 dollars. La même page précise que les modèles depuis Claude 4.7 comptent environ 30 % de jetons de plus pour un même texte : à texte égal, la ligne agent approche 39 dollars et la ligne automatisation 0,33 dollar. Montants hors taxes. L'écart a deux causes : six appels au lieu d'un, et un modèle plus cher. Classées par Sonnet 5.5, les mêmes demandes coûteraient 5 dollars. La relecture n'est pas comptée ici : à deux minutes par demande, 500 demandes prennent près de 17 heures par mois.",
-      "caption_en": "The build is added, once: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote. Assumptions: 500 requests a month, 3,000 tokens read and 400 tokens written per model call. Prices from Anthropic's API pricing page on 12 October 2026: Claude Haiku 5.5 at 0.10 dollars per million input tokens and 0.50 per million output tokens (for prompts under 100,000 tokens), Claude Sonnet 5.5 at 2 and 10 dollars. The same page notes that models from Claude 4.7 onwards count about 30% more tokens for the same text: for identical text, the agent line comes close to 39 dollars and the automation line 0.33 dollars. Amounts excluding tax.",
-      "columns_fr": [
-        "Montage",
-        "Appels au modèle par mois",
-        "Jetons lus",
-        "Jetons écrits",
-        "Coût mensuel du modèle, hors construction"
-      ],
-      "columns_en": [
-        "Setup",
-        "Model calls per month",
-        "Tokens read",
-        "Tokens written",
-        "Monthly model cost, excluding the build"
-      ],
-      "rows_fr": [
-        [
-          "Automatisation : un appel pour classer la demande, Claude Haiku 5.5",
-          "500",
-          "1,5 million",
-          "0,2 million",
-          "0,25 dollar"
-        ],
-        [
-          "Agent : six étapes par demande, Claude Sonnet 5.5",
-          "3 000",
-          "9 millions",
-          "1,2 million",
-          "30 dollars"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Automation: one call to classify the request, Claude Haiku 5.5",
-          "500",
-          "1.5 million",
-          "0.2 million",
-          "0.25 dollars"
-        ],
-        [
-          "Agent: six steps per request, Claude Sonnet 5.5",
-          "3,000",
-          "9 million",
-          "1.2 million",
-          "30 dollars"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Ce qui peut rater",
-      "kicker_en": "§ What can go wrong",
-      "heading_fr": "Cinq pannes d'agent, comment on les voit, et le garde-fou",
-      "heading_en": "Five agent failures, how you spot them, and the safeguard",
-      "caption_fr": "Garde-fous recommandés par Waimia. Les trois derniers garde-fous reprennent les recommandations d'Anthropic : conditions d'arrêt, points de validation humaine, tests en environnement isolé.",
-      "caption_en": "Safeguards recommended by Waimia. The last three safeguards follow Anthropic's recommendations: stopping conditions, human checkpoints, sandbox testing.",
-      "columns_fr": [
-        "Ce qui rate",
-        "Comment on le voit",
-        "Garde-fou"
-      ],
-      "columns_en": [
-        "What goes wrong",
-        "How you spot it",
-        "Safeguard"
-      ],
-      "rows_fr": [
-        [
-          "Il lit mal la demande et répond à côté",
-          "La personne qui relit corrige le brouillon",
-          "Relecture de chaque sortie au départ, corrections notées"
-        ],
-        [
-          "Il invente une règle qui n'est pas écrite",
-          "Une réponse plausible que personne n'a validée",
-          "Consigne : sans règle écrite, transmettre à une personne"
-        ],
-        [
-          "Il tourne en rond sur un cas difficile",
-          "Des dizaines d'étapes pour une seule demande, et la facture du modèle qui monte",
-          "Nombre maximal d'étapes par demande"
-        ],
-        [
-          "Il agit sur le mauvais dossier",
-          "Une fiche modifiée sans rapport avec la demande",
-          "Accès en lecture d'abord, écriture limitée à un brouillon"
-        ],
-        [
-          "Un contenu reçu lui donne des instructions",
-          "Une action que personne n'a demandée après la lecture d'un email ou d'une page",
-          "Essais dans un environnement isolé, et validation humaine sur tout envoi"
-        ]
-      ],
-      "rows_en": [
-        [
-          "It misreads the request and answers off-topic",
-          "The reviewer corrects the draft",
-          "Review of every output at the start, corrections logged"
-        ],
-        [
-          "It invents a rule that is not written",
-          "A plausible answer nobody approved",
-          "Instruction: with no written rule, hand over to a person"
-        ],
-        [
-          "It goes round in circles on a hard case",
-          "Dozens of steps for a single request, and the model bill rising",
-          "Maximum number of steps per request"
-        ],
-        [
-          "It acts on the wrong record",
-          "A record changed with no link to the request",
-          "Read access first, writing limited to a draft"
-        ],
-        [
-          "Content it receives gives it instructions",
-          "An action nobody asked for after reading an email or a page",
-          "Trials in a sandboxed environment, and human approval on anything sent"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "pull-quote-block",
-      "background": "ink",
-      "variant": "centered",
-      "quote_fr": "L'agent prépare, une personne décide. C'est la forme à choisir pour démarrer, et la moins spectaculaire.",
-      "quote_en": "The agent prepares, a person decides. It is the form to start with, and the least spectacular.",
-      "cite_fr": "La règle de départ en PME",
-      "cite_en": "The starting rule in an SMB"
-    },
-    {
       "type": "tech-when-dual",
       "background": "paper",
       "kicker_fr": "§ Avis Waimia",
       "kicker_en": "§ Waimia's view",
       "title_fr": "Avez-vous besoin d'un agent, ou d'une automatisation ?",
       "title_en": "Do you need an agent, or an automation?",
-      "aside_fr": "Mon conseil : essayez l'automatisation d'abord. Une seule case de son côté suffit. Pour un agent, il en faut trois : une des trois premières, et les deux dernières. Sans procédure écrite, ou sans personne pour relire, attendez. Dans l'exemple de coût plus haut, l'automatisation classe les demandes pour 0,25 dollar par mois ; l'agent, qui les traite, en coûte 30, construction non comprise.",
-      "aside_en": "My advice: try the automation first. A single box on its side is enough. For an agent, you need three: one of the first three, and the last two. Without a written procedure, or without anyone to review, wait. In the cost example above, the automation sorts the requests for 0.25 dollars a month; the agent, which handles them, costs 30, build not included.",
+      "aside_fr": "Mon conseil : essayez l'automatisation d'abord. Une seule case de son côté suffit. Pour un agent, il en faut trois : une des trois premières, et les deux dernières. Sans procédure écrite, ou sans personne pour relire, attendez.",
+      "aside_en": "My advice: try the automation first. A single box on its side is enough. For an agent, you need three: one of the first three, and the last two. Without a written procedure, or without anyone to review, wait.",
       "use_title_fr": "Un agent se justifie si",
       "use_title_en": "An agent is justified if",
       "use_items_fr": [
@@ -556,62 +415,240 @@
       ]
     },
     {
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-cadrage-agent-ia",
+      "background": "paper-2",
+      "h2_fr": "Votre premier cas est-il prêt pour un agent ? Remplissez la grille de cadrage",
+      "h2_en": "Is your first use case ready for an agent? Fill in the scoping grid"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-3",
+      "kicker_fr": "§ Exemple",
+      "kicker_en": "§ Example",
+      "heading_fr": "Ce que coûte l'usage : 30 dollars par mois pour 500 demandes",
+      "heading_en": "What running it costs: 30 dollars a month for 500 requests",
+      "caption_fr": "Retenez 30 dollars par mois, soit 6 centimes de dollar par demande : c'est l'agent qui prépare les réponses. L'autre ligne coûte moins cher parce que le travail n'est pas le même : elle range, et c'est vous qui répondez.",
+      "caption_en": "Remember 30 dollars a month, or 6 cents per request: that is the agent that prepares the replies. The other line costs less because the job is not the same: it files, and you are the one who replies.",
+      "columns_fr": [
+        "Le travail confié à l'IA",
+        "Ce que vous recevez",
+        "Pour une demande",
+        "Par mois, pour 500 demandes"
+      ],
+      "columns_en": [
+        "The job given to the AI",
+        "What you get",
+        "For one request",
+        "Per month, for 500 requests"
+      ],
+      "rows_fr": [
+        [
+          "Une automatisation range la demande",
+          "Une étiquette : retard, retour, facture. Vous répondez.",
+          "Un appel au modèle, moins d'un centime",
+          "0,25 dollar"
+        ],
+        [
+          "Un agent prépare la réponse",
+          "Un brouillon, commande et suivi vérifiés. Vous relisez.",
+          "Six appels au modèle, 6 centimes de dollar",
+          "30 dollars"
+        ]
+      ],
+      "rows_en": [
+        [
+          "An automation files the request",
+          "A label: late, return, invoice. You reply.",
+          "One model call, less than a cent",
+          "0.25 dollars"
+        ],
+        [
+          "An agent prepares the reply",
+          "A draft, with order and tracking checked. You review.",
+          "Six model calls, 6 cents",
+          "30 dollars"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-3",
+      "html_fr": "<p>Ces montants ne couvrent que le modèle d'IA. Un vendeur vous facturera en plus <a href=\"/ressources/guides/cout-projet-ia-pme\">la construction, puis l'entretien</a>. Chez Waimia : dès {{prix.pilote}} € HT une fois, sur devis, puis dès {{prix.maintenance.p1}} € HT par mois. Nous refacturons l'usage du modèle au coût réel, sans marge.</p>\n<p>Le poste le plus lourd est souvent la relecture. À deux minutes par demande, 500 demandes prennent près de 17 heures par mois à la personne qui valide.</p>\n<p>Le calcul, hors taxes, suit les <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">prix d'Anthropic</a> de décembre 2026 : un appel à Claude Haiku 5.5, un petit modèle, pour ranger ; six à <a href=\"/ressources/guides/quel-modele-claude-choisir\">Claude Sonnet 5.6</a>, plus capable, pour préparer la réponse. À chaque appel, le modèle lit 3 000 jetons, environ 1 650 mots, et en écrit 400. Un jeton est un morceau de mot.</p>",
+      "html_en": "<p>These amounts cover only the AI model. A vendor will also charge you for <a href=\"/ressources/guides/cout-projet-ia-pme\">the build, then the upkeep</a>. At Waimia: from €{{prix.pilote.en}} excl. VAT once, on quote, then from €{{prix.maintenance.p1}} excl. VAT a month. We re-invoice model usage at actual cost, with no margin.</p>\n<p>The heaviest item is often the review. At two minutes per request, 500 requests take nearly 17 hours a month from the person who approves.</p>\n<p>The sum, excluding tax, follows <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's prices</a> of December 2026: one call to Claude Haiku 5.5, a small model, to file; six to <a href=\"/ressources/guides/quel-modele-claude-choisir\">Claude Sonnet 5.6</a>, a more capable one, to prepare the reply. At each call, the model reads 3,000 tokens, about 1,650 words, and writes 400. A token is a piece of a word.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Ce qui peut rater",
+      "kicker_en": "§ What can go wrong",
+      "heading_fr": "Cinq pannes d'agent, comment on les voit, et le garde-fou",
+      "heading_en": "Five agent failures, how you spot them, and the safeguard",
+      "caption_fr": "Garde-fous recommandés par Waimia. Les trois derniers suivent Anthropic : conditions d'arrêt, accord d'une personne, essais dans un environnement isolé, c'est-à-dire coupé de vos vrais dossiers. Une erreur est passée quand même ? Arrêtez l'agent, lisez son journal, réparez à la main, puis corrigez la consigne.",
+      "caption_en": "Safeguards recommended by Waimia. The last three follow Anthropic: stopping conditions, a person's approval, trials in a sandboxed environment, meaning cut off from your real files. An error got through anyway? Stop the agent, read its log, repair by hand, then fix the instruction.",
+      "columns_fr": [
+        "Ce qui rate",
+        "Comment on le voit",
+        "Garde-fou"
+      ],
+      "columns_en": [
+        "What goes wrong",
+        "How you spot it",
+        "Safeguard"
+      ],
+      "rows_fr": [
+        [
+          "Il lit mal la demande et répond à côté",
+          "La personne qui relit corrige le brouillon",
+          "Relecture de chaque sortie au départ, corrections notées"
+        ],
+        [
+          "Il invente une règle qui n'est pas écrite",
+          "Une réponse plausible que personne n'a validée",
+          "Consigne : sans règle écrite, transmettre à une personne"
+        ],
+        [
+          "Il tourne en rond sur un cas difficile",
+          "Des dizaines d'étapes pour une seule demande, et la facture du modèle qui monte",
+          "Nombre maximal d'étapes par demande"
+        ],
+        [
+          "Il agit sur le mauvais dossier",
+          "Une fiche modifiée sans rapport avec la demande",
+          "Accès en lecture d'abord, écriture limitée à un brouillon"
+        ],
+        [
+          "Un contenu reçu lui donne des ordres",
+          "Une action que personne n'a demandée, après la lecture d'un e-mail ou d'une page",
+          "Essais dans un environnement isolé, et accord humain avant tout envoi"
+        ]
+      ],
+      "rows_en": [
+        [
+          "It misreads the request and answers off-topic",
+          "The reviewer corrects the draft",
+          "Review of every output at the start, corrections logged"
+        ],
+        [
+          "It invents a rule that is not written",
+          "A plausible answer nobody approved",
+          "Instruction: with no written rule, hand over to a person"
+        ],
+        [
+          "It goes round in circles on a hard case",
+          "Dozens of steps for a single request, and the model bill rising",
+          "Maximum number of steps per request"
+        ],
+        [
+          "It acts on the wrong record",
+          "A record changed with no link to the request",
+          "Read access first, writing limited to a draft"
+        ],
+        [
+          "Content it receives gives it orders",
+          "An action nobody asked for, after reading an email or a page",
+          "Trials in a sandboxed environment, and human approval before anything is sent"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "pull-quote-block",
+      "background": "ink",
+      "variant": "centered",
+      "quote_fr": "L'agent prépare, une personne décide. C'est la forme à choisir pour démarrer, et la moins spectaculaire.",
+      "quote_en": "The agent prepares, a person decides. It is the form to start with, and the least spectacular.",
+      "cite_fr": "La règle de départ en PME",
+      "cite_en": "The starting rule in an SMB"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Face à un vendeur",
+      "kicker_en": "§ Facing a vendor",
+      "heading_fr": "Cinq questions pour savoir si l'on vous vend un vrai agent",
+      "heading_en": "Five questions to find out whether you are being sold a real agent",
+      "items": [
+        {
+          "label_fr": "Quelles actions fait-il dans nos logiciels, et avec quels accès ? Pas d'action : c'est un assistant, un chatbot.",
+          "label_en": "Which actions does it take in our applications, and with which access? No action: it is an assistant, a chatbot."
+        },
+        {
+          "label_fr": "Les étapes sont-elles toujours les mêmes ? Si oui, c'est une automatisation, et elle devrait coûter moins cher.",
+          "label_en": "Are the steps always the same? If so, it is an automation, and it should cost less."
+        },
+        {
+          "label_fr": "Qu'est-ce qui l'arrête : un nombre d'étapes, un montant, un type de demande ? Pas de limite : refusez.",
+          "label_en": "What stops it: a number of steps, an amount, a type of request? No limit: decline."
+        },
+        {
+          "label_fr": "Qui valide quoi avant l'envoi, et où se lit le journal de ce qu'il a fait ?",
+          "label_en": "Who approves what before sending, and where can the log of what it did be read?"
+        },
+        {
+          "label_fr": "Quel modèle tourne derrière, à quel prix par million de jetons (des morceaux de mots), et sur quel compte : le vôtre ou le nôtre ? Demandez aussi ce que coûteront la construction et l'entretien.",
+          "label_en": "Which model runs behind it, at what price per million tokens (pieces of words), and under whose account: yours or ours? Ask too what the build and the upkeep will cost."
+        }
+      ]
+    },
+    {
       "type": "process-steps",
       "background": "paper-3",
       "kicker_fr": "§ Méthode Waimia",
       "kicker_en": "§ Waimia's method",
       "h2_fr": "Mettre un premier agent en production, en cinq étapes",
       "h2_en": "Putting a first agent into production, in five steps",
-      "intro_fr": "Un pilote porte sur un type de demande et un canal. Il tourne sur de vraies demandes, avec une personne qui valide.",
-      "intro_en": "A pilot covers one type of request and one channel. It runs on real requests, with a person approving.",
+      "intro_fr": "Un premier agent porte sur un seul type de demande et un seul canal. Prenons les e-mails « où est mon colis ? ». La durée dépend surtout de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier.",
+      "intro_en": "A first agent covers a single type of request and a single channel. Take the “where is my parcel?” emails. The time it takes depends mostly on two things: what is already written down in your company, and the number of tools to connect.",
       "steps": [
         {
           "title_fr": "Choisir une tâche",
           "title_en": "Choose one task",
-          "body_fr": "Une tâche en texte libre, fréquente, dont le résultat se relit en moins de deux minutes.",
-          "body_en": "A free-text task, frequent, whose result can be reviewed in under two minutes.",
-          "meta_fr": "Une seule",
-          "meta_en": "Only one"
+          "body_fr": "Une seule, fréquente, en texte libre, dont le résultat se relit en moins de deux minutes. Chronométrez dix de ces e-mails pendant une semaine ordinaire : ce sera votre point de départ.",
+          "body_en": "Only one, frequent, in free text, whose result can be reviewed in under two minutes. Time ten of these emails during an ordinary week: that will be your starting point.",
+          "meta_fr": "Une semaine de relevé",
+          "meta_en": "One week of measuring"
         },
         {
           "title_fr": "Écrire la procédure",
           "title_en": "Write the procedure",
-          "body_fr": "Ce qu'il faut consulter, ce qu'il faut répondre, quand transmettre. Avec la personne qui fait la tâche aujourd'hui.",
-          "body_en": "What to look up, what to answer, when to hand over. With the person who does the task today.",
+          "body_fr": "Où lire le suivi du colis, quoi répondre s'il est perdu, quand transmettre. Un document suffit, écrit avec la personne qui fait la tâche aujourd'hui.",
+          "body_en": "Where to read the parcel's tracking, what to reply if it is lost, when to hand over. A document is enough, written with the person who does the task today.",
           "meta_fr": "L'étape la plus longue",
           "meta_en": "The longest step"
         },
         {
           "title_fr": "Donner des outils limités",
           "title_en": "Give limited tools",
-          "body_fr": "Des accès en lecture d'abord. L'agent rédige un brouillon dans l'outil que l'équipe utilise déjà.",
-          "body_en": "Read access first. The agent drafts in the tool the team already uses.",
-          "meta_fr": "Lecture, puis écriture",
-          "meta_en": "Read, then write"
+          "body_fr": "L'agent lit la commande et le suivi, et n'écrit que des brouillons. Pour tester, l'application Claude et quelques e-mails rendus anonymes suffisent. Pour tourner tous les jours, prenez plutôt n8n, qui relie vos logiciels, ou du code : <a href=\"/blog/creer-agent-ia-claude\">quatre façons de construire un agent avec Claude</a>. Dès qu'il lit des données de clients ou écrit dans un logiciel, faites-vous aider : <a href=\"/services/agents-ia\">notre offre d'agents IA</a> en livre un à la fois.",
+          "body_en": "The agent reads the order and the tracking, and only writes drafts. To test, the Claude app and a few anonymised emails are enough. To run every day, prefer n8n, which links your applications, or code: <a href=\"/blog/creer-agent-ia-claude\">four ways to build an agent with Claude</a>. As soon as it reads customer data or writes in an application, get help: <a href=\"/services/agents-ia\">our AI agents offer</a> delivers one at a time.",
+          "meta_fr": "Le moment de vous faire aider",
+          "meta_en": "The moment to get help"
         },
         {
           "title_fr": "Faire valider chaque sortie",
           "title_en": "Have every output approved",
           "body_fr": "Une personne relit, corrige, envoie. Chaque correction est notée : c'est elle qui améliore les consignes.",
           "body_en": "A person reviews, corrects, sends. Every correction is logged: that is what improves the instructions.",
-          "meta_fr": "Aucun envoi automatique",
-          "meta_en": "No automatic sending"
+          "meta_fr": "Un mois de brouillons",
+          "meta_en": "A month of drafts"
         },
         {
           "title_fr": "Mesurer, puis décider",
           "title_en": "Measure, then decide",
-          "body_fr": "Part des brouillons envoyés sans modification, temps par demande, erreurs relevées. On étend, on corrige ou on arrête.",
-          "body_en": "Share of drafts sent unchanged, time per request, errors found. Extend, fix or stop.",
-          "meta_fr": "Décision écrite",
-          "meta_en": "Written decision"
+          "body_fr": "Chronométrez de nouveau dix e-mails. Comparez le temps par demande, la part de brouillons envoyés sans retouche et les erreurs. Vous étendez, vous corrigez ou vous arrêtez, et vous l'écrivez.",
+          "body_en": "Time ten emails again. Compare the time per request, the share of drafts sent unchanged and the errors. You extend, you fix or you stop, and you write it down.",
+          "meta_fr": "Un mois après",
+          "meta_en": "One month later"
         }
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Où lire la suite</h2><p>Les définitions viennent de deux textes : <a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">« Building effective agents »</a> d'Anthropic (19 décembre 2024), qui distingue workflows et agents et pose les conseils de départ (commencer simple, conditions d'arrêt, points de validation humaine, tests en environnement isolé), et la page « Agents » de la <a href=\"https://developers.openai.com/api/docs/guides/agents\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'OpenAI</a>. Les prix du calcul de coût sont ceux de la <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page tarifs de l'API d'Anthropic</a>, avec l'écart de comptage des jetons des modèles récents. Pour Cowork, l'<a href=\"https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic</a> décrit la fusion avec Claude et son déploiement progressif, Pro et Max d'abord.</p><p>Pour voir des agents au travail, l'article <a href=\"/blog/agent-ia-entreprise-exemples\">agent IA en entreprise</a> donne cinq exemples, un par fonction (service client, commercial, finance, RH, opérations). Pour apprendre à cadrer, outiller et superviser un agent soi-même, voyez la <a href=\"/formations/agents-ia\">formation agents IA</a>. Pour les notions qui sous-tendent un agent (LLM, contexte, RAG, hallucination), lisez <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>.</p>",
-      "html_en": "<h2>Sources, re-read on 6 October 2026</h2><ul><li><a href=\"https://www.anthropic.com/engineering/building-effective-agents\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, “Building effective agents”, 19 December 2024</a>: definitions of workflows and agents, the advice to start simple, stopping conditions, human checkpoints, sandbox testing; re-read on 6 December 2026 for the “agentic AI” section</li><li><a href=\"https://developers.openai.com/api/docs/guides/agents\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI, API documentation, “Agents” page</a>: description of agents; re-read on 6 December 2026</li><li><a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, API pricing</a>: Claude Haiku 5.5 and Claude Sonnet 5.5 prices (re-read on 12 October 2026), token count difference of recent models</li><li><a href=\"https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic help centre: Cowork and chat merger</a>: gradual rollout, Pro and Max first</li><li>Case pages <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> and <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>: status of the projects cited</li></ul><p>On the decision side, the article <a href=\"/blog/agent-ia-vs-automatisation-classique-2026\">AI agent or classic automation</a> details where the line falls task by task, and <a href=\"/blog/agent-ia-entreprise-exemples\">AI agents in business</a> gives five examples by function (customer service, sales, finance, HR, operations). The guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork is now Claude</a> describes Anthropic's agent, now built into Claude, and the <a href=\"/ressources/guides/claude-pme\">Claude guide for SMBs</a> sets the framework to roll it out to a team. The service is described on the <a href=\"/services/agents-ia\">AI agents for business</a> page. To learn to scope, equip and supervise an agent yourself, see the <a href=\"/formations/agents-ia\">AI agents training</a>. For the notions an agent rests on (LLM, context, RAG, hallucination), see the <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM and RAG guide for business owners</a>.</p>"
+      "html_fr": "<h2>Les agents toujours actifs, nouveauté de l'automne 2026</h2>\n<p>Certains agents prêts à l'emploi gardent un objectif et travaillent quand l'application est fermée. <a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT dots</a>, d'OpenAI, est ouvert en France depuis le 2 décembre 2026. <a href=\"/ressources/guides/claude-duet\">Claude Duet</a>, d'Anthropic, ne l'est pas encore (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">pays ouverts</a>). Hermes Agent et OpenClaw, eux, <a href=\"/services/agents-ia-open-source\">s'installent sur vos machines</a>. Tous répondent à la définition ; <a href=\"/blog/agents-ia-toujours-actifs-pme\">leur comparaison</a> porte sur ce que vous contrôlez.</p>\n<h2>Où lire la suite</h2>\n<p>Vous débutez avec l'IA dans votre entreprise ? Le <a href=\"/blog/ia-pme-guide-complet-2026\">guide IA pour PME</a> donne l'ordre des chantiers. Pour comprendre ce qu'il y a sous un agent, dont le RAG, la recherche dans vos documents avant de répondre, lisez <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM et RAG pour dirigeants</a>. Pour apprendre à cadrer, outiller et superviser un agent vous-même, voyez la <a href=\"/formations/agents-ia\">formation agents IA</a>.</p>",
+      "html_en": "<h2>Always-on agents, the autumn 2026 novelty</h2>\n<p>Some ready-made agents keep a goal and work while the app is closed. <a href=\"https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT dots</a>, from OpenAI, has been open in France since 2 December 2026. <a href=\"/ressources/guides/claude-duet\">Claude Duet</a>, from Anthropic, is not yet (<a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\" rel=\"noopener noreferrer\" target=\"_blank\">open countries</a>). Hermes Agent and OpenClaw <a href=\"/services/agents-ia-open-source\">are installed on your own machines</a>. All fit the definition; <a href=\"/blog/agents-ia-toujours-actifs-pme\">their comparison</a> is about what you control.</p>\n<h2>Where to read on</h2>\n<p>New to AI in your company? The <a href=\"/blog/ia-pme-guide-complet-2026\">AI guide for SMBs</a> gives the order of the projects. To understand what sits under an agent, including RAG, the search in your documents before answering, read <a href=\"/ressources/guides/llm-rag-dirigeant\">LLM and RAG for business owners</a>. To learn to scope, equip and supervise an agent yourself, see the <a href=\"/formations/agents-ia\">AI agents training</a>.</p>"
     },
     {
       "type": "related-cards-band",
@@ -624,8 +661,8 @@
           "kicker_en": "Article",
           "title_fr": "Agent IA ou automatisation classique",
           "title_en": "AI agent or classic automation",
-          "lead_fr": "Où s'arrête le workflow, où commence l'agent, et comment choisir tâche par tâche.",
-          "lead_en": "Where the workflow stops, where the agent starts, and how to choose task by task.",
+          "lead_fr": "Où s'arrête la règle, où commence l'agent, et comment choisir tâche par tâche.",
+          "lead_en": "Where the rule stops, where the agent starts, and how to choose task by task.",
           "href": "/blog/agent-ia-vs-automatisation-classique-2026"
         },
         {
@@ -662,33 +699,39 @@
         },
         {
           "q_fr": "Quelle différence entre un agent IA et un chatbot ?",
-          "a_fr": "Un chatbot répond à un message par un texte. Un agent IA agit : il consulte une commande, crée un ticket, prépare un brouillon, met à jour une fiche. Le chatbot n'a besoin que d'un modèle de langage. L'agent a besoin, en plus, d'outils branchés à vos logiciels, de règles écrites et d'une limite à ce qu'il peut faire seul.",
+          "a_fr": "Un chatbot répond à un message par un texte. Un agent IA agit : il consulte une commande, crée un ticket, prépare un brouillon, met à jour une fiche. Il lui faut donc, en plus du modèle de langage, des outils branchés à vos logiciels, des règles écrites et une limite à ce qu'il peut faire seul.",
           "q_en": "What is the difference between an AI agent and a chatbot?",
-          "a_en": "A chatbot answers a message with text. An AI agent acts: it looks up an order, creates a ticket, prepares a draft, updates a record. A chatbot only needs a language model. An agent also needs tools connected to your applications, written rules and a limit on what it may do alone."
+          "a_en": "A chatbot answers a message with text. An AI agent acts: it looks up an order, creates a ticket, prepares a draft, updates a record. So, on top of the language model, it needs tools connected to your applications, written rules and a limit on what it may do alone."
         },
         {
           "q_fr": "Quelle différence entre un agent IA et une automatisation ?",
-          "a_fr": "Dans une automatisation, une personne a écrit les étapes à l'avance et elles s'exécutent toujours dans le même ordre. Dans un agent, c'est le modèle qui décide des étapes selon ce qu'il lit. Anthropic fait cette distinction entre « workflows », au chemin prédéfini, et « agents », qui dirigent eux-mêmes leur déroulement. Une automatisation coûte moins cher à l'usage : essayez-la en premier.",
+          "a_fr": "Une automatisation déroule toujours les étapes qu'une personne a écrites. Un agent choisit les siennes d'après ce qu'il lit. L'automatisation coûte moins cher à l'usage : essayez-la en premier.",
           "q_en": "What is the difference between an AI agent and an automation?",
-          "a_en": "In an automation, a person wrote the steps in advance and they always run in the same order. In an agent, the model decides the steps according to what it reads. Anthropic draws this distinction between workflows, with a predefined path, and agents, which direct their own process. An automation costs less to run: it is the one to try first."
+          "a_en": "An automation always runs the steps a person wrote. An agent chooses its own from what it reads. The automation costs less to run: try it first."
         },
         {
           "q_fr": "ChatGPT ou Claude sont-ils des agents IA ?",
-          "a_fr": "Dans leur usage de base, ChatGPT et Claude sont des assistants : ils répondent dans une conversation. Ils deviennent des agents quand on leur donne des outils et qu'on les laisse enchaîner des actions. C'est le cas de Cowork, l'agent de Claude, qui fusionne avec Claude depuis le 16 septembre 2026 ; le guide Claude Cowork de Waimia en suit l'état.",
+          "a_fr": "Pour une question rapide, non : ils répondent, comme des assistants. Quand vous leur confiez une tâche entière, oui. Claude, par exemple, cherche sur le web, lit vos fichiers et rend un document fini en choisissant ses étapes. Depuis le 16 septembre 2026, Anthropic y intègre Cowork, son agent.",
           "q_en": "Are ChatGPT or Claude AI agents?",
-          "a_en": "In their basic use, ChatGPT and Claude are assistants: they answer in a conversation. They become agents when given tools and allowed to chain actions. That is the case of Cowork, Claude's agent, which has been merging into Claude since 16 September 2026; Waimia's Claude Cowork guide tracks its current state."
+          "a_en": "For a quick question, no: they answer, like assistants. When you hand them a whole task, yes. Claude, for example, searches the web, reads your files and returns a finished document, choosing its own steps. Since 16 September 2026, Anthropic has been merging Cowork, its agent, into it."
         },
         {
           "q_fr": "Un agent IA peut-il agir sans validation humaine ?",
-          "a_fr": "Techniquement oui, et c'est rarement une bonne idée au départ. Anthropic recommande de tester un agent dans un environnement isolé, de lui fixer des conditions d'arrêt et de prévoir des points où il s'arrête pour demander l'avis d'une personne. Chez Waimia, tout ce qui envoie un message, engage de l'argent ou supprime une donnée passe par une validation humaine.",
+          "a_fr": "Techniquement oui, et c'est rarement une bonne idée au départ. Anthropic recommande de tester un agent dans un environnement isolé, coupé de vos vrais dossiers, de lui fixer des conditions d'arrêt et de prévoir des moments où il demande l'avis d'une personne. Chez Waimia, tout ce qui envoie un message, engage de l'argent ou supprime une donnée passe par une validation humaine.",
           "q_en": "Can an AI agent act without human approval?",
-          "a_en": "Technically yes, and it is rarely a good idea at the start. Anthropic recommends testing an agent in a sandboxed environment, giving it stopping conditions and planning checkpoints where it pauses for human feedback. At Waimia, anything that sends a message, commits money or deletes data goes through human approval."
+          "a_en": "Technically yes, and it is rarely a good idea at the start. Anthropic recommends testing an agent in a sandboxed environment, cut off from your real files, giving it stopping conditions and planning moments when it asks a person's opinion. At Waimia, anything that sends a message, commits money or deletes data goes through human approval."
         },
         {
           "q_fr": "Combien coûte un agent IA pour une PME ?",
-          "a_fr": "Trois postes. La construction, d'abord : chez Waimia, dès {{prix.pilote}} € HT, sur devis, après un audit gratuit de 45 minutes. L'usage du modèle, ensuite, compté au volume de texte lu et écrit : dans l'exemple chiffré plus haut, 500 demandes par mois traitées en six étapes par Claude Sonnet 5.5 coûtent 30 dollars par mois. La relecture, enfin, la plus lourde au début : à deux minutes par demande, ces 500 demandes prennent près de 17 heures par mois à la personne qui valide. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite.",
+          "a_fr": "Quatre postes. La construction : chez Waimia, dès {{prix.pilote}} € HT, sur devis. L'entretien : dès {{prix.maintenance.p1}} € HT par mois. Le modèle d'IA, payé à l'usage : environ 30 dollars par mois pour 500 demandes, dans l'exemple chiffré plus haut. La relecture, la plus lourde au début : à deux minutes par demande, près de 17 heures par mois. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite.",
           "q_en": "How much does an AI agent cost for an SMB?",
-          "a_en": "Two lines. The build first: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote, after a free 45-minute audit. Then model usage, counted on the volume of text read and written: in the example above, 500 requests a month handled in six steps by Claude Sonnet 5.5 cost 30 dollars a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
+          "a_en": "Four items. The build: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote. Upkeep: from €{{prix.maintenance.p1}} excl. VAT a month. The AI model, paid by usage: about 30 dollars a month for 500 requests, in the worked example above. The review, the heaviest at the start: at two minutes per request, nearly 17 hours a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
+        },
+        {
+          "q_fr": "Combien de temps pour mettre un agent IA en service ?",
+          "q_en": "How long does it take to put an AI agent into service?",
+          "a_fr": "Cela dépend de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier. Comptez une semaine de relevé avant de commencer, puis un mois de brouillons relus avant de décider. Entre les deux, la construction : chez Waimia, son délai est écrit dans votre devis.",
+          "a_en": "It depends on two things: what is already written down in your company, and the number of tools to connect. Allow one week of measuring before you start, then a month of reviewed drafts before you decide. In between, the build: at Waimia, its lead time is written in your quote."
         }
       ]
     },
@@ -698,10 +741,10 @@
       "rounded": true,
       "kicker_fr": "§ Agent ou automatisation",
       "kicker_en": "§ Agent or automation",
-      "h2_fr": "Savoir si votre tâche demande un agent, ou seulement un workflow.",
-      "h2_en": "Find out whether your task needs an agent, or just a workflow.",
-      "subtitle_fr": "L'appel gratuit de 15 minutes répond à une question sur ce que vous venez de lire. L'audit de 45 minutes, gratuit aussi, part de vos tâches : nous séparons celles qu'une automatisation règle de celles qui justifient un agent, avec les garde-fous à poser. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
-      "subtitle_en": "The free 15-minute call answers a question about what you have just read. The 45-minute audit, also free, starts from your tasks: we separate those an automation settles from those that justify an agent, with the safeguards to put in place. Within three business days, you receive a written task map with one or two ranked projects.",
+      "h2_fr": "Savoir si votre tâche demande un agent, ou seulement une automatisation",
+      "h2_en": "Find out whether your task needs an agent, or just an automation",
+      "subtitle_fr": "Une question sur ce que vous venez de lire ? Prenez l'appel gratuit de 15 minutes. Une tâche à confier, sans savoir à quoi ? Prenez l'audit de 45 minutes, gratuit aussi : nous séparons ce qu'une automatisation règle de ce qui justifie un agent. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés (<a href=\"/audit-ia-pme\">comment se passe l'audit</a>).",
+      "subtitle_en": "A question about what you have just read? Take the free 15-minute call. A task to hand over, without knowing to what? Take the 45-minute audit, also free: we separate what an automation settles from what justifies an agent. Within three business days, you receive a written task map with one or two ranked projects (<a href=\"/audit-ia-pme\">how the audit works</a>).",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",
@@ -710,9 +753,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Comment se passe l'audit",
-          "label_en": "How the audit works",
-          "href": "/audit-ia-pme",
+          "label_fr": "15 min avec Simon",
+          "label_en": "15 min with Simon",
+          "href": "https://cal.com/simon-beros-eg1hc4/15min",
           "variant": "ghost"
         }
       ]

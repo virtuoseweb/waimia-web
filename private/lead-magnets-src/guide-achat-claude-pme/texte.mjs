@@ -73,8 +73,8 @@ export default {
       },
       {
         si: "Si vous travaillez seul",
-        alors: "Prenez une clé d'API. Team commence à deux.",
-        lien: ["Utiliser Claude par l'API", '/ressources/guides/claude-api'],
+        alors: "Un compte à l'usage. Team commence à deux.",
+        lien: ['Le faire en cinq étapes', '/blog/claude-max-pme#seul'],
       },
       {
         si: "Si vous êtes entre 2 et 150",
