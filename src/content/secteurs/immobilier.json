@@ -111,27 +111,27 @@
       "a": "The audit is free. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT an hour for changes after delivery. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT first delivers a prototype tested on a task chosen together."
     }
   ],
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "sections": [
     {
       "type": "hero-sector",
       "background": "paper",
       "hero_variant": "editorial",
       "dept_fr": "Métier",
-      "dept_en": "Métier",
+      "dept_en": "Sector",
       "h1_fr": "IA immobilier : ce qu'une agence ou un gestionnaire peut automatiser",
       "h1_en": "IA immobilier : ce qu'une agence ou un gestionnaire peut automatiser",
-      "lead_fr": "Un vendeur attend des nouvelles, un acquéreur attend un rappel, et l'annonce du week-end n'est pas relue. Nous construisons l'outil qui contrôle l'annonce, trie les demandes des portails ou relance après la visite. Le prix, le mandat et la négociation restent au négociateur.",
-      "lead_en": "Un vendeur attend des nouvelles, un acquéreur attend un rappel, et l'annonce du week-end n'est pas relue. Nous construisons l'outil qui contrôle l'annonce, trie les demandes des portails ou relance après la visite. Le prix, le mandat et la négociation restent au négociateur.",
+      "lead_fr": "Nous construisons l'outil qui contrôle vos annonces, trie les demandes des portails ou relance l'acquéreur après la visite. Vous commencez par une seule tâche. Le prix, le mandat et la négociation restent au négociateur.",
+      "lead_en": "We build the tool that checks your listings, sorts the requests from the portals or follows up with the buyer after the viewing. You start with a single task. The price, the mandate and the negotiation stay with the agent.",
       "cta": {
         "label_fr": "Réserver l'audit gratuit",
-        "label_en": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
         "href": "/contact?offer=audit-ia-pme&intent=audit",
         "variant": "primary"
       },
       "cta_secondary": {
         "label_fr": "Comment se passe l'audit",
-        "label_en": "Comment se passe l'audit",
+        "label_en": "How the audit works",
         "href": "/audit-ia-pme",
         "variant": "ghost"
       }
@@ -140,35 +140,35 @@
       "type": "pain-severity-list",
       "background": "ink",
       "h2_fr": "L'annonce, la demande, la relance : trois moments où l'agence court",
-      "h2_en": "L'annonce, la demande, la relance : trois moments où l'agence court",
+      "h2_en": "The listing, the request, the follow-up: three moments when the agency is rushing",
       "items": [
         {
           "severity": "critical",
           "title_fr": "IA immobilier : elle prépare l'annonce, vous gardez le prix et le mandat",
-          "title_en": "IA immobilier : elle prépare l'annonce, vous gardez le prix et le mandat",
-          "desc_fr": "Dans une agence immobilière, l'intelligence artificielle écrit un premier jet d'annonce, trie les demandes des portails et prépare les relances. Pour l'annonce, gardez le module de votre CRM, le logiciel qui suit vos contacts. Nos {{prix.pilote}} € HT de départ, sur devis, paient une tâche qu'il ne règle pas chez vous : contrôler les mentions, trier les demandes ou relancer après la visite.",
-          "desc_en": "Dans une agence immobilière, l'intelligence artificielle écrit un premier jet d'annonce, trie les demandes des portails et prépare les relances. Pour l'annonce, gardez le module de votre CRM, le logiciel qui suit vos contacts. Nos {{prix.pilote}} € HT de départ, sur devis, paient une tâche qu'il ne règle pas chez vous : contrôler les mentions, trier les demandes ou relancer après la visite."
+          "title_en": "AI for real estate: it prepares the listing, you keep the price and the mandate",
+          "desc_fr": "Dans une agence immobilière, l'intelligence artificielle écrit un premier jet d'annonce, trie les demandes des portails et prépare les relances. Pour l'annonce, gardez le module de votre CRM, le logiciel qui suit vos contacts. Waimia construit ce que ce module ne fait pas, une tâche à la fois, dès {{prix.pilote}} € HT, sur devis : contrôler les mentions, trier les demandes ou relancer après la visite.",
+          "desc_en": "In an estate agency, artificial intelligence writes a first draft of the listing, sorts the requests from the portals and prepares the follow-ups. For the listing, keep the module in your CRM, the software that tracks your contacts. Waimia builds what that module does not do, one task at a time, from €{{prix.pilote.en}} excl. VAT, on quote: checking the mandatory details, sorting the requests or following up after the viewing."
         },
         {
           "severity": "low",
           "title_fr": "Vendredi, 18 h : l'annonce",
-          "title_en": "Vendredi, 18 h : l'annonce",
+          "title_en": "Friday, 6 p.m.: the listing",
           "desc_fr": "Surface, photos, DPE, honoraires : seuls les honoraires manquent, et personne ne l'a vu avant la mise en ligne.",
-          "desc_en": "Surface, photos, DPE, honoraires : les trois premiers y sont. Le dernier manque, et personne ne l'a vu avant la mise en ligne."
+          "desc_en": "Floor area, photos, energy rating, fees: only the fees are missing, and nobody saw it before the listing went online."
         },
         {
           "severity": "low",
           "title_fr": "Dimanche, 21 h : la demande",
-          "title_en": "Dimanche, 21 h : la demande",
+          "title_en": "Sunday, 9 p.m.: the request",
           "desc_fr": "Un couple écrit depuis un portail, puis depuis votre site. Lundi matin, deux négociateurs rappellent les mêmes personnes.",
-          "desc_en": "Un couple écrit depuis un portail, puis depuis votre site. Lundi matin, deux négociateurs rappellent les mêmes personnes."
+          "desc_en": "A couple writes from a portal, then from your website. On Monday morning, two agents call the same people back."
         },
         {
           "severity": "low",
           "title_fr": "Jeudi, trois jours après la visite",
-          "title_en": "Jeudi, trois jours après la visite",
+          "title_en": "Thursday, three days after the viewing",
           "desc_fr": "L'acquéreur réfléchit, et personne ne l'a rappelé. Le vendeur, lui, téléphone pour avoir des nouvelles.",
-          "desc_en": "L'acquéreur réfléchit, et personne ne l'a rappelé. Le vendeur, lui, téléphone pour avoir des nouvelles."
+          "desc_en": "The buyer is thinking it over, and nobody has called them back. The seller, meanwhile, is on the phone asking for news."
         }
       ]
     },
@@ -176,8 +176,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"outils-ia\">Quels outils IA pour une agence immobilière ? Prenez d'abord ceux du marché</h2>\n<p>Écrire une annonce, estimer, meubler une photo : un outil le fait déjà, et il vous coûtera moins cher que nous. Nous construisons ce qu'aucun ne règle chez vous. Prix publics du 30 décembre 2026.</p>\n<table><thead><tr><th>Le besoin</th><th>Ce qui existe déjà</th><th>Ce que nous ajoutons</th></tr></thead><tbody>\n<tr><td>Écrire l'annonce</td><td>Le module de votre CRM : Hektor, dès 79 € HT par mois, ou Apimo, dès 89 € par mois</td><td>Rien, gardez le vôtre</td></tr>\n<tr><td>Estimer un bien</td><td><a href=\"https://www.yanport.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Yanport</a>, 39 € HT par personne et par mois, ou <a href=\"https://www.pricehubble.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">PriceHubble</a>, sans prix affiché</td><td>Rien : l'avis de valeur reste le vôtre</td></tr>\n<tr><td>Meubler une pièce vide sur la photo</td><td>L'aménagement virtuel d'Apimo, ou <a href=\"https://pedra.ai/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pedra</a>, 29 € par mois</td><td>Rien, mais signalez l'image</td></tr>\n<tr><td>Relancer après la visite</td><td>L'assistant de Modelo, prix sur mesure, ou les rappels de votre CRM</td><td>Rien, s'ils suffisent</td></tr>\n<tr><td>Contrôler les mentions avant la mise en ligne</td><td>Une liste à cocher</td><td>L'outil qui bloque une annonce incomplète, dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Trier les demandes des portails</td><td>Votre CRM, pour ce qui arrive déjà dedans</td><td>Le reste, reçu par e-mail ou par le formulaire du site, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Vous seriez notre première agence immobilière : nous n'avons encore relié aucun de ces logiciels, ni mis d'agent vocal en service chez un client. Vous essayez donc avant de payer le reste.</p>\n<p>Le cadrage, facultatif, 10 heures à {{prix.sprint}} € HT, fait tourner une tâche sur une semaine de demandes déjà traitées. Vous comparez avec ce que l'agence en avait fait. La somme se déduit du projet signé sous 30 jours.</p>",
-      "html_en": "<h2 id=\"outils-ia\">Quels outils IA pour une agence immobilière ? Prenez d'abord ceux du marché</h2>\n<p>Écrire une annonce, estimer, meubler une photo : un outil le fait déjà, et il vous coûtera moins cher que nous. Nous construisons ce qu'aucun ne règle chez vous. Prix publics du 30 décembre 2026.</p>\n<table><thead><tr><th>Le besoin</th><th>Ce qui existe déjà</th><th>Ce que nous ajoutons</th></tr></thead><tbody>\n<tr><td>Écrire l'annonce</td><td>Le module de votre CRM : Hektor, dès 79 € HT par mois, ou Apimo, dès 89 € par mois</td><td>Rien, gardez le vôtre</td></tr>\n<tr><td>Estimer un bien</td><td><a href=\"https://www.yanport.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Yanport</a>, 39 € HT par personne et par mois, ou <a href=\"https://www.pricehubble.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">PriceHubble</a>, sans prix affiché</td><td>Rien : l'avis de valeur reste le vôtre</td></tr>\n<tr><td>Meubler une pièce vide sur la photo</td><td>L'aménagement virtuel d'Apimo, ou <a href=\"https://pedra.ai/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pedra</a>, 29 € par mois</td><td>Rien, mais signalez l'image</td></tr>\n<tr><td>Relancer après la visite</td><td>L'assistant de Modelo, prix sur mesure, ou les rappels de votre CRM</td><td>Rien, s'ils suffisent</td></tr>\n<tr><td>Contrôler les mentions avant la mise en ligne</td><td>Une liste à cocher</td><td>L'outil qui bloque une annonce incomplète, dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Trier les demandes des portails</td><td>Votre CRM, pour ce qui arrive déjà dedans</td><td>Le reste, reçu par e-mail ou par le formulaire du site, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Vous seriez notre première agence immobilière : nous n'avons encore relié aucun de ces logiciels, ni mis d'agent vocal en service chez un client. Vous essayez donc avant de payer le reste.</p>\n<p>Le cadrage, facultatif, 10 heures à {{prix.sprint}} € HT, fait tourner une tâche sur une semaine de demandes déjà traitées. Vous comparez avec ce que l'agence en avait fait. La somme se déduit du projet signé sous 30 jours.</p>"
+      "html_fr": "<h2 id=\"outils-ia\">Quels outils IA pour une agence immobilière ? Prenez d'abord ceux du marché</h2>\n<p>Écrire une annonce, estimer, meubler une photo : un outil le fait déjà, et il vous coûtera moins cher que nous. Nous construisons ce qu'aucun ne règle chez vous. Prix publics du 30 décembre 2026.</p>\n<table><thead><tr><th>Le besoin</th><th>Ce qui existe déjà</th><th>Ce que nous ajoutons</th></tr></thead><tbody>\n<tr><td>Écrire l'annonce</td><td>Le module de votre CRM : Hektor, dès 79 € HT par mois, ou Apimo, dès 89 € par mois</td><td>Rien, gardez le vôtre</td></tr>\n<tr><td>Estimer un bien</td><td><a href=\"https://www.yanport.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Yanport</a>, 39 € HT par personne et par mois, ou <a href=\"https://www.pricehubble.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">PriceHubble</a>, sans prix affiché</td><td>Rien : l'avis de valeur reste le vôtre</td></tr>\n<tr><td>Meubler une pièce vide sur la photo</td><td>L'aménagement virtuel d'Apimo, ou <a href=\"https://pedra.ai/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pedra</a>, 29 € par mois</td><td>Rien, mais signalez l'image</td></tr>\n<tr><td>Relancer après la visite</td><td>L'assistant de Modelo, prix sur mesure, ou les rappels de votre CRM</td><td>Rien, s'ils suffisent</td></tr>\n<tr><td>Contrôler les mentions avant la mise en ligne</td><td>Une liste à cocher</td><td>L'outil qui bloque une annonce incomplète, dès {{prix.pilote}} € HT, sur devis</td></tr>\n<tr><td>Trier les demandes des portails</td><td>Votre CRM, pour ce qui arrive déjà dedans</td><td>Le reste, reçu par e-mail ou par le formulaire du site, dès {{prix.pilote}} € HT, sur devis</td></tr>\n</tbody></table>\n<p>Vous seriez notre première agence immobilière : nous n'avons encore relié aucun de ces logiciels, ni mis d'agent vocal en service chez un client. Voici donc ce que vous pouvez vérifier sans nous : la liste de mentions, plus bas, et notre <a href=\"/ressources/templates-n8n\">modèle gratuit de tri des e-mails</a>, qui classe un message et prépare un brouillon, comme l'outil le ferait de vos demandes.</p>\n<p>Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.</p>\n<p>Avant le projet, le cadrage facultatif, 10 heures à {{prix.sprint}} € HT, fait tourner une tâche sur une semaine de demandes déjà traitées. Vous comparez avec ce que l'agence en avait fait. La somme se déduit du projet signé sous 30 jours.</p>",
+      "html_en": "<h2 id=\"outils-ia\">Which AI tools for an estate agency? Take the ones on the market first</h2>\n<p>Writing a listing, estimating, furnishing a photo: a tool already does it, and it will cost you less than we do. We build what none of them solves for you. Public prices as of 30 December 2026.</p>\n<table><thead><tr><th>The need</th><th>What already exists</th><th>What we add</th></tr></thead><tbody>\n<tr><td>Writing the listing</td><td>The module in your CRM: Hektor, from €79 excl. VAT a month, or Apimo, from €89 a month</td><td>Nothing, keep yours</td></tr>\n<tr><td>Estimating a property</td><td><a href=\"https://www.yanport.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Yanport</a>, €39 excl. VAT per person and per month, or <a href=\"https://www.pricehubble.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">PriceHubble</a>, with no published price</td><td>Nothing: the valuation remains yours</td></tr>\n<tr><td>Furnishing an empty room in the photo</td><td>Apimo's virtual staging, or <a href=\"https://pedra.ai/fr\" rel=\"noopener noreferrer\" target=\"_blank\">Pedra</a>, €29 a month</td><td>Nothing, but label the image</td></tr>\n<tr><td>Following up after the viewing</td><td>Modelo's assistant, priced on request, or the reminders in your CRM</td><td>Nothing, if they are enough</td></tr>\n<tr><td>Checking the mandatory details before publication</td><td>A checklist</td><td>The tool that blocks an incomplete listing, from €{{prix.pilote.en}} excl. VAT, on quote</td></tr>\n<tr><td>Sorting the requests from the portals</td><td>Your CRM, for what already arrives in it</td><td>The rest, received by email or through the website form, from €{{prix.pilote.en}} excl. VAT, on quote</td></tr>\n</tbody></table>\n<p>You would be our first estate agency: we have not yet connected any of this software, or put a voice agent into service for a client. So here is what you can check without us: the list of mandatory details, further down, and our <a href=\"/ressources/templates-n8n\">free email sorting template</a>, which sorts a message and prepares a draft, as the tool would with your requests.</p>\n<p>Would you like to hear from a client? Ask Simon: he checks with them, then puts you in touch.</p>\n<p>Before the project, the optional scoping sprint, 10 hours at €{{prix.sprint.en}} excl. VAT, runs one task on a week of requests already handled. You compare with what the agency had done with them. The amount is deducted from the project signed within 30 days.</p>"
     },
     {
       "type": "editorial-prose",
@@ -285,8 +285,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"demandes\">Les demandes des portails : une fiche par personne, un créneau par visite</h2>\n<p>SeLoger, Leboncoin, votre site, le téléphone. L'outil lit chaque demande, reconnaît la personne qui a écrit deux fois et n'ouvre qu'une fiche, chez le bon négociateur. Il prépare la réponse, avec deux créneaux de visite. Vous relisez, vous envoyez.</p>\n<p>Un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a> peut noter les demandes de visite le soir et le week-end : le bien, le nom, le numéro, les disponibilités. Une question sur le prix ? Il prend le message, un négociateur rappelle. Vous l'essayez avant vos clients.</p>\n<p>Aucun des deux ne réclame de fiche de paie. Avant la visite, seuls l'identité, les coordonnées et les critères de recherche sont utiles (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025).</p>\n<p>Ce rangement tourne déjà chez <a href=\"/cas-clients/amploi\">Amploi</a>, une plateforme RH : chaque demande du site s'inscrit seule dans le fichier clients.</p>",
-      "html_en": "<h2 id=\"demandes\">Les demandes des portails : une fiche par personne, un créneau par visite</h2>\n<p>SeLoger, Leboncoin, votre site, le téléphone. L'outil lit chaque demande, reconnaît la personne qui a écrit deux fois et n'ouvre qu'une fiche, chez le bon négociateur. Il prépare la réponse, avec deux créneaux de visite. Vous relisez, vous envoyez.</p>\n<p>Un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a> peut noter les demandes de visite le soir et le week-end : le bien, le nom, le numéro, les disponibilités. Une question sur le prix ? Il prend le message, un négociateur rappelle. Vous l'essayez avant vos clients.</p>\n<p>Aucun des deux ne réclame de fiche de paie. Avant la visite, seuls l'identité, les coordonnées et les critères de recherche sont utiles (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025).</p>\n<p>Ce rangement tourne déjà chez <a href=\"/cas-clients/amploi\">Amploi</a>, une plateforme RH : chaque demande du site s'inscrit seule dans le fichier clients.</p>"
+      "html_fr": "<h2 id=\"demandes\">Les demandes des portails : une fiche par personne, un créneau par visite</h2>\n<p>SeLoger, Leboncoin, votre site, le téléphone. L'outil lit chaque demande écrite, reconnaît la personne qui a écrit deux fois et n'ouvre qu'une fiche, chez le bon négociateur.</p>\n<h3 id=\"dimanche-soir\">Dimanche, 21 h : l'acquéreur reçoit tout de suite un accusé de réception</h3>\n<p>« Votre demande est bien arrivée. Un négociateur vous répond dès la réouverture de l'agence. » Vous écrivez ce texte une fois, sans IA : au départ, c'est le seul e-mail qui part sans relecture. Cela suppose une demande qui porte une adresse e-mail et qui passe par l'outil, pas par votre CRM.</p>\n<p>La vraie réponse vous attend lundi. Exemple : « Bonjour, vous souhaitez visiter le trois-pièces avec balcon. Préférez-vous mardi à 18 h ou samedi à 10 h ? » Vous corrigez, vous envoyez.</p>\n<p>Un <a href=\"/services/agent-vocal-ia\">agent vocal IA</a> peut noter les demandes de visite le soir et le week-end : le bien, le nom, le numéro, les disponibilités. Une question sur le prix ? Il prend le message, un négociateur rappelle. Vous l'essayez avant vos clients.</p>\n<p>Aucun des deux ne réclame de fiche de paie. Avant la visite, seuls l'identité, les coordonnées et les critères de recherche sont utiles (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour recontacter un acquéreur qui n'a pas donné suite, vous gardez ses coordonnées trois ans au plus après sa demande ou son dernier contact (<a href=\"https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, janvier 2022). Ensuite, vous lui demandez s'il veut rester ; sans oui de sa part, la fiche sort.</p>\n<p>Ce rangement tourne déjà chez <a href=\"/cas-clients/amploi\">Amploi</a>, une plateforme RH : chaque demande du site s'inscrit seule dans le fichier clients.</p>",
+      "html_en": "<h2 id=\"demandes\">Requests from the portals: one record per person, one slot per viewing</h2>\n<p>SeLoger, Leboncoin, your website, the phone. The tool reads each written request, recognises the person who wrote twice and opens only one record, with the right agent.</p>\n<h3 id=\"dimanche-soir\">Sunday, 9 p.m.: the buyer immediately receives an acknowledgement</h3>\n<p>“Your request has arrived. An agent will reply as soon as the agency reopens.” You write this text once, without AI: to begin with, it is the only email that leaves without being read by someone. This requires a request that carries an email address and goes through the tool, not through your CRM.</p>\n<p>The real reply is waiting for you on Monday. Example: “Hello, you would like to view the two-bedroom flat with a balcony. Would you prefer Tuesday at 6 p.m. or Saturday at 10 a.m.?” You correct it, you send it.</p>\n<p>An <a href=\"/services/agent-vocal-ia\">AI voice agent</a> can take down viewing requests in the evening and at weekends: the property, the name, the number, the availability. A question about the price? It takes the message, an agent calls back. You try it before your customers do.</p>\n<p>Neither of them asks for a payslip. Before the viewing, only identity, contact details and search criteria are useful (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, October 2025). To contact again a buyer who did not follow up, you keep their contact details for three years at most after their request or their last contact (<a href=\"https://www.cnil.fr/fr/questions-reponses-sur-les-referentiels-relatifs-la-gestion-des-activites-commerciales-et-des\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, January 2022). After that, you ask them whether they want to stay; without a yes from them, the record goes.</p>\n<p>This filing already runs at <a href=\"/cas-clients/amploi\">Amploi</a>, an HR platform: each request from the website is recorded on its own in the customer file.</p>"
     },
     {
       "type": "editorial-prose",
@@ -299,11 +299,11 @@
       "type": "editorial-table-block",
       "background": "paper",
       "kicker_fr": "Tableau",
-      "kicker_en": "Tableau",
+      "kicker_en": "Table",
       "heading_fr": "Que peut faire l'IA dans une agence immobilière : sept tâches, dont une sans IA",
-      "heading_en": "Que peut faire l'IA dans une agence immobilière : sept tâches, dont une sans IA",
+      "heading_en": "What can AI do in an estate agency: seven tasks, one of them without AI",
       "caption_fr": "Il manque exprès une ligne : noter un candidat locataire. La colonne « Risque » est notre avis.",
-      "caption_en": "Il manque exprès une huitième ligne : noter un candidat locataire. Le risque est notre appréciation.",
+      "caption_en": "One line is missing on purpose: scoring a rental applicant. The “Risk” column is our opinion.",
       "columns_fr": [
         "La tâche",
         "Avec ou sans IA",
@@ -311,10 +311,10 @@
         "Risque"
       ],
       "columns_en": [
-        "La tâche",
-        "Avec ou sans IA",
-        "Ce qui reste à l'agence",
-        "Risque"
+        "The task",
+        "With or without AI",
+        "What stays with the agency",
+        "Risk"
       ],
       "rows_fr": [
         [
@@ -332,14 +332,14 @@
         [
           "Trier les demandes des portails",
           "Avec, pour comprendre la question",
-          "Rappeler, faire visiter",
-          "Moyen : des coordonnées circulent"
+          "Relire la réponse, faire visiter",
+          "Moyen : des coordonnées sont gardées, trois ans au plus"
         ],
         [
           "Répondre aux questions déjà tranchées",
           "Avec, depuis vos propres réponses",
           "Le prix, le droit, la négociation",
-          "Moyen : une réponse fausse part à votre nom"
+          "Moyen : une réponse fausse, relue trop vite, part à votre nom"
         ],
         [
           "Relancer un acquéreur, informer un vendeur",
@@ -362,46 +362,46 @@
       ],
       "rows_en": [
         [
-          "Contrôler les mentions d'une annonce",
-          "Sans : une liste et des règles",
-          "Compléter, publier",
-          "Faible"
+          "Checking the mandatory details of a listing",
+          "Without: a list and rules",
+          "Complete, publish",
+          "Low"
         ],
         [
-          "Écrire le premier jet",
-          "Avec, depuis la fiche et vos notes",
-          "Corriger, ajouter le prix",
-          "Moyen : un détail inventé passe inaperçu"
+          "Writing the first draft",
+          "With, from the record and your notes",
+          "Correct, add the price",
+          "Medium: an invented detail goes unnoticed"
         ],
         [
-          "Trier les demandes des portails",
-          "Avec, pour comprendre la question",
-          "Rappeler, faire visiter",
-          "Moyen : des coordonnées circulent"
+          "Sorting the requests from the portals",
+          "With, to understand the question",
+          "Read the reply, do the viewing",
+          "Medium: contact details are kept, for three years at most"
         ],
         [
-          "Répondre aux questions déjà tranchées",
-          "Avec, depuis vos propres réponses",
-          "Le prix, le droit, la négociation",
-          "Moyen : une réponse fausse part à votre nom"
+          "Answering questions already settled",
+          "With, from your own answers",
+          "The price, the law, the negotiation",
+          "Medium: a wrong answer, read too fast, goes out in your name"
         ],
         [
-          "Relancer un acquéreur, informer un vendeur",
-          "Règle pour la date, IA pour le texte",
-          "Relire, téléphoner",
-          "Faible"
+          "Following up with a buyer, informing a seller",
+          "A rule for the date, AI for the text",
+          "Read, phone",
+          "Low"
         ],
         [
-          "Compléter un dossier de vente",
-          "Règle pour la liste, IA pour lire la pièce",
-          "Vérifier avant le compromis",
-          "Moyen : un diagnostic périmé paraît bon"
+          "Completing a sales file",
+          "A rule for the list, AI to read the document",
+          "Check before the preliminary contract",
+          "Medium: an expired survey looks valid"
         ],
         [
-          "Ranger les pièces d'un locataire",
-          "IA pour reconnaître la pièce, liste légale pour la refuser",
-          "Choisir le locataire",
-          "Élevé : des pièces financières"
+          "Filing a tenant's documents",
+          "With, to recognise the document; the legal list says which ones you are not allowed to ask for",
+          "Choose the tenant",
+          "High: financial documents"
         ]
       ],
       "variant": "editorial"
@@ -424,15 +424,15 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"crm\">CRM immobilier : gardez Hektor, Apimo ou Modelo, nous relions le reste</h2>\n<p>Votre logiciel écrit peut-être déjà vos annonces : ne payez pas deux fois.</p>\n<ul>\n<li><strong>Hektor</strong> rédige l'annonce depuis la fiche du bien, sans supplément (<a href=\"https://www.la-boite-immo.com/visibilite/contenu-automatise\" rel=\"noopener noreferrer\" target=\"_blank\">La Boîte Immo</a>, juillet 2026).</li>\n<li><strong>Apimo</strong> propose un rédacteur d'annonces, la traduction et l'aménagement virtuel (<a href=\"https://apimo.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apimo</a>, décembre 2026).</li>\n<li><strong>Modelo</strong> prépare mandats, relances et comptes rendus avec son assistant MIA, qui attend votre accord avant d'envoyer, sauf si vous l'autorisez (<a href=\"https://www.modelo.fr/mia/\" rel=\"noopener noreferrer\" target=\"_blank\">Modelo</a>, novembre 2026).</li>\n</ul>\n<p>Reste ce qui entre par une autre porte : le portail qui envoie un simple e-mail, l'appel du dimanche, le formulaire du site. Nous le lisons, puis nous l'écrivons dans votre CRM, par son accès ouvert ou par un import. L'audit vérifie ce que le vôtre permet, avant tout devis.</p>\n<p>Un CRM immobilier du marché convient presque toujours. Le <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> reste l'exception, quand la vente, la gestion et le syndic vivent dans trois outils qui s'ignorent.</p>",
-      "html_en": "<h2 id=\"crm\">CRM immobilier : gardez Hektor, Apimo ou Modelo, nous relions le reste</h2>\n<p>Votre logiciel écrit peut-être déjà vos annonces : ne payez pas deux fois.</p>\n<ul>\n<li><strong>Hektor</strong> rédige l'annonce depuis la fiche du bien, sans supplément (<a href=\"https://www.la-boite-immo.com/visibilite/contenu-automatise\" rel=\"noopener noreferrer\" target=\"_blank\">La Boîte Immo</a>, juillet 2026).</li>\n<li><strong>Apimo</strong> propose un rédacteur d'annonces, la traduction et l'aménagement virtuel (<a href=\"https://apimo.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apimo</a>, décembre 2026).</li>\n<li><strong>Modelo</strong> prépare mandats, relances et comptes rendus avec son assistant MIA, qui attend votre accord avant d'envoyer, sauf si vous l'autorisez (<a href=\"https://www.modelo.fr/mia/\" rel=\"noopener noreferrer\" target=\"_blank\">Modelo</a>, novembre 2026).</li>\n</ul>\n<p>Reste ce qui entre par une autre porte : le portail qui envoie un simple e-mail, l'appel du dimanche, le formulaire du site. Nous le lisons, puis nous l'écrivons dans votre CRM, par son accès ouvert ou par un import. L'audit vérifie ce que le vôtre permet, avant tout devis.</p>\n<p>Un CRM immobilier du marché convient presque toujours. Le <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> reste l'exception, quand la vente, la gestion et le syndic vivent dans trois outils qui s'ignorent.</p>"
+      "html_fr": "<h2 id=\"crm\">CRM immobilier : gardez Hektor, Apimo ou Modelo, nous relions le reste</h2>\n<p>Votre logiciel écrit peut-être déjà vos annonces : ne payez pas deux fois.</p>\n<ul>\n<li><strong>Hektor</strong> rédige l'annonce depuis la fiche du bien, sans supplément (<a href=\"https://www.la-boite-immo.com/visibilite/contenu-automatise\" rel=\"noopener noreferrer\" target=\"_blank\">La Boîte Immo</a>, juillet 2026).</li>\n<li><strong>Apimo</strong> propose un rédacteur d'annonces, la traduction et l'aménagement virtuel (<a href=\"https://apimo.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apimo</a>, décembre 2026).</li>\n<li><strong>Modelo</strong> prépare mandats, relances et comptes rendus avec son assistant MIA, qui attend votre accord avant d'envoyer, sauf si vous l'autorisez (<a href=\"https://www.modelo.fr/mia/\" rel=\"noopener noreferrer\" target=\"_blank\">Modelo</a>, novembre 2026).</li>\n</ul>\n<p>Reste ce qui entre par une autre porte : le portail qui envoie un simple e-mail, l'appel du dimanche, le formulaire du site. Nous le lisons, puis nous l'écrivons dans votre CRM, par l'accès que son éditeur ouvre aux autres logiciels, ou par un import de fichier. L'audit vérifie ce que le vôtre permet, avant tout devis.</p>\n<p>Un CRM immobilier du marché convient presque toujours. Le <a href=\"/services/erp-crm-sur-mesure\">CRM sur mesure</a> reste l'exception, quand la vente, la gestion et le syndic vivent dans trois outils qui s'ignorent.</p>",
+      "html_en": "<h2 id=\"crm\">Real estate CRM: keep Hektor, Apimo or Modelo, we connect the rest</h2>\n<p>Your software may already write your listings: do not pay twice.</p>\n<ul>\n<li><strong>Hektor</strong> writes the listing from the property record, at no extra cost (<a href=\"https://www.la-boite-immo.com/visibilite/contenu-automatise\" rel=\"noopener noreferrer\" target=\"_blank\">La Boîte Immo</a>, July 2026).</li>\n<li><strong>Apimo</strong> offers a listing writer, translation and virtual staging (<a href=\"https://apimo.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apimo</a>, December 2026).</li>\n<li><strong>Modelo</strong> prepares mandates, follow-ups and reports with its assistant MIA, which waits for your approval before sending, unless you authorise it (<a href=\"https://www.modelo.fr/mia/\" rel=\"noopener noreferrer\" target=\"_blank\">Modelo</a>, November 2026).</li>\n</ul>\n<p>That leaves what comes in through another door: the portal that sends a simple email, the Sunday call, the website form. We read it, then write it into your CRM, through the access its vendor opens to other software, or through a file import. The audit checks what yours allows, before any quote.</p>\n<p>A real estate CRM from the market is almost always suitable. The <a href=\"/services/erp-crm-sur-mesure\">custom CRM</a> remains the exception, when sales, rental management and co-ownership management live in three tools that ignore each other.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"limites\">Photos, dossier du locataire, AI Act : trois lignes à ne pas franchir</h2>\n<h3 id=\"photos\">Une photo retouchée se signale, un défaut effacé trompe</h3>\n<p>Redresser une perspective ne pose pas de problème. Meubler virtuellement une pièce vide se signale sur l'image : l'AI Act, le règlement européen sur l'IA, l'impose depuis le 2 août 2026 pour une image qui passe pour vraie. Effacer une fissure ou un vis-à-vis cache une information essentielle, avec ou sans mention, et la répression des fraudes peut sanctionner (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question n° 13930</a>, réponse du 14 juillet 2026).</p>\n<h3 id=\"dossier-locataire\">Une fiche de paie n'entre pas dans ChatGPT</h3>\n<p>Si vous nous confiez le rangement des pièces, l'IA et son hébergement se choisissent avec vous, avant le devis. La liste des pièces que vous pouvez demander est fixée par décret. Un relevé de compte ou une carte Vitale n'y figure pas, et l'exiger peut coûter jusqu'à 15 000 € à une société (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour un candidat écarté, la CNIL juge en principe trois mois suffisants (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de 2021</a>) : l'outil supprime à la date prévue. Même règle pour les codes d'accès, l'emplacement des clés et les dates d'absence du propriétaire : rien de tout cela dans un assistant.</p>\n<h3 id=\"note-candidat\">Personne ne note un candidat</h3>\n<p>L'AI Act range l'évaluation de la solvabilité d'une personne parmi les usages à haut risque (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">annexe III</a>), avec des obligations à partir du 2 décembre 2027. Un outil qui classe des candidats locataires s'en approche, selon notre lecture. Nous n'en construisons pas. Écarter quelqu'un sur un critère interdit reste une discrimination, machine ou non.</p>",
-      "html_en": "<h2 id=\"limites\">Photos, dossier du locataire, AI Act : trois lignes à ne pas franchir</h2>\n<h3 id=\"photos\">Une photo retouchée se signale, un défaut effacé trompe</h3>\n<p>Redresser une perspective ne pose pas de problème. Meubler virtuellement une pièce vide se signale sur l'image : l'AI Act, le règlement européen sur l'IA, l'impose depuis le 2 août 2026 pour une image qui passe pour vraie. Effacer une fissure ou un vis-à-vis cache une information essentielle, avec ou sans mention, et la répression des fraudes peut sanctionner (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question n° 13930</a>, réponse du 14 juillet 2026).</p>\n<h3 id=\"dossier-locataire\">Une fiche de paie n'entre pas dans ChatGPT</h3>\n<p>La liste des pièces que vous pouvez demander est fixée par décret. Un relevé de compte ou une carte Vitale n'y figure pas, et l'exiger peut coûter jusqu'à 15 000 € à une société (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour un candidat écarté, la CNIL juge en principe trois mois suffisants (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de 2021</a>) : l'outil supprime à la date prévue. Même règle pour les codes d'accès, l'emplacement des clés et les dates d'absence du propriétaire : rien de tout cela dans un assistant.</p>\n<h3 id=\"note-candidat\">Personne ne note un candidat</h3>\n<p>L'AI Act range l'évaluation de la solvabilité d'une personne parmi les usages à haut risque (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">annexe III</a>), avec des obligations à partir du 2 décembre 2027. Un outil qui classe des candidats locataires s'en approche, selon notre lecture. Nous n'en construisons pas. Écarter quelqu'un sur un critère interdit reste une discrimination, machine ou non.</p>"
+      "html_fr": "<h2 id=\"limites\">Photos, dossier du locataire, AI Act : trois lignes à ne pas franchir</h2>\n<h3 id=\"photos\">Une photo retouchée se signale, un défaut effacé trompe</h3>\n<p>Redresser une perspective ne pose pas de problème. Meubler virtuellement une pièce vide se signale sur l'image : <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">l'AI Act</a>, le règlement européen sur l'IA, l'impose depuis le 2 août 2026 pour une image qui passe pour vraie. Effacer une fissure ou un vis-à-vis cache une information essentielle, avec ou sans mention, et la répression des fraudes peut sanctionner (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question n° 13930</a>, réponse du 14 juillet 2026).</p>\n<h3 id=\"dossier-locataire\">Une fiche de paie n'entre pas dans ChatGPT</h3>\n<p>Si vous nous confiez le rangement des pièces, l'IA et son hébergement se choisissent avec vous, avant le devis. La liste des pièces que vous pouvez demander est fixée par décret. Un relevé de compte ou une carte Vitale n'y figure pas, et l'exiger peut coûter jusqu'à 15 000 € à une société (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, octobre 2025). Pour un candidat écarté, la CNIL juge en principe trois mois suffisants (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de 2021</a>) : l'outil supprime à la date prévue.</p>\n<p>Les codes d'accès, l'emplacement des clés et les dates d'absence du propriétaire, eux, ne se saisissent jamais dans un assistant IA.</p>\n<h3 id=\"note-candidat\">Personne ne note un candidat</h3>\n<p>L'AI Act range l'évaluation de la solvabilité d'une personne parmi les usages à haut risque (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">annexe III</a>), avec des obligations à partir du 2 décembre 2027. Un outil qui classe des candidats locataires s'en approche, selon notre lecture. Nous n'en construisons pas. Écarter quelqu'un sur un critère interdit reste une discrimination, machine ou non.</p>",
+      "html_en": "<h2 id=\"limites\">Photos, tenant's file, AI Act: three lines not to cross</h2>\n<h3 id=\"photos\">A retouched photo is labelled, a defect that has been erased misleads</h3>\n<p>Straightening a perspective is not a problem. Virtually furnishing an empty room must be stated on the image: the <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">AI Act</a>, the European regulation on AI, has required it since 2 August 2026 for an image that passes for real. Erasing a crack or an overlooking building hides essential information, with or without a label, and the French consumer fraud authority can impose a penalty (<a href=\"https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930\" rel=\"noopener noreferrer\" target=\"_blank\">question no. 13930</a>, reply of 14 July 2026).</p>\n<h3 id=\"dossier-locataire\">A payslip does not go into ChatGPT</h3>\n<p>If you entrust us with filing the documents, the AI and its hosting are chosen with you, before the quote. The list of documents you may ask for is set by decree. A bank statement or a health insurance card is not on it, and demanding one can cost a company up to €15,000 (<a href=\"https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, October 2025). For an applicant who was turned down, the CNIL considers three months sufficient in principle (<a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">2021 reference framework</a>): the tool deletes on the planned date.</p>\n<p>Access codes, where the keys are kept and the owner's dates of absence, on the other hand, are never entered into an AI assistant.</p>\n<h3 id=\"note-candidat\">Nobody scores an applicant</h3>\n<p>The AI Act places the assessment of a person's creditworthiness among high-risk uses (<a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/annex-3\" rel=\"noopener noreferrer\" target=\"_blank\">Annex III</a>), with obligations from 2 December 2027. A tool that ranks rental applicants comes close to it, in our reading. We do not build any. Turning someone down on a prohibited criterion remains discrimination, machine or not.</p>"
     },
     {
       "type": "editorial-prose",
@@ -445,71 +445,64 @@
       "type": "pricing-cards",
       "background": "paper-2",
       "kicker_fr": "Prix",
-      "kicker_en": "Prix",
+      "kicker_en": "Prices",
       "h2_fr": "Combien coûte l'IA pour une agence immobilière : dès {{prix.pilote}} € HT",
-      "h2_en": "Combien coûte l'IA pour une agence immobilière : dès {{prix.pilote}} € HT",
-      "lede_fr": "Trier les demandes ou relancer demande une IA. Contrôler les mentions, non, et nous commencerions par là : aucune donnée personnelle, une erreur se voit tout de suite. Le devis monte avec le nombre de portails et de logiciels à relier.",
-      "lede_en": "Trier les demandes ou relancer demande une IA. Contrôler les mentions, non, et nous commencerions par là : aucune donnée personnelle, une erreur se voit tout de suite. Le devis monte avec le nombre de portails et de logiciels à relier.",
+      "h2_en": "How much does AI cost for an estate agency: from €{{prix.pilote.en}} excl. VAT",
+      "lede_fr": "Chez Waimia, une première tâche coûte dès {{prix.pilote}} € HT, sur devis, puis le suivi dès {{prix.maintenance.p1}} € HT par mois. Commencez par le contrôle des mentions : sans IA, sans donnée personnelle, et une erreur se voit tout de suite. Le devis monte avec le nombre de portails et de logiciels à relier.",
+      "lede_en": "At Waimia, a first task costs from €{{prix.pilote.en}} excl. VAT, on quote, then monitoring from €{{prix.maintenance.p1}} excl. VAT a month. Start with checking the mandatory details: no AI, no personal data, and a mistake shows straight away. The quote goes up with the number of portals and software tools to connect.",
       "tiers": [
         {
           "name_fr": "Une première tâche",
-          "name_en": "Une première tâche",
+          "name_en": "A first task",
           "price": "dès {{prix.pilote}} €",
           "period_fr": "sur devis · HT",
-          "period_en": "sur devis · HT",
+          "period_en": "on quote · excl. VAT",
           "features_fr": [
             "Une tâche au choix : contrôle des annonces, tri des demandes ou relances",
-            "Branchée à votre messagerie, et à votre CRM si son accès le permet",
-            "Un négociateur valide avant chaque envoi",
+            "Branchée à votre messagerie, et à votre CRM si son éditeur l'autorise",
+            "Au départ, un négociateur valide chaque réponse ; seul l'accusé de réception, écrit par vous, part sans relecture",
             "La formation du référent de l'agence"
           ],
           "features_en": [
-            "Une tâche au choix : contrôle des annonces, tri des demandes ou relances",
-            "Branchée à votre messagerie, et à votre CRM si son accès le permet",
-            "Un négociateur valide avant chaque envoi",
-            "La formation du référent de l'agence"
+            "One task of your choice: checking listings, sorting requests or follow-ups",
+            "Connected to your mailbox, and to your CRM if its vendor allows it",
+            "To begin with, an agent approves each reply; only the acknowledgement, written by you, leaves without being read",
+            "Training for the agency's point person"
           ],
           "featured": true,
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
-            "label_en": "Réserver l'audit gratuit",
+            "label_en": "Book the free audit",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "primary"
           }
         },
         {
           "name_fr": "Ensuite, chaque mois",
-          "name_en": "Ensuite, chaque mois",
+          "name_en": "Then, every month",
           "price": "dès {{prix.maintenance.p1}} €",
           "period_fr": "par mois · HT",
-          "period_en": "par mois · HT",
+          "period_en": "a month · excl. VAT",
           "features_fr": [
-            "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
+            "Le suivi, et l'hébergement jusqu'à {{prix.hebergement}} € de frais par mois",
             "En plus, au coût réel : l'IA, <a href=\"/services/agents-ia\">moins de 10 dollars par mois</a> pour 300 messages, et n8n, l'outil qui relie vos logiciels, dès 20 € par mois",
             "Vous arrêtez quand vous voulez"
           ],
           "features_en": [
-            "L'hébergement et le suivi, {{prix.hebergement}} € de frais compris",
-            "En plus, au coût réel : l'IA, <a href=\"/services/agents-ia\">moins de 10 dollars par mois</a> pour 300 messages, et n8n, l'outil qui relie vos logiciels, dès 20 € par mois",
-            "Vous arrêtez quand vous voulez"
+            "Monitoring, and hosting up to €{{prix.hebergement}} of costs a month",
+            "Extra, at actual cost: AI, <a href=\"/services/agents-ia\">less than 10 dollars a month</a> for 300 messages, and n8n, the tool that connects your software, from €20 a month",
+            "You stop whenever you want"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit",
-            "label_en": "Réserver l'audit gratuit",
+            "label_en": "Book the free audit",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Une première année : {{prix.pilote}} €, puis douze fois {{prix.maintenance.p1}} €, sans compter l'IA ni n8n. Le délai, indicatif, est écrit dans votre devis ; un repère, six semaines pour le site d'Amploi, CRM compris.",
-      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Une première année : {{prix.pilote}} €, puis douze fois {{prix.maintenance.p1}} €, sans compter l'IA ni n8n. Le délai, indicatif, est écrit dans votre devis ; un repère, six semaines pour le site d'Amploi, CRM compris."
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2 id=\"site\">Création de site internet immobilier : ce que le prix comprend, ce qui s'ajoute</h2>\n<p>Regardez d'abord chez votre éditeur : Apimo, par exemple, vend aussi des sites. Notre <a href=\"/services/site-web-ia\">création de site internet</a> coûte {{prix.web.site.vitrine}} € HT pour cinq pages, à prix fixe ; y afficher vos biens s'ajoute, sur devis.</p>",
-      "html_en": "<h2 id=\"site\">Création de site internet immobilier : ce que le prix comprend, ce qui s'ajoute</h2>\n<p>Regardez d'abord chez votre éditeur : Apimo, par exemple, vend aussi des sites. Notre <a href=\"/services/site-web-ia\">création de site internet</a> coûte {{prix.web.site.vitrine}} € HT pour cinq pages, à prix fixe ; y afficher vos biens s'ajoute, sur devis.</p>"
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Exemple d'une première année : une tâche, {{prix.pilote}} € ; douze mois de suivi, 1 188 €. Total : 3 188 € HT, sans compter l'IA ni n8n. Le délai, indicatif, est écrit au devis : il suit vos règles, vos réponses et l'accès que donne votre CRM. Un repère, plus large : six semaines chez Amploi, pour un site entier relié à son CRM. Une tâche seule n'a ni maquette ni page à écrire.",
+      "footnote_en": "Half on order, the other half on delivery. Example of a first year: one task, €{{prix.pilote.en}}; twelve months of monitoring, €1,188. Total: €3,188 excl. VAT, not counting AI or n8n. The lead time, as an indication, is written in the quote: it depends on your rules, your answers and the access your CRM gives. A benchmark, wider in scope: six weeks at Amploi, for a whole website connected to its CRM. A single task has no mock-up to draw and no page to write."
     },
     {
       "type": "faq-accordion",
@@ -548,6 +541,13 @@
           "a_en": "Mistral héberge les données dans l'Union européenne par défaut, avec des transferts temporaires pour certaines fonctions (<a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Mistral</a>, décembre 2026). Claude, de son côté, stocke aux États-Unis (<a href=\"https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, juin 2026). Dites-le à l'audit : le modèle se choisit avant le devis."
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"site\">Création de site internet immobilier : ce que le prix comprend, ce qui s'ajoute</h2>\n<p>Regardez d'abord chez votre éditeur : Apimo, par exemple, vend aussi des sites. Notre <a href=\"/services/site-web-ia\">création de site internet</a> est une offre à part, sans lien avec l'outil décrit plus haut : {{prix.web.site.vitrine}} € HT pour cinq pages, à prix fixe. Y afficher vos biens s'ajoute, sur devis.</p>",
+      "html_en": "<h2 id=\"site\">Building a real estate website: what the price includes, what comes on top</h2>\n<p>Look first at your vendor: Apimo, for example, also sells websites. Our <a href=\"/services/site-web-ia\">website creation</a> is a separate offer, unrelated to the tool described above: €{{prix.web.site.vitrine.en}} excl. VAT for five pages, at a fixed price. Displaying your properties on it is extra, on quote.</p>"
     },
     {
       "type": "footer-cta-band",

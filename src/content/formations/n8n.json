@@ -6,7 +6,7 @@
   "description_en": "In-company n8n training: workflows built, hardened and maintained, cloud or self-hosted, on your workflows. Via Akigora (Qualiopi), priced per session.",
   "slug": "n8n",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "tags": [
     "formation-n8n",
     "n8n",
@@ -19,7 +19,7 @@
   "faq_fr": [
     {
       "q": "Peut-on travailler sur des workflows déjà en place ?",
-      "a": "Oui, c'est le meilleur support. Le groupe les lit, repère ce qui manque, souvent une alerte ou une simple note, et le corrige pendant la session."
+      "a": "Oui, c'est le meilleur support. Le groupe les lit, repère ce qui manque, souvent une alerte ou une simple note, et le corrige sur une copie, pendant la session."
     },
     {
       "q": "Que faut-il préparer ?",
@@ -27,7 +27,7 @@
     },
     {
       "q": "n8n ou Make : à quoi former l'équipe ?",
-      "a": "À Make, si le service veut lire et changer ses scénarios lui-même. À n8n, si quelqu'un aime la logique ou si les données doivent rester sur votre serveur. Rien n'est choisi ? Ne réservez pas de session : l'audit gratuit de 45 minutes sert d'abord à trancher. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés."
+      "a": "À Make, l'autre outil qui relie des logiciels, si le service veut lire et changer ses automatisations lui-même. À n8n, si quelqu'un aime la logique ou si les données doivent rester sur votre serveur. Rien n'est choisi ? L'audit gratuit de 45 minutes sert à trancher."
     },
     {
       "q": "Apprend-on à construire un agent IA ?",
@@ -39,41 +39,33 @@
     },
     {
       "q": "Et si un workflow casse après la session ?",
-      "a": "L'alerte arrive, et l'équipe sait où regarder : c'est ce que vous êtes venus apprendre. Un suivi se demande avant le devis : il n'est pas compris."
+      "a": "L'alerte arrive, et l'équipe sait où regarder. Si elle bloque, nous réparons à {{prix.horaire}} € HT de l'heure, ou sur les heures comprises dans un forfait de suivi, dès {{prix.maintenance.p2}} € HT par mois."
     }
   ],
   "faq_en": [
     {
-      "q": "Do you need to know programming to follow the n8n training?",
-      "a": "No, but you need to be comfortable with logic. The Code node module is adapted to the group level and can be dropped for a non-technical audience."
+      "q": "Can we work on workflows already in place?",
+      "a": "Yes, it is the best material. The group reads them, spots what is missing, often an alert or a simple note, and fixes it on a copy, during the session."
     },
     {
-      "q": "Is the training done on n8n cloud or self-hosted?",
-      "a": "On the environment you use or will use. If the choice is not made, we handle it during scoping: it depends on your data constraints and on who will handle maintenance."
+      "q": "What should we prepare?",
+      "a": "An n8n you can access, the rights on the software to connect, two or three workflows to look at. No n8n yet? We help you open it beforehand."
     },
     {
-      "q": "Can the training use workflows already in place?",
-      "a": "Yes, and it is the best material: we read them together, spot what is missing (error handling, documentation) and fix them during the training."
+      "q": "n8n or Make: which one should the team learn?",
+      "a": "Make, the other tool that connects software, if the department wants to read and change its automations itself. n8n, if someone enjoys logic or if the data must stay on your server. Nothing chosen yet? The free 45-minute audit is there to settle it."
     },
     {
-      "q": "Duration and price of the n8n training?",
-      "a": "Either {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT; the format is decided during scoping based on your workflows. {{prix.formation.note.en}}. No catalogue session: one programme per company."
+      "q": "Do we learn to build an AI agent?",
+      "a": "Only the principles. One module has a model sort and draft, with approval. To hand a whole task to an agent, take the AI agents training."
     },
     {
-      "q": "Is there funding for the n8n training?",
-      "a": "Yes, depending on your OPCO. Akigora, the provider behind it, is Qualiopi-certified. We check funding with you at scoping, before any commitment."
+      "q": "How long does each module last?",
+      "a": "In twenty hours, allow 1 h 30 to 2 h 30 per module. In ten hours, half of that: 45 minutes to 1 h 15. The workshop takes the rest."
     },
     {
-      "q": "How long does each module of the n8n training last?",
-      "a": "Allow 1 h 30 to 2 h 30 per module on the {{prix.formation.f2.heures}}-hour format, about half that on the {{prix.formation.f1.heures}}-hour format. If the Code node module is left out for a non-technical group, its time goes back to the workshop."
-    },
-    {
-      "q": "Are error workflows part of the programme?",
-      "a": "Yes: module 04, “Make it reliable”, is devoted to them. The workshop produces a single one, shared by your workflows, which alerts the person in charge."
-    },
-    {
-      "q": "n8n or Make: which training to choose?",
-      "a": "Make suits a business team that wants to read and edit its scenarios; n8n suits a group more at ease with logic, or one that must host the tool itself. If the choice is not made, the free audit settles it. The criteria are in the n8n vs Make comparison and on the Make training page."
+      "q": "What if a workflow breaks after the session?",
+      "a": "The alert arrives, and the team knows where to look. If it is stuck, we repair at €{{prix.horaire}} excl. VAT an hour, or from the hours included in a monitoring plan, from €{{prix.maintenance.p2}} excl. VAT a month."
     }
   ],
   "sections": [
@@ -135,32 +127,34 @@
       "type": "direct-answer",
       "background": "paper-2",
       "question_fr": "Formation n8n : vos propres workflows servent de programme",
-      "question_en": "Who is the n8n training for?",
+      "question_en": "n8n training: your own workflows are the programme",
       "term_fr": "Réponse courte",
-      "term_en": "Audience",
-      "answer_fr": "Une formation n8n apprend à construire un workflow, une suite d'actions entre vos logiciels, à gérer ses erreurs et à le maintenir. Chez Waimia, nous travaillons sur les vôtres, en ligne ou sur votre serveur : {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT, par session. Il faut savoir utiliser un tableur ; coder n'est pas nécessaire.",
-      "answer_en": "Technical profiles or people comfortable with logic: operations managers, tool administrators, developers, digital project managers. It also suits a company that had n8n installed by a contractor and wants to take back control. For a business team with no technical profile, the Make training is often a better fit."
+      "term_en": "Short answer",
+      "answer_fr": "Une formation n8n apprend à construire un workflow, une suite d'actions entre vos logiciels, à gérer ses erreurs et à le maintenir. Chez Waimia, huit collègues au plus travaillent sur les vôtres, à distance ou chez vous : {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT, par session. Il faut savoir utiliser un tableur, pas coder.",
+      "answer_en": "An n8n training course teaches you to build a workflow, a chain of actions between your software, to handle its errors and to maintain it. At Waimia, eight colleagues at most work on yours, remotely or at your premises: {{prix.formation.f1.heures}} hours for €{{prix.formation.f1.en}} excl. VAT, or {{prix.formation.f2.heures}} hours for €{{prix.formation.f2.en}} excl. VAT, per session. You need to know how to use a spreadsheet, not how to code."
     },
     {
       "type": "editorial-table-block",
       "background": "paper",
       "anchor": "pour-qui",
       "kicker_fr": "Pour qui",
-      "kicker_en": "Pour qui",
+      "kicker_en": "Who it is for",
       "heading_fr": "Pour ceux qui devront réparer le workflow, un jour",
-      "heading_en": "Pour ceux qui devront réparer le workflow, un jour",
+      "heading_en": "For those who will have to repair the workflow, one day",
+      "caption_fr": "n8n est choisi ? Demandez le programme. Vous hésitez sur l'outil ? L'audit gratuit sert à trancher.",
+      "caption_en": "Is n8n chosen? Request the programme. Unsure about the tool? The free audit is there to settle that.",
       "columns_fr": [
         "Votre situation",
         "Ce que nous conseillons"
       ],
       "columns_en": [
-        "Votre situation",
-        "Ce que nous conseillons"
+        "Your situation",
+        "What we recommend"
       ],
       "rows_fr": [
         [
           "Un prestataire a installé n8n, vous voulez reprendre la main",
-          "{{prix.formation.f1.heures}} heures pour un workflow court, {{prix.formation.f2.heures}} pour un long ou plusieurs"
+          "{{prix.formation.f1.heures}} heures pour un workflow court, soit quatre heures d'atelier ; {{prix.formation.f2.heures}} pour un long ou plusieurs"
         ],
         [
           "Une seule personne construit tout, et part en congés en août",
@@ -177,20 +171,20 @@
       ],
       "rows_en": [
         [
-          "Un prestataire a installé n8n, vous voulez reprendre la main",
-          "{{prix.formation.f1.heures}} heures pour un workflow court, {{prix.formation.f2.heures}} pour un long ou plusieurs"
+          "A provider installed n8n, you want to take back control",
+          "{{prix.formation.f1.heures}} hours for a short workflow, meaning a four-hour workshop; {{prix.formation.f2.heures}} for a long one or several"
         ],
         [
-          "Une seule personne construit tout, et part en congés en août",
-          "{{prix.formation.f2.heures}} heures, pour que deux ou trois collègues sachent lire et réparer la même chose"
+          "One person builds everything, and goes on holiday in August",
+          "{{prix.formation.f2.heures}} hours, so that two or three colleagues can read and repair the same thing"
         ],
         [
-          "Une équipe métier veut relier deux outils, sans s'occuper du reste",
-          "Plutôt la <a href=\"/formations/make\">formation Make</a>"
+          "A business team wants to connect two tools, without looking after the rest",
+          "Rather the <a href=\"/formations/make\">Make training course</a>"
         ],
         [
-          "Personne n'ouvrira n8n avant des mois",
-          "Rien pour l'instant : ce qu'on n'ouvre pas s'oublie"
+          "Nobody will open n8n for months",
+          "Nothing for now: what you do not open, you forget"
         ]
       ],
       "variant": "editorial"
@@ -203,56 +197,56 @@
       "eyebrow_fr": "Programme",
       "eyebrow_en": "§ Programme",
       "title_fr": "Le programme : lire, relier, et provoquer une panne",
-      "title_en": "The programme, module by module",
+      "title_en": "The programme: read, connect, and trigger a failure",
       "events": [
         {
           "num": "01",
           "title_fr": "Lire un workflow écrit par un autre",
-          "title_en": "Read a workflow",
+          "title_en": "Read a workflow written by someone else",
           "body_fr": "Le déclencheur le fait partir, chaque nœud est une étape, les données passent de l'une à l'autre. Devant une exécution (un départ) qui a échoué, chacun retrouve l'étape responsable.",
-          "body_en": "The trigger starts it, each node is a step, and the data passes from one to the next. Faced with an execution (a run) that failed, everyone finds the step responsible."
+          "body_en": "The trigger starts it, each node is a step, the data passes from one to the next. Faced with an execution (a start) that failed, everyone finds the step responsible."
         },
         {
           "num": "02",
           "title_fr": "Relier vos outils",
           "title_en": "Connect your tools",
           "body_fr": "Google Sheets, votre messagerie, votre logiciel de suivi des clients (CRM) : d'abord les connecteurs tout prêts. Quand il n'y en a pas, vous passez par l'API du logiciel, la porte qu'il ouvre aux autres programmes.",
-          "body_en": "Goal: connect n8n to a tool, whether or not it has a connector. Existing connectors, credentials, webhooks and HTTP requests. Exercise: plug in two of your tools, one of them through an HTTP request. Deliverable: a workflow triggered by a webhook that writes into one of your tools."
+          "body_en": "Google Sheets, your mailbox, your customer tracking software (CRM): ready-made connectors first. When there is none, you go through the software's API, the door it opens to other programs."
         },
         {
           "num": "03",
           "title_fr": "Écrire la logique",
           "title_en": "Write the logic",
-          "body_fr": "La condition trie, la branche donne sa suite à chaque cas, la boucle recommence ligne par ligne. L'équipe pose ses propres règles, puis les essaie sur de vraies données.",
-          "body_en": "A condition sorts, a branch gives each case its own path, a loop repeats the action line by line. The team sets its own rules, then tests them on real data."
+          "body_fr": "« Trente jours de retard : relancer. Litige ouvert : ne rien envoyer. » L'équipe écrit ses propres règles, puis les applique à toute une liste, sur des données de test.",
+          "body_en": "“Thirty days late: send a reminder. Dispute open: send nothing.” The team writes its own rules, then applies them to a whole list, on test data."
         },
         {
           "num": "04",
           "title_fr": "Provoquer une panne",
-          "title_en": "Make it reliable",
-          "body_fr": "Vous cassez un workflow exprès, et l'alerte doit arriver par e-mail ou sur Slack. D'après la <a href=\"https://docs.n8n.io/build/flow-logic/handle-errors-gracefully\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de n8n</a>, un seul workflow d'erreur, celui qui envoie l'alerte, peut servir à plusieurs autres.",
-          "body_en": "You break a workflow on purpose, and the alert must arrive by email or on Slack. According to the <a href=\"https://docs.n8n.io/build/flow-logic/handle-errors-gracefully\" rel=\"noopener noreferrer\" target=\"_blank\">n8n documentation</a>, a single error workflow, the one that sends the alert, can serve several others."
+          "title_en": "Trigger a failure",
+          "body_fr": "Vous cassez exprès la copie d'un workflow, jamais celui qui travaille, et l'alerte doit arriver par e-mail ou sur Slack. D'après la <a href=\"https://docs.n8n.io/build/flow-logic/handle-errors-gracefully\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de n8n</a>, un seul workflow d'erreur, celui qui envoie l'alerte, peut servir à plusieurs autres.",
+          "body_en": "You break the copy of a workflow on purpose, never the one at work, and the alert must arrive by email or on Slack. According to the <a href=\"https://docs.n8n.io/build/flow-logic/handle-errors-gracefully\" rel=\"noopener noreferrer\" target=\"_blank\">n8n documentation</a>, a single error workflow, the one that sends the alert, can serve several others."
         },
         {
           "num": "05",
           "title_fr": "Appeler l'IA, et garder la main",
-          "title_en": "The Code node",
+          "title_en": "Call AI, and stay in control",
           "body_fr": "Un modèle d'intelligence artificielle classe les e-mails entrants et prépare une réponse. Elle attend l'accord d'une personne avant de partir.",
-          "body_en": "Goal: know when a little code replaces several nodes, and when to do without. On n8n Cloud, no external library can be imported (only crypto and moment are provided); self-hosted, it is possible. Exercise: transform a dataset in JavaScript or Python, then redo it with standard nodes and compare. Deliverable: a commented Code node and its no-code version. Module adapted to the group's level, left out for a non-technical audience."
+          "body_en": "An artificial intelligence model sorts incoming emails and prepares a reply. It waits for a person's approval before it leaves."
         },
         {
           "num": "06",
           "title_fr": "Tenir n8n en état",
-          "title_en": "AI in n8n",
+          "title_en": "Keep n8n in good order",
           "body_fr": "Qui met à jour, où sont les sauvegardes, qui reçoit les alertes. En vingt heures, vous repartez avec une fiche d'une page, remplie en séance.",
-          "body_en": "Goal: call an AI model where it helps, with a person who approves. Calling a model to classify, extract or draft; principles of an agent; human approval. Exercise: classify incoming emails by category, then route them by category. Deliverable: a workflow that classifies and prepares a reply without sending it before approval."
+          "body_en": "Who updates it, where the backups are, who receives the alerts. In twenty hours, you leave with a one-page sheet, filled in during the session."
         },
         {
           "num": "07",
           "title_fr": "L'atelier, sur une tâche à vous",
-          "title_en": "Host and maintain",
-          "body_fr": "Quatre heures en format court, huit en format long. Chacun repart avec un workflow nommé, annoté, et la liste de ce qui reste à faire avant de l'activer.",
-          "body_en": "Goal: choose between cloud and self-hosted with full knowledge, and keep workflows in good order. Updates, backups, workflow documentation. Exercise: fill in an operations sheet: who updates, where the backups are, who receives the alerts. Deliverable: that sheet, on one page."
+          "title_en": "The workshop, on a task of yours",
+          "body_fr": "Quatre heures en format court, huit en format long. Simon montre le geste sur une de vos tâches, puis chacun le refait sur la sienne et repart avec son workflow, annoté, et la liste de ce qui reste à faire avant de l'activer.",
+          "body_en": "Four hours in the short format, eight in the long one. Simon shows the gesture on one of your tasks, then everyone does it again on their own and leaves with their workflow, annotated, and the list of what remains to be done before switching it on."
         }
       ]
     },
@@ -280,16 +274,16 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"tarif\">Prix de la formation n8n : {{prix.formation.f1}} € HT ou {{prix.formation.f2}} € HT la session</h2>\n<table><thead><tr><th>La session</th><th>Prix</th><th>Pour quel groupe</th><th>Vous gardez</th></tr></thead><tbody><tr><td>{{prix.formation.f1.heures}} heures</td><td>{{prix.formation.f1}} € HT</td><td>Il découvre n8n, ou doit surtout lire et ajuster</td><td>Un workflow court, repris ou construit, fiabilisé sur une tâche réelle</td></tr><tr><td>{{prix.formation.f2.heures}} heures</td><td>{{prix.formation.f2}} € HT</td><td>Il va tenir des workflows en service</td><td>La même chose sur un workflow long ou plusieurs, avec alerte commune et fiche d'exploitation</td></tr></tbody>\n</table>",
-      "html_en": "<h2 id=\"tarif\">Prix de la formation n8n : {{prix.formation.f1}} € HT ou {{prix.formation.f2}} € HT la session</h2>\n<table><thead><tr><th>La session</th><th>Prix</th><th>Pour quel groupe</th><th>Vous gardez</th></tr></thead><tbody><tr><td>{{prix.formation.f1.heures}} heures</td><td>{{prix.formation.f1}} € HT</td><td>Il découvre n8n, ou doit surtout lire et ajuster</td><td>Un workflow court, repris ou construit, fiabilisé sur une tâche réelle</td></tr><tr><td>{{prix.formation.f2.heures}} heures</td><td>{{prix.formation.f2}} € HT</td><td>Il va tenir des workflows en service</td><td>La même chose sur un workflow long ou plusieurs, avec alerte commune et fiche d'exploitation</td></tr></tbody>\n</table>"
+      "html_fr": "<h2 id=\"tarif\">Prix de la formation n8n : {{prix.formation.f1}} € HT ou {{prix.formation.f2}} € HT la session</h2>\n<table><thead><tr><th>La session</th><th>Prix</th><th>Pour quel groupe</th><th>Vous gardez</th></tr></thead><tbody><tr><td>{{prix.formation.f1.heures}} heures</td><td>{{prix.formation.f1}} € HT</td><td>Il découvre n8n, ou doit surtout lire et ajuster</td><td>Un workflow court, repris ou construit ensemble, fiabilisé sur une tâche réelle</td></tr><tr><td>{{prix.formation.f2.heures}} heures</td><td>{{prix.formation.f2}} € HT</td><td>Il va tenir des workflows en service</td><td>La même chose sur un workflow long ou plusieurs, avec alerte commune et fiche d'exploitation</td></tr></tbody>\n</table>\n<p>Un workflow court se construit, ou se répare, dans les quatre heures de l'atelier ; un long en demande huit. Pour comparer, nos dix modèles comptent de six à douze étapes. Le groupe garde un workflow terminé ; chacun repart avec un autre, à finir.</p>",
+      "html_en": "<h2 id=\"tarif\">Price of the n8n training: €{{prix.formation.f1.en}} or €{{prix.formation.f2.en}} excl. VAT per session</h2>\n<table><thead><tr><th>The session</th><th>Price</th><th>For which group</th><th>What you keep</th></tr></thead><tbody><tr><td>{{prix.formation.f1.heures}} hours</td><td>€{{prix.formation.f1.en}} excl. VAT</td><td>It is discovering n8n, or mainly needs to read and adjust</td><td>A short workflow, taken over or built together, made reliable on a real task</td></tr><tr><td>{{prix.formation.f2.heures}} hours</td><td>€{{prix.formation.f2.en}} excl. VAT</td><td>It will keep workflows in service</td><td>The same on a long workflow or several, with a shared alert and an operations sheet</td></tr></tbody>\n</table>\n<p>A short workflow is built, or repaired, within the four hours of the workshop; a long one needs eight. For comparison, our ten templates have between six and twelve steps. The group keeps one finished workflow; everyone leaves with another one, to complete.</p>"
     },
     {
       "type": "cta-final",
       "background": "ink",
       "h2_fr": "Dix ou vingt heures : le programme s'écrit sur vos workflows",
       "h2_en": "Ten or twenty hours: the programme is written on your workflows",
-      "body_fr": "Nous en regardons un ensemble, 45 minutes en visio, sans frais. Le programme et le devis suivent, par écrit. Aucun suivi n'est compris après la session : s'il vous en faut un, demandez-le avant le devis.",
-      "body_en": "We look at one of them together, 45 minutes by video call, free of charge. The programme and the quote follow, in writing. No follow-up is included after the session: if you need one, ask for it before the quote.",
+      "body_fr": "Nous en regardons un ensemble, 45 minutes en visio, sans frais. Le programme et le devis suivent, par écrit. D'ici là, vous avez ici les sept modules, leurs durées et le prix. Aucun suivi n'est compris après la session : s'il vous en faut un, demandez-le avant le devis.",
+      "body_en": "We look at one of them together, 45 minutes by video call, free of charge. The programme and the quote follow, in writing. Until then, you have the seven modules, their durations and the price here. No follow-up is included after the session: if you need one, ask for it before the quote.",
       "cta_primary": {
         "label_fr": "Demander le programme et un devis",
         "label_en": "Request the programme and a quote",
@@ -302,8 +296,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"conditions\">Huit personnes au plus, à distance ou chez vous</h2>\n<ul>\n<li><strong>Le groupe et les dates.</strong> Vos collègues seulement, au même prix si vous êtes trois. Comptez un jour et demi pour dix heures, trois jours pour vingt, aux dates choisies ensemble.</li>\n<li><strong>Le lieu.</strong> À distance, sur votre n8n ou sur une installation d'essai à votre nom. Une <a href=\"/implantations/toulouse\">session à Toulouse</a>, <a href=\"/implantations/nantes\">à Nantes</a> ou ailleurs se tient dans vos locaux, avec la journée sur place en plus, au prix du devis. Dans la <a href=\"/implantations/bordeaux\">métropole de Bordeaux</a>, elle est comprise.</li>\n<li><strong>Le formateur.</strong> Simon Beros, ingénieur en systèmes IA. Il met en service des workflows n8n pour des PME. Il a déjà animé deux sessions de groupe, vingt personnes chacune, et il forme en tête-à-tête ou à deux à la livraison d'un projet. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.</li>\n</ul>\n<h2 id=\"financement\">Financement : demandez à votre OPCO, le CPF ne paie pas</h2>\n<p>La session passe par Akigora, un organisme de formation qui tient la partie administrative. Il est certifié Qualiopi : sans cette certification, un OPCO ne paie pas. Vous pouvez donc demander une prise en charge à votre opérateur de compétences (OPCO), sans certitude : attendez sa réponse pour vous engager. Le compte personnel de formation (CPF) ne la paie pas, faute de certification au bout. Les étapes sont dans notre guide : <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>.</p>",
-      "html_en": "<h2 id=\"conditions\">Huit personnes au plus, à distance ou chez vous</h2>\n<ul>\n<li><strong>Le groupe et les dates.</strong> Vos collègues seulement, au même prix si vous êtes trois. Comptez un jour et demi pour dix heures, trois jours pour vingt, aux dates choisies ensemble.</li>\n<li><strong>Le lieu.</strong> À distance, sur votre n8n ou sur une installation d'essai à votre nom. Une <a href=\"/implantations/toulouse\">session à Toulouse</a>, <a href=\"/implantations/nantes\">à Nantes</a> ou ailleurs se tient dans vos locaux, avec la journée sur place en plus, au prix du devis. Dans la <a href=\"/implantations/bordeaux\">métropole de Bordeaux</a>, elle est comprise.</li>\n<li><strong>Le formateur.</strong> Simon Beros, ingénieur en systèmes IA. Il met en service des workflows n8n pour des PME. Il a déjà animé deux sessions de groupe, vingt personnes chacune, et il forme en tête-à-tête ou à deux à la livraison d'un projet. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.</li>\n</ul>\n<h2 id=\"financement\">Financement : demandez à votre OPCO, le CPF ne paie pas</h2>\n<p>La session passe par Akigora, un organisme de formation qui tient la partie administrative. Il est certifié Qualiopi : sans cette certification, un OPCO ne paie pas. Vous pouvez donc demander une prise en charge à votre opérateur de compétences (OPCO), sans certitude : attendez sa réponse pour vous engager. Le compte personnel de formation (CPF) ne la paie pas, faute de certification au bout. Les étapes sont dans notre guide : <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>.</p>"
+      "html_fr": "<h2 id=\"conditions\">Huit personnes au plus, à distance ou chez vous</h2>\n<ul>\n<li><strong>Le groupe et les dates.</strong> Vos collègues seulement, au même prix si vous êtes trois. Comptez un jour et demi pour dix heures, trois jours pour vingt, aux dates choisies ensemble.</li>\n<li><strong>Le lieu.</strong> À distance, sur votre n8n ou sur une installation d'essai à votre nom. Une <a href=\"/implantations/toulouse\">session à Toulouse</a>, <a href=\"/implantations/nantes\">à Nantes</a> ou ailleurs se tient dans vos locaux ; la journée sur place s'ajoute, à un prix écrit au devis avant tout engagement. Dans la <a href=\"/implantations/bordeaux\">métropole de Bordeaux</a>, elle est comprise.</li>\n<li><strong>Vos données.</strong> Dans la session, il n'y a que vos collègues et Simon. Les essais se font sur des copies, avec des données de test, ou anonymisées quand le sujet est sensible.</li>\n<li><strong>Le formateur.</strong> Simon Beros, ingénieur en systèmes IA. Il met en service des workflows n8n pour des PME. Il a déjà animé deux sessions de groupe, de vingt personnes chacune ; la vôtre s'arrête à huit, et chacun refait le geste sur sa propre tâche. Il forme aussi à la livraison d'un projet : l'équipe de <a href=\"/cas-clients/balzeo\">Balzeo</a> tient seule sa boutique en ligne, sous WooCommerce. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.</li>\n</ul>\n<h2 id=\"financement\">Financement : demandez à votre OPCO, le CPF ne paie pas</h2>\n<p>La session passe par Akigora, un organisme de formation qui tient la partie administrative. Il est certifié Qualiopi, ce que vous pouvez contrôler dans la <a href=\"https://www.data.gouv.fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail\" rel=\"noopener noreferrer\" target=\"_blank\">liste publique des organismes de formation</a> : sans cette certification, <a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener noreferrer\" target=\"_blank\">un OPCO ne paie pas</a>. Vous pouvez donc demander une prise en charge à votre opérateur de compétences (OPCO), sans certitude : attendez sa réponse pour vous engager. Le compte personnel de formation (CPF) ne la paie pas, faute de certification au bout. Étapes et plafonds sont dans notre guide : <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>. Le délai d'accès et l'évaluation dépendent d'Akigora : demandez-les avec le programme.</p>",
+      "html_en": "<h2 id=\"conditions\">Eight people at most, remotely or at your premises</h2>\n<ul>\n<li><strong>The group and the dates.</strong> Your colleagues only, at the same price if there are three of you. Allow a day and a half for ten hours, three days for twenty, on dates chosen together.</li>\n<li><strong>The place.</strong> Remotely, on your n8n or on a test installation in your name. A <a href=\"/implantations/toulouse\">session in Toulouse</a>, <a href=\"/implantations/nantes\">in Nantes</a> or elsewhere takes place at your premises; the day on site is extra, at a price written in the quote before any commitment. In the <a href=\"/implantations/bordeaux\">Bordeaux metropolitan area</a>, it is included.</li>\n<li><strong>Your data.</strong> In the session, there are only your colleagues and Simon. Tests are run on copies, with test data, or anonymised data when the subject is sensitive.</li>\n<li><strong>The trainer.</strong> Simon Beros, AI systems engineer. He puts n8n workflows into service for SMEs. He has already led two group sessions, of twenty people each; yours stops at eight, and everyone redoes the step on their own task. He also trains when a project is delivered: the <a href=\"/cas-clients/balzeo\">Balzeo</a> team runs its online shop, on WooCommerce, on its own. Would you like to hear from a client? Ask Simon: he checks with them, then puts you in touch.</li>\n</ul>\n<h2 id=\"financement\">Funding: ask your OPCO, the CPF does not pay</h2>\n<p>The session goes through Akigora, a training body that handles the administrative side. It is Qualiopi-certified, which you can check in the <a href=\"https://www.data.gouv.fr/datasets/liste-publique-des-organismes-de-formation-l-6351-7-1-du-code-du-travail\" rel=\"noopener noreferrer\" target=\"_blank\">public list of training bodies</a>: without that certification, <a href=\"https://www.francecompetences.fr/fiche/qualiopi-lobligation-qualite-en-vigueur-depuis-le-1er-janvier-2022/\" rel=\"noopener noreferrer\" target=\"_blank\">an OPCO does not pay</a>. You can therefore ask your skills operator (OPCO) for funding, with no certainty: wait for its answer before you commit. The personal training account (CPF) does not pay for it, as there is no certification at the end. Steps and ceilings are in our guide: <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training with an OPCO</a>. The access time and the assessment depend on Akigora: ask for them with the programme.</p>"
     },
     {
       "type": "editorial-prose",
@@ -314,30 +308,30 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"hebergement\">n8n en ligne ou sur votre serveur : ce qui change pour l'équipe</h2>\n<p>La session se fait sur l'installation que vous avez. Si vous hésitez encore, comparez.</p>\n<table><thead><tr><th>Ce qui change</th><th>n8n Cloud</th><th>Votre serveur</th></tr></thead><tbody><tr><td>Installation</td><td>Aucune</td><td>À votre charge</td></tr><tr><td>Mises à jour</td><td>Faites par n8n</td><td>Faites par vous, avec les sauvegardes</td></tr><tr><td>Prix du logiciel</td><td>Un abonnement, après 14 jours d'essai</td><td>Gratuit en version Community, à installer soi-même ; serveur en plus</td></tr><tr><td>L'heure des départs</td><td>Votre fuseau, deviné à l'inscription</td><td><a href=\"https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger\" rel=\"noopener noreferrer\" target=\"_blank\">Celui de New York</a>, tant que personne ne le change</td></tr></tbody>\n</table>\n<p>Vous saurez ce que le serveur demande, et si quelqu'un chez vous a le temps de s'en occuper.</p>",
-      "html_en": "<h2 id=\"hebergement\">n8n en ligne ou sur votre serveur : ce qui change pour l'équipe</h2>\n<p>La session se fait sur l'installation que vous avez. Si vous hésitez encore, comparez.</p>\n<table><thead><tr><th>Ce qui change</th><th>n8n Cloud</th><th>Votre serveur</th></tr></thead><tbody><tr><td>Installation</td><td>Aucune</td><td>À votre charge</td></tr><tr><td>Mises à jour</td><td>Faites par n8n</td><td>Faites par vous, avec les sauvegardes</td></tr><tr><td>Prix du logiciel</td><td>Un abonnement, après 14 jours d'essai</td><td>Gratuit en version Community, à installer soi-même ; serveur en plus</td></tr><tr><td>L'heure des départs</td><td>Votre fuseau, deviné à l'inscription</td><td><a href=\"https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger\" rel=\"noopener noreferrer\" target=\"_blank\">Celui de New York</a>, tant que personne ne le change</td></tr></tbody>\n</table>\n<p>Vous saurez ce que le serveur demande, et si quelqu'un chez vous a le temps de s'en occuper.</p>"
+      "html_fr": "<h2 id=\"hebergement\">n8n en ligne ou sur votre serveur : ce qui change pour l'équipe</h2>\n<p>La session se fait sur l'installation que vous avez. Si vous hésitez encore, comparez.</p>\n<table><thead><tr><th>Ce qui change</th><th>n8n Cloud</th><th>Votre serveur</th></tr></thead><tbody><tr><td>Installation</td><td>Aucune</td><td>À votre charge</td></tr><tr><td>Mises à jour</td><td>Faites par n8n</td><td>Faites par vous, avec les sauvegardes</td></tr><tr><td>Prix du logiciel</td><td>Un abonnement, après 14 jours d'essai</td><td>Gratuit en version Community, à installer soi-même ; serveur en plus</td></tr><tr><td>Le fuseau horaire des départs</td><td>Le vôtre, deviné à l'inscription</td><td><a href=\"https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger\" rel=\"noopener noreferrer\" target=\"_blank\">Celui de New York</a>, tant que personne ne le change</td></tr></tbody>\n</table>\n<p>Vous saurez ce que le serveur demande, et si quelqu'un chez vous a le temps de s'en occuper.</p>",
+      "html_en": "<h2 id=\"hebergement\">n8n online or on your server: what changes for the team</h2>\n<p>The session takes place on the installation you have. If you are still hesitating, compare.</p>\n<table><thead><tr><th>What changes</th><th>n8n Cloud</th><th>Your server</th></tr></thead><tbody><tr><td>Installation</td><td>None</td><td>Up to you</td></tr><tr><td>Updates</td><td>Done by n8n</td><td>Done by you, along with the backups</td></tr><tr><td>Price of the software</td><td>A subscription, after a 14-day trial</td><td>Free in the Community edition, which you install yourself; the server is extra</td></tr><tr><td>The time zone of the starts</td><td>Yours, guessed at sign-up</td><td><a href=\"https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger\" rel=\"noopener noreferrer\" target=\"_blank\">New York's</a>, until someone changes it</td></tr></tbody>\n</table>\n<p>You will know what the server requires, and whether someone in your company has the time to look after it.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2 id=\"faire-faire\">Dix workflows à livrer le mois prochain ? Faites-les faire</h2>\n<p>Former prend du temps. Si l'échéance est proche, confiez la construction à notre <a href=\"/services/automatisation-n8n\">agence n8n</a>, puis formez l'équipe à tenir la suite.</p>\n<p>Vous n'avez jamais vu l'outil ? Commencez par <a href=\"/blog/n8n-c-est-quoi\">n8n, c'est quoi</a>. Les bases, sans vous attacher à un logiciel ? C'est la <a href=\"/formations/automatisation\">formation automatisation et IA</a>. Qui former en premier ? Décidez-le avec notre <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, un PDF gratuit.</p>",
-      "html_en": "<h2 id=\"faire-faire\">Dix workflows à livrer le mois prochain ? Faites-les faire</h2>\n<p>Former prend du temps. Si l'échéance est proche, confiez la construction à notre <a href=\"/services/automatisation-n8n\">agence n8n</a>, puis formez l'équipe à tenir la suite.</p>\n<p>Vous n'avez jamais vu l'outil ? Commencez par <a href=\"/blog/n8n-c-est-quoi\">n8n, c'est quoi</a>. Les bases, sans vous attacher à un logiciel ? C'est la <a href=\"/formations/automatisation\">formation automatisation et IA</a>. Qui former en premier ? Décidez-le avec notre <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, un PDF gratuit.</p>"
+      "html_fr": "<h2 id=\"faire-faire\">Dix workflows à livrer le mois prochain ? Faites-les faire</h2>\n<p>L'échéance est proche, ou un workflow est en panne ? Confiez-le à notre <a href=\"/services/automatisation-n8n\">agence n8n</a>, puis formez l'équipe à tenir la suite.</p>\n<p>Vous n'avez jamais vu l'outil ? Commencez par <a href=\"/blog/n8n-c-est-quoi\">n8n, c'est quoi</a>. Les bases, sans vous attacher à un logiciel ? C'est la <a href=\"/formations/automatisation\">formation automatisation et IA</a>. Qui former en premier ? Décidez-le avec notre <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">plan de montée en compétence</a>, un PDF gratuit.</p>",
+      "html_en": "<h2 id=\"faire-faire\">Ten workflows to deliver next month? Have them built</h2>\n<p>Is the deadline close, or is a workflow down? Hand it to our <a href=\"/services/automatisation-n8n\">n8n agency</a>, then train the team to keep it going.</p>\n<p>You have never seen the tool? Start with <a href=\"/blog/n8n-c-est-quoi\">what n8n is</a>. The basics, without tying yourself to one piece of software? That is the <a href=\"/formations/automatisation\">automation and AI training course</a>. Who to train first? Decide with our <a href=\"/ressources/outils/plan-montee-en-competence-ia-equipe\">skills development plan</a>, a free PDF.</p>"
     },
     {
       "type": "cta-final",
       "background": "ink",
       "h2_fr": "Jugez-nous sur pièces : ouvrez un de nos dix modèles",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Tous ont tourné sur un vrai compte avant d'être publiés. Importez-en un et lisez sa note « Lisez-moi » : vous verrez comment nous travaillons. C'est notre meilleure référence, en attendant les premiers avis de stagiaires.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
+      "h2_en": "Judge us on the evidence: open one of our ten templates",
+      "body_fr": "Tous ont tourné sur un vrai compte avant d'être publiés. Importez-en un et lisez sa note « Lisez-moi » : vous verrez comment nous travaillons. Aucun avis de stagiaire n'est encore publié.",
+      "body_en": "All of them ran on a real account before being published. Import one and read its “Lisez-moi” note: you will see how we work. No trainee review has been published yet.",
       "cta_primary": {
         "label_fr": "Voir les dix modèles n8n",
-        "label_en": "Classer mes tâches",
+        "label_en": "See the ten n8n templates",
         "href": "/ressources/templates-n8n",
         "variant": "primary"
       },
       "reassurance_fr": "Gratuits, sans e-mail à laisser.",
-      "reassurance_en": "Gratuits, sans e-mail à laisser."
+      "reassurance_en": "Free, with no email to leave."
     },
     {
       "type": "related-cards-band",
@@ -378,13 +372,13 @@
       "type": "faq-accordion",
       "background": "paper",
       "h2_fr": "Accès, outil, suite : vos questions avant la première séance",
-      "h2_en": "Frequently asked questions",
+      "h2_en": "Access, tool, follow-up: your questions before the first session",
       "items": [
         {
           "q_fr": "Peut-on travailler sur des workflows déjà en place ?",
           "q_en": "Can we work on workflows already in place?",
-          "a_fr": "Oui, c'est le meilleur support. Le groupe les lit, repère ce qui manque, souvent une alerte ou une simple note, et le corrige pendant la session.",
-          "a_en": "Yes, it is the best material. The group reads them, spots what is missing, often an alert or a simple note, and fixes it during the session."
+          "a_fr": "Oui, c'est le meilleur support. Le groupe les lit, repère ce qui manque, souvent une alerte ou une simple note, et le corrige sur une copie, pendant la session.",
+          "a_en": "Yes, it is the best material. The group reads them, spots what is missing, often an alert or a simple note, and fixes it on a copy, during the session."
         },
         {
           "q_fr": "Que faut-il préparer ?",
@@ -395,8 +389,8 @@
         {
           "q_fr": "n8n ou Make : à quoi former l'équipe ?",
           "q_en": "n8n or Make: which one should the team learn?",
-          "a_fr": "À Make, si le service veut lire et changer ses scénarios lui-même. À n8n, si quelqu'un aime la logique ou si les données doivent rester sur votre serveur. Rien n'est choisi ? Ne réservez pas de session : l'audit gratuit de 45 minutes sert d'abord à trancher. Vous recevez sous trois jours ouvrés une cartographie écrite, avec un ou deux chantiers classés.",
-          "a_en": "Make, if the department wants to read and change its own scenarios. n8n, if someone enjoys logic or if the data must stay on your server. Nothing chosen yet? Do not book a session: the free 45-minute audit settles that first. Within three business days, you receive a written task map with one or two ranked projects."
+          "a_fr": "À Make, l'autre outil qui relie des logiciels, si le service veut lire et changer ses automatisations lui-même. À n8n, si quelqu'un aime la logique ou si les données doivent rester sur votre serveur. Rien n'est choisi ? L'audit gratuit de 45 minutes sert à trancher.",
+          "a_en": "Make, the other tool that connects software, if the department wants to read and change its automations itself. n8n, if someone enjoys logic or if the data must stay on your server. Nothing chosen yet? The free 45-minute audit is there to settle it."
         },
         {
           "q_fr": "Apprend-on à construire un agent IA ?",
@@ -413,8 +407,8 @@
         {
           "q_fr": "Et si un workflow casse après la session ?",
           "q_en": "What if a workflow breaks after the session?",
-          "a_fr": "L'alerte arrive, et l'équipe sait où regarder : c'est ce que vous êtes venus apprendre. Un suivi se demande avant le devis : il n'est pas compris.",
-          "a_en": "The alert arrives, and the team knows where to look: that is what you came to learn. Ask for a follow-up before the quote: it is not included."
+          "a_fr": "L'alerte arrive, et l'équipe sait où regarder. Si elle bloque, nous réparons à {{prix.horaire}} € HT de l'heure, ou sur les heures comprises dans un forfait de suivi, dès {{prix.maintenance.p2}} € HT par mois.",
+          "a_en": "The alert arrives, and the team knows where to look. If it is stuck, we repair at €{{prix.horaire}} excl. VAT an hour, or from the hours included in a monitoring plan, from €{{prix.maintenance.p2}} excl. VAT a month."
         }
       ]
     },
@@ -431,9 +425,9 @@
       "kicker_fr": "Formation",
       "kicker_en": "§ Training",
       "h2_fr": "Un workflow vous inquiète ? Commençons par celui-là",
-      "h2_en": "Your n8n workflows are the programme.",
-      "subtitle_fr": "Décrivez-le en trois phrases, avec le nombre de personnes à former. Simon répond sous 24 heures ouvrées, puis vous envoie le programme et le devis après un appel de 45 minutes, sans frais.",
-      "subtitle_en": "Describe it in three sentences, with the number of people to train. Simon replies within 24 business hours, then sends you the programme and the quote after a 45-minute call, free of charge.",
+      "h2_en": "A workflow worries you? Let's start with that one",
+      "subtitle_fr": "Décrivez-le en trois phrases, avec le nombre de personnes à former. Simon répond sous 24 heures ouvrées, puis vous envoie le programme et le devis après un appel de 45 minutes, sans frais. L'audit gratuit sert à choisir l'outil.",
+      "subtitle_en": "Describe it in three sentences, with the number of people to train. Simon replies within 24 business hours, then sends you the programme and the quote after a 45-minute call, free of charge. The free audit is there to choose the tool.",
       "buttons": [
         {
           "label_fr": "Demander le programme et un devis",
