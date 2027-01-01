@@ -6,7 +6,7 @@
   "description_en": "AI agent: definition, a table to tell it from a chatbot and an automation, a worked running cost, questions to ask a vendor, limits.",
   "slug": "agent-ia-definition",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -18,48 +18,48 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, « Building effective agents » (19 décembre 2024), lu le 31 décembre 2026",
+      "name": "Anthropic, « Building effective agents » (19 décembre 2024), lu le 1er janvier 2027",
       "url": "https://www.anthropic.com/engineering/building-effective-agents",
       "type": "research",
       "publishedAt": "2024-12-19"
     },
     {
-      "name": "OpenAI, documentation de l'API, page « Agents », lue le 31 décembre 2026",
+      "name": "OpenAI, documentation de l'API, page « Agents », lue le 1er janvier 2027",
       "url": "https://developers.openai.com/api/docs/guides/agents",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, conditions commerciales (en vigueur le 17 juin 2025), lues le 31 décembre 2026",
+      "name": "Anthropic, conditions commerciales (en vigueur le 17 juin 2025), lues le 1er janvier 2027",
       "url": "https://www.anthropic.com/legal/commercial-terms",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, tarifs de l'API Claude, lus le 31 décembre 2026",
+      "name": "Anthropic, tarifs de l'API Claude, lus le 1er janvier 2027",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, modèles de Claude (nombre de mots pour un million de jetons), lu le 31 décembre 2026",
+      "name": "Anthropic, modèles de Claude (nombre de mots pour un million de jetons), lu le 1er janvier 2027",
       "url": "https://platform.claude.com/docs/en/models/overview",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, « Claude Cowork and chat are now one Claude » (16 septembre 2026), lu le 31 décembre 2026",
+      "name": "Anthropic, « Claude Cowork and chat are now one Claude » (16 septembre 2026), lu le 1er janvier 2027",
       "url": "https://claude.com/resources/articles/cowork-is-now-claude",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre d'aide, ce que fait Claude depuis cette fusion, lu le 31 décembre 2026",
+      "name": "Anthropic, centre d'aide, ce que fait Claude depuis cette fusion, lu le 1er janvier 2027",
       "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, « Bringing dots to more people in ChatGPT » (2 décembre 2026), lu le 31 décembre 2026",
+      "name": "OpenAI, « Bringing dots to more people in ChatGPT » (2 décembre 2026), lu le 1er janvier 2027",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre d'aide, Claude Duet (pays ouverts), lu le 31 décembre 2026",
+      "name": "Anthropic, centre d'aide, Claude Duet (pays ouverts), lu le 1er janvier 2027",
       "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
       "type": "enterprise"
     }
@@ -90,11 +90,11 @@
     },
     {
       "q": "Combien coûte un agent IA pour une PME ?",
-      "a": "Quatre postes. La construction : chez Waimia, dès {{prix.pilote}} € HT, sur devis. L'entretien : dès {{prix.maintenance.p1}} € HT par mois. Le modèle d'IA, payé à l'usage : environ 30 dollars par mois pour 500 demandes, dans l'exemple chiffré plus haut. La relecture, la plus lourde au début : à deux minutes par demande, près de 17 heures par mois. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite."
+      "a": "Chez Waimia, dès {{prix.pilote}} € HT pour le construire, sur devis, puis dès {{prix.maintenance.p1}} € HT par mois pour l'entretenir. S'y ajoutent le modèle d'IA, payé à l'usage, environ 30 dollars par mois pour 500 demandes, et la relecture, près de 17 heures par mois à deux minutes par demande, surtout au début. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite."
     },
     {
       "q": "Combien de temps pour mettre un agent IA en service ?",
-      "a": "Cela dépend de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier. Comptez une semaine de relevé avant de commencer, quatre pour tout un service client, puis un mois de brouillons relus avant de décider. Entre les deux, la construction : chez Waimia, son délai est écrit dans votre devis."
+      "a": "Cela dépend de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier. Avant de commencer, comptez une semaine de relevé pour une seule tâche, quatre semaines pour tout un service client. Une fois l'agent en service, comptez un mois de brouillons relus avant de décider. Entre les deux, la construction : chez Waimia, son délai est écrit dans votre devis."
     }
   ],
   "faq_en": [
@@ -120,11 +120,11 @@
     },
     {
       "q": "How much does an AI agent cost for an SMB?",
-      "a": "Four items. The build: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote. Upkeep: from €{{prix.maintenance.p1}} excl. VAT a month. The AI model, paid by usage: about 30 dollars a month for 500 requests, in the worked example above. The review, the heaviest at the start: at two minutes per request, nearly 17 hours a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
+      "a": "At Waimia, from €{{prix.pilote.en}} excl. VAT to build it, on quote, then from €{{prix.maintenance.p1}} excl. VAT a month for its upkeep. On top come the AI model, paid by usage, about 30 dollars a month for 500 requests, and the review, nearly 17 hours a month at two minutes per request, mostly at the start. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
     },
     {
       "q": "How long does it take to put an AI agent into service?",
-      "a": "It depends on two things: what is already written down in your company, and the number of tools to connect. Allow one week of measuring before you start, four for a whole customer service desk, then a month of reviewed drafts before you decide. In between, the build: at Waimia, its lead time is written in your quote."
+      "a": "It depends on two things: what is already written down in your company, and the number of tools to connect. Before you start, allow one week of measuring for a single task, four weeks for a whole customer service desk. Once the agent is live, allow a month of reviewed drafts before you decide. In between, the build: at Waimia, its lead time is written in your quote."
     }
   ],
   "sections": [
@@ -143,8 +143,8 @@
           "label_en": "An agent chooses its steps for each case. An automation always follows the ones you wrote."
         },
         {
-          "label_fr": "Exemple : traiter 500 demandes par mois coûte environ 30 dollars de modèle d'IA, plus 17 heures de relecture.",
-          "label_en": "Example: handling 500 requests a month costs about 30 dollars of AI model, plus 17 hours of review."
+          "label_fr": "Chez Waimia, un agent coûte dès {{prix.pilote}} € HT à construire, puis dès {{prix.maintenance.p1}} € HT par mois. Pour 500 demandes par mois, ajoutez 30 dollars d'IA et 17 heures de relecture.",
+          "label_en": "At Waimia, an agent costs from €{{prix.pilote.en}} excl. VAT to build, then from €{{prix.maintenance.p1}} excl. VAT a month. For 500 requests a month, add 30 dollars of AI and 17 hours of review."
         },
         {
           "label_fr": "Il se trompe parfois. Envoyer, payer, supprimer : gardez ces gestes pour une personne.",
@@ -183,7 +183,7 @@
       "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "31 décembre 2026"
+      "updatedDate": "1er janvier 2027"
     },
     {
       "type": "direct-answer",
@@ -362,8 +362,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"deux-projets-de-waimia-et\">Un agent livré : douze heures de publication ramenées à une</h2>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, une entreprise adaptée, un agent Claude publie sur le site. L'équipe lui explique ce qu'elle veut dire ; il écrit la page, l'enregistre et la met en ligne. La version précédente se remet en place au besoin. Douze heures de publication tiennent en une heure de discussion (notre estimation, décembre 2026).</p>\n<p>Chez <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie de Bordeaux, l'agent prépare et l'équipe tranche. Elle demande en français ; il modifie le site, vérifie, résume ce qui change, puis attend un accord avant de publier. Là, le temps gagné n'est pas mesuré.</p>\n<p>Un troisième est en test, en conditions réelles. Pour <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, une <a href=\"/secteurs/e-commerce\">boutique en ligne</a>, il prépare les réponses du SAV à partir de la boîte mail, de la boutique et du suivi des transporteurs. Sans numéro de commande, il ne traite pas la demande. L'équipe valide chaque réponse avant l'envoi.</p>\n<h2>Où s'arrêtent les agents IA</h2>\n<ul><li>Ils ne sont pas fiables à chaque fois, et les erreurs se cumulent. Exemple : si chaque étape réussit 95 fois sur 100, une tâche de dix étapes réussit environ 60 fois sur 100. D'où l'intérêt de tâches courtes et d'une relecture.</li>\n<li>Ils ne devinent pas une règle qui n'est pas écrite : ils en inventent une. Écrire la procédure est une étape du projet à part entière.</li>\n<li>Ils n'agissent pas sans accès. Un logiciel sans export ni API, la prise qui le relie aux autres programmes, reste hors de leur portée.</li>\n<li>Ils ne portent pas une décision. Rembourser, refuser, engager l'entreprise : l'agent prépare le dossier, une personne choisit.</li>\n<li>Ils ne se passent pas de relecture, même la nuit. L'agent trie et prépare, l'équipe valide à son arrivée.</li>\n<li>Ils coûtent plus cher qu'une automatisation, car chaque étape appelle le modèle. Une tâche identique des milliers de fois par mois relève d'une <a href=\"/services/systemes-operationnels-ia\">automatisation avec l'IA</a>.</li></ul>",
-      "html_en": "<h2 id=\"deux-projets-de-waimia-et\">A delivered agent: twelve hours of publishing brought down to one</h2>\n<p>At <a href=\"/cas-clients/amploi\">Amploi</a>, an adapted company, a Claude agent publishes on the website. The team explains what it wants to say; the agent writes the page, saves it and puts it online. The previous version can be restored if needed. Twelve hours of publishing fit into one hour of conversation (our estimate, December 2026).</p>\n<p>At <a href=\"/cas-clients/createca\">Createca</a>, an art-therapy centre in Bordeaux, the agent prepares and the team settles. The team asks in French; the agent edits the site, checks, sums up what changes, then waits for approval before publishing. There, the time saved is not measured.</p>\n<p>A third one is in testing, under real conditions. For <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, an <a href=\"/secteurs/e-commerce\">online shop</a>, it prepares support replies from the mailbox, the shop and carrier tracking. Without an order number, it does not handle the request. The team approves every reply before it is sent.</p>\n<h2>What an AI agent cannot do</h2>\n<ul><li>Be reliable every time, and errors add up. Example: if each step succeeds 95 times out of 100, a ten-step task succeeds about 60 times out of 100. Hence the value of short tasks and a review.</li>\n<li>Guess a rule that is not written: it makes one up. Writing the procedure is a project step in its own right.</li>\n<li>Act without access. An application with no export and no API, the socket that connects it to other programs, stays out of reach.</li>\n<li>Own a decision. Refund, refuse, commit the company: the agent prepares the file, a person chooses.</li>\n<li>Do without review, even at night. The agent sorts and prepares, the team approves on arrival.</li>\n<li>Cost as little as an automation, because every step calls the model. A task repeated identically thousands of times a month belongs in an <a href=\"/services/systemes-operationnels-ia\">automation with AI</a>.</li></ul>",
+      "html_fr": "<h2 id=\"deux-projets-de-waimia-et\">Un agent livré : douze heures de publication ramenées à une</h2>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, une entreprise adaptée, un agent Claude publie sur le site à la demande de l'équipe, qui le pilote dans une discussion. Elle lui explique ce qu'elle veut dire ; il écrit la page, l'enregistre et la met en ligne. La version précédente se remet en place au besoin. Douze heures de publication tiennent en une heure de discussion (notre estimation, décembre 2026).</p>\n<p>Chez <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie de Bordeaux, l'agent prépare et l'équipe tranche. Elle demande en français ; il modifie le site, vérifie, résume ce qui change, puis attend un accord avant de publier. Là, le temps gagné n'est pas mesuré.</p>\n<p>Un troisième est en test, en conditions réelles. Pour <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, une <a href=\"/secteurs/e-commerce\">boutique en ligne</a>, il prépare les réponses du SAV à partir de la boîte mail, de la boutique et du suivi des transporteurs. Sans numéro de commande, il ne traite pas la demande. L'équipe valide chaque réponse avant l'envoi.</p>\n<h2>Où s'arrêtent les agents IA</h2>\n<ul><li>Ils ne sont pas fiables à chaque fois, et les erreurs se cumulent. Exemple : si chaque étape réussit 95 fois sur 100, une tâche de dix étapes réussit environ 60 fois sur 100. D'où l'intérêt de tâches courtes et d'une relecture.</li>\n<li>Ils ne devinent pas une règle qui n'est pas écrite : ils en inventent une. Écrire la procédure est une étape du projet à part entière.</li>\n<li>Ils n'agissent pas sans accès. Un logiciel sans export ni API, la prise qui le relie aux autres programmes, reste hors de leur portée.</li>\n<li>Ils ne portent pas une décision. Rembourser, refuser, engager l'entreprise : l'agent prépare le dossier, une personne choisit.</li>\n<li>Ils ne se passent pas de relecture, même la nuit. L'agent trie et prépare, l'équipe valide à son arrivée.</li>\n<li>Ils coûtent plus cher qu'une automatisation, car chaque étape appelle le modèle. Une tâche identique des milliers de fois par mois relève d'une <a href=\"/services/systemes-operationnels-ia\">automatisation avec l'IA</a>.</li></ul>",
+      "html_en": "<h2 id=\"deux-projets-de-waimia-et\">A delivered agent: twelve hours of publishing brought down to one</h2>\n<p>At <a href=\"/cas-clients/amploi\">Amploi</a>, an adapted company, a Claude agent publishes on the website at the request of the team, which steers it in a conversation. The team explains what it wants to say; the agent writes the page, saves it and puts it online. The previous version can be restored if needed. Twelve hours of publishing fit into one hour of conversation (our estimate, December 2026).</p>\n<p>At <a href=\"/cas-clients/createca\">Createca</a>, an art-therapy centre in Bordeaux, the agent prepares and the team settles. The team asks in French; the agent edits the site, checks, sums up what changes, then waits for approval before publishing. There, the time saved is not measured.</p>\n<p>A third one is in testing, under real conditions. For <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a>, an <a href=\"/secteurs/e-commerce\">online shop</a>, it prepares support replies from the mailbox, the shop and carrier tracking. Without an order number, it does not handle the request. The team approves every reply before it is sent.</p>\n<h2>What an AI agent cannot do</h2>\n<ul><li>Be reliable every time, and errors add up. Example: if each step succeeds 95 times out of 100, a ten-step task succeeds about 60 times out of 100. Hence the value of short tasks and a review.</li>\n<li>Guess a rule that is not written: it makes one up. Writing the procedure is a project step in its own right.</li>\n<li>Act without access. An application with no export and no API, the socket that connects it to other programs, stays out of reach.</li>\n<li>Own a decision. Refund, refuse, commit the company: the agent prepares the file, a person chooses.</li>\n<li>Do without review, even at night. The agent sorts and prepares, the team approves on arrival.</li>\n<li>Cost as little as an automation, because every step calls the model. A task repeated identically thousands of times a month belongs in an <a href=\"/services/systemes-operationnels-ia\">automation with AI</a>.</li></ul>",
       "figures": [
         {
           "src": "/images/illustrations/ds/agent-ia-definition-v3-cadran-paper.webp",
@@ -424,50 +424,65 @@
     {
       "type": "editorial-table-block",
       "background": "paper-3",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Example",
-      "heading_fr": "Ce que coûte l'usage : 30 dollars par mois pour 500 demandes",
-      "heading_en": "What running it costs: 30 dollars a month for 500 requests",
-      "caption_fr": "Retenez 30 dollars par mois, soit 6 centimes de dollar par demande : c'est l'agent qui prépare les réponses. L'autre ligne coûte moins cher parce que le travail n'est pas le même : elle range, et c'est vous qui répondez.",
-      "caption_en": "Remember 30 dollars a month, or 6 cents per request: that is the agent that prepares the replies. The other line costs less because the job is not the same: it files, and you are the one who replies.",
+      "anchor": "ce-que-coute-l-usage",
+      "kicker_fr": "§ Prix",
+      "kicker_en": "§ Price",
+      "heading_fr": "Coût d'un agent IA : dès {{prix.pilote}} € HT, puis dès {{prix.maintenance.p1}} € HT par mois, plus l'IA et la relecture",
+      "heading_en": "What an AI agent costs: from €{{prix.pilote.en}} excl. VAT, then from €{{prix.maintenance.p1}} excl. VAT a month, plus the AI and the review",
+      "caption_fr": "Les deux premiers prix sont ceux de Waimia. Les deux autres lignes viennent d'un exemple : un agent qui prépare la réponse à 500 demandes par mois. La relecture n'est sur aucune facture, et c'est souvent le poste le plus lourd : deux minutes par demande, pour quelqu'un de chez vous.",
+      "caption_en": "The first two prices are Waimia's. The other two lines come from an example: an agent that prepares the reply to 500 requests a month. The review is on no invoice, and it is often the heaviest item: two minutes per request, for someone in your team.",
       "columns_fr": [
-        "Le travail confié à l'IA",
-        "Ce que vous recevez",
-        "Pour une demande",
-        "Par mois, pour 500 demandes"
+        "Le poste",
+        "Combien",
+        "Ce que cela couvre"
       ],
       "columns_en": [
-        "The job given to the AI",
-        "What you get",
-        "For one request",
-        "Per month, for 500 requests"
+        "The item",
+        "How much",
+        "What it covers"
       ],
       "rows_fr": [
         [
-          "Une automatisation range la demande",
-          "Une étiquette : retard, retour, facture. Vous répondez.",
-          "Un appel au modèle, moins d'un centime",
-          "0,25 dollar"
+          "Construire l'agent",
+          "Dès {{prix.pilote}} € HT, une fois",
+          "Sur devis : le relier à vos logiciels, écrire ses règles, l'essayer sur vos données"
         ],
         [
-          "Un agent prépare la réponse",
-          "Un brouillon, commande et suivi vérifiés. Vous relisez.",
-          "Six appels au modèle, 6 centimes de dollar",
-          "30 dollars"
+          "L'entretenir",
+          "Dès {{prix.maintenance.p1}} € HT par mois",
+          "Un contrôle chaque mois, {{prix.hebergement}} € de frais d'hébergement compris"
+        ],
+        [
+          "Faire tourner le modèle d'IA",
+          "Environ 30 dollars par mois",
+          "500 demandes, 6 centimes de dollar chacune"
+        ],
+        [
+          "Relire ses brouillons",
+          "Près de 17 heures par mois",
+          "500 réponses, deux minutes chacune, surtout au début"
         ]
       ],
       "rows_en": [
         [
-          "An automation files the request",
-          "A label: late, return, invoice. You reply.",
-          "One model call, less than a cent",
-          "0.25 dollars"
+          "Building the agent",
+          "From €{{prix.pilote.en}} excl. VAT, once",
+          "On quote: connecting it to your applications, writing its rules, testing it on your data"
         ],
         [
-          "An agent prepares the reply",
-          "A draft, with order and tracking checked. You review.",
-          "Six model calls, 6 cents",
-          "30 dollars"
+          "Its upkeep",
+          "From €{{prix.maintenance.p1}} excl. VAT a month",
+          "A check every month, €{{prix.hebergement}} of hosting costs included"
+        ],
+        [
+          "Running the AI model",
+          "About 30 dollars a month",
+          "500 requests, 6 cents each"
+        ],
+        [
+          "Reviewing its drafts",
+          "Nearly 17 hours a month",
+          "500 replies, two minutes each, mostly at the start"
         ]
       ],
       "variant": "editorial"
@@ -475,8 +490,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-3",
-      "html_fr": "<p>Ces montants ne couvrent que le modèle d'IA. Un vendeur vous facturera en plus <a href=\"/ressources/guides/cout-projet-ia-pme\">la construction, puis l'entretien</a>. Chez Waimia : dès {{prix.pilote}} € HT une fois, sur devis, puis dès {{prix.maintenance.p1}} € HT par mois. Nous refacturons l'usage du modèle au coût réel, sans marge.</p>\n<p>Le poste le plus lourd est souvent la relecture. À deux minutes par demande, 500 demandes prennent près de 17 heures par mois à la personne qui valide.</p>\n<p>Le calcul, hors taxes, suit les <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">prix d'Anthropic</a> de décembre 2026 : un appel à Claude Haiku 5.5, un petit modèle, pour ranger ; six à <a href=\"/ressources/guides/quel-modele-claude-choisir\">Claude Sonnet 5.6</a>, plus capable, pour préparer la réponse. À chaque appel, le modèle lit 3 000 jetons, environ 1 650 mots, et en écrit 400. Un jeton est un morceau de mot.</p>",
-      "html_en": "<p>These amounts cover only the AI model. A vendor will also charge you for <a href=\"/ressources/guides/cout-projet-ia-pme\">the build, then the upkeep</a>. At Waimia: from €{{prix.pilote.en}} excl. VAT once, on quote, then from €{{prix.maintenance.p1}} excl. VAT a month. We re-invoice model usage at actual cost, with no margin.</p>\n<p>The heaviest item is often the review. At two minutes per request, 500 requests take nearly 17 hours a month from the person who approves.</p>\n<p>The sum, excluding tax, follows <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's prices</a> of December 2026: one call to Claude Haiku 5.5, a small model, to file; six to <a href=\"/ressources/guides/quel-modele-claude-choisir\">Claude Sonnet 5.6</a>, a more capable one, to prepare the reply. At each call, the model reads 3,000 tokens, about 1,650 words, and writes 400. A token is a piece of a word.</p>"
+      "html_fr": "<p>Un autre vendeur vous facturera aussi <a href=\"/ressources/guides/cout-projet-ia-pme\">la construction, puis l'entretien</a> : demandez les deux montants avant de signer. Nous refacturons l'usage du modèle au coût réel, sans marge.</p>\n<p>Le modèle se paie au jeton, un morceau de mot, en dollars et hors taxes. <a href=\"/ressources/guides/quel-modele-claude-choisir\">Claude Sonnet 5.6</a> coûte 2 dollars le million de jetons lus et 10 dollars le million écrits (<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">prix d'Anthropic</a>, janvier 2027). L'agent l'appelle six fois par demande ; chaque fois, il lit 3 000 jetons, environ 1 650 mots, et en écrit 400.</p>\n<p>Notre calcul pour 500 demandes : 9 millions de jetons lus, soit 18 dollars, et 1,2 million écrits, soit 12 dollars. Une automatisation qui range la demande sans y répondre revient à 0,25 dollar : un seul appel à Claude Haiku 5.5, un petit modèle à 0,10 et 0,50 dollar le million. Mais c'est vous qui répondez.</p>",
+      "html_en": "<p>Another vendor will also charge you for <a href=\"/ressources/guides/cout-projet-ia-pme\">the build, then the upkeep</a>: ask for both amounts before you sign. We re-invoice model usage at actual cost, with no margin.</p>\n<p>The model is paid per token, a piece of a word, in dollars and excluding tax. <a href=\"/ressources/guides/quel-modele-claude-choisir\">Claude Sonnet 5.6</a> costs 2 dollars per million tokens read and 10 dollars per million written (<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's prices</a>, January 2027). The agent calls it six times per request; each time, it reads 3,000 tokens, about 1,650 words, and writes 400.</p>\n<p>Our sum for 500 requests: 9 million tokens read, or 18 dollars, and 1.2 million written, or 12 dollars. An automation that files the request without replying comes to 0.25 dollars: a single call to Claude Haiku 5.5, a small model at 0.10 and 0.50 dollars per million. But you are the one who replies.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -593,6 +608,12 @@
       ]
     },
     {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<p>Une réponse vous laisse un doute ? Parlons-en pendant <a href=\"/audit-ia-pme\">l'audit gratuit</a> : 45 minutes en visio, et vous saurez, par écrit, s'il vous faut un agent, une automatisation, ou ni l'un ni l'autre.</p>",
+      "html_en": "<p>One of the answers leaves you in doubt? Let's talk about it during <a href=\"/audit-ia-pme\">the free audit</a>: 45 minutes by video call, and you will know, in writing, whether you need an agent, an automation, or neither.</p>"
+    },
+    {
       "type": "process-steps",
       "background": "paper-3",
       "kicker_fr": "§ Méthode Waimia",
@@ -605,8 +626,8 @@
         {
           "title_fr": "Choisir une tâche",
           "title_en": "Choose one task",
-          "body_fr": "Une seule, fréquente, en texte libre, dont le résultat se relit en moins de deux minutes. Chronométrez dix de ces e-mails pendant une semaine ordinaire : ce sera votre point de départ.",
-          "body_en": "Only one, frequent, in free text, whose result can be reviewed in under two minutes. Time ten of these emails during an ordinary week: that will be your starting point.",
+          "body_fr": "Prenez une seule tâche : fréquente, en texte libre, et dont le résultat se relit en moins de deux minutes. Chronométrez dix de ces e-mails pendant une semaine ordinaire : ce sera votre point de départ.",
+          "body_en": "Take a single task: frequent, in free text, and whose result can be reviewed in under two minutes. Time ten of these emails during an ordinary week: that will be your starting point.",
           "meta_fr": "Une semaine de relevé",
           "meta_en": "One week of measuring"
         },
@@ -723,15 +744,15 @@
         },
         {
           "q_fr": "Combien coûte un agent IA pour une PME ?",
-          "a_fr": "Quatre postes. La construction : chez Waimia, dès {{prix.pilote}} € HT, sur devis. L'entretien : dès {{prix.maintenance.p1}} € HT par mois. Le modèle d'IA, payé à l'usage : environ 30 dollars par mois pour 500 demandes, dans l'exemple chiffré plus haut. La relecture, la plus lourde au début : à deux minutes par demande, près de 17 heures par mois. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite.",
+          "a_fr": "Chez Waimia, dès {{prix.pilote}} € HT pour le construire, sur devis, puis dès {{prix.maintenance.p1}} € HT par mois pour l'entretenir. S'y ajoutent le modèle d'IA, payé à l'usage, environ 30 dollars par mois pour 500 demandes, et la relecture, près de 17 heures par mois à deux minutes par demande, surtout au début. Si le périmètre reste flou, un cadrage de 10 heures, à {{prix.sprint}} € HT, livre un premier résultat testé sur vos données et chiffre la suite.",
           "q_en": "How much does an AI agent cost for an SMB?",
-          "a_en": "Four items. The build: at Waimia, from €{{prix.pilote.en}} excl. VAT, on quote. Upkeep: from €{{prix.maintenance.p1}} excl. VAT a month. The AI model, paid by usage: about 30 dollars a month for 500 requests, in the worked example above. The review, the heaviest at the start: at two minutes per request, nearly 17 hours a month. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
+          "a_en": "At Waimia, from €{{prix.pilote.en}} excl. VAT to build it, on quote, then from €{{prix.maintenance.p1}} excl. VAT a month for its upkeep. On top come the AI model, paid by usage, about 30 dollars a month for 500 requests, and the review, nearly 17 hours a month at two minutes per request, mostly at the start. If the scope is still unclear, a 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, delivers a first result tested on your data and costs the rest."
         },
         {
           "q_fr": "Combien de temps pour mettre un agent IA en service ?",
           "q_en": "How long does it take to put an AI agent into service?",
-          "a_fr": "Cela dépend de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier. Comptez une semaine de relevé avant de commencer, quatre pour tout un service client, puis un mois de brouillons relus avant de décider. Entre les deux, la construction : chez Waimia, son délai est écrit dans votre devis.",
-          "a_en": "It depends on two things: what is already written down in your company, and the number of tools to connect. Allow one week of measuring before you start, four for a whole customer service desk, then a month of reviewed drafts before you decide. In between, the build: at Waimia, its lead time is written in your quote."
+          "a_fr": "Cela dépend de deux choses : ce qui est déjà écrit chez vous, et le nombre d'outils à relier. Avant de commencer, comptez une semaine de relevé pour une seule tâche, quatre semaines pour <a href=\"/ressources/guides/agent-sav-architecture\">tout un service client</a>. Une fois l'agent en service, comptez un mois de brouillons relus avant de décider. Entre les deux, la construction : chez Waimia, son délai est écrit dans votre devis.",
+          "a_en": "It depends on two things: what is already written down in your company, and the number of tools to connect. Before you start, allow one week of measuring for a single task, four weeks for <a href=\"/ressources/guides/agent-sav-architecture\">a whole customer service desk</a>. Once the agent is live, allow a month of reviewed drafts before you decide. In between, the build: at Waimia, its lead time is written in your quote."
         }
       ]
     },
