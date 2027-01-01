@@ -1,5 +1,5 @@
 const IDENTITE = 'Waimia est une agence IA pour TPE et PME, basée à Bordeaux et active à distance partout en France.';
-const DROITS = '© 2026 Waimia';
+const DROITS = `© ${new Date().getFullYear()} Waimia`;
 const LEGAUX = [{ nom: 'Mentions légales', slug: '/mentions-legales' }, { nom: 'CGV', slug: '/cgv' }, { nom: 'Confidentialité', slug: '/politique-confidentialite' }];
 
 export default {
