@@ -71,6 +71,8 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - `/blog/impulsion-ia-2027-dialogue-social` laissé tel quel (dépublié). Pour défaire : rien à défaire.
 - PR #198 (`seo/brave-memoire`) laissée de côté : ce n'est pas une branche `feat/seo-*`.
 
+**CI et production** : `origin/main` inchangé avant le push (aucun rebase). Push direct sur `main` de `390e7e9f` (contenu, https://github.com/virtuoseweb/waimia-web/commit/390e7e9f903efa10200eec255cd0cd9d8606ed33), puis commit de suivi (calendrier, journal). Résultat de la CI et contrôle de waimia.com : dans le compte rendu de la session.
+
 ### 2026-12-31 (session de production du jeudi, 2026-W53, collecte du 30 décembre 2026)
 
 **Données** : `freshness.mjs` : « FRAÎCHE · semaine 2026-W53 · generatedAt 2026-12-30T06:44:26.490Z · collecte complète de 24 h (limite : 48 h). Réponses IA de Google (gsc-generative-ai) : ok ». Collecte non relancée. **Umami : alerte** : `status: navigateur_injoignable` (lecture du 27 décembre), dernière lecture `ok` du 13 décembre 2026, deuxième semaine sans mesure d'audience. PR ouverte : #198 (`seo/brave-memoire`), aucune branche `feat/seo-*`. Aucun commit « SEO 2026-12-31 » avant la session.
