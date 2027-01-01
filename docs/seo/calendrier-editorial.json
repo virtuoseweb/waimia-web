@@ -6123,6 +6123,29 @@
       "mesureAttendue": "/services/seo-local, requêtes « consultant seo local » et « freelance seo local » : la page a 3 impressions, position 3,3, et aucune ligne dans byPageQuery sur 28 jours (collecte du 30 décembre 2026). Attendu : premières impressions sur l’une des deux requêtes. À juger à partir de 2027-W03.",
       "resultat": null,
       "origine": "docs/state/32-strategie.md, 6.5, quatrième ligne, et 2.2 (« freelance seo local », 260 recherches) ; aucune entrée du calendrier ne visait la page depuis le 26 décembre 2026. Ajouté le 31 décembre 2026."
+    },
+    {
+      "id": "w53-correction-loi-finances-2027",
+      "type": "révision",
+      "titreProvisoire": "Loi de finances pour 2027 promulguée : taux du crédit d'impôt jardinage et CPF corrigés",
+      "requeteCible": "création site internet paysagiste",
+      "intention": "Savoir quoi écrire sur le crédit d'impôt des petits travaux de jardinage en 2027, et ce que la loi change au CPF.",
+      "urlCible": "/services/site-internet-artisan",
+      "angle": "Page devenue fausse (runbook 4, point 1 ; 4.1, règle 4) : trois pages servies disaient la loi de finances pour 2027 « soumise au Conseil constitutionnel » et le taux du jardinage incertain. Décision n° 2026-919 DC du 30 décembre 2026, loi n° 2026-1330 promulguée le 30 décembre (JO du 31), Service Public à jour de cette loi : 50 % en 2027, l'amendement I-CF376 (40 %) n'a pas été repris. Corrigés le jour même : /services/site-internet-artisan (partie paysagiste et FAQ, FR et EN), /ressources/guides/financement-formation-ia-opco (majoration de la participation au CPF, d'après le texte de lecture définitive) et /ressources/guides/aides-financement-projet-ia (état de la loi). /blog/impulsion-ia-2027-dialogue-social porte la même phrase, mais il est dépublié et redirigé vers le guide des aides : non modifié.",
+      "sourcesALire": [
+        "https://www.conseil-constitutionnel.fr/decision/2026/2026919DC.htm",
+        "https://www.senat.fr/dossier-legislatif/pjlf2027.html",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F12",
+        "https://www.assemblee-nationale.fr/dyn/opendata/DECLANR5L17B3663-N0.html",
+        "https://www.legifiscal.fr/actualites-fiscales/4817-loi-finances-2027-conseil-constitutionnel-valide-essentiel-plafond-indemnites-rupture.html",
+        "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/services/site-internet-artisan, requête « création site internet paysagiste » : invisible (0 impression sur 28 jours, collecte du 30 décembre 2026). Attendu : premières impressions. À juger à partir de 2027-W03.",
+      "resultat": null,
+      "origine": "Décision du Conseil constitutionnel n° 2026-919 DC du 30 décembre 2026 et promulgation de la loi n° 2026-1330 (dossier du Sénat), lues le 1er janvier 2027 ; grep « Conseil constitutionnel » dans src/content : trois pages servies le disaient encore saisi. Ajouté le 1er janvier 2027."
     }
   ]
 }
