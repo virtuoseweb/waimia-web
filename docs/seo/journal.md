@@ -75,7 +75,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Garantie de Waimia non écrite dans la page, faute de source. Pour défaire : l'ajouter quand Simon la fixe.
 - PR #198 (`seo/brave-memoire`) laissée de côté : ce n'est pas une branche `feat/seo-*`.
 
-**CI et production** : voir le compte rendu de la session.
+**CI et production** : collecte relancée arrivée pendant la session (`0a1e37f`, `docs/seo/data/` seulement ; `freshness.mjs` : « FRAÎCHE · semaine 2026-W53 · generatedAt 2027-01-02T06:44:02.011Z », toutes les étapes `ok`) ; rebase sans rebuild. Push direct sur `main` de `facc8e8b` (contenu, https://github.com/virtuoseweb/waimia-web/commit/facc8e8bea51af1d6b1c392a5402ad1c020007f1), puis commit de suivi (calendrier, journal). KPI de la collecte du 2 janvier (lus, pas analysés : session de production) : 28 jours, clics 61 (-2), impressions 27 097 (+77,5 %), position 27,5 (-1,4, gain) ; 230 pages indexées sur 270 ; Indexing API 126 notifications, `soumis`. Résultat de la CI et contrôle de waimia.com : dans le compte rendu de la session.
 
 ### 2027-01-01 (session de production du vendredi, 2026-W53, collecte du 30 décembre 2026)
 
