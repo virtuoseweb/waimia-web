@@ -6146,6 +6146,31 @@
       "mesureAttendue": "/services/site-internet-artisan, requête « création site internet paysagiste » : invisible (0 impression sur 28 jours, collecte du 30 décembre 2026). Attendu : premières impressions. À juger à partir de 2027-W03.",
       "resultat": null,
       "origine": "Décision du Conseil constitutionnel n° 2026-919 DC du 30 décembre 2026 et promulgation de la loi n° 2026-1330 (dossier du Sénat), lues le 1er janvier 2027 ; grep « Conseil constitutionnel » dans src/content : trois pages servies le disaient encore saisi. Ajouté le 1er janvier 2027."
+    },
+    {
+      "id": "w53-revision-sur-mesure-entreprise-dev-web",
+      "type": "révision",
+      "titreProvisoire": "Entreprise de développement web, agence ou freelance : prix et ce que vous recevez",
+      "requeteCible": "développement web sur mesure",
+      "intention": "Choisir à qui confier le développement de son site, et à quel prix.",
+      "urlCible": "/services/sur-mesure-headless",
+      "angle": "Cinquième des vingt pages de 32-strategie.md 6.5 (« 6 liens reçus sur 10 ; mots absents (2.2) » : « entreprise de développement web », « développement site internet »). Les premiers résultats lus le 2 janvier 2027 donnent des médianes (La Fabrique du Net : 15 000 € pour le développement web, 5 000 € pour un site) et des listes de critères générales ; aucun ne dit qui change un texte après la livraison, ni ce qu'un dépôt Git change à la propriété du code. Ajout : partie « Entreprise de développement web, agence ou freelance » (définition, tableau freelance, agence de création, entreprise de développement web et Waimia : prix relevé, ce que vous gardez, qui change un texte ; exemple illustratif sur quinze jours aux moyennes Malt ; six questions avant de signer ; quand ne pas l'acheter), question de FAQ, lien entrant depuis le guide du cahier des charges (guide du silo) et lien vers le pilier.",
+      "sourcesALire": [
+        "https://www.lafabriquedunet.fr/agences/pages/agences-developpement-web/tarifs",
+        "https://www.lafabriquedunet.fr/agences/pages/agences-developpement-web/guide",
+        "https://www.lafabriquedunet.fr/agences/tendances/a-qui-sadresser-pour-creer-un-site-web-sur-mesure",
+        "https://www.malt.fr/t/barometre-tarifs/tech/developpeur-backend/developpeur-fullstack",
+        "https://digitiz.fr/blog/site-internet-sur-mesure",
+        "https://lucasfonseque.fr/creation-site-internet/site-sur-mesure/",
+        "https://www.ziema.fr/lp/logiciel-metier",
+        "https://www.kayro.ai/agence-de-developpement-ia"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/services/sur-mesure-headless, requêtes « entreprise de développement web » et « développement site internet » : aucune ligne pour ces requêtes dans byPageQuery sur 28 jours (collecte du 30 décembre 2026). Attendu : premières impressions sur l'une des deux. À juger à partir de 2027-W03.",
+      "resultat": null,
+      "origine": "docs/state/32-strategie.md, 6.5, cinquième ligne, et 2.2 (« entreprise de développement web », 480 ; « développement site internet », 390) ; aucune entrée du calendrier ne visait la page depuis le 26 décembre 2026. Ajouté le 2 janvier 2027."
     }
   ]
 }
