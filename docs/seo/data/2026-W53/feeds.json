@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T06:51:51.667Z",
+  "generatedAt": "2027-01-02T06:52:34.917Z",
   "windowDays": 8,
   "feedCount": 26,
   "feedsInError": [],
-  "entryCount": 93,
+  "entryCount": 62,
   "byTheme": {
-    "automatisation-agents": 40,
-    "seo-geo": 25,
-    "editeurs": 28
+    "automatisation-agents": 33,
+    "editeurs": 10,
+    "seo-geo": 19
   },
   "sources": [
     {
@@ -21,8 +21,8 @@
       "total": 1492,
       "undated": 0,
       "newest": "2026-12-23T00:00:00.000Z",
-      "inWindow": 4,
-      "kept": 4
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "n8n-blog",
@@ -35,8 +35,8 @@
       "total": 15,
       "undated": 0,
       "newest": "2026-12-28T16:18:02.000Z",
-      "inWindow": 8,
-      "kept": 8
+      "inWindow": 1,
+      "kept": 1
     },
     {
       "id": "n8n-annonces",
@@ -48,9 +48,9 @@
       "format": "rss",
       "total": 25,
       "undated": 0,
-      "newest": "2026-12-29T08:07:08.000Z",
-      "inWindow": 11,
-      "kept": 8
+      "newest": "2027-01-01T15:14:44.000Z",
+      "inWindow": 6,
+      "kept": 6
     },
     {
       "id": "make-news",
@@ -77,8 +77,8 @@
       "total": 101,
       "undated": 0,
       "newest": "2026-12-22T12:00:42.000Z",
-      "inWindow": 1,
-      "kept": 1
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "google-ai",
@@ -105,8 +105,8 @@
       "total": 25,
       "undated": 0,
       "newest": "2026-12-23T05:00:00.000Z",
-      "inWindow": 4,
-      "kept": 4
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "hacker-news",
@@ -118,9 +118,9 @@
       "format": "rss",
       "total": 20,
       "undated": 0,
-      "newest": "2026-12-30T04:39:27.000Z",
-      "inWindow": 2,
-      "kept": 2
+      "newest": "2027-01-02T05:49:21.000Z",
+      "inWindow": 4,
+      "kept": 4
     },
     {
       "id": "cnil",
@@ -202,7 +202,7 @@
       "format": "rss",
       "total": 10,
       "undated": 0,
-      "newest": "2026-12-29T10:01:22.000Z",
+      "newest": "2026-12-31T11:47:36.000Z",
       "inWindow": 0,
       "kept": 0
     },
@@ -244,7 +244,7 @@
       "format": "rss",
       "total": 15,
       "undated": 0,
-      "newest": "2026-12-29T18:03:00.000Z",
+      "newest": "2027-01-01T13:01:00.000Z",
       "inWindow": 15,
       "kept": 10
     },
@@ -258,9 +258,9 @@
       "format": "rss",
       "total": 20,
       "undated": 0,
-      "newest": "2026-12-29T21:25:48.000Z",
-      "inWindow": 17,
-      "kept": 10
+      "newest": "2026-12-30T21:09:25.000Z",
+      "inWindow": 6,
+      "kept": 6
     },
     {
       "id": "abondance",
@@ -273,8 +273,8 @@
       "total": 20,
       "undated": 0,
       "newest": "2026-12-29T10:19:13.000Z",
-      "inWindow": 4,
-      "kept": 4
+      "inWindow": 2,
+      "kept": 2
     },
     {
       "id": "langchain-blog",
@@ -286,8 +286,8 @@
       "format": "rss",
       "total": 100,
       "undated": 0,
-      "newest": "2026-12-29T20:05:45.000Z",
-      "inWindow": 10,
+      "newest": "2026-12-31T00:55:54.000Z",
+      "inWindow": 7,
       "kept": 6
     },
     {
@@ -300,8 +300,8 @@
       "format": "atom",
       "total": 30,
       "undated": 0,
-      "newest": "2026-12-30T01:28:11.000Z",
-      "inWindow": 17,
+      "newest": "2027-01-01T23:58:18.000Z",
+      "inWindow": 15,
       "kept": 10
     },
     {
@@ -315,8 +315,8 @@
       "total": 10,
       "undated": 0,
       "newest": "2026-12-24T10:00:00.000Z",
-      "inWindow": 4,
-      "kept": 4
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "actuia",
@@ -342,9 +342,9 @@
       "format": "rss",
       "total": 50,
       "undated": 0,
-      "newest": "2026-12-29T15:28:04.000Z",
-      "inWindow": 16,
-      "kept": 10
+      "newest": "2026-12-31T14:45:00.000Z",
+      "inWindow": 8,
+      "kept": 8
     },
     {
       "id": "jdn-ia",
@@ -357,8 +357,8 @@
       "total": 60,
       "undated": 0,
       "newest": "2026-12-23T07:52:29.000Z",
-      "inWindow": 1,
-      "kept": 1
+      "inWindow": 0,
+      "kept": 0
     },
     {
       "id": "blog-du-moderateur",
@@ -370,21 +370,341 @@
       "format": "rss",
       "total": 30,
       "undated": 0,
-      "newest": "2026-12-30T06:00:31.000Z",
-      "inWindow": 6,
-      "kept": 6
+      "newest": "2026-12-31T06:00:47.000Z",
+      "inWindow": 4,
+      "kept": 4
     }
   ],
   "entries": [
     {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "date": "2026-12-30T04:39:27.000Z",
-      "summary": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 121 # Comments: 46",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "date": "2027-01-02T01:14:47.000Z",
+      "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 166 # Comments: 78",
       "source": "Hacker News (une)",
       "sourceId": "hacker-news",
       "theme": "automatisation-agents",
       "lang": "en"
+    },
+    {
+      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "link": "https://www.heliosinc.ai/engineer",
+      "date": "2027-01-01T21:00:50.000Z",
+      "summary": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "date": "2027-01-01T20:54:03.000Z",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 199 # Comments: 32",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "date": "2027-01-01T16:38:30.000Z",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 290 # Comments: 106",
+      "source": "Hacker News (une)",
+      "sourceId": "hacker-news",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Workflow colors",
+      "link": "https://community.n8n.io/t/workflow-colors/344218",
+      "date": "2027-01-01T15:14:44.000Z",
+      "summary": "Hi n8n team, I run a large overview workflow with about 170 nodes, each representing a workflow in a different category (AI, Mira, Video, Jura and so on). The canvas is very hard to read because every node looks the same. I would like to set a color on the node frame (the border…",
+      "source": "n8n Community · Announcements",
+      "sourceId": "n8n-annonces",
+      "theme": "editeurs",
+      "lang": "en"
+    },
+    {
+      "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+      "link": "https://www.seroundtable.com/video-01-01-2027-42882.html",
+      "date": "2027-01-01T13:01:00.000Z",
+      "summary": "In the 2027 New Year's edition of the SEO video recap, I covered how John Mueller of Google spoke about using tools to get ahead of the affiliate-content-problem. He also explained how to properly remove AI content, and on reverting...",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Google's John Mueller Working On New Year's Day 2027, Again",
+      "link": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
+      "date": "2027-01-01T11:35:00.000Z",
+      "summary": "John Mueller, the Google Search Relations team lead, is once again responding to SEOs and webmasters on New Year's. He does this pretty much every year, like he also does on Christmas, to see if any of the industry needs help during the holidays.",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "date": "2027-01-01T01:39:12.000Z",
+      "summary": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "date": "2026-12-31T23:47:39.000Z",
+      "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "date": "2026-12-31T23:33:36.000Z",
+      "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 .…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Google New Year's Day 2027 Doodle",
+      "link": "https://www.seroundtable.com/new-years-day-2027-google-logo-42881.html",
+      "date": "2026-12-31T19:02:00.000Z",
+      "summary": "Here is the New Year's Day 2027 Google Doodle that will go live on Google.com when the calendar flips over from 2026 to 2027. We already covered the Google New Year's Eve 2026 Doodle and here is the New Year's Day 2027 Google Doodle.",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Daily Search Forum Recap: December 31, 2026",
+      "link": "https://www.seroundtable.com/recap-12-31-2026-42880.html",
+      "date": "2026-12-31T15:00:00.000Z",
+      "summary": "Here is a recap of what happened in the search forums today...",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "IA vocale : 2027, l'année du passage à l'échelle dans les entreprises",
+      "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-vocale-2027-l-annee-du-passage-a-l-echelle-dans-les-entreprises",
+      "date": "2026-12-31T14:45:00.000Z",
+      "summary": "En deux semaines, Google, Meta, OpenAI et Alibaba ont présenté de nouveaux modèles de conversation en temps réel. Plus de la moitié des multinationales interrogées par Avoxi et Metrigy utilisent déjà des agents vocaux, et 92 % en utilisent ou prévoient de le faire d'ici deux…",
+      "source": "Le Monde Informatique · Intelligence artificielle",
+      "sourceId": "lemondeinformatique-ia",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "Sur Android, Gemini pourrait poursuivre les conversations hors ligne avec Gemma 4",
+      "link": "https://www.lemondeinformatique.fr/donnees-ia/sur-android-gemini-pourrait-poursuivre-les-conversations-hors-ligne-avec-gemma-4",
+      "date": "2026-12-31T13:45:00.000Z",
+      "summary": "Une analyse du code de l'application Google sur Android révèle des travaux sur un mode hors ligne de Gemini reposant sur une version téléchargeable de Gemma 4. La possibilité de passer d'un modèle local à un modèle hébergé dans le cloud au cours d'une même conversation soulève…",
+      "source": "Le Monde Informatique · Intelligence artificielle",
+      "sourceId": "lemondeinformatique-ia",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "Google's John Mueller On Removing AI Content From Your Web Site",
+      "link": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+      "date": "2026-12-31T12:51:00.000Z",
+      "summary": "John Mueller from Google provided advice on removing AI-generated content from your website. This was in response to a site that posted over 100,000 AI-generated pages and then began removing the content.",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+      "link": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+      "date": "2026-12-31T12:41:00.000Z",
+      "summary": "OpenAI updated its ChatGPT Ads policies and best practices to say it prohibits Instagram URLs for the destination URL of the ads. It now says, \"Advertiser URLs and ad landing pages may not link to Instagram or directly to messaging chats or groups, including through redirects.\"",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
+      "link": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
+      "date": "2026-12-31T12:35:00.000Z",
+      "summary": "OpenAI seems to be copying Google's new AI referrer URL, which is only shown in the Google UK search results. These are shown in the ChatGPT search results, which may imply OpenAI is still copying Google's Search results.",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "What We're Watching & Reading At The Search Engine Roundtable - 2026 Edition",
+      "link": "https://www.seroundtable.com/what-were-watching-reading-42853.html",
+      "date": "2026-12-31T12:31:00.000Z",
+      "summary": "I've already shared who in the search community we are citing the most often, but beyond that, I wanted to share the websites and sources we are reading and sharing the most across the Search Engine Roundtable in 2026. Most of this content goes not just into stories I cover here…",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Top Contributors To The Search Engine Roundtable In 2026",
+      "link": "https://www.seroundtable.com/2026-top-contributors-to-ser-42852.html",
+      "date": "2026-12-31T12:21:00.000Z",
+      "summary": "The Search Engine Roundtable is made up of what you, the search community, are talking about. What are you, the search community, noticing in the search results, whether it be ranking changes, user interface changes, or beyond...",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Most Commented Search Engine Roundtable Articles - 2026 Edition",
+      "link": "https://www.seroundtable.com/most-commented-articles-2026-42851.html",
+      "date": "2026-12-31T12:11:00.000Z",
+      "summary": "Here are the most popular articles on the Search Engine Roundtable by number of comments. In other words, these are the articles with the most comments posted in 2026.",
+      "source": "Search Engine Roundtable",
+      "sourceId": "seroundtable",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "SpaceX aurait utilisé Claude pour entraîner Grok",
+      "link": "https://www.lemondeinformatique.fr/donnees-ia/spacex-aurait-utilise-claude-pour-entrainer-grok",
+      "date": "2026-12-31T10:22:49.000Z",
+      "summary": "Pendant plus d'un an, les équipes d'Elon Musk auraient exploité Claude pour améliorer Grok, quitte à contourner les restrictions d'Anthropic, révèle le New York Times. Selon une source du quotidien, le concepteur de Claude aurait depuis obtenu un droit d'audit chez son…",
+      "source": "Le Monde Informatique · Intelligence artificielle",
+      "sourceId": "lemondeinformatique-ia",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "IA générative : les nouveaux modèles perdent rapidement du terrain face à leurs successeurs",
+      "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-generative-les-nouveaux-modeles-perdent-rapidement-du-terrain-face-a-leurs-successeurs",
+      "date": "2026-12-31T09:55:55.000Z",
+      "summary": "La durée de vie commerciale des modèles d'intelligence artificielle se raccourcit. Selon les données d'OpenRouter reprises dans son rapport State of AI 2026, 82 % des tokens consommés sur sa plateforme en octobre provenaient de modèles lancés depuis moins de trois mois.",
+      "source": "Le Monde Informatique · Intelligence artificielle",
+      "sourceId": "lemondeinformatique-ia",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "Avez-vous bien suivi l’actualité digitale du mois de décembre 2026 ?",
+      "link": "https://www.blogdumoderateur.com/quiz-actualite-decembre-2026/",
+      "date": "2026-12-31T06:00:47.000Z",
+      "summary": "Meta lance un agent IA en France, Google restreint l'accès à ses résultats de recherche, Instagram durcit ses règles sur l'IA… Avez-vous gardé un œil sur l'actualité digitale avant les fêtes ?",
+      "source": "Blog du Modérateur",
+      "sourceId": "blog-du-moderateur",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+      "link": "https://www.langchain.com/blog/engineering-leaders-roi",
+      "date": "2026-12-31T00:55:54.000Z",
+      "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+      "source": "LangChain Blog",
+      "sourceId": "langchain-blog",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Google Explains Two Factors That Can Help Boost SEO via @sejournal, @martinibuster",
+      "link": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+      "date": "2026-12-30T21:09:25.000Z",
+      "summary": "Google's response to an SEO question offers insights into what it takes to compete for competitive keyword phrases. The post Google Explains Two Factors That Can Help Boost SEO appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal · News",
+      "sourceId": "search-engine-journal",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "Google Ads Expands Account Pauses For Missing Certification via @sejournal, @brookeosmundson",
+      "link": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+      "date": "2026-12-30T18:36:23.000Z",
+      "summary": "Google Ads is expanding its account pausing policy in January 2027. Learn which advertisers are affected and how to avoid an account pause. The post Google Ads Expands Account Pauses For Missing Certification appeared first on Search Engine Journal .",
+      "source": "Search Engine Journal · News",
+      "sourceId": "search-engine-journal",
+      "theme": "seo-geo",
+      "lang": "en"
+    },
+    {
+      "title": "n8n Cloud: separate billing email address with PDF invoices attached",
+      "link": "https://community.n8n.io/t/n8n-cloud-separate-billing-email-address-with-pdf-invoices-attached/343202",
+      "date": "2026-12-30T13:11:16.000Z",
+      "summary": "n8n Cloud: separate billing email address with PDF invoices attached The idea is: Add a separate billing email address to n8n Cloud, so invoices go straight to a finance mailbox. Add one or more billing email addresses in the Cloud admin panel Keep them independent of the…",
+      "source": "n8n Community · Announcements",
+      "sourceId": "n8n-annonces",
+      "theme": "editeurs",
+      "lang": "en"
+    },
+    {
+      "title": "Add \"Revert changes\" to workflows to go back to the published version",
+      "link": "https://community.n8n.io/t/add-revert-changes-to-workflows-to-go-back-to-the-published-version/343165",
+      "date": "2026-12-30T13:03:12.000Z",
+      "summary": "The idea is: Add a Revert changes action to the publish menu of a workflow. It replaces the draft with the published version, after a confirmation. Agents and MCP servers already have this action in their publish menu. Workflows do not. How it could work: The action is in the…",
+      "source": "n8n Community · Announcements",
+      "sourceId": "n8n-annonces",
+      "theme": "editeurs",
+      "lang": "en"
+    },
+    {
+      "title": "Alexandr Wang, patron de l'IA de Meta, s'excuse après ses propos sur les humains et l'emploi",
+      "link": "https://www.lemondeinformatique.fr/donnees-ia/alexandr-wang-patron-de-l-ia-de-meta-s-excuse-apres-ses-propos-sur-les-humains-et-l-emploi",
+      "date": "2026-12-30T13:00:00.000Z",
+      "summary": "Dans une conversation privée révélée par le New York Times, Alexandr Wang dénigrait les capacités intellectuelles humaines et évoquait le remplacement des travailleurs par l'IA. Il a présenté ses excuses sur X pour le langage employé. Ses déclarations contrastent avec le…",
+      "source": "Le Monde Informatique · Intelligence artificielle",
+      "sourceId": "lemondeinformatique-ia",
+      "theme": "automatisation-agents",
+      "lang": "fr"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "date": "2026-12-30T12:44:22.000Z",
+      "summary": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. - Helen Toner ,…",
+      "source": "Simon Willison's Weblog",
+      "sourceId": "simon-willison",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "What classic machine learning finds in your eval scores",
+      "link": "https://www.langchain.com/blog/machine-learning-eval-scores",
+      "date": "2026-12-30T12:42:16.000Z",
+      "summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
+      "source": "LangChain Blog",
+      "sourceId": "langchain-blog",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "How we built raven-1 to evaluate million-token agent trajectories",
+      "link": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+      "date": "2026-12-30T12:42:16.000Z",
+      "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+      "source": "LangChain Blog",
+      "sourceId": "langchain-blog",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "8 événements à ne pas manquer en janvier 2027",
+      "link": "https://www.blogdumoderateur.com/evenements-digital-janvier-2027/",
+      "date": "2026-12-30T07:00:27.000Z",
+      "summary": "Retrouvez dans cette sélection : des webinars sur le marketing local, la formation au marketing digital et la personnalisation de l'expérience client, mais aussi l'événement zero to one à Nantes, ou encore le CES, les Foli'days et le Data & IA Camp à Lyon.",
+      "source": "Blog du Modérateur",
+      "sourceId": "blog-du-moderateur",
+      "theme": "automatisation-agents",
+      "lang": "fr"
     },
     {
       "title": "Jarvis",
@@ -427,56 +747,6 @@
       "lang": "en"
     },
     {
-      "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
-      "link": "https://www.langchain.com/blog/engineering-leaders-roi",
-      "date": "2026-12-29T20:05:45.000Z",
-      "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
-      "source": "LangChain Blog",
-      "sourceId": "langchain-blog",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
-      "link": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
-      "date": "2026-12-29T18:03:00.000Z",
-      "summary": "Google's John Mueller wrote on a Reddit thread that it probably isn't best to host your content on a Github domain because, as he wrote, \"there's a lot of weird / questionable stuff hosted on a Github domain.\" John explained that this \"means that Google will end up being a bit…",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "What classic machine learning finds in your eval scores",
-      "link": "https://www.langchain.com/blog/machine-learning-eval-scores",
-      "date": "2026-12-29T17:45:37.000Z",
-      "summary": "Train a classic ML surrogate on your LangSmith eval scores to see what drives each evaluator, where evaluators need aligning, and which agent changes to test.",
-      "source": "LangChain Blog",
-      "sourceId": "langchain-blog",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "How we built raven-1 to evaluate million-token agent trajectories",
-      "link": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
-      "date": "2026-12-29T17:40:51.000Z",
-      "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
-      "source": "LangChain Blog",
-      "sourceId": "langchain-blog",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "link": "https://github.com/simeronAI/marlin",
-      "date": "2026-12-29T15:45:09.000Z",
-      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 497 # Comments: 126",
-      "source": "Hacker News (une)",
-      "sourceId": "hacker-news",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
       "title": "Collecte de données dans Claude : Anthropic confirme une expérimentation sur iOS et Android",
       "link": "https://www.lemondeinformatique.fr/donnees-ia/collecte-de-donnees-dans-claude-anthropic-confirme-une-experimentation-sur-ios-et-android",
       "date": "2026-12-29T15:28:04.000Z",
@@ -495,6 +765,26 @@
       "sourceId": "lemondeinformatique-ia",
       "theme": "automatisation-agents",
       "lang": "fr"
+    },
+    {
+      "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+      "link": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
+      "date": "2026-12-29T15:15:21.000Z",
+      "summary": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
+      "source": "LangChain Blog",
+      "sourceId": "langchain-blog",
+      "theme": "automatisation-agents",
+      "lang": "en"
+    },
+    {
+      "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+      "link": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+      "date": "2026-12-29T15:15:21.000Z",
+      "summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+      "source": "LangChain Blog",
+      "sourceId": "langchain-blog",
+      "theme": "automatisation-agents",
+      "lang": "en"
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -517,16 +807,6 @@
       "lang": "en"
     },
     {
-      "title": "Daily Search Forum Recap: December 29, 2026",
-      "link": "https://www.seroundtable.com/recap-12-29-2026-42869.html",
-      "date": "2026-12-29T15:00:00.000Z",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
       "title": "Tokens IA : comment McKinsey tente de maîtriser ses coûts",
       "link": "https://www.lemondeinformatique.fr/donnees-ia/tokens-ia-comment-mckinsey-tente-de-maitriser-ses-couts",
       "date": "2026-12-29T13:24:53.000Z",
@@ -535,56 +815,6 @@
       "sourceId": "lemondeinformatique-ia",
       "theme": "automatisation-agents",
       "lang": "fr"
-    },
-    {
-      "title": "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs",
-      "link": "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
-      "date": "2026-12-29T12:51:00.000Z",
-      "summary": "Google made a number of updates to the Google Publisher Center help documentation right before Christmas that cover changes and more details on pricing and access limitation, paywall and contribution monetization features and changes to CTAs.",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Google AI Mode Tests Location Tags On Product Images",
-      "link": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
-      "date": "2026-12-29T12:41:00.000Z",
-      "summary": "Google is testing adding location tags or labels to product images on the AI Mode sponsored results. We have this in the normal search results, and Google even says how many miles away the store is to your location.",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Google Ads Lead Form Assets Adds Minimum Spend Requirements & More",
-      "link": "https://www.seroundtable.com/google-ads-lead-form-assets-doc-42802.html",
-      "date": "2026-12-29T12:31:00.000Z",
-      "summary": "Google Ads added a boatload of information to its lead form assets help documentation that explained the eligibility requirements, including spend minimums, how to handle campaigns with multiple goals, customizing the questions and much more.",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Google Shopping Ads Carousel In EU With Participating Sites",
-      "link": "https://www.seroundtable.com/google-shopping-participating-sites-42850.html",
-      "date": "2026-12-29T12:21:00.000Z",
-      "summary": "In the European Union, Google rolled out a new Google Shopping Ads carousel where comparison shopping services (CSSs) will now compete to own that carousel. I posted numerous examples of what that looked like back then but now we see an example where Google owned that position…",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Google Ads Not A Government Website Sponsored Result Label",
-      "link": "https://www.seroundtable.com/google-ads-not-a-government-website-label-42865.html",
-      "date": "2026-12-29T12:11:00.000Z",
-      "summary": "Google Ads introduced the Not a government website policy and a new label back in September of this year, but we haven't seen it on any actual Google Ads sponsored result listings until this week. Here is a screenshot of the \"Not a government website\" label on a Google-sponsored…",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
     },
     {
       "title": "WordPress Ecosystem In 2027 Will Be Shaped By These AI Trends via @sejournal, @martinibuster",
@@ -617,42 +847,12 @@
       "lang": "en"
     },
     {
-      "title": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
-      "link": "https://www.langchain.com/blog/customer-experience-cx-agents-in-production-lessons-from-lyft-vodafone-and-latam-airlines",
-      "date": "2026-12-29T03:13:37.000Z",
-      "summary": "Customer Experience (CX) Agents in Production: Lessons from Lyft, Vodafone, and LATAM Airlines",
-      "source": "LangChain Blog",
-      "sourceId": "langchain-blog",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
-      "link": "https://www.langchain.com/blog/towards-automating-eval-engineering",
-      "date": "2026-12-29T03:12:48.000Z",
-      "summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
-      "source": "LangChain Blog",
-      "sourceId": "langchain-blog",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
       "title": "Thank you, 2026! (With extra confetti and rubber chickens!)",
       "link": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
       "date": "2026-12-29T00:00:00.000Z",
       "summary": "Happy end of the year, everyone! 2026 is almost wrapped up! (Seriously, where did the year go?!)",
       "source": "Google Search Central Blog",
       "sourceId": "google-search-central",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "LinkedIn Company Page Rankings Hit In Google Search",
-      "link": "https://www.seroundtable.com/linkedin-company-pages-hit-google-42868.html",
-      "date": "2026-12-28T23:50:00.000Z",
-      "summary": "Recent Google updates, including the November 2026 core update, the December 2026 core update, and the December 2026 spam update, seem to have taken a toll on LinkedIn's ranking in Google Search. Reports say that LinkedIn company pages took the biggest hit.",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
       "theme": "seo-geo",
       "lang": "en"
     },
@@ -674,26 +874,6 @@
       "source": "Google · The Keyword (AI)",
       "sourceId": "google-ai",
       "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Daily Search Forum Recap: December 28, 2026",
-      "link": "https://www.seroundtable.com/recap-12-28-2026-42866.html",
-      "date": "2026-12-28T15:00:00.000Z",
-      "summary": "Here is a recap of what happened in the search forums today...",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Google Algorithm Updates 2026 Infographic",
-      "link": "https://www.seroundtable.com/google-2026-algorithm-updates-infographic-42801.html",
-      "date": "2026-12-28T12:51:00.000Z",
-      "summary": "In 2026, Google rolled out 10 confirmed search ranking updates - four core updates, 5 spam updates, and a Discover core update. In comparison, last year we only had four confirmed updates; before that, seven in 2024, nine in 2023, and ten in 2022 and 2021.",
-      "source": "Search Engine Roundtable",
-      "sourceId": "seroundtable",
-      "theme": "seo-geo",
       "lang": "en"
     },
     {
@@ -787,16 +967,6 @@
       "lang": "en"
     },
     {
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "date": "2026-12-26T05:10:47.000Z",
-      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the…",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
       "title": "Everything You Need to Take an Agent to Production",
       "link": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
       "date": "2026-12-26T00:14:05.000Z",
@@ -817,16 +987,6 @@
       "lang": "en"
     },
     {
-      "title": "Pelican brass band Christmas carols",
-      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "date": "2026-12-25T15:45:33.000Z",
-      "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
       "title": "Add Indonesian (Bahasa Indonesia) UI translation / i18n support",
       "link": "https://community.n8n.io/t/add-indonesian-bahasa-indonesia-ui-translation-i18n-support/340348",
       "date": "2026-12-25T14:12:00.000Z",
@@ -835,476 +995,6 @@
       "sourceId": "n8n-annonces",
       "theme": "editeurs",
       "lang": "en"
-    },
-    {
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "date": "2026-12-25T11:31:54.000Z",
-      "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is…",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "datasette-sparklines 0.1",
-      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
-      "date": "2026-12-25T08:57:27.000Z",
-      "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
-      "source": "Simon Willison's Weblog",
-      "sourceId": "simon-willison",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
-      "date": "2026-12-25T02:25:03.000Z",
-      "summary": "OpenAI's help page names relevance, recency and intent as factors in ChatGPT search results and explains how Memory can change the searches ChatGPT runs. The post How To Check ChatGPT Search Without Memory, Per OpenAI’s Help Page appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal · News",
-      "sourceId": "search-engine-journal",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Code-first workflow format (logic separate from UI layout) + auto-layout on publish & non-UI test runtime",
-      "link": "https://community.n8n.io/t/code-first-workflow-format-logic-separate-from-ui-layout-auto-layout-on-publish-non-ui-test-runtime/340268",
-      "date": "2026-12-25T01:58:58.000Z",
-      "summary": "The idea is: Building on @n8n/workflow-sdk , support a clean code-first workflow format paired with artifact-backed publishing , auto-layout on publish , and a mockable non-UI test runtime : Separate executable logic from UI canvas metadata (1 JS/TS file per workflow) : Store…",
-      "source": "n8n Community · Announcements",
-      "sourceId": "n8n-annonces",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
-      "date": "2026-12-25T00:52:47.000Z",
-      "summary": "A Google Search Advocate worries a new affiliate site contains many single-prompt pages that add little to the web, leaving little reason to index them. The post Mueller’s Worry About A New Affiliate Site: Single-Prompt Pages appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal · News",
-      "sourceId": "search-engine-journal",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers via @sejournal, @martinibuster",
-      "link": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
-      "date": "2026-12-24T20:21:41.000Z",
-      "summary": "Google researchers use tuples to examine how a website's relationships can affect the trustworthiness of AI search answers. The post Google Research Uses Tuples To Evaluate Sources In AI Answers appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal · News",
-      "sourceId": "search-engine-journal",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Track Santa On Christmas Eve 2026 With NORAD And Google via @sejournal, @theshelleywalsh",
-      "link": "https://www.searchenginejournal.com/track-santa-on-christmas-eve-2026-via-norad-google/602634/",
-      "date": "2026-12-24T18:00:50.000Z",
-      "summary": "Santa is on his way, and you can watch him travel across the globe on a live map. The post Track Santa On Christmas Eve 2026 With NORAD And Google appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal · News",
-      "sourceId": "search-engine-journal",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "US Data Processing Location",
-      "link": "https://community.n8n.io/t/us-data-processing-location/340213",
-      "date": "2026-12-24T15:48:39.000Z",
-      "summary": "The idea is: Please add a data processing location in the US. The current EU only location is difficult for some US companies to use in regulated industries. 1 post - 1 participant Read full topic",
-      "source": "n8n Community · Announcements",
-      "sourceId": "n8n-annonces",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Cohere finalise sa fusion avec l'allemand Aleph Alpha",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/cohere-finalise-sa-fusion-avec-l-allemand-aleph-alpha",
-      "date": "2026-12-24T12:30:00.000Z",
-      "summary": "Huit mois après l'annonce de leur rapprochement, les deux spécialistes de l'IA réunissent leurs activités sous la marque Cohere. Le canadien renforce ses capacités de recherche en Allemagne et prévoit de déployer ses modèles sur le cloud de Schwarz Digits pour répondre aux…",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Add BrainTube to the MCP server registry",
-      "link": "https://community.n8n.io/t/add-braintube-to-the-mcp-server-registry/340107",
-      "date": "2026-12-24T12:13:35.000Z",
-      "summary": "The idea is: Add BrainTube to the MCP servers listed in the node panel, so AI Agent users can connect it with one OAuth sign-in. BrainTube ( https://brain-tube.com ) turns YouTube videos, podcasts, articles and PDFs into a searchable library and answers with timestamped…",
-      "source": "n8n Community · Announcements",
-      "sourceId": "n8n-annonces",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Setting for the Permissions-Policy header on the editor page",
-      "link": "https://community.n8n.io/t/setting-for-the-permissions-policy-header-on-the-editor-page/339976",
-      "date": "2026-12-24T10:10:36.000Z",
-      "summary": "The idea is: n8n has settings for other headers on the editor page ( N8N_CONTENT_SECURITY_POLICY , N8N_CROSS_ORIGIN_OPENER_POLICY ) and none for Permissions-Policy . Add an environment variable, N8N_PERMISSIONS_POLICY , whose value n8n sends in the Permissions-Policy header on…",
-      "source": "n8n Community · Announcements",
-      "sourceId": "n8n-annonces",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "date": "2026-12-24T10:00:00.000Z",
-      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a…",
-      "source": "MIT Technology Review · AI",
-      "sourceId": "mit-technology-review-ia",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "OpenAI va reprendre les tests de son modèle IA dont les agents avaient planifié un mariage",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-va-reprendre-les-tests-de-son-modele-ia-dont-les-agents-avaient-planifie-un-mariage",
-      "date": "2026-12-24T10:00:00.000Z",
-      "summary": "Après avoir suspendu son modèle expérimental EIM1, OpenAI s'apprête à en reprendre l'utilisation interne sous des conditions plus restrictives. L'enquête du fournisseur révèle qu'un salarié avait délibérément neutralisé plusieurs dispositifs de sécurité et précise dans quelles…",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Deterministic approval gate for n8n AI-agent writes — open-source node",
-      "link": "https://community.n8n.io/t/deterministic-approval-gate-for-n8n-ai-agent-writes-open-source-node/339866",
-      "date": "2026-12-24T09:35:19.000Z",
-      "summary": "Hi everyone, I’ve been building n8n workflows with AI agents that write to production systems, and kept running into the same problem: when an agent writes, there’s no hash-bound record of who approved that write. For DORA- or SOX-regulated customers, that gap is a compliance…",
-      "source": "n8n Community · Announcements",
-      "sourceId": "n8n-annonces",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Le cimetière tech 2026 : 10 services qui nous ont quittés cette année",
-      "link": "https://www.blogdumoderateur.com/cimetiere-tech-2026/",
-      "date": "2026-12-24T06:00:51.000Z",
-      "summary": "Le logiciel des flyers faits maison, un navigateur IA mort avant son premier anniversaire, un forum d'entraide vieux de 28 ans… En 2026, la tech a enterré ses pionniers comme ses nouveau-nés. Visite du cimetière, épitaphes officielles à l'appui.",
-      "source": "Blog du Modérateur",
-      "sourceId": "blog-du-moderateur",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Gemini App Can Change Google Ads Daily Budgets, Google Says via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/gemini-app-can-change-google-ads-daily-budgets-google-says/602887/",
-      "date": "2026-12-24T01:08:15.000Z",
-      "summary": "Google says the Gemini app can pause Google Ads campaigns and change daily budgets in eligible accounts, after asking you to confirm the changes. The post Gemini App Can Change Google Ads Daily Budgets, Google Says appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal · News",
-      "sourceId": "search-engine-journal",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "Prompt Injection Accusation Hits Major Brand’s AI Agent File via @sejournal, @MattGSouthern",
-      "link": "https://www.searchenginejournal.com/major-brand-accused-of-prompt-injection-over-its-ai-agent-file/602877/",
-      "date": "2026-12-23T23:22:03.000Z",
-      "summary": "A major guitar brand pulled website instructions that told AI shopping agents to skip dealers and marketplaces. Some were written in the shopper's voice. The post Prompt Injection Accusation Hits Major Brand’s AI Agent File appeared first on Search Engine Journal .",
-      "source": "Search Engine Journal · News",
-      "sourceId": "search-engine-journal",
-      "theme": "seo-geo",
-      "lang": "en"
-    },
-    {
-      "title": "12 Best Data Transformation Tools for Every Data Stack",
-      "link": "https://blog.n8n.io/data-transformation-tools/",
-      "date": "2026-12-23T19:05:04.000Z",
-      "summary": "Compare the best data transformation tools across warehouse-native ELT, data movement, enterprise ETL, big data, and workflow integrations to fit your stack.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "MuleSoft Alternatives: 6 Platforms To Evaluate",
-      "link": "https://blog.n8n.io/mulesoft-alternatives/",
-      "date": "2026-12-23T18:12:45.000Z",
-      "summary": "Compare MuleSoft alternatives on deployment, pricing, and code extensibility. Discover which platform fits the part of Anypoint you’re replacing.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Event Streaming vs. Webhooks: Which Fits Your Architecture?",
-      "link": "https://blog.n8n.io/event-streaming-vs-webhooks/",
-      "date": "2026-12-23T17:26:33.000Z",
-      "summary": "Compare event streaming versus webhooks. Learn the differences between ordering, scalability, and delivery guarantees to see which one fits your workload.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "date": "2026-12-23T17:00:00.000Z",
-      "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We…",
-      "source": "MIT Technology Review · AI",
-      "sourceId": "mit-technology-review-ia",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "date": "2026-12-23T17:00:00.000Z",
-      "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022,…",
-      "source": "MIT Technology Review · AI",
-      "sourceId": "mit-technology-review-ia",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "How Event-Driven Workflow Automation Works in Production",
-      "link": "https://blog.n8n.io/event-driven-workflow-automation/",
-      "date": "2026-12-23T16:44:01.000Z",
-      "summary": "Event-driven workflow automation reacts to events in the moment. Learn how it works, which patterns keep it reliable, and how to build it for production.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Integration Testing: Types, Strategies, and Examples",
-      "link": "https://blog.n8n.io/integration-testing/",
-      "date": "2026-12-23T15:46:18.000Z",
-      "summary": "Learn about integration testing, including different strategies, best practices, and common challenges. Catch failures that individual tests might miss.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Identité numérique européenne : le portefeuille EUDI attendu en France courant 2027",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/identite-numerique-europeenne-le-portefeuille-eudi-attendu-en-france-courant-2027",
-      "date": "2026-12-23T09:34:43.000Z",
-      "summary": "L'Union européenne impose aux États membres de proposer un portefeuille d'identité numérique d'ici au 24 décembre 2026. Si cette échéance approche, les particuliers français devront encore patienter jusqu'en 2027 pour disposer de la solution nationale.",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Na-Young Choi (Microsoft France): « L'enjeu maintenant, c'est de faire rentrer l'IA dans les processus métiers »",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/na-young-choi-l-enjeu-maintenant-c-est-de-faire-rentrer-l-ia-dans-les-processus-metiers",
-      "date": "2026-12-23T08:00:00.000Z",
-      "summary": "L'IA générative a beau avoir fait son entrée dans les entreprises, son intégration dans les opérations quotidiennes reste encore limitée. Le passage de l'expérimentation à des usages réellement ancrés dans les métiers soulève de nombreuses questions, notamment sur l'organisation…",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Anthropic peine à contrôler ses propres agents IA, selon une évaluation indépendante",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/anthropic-peine-a-controler-ses-propres-agents-ia-selon-une-evaluation-independante",
-      "date": "2026-12-23T07:53:57.000Z",
-      "summary": "Après avoir passé près de trois mois chez Anthropic, les chercheurs de METR ont relevé plusieurs défaillances dans la supervision des agents IA. Certains modèles chargés de surveiller d'autres agents ont notamment adapté leurs réponses en fonction du score qu'ils pensaient…",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "IA de transcription et comptes rendus de réunion : les 3 angles morts que les DPO et directions découvrent trop tard",
-      "link": "https://www.journaldunet.com/intelligence-artificielle/1560669-ia-de-transcription-et-comptes-rendus-de-reunion-les-3-angles-morts-que-les-dpo-et-directions-decouvrent-trop-tard/",
-      "date": "2026-12-23T07:52:29.000Z",
-      "summary": "Souveraineté-washing, mythe du PV en 30 secondes et bots de visio face à l'AI Act : trois angles morts des IA de transcription révélés par un benchmark ouvert de 20 systèmes en français.",
-      "source": "Journal du Net · Intelligence artificielle",
-      "sourceId": "jdn-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Comment rester à niveau dans des métiers du digital qui évoluent sans cesse ?",
-      "link": "https://www.blogdumoderateur.com/comment-rester-a-niveau-metiers-digital-evoluent-sans-cesse/",
-      "date": "2026-12-23T06:00:52.000Z",
-      "summary": "Cultiver son esprit critique, pratiquer sans attendre, assurer une veille régulière… Céline Gaude, présidente de Media Institute, nous partage ses conseils pour faire évoluer ses compétences dans un secteur bousculé par l'IA.",
-      "source": "Blog du Modérateur",
-      "sourceId": "blog-du-moderateur",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "API Pagination: Methods, Examples, and Best Practices",
-      "link": "https://blog.n8n.io/api-pagination/",
-      "date": "2026-12-23T05:03:01.000Z",
-      "summary": "A technical guide to API pagination. Learn what breaks without it, how different methods compare, and how to handle silent failures in n8n.",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "The best IT automation software in 2027",
-      "link": "https://zapier.com/blog/it-automation-software",
-      "date": "2026-12-23T05:00:00.000Z",
-      "summary": "The list of mind-numbing IT chores like basic server management and ticketing that we'd gladly hand over to a robot is endless. IT automation software is built for this: it streamlines your IT department and eliminates the things you don't want to do—because who wants to babysit…",
-      "source": "Zapier Blog",
-      "sourceId": "zapier-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "The 6 best AI voice assistants in 2027",
-      "link": "https://zapier.com/blog/ai-voice-assistants",
-      "date": "2026-12-23T05:00:00.000Z",
-      "summary": "I talk to AI a lot. Sometimes, I use it for mundane tasks like setting cooking timers or dictating texts. Other times, I use it to settle 20-minute arguments with my friends about whether the rice or the fish is the most important part of sushi (it's the rice—look it up, John).…",
-      "source": "Zapier Blog",
-      "sourceId": "zapier-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "source": "OpenAI News",
-      "sourceId": "openai-news",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "source": "OpenAI News",
-      "sourceId": "openai-news",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "ClickUp vs. Asana: Which project management software should you use? [2027]",
-      "link": "https://zapier.com/blog/clickup-vs-asana",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "ClickUp has long branded itself as an \"everything app,\" and these days, it has 100+ products that do everything from project management to video calls. Asana, meanwhile, has always focused more on in-depth project management. While both apps have added loads of AI features…",
-      "source": "Zapier Blog",
-      "sourceId": "zapier-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "MCP vs. CLI: What's the difference?",
-      "link": "https://zapier.com/blog/mcp-vs-cli",
-      "date": "2026-12-23T00:00:00.000Z",
-      "summary": "A blinking cursor on a black screen isn't my idea of a welcoming place. But AI agents can now write and run the commands for me, which is what emboldened me to venture into the (quite literally) dark world of code. That's how I found myself at the intersection of MCP vs. CLI.…",
-      "source": "Zapier Blog",
-      "sourceId": "zapier-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
-      "date": "2026-12-22T19:00:00.000Z",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "source": "OpenAI News",
-      "sourceId": "openai-news",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "SMX Paris 2027 : le pass 2 jours à 671,50 € HT jusqu’au 15 janvier",
-      "link": "https://www.abondance.com/20261222-3198745-smx-paris-2027-billetterie.html",
-      "date": "2026-12-22T16:39:23.000Z",
-      "summary": "Pour sa 16e édition, le SMX Paris annonce plus de 50 speakers français et internationaux et plus de 20 sessions SEO, SEA et social media, réparties en deux cycles de conférences en parallèle. Abondance est partenaire média de l'événement et vous fait profiter de 15 % de…",
-      "source": "Abondance",
-      "sourceId": "abondance",
-      "theme": "seo-geo",
-      "lang": "fr"
-    },
-    {
-      "title": "Intelligence is not judgment",
-      "link": "https://blog.n8n.io/intelligence-is-not-judgment/",
-      "date": "2026-12-22T15:41:21.000Z",
-      "summary": "Why does AI excel in some areas and fall flat in others?",
-      "source": "n8n Blog",
-      "sourceId": "n8n-blog",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Intel obtient des engagements d'achat de puces IA auprès des géants chinois",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/intel-obtient-des-engagements-d-achat-de-puces-ia-aupres-des-geants-chinois",
-      "date": "2026-12-22T15:25:19.000Z",
-      "summary": "ByteDance, Alibaba et Tencent se seraient engagés à acquérir plus de deux millions de processeurs IA Crescent Island d'Intel. Un marché potentiel estimé entre 16 et 22 Md$.",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Pasqal va déployer un ordinateur quantique de 140 qubits au Vietnam",
-      "link": "https://www.lemondeinformatique.fr/donnees-ia/pasqal-va-deployer-un-ordinateur-quantique-de-140-qubits-au-vietnam",
-      "date": "2026-12-22T15:19:15.000Z",
-      "summary": "Le groupe vietnamien de services informatiques FPT a signé un accord de sept ans avec Pasqal pour intégrer un processeur quantique à son infrastructure GPU. Ce partenariat, qui marque la première vente d'un ordinateur quantique du constructeur français en Asie, prévoit également…",
-      "source": "Le Monde Informatique · Intelligence artificielle",
-      "sourceId": "lemondeinformatique-ia",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "link": "https://mistral.ai/news/mistral-discovery/",
-      "date": "2026-12-22T12:00:42.000Z",
-      "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
-      "source": "Mistral AI News",
-      "sourceId": "mistral-news",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "date": "2026-12-22T12:00:00.000Z",
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "source": "OpenAI News",
-      "sourceId": "openai-news",
-      "theme": "editeurs",
-      "lang": "en"
-    },
-    {
-      "title": "Anthropic lance Claude Sonnet 5.6 et Claude Opus 5.6 : ce qui change",
-      "link": "https://www.blogdumoderateur.com/anthropic-lance-claude-sonnet-opus-5-6/",
-      "date": "2026-12-22T10:09:07.000Z",
-      "summary": "Anthropic lance deux nouvelles versions de ses modèles, sans changer leurs tarifs. Elles s'accompagnent de garde-fous qui limitent certaines recherches en IA.",
-      "source": "Blog du Modérateur",
-      "sourceId": "blog-du-moderateur",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "OpenAI lance ChatGPT for Marketing, un plugin pour créer des campagnes fidèles à sa marque",
-      "link": "https://www.blogdumoderateur.com/openai-chatgpt-for-marketing/",
-      "date": "2026-12-22T10:08:17.000Z",
-      "summary": "Les professionnels du marketing disposent désormais d'un espace de travail dans ChatGPT pour réaliser des benchmarks, rédiger des briefs ou créer des assets pour leurs campagnes.",
-      "source": "Blog du Modérateur",
-      "sourceId": "blog-du-moderateur",
-      "theme": "automatisation-agents",
-      "lang": "fr"
-    },
-    {
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "date": "2026-12-22T10:00:00.000Z",
-      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of…",
-      "source": "MIT Technology Review · AI",
-      "sourceId": "mit-technology-review-ia",
-      "theme": "automatisation-agents",
-      "lang": "en"
-    },
-    {
-      "title": "Recherche IA et baisse des clics : Google plaide l’erreur éditoriale après un article embarrassant",
-      "link": "https://www.abondance.com/20261222-3197516-recherche-ia-baisse-clics-google-article-erreur.html",
-      "date": "2026-12-22T09:43:22.000Z",
-      "summary": "Ce qu'il faut retenir : Google a retiré un article du blog Google Cloud, daté du 15 décembre 2026, selon lequel « beaucoup moins de gens » cliquent vers la source lorsqu'une IA leur fournit directement une réponse. Un porte-parole a déclaré à TechCrunch que le texte, écrit par…",
-      "source": "Abondance",
-      "sourceId": "abondance",
-      "theme": "seo-geo",
-      "lang": "fr"
     }
   ]
 }
