@@ -97,7 +97,6 @@ export const cssClasseur = `${cssTheatre}${cssAffichettes}
 /* le téléphone : la même page de garde, le même métal. Les intercalaires deviennent des tranches au bord droit, puis une barre qui dit où l'on est */
 @media (max-width:900px){.gu{--bar:56px;--rg:10px;--gg:calc(var(--marge) - var(--rg));--bd:14px;--og:10px}
 .gu .entete::before{inset:0}.entete:not(.x) .btn-petit{display:inline-flex;position:absolute;right:calc(var(--marge) + 75px);padding:0 8px;font-size:16px}.entete>.b-menu{padding:0 11px}.entete .mot{display:inline-block;visibility:visible;scale:.7;transform-origin:0 50%}
-/* la barre colle sous l'en-tête : un ancêtre qui coupe ou qui empile la fait trembler sur iPhone, .page coupe déjà les côtés */.gu .gu-classeur{overflow:visible;z-index:auto}
 .gu-onglets{display:none!important}.gu-talons{display:block;grid-column:2!important;grid-row:1/span 9;background:repeating-linear-gradient(var(--b76) 0 58px,var(--nuit) 58px 64px,var(--b90) 64px 122px,var(--nuit) 122px 128px,var(--b64) 128px 186px,var(--nuit) 186px 192px)}
 .gu-reliure{left:0;top:0;bottom:0;width:8px;box-shadow:inset 3px 0 0 var(--b64)}
 .gu-garde{margin:8px 0 14px var(--rg);min-height:0;display:flex;flex-direction:column;box-shadow:0 5px 0 -1px var(--papier),0 6px 0 0 var(--b58),0 11px 0 -1px var(--b90),0 12px 0 0 var(--b52)}
