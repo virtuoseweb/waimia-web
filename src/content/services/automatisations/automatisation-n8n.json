@@ -1,13 +1,13 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
-  "title_fr": "Agence n8n pour PME : workflows, prix et délais · Waimia",
-  "seoTitle_fr": "Agence d'automatisation n8n pour PME : prix et délais",
-  "title_en": "n8n agency for SMEs: workflows, price and lead times · Waimia",
+  "title_fr": "Agence n8n pour PME : workflows, prix et formules · Waimia",
+  "seoTitle_fr": "Agence d'automatisation n8n pour PME : prix et formules",
+  "title_en": "n8n agency for SMEs: workflows, prices and plans · Waimia",
   "description_fr": "Agence n8n pour PME : vos logiciels reliés, vos données chez vous ou sur un serveur dédié, chaque erreur signalée. Premier workflow dès {{prix.pilote}} € HT.",
   "description_en": "n8n agency for SMBs: scoping sprint €{{prix.sprint.en}} excl. VAT with a tested workflow, production from €{{prix.pilote.en}} excl. VAT. Lead times and example flows.",
   "slug": "automatisation-n8n",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2027-01-02T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "automatisation-n8n",
@@ -294,8 +294,8 @@
         {
           "title_fr": "La clé, sans laquelle vos mots de passe sont perdus",
           "title_en": "The key, without which your passwords are lost",
-          "body_fr": "n8n garde sous clé ceux de vos logiciels : même une sauvegarde ne les rend pas sans elle. Et qui paie le compte, qui ouvre le serveur ?",
-          "body_en": "n8n keeps those of your software under lock and key: even a backup does not give them back without it. And who pays for the account, who opens the server?"
+          "body_fr": "n8n chiffre les mots de passe de vos logiciels avec une clé. Sans elle, même une sauvegarde ne les rend pas. Nous vérifions donc qui la détient, qui paie le compte et qui ouvre le serveur.",
+          "body_en": "n8n encrypts the passwords of your software with a key. Without it, even a backup does not give them back. So we check who holds it, who pays for the account and who opens the server."
         },
         {
           "title_fr": "Les erreurs, effacées après quatorze jours",
@@ -331,8 +331,8 @@
       "kicker_en": "Two options",
       "heading_fr": "Deux formules n8n, et quand Make, un freelance ou la main suffisent",
       "heading_en": "Two n8n options, and when Make, a freelancer or doing it by hand is enough",
-      "caption_fr": "<strong>La main suffit</strong> si la tâche prend moins d'une heure et demie par semaine (notre estimation, décembre 2026). <strong>Make suffit</strong> pour quatre étapes et cent demandes par mois, gratuit à ce volume, si votre équipe veut corriger seule : voyez notre <a href=\"/services/automatisation-make\">agence Make</a>. <strong>Un freelance n8n suffit</strong> pour un workflow bien décrit, livré une fois ; un expert n8n, pour débloquer une équipe qui construit déjà. n8n reprend l'avantage vers douze étapes et 2 000 demandes par mois, ou pour des données sensibles à garder sur votre serveur. Le comparatif <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n ou Make</a> chiffre les mêmes tâches, Zapier compris.",
-      "caption_en": "<strong>Doing it by hand is enough</strong> if the task takes less than an hour and a half a week (our estimate, December 2026). <strong>Make is enough</strong> for four steps and one hundred requests a month, free at that volume, if your team wants to fix things alone: see our <a href=\"/services/automatisation-make\">Make agency</a>. <strong>An n8n freelancer is enough</strong> for one well-described workflow, delivered once; an n8n expert, to unblock a team that already builds. n8n takes the lead again at around twelve steps and 2,000 requests a month, or for sensitive data to keep on your server. The <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n or Make</a> comparison prices the same tasks, Zapier included.",
+      "caption_fr": "<strong>La main suffit</strong> si la tâche prend moins d'une heure et demie par semaine (notre estimation, décembre 2026). <strong>Make suffit</strong> pour quatre étapes et cent demandes par mois, gratuit à ce volume, si votre équipe veut corriger seule : voyez notre <a href=\"/services/automatisation-make\">agence Make</a>. <strong>Un freelance n8n suffit</strong> pour un workflow bien décrit, livré une fois ; un expert n8n, pour débloquer une équipe qui construit déjà. n8n reprend l'avantage vers douze étapes et 2 000 demandes par mois, ou pour des données sensibles à garder sur votre serveur. Entre les deux, les deux conviennent : Make si votre équipe veut corriger seule, n8n si le volume va monter. Le comparatif <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n ou Make</a> chiffre les mêmes tâches, Zapier compris.",
+      "caption_en": "<strong>Doing it by hand is enough</strong> if the task takes less than an hour and a half a week (our estimate, December 2026). <strong>Make is enough</strong> for four steps and one hundred requests a month, free at that volume, if your team wants to fix things alone: see our <a href=\"/services/automatisation-make\">Make agency</a>. <strong>An n8n freelancer is enough</strong> for one well-described workflow, delivered once; an n8n expert, to unblock a team that already builds. n8n takes the lead again at around twelve steps and 2,000 requests a month, or for sensitive data to keep on your server. In between, both will do: Make if your team wants to fix things alone, n8n if the volume is going to grow. The <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n or Make</a> comparison prices the same tasks, Zapier included.",
       "columns_fr": [
         "Ce qui change",
         "Un serveur réservé",
@@ -366,7 +366,7 @@
         ],
         [
           "Qui répare, ou change une étape",
-          "Nous : le suivi mensuel va avec ce serveur",
+          "Nous, à {{prix.horaire}} € HT de l'heure, ou sur les heures comprises dès {{prix.maintenance.p2}} € HT par mois. Le suivi à {{prix.maintenance.p1}} €, qui va avec ce serveur, surveille et rend compte : il ne comprend pas les réparations",
           "Votre référent après une <a href=\"/formations/n8n\">formation n8n</a>, ou nous : sans suivi, {{prix.horaire}} € HT de l'heure"
         ],
         [
@@ -403,7 +403,7 @@
         ],
         [
           "Who repairs, or changes a step",
-          "We do: monthly monitoring comes with this server",
+          "We do, at €{{prix.horaire}} excl. VAT an hour, or within the hours included from €{{prix.maintenance.p2}} excl. VAT a month. The €{{prix.maintenance.p1}} monitoring that comes with this server watches and reports: repairs are not included",
           "Your point person after an <a href=\"/formations/n8n\">n8n training course</a>, or us: without monitoring, €{{prix.horaire}} excl. VAT an hour"
         ],
         [
@@ -485,13 +485,13 @@
           "features_fr": [
             "Un contrôle chaque mois, avec son compte rendu",
             "Le serveur réservé tenu à jour et sauvegardé",
-            "Une évolution : {{prix.horaire}} € HT de l'heure",
+            "Une réparation ou une évolution : {{prix.horaire}} € HT de l'heure",
             "Sans engagement de durée"
           ],
           "features_en": [
             "A check every month, with its report",
             "The dedicated server kept up to date and backed up",
-            "A change: €{{prix.horaire}} excl. VAT an hour",
+            "A repair or a change: €{{prix.horaire}} excl. VAT an hour",
             "No minimum term"
           ],
           "cta": {
@@ -502,8 +502,8 @@
           }
         }
       ],
-      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge le compte n8n ou le serveur, et l'usage de l'IA, au coût réel, sans marge : <a href=\"/services/agents-ia\">moins de 10 dollars par mois pour 300 messages</a>. Si le besoin reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un workflow essayé sur vos données et la suite chiffrée par écrit. Le projet, dès {{prix.pilote}} € HT, le met ensuite en service. Signé sous 30 jours, il se paie {{prix.sprint}} € de moins. Le délai est écrit au devis, à titre indicatif, une fois vos accès et vos règles connus. Une seule tâche et des accès ouverts le raccourcissent ; une règle jamais écrite ou un serveur à installer le rallongent. Deux dates sont connues : le compte rendu de l'audit sous trois jours ouvrés, puis quinze jours ouvrés, à la livraison, pour signaler un défaut. Un repère, plus large : <a href=\"/cas-clients/amploi\">six semaines chez Amploi</a>, pour un site entier relié à son CRM, sans n8n. Un workflow seul n'a ni maquette ni page à écrire.",
-      "footnote_en": "Half on order, the other half on delivery. You also pay for the n8n account or the server, and for AI usage, at actual cost, with no margin: <a href=\"/services/agents-ia\">less than 10 dollars a month for 300 messages</a>. If the need is still unclear, an optional 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, leaves you with a workflow tested on your data and the rest costed in writing. The project, from €{{prix.pilote.en}} excl. VAT, then puts it into service. Signed within 30 days, it costs €{{prix.sprint.en}} less. The lead time is written in the quote, as an indication, once your access and your rules are known. A single task and open access shorten it; a rule nobody has written down or a server to install lengthen it. Two dates are known: the audit report within three business days, then fifteen business days, on delivery, to report a defect. A benchmark, wider in scope: <a href=\"/cas-clients/amploi\">six weeks at Amploi</a>, for a whole website connected to its CRM, without n8n. A single workflow has no mock-up to draw and no page to write.",
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Restent à votre charge le compte n8n ou le serveur, et l'usage de l'IA, au coût réel, sans marge : <a href=\"/services/agents-ia\">moins de 10 dollars par mois pour 300 messages</a>. Si le besoin reste flou, un cadrage facultatif de 10 heures, à {{prix.sprint}} € HT, vous laisse un workflow essayé sur vos données et la suite chiffrée par écrit. Le projet, dès {{prix.pilote}} € HT, le met ensuite en service. Signé sous 30 jours, il se paie {{prix.sprint}} € de moins : le cadrage ne s'ajoute donc pas. Exemple d'une première année, avec le serveur réservé : un workflow, {{prix.pilote}} € ; douze mois de suivi, 1 188 € ; le serveur, environ 46 € au prix d'OVHcloud. Total : environ 3 234 € HT, sans l'usage de l'IA. Le délai est écrit au devis, à titre indicatif, une fois vos accès et vos règles connus. Une seule tâche et des accès ouverts le raccourcissent ; une règle jamais écrite ou un serveur à installer le rallongent. Deux dates sont connues : le compte rendu de l'audit sous trois jours ouvrés, puis quinze jours ouvrés, à la livraison, pour signaler un défaut. Un repère, plus large : <a href=\"/cas-clients/amploi\">six semaines chez Amploi</a>, pour un site entier relié à son CRM, sans n8n. Un workflow seul n'a ni maquette ni page à écrire.",
+      "footnote_en": "Half on order, the other half on delivery. You also pay for the n8n account or the server, and for AI usage, at actual cost, with no margin: <a href=\"/services/agents-ia\">less than 10 dollars a month for 300 messages</a>. If the need is still unclear, an optional 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, leaves you with a workflow tested on your data and the rest costed in writing. The project, from €{{prix.pilote.en}} excl. VAT, then puts it into service. Signed within 30 days, it costs €{{prix.sprint.en}} less: the scoping sprint does not come on top. Example of a first year, with the dedicated server: one workflow, €{{prix.pilote.en}}; twelve months of monitoring, €1,188; the server, about €46 at OVHcloud's price. Total: about €3,234 excl. VAT, not counting AI usage. The lead time is written in the quote, as an indication, once your access and your rules are known. A single task and open access shorten it; a rule nobody has written down or a server to install lengthen it. Two dates are known: the audit report within three business days, then fifteen business days, on delivery, to report a defect. A benchmark, wider in scope: <a href=\"/cas-clients/amploi\">six weeks at Amploi</a>, for a whole website connected to its CRM, without n8n. A single workflow has no mock-up to draw and no page to write.",
       "anchor": "prix"
     },
     {
